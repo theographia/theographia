@@ -1,4 +1,7 @@
-# Christian Theology
+---
+title: Christian Theology
+description: The disciplined study of Christian beliefs about God, Jesus Christ, humanity, salvation, and the life of the church.
+---
 
 ## Quick Summary
 
