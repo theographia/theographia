@@ -1,33 +1,46 @@
 ---
 title: Theographia
-description: A Scholarly Christian Encyclopedia
+description: A scholarly Christian encyclopedia covering biblical studies, systematic theology, church history, historical figures, and Christian philosophy.
 template: splash
 hero:
-  tagline: A comprehensive reference work covering biblical studies, systematic theology, church history, and Christian thought.
+  tagline: A scholarly reference encyclopedia of Christian theology, biblical studies, church history, and philosophy.
   actions:
-    - text: Browse Encyclopedia
-      link: /church-history/council-of-nicaea/
+    - text: Browse Church History
+      link: /church-history/
       icon: right-arrow
-    - text: Search Articles (Ctrl + K)
-      link: '#about'
+    - text: Read Sample Entry (Council of Nicaea)
+      link: /church-history/council-of-nicaea/
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
 ## Core Divisions
 
-<CardGrid stagger>
-	<Card title="Biblical Studies" icon="open-book">
-		Old and New Testament surveys, textual criticism, canon formation, and hermeneutics.
-	</Card>
-	<Card title="Systematic Theology" icon="document">
-		Classical loci including Theology Proper, Christology, Pneumatology, Soteriology, Ecclesiology, and Eschatology.
-	</Card>
-	<Card title="Church History" icon="list-format">
-		Historical developments from the Apostolic Fathers through the Patristic, Medieval, Reformation, and Modern eras.
-	</Card>
-	<Card title="Historical Figures & Councils" icon="approve-check">
-		Biographies of major theologians, ecumenical councils, confessions, and historic creeds.
-	</Card>
+<CardGrid>
+  <LinkCard
+    title="Biblical Studies"
+    description="Old and New Testament surveys, textual criticism, canon formation, and hermeneutics."
+    href="/biblical-studies/"
+  />
+  <LinkCard
+    title="Systematic Theology"
+    description="Classical loci including Theology Proper, Christology, Pneumatology, Soteriology, Ecclesiology, and Eschatology."
+    href="/systematic-theology/"
+  />
+  <LinkCard
+    title="Church History"
+    description="Historical developments from the Apostolic Fathers through the Patristic, Medieval, Reformation, and Modern eras."
+    href="/church-history/"
+  />
+  <LinkCard
+    title="Historical Figures & Councils"
+    description="Biographies of major theologians, ecumenical councils, confessions, and historic creeds."
+    href="/historical-figures-and-councils/"
+  />
+  <LinkCard
+    title="Apologetics & Philosophy"
+    description="Classical arguments, epistemology, metaphysics, ethics, and philosophical theology."
+    href="/apologetics-and-philosophy/"
+  />
 </CardGrid>
