@@ -1,13 +1,14 @@
 ---
-title: Christian Theology
-description: The disciplined study of Christian beliefs about God, Jesus Christ, humanity, salvation, and the life of the church.
+title: "Christian Theology"
+description: "An introduction to Christian theology, its biblical foundations, historical development, principal methods, and diverse Christian interpretations."
+id: "THG-0001"
 ---
 
 ## Quick Summary
 
 Christian theology is the disciplined study of Christian beliefs about God, the world, Jesus Christ, humanity, salvation, and the life of the church. It examines how these beliefs arise from Scripture, are articulated in worship and tradition, develop through history, and are interpreted in different cultural settings. Although Christians share significant biblical and historical inheritances, their traditions disagree over sources of authority, theological methods, and particular doctrines. Theology can be practiced as a form of religious reflection within a community of faith or studied critically as an academic discipline.
 
-## Overview
+## Core Concepts
 
 ### Meaning, purpose, and scope
 

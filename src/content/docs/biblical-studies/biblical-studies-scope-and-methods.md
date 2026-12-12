@@ -8,7 +8,7 @@ id: "THG-0338"
 
 **Biblical studies** is the interdisciplinary investigation of the writings collected in the Jewish and Christian Bibles, including their languages, composition, transmission, historical settings, literary forms, and interpretation. It draws on philology, history, archaeology, literary analysis, and the study of religion while also examining the ways biblical texts have been understood within believing communities. Different methods answer different questions, and a responsible study distinguishes evidence about the ancient texts from later theological judgments about their authority and meaning.
 
-## Overview
+## Core Concepts
 
 Biblical studies asks how biblical writings came to exist, what they communicated in particular ancient settings, how they function as literature, how their wording was transmitted, and how generations of readers have interpreted them. Although sometimes associated chiefly with the historical-critical method, the discipline is considerably broader. Its object is not simply a bound Bible in its present form but a collection of writings with different origins, genres, textual histories, and reception in Jewish and Christian communities.
 
