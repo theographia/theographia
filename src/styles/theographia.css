@@ -1,0 +1,145 @@
+/* Theographia theme: candlelit ink (dark, default) and parchment (light). */
+
+:root {
+	--sl-font: 'EB Garamond', Georgia, 'Times New Roman', serif;
+	--theo-heading-font: 'Cinzel', Georgia, serif;
+	--theo-gold: #d8b25e;
+	--theo-gold-bright: #efd9a0;
+
+	/* Dark theme: deep forest green, parchment-colored text, antique gold. */
+	--sl-color-white: #f3e7c6;
+	--sl-color-gray-1: #eae0c8;
+	--sl-color-gray-2: #d2c8ac;
+	--sl-color-gray-3: #aca287;
+	--sl-color-gray-4: #7a826f;
+	--sl-color-gray-5: #34453b;
+	--sl-color-gray-6: #1b2a22;
+	--sl-color-black: #0f1b16;
+	--sl-color-accent-low: #3a3216;
+	--sl-color-accent: #b8902f;
+	--sl-color-accent-high: #e6c476;
+	--sl-color-text-accent: #e6c476;
+}
+
+:root[data-theme='light'] {
+	--theo-gold: #8a6420;
+	--theo-gold-bright: #6b4a12;
+
+	/* Light theme: parchment and ink. */
+	--sl-color-white: #1f2a25;
+	--sl-color-gray-1: #2b3a33;
+	--sl-color-gray-2: #3c4a43;
+	--sl-color-gray-3: #55605a;
+	--sl-color-gray-4: #7b857e;
+	--sl-color-gray-5: #cfc29b;
+	--sl-color-gray-6: #ece0bf;
+	--sl-color-gray-7: #f5edda;
+	--sl-color-black: #f3e9d2;
+	--sl-color-accent-low: #e9d9a8;
+	--sl-color-accent: #8a6420;
+	--sl-color-accent-high: #5f4310;
+	--sl-color-text-accent: #5f4310;
+}
+
+/* Reading text: EB Garamond runs small, so size it up. */
+.sl-markdown-content {
+	font-size: 1.28rem;
+	line-height: 1.75;
+}
+
+.sl-markdown-content :is(li, td, th) {
+	font-size: inherit;
+}
+
+/* Headings and site title in Cinzel. */
+h1,
+h2,
+h3,
+h4,
+.site-title {
+	font-family: var(--theo-heading-font);
+	letter-spacing: 0.03em;
+}
+
+.sl-markdown-content h2 {
+	border-bottom: 1px solid var(--sl-color-gray-5);
+	padding-bottom: 0.3em;
+	color: var(--sl-color-text-accent);
+}
+
+.site-title {
+	color: var(--theo-gold);
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+/* Illuminated opening letter on the first paragraph. */
+:root:not([data-has-hero]) .sl-markdown-content > .sl-heading-wrapper:first-child + p::first-letter {
+	float: left;
+	font-family: var(--theo-heading-font);
+	font-weight: 600;
+	font-size: 4.6em;
+	line-height: 0.8;
+	padding: 0.08em 0.12em 0 0;
+	color: var(--theo-gold);
+}
+
+/* Links. */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	text-underline-offset: 0.18em;
+}
+
+/* Home page hero. */
+.hero h1 {
+	font-family: var(--theo-heading-font);
+	font-weight: 600;
+	font-size: clamp(2.8rem, 9vw, 6.4rem);
+	letter-spacing: 0.05em;
+	color: var(--theo-gold-bright);
+}
+
+.hero h1::after {
+	content: '';
+	display: block;
+	width: 260px;
+	max-width: 70%;
+	height: 18px;
+	margin: 22px 0 0;
+	background: no-repeat left center / contain
+		url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='18' viewBox='0 0 260 18'><line x1='0' y1='9' x2='112' y2='9' stroke='%23b8902f' stroke-width='1.5'/><rect x='125' y='5' width='8' height='8' transform='rotate(45 129 9)' fill='%23b8902f'/><line x1='148' y1='9' x2='260' y2='9' stroke='%23b8902f' stroke-width='1.5'/></svg>");
+}
+
+.hero .tagline {
+	font-family: var(--sl-font);
+	font-style: italic;
+	font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+	line-height: 1.5;
+	max-width: 44rem;
+}
+
+/* Cards on the home page. */
+.sl-markdown-content .card:nth-child(n) {
+	--sl-card-border: var(--sl-color-gray-5);
+	--sl-card-bg: var(--sl-color-gray-6);
+	border-radius: 0;
+	border-top: 3px solid var(--theo-gold);
+}
+
+.sl-markdown-content .card:nth-child(n) .icon {
+	border-color: var(--theo-gold);
+	background-color: var(--sl-color-accent-low);
+	color: var(--theo-gold-bright);
+}
+
+.sl-markdown-content .card .title {
+	font-family: var(--theo-heading-font);
+	font-size: 1.15rem;
+	letter-spacing: 0.04em;
+}
+
+/* Sidebar group labels. */
+.sidebar-content .large {
+	font-family: var(--theo-heading-font);
+	letter-spacing: 0.04em;
+}
