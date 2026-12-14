@@ -46,6 +46,10 @@ export default defineConfig({
 					label: 'Apologetics & Philosophy',
 					items: [{ autogenerate: { directory: 'apologetics-and-philosophy' } }],
 				},
+				{
+					label: 'Denominations & Traditions',
+					items: [{ autogenerate: { directory: 'denominations-and-traditions' } }],
+				},
 			],
 		}),
 	],
