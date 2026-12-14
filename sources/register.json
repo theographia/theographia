@@ -1,0 +1,270 @@
+[
+	{
+		"id": "odcc",
+		"kind": "book",
+		"who": "Cross, F. L., and E. A. Livingstone, eds.",
+		"title": "The Oxford Dictionary of the Christian Church",
+		"publisher": "Oxford University Press",
+		"year": "2005",
+		"isbn": "9780192802903",
+		"note": "Commonly cited as the 3rd edition, revised; the catalog record does not state the edition, so confirm from the title page before citing it."
+	},
+	{
+		"id": "pelikan-ct1",
+		"kind": "book",
+		"who": "Pelikan, Jaroslav",
+		"title": "The Emergence of the Catholic Tradition (100-600)",
+		"publisher": "University of Chicago Press",
+		"year": "1971",
+		"isbn": "9780226653716",
+		"note": "Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified."
+	},
+	{
+		"id": "pelikan-creeds",
+		"kind": "book",
+		"who": "Pelikan, Jaroslav",
+		"title": "Creeds and Confessions of Faith in the Christian Tradition",
+		"publisher": "Yale University Press",
+		"year": "2003",
+		"isbn": "9780300093919",
+		"note": "Four volumes with CD-ROM. A standard collection of creed and confession texts."
+	},
+	{
+		"id": "kelly-ecd",
+		"kind": "book",
+		"who": "Kelly, J. N. D.",
+		"title": "Early Christian Doctrines",
+		"publisher": "Continuum",
+		"year": "2001",
+		"isbn": "9780826452528",
+		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing."
+	},
+	{
+		"id": "metzger-canon",
+		"kind": "book",
+		"who": "Metzger, Bruce M.",
+		"title": "The Canon of the New Testament: Its Origin, Development, and Significance",
+		"publisher": "Oxford University Press",
+		"year": "1997",
+		"isbn": "9780198269540",
+		"note": "The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987."
+	},
+	{
+		"id": "metzger-text",
+		"kind": "book",
+		"who": "Metzger, Bruce M.",
+		"title": "The Text of the New Testament: Its Transmission, Corruption, and Restoration",
+		"publisher": "Oxford University Press",
+		"year": "2005",
+		"isbn": "9780195161229",
+		"note": "Catalog record lists Metzger only. The 2005 edition is the fourth, with Bart D. Ehrman as co-author; confirm from the title page before citing."
+	},
+	{
+		"id": "tov-tc",
+		"kind": "book",
+		"who": "Tov, Emanuel",
+		"title": "Textual Criticism of the Hebrew Bible",
+		"publisher": "Fortress Press",
+		"year": "2011",
+		"isbn": "9780800696641",
+		"note": "Edition and exact print date not confirmed by the catalog record."
+	},
+	{
+		"id": "fee-stuart",
+		"kind": "book",
+		"who": "Fee, Gordon D., and Douglas Stuart",
+		"title": "How to Read the Bible for All Its Worth",
+		"edition": "4th ed.",
+		"publisher": "Zondervan",
+		"year": "2014",
+		"isbn": "9780310517832"
+	},
+	{
+		"id": "thiselton-hermeneutics",
+		"kind": "book",
+		"who": "Thiselton, Anthony C.",
+		"title": "Hermeneutics: An Introduction",
+		"publisher": "Eerdmans",
+		"year": "2009",
+		"isbn": "9780802864109"
+	},
+	{
+		"id": "ware-orthodox",
+		"kind": "book",
+		"who": "Ware, Kallistos",
+		"title": "The Orthodox Church",
+		"publisher": "Penguin",
+		"year": "1993",
+		"isbn": "9780140146561",
+		"note": "Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware)."
+	},
+	{
+		"id": "louth-eo",
+		"kind": "book",
+		"who": "Louth, Andrew",
+		"title": "Introducing Eastern Orthodox Theology",
+		"publisher": "IVP Academic",
+		"year": "2013",
+		"isbn": "9780830840458",
+		"note": "There is no chapter on the church as such; do not cite a chapter for ecclesiology."
+	},
+	{
+		"id": "bavinck-rd1",
+		"kind": "book",
+		"who": "Bavinck, Herman",
+		"title": "Reformed Dogmatics",
+		"publisher": "Baker Academic",
+		"year": "2003",
+		"isbn": "9780801026553",
+		"note": "Four volumes, edited by John Bolt, volume 1 shown (Prolegomena). Other volumes not yet verified."
+	},
+	{
+		"id": "erickson-ct",
+		"kind": "book",
+		"who": "Erickson, Millard J.",
+		"title": "Christian Theology",
+		"publisher": "Baker Academic",
+		"year": "2013",
+		"isbn": "9780801036439",
+		"note": "Edition statement not confirmed by the catalog record."
+	},
+	{
+		"id": "book-of-concord",
+		"kind": "book",
+		"who": "Kolb, Robert, and Timothy J. Wengert, eds.",
+		"title": "The Book of Concord: The Confessions of the Evangelical Lutheran Church",
+		"publisher": "Fortress Press",
+		"year": "2000",
+		"isbn": "9780800627409",
+		"note": "Catalog lists the church body as author; editors are from the title page and should be confirmed when cited."
+	},
+	{
+		"id": "calvin-inst-wjk",
+		"kind": "book",
+		"who": "Calvin, John",
+		"title": "Institutes of the Christian Religion",
+		"publisher": "Westminster John Knox Press",
+		"year": "2001",
+		"isbn": "9780664220280",
+		"note": "Editor and translator not confirmed by the catalog record; confirm before citing."
+	},
+	{
+		"id": "gonzalez-sc1",
+		"kind": "book",
+		"who": "González, Justo L.",
+		"title": "The Story of Christianity, vol. 1",
+		"publisher": "HarperOne",
+		"year": "2010",
+		"isbn": "9780061855887",
+		"note": "Catalog subtitle: The Early Church to the Reformation."
+	},
+	{
+		"id": "chadwick-early",
+		"kind": "book",
+		"who": "Chadwick, Henry",
+		"title": "The Early Church",
+		"publisher": "Penguin",
+		"year": "1993",
+		"isbn": "9780140231991",
+		"note": "Volume 1 of the Penguin History of the Church."
+	},
+	{
+		"id": "chc1",
+		"kind": "book",
+		"who": "Mitchell, Margaret M., and Frances M. Young, eds.",
+		"title": "Origins to Constantine",
+		"publisher": "Cambridge University Press",
+		"year": "2006",
+		"isbn": "9780521812399",
+		"note": "Volume 1 of The Cambridge History of Christianity. Other volumes not yet verified."
+	},
+	{
+		"id": "macculloch-history",
+		"kind": "book",
+		"who": "MacCulloch, Diarmaid",
+		"title": "A History of Christianity",
+		"publisher": "Allen Lane",
+		"year": "2009",
+		"isbn": "9780713998696",
+		"note": "UK edition. The US edition is titled Christianity: The First Three Thousand Years (Viking). Page numbers differ between editions, so say which one is cited."
+	},
+	{
+		"id": "schaff-creeds",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/creeds1.html",
+		"expect": "Creeds of Christendom",
+		"note": "Public-domain text of a nineteenth-century work; use it for the text of the creeds, not for current scholarship."
+	},
+	{
+		"id": "schaff-hcc",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 1 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc1.html",
+		"expect": "History of the Christian Church",
+		"note": "Public-domain nineteenth-century history; dated, so do not use it for current scholarly consensus."
+	},
+	{
+		"id": "anf1",
+		"kind": "online",
+		"who": "Roberts, Alexander, and James Donaldson, eds.",
+		"title": "Ante-Nicene Fathers, vol. 1 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/anf01.html",
+		"expect": "Ante-Nicene",
+		"note": "Public-domain English translations of early Christian writers."
+	},
+	{
+		"id": "calvin-inst-ccel",
+		"kind": "online",
+		"who": "Calvin, John",
+		"title": "Institutes of the Christian Religion (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/calvin/institutes.html",
+		"expect": "Institutes",
+		"note": "Translator is not confirmed here; check the page before citing."
+	},
+	{
+		"id": "aquinas-summa",
+		"kind": "online",
+		"who": "Aquinas, Thomas",
+		"title": "Summa Theologica (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/aquinas/summa.html",
+		"expect": "Summa",
+		"note": "English translation of the Fathers of the English Dominican Province is the usual public-domain text; confirm on the page."
+	},
+	{
+		"id": "unitatis-redintegratio",
+		"kind": "online",
+		"who": "Second Vatican Council",
+		"title": "Unitatis Redintegratio (Decree on Ecumenism, 1964)",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+		"expect": "UNITATIS REDINTEGRATIO",
+		"note": "Section numbers checked earlier: Eastern churches are 14-18; churches of the West and the Reformation are 19-23."
+	},
+	{
+		"id": "dei-verbum",
+		"kind": "online",
+		"who": "Second Vatican Council",
+		"title": "Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965)",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
+		"expect": "DEI VERBUM"
+	},
+	{
+		"id": "ccc",
+		"kind": "online",
+		"who": "Catholic Church",
+		"title": "Catechism of the Catholic Church",
+		"url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+		"expect": "Catechism of the Catholic Church"
+	},
+	{
+		"id": "bsb",
+		"kind": "online",
+		"who": "Berean Bible",
+		"title": "Berean Standard Bible (public domain)",
+		"url": "https://berean.bible/",
+		"skipUrlCheck": true,
+		"note": "Quote Scripture only through the Bible connector set to BSB. The website refuses scripted requests, so the link is not checked automatically."
+	}
+]
