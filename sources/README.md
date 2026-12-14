@@ -1,0 +1,58 @@
+# Verified source register
+
+This is the list of works Theographia articles may cite. Each entry was checked once, and the check can be repeated at any time with `node scripts/check-citations.mjs`. The machine-readable source of truth is `register.json`; this page is generated from it with `node scripts/check-citations.mjs --table`.
+
+## What "verified" means here
+
+- **Books:** the ISBN exists in the Open Library catalog and its title, publisher and year match this register. That shows the book is real and correctly described. It does **not** show what is on any page.
+- **Online texts:** the page loads and contains the expected text. It does not show that the page supports a particular claim.
+- **Page and chapter numbers are never recorded here.** Cite a chapter or page in an article only when the text has been read.
+- The "Notes" column lists anything the catalog record could not confirm, such as an edition. Confirm those from the title page before citing.
+
+## How to add a work
+
+1. Add an entry to `register.json` with the fields shown by the existing entries (use an ISBN for books, a URL and an `expect` phrase for online texts).
+2. Run `node scripts/check-citations.mjs`. Fix the entry until it passes. A failure usually means the ISBN, publisher or year was wrong.
+3. Run `node scripts/check-citations.mjs --table` to regenerate this page.
+
+## Not yet verified (do not cite until added above)
+
+McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016); remaining volumes of Pelikan, *The Christian Tradition*; remaining volumes of *The Cambridge History of Christianity*; the *New Oxford Annotated Bible*; Barth, *Church Dogmatics*; Grudem, *Systematic Theology*.
+
+## Books
+
+| ID | Author or editor | Title | Publisher | Year | ISBN | Notes |
+|---|---|---|---|---|---|---|
+| odcc | Cross, F. L., and E. A. Livingstone, eds. | *The Oxford Dictionary of the Christian Church* | Oxford University Press | 2005 | 9780192802903 | Commonly cited as the 3rd edition, revised; the catalog record does not state the edition, so confirm from the title page before citing it. |
+| pelikan-ct1 | Pelikan, Jaroslav | *The Emergence of the Catholic Tradition (100-600)* | University of Chicago Press | 1971 | 9780226653716 | Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified. |
+| pelikan-creeds | Pelikan, Jaroslav | *Creeds and Confessions of Faith in the Christian Tradition* | Yale University Press | 2003 | 9780300093919 | Four volumes with CD-ROM. A standard collection of creed and confession texts. |
+| kelly-ecd | Kelly, J. N. D. | *Early Christian Doctrines* | Continuum | 2001 | 9780826452528 | This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. |
+| metzger-canon | Metzger, Bruce M. | *The Canon of the New Testament: Its Origin, Development, and Significance* | Oxford University Press | 1997 | 9780198269540 | The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987. |
+| metzger-text | Metzger, Bruce M. | *The Text of the New Testament: Its Transmission, Corruption, and Restoration* | Oxford University Press | 2005 | 9780195161229 | Catalog record lists Metzger only. The 2005 edition is the fourth, with Bart D. Ehrman as co-author; confirm from the title page before citing. |
+| tov-tc | Tov, Emanuel | *Textual Criticism of the Hebrew Bible* | Fortress Press | 2011 | 9780800696641 | Edition and exact print date not confirmed by the catalog record. |
+| fee-stuart | Fee, Gordon D., and Douglas Stuart | *How to Read the Bible for All Its Worth*, 4th ed. | Zondervan | 2014 | 9780310517832 |  |
+| thiselton-hermeneutics | Thiselton, Anthony C. | *Hermeneutics: An Introduction* | Eerdmans | 2009 | 9780802864109 |  |
+| ware-orthodox | Ware, Kallistos | *The Orthodox Church* | Penguin | 1993 | 9780140146561 | Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). |
+| louth-eo | Louth, Andrew | *Introducing Eastern Orthodox Theology* | IVP Academic | 2013 | 9780830840458 | There is no chapter on the church as such; do not cite a chapter for ecclesiology. |
+| bavinck-rd1 | Bavinck, Herman | *Reformed Dogmatics* | Baker Academic | 2003 | 9780801026553 | Four volumes, edited by John Bolt, volume 1 shown (Prolegomena). Other volumes not yet verified. |
+| erickson-ct | Erickson, Millard J. | *Christian Theology* | Baker Academic | 2013 | 9780801036439 | Edition statement not confirmed by the catalog record. |
+| book-of-concord | Kolb, Robert, and Timothy J. Wengert, eds. | *The Book of Concord: The Confessions of the Evangelical Lutheran Church* | Fortress Press | 2000 | 9780800627409 | Catalog lists the church body as author; editors are from the title page and should be confirmed when cited. |
+| calvin-inst-wjk | Calvin, John | *Institutes of the Christian Religion* | Westminster John Knox Press | 2001 | 9780664220280 | Editor and translator not confirmed by the catalog record; confirm before citing. |
+| gonzalez-sc1 | González, Justo L. | *The Story of Christianity, vol. 1* | HarperOne | 2010 | 9780061855887 | Catalog subtitle: The Early Church to the Reformation. |
+| chadwick-early | Chadwick, Henry | *The Early Church* | Penguin | 1993 | 9780140231991 | Volume 1 of the Penguin History of the Church. |
+| chc1 | Mitchell, Margaret M., and Frances M. Young, eds. | *Origins to Constantine* | Cambridge University Press | 2006 | 9780521812399 | Volume 1 of The Cambridge History of Christianity. Other volumes not yet verified. |
+| macculloch-history | MacCulloch, Diarmaid | *A History of Christianity* | Allen Lane | 2009 | 9780713998696 | UK edition. The US edition is titled Christianity: The First Three Thousand Years (Viking). Page numbers differ between editions, so say which one is cited. |
+
+## Online texts and documents
+
+| ID | Author | Title | Link | Notes |
+|---|---|---|---|---|
+| schaff-creeds | Schaff, Philip | The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/creeds1.html | Public-domain text of a nineteenth-century work; use it for the text of the creeds, not for current scholarship. |
+| schaff-hcc | Schaff, Philip | History of the Christian Church, vol. 1 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/hcc1.html | Public-domain nineteenth-century history; dated, so do not use it for current scholarly consensus. |
+| anf1 | Roberts, Alexander, and James Donaldson, eds. | Ante-Nicene Fathers, vol. 1 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/anf01.html | Public-domain English translations of early Christian writers. |
+| calvin-inst-ccel | Calvin, John | Institutes of the Christian Religion (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/calvin/institutes.html | Translator is not confirmed here; check the page before citing. |
+| aquinas-summa | Aquinas, Thomas | Summa Theologica (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/aquinas/summa.html | English translation of the Fathers of the English Dominican Province is the usual public-domain text; confirm on the page. |
+| unitatis-redintegratio | Second Vatican Council | Unitatis Redintegratio (Decree on Ecumenism, 1964) | https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html | Section numbers checked earlier: Eastern churches are 14-18; churches of the West and the Reformation are 19-23. |
+| dei-verbum | Second Vatican Council | Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965) | https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html |  |
+| ccc | Catholic Church | Catechism of the Catholic Church | https://www.vatican.va/archive/ENG0015/_INDEX.HTM |  |
+| bsb | Berean Bible | Berean Standard Bible (public domain) | https://berean.bible/ | Quote Scripture only through the Bible connector set to BSB. The website refuses scripted requests, so the link is not checked automatically. |
