@@ -1,0 +1,171 @@
+---
+title: Christian Theology
+description: An introduction to Christian theology as the disciplined study of what the church believes about God, creation, humanity, Christ, salvation, the church, and the last things, with its sources, methods, branches, and history.
+id: "THG-0001"
+---
+
+## Quick Summary
+
+Christian theology is the disciplined, reasoned study of Christian belief. It asks what the church teaches about God and about everything else in relation to God: creation, human beings and sin, Jesus Christ, salvation, the Holy Spirit, the church, and the end of all things. It also asks how those teachings are known, how they fit together, and how they bear on worship, ethics, and daily life.
+
+Christians have practiced theology from the apostolic age to the present, and they have not always agreed on how it should be done. Almost all traditions treat the Bible as the primary witness to God's self-disclosure in Israel and in Jesus Christ. They differ on how Scripture relates to church tradition, to the creeds and councils, to human reason, and to present experience. Those differences account for much of the variety among Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and other Christian communities.
+
+This article describes the subject as a whole. It gives the main sources and methods of theology, its branches, a short history, and the questions on which traditions differ. Each topic named here has, or will have, its own article.
+
+## Core Concepts
+
+### What the word means
+
+The English word *theology* comes from two Greek words, *theos* ("God") and *logos* ("word" or "reasoned discourse"). In its simplest sense, theology is speech or reasoning about God. Christian writers have used the term in somewhat different ways. In the Eastern Christian tradition it has often meant participation in the knowledge of God through prayer and worship, with doctrinal statement as one expression of it. In the Latin West, especially from the medieval universities onward, it has more often meant an organized body of teaching that can be studied, taught, and debated. Modern universities add a third sense: an academic field that studies Christian thought with the methods of the humanities, whether or not the student is a believer.
+
+### Faith seeking understanding
+
+A phrase long associated with theological method is "faith seeking understanding." In the preface to his *Proslogium*, Anselm of Canterbury (eleventh century) records that he first gave the work the title *Faith Seeking Understanding* and wrote it, in the translator's rendering, "in the person of one who strives to lift his mind to the contemplation of God, and seeks to understand what he believes." The idea is that theology begins from trust in what God has revealed and then tries to grasp it more fully, rather than first requiring proof from neutral ground. Other thinkers have approached the task differently, starting from questions that believers and non-believers share, but the pattern Anselm describes shaped much of the Western tradition.
+
+Theology is also pursued for the sake of the life it serves. The New Testament speaks of readiness to explain Christian hope to others:
+
+> But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect,
+>
+> 1 Peter 3:15 (BSB)
+
+### Sources and norms
+
+Christian theologians draw on several sources. Traditions weigh them differently, and the lists below describe what is common, not a single method.
+
+- **Scripture.** The Old and New Testaments are the basic witness to God's acts and words. The New Testament states a view of its own value:
+
+  > All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
+  >
+  > 2 Timothy 3:16-17 (BSB)
+
+  The books accepted as Scripture are not identical in every tradition; the Catholic, Orthodox, and Protestant canons of the Old Testament differ in extent.
+- **Tradition.** This means the continuing life of the church: its worship, its preaching, its creeds and conciliar decisions, and the writings of earlier teachers. Catholic and Orthodox theology treat tradition as a vehicle through which the church receives and hands on the apostolic message. Protestant traditions generally give tradition a real but subordinate role, as a guide to reading Scripture and not an independent authority. The Second Vatican Council's constitution on revelation puts the Catholic position this way: "Sacred tradition and Sacred Scripture form one sacred deposit of the word of God, committed to the Church" (*Dei Verbum* 10).
+- **Reason.** Theologians use logic, philosophy, and the sciences to clarify, organize, and defend doctrine. Thomas Aquinas (thirteenth century) argued that, besides what human reason can establish, "it was necessary for man's salvation that there should be a knowledge revealed by God besides philosophical science built up by human reason" (*Summa Theologiae* I, q. 1, a. 1). Traditions differ over how far reason can reach on its own and how far it must be corrected by revelation.
+- **Experience.** Personal and communal experience of worship, suffering, conversion, and moral life informs theology. Some traditions, such as the Pietist and Pentecostal movements, give experience a prominent place. Others treat it chiefly as a thing to be tested against Scripture and tradition.
+
+### Revelation and the knowledge of God
+
+Theology presupposes that God can be known, and most of the tradition holds that this knowledge comes by God's initiative. Christians commonly distinguish a general revelation, available through creation and conscience, from a special revelation given in the history of Israel and supremely in Jesus Christ. The letter to the Hebrews describes the second in these terms:
+
+> On many past occasions and in many different ways, God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe.
+>
+> Hebrews 1:1-2 (BSB)
+
+John Calvin (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1). Many theologians outside the Reformed tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.
+
+### The main topics
+
+Theology is usually arranged around a set of topics, sometimes called loci. The order varies by author and tradition, but the following areas appear in nearly all treatments.
+
+- **God.** The existence, nature, and attributes of God, and the doctrine of the Trinity: one God in three persons, Father, Son, and Holy Spirit. The Gospel of John opens with a statement that later Trinitarian and Christological doctrine takes as a starting point:
+
+  > In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through Him all things were made, and without Him nothing was made that has been made.
+  >
+  > John 1:1-3 (BSB)
+- **Creation and providence.** The world as made by God, God's continuing care for it, and the problem of evil.
+- **Humanity and sin.** Human beings as made in God's image, the reality and effects of sin, and differing accounts of how sin is passed on and how far it binds the will.
+- **Jesus Christ.** The incarnation, the person of Christ as both God and man, and the meaning of his life, death, and resurrection (the doctrine of the atonement). The earliest summary of the gospel preserved in the New Testament centers on these events:
+
+  > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
+  >
+  > 1 Corinthians 15:3-5 (BSB)
+- **The Holy Spirit.** The person and work of the Spirit in creation, in Scripture, in the church, and in the believer.
+- **Salvation.** How God saves: grace, faith, justification, sanctification, and the question of how divine action and human response relate. Catholic, Orthodox, Lutheran, Reformed, Wesleyan, and other traditions give distinct accounts.
+- **The church and the sacraments.** What the church is, how it is ordered, and the meaning of baptism, the Lord's Supper or Eucharist, and other rites.
+- **The last things.** Death, resurrection, judgment, and the final state of creation, a subject called eschatology.
+- **Christian life and ethics.** How belief shapes conduct, vocation, and public life.
+
+The commission that ends the Gospel of Matthew joins several of these topics and shows why doctrine has always been tied to teaching and practice:
+
+> Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.
+>
+> Matthew 28:19-20 (BSB)
+
+### Branches of theology
+
+Theology is commonly divided into branches, which overlap.
+
+- **Biblical theology** studies the teaching of the biblical books and the themes that run through them, usually with close attention to the setting and literary form of each text.
+- **Historical theology** traces how doctrines were formed, debated, and expressed across the centuries.
+- **Systematic theology** (also called dogmatic theology) sets out Christian teaching as a connected whole, topic by topic, and tests how its parts cohere.
+- **Practical theology** deals with ministry, preaching, worship, pastoral care, and the church's work in society.
+- **Philosophical theology** and **apologetics** examine questions of God, knowledge, and evil with philosophical tools and defend or explain Christian claims to others.
+
+These divisions are conveniences. A single work often does several of these things at once.
+
+### Where traditions differ
+
+Disagreements in theology are often about authority and method before they are about any single doctrine. Four questions recur.
+
+1. **How are Scripture, tradition, and the church's teaching authority related?** Catholic theology holds that the Magisterium, the church's teaching office, authoritatively interprets Scripture and tradition together. Orthodox theology locates authority in the whole church, expressed above all in the ecumenical councils and the Fathers. Many Protestant traditions hold that Scripture is the final authority for doctrine and that creeds and confessions are subordinate to it, a position often summarized by the phrase *sola scriptura*, though they interpret that phrase in different ways.
+2. **Which councils and creeds are binding?** Churches that accept the first seven ecumenical councils, the first three, or only the early creeds give different weights to later developments.
+3. **How much can reason and philosophy contribute?** Some theologians draw heavily on philosophical categories, as Aquinas did with Aristotle. Others, among them Karl Barth in the twentieth century, argued that theology should take its form chiefly from God's self-revelation in Christ and be wary of fitting it into an independent philosophical system.
+4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that the social location of the theologian shapes the questions asked and the answers heard, and that this should be acknowledged openly. Other theologians worry that this risks letting a particular context control the message, and they stress the continuity of the church's teaching across contexts.
+
+A reader should keep these disagreements in view when using this encyclopedia. The article on each doctrine sets out the main positions in the terms their own adherents use.
+
+## Historical Context
+
+**The apostolic age and the early church.** Christian teaching began with the preaching of the apostles about Jesus, preserved in the writings later collected as the New Testament. In the second and third centuries, writers such as Irenaeus and Origen worked to state the faith against rival interpretations and to answer objections from outside the church. The concern with defining the rule of faith, the core of what the church received from the apostles, shaped later creeds.
+
+**The age of the councils.** In the fourth and fifth centuries, disputes about the Trinity and the person of Christ led to the councils of Nicaea (325), Constantinople (381), and Chalcedon (451), whose definitions became a shared reference point for most later Christian traditions. The Eastern theologians known as the Cappadocians and the Western theologian Augustine of Hippo gave much of the vocabulary and the questions that later theology inherited. The councils did not end all disagreement. Several churches in the East did not accept the Chalcedonian definition, which is why the Oriental Orthodox churches are separate from the Eastern Orthodox and Catholic communions.
+
+**The Middle Ages.** In the East, theology developed within monastic life and the liturgy, with figures such as Maximus the Confessor, John of Damascus, and, later, Gregory Palamas. In the West, monastic and cathedral schools gave way in the twelfth and thirteenth centuries to the universities, where scholastic method, careful argument with objections and replies, produced works such as Thomas Aquinas's *Summa Theologiae*. Anselm, mentioned above, is often counted among the founders of this style.
+
+**The Reformation and its aftermath.** In the sixteenth century, Martin Luther, John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the Council of Trent (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.
+
+**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches. In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.
+
+## Key Scripture References
+
+The passages below are among those most often cited for the nature and purpose of theology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **1 Peter 3:15.** Readiness to give a reasoned account of Christian hope.
+- **2 Timothy 3:16-17.** Scripture's role in teaching and formation.
+- **Hebrews 1:1-2.** God's speaking in the prophets and in the Son.
+- **John 1:1-3.** The Word with God and as God, through whom all things were made.
+- **1 Corinthians 15:3-5.** The gospel summary received and handed on.
+- **Matthew 28:19-20.** The commission to teach and baptize in the name of the Father, Son, and Holy Spirit.
+
+## Related Articles
+
+The following articles are planned and are listed by title. They will become links as they are published.
+
+- Biblical Studies: Scope and Methods
+- History of Christianity
+- Biblical Theology
+- Biblical Interpretation (Hermeneutics)
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. Specific claims in this article about the history of doctrine rest on the general consensus of these works; chapter and page references are not given.
+
+**Reference and surveys**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+
+**Systematic and confessional works**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003-.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+
+**Method and interpretation**
+
+- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+
+**Primary texts quoted or cited**
+
+- Anselm of Canterbury. *Proslogium*, preface. Translated by Sidney Norton Deane. [Fordham University Internet Medieval Sourcebook](https://www.fordham.edu/halsall/basis/anselm-proslogium.asp).
+- Thomas Aquinas. *Summa Theologica* I, q. 1, a. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.FP_Q1_A1.html).
+- Calvin, John. *Institutes of the Christian Religion*, 1.1.1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.iii.ii.html).
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation), 10. [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
