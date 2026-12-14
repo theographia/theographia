@@ -266,5 +266,14 @@
 		"url": "https://berean.bible/",
 		"skipUrlCheck": true,
 		"note": "Quote Scripture only through the Bible connector set to BSB. The website refuses scripted requests, so the link is not checked automatically."
+	},
+	{
+		"id": "anselm-proslogium",
+		"kind": "online",
+		"who": "Anselm of Canterbury",
+		"title": "Proslogium (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook)",
+		"url": "https://www.fordham.edu/halsall/basis/anselm-proslogium.asp",
+		"expect": "Faith Seeking Understanding",
+		"note": "Preface read in full: Anselm says the work was first titled Faith Seeking Understanding. Quote the translator's wording, not the page's editorial summary line."
 	}
 ]
