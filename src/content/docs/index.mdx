@@ -10,29 +10,17 @@ hero:
       icon: down-caret
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
 ## The Six Divisions
 
-Articles are being written division by division. Each will appear here as it is published.
+Articles are being written division by division. Choose a division to see what has been published.
 
 <CardGrid>
-  <Card title="I. Biblical Studies" icon="open-book">
-    The texts, their languages, and the methods used to read them.
-  </Card>
-  <Card title="II. Systematic Theology" icon="pencil">
-    The doctrines of the church, set out in order.
-  </Card>
-  <Card title="III. Church History" icon="document">
-    From the apostolic age to the global church today.
-  </Card>
-  <Card title="IV. Historical Figures & Councils" icon="star">
-    The people and gatherings that shaped Christian belief.
-  </Card>
-  <Card title="V. Apologetics & Philosophy" icon="setting">
-    Reasoned questions about faith, evil, and knowledge of God.
-  </Card>
-  <Card title="VI. Denominations & Traditions" icon="puzzle">
-    The major churches and traditions, described fairly in their own terms.
-  </Card>
+  <LinkCard title="I. Biblical Studies" description="The texts, their languages, and the methods used to read them." href="/biblical-studies/" />
+  <LinkCard title="II. Systematic Theology" description="The doctrines of the church, set out in order." href="/systematic-theology/" />
+  <LinkCard title="III. Church History" description="From the apostolic age to the global church today." href="/church-history/" />
+  <LinkCard title="IV. Historical Figures & Councils" description="The people and gatherings that shaped Christian belief." href="/historical-figures-and-councils/" />
+  <LinkCard title="V. Apologetics & Philosophy" description="Reasoned questions about faith, evil, and knowledge of God." href="/apologetics-and-philosophy/" />
+  <LinkCard title="VI. Denominations & Traditions" description="The major churches and traditions, described fairly in their own terms." href="/denominations-and-traditions/" />
 </CardGrid>
