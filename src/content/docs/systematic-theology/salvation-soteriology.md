@@ -1,0 +1,164 @@
+---
+title: Salvation (Soteriology)
+description: An introduction to the Christian doctrine of salvation, covering its biblical language, justification, sanctification, and glorification, the debates over faith and works, election and free will, and the differing accounts of Catholic, Orthodox, Lutheran, Reformed, Wesleyan, and other traditions.
+id: "THG-0130"
+---
+
+## Quick Summary
+
+Soteriology, from the Greek *sōtēria*, "salvation," is the part of Christian theology that treats how human beings are saved: what they are saved from and for, how Christ's work becomes theirs, and what the Christian life of faith and holiness involves. Christians hold that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death and brings them into communion with God, and that it will be completed at the end of time in the resurrection and the renewal of creation.
+
+The New Testament uses many images for salvation, including rescue, healing, forgiveness, adoption, new birth, justification, and reconciliation. The churches have organized these in different ways, and they have disagreed about key questions: how a person is put right with God (justification), how faith and works are related, how the Holy Spirit makes a person holy (sanctification), whether God chooses some for salvation (election), whether the saved can fall away, and what role the church and its sacraments have.
+
+This article describes the biblical language, the main stages and terms, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/) and on [Atonement](/systematic-theology/atonement/), and it should be read with [Grace](/systematic-theology/grace/).
+
+## Core Concepts
+
+### The language of salvation
+
+The Bible speaks of salvation in the past, present, and future, and in physical and spiritual terms. In the New Testament, the question of how a person is saved is asked in this form, and the answer is given in these terms:
+
+> Then he brought them out and asked, “Sirs, what must I do to be saved?” They replied, “Believe in the Lord Jesus and you will be saved, you and your household.”
+>
+> Acts 16:30-31 (BSB)
+
+Paul states that salvation involves confessing Christ and believing in his resurrection:
+
+> that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved. For with your heart you believe and are justified, and with your mouth you confess and are saved.
+>
+> Romans 10:9-10 (BSB)
+
+And he says that salvation is not the result of human righteousness but of God's mercy through the Spirit:
+
+> He saved us, not by the righteous deeds we had done, but according to His mercy, through the washing of new birth and renewal by the Holy Spirit.
+>
+> Titus 3:5 (BSB)
+
+### What humans are saved from and for
+
+Christians generally say that human beings are saved from sin, its guilt and power, from death, and from the judgment of God, and in some accounts from evil powers. They are saved for a restored relationship with God, for life in the church, for a new way of living, and for eternal life and the renewal of creation. Different traditions stress different aspects. Western traditions have often emphasized guilt and forgiveness, and Eastern traditions have emphasized death and corruption and the healing and transformation of human nature.
+
+### The main stages and terms
+
+Theologians have described salvation as a process with several aspects. The order and relation of these aspects, sometimes called the *order of salvation* (*ordo salutis*), is understood differently.
+
+- **Calling and conversion.** God's call to faith and repentance, and the human response.
+- **Regeneration.** New birth by the Spirit.
+- **Justification.** The act or process by which God puts a person right with himself. Protestants have generally understood it as a declaration that the sinner is righteous because of Christ, and Catholics as including an inner renewal. Paul writes:
+
+  > For we maintain that a man is justified by faith apart from works of the law.
+  >
+  > Romans 3:28 (BSB)
+
+- **Adoption.** The reception of believers as children of God.
+- **Sanctification.** The process of being made holy, by which the Spirit conforms believers to Christ. Paul writes of the believer's part and God's part together:
+
+  > Therefore, my beloved, just as you have always obeyed, not only in my presence, but now even more in my absence, continue to work out your salvation with fear and trembling. For it is God who works in you to will and to act on behalf of His good purpose.
+  >
+  > Philippians 2:12-13 (BSB)
+
+- **Perseverance.** Whether and how the saved continue in faith to the end.
+- **Glorification.** The final completion of salvation in the resurrection and in the life of the age to come.
+
+### Faith and works
+
+The relation of faith and works is a central point of division. Paul teaches that justification is by faith apart from the works of the law, and the letter of James says:
+
+> As you can see, a man is justified by his deeds and not by faith alone.
+>
+> James 2:24 (BSB)
+
+Traditions interpret these texts in different ways, and the differences are often a matter of how the words *justify*, *faith*, and *works* are used. Protestants generally hold that James speaks of the evidence of faith and Paul of the ground of justification, and that genuine faith always produces good works. Catholic teaching holds that justification is by grace, through faith, and includes the renewal of the person, and that good works done in grace are meritorious by God's gift and contribute to growth in grace and to eternal life. The Orthodox tradition does not generally frame the matter in these terms, and speaks of salvation as a life of cooperation with God's grace. Many ecumenical dialogues have concluded that the churches' teachings on justification, as explained in each tradition's own terms, are closer than the historic polemics suggested. The 1999 Joint Declaration of the Lutheran World Federation and the Catholic Church is the best-known example.
+
+### Election and free will
+
+Why some come to faith and others do not is one of the most discussed questions. Paul speaks of God's foreknowing, predestining, calling, justifying, and glorifying in a sequence:
+
+> For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers. And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified.
+>
+> Romans 8:29-30 (BSB)
+
+The tradition has interpreted this and related texts in several ways.
+
+- **Augustinian and Reformed views.** God has from eternity chosen those who will be saved, unconditionally, and gives them faith and perseverance. Calvin and the Reformed confessions teach this, and some Reformed theologians also speak of a decree of reprobation, while others stress that God's decree to pass over the non-elect differs from his decree to save. Lutherans teach that God has elected believers in Christ but do not teach a decree of reprobation.
+- **Arminian and Wesleyan views.** God's election is conditioned on his foreknowledge of faith, or is corporate, referring to the people in Christ, and salvation is offered to all, with grace enabling but not compelling a response.
+- **Catholic teaching.** The church teaches that God predestines to glory but not to damnation, and that human freedom is real and not overridden, and it has allowed various explanations of how they are related.
+- **Eastern Orthodox teaching.** The Orthodox churches generally do not teach unconditional predestination and speak instead of God's foreknowledge and the cooperation of human freedom with grace.
+
+### Can the saved fall away?
+
+Reformed churches have generally taught the perseverance of the saints, that those whom God has truly saved will persevere in faith to the end. Lutherans, Catholics, Orthodox, and Wesleyans have generally held that believers can lose salvation through grave sin or unbelief, though Lutherans, like the Reformed, stress the security of those who trust in Christ's promises. Baptists and others hold a range of views.
+
+### The means and the community
+
+Traditions also differ on how salvation is received and how it is related to the church. Catholic and Orthodox teaching holds that the sacraments, especially baptism and the Eucharist, are the ordinary means by which grace and salvation are given, and that the church is the community of salvation. Lutheran and Anglican teaching holds that the sacraments are means of grace connected with faith, and Reformed and Baptist traditions vary on the role of baptism and the Lord's Supper. Some Protestant movements stress personal conversion and an experience of new birth, and others stress the life of the covenant community.
+
+### The scope of salvation
+
+Christians differ on questions about the scope of salvation. The main traditions have taught that the final outcome includes both the salvation of the faithful and the judgment of those who persist in rejecting God, and they have differed on the fate of those who have not heard the gospel, on the nature of final judgment, and on the possibility that God will in the end save all. Some theologians, in the East and West, have hoped for or taught universal salvation, and the church has rejected certain forms of this teaching as heresy. Others have held that only those who consciously confess Christ are saved, others that God may save those who have not heard in ways known to him, as in the Second Vatican Council's teaching that those who through no fault of their own do not know Christ but seek God sincerely may attain salvation. Some, including annihilationists, hold that the finally lost will cease to exist. These positions are described here in their own terms, and no agreement exists among Christians on them.
+
+### Disputed questions
+
+1. **Justification.** Is it a declaration or a making righteous, or both?
+2. **Role of works.** What part do good works play, and are they merely the fruit of salvation?
+3. **Election.** Is it unconditional or conditional, and for whom did Christ die?
+4. **Assurance and perseverance.** Can believers know they are saved, and can they lose it?
+5. **Salvation outside the visible church or without explicit faith.** Traditions differ widely.
+6. **Final destiny.** Eternal punishment, annihilation, and universal salvation are held in different traditions.
+
+## Historical Context
+
+**The New Testament and the early church.** The New Testament offers many images for salvation. The early church taught that Christ saves by his incarnation, death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.
+
+**The Middle Ages.** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by Anselm, Thomas Aquinas, and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.
+
+**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century Reformation, and Calvin and others developed Reformed teaching on election and perseverance. The Council of Trent set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.
+
+**The modern period.** In the eighteenth century, Wesley and the revival movements emphasized conversion, assurance, and holiness. Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue has produced statements on justification and salvation that have brought some churches closer.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of salvation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Acts 16:30-31.** The question and answer about being saved.
+- **Romans 10:9-10.** Confession and faith in the risen Lord.
+- **Titus 3:5.** Salvation by mercy through new birth and renewal by the Spirit.
+- **Romans 3:28.** Justification by faith apart from works of the law.
+- **James 2:24.** Justification by deeds and not by faith alone.
+- **Philippians 2:12-13.** Working out salvation as God works in believers.
+- **Romans 8:29-30.** Foreknowledge, predestination, calling, justification, and glorification.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christology](/systematic-theology/christology/)
+- Letter to the Romans
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**Traditions and confessions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and primary texts**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
