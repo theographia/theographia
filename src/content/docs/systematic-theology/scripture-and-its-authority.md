@@ -1,0 +1,152 @@
+---
+title: Scripture and Its Authority
+description: An introduction to the Christian doctrine of Scripture, covering inspiration, authority, inerrancy and infallibility, clarity and sufficiency, and how Catholic, Orthodox, Protestant, and other traditions relate Scripture to tradition and the church.
+id: "THG-0003"
+---
+
+## Quick Summary
+
+Christians receive the Bible as Scripture: a collection of writings that has a unique place in the life, worship, and teaching of the church. The doctrine of Scripture asks what that means. It deals with how the books came to be written under God's guidance (inspiration), in what sense they are authoritative, whether and in what way they are free from error, how clearly they speak, and how they relate to church tradition and teaching authority.
+
+Nearly all Christian traditions confess that the Bible is God's word in some real sense and that it is the church's primary witness to God's revelation in Israel and in Jesus Christ. They disagree about the details. Catholic teaching holds that Scripture and Sacred Tradition together form one deposit of the word of God, authoritatively interpreted by the church's teaching office. Orthodox churches read Scripture within the living tradition of the church. Protestant churches generally hold that Scripture is the final norm for faith and practice and that all other authorities are subordinate to it, though they apply this principle in different ways. Some modern theologians use other language, speaking of Scripture as a witness to revelation rather than as revelation itself.
+
+This article sets out the main elements of the doctrine and the principal points of agreement and difference. The question of which books are in the Bible is treated in the article on the biblical canon, and the methods by which Scripture is read are treated in [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/).
+
+## Core Concepts
+
+### Authority: what the word means
+
+To say that Scripture is authoritative is to say that it has a rightful claim on belief and conduct. Traditions distinguish kinds of authority. An authority may be *final*, so that no appeal lies beyond it, or *ultimate*, with other authorities subordinate to it. It may be *normative*, serving as the standard by which teaching is judged, or *sufficient*, containing everything necessary for a certain purpose. Many disagreements over the authority of Scripture are in fact disagreements about which of these kinds of authority is meant and about how Scripture's authority relates to the authority of the church. The doctrine of Scripture rests on the doctrine of God's self-disclosure, which is treated in the article on [Revelation](/systematic-theology/revelation/).
+
+### Inspiration
+
+The classic biblical text on inspiration is in the second letter to Timothy:
+
+> All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
+>
+> 2 Timothy 3:16-17 (BSB)
+
+The second letter of Peter speaks of the origin of prophecy in the activity of the Spirit through human beings:
+
+> Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation. For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.
+>
+> 2 Peter 1:20-21 (BSB)
+
+Christians generally agree that Scripture is the work of human authors who wrote in their own languages, styles, and settings, and also that God worked through them so that the result is God's word. The traditions describe the relation between the divine and human sides of Scripture in different ways.
+
+- Some accounts stress the **dictation or verbal** side, holding that the Spirit guided the very words of the text. Defenders of *verbal plenary inspiration*, a phrase common in conservative Protestant theology, hold that inspiration extends to all of Scripture ("plenary") and to its words ("verbal"), while still saying that the human authors wrote as themselves and not as mere secretaries.
+- Other accounts stress the **dynamic** side, in which God guides the thoughts and purposes of the authors who then express them in their own way.
+- Catholic teaching, as stated at the Second Vatican Council in *Dei Verbum*, holds that God is the author of Scripture and that the human writers were true authors who made use of their own powers.
+- Some modern theologians avoid describing the mode of inspiration in detail, and speak of Scripture as a human witness through which God speaks. Karl Barth, for example, held that the Bible becomes the Word of God as God speaks through it.
+
+The New Testament does not offer a full theory of how inspiration works. The doctrine as it is now stated is a result of reflection by the church over centuries.
+
+### Truth: inerrancy and infallibility
+
+Traditions use the words *infallible* and *inerrant* in different ways, and the words do not mean the same thing in every context.
+
+- **Inerrancy** is the claim that Scripture, correctly interpreted, contains no error. Conservative Protestants commonly affirm it. Some, including signers of the Chicago Statement on Biblical Inerrancy of 1978, understand it to extend to all that Scripture affirms, including matters of history and the natural world, and they allow for the use of figures of speech, round numbers, and different literary forms.
+- **Infallibility** in many Protestant and Catholic uses means that Scripture does not fail to accomplish God's purposes or lead its readers astray in matters of faith and life. In Catholic teaching, *Dei Verbum* states that Scripture teaches truth firmly and faithfully for the sake of our salvation, and Catholic scholars differ over how widely that principle is to be read.
+- Some evangelical and other scholars prefer to speak of Scripture's *truthfulness* or *trustworthiness* or to use the term *infallibility* instead of *inerrancy*, in part because of debates over how much precision the term demands.
+- Other theologians hold that Scripture is the church's authoritative witness but contains human limitations and errors on matters that are not central to its message.
+
+These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the Gospel of John, Jesus is reported to have said that Scripture cannot be broken:
+
+> If he called them gods to whom the word of God came — and the Scripture cannot be broken —
+>
+> John 10:35 (BSB)
+
+Christians have understood this and similar texts in different ways, and the question of what exactly it entails is part of the debate.
+
+### Clarity and sufficiency
+
+Two further claims about Scripture are often made.
+
+- **Clarity (perspicuity).** The Reformers held that the central message of Scripture, especially what is needed for salvation, is clear enough for ordinary believers who read it faithfully, though some passages are difficult. This does not mean that every passage is easy to understand. Catholic and Orthodox teaching affirms the intelligibility of Scripture but holds that it is rightly understood within the church and its tradition.
+- **Sufficiency.** Protestant teaching generally holds that Scripture contains all that is necessary for salvation and for faith and life, and does not need to be supplemented by additional revelation or by tradition with equal authority. Catholic and Orthodox teaching holds that Scripture is complete in its witness but is received together with the apostolic tradition.
+
+Isaiah's statement about the permanence of God's word is often cited in this connection:
+
+> The grass withers and the flowers fall, but the word of our God stands forever.”
+>
+> Isaiah 40:8 (BSB)
+
+### Scripture, tradition, and the church
+
+The most significant differences among the major traditions concern how Scripture relates to tradition and to the church's teaching authority.
+
+- **Catholic Church.** Catholic teaching holds that Scripture and Sacred Tradition flow from the same divine source and together form one deposit of the word of God entrusted to the church. The authentic interpretation of that word is entrusted to the Magisterium, the teaching office of the pope and the bishops, which is not above the word of God but serves it. Catholic doctrine therefore denies that Scripture alone is the sole rule of faith.
+- **Eastern Orthodox and Oriental Orthodox churches.** The Orthodox churches regard Scripture as the central and highest written expression of the apostolic faith and hold that it is rightly interpreted in the church, under the guidance of the Holy Spirit, in the light of the liturgy, the ecumenical councils, and the Fathers. They do not generally set Scripture and tradition against each other.
+- **Protestant churches.** The Reformers taught that Scripture is the supreme authority in the church (*sola scriptura*) and that the church's teachings, councils, and traditions are to be tested by it. Lutheran and Reformed churches adopted confessions of faith as subordinate standards, and Anglican churches have given a significant role to the creeds, the councils of the early church, and the Book of Common Prayer. Radical and later Protestant movements have at times rejected creeds as well. Thus *sola scriptura* is not identical in every tradition. Many Protestant writers distinguish it from an individualistic reading in which each reader is the final judge, though Catholic and Orthodox critics argue that in practice it leads to that result, and not all Protestants accept the distinction.
+- **Pentecostal, charismatic, and other traditions.** These traditions affirm the authority of Scripture and also stress the ongoing guidance of the Holy Spirit, which they hold must be consistent with Scripture.
+
+The New Testament refers to traditions that were handed down, and the texts are used in different ways in the debate:
+
+> Therefore, brothers, stand firm and cling to the traditions we taught you, whether by speech or by letter.
+>
+> 2 Thessalonians 2:15 (BSB)
+
+Catholic and Orthodox writers cite this passage as evidence that the apostolic teaching was transmitted both in writing and by other means. Many Protestants reply that the traditions in question are the apostolic teaching, which they say is now preserved in the New Testament, and that the text does not establish a separate and equal source of authority. Both responses appeal to the same text.
+
+### Critical and contextual views
+
+The modern study of the Bible raised new questions about authority. Some scholars hold that historical criticism has shown that parts of the Bible are not accurate as history or science or that the books reflect conflicting views, and they draw conclusions about its authority accordingly. Others, including many Catholic and Protestant scholars, hold that critical study and a high view of Scripture can be combined, and they stress that the Bible's authority rests on its role as God's word to the church and not on its conformity to modern standards of precision. Liberation, feminist, and postcolonial theologians raise further questions about how texts that have been used to justify oppression can be authoritative, and they differ in whether they answer by reinterpreting the text or by limiting its authority. This encyclopedia describes these positions in their own terms and does not seek to settle them.
+
+## Historical Context
+
+**The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the Jewish Scriptures, as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on the biblical canon. Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.
+
+**The Fathers and the Middle Ages.** Writers in the East and West treated Scripture as the source of doctrine and gave it a central place in liturgy, preaching, and monastic life. The medieval West saw Scripture and the church's tradition as complementary, and theologians debated the relation between them. Scholastic theologians such as Thomas Aquinas treated sacred doctrine as based on revelation contained in Scripture.
+
+**The Reformation.** In the sixteenth century, Martin Luther and other Reformers appealed to Scripture against what they saw as errors of doctrine and practice in the church, and they spoke of Scripture as the final authority. The Council of Trent responded by teaching that the gospel is contained in written books and unwritten traditions and by affirming the church's role in interpretation. In the following period, Protestant and Catholic theologians worked out the doctrines of inspiration, authority, and interpretation in greater detail, and the Protestant confessions set out the doctrine of Scripture at length.
+
+**The modern period.** The Enlightenment and the rise of historical criticism led to new debates. Conservative Protestants in the nineteenth and twentieth centuries developed defenses of the Bible's truth and reliability, including the doctrine of inerrancy, and liberal Protestants emphasized religious experience and historical study. Barth and other neo-orthodox theologians reasserted the centrality of the Word of God while accepting critical study. The First Vatican Council (1869-1870) taught that the books of the Old and New Testaments are inspired by God, and the Second Vatican Council's *Dei Verbum* (1965) set out a fuller account of Scripture, tradition, and the Magisterium and encouraged Catholic study of Scripture. Today, the doctrine is discussed across traditions in ecumenical dialogue and in new contexts around the world.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of Scripture. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **2 Timothy 3:16-17.** Scripture is God-breathed and useful for teaching and formation.
+- **2 Peter 1:20-21.** The prophetic word comes from God through human authors carried along by the Spirit.
+- **John 10:35.** Jesus's remark that Scripture cannot be broken.
+- **Isaiah 40:8.** The word of God stands forever.
+- **2 Thessalonians 2:15.** The call to hold to the apostolic traditions, spoken or written.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+
+**Catholic and Orthodox**
+
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+
+**Confessions and history**
+
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Canon and interpretation**
+
+- Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
