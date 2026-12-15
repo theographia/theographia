@@ -50,7 +50,7 @@ Christians point to several kinds of evidence in the New Testament.
   >
   > John 14:16-17 (BSB)
 
-- **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of creation and the forgiveness of sins. The article on Christology describes these texts.
+- **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of creation and the forgiveness of sins. The article on [Christology](/systematic-theology/christology/) describes these texts.
 - **The Old Testament.** Some Christian writers see hints of plurality in God in the Old Testament, and others hold that the doctrine is based on the New Testament revelation.
 
 How best to read these texts is part of what Christians and others discuss. The article on the doctrine of God treats the attributes of the one God.
@@ -76,7 +76,7 @@ In defining the doctrine, the church rejected several positions as inadequate. T
 
 ### The councils and creeds
 
-The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and affirmed the divinity of the Holy Spirit, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils. The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*. Their work is described in the articles on the councils.
+The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and affirmed the divinity of the Holy Spirit, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils. The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*. The councils are planned as separate articles; the Spirit's place in the doctrine is also treated in [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
 
 ### Eastern and Western approaches
 
@@ -107,7 +107,7 @@ The Trinity is a point of difference between historic Christianity and several o
 
 **The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West.
 
-**The Middle Ages.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus and Gregory Palamas gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.
+**The Middle Ages.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.
 
 **The Reformation and after.** The Reformers accepted the early creeds and the doctrine of the Trinity, although some radical groups rejected it. In the following centuries, Unitarian movements arose in several places, and the Enlightenment brought critical questions. In the twentieth century, the doctrine regained a central place in theology.
 
