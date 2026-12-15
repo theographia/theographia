@@ -118,7 +118,7 @@ The following articles are planned and are listed by title. They will become lin
 - The Great Schism of 1054
 - Ecumenical Councils
 
-This article assumes the background given in History of Christianity, which is planned and will be linked when it is published.
+This article assumes the background given in [History of Christianity](/church-history/history-of-christianity/).
 
 ## Selected Bibliography
 
