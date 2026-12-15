@@ -111,7 +111,7 @@ The passages below are among those most often cited about the purpose and charac
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Jesus of Nazareth
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 
 ## Selected Bibliography
