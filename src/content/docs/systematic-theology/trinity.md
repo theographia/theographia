@@ -1,0 +1,158 @@
+---
+title: Trinity
+description: An introduction to the Christian doctrine of the Trinity, the confession that the one God is Father, Son, and Holy Spirit, covering its biblical basis, its development and the councils, its key terms, and the differences between East and West and among other Christian groups.
+id: "THG-0046"
+---
+
+## Quick Summary
+
+The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and Holy Spirit. Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the Nicene Creed and is accepted by the Catholic, Eastern Orthodox, and Oriental Orthodox churches and by nearly all Protestant churches.
+
+The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of the church as Christians tried to explain what the Scriptures say about God, about Jesus, and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
+
+This article describes the biblical basis of the doctrine, the key terms, the main stages in its development, the differences between Eastern and Western traditions, and the views of those who do not hold it. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
+
+## Core Concepts
+
+### The confession of one God
+
+The doctrine starts from the confession of Israel, which Christians share:
+
+> Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength.
+>
+> Deuteronomy 6:4-5 (BSB)
+
+The New Testament affirms this faith in one God and, at the same time, speaks of the Father, the Son, and the Spirit in ways that give each a divine role. The Trinity is the attempt to hold these two together.
+
+### Biblical basis
+
+Christians point to several kinds of evidence in the New Testament.
+
+- **Passages that name the three together.** The commission at the end of the Gospel of Matthew speaks of one name in which Christians are baptized, and the letter of Paul to the Corinthians ends with a blessing that names the three:
+
+  > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
+  >
+  > Matthew 28:19 (BSB)
+
+  > The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.
+  >
+  > 2 Corinthians 13:14 (BSB)
+
+- **The baptism of Jesus.** At the baptism of Jesus, the Gospels describe the Son, the Spirit, and the voice of the Father together:
+
+  > As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him. And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”
+  >
+  > Matthew 3:16-17 (BSB)
+
+- **The promise of the Spirit.** In the Gospel of John, Jesus speaks of the Spirit as another Advocate, distinct from himself and from the Father:
+
+  > And I will ask the Father, and He will give you another Advocate to be with you forever —the Spirit of truth. The world cannot receive Him, because it neither sees Him nor knows Him. But you do know Him, for He abides with you and will be in you.
+  >
+  > John 14:16-17 (BSB)
+
+- **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of creation and the forgiveness of sins. The article on Christology describes these texts.
+- **The Old Testament.** Some Christian writers see hints of plurality in God in the Old Testament, and others hold that the doctrine is based on the New Testament revelation.
+
+How best to read these texts is part of what Christians and others discuss. The article on the doctrine of God treats the attributes of the one God.
+
+### Key terms
+
+The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified.
+
+- **Substance or essence** (Greek *ousia*, Latin *substantia* or *essentia*): what God is, the one divine being that the three share.
+- **Person** (Greek *hypostasis* or *prosōpon*, Latin *persona*): who the three are, the distinct subjects Father, Son, and Spirit. It is not the same as "person" in modern psychology, and the church has cautioned that the term is used because no human word is adequate.
+- **Consubstantial** (Greek *homoousios*): of the same substance. The Nicene Creed affirms that the Son is of the same substance as the Father.
+- **Relations.** The persons are distinguished by their relations to one another: the Father is unbegotten, the Son is begotten of the Father, and the Spirit proceeds. These are said to be eternal and not events in time.
+- **Perichoresis.** A term used by Eastern writers for the mutual indwelling of the three persons in one another.
+
+### The main errors the church rejected
+
+In defining the doctrine, the church rejected several positions as inadequate. These descriptions are of how the church's teachers characterized them, and scholars debate how far the historical figures held the views attributed to them.
+
+- **Modalism** (often called Sabellianism): that Father, Son, and Spirit are three modes or manifestations of one person, so that the same person acts in different roles.
+- **Arianism**: that the Son is a creature, the first and highest, and was not eternally God. Arius, a priest of Alexandria in the early fourth century, was associated with this view.
+- **Tritheism**: that there are three separate gods.
+- **Subordinationism**: views that make the Son and Spirit lower in divinity than the Father. Some early writers used language that later was judged to be subordinationist, and scholars discuss how it should be understood.
+
+### The councils and creeds
+
+The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and affirmed the divinity of the Holy Spirit, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils. The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*. Their work is described in the articles on the councils.
+
+### Eastern and Western approaches
+
+The Eastern and Western churches have emphasized different aspects of the doctrine, and scholars debate how great the difference is.
+
+- **Eastern emphasis.** Orthodox theology often starts from the three persons and understands the unity of God as grounded in the Father, who is the source of the Son and the Spirit. It emphasizes the mutual communion of the persons.
+- **Western emphasis.** Western theology, following Augustine, often begins with the unity of the divine being and then considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.
+- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The Eastern churches reject the addition, on the grounds of both the wording and the theology, and this issue has been one of the points of dispute between East and West. It is treated in its own article.
+
+### Modern discussions
+
+In the twentieth century, there was a renewal of interest in the Trinity. Karl Barth made the doctrine central to his account of revelation, and the Catholic theologian Karl Rahner proposed that the "economic" Trinity, God as revealed in history, is the same as the "immanent" Trinity, God as God is in himself. Other theologians have developed "social" accounts, which emphasize the communion of the three persons as a model for human community, and critics argue that this risks tritheism. Feminist and other theologians have asked about the use of Father and Son language. The Trinity is discussed within ecumenical dialogue, in which Orthodox, Catholic, and Protestant churches have found much common ground.
+
+### Those who do not hold the doctrine
+
+The Trinity is a point of difference between historic Christianity and several other groups. Judaism and Islam affirm the oneness of God, and many Jews and Muslims believe the doctrine of the Trinity compromises it. Christians respond that the doctrine does not teach three gods, and they hold that it is the way to speak of the one God made known in Jesus Christ and the Spirit. Some groups that arose from Christian movements, such as Unitarians and Jehovah's Witnesses, reject the doctrine, and the Church of Jesus Christ of Latter-day Saints holds a different view of the Godhead. The historic churches do not generally count these groups as part of the same tradition on this point, and each group describes its own teaching in its own terms.
+
+### Disputed questions
+
+1. **Is the doctrine biblical?** Christians who hold it say that it faithfully expresses what the Bible teaches. Critics say that it goes beyond the text, and some scholars say that it reflects later philosophical development.
+2. **Subordination.** Whether the Son is eternally subordinate to the Father in role, though not in being, is debated among contemporary evangelicals and others.
+3. **The Filioque.** East and West differ about whether and how the Spirit proceeds from the Son.
+4. **Persons and analogies.** How far human analogies, whether psychological or social, are helpful or misleading is debated.
+
+## Historical Context
+
+**The New Testament and the second century.** The first Christians worshiped Jesus and prayed to God by the Spirit, and they used triadic expressions for the faith. Writers of the second century, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with the formula of one substance in three persons.
+
+**The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West.
+
+**The Middle Ages.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus and Gregory Palamas gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.
+
+**The Reformation and after.** The Reformers accepted the early creeds and the doctrine of the Trinity, although some radical groups rejected it. In the following centuries, Unitarian movements arose in several places, and the Enlightenment brought critical questions. In the twentieth century, the doctrine regained a central place in theology.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of the Trinity. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Deuteronomy 6:4-5.** The LORD our God, the LORD is one.
+- **Matthew 28:19.** Baptism in the name of the Father, the Son, and the Holy Spirit.
+- **2 Corinthians 13:14.** The grace of the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit.
+- **Matthew 3:16-17.** The baptism of Jesus.
+- **John 14:16-17.** The promise of another Advocate, the Spirit of truth.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- The Filioque
+- First Council of Constantinople (381)
+- First Council of Nicaea (325)
+- [Doctrine of God](/systematic-theology/doctrine-of-god/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Doctrine and history**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). (A nineteenth-century collection, used for the text of the creeds.)
+
+**Eastern and Western traditions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**Systematic treatments and reference**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
