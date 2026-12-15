@@ -1,0 +1,147 @@
+---
+title: Christian Denominations and Traditions
+description: An orientation to the major families of Christian churches, namely Catholic, Eastern Orthodox, Oriental Orthodox, Church of the East, Protestant, and others, with how they arose, what they share, and where they differ.
+id: "THG-0503"
+---
+
+## Quick Summary
+
+Christians are organized in many churches. The word *denomination* is used mainly in Protestant and English-speaking settings for a distinct church body within a wider Christian community. Churches that see themselves as the one church, such as the Catholic Church and the Orthodox churches, do not usually describe themselves as denominations. The word *tradition* is broader: it names a family of churches that share a history, teaching, worship, and structure.
+
+The main families are the Catholic Church, the Eastern Orthodox churches, the Oriental Orthodox churches, the Church of the East and its descendants, and the churches of the Protestant Reformation and their offshoots, which include Lutheran, Reformed, Anglican, Anabaptist, Baptist, Methodist, Pentecostal, and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
+
+These families share a great deal. Nearly all confess one God as Father, Son, and Holy Spirit, hold that Jesus Christ is Lord, and honor the Bible. They differ on the nature of the church and its authority, on the sacraments, on how salvation is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
+
+## Core Concepts
+
+### Words used for church groupings
+
+- **Church** can mean the whole Christian community, a particular body such as the Catholic Church, a regional or national church, or a local congregation. Writers must be read with attention to which sense they intend.
+- **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.
+- **Communion** names a fellowship of churches that recognize each other's teaching and sacraments and are in full fellowship, as in the Anglican Communion or the communion of the Eastern Orthodox churches.
+- **Tradition** is used for a family with a shared inheritance, for example the Reformed tradition or the Wesleyan tradition. The word also means, in Catholic and Orthodox usage, the teaching handed on in the church.
+- **Confession** refers to a body defined by a written statement of faith, such as the Lutheran confessions collected in the *Book of Concord*.
+
+### What most Christians share
+
+Despite deep divisions, most traditions hold some convictions in common.
+
+- Belief in one God, who is Father, Son, and Holy Spirit. The Nicene Creed, in the form associated with the councils of Nicaea (325) and Constantinople (381), is accepted by Catholic, Orthodox, and most Protestant churches, though traditions differ on a clause about the Spirit that the Western churches added later.
+- Belief that Jesus Christ is fully God and fully human, and that he died and rose again for the salvation of the world. The Definition of Chalcedon (451) is accepted by Catholic, Eastern Orthodox, and most Protestant churches, and not by the Oriental Orthodox.
+- The authority of the Bible as the church's Scripture, though traditions differ on which books it includes and on how it is interpreted and related to tradition.
+- Baptism, and in most traditions the Lord's Supper or Eucharist, as central acts of Christian life.
+
+### Where traditions differ
+
+Four sets of questions explain most of the differences.
+
+1. **Authority.** Catholic teaching holds that Christ gave the church a teaching authority, the Magisterium, in which the bishop of Rome has a particular role. Eastern Orthodox churches locate authority in the whole church, expressed above all in the ecumenical councils and the tradition of the Fathers, and do not accept universal papal jurisdiction. Many Protestants hold that Scripture is the final norm for doctrine and that church teaching is subject to it, a position called *sola scriptura*, which different Protestant groups understand differently.
+2. **The church and ministry.** Catholic, Orthodox, Oriental Orthodox, Anglican, and some Lutheran churches have bishops and hold that the church's ministry continues in succession from the apostles. Presbyterian and Reformed churches are governed by elders and assemblies. Congregational and Baptist churches stress the self-governing local congregation. Pentecostal and many non-denominational churches vary widely.
+3. **The sacraments.** The Catholic Church counts seven sacraments, and the Orthodox churches also speak of seven mysteries, though they generally do not give the number the same formal definition. Most Protestants recognize two, baptism and the Lord's Supper, and they differ about how Christ is present in the Supper and whether infants should be baptized. Some groups, such as the Quakers and the Salvation Army, do not practice outward sacraments.
+4. **Salvation.** The major traditions all speak of salvation as God's gift in Christ, but they describe how it is received differently. Catholic teaching describes grace as healing and sanctifying the person and speaks of justification and growth together. Orthodox teaching often speaks of *theosis*, participation in the life of God. Lutheran and Reformed teaching, stressing justification by faith alone, differ among themselves on predestination and on the means of grace. Wesleyan and Arminian traditions emphasize human response and holiness. Each is described in its own terms in the articles on salvation and grace.
+
+### Describing other traditions fairly
+
+Christians have often described one another in unflattering terms, and the vocabulary of division is itself disputed. For example, some traditions call themselves "catholic" or "orthodox" in a sense that other traditions share, and the labels "Roman Catholic," "Greek Orthodox," and "Protestant" are accepted by some bodies and rejected by others. This encyclopedia uses the names that churches use for themselves where it can, and states each tradition's teaching as its own members would.
+
+The New Testament records Jesus's prayer for unity and urges believers to avoid division. These texts are cited by every tradition in its own way, in discussion of how unity is to be understood and restored:
+
+> I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message, that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me.
+>
+> John 17:20-21 (BSB)
+
+> There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all.
+>
+> Ephesians 4:4-6 (BSB)
+
+> I appeal to you, brothers, in the name of our Lord Jesus Christ, that all of you agree together, so that there may be no divisions among you and that you may be united in mind and conviction.
+>
+> 1 Corinthians 1:10 (BSB)
+
+### The main families
+
+#### The Catholic Church
+
+The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The Second Vatican Council (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the Eastern churches in sections 14-18 and of the churches and communities of the West in sections 19-23.
+
+#### The Eastern Orthodox churches
+
+The Eastern Orthodox churches are a communion of self-governing churches, such as the Ecumenical Patriarchate of Constantinople and the Russian, Serbian, Romanian, Greek, and Antiochian churches, that hold the faith of the first seven ecumenical councils. Each is led by bishops, and the patriarch of Constantinople holds a place of honor. They do not recognize the universal jurisdiction of the pope. Their worship is liturgical and sacramental, with a strong emphasis on icons and on the monastic tradition. Standard introductions are Kallistos Ware's *The Orthodox Church* and Andrew Louth's *Introducing Eastern Orthodox Theology*.
+
+#### The Oriental Orthodox churches
+
+The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of Chalcedon, and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.
+
+#### The Church of the East
+
+The Church of the East grew in the Persian Empire and spread across Asia. It did not accept the Council of Ephesus (431) and is often, though disputed by its members, labeled "Nestorian." Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in communion with Rome.
+
+#### The Protestant churches
+
+Protestant Christianity arose from the sixteenth-century Reformation and is not a single church. Its principal early streams were:
+
+- **Lutheran**, following Martin Luther, with an emphasis on justification by grace through faith and on the *Book of Concord* as its confession.
+- **Reformed and Presbyterian**, following John Calvin, Ulrich Zwingli, and others, with an emphasis on the sovereignty of God and on covenant, and with confessions such as the Heidelberg Catechism and the Westminster Confession.
+- **Anglican**, arising from the Church of England, which holds a middle place between Catholic and Protestant traditions in its own self-understanding, and is now the worldwide Anglican Communion.
+- **Anabaptist**, including Mennonite and Amish churches, which practice believers' baptism and stress discipleship and separation from state power.
+
+Later movements added further families: **Baptist** churches, **Methodist** and Wesleyan churches, the holiness movement, **Pentecostal and charismatic** churches, and numerous evangelical and non-denominational congregations. Many Protestant bodies belong to national or world councils, and others stand apart from them.
+
+#### Other groups and independent churches
+
+Some groups, such as the Church of Jesus Christ of Latter-day Saints, Jehovah's Witnesses, and Christian Science, arose in the Christian world but differ from the historic churches on matters such as the Trinity or the sources of authority, and most other Christian bodies do not count them as part of the historic Christian family. They are described in their own terms in separate articles. Alongside them stand many independent churches in Africa, Asia, and Latin America that arose from local initiative and do not belong to any older denomination.
+
+## Historical Context
+
+**The early church.** The first Christian communities were in contact with each other and held common teaching, but they also differed in language, custom, and emphasis. The councils of the fourth and fifth centuries defined the faith about the Trinity and the person of Christ. Disputes over these definitions produced the first lasting divisions: the Church of the East after Ephesus (431) and the Oriental Orthodox churches after Chalcedon (451).
+
+**East and West.** The Greek-speaking East and the Latin-speaking West developed different languages, customs, and approaches to authority over many centuries. Disagreements over the authority of the pope, over a clause added in the West to the Nicene Creed, and over other matters culminated in a break that is often dated to 1054, although historians stress that it developed gradually and that mutual condemnations did not at the time end all contact. The relationship was further damaged by the sack of Constantinople in 1204. In 1965, Pope Paul VI and Patriarch Athenagoras of Constantinople lifted the mutual excommunications of 1054, though full communion has not been restored.
+
+**The Reformation.** In the sixteenth century, the Western church divided into Catholic and Protestant churches, with Protestants themselves dividing over questions of the sacraments, church order, and the relation of church and state. Catholic reform followed at the Council of Trent (1545-1563).
+
+**Later movements.** In the following centuries, further movements, among them Pietism, Methodism, the evangelical revivals, the holiness movement, and, from the early twentieth century, Pentecostalism, produced new churches. Missions from Europe and North America established churches on every continent, and many of them have since become independent and given rise to new movements.
+
+**The ecumenical movement.** Christians in the twentieth century began new efforts toward unity. The modern ecumenical movement is often traced to the World Missionary Conference at Edinburgh in 1910, and the World Council of Churches was founded in Amsterdam in 1948. The Catholic Church entered ecumenical dialogue formally at the Second Vatican Council. Dialogues among churches have produced agreements on many topics, and in some regions churches have united, while in others new divisions have occurred.
+
+## Key Scripture References
+
+The passages below are among those most often cited in discussions of church unity and division. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **John 17:20-21.** The prayer of Jesus that his followers be one.
+- **Ephesians 4:4-6.** One body, one Spirit, one Lord, one faith, one baptism.
+- **1 Corinthians 1:10.** The appeal against divisions in the church.
+
+## Related Articles
+
+The following articles are planned and are listed by title. They will become links as they are published.
+
+- The Great Schism of 1054
+- Ecumenical Councils
+
+This article assumes the background given in History of Christianity, which is planned and will be linked when it is published.
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Histories and reference**
+
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. (UK edition.)
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+
+**Eastern churches**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+
+**Protestant and Catholic sources**
+
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964), 14-23. [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
