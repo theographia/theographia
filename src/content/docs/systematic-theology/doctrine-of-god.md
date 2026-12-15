@@ -1,0 +1,152 @@
+---
+title: Doctrine of God
+description: An introduction to the Christian doctrine of God, covering how God is named and known, the divine attributes, the classical and contemporary accounts of them, and the differences among Catholic, Orthodox, and Protestant traditions.
+id: "THG-0045"
+---
+
+## Quick Summary
+
+The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and the church say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and Holy Spirit. The last question has its own article on the Trinity.
+
+Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in Jesus Christ. They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood: whether God is changeless, whether God can suffer, how God's knowledge of the future relates to human freedom, and how God's transcendence relates to God's presence in the world.
+
+This article describes the main elements of the doctrine and the principal disagreements. It builds on [Christian Theology](/systematic-theology/christian-theology/) and, for how God is known at all, on [Revelation](/systematic-theology/revelation/).
+
+## Core Concepts
+
+### Naming and speaking of God
+
+The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the early church and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that it is true but not literal in the same way that it is of creatures, and the traditions describe this in different terms.
+
+- **Analogy.** Western writers, especially Thomas Aquinas, taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.
+- **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.
+- **Metaphor and revealed names.** Many writers hold that God's self-revelation, especially in naming himself and in Christ, authorizes the use of certain names and images.
+
+The prophet Isaiah gives an expression of the difference between God and human beings:
+
+> “For My thoughts are not your thoughts, neither are your ways My ways,” declares the LORD. “For as the heavens are higher than the earth, so My ways are higher than your ways and My thoughts than your thoughts.
+>
+> Isaiah 55:8-9 (BSB)
+
+### Attributes of God
+
+Theologians describe God's character through attributes. Several schemes are used, and the scheme itself is part of what is debated. A common arrangement distinguishes attributes that are said to belong to God alone, such as eternity and unlimited power, from attributes that are shared in a limited way with human beings, such as love and justice. Other writers do not draw this line.
+
+- **Eternity.** God has no beginning or end. The psalmist addresses God in these terms:
+
+  > Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God.
+  >
+  > Psalm 90:2 (BSB)
+
+  How God's eternity relates to time is debated. One view holds that God is outside time altogether, and another holds that God is everlasting, existing through endless time.
+
+- **Immutability.** The letter of James speaks of the unchanging character of God:
+
+  > Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow.
+  >
+  > James 1:17 (BSB)
+
+  Traditionally this has been taken to mean that God does not change in his being, knowledge, or purposes. Some contemporary theologians argue that God changes in relationship, in that God responds to creatures, and they distinguish between God's unchanging character and God's responsive action.
+
+- **Power, knowledge, and presence.** God is described as all-powerful (omnipotent), all-knowing (omniscient), and present everywhere (omnipresent). Theologians discuss what these mean precisely, for example whether omnipotence includes the ability to do what is logically contradictory, and how God's knowledge of the future is related to human freedom.
+- **Holiness.** God's holiness is central in the Old Testament and is the theme of the vision of Isaiah in the temple:
+
+  > And they were calling out to one another: “Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory.”
+  >
+  > Isaiah 6:3 (BSB)
+
+- **Mercy, justice, and love.** The Old Testament gives a classic statement of God's character when God declares his name to Moses:
+
+  > Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness, maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”
+  >
+  > Exodus 34:6-7 (BSB)
+
+  The New Testament speaks of love as the nature of God:
+
+  > Whoever does not love does not know God, because God is love.
+  >
+  > 1 John 4:8 (BSB)
+
+  How God's love and justice are related, and how they are expressed in the cross of Christ, are the subjects of the articles on the atonement and salvation.
+
+### Divine simplicity and other classical themes
+
+Classical theism, the main line of thought in early and medieval Christianity, describes God as simple (not composed of parts), changeless, without passions as creatures have them (*impassible*), and independent of the world, while also free, personal, and loving. The doctrine of divine simplicity holds that God's attributes are not separate parts of God but are all identical with God's being, and it has been central in Catholic, Orthodox, and many Protestant accounts, though it has also been criticized.
+
+### Eastern and Western emphases
+
+- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The First Vatican Council taught that God is one, eternal, immense, and without change, creator of all.
+- **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with Gregory Palamas in the fourteenth century.
+- **Reformed and Lutheran theology** stress the sovereignty and majesty of God, and God's righteousness and grace. The Reformed tradition has developed detailed accounts of God's decrees and providence, and Lutheran theology has stressed the hidden and the revealed God and the cross as the place where God is known.
+- **Wesleyan and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.
+
+### Contemporary discussions
+
+Twentieth-century and more recent theologians have debated whether the classical account of God is faithful to the Bible. Some argue that it was shaped too much by Greek philosophy and fails to do justice to a God who is involved in history and suffers with creatures. Defenders reply that the early church used philosophy critically and that the classical attributes protect the claims that God is the creator and is not dependent on the world. Other discussions concern *open theism*, which holds that God does not determine or foreknow all future free choices, *process theology*, which understands God as in a dynamic relation with the world, and the question of how God can be spoken of in feminist, liberation, and other contextual theologies. These positions are described here in their own terms, and traditions differ in how far they regard them as consistent with the faith.
+
+### Disputed questions
+
+1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with creation in Christ or in love. Positions differ on whether this is compatible with God's changelessness.
+2. **God and time.** Is God timeless or everlasting?
+3. **Foreknowledge and freedom.** How divine knowledge of the future relates to human freedom is answered differently in Reformed, Arminian, Catholic, and open-theist accounts.
+4. **God and evil.** The question of why a good and powerful God permits evil is discussed in the article on the problem of evil.
+5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.
+
+## Historical Context
+
+**The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into covenant with Israel, and it denies that other gods are equal to him. The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.
+
+**The early church.** Christian writers of the second and third centuries presented the God of the Bible as the one creator, against those who said that the creator was lower than the true God, and they used the language of Greek philosophy, with care, to speak of God's nature. The fourth-century councils addressed the doctrine of the Trinity and the identity of the Son, which also shaped how the attributes were understood.
+
+**The Middle Ages.** In the West, Anselm, Thomas Aquinas, Bonaventure, and others gave systematic treatments of God's existence and attributes. In the East, John of Damascus, Maximus the Confessor, and Gregory Palamas gave the tradition its characteristic emphases.
+
+**The Reformation and after.** The Reformers drew on the tradition and stressed God's grace and Scripture. In the following centuries, Protestant scholastic writers gave detailed accounts of the divine attributes. The Enlightenment brought challenges to traditional claims about God, and in response, thinkers such as Schleiermacher and later Barth gave new accounts of God and Scripture.
+
+**The modern period.** In the twentieth century, writers in various traditions asked whether talk of God could be meaningful, discussed the suffering of God in the wake of the world wars, and developed new theologies of God's relation to the world. Since then, the doctrine has also been discussed in dialogue with the natural sciences and with other religions.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of God. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Exodus 34:6-7.** The LORD declares his character to Moses.
+- **Psalm 90:2.** God from everlasting to everlasting.
+- **Isaiah 6:3.** The thrice-holy God.
+- **Isaiah 55:8-9.** God's thoughts and ways higher than ours.
+- **James 1:17.** The Father with whom there is no change.
+- **1 John 4:8.** God is love.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- Biblical Story of Creation, Fall, and Restoration
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+
+**Eastern and Western traditions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and reference**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Primary texts**
+
+- Thomas Aquinas. *Summa Theologica*, I. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
