@@ -102,10 +102,10 @@ The passages below illustrate reading, teaching, and examining Scripture. Verses
 
 ## Related Articles
 
-The following articles are planned and are listed by title. They will become links as they are published.
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Scripture and Its Authority
-- Biblical Theology
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Biblical Theology](/systematic-theology/biblical-theology/)
 
 ## Selected Bibliography
 

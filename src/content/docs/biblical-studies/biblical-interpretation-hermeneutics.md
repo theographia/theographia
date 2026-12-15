@@ -117,8 +117,8 @@ The passages below are among those most often cited in discussions of interpreta
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
-- Scripture and Its Authority
-- Biblical Theology
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Biblical Theology](/systematic-theology/biblical-theology/)
 
 ## Selected Bibliography
 
