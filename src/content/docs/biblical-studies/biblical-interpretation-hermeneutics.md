@@ -1,0 +1,144 @@
+---
+title: Biblical Interpretation (Hermeneutics)
+description: An introduction to how the Bible is interpreted, covering the meaning of hermeneutics, the senses of Scripture, the interpretive principles of the major traditions, the questions raised by genre and context, and the main debates.
+id: "THG-0342"
+---
+
+## Quick Summary
+
+Hermeneutics is the theory and practice of interpretation: the study of how a text is to be understood. Biblical hermeneutics asks what the Bible means, how a reader can know, and what difference the reader's own situation makes. Its everyday work is exegesis, the interpretation of particular passages. Its wider questions include how a document written long ago in other languages can speak to a present community, and how the church's reading relates to the work of historians and linguists.
+
+Jews and Christians have interpreted their Scriptures for as long as the texts have existed, and they have not interpreted them in the same way. Ancient and medieval readers often distinguished several senses of a text, such as a literal sense and various spiritual senses. The Reformers emphasized the plain or literal sense and the clarity of Scripture on central matters. Modern scholars added the historical, literary, and social study of the text. In the last half-century there has been a lively discussion over the roles of the author, the text, and the reader.
+
+This article describes the main principles and approaches and explains why traditions differ. It assumes the overview of the field in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
+
+## Core Concepts
+
+### Key terms
+
+- **Hermeneutics** is the theory of interpretation. The word comes from the Greek *hermēneuein*, "to interpret" or "to explain."
+- **Exegesis** is the careful interpretation of a text, drawing out its meaning from the words, grammar, and setting. It is often contrasted with *eisegesis*, reading one's own ideas into a text.
+- **Genre** is the kind of writing a passage is, such as narrative, law, poetry, proverb, prophecy, parable, letter, or apocalypse. The conventions of each kind affect how it should be read.
+- **Context** includes the literary context of a passage within its book, the historical and cultural setting, and, for many traditions, the context of the whole canon.
+- **The hermeneutical circle** is the idea that the parts of a text are understood in light of the whole and the whole in light of the parts. Many writers apply the idea to the reader as well, who brings questions and assumptions to the text and may have them reshaped by it.
+
+### What interpretation involves
+
+Most accounts of interpretation include several steps, though writers divide them differently.
+
+1. **Establishing the text.** Because the Bible survives in many manuscripts and ancient versions, the first step is to decide what the text says. Textual criticism addresses this question.
+2. **Understanding the language.** Interpreters study the vocabulary, grammar, and idiom of the original Hebrew, Aramaic, and Greek, or rely on translations made by those who have. Translations differ in their aims, from close adherence to the form of the original to a freer rendering of its sense, and no translation can reproduce every feature of the original.
+3. **Placing the passage in context.** This means reading it within its paragraph, its book, and its historical and cultural setting.
+4. **Recognizing the genre.** A parable is read differently from a law code, and a psalm differently from a historical narrative.
+5. **Relating the passage to the wider canon.** Traditions that treat the Bible as one book read each passage in relation to the rest of Scripture.
+6. **Applying the text.** Interpreters in the church, as a rule, ask what the text means for faith and life, though traditions differ about how application relates to interpretation.
+
+A well-known New Testament passage shows the difficulty of understanding the text and the risk of misreading it. The author of 2 Peter, speaking of the letters of Paul, writes:
+
+> Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
+>
+> 2 Peter 3:15-16 (BSB)
+
+### The senses of Scripture
+
+Jewish and Christian interpreters have often spoken of more than one sense in a text.
+
+- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In rabbinic interpretation, the corresponding term is *peshat*.
+- **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the Middle Ages names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).
+- **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the Old Testament are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.
+
+The New Testament itself uses several of these. In the letter to the Galatians, Paul describes the stories of Hagar and Sarah in a way that many scholars call an allegory:
+
+> These things serve as illustrations, for the women represent two covenants. One covenant is from Mount Sinai and bears children into slavery: This is Hagar.
+>
+> Galatians 4:24 (BSB)
+
+In the Gospel of Luke, the risen Jesus is said to have read the whole of the Old Testament as pointing to himself, a pattern that the church has followed in many of its readings:
+
+> And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.
+>
+> Luke 24:27 (BSB)
+
+### Rules and cautions
+
+Different traditions have given rules of interpretation. A few appear in many of them.
+
+- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. This is a principle of the Reformation, but it also appears in earlier writers.
+- **The rule of faith.** Early Christian writers such as Irenaeus appealed to the church's received teaching about God and Christ as a guide to reading Scripture as a whole. Catholic and Orthodox traditions continue to emphasize the role of the church's tradition.
+- **Attention to the human author and original setting.** This is stressed by historical, grammatical, and literary study, and by many Protestants.
+- **Humility and prayer.** Many traditions add that interpretation is a spiritual task for which the reader needs to be open to correction, and that it is done within a community.
+
+Jesus's question to a lawyer shows that how one reads is itself a question:
+
+> “What is written in the Law?” Jesus replied. “How do you read it?”
+>
+> Luke 10:26 (BSB)
+
+The letter to Timothy urges care in the teaching of Scripture:
+
+> Make every effort to present yourself approved to God, an unashamed workman who accurately handles the word of truth.
+>
+> 2 Timothy 2:15 (BSB)
+
+### Disputed questions
+
+1. **Authority and the church.** Catholic teaching holds that the task of authentically interpreting the word of God has been entrusted to the church's teaching office, the Magisterium. Orthodox churches emphasize interpretation within the church's tradition and the writings of the Fathers. Many Protestant traditions hold that Scripture is clear on essential matters and that individual believers, guided by the Holy Spirit and aided by the church, can read it for themselves, though they also have confessions and teachers.
+2. **One meaning or many.** Some interpreters hold that a text has one determinate meaning, usually that of its human author. Others hold that texts can have a "fuller" sense, unknown to the human author but intended by God, within the context of the whole Bible.
+3. **The role of the reader.** Twentieth-century philosophers of interpretation, such as Hans-Georg Gadamer and Paul Ricoeur, argued that every reader brings a horizon of understanding to the text. Anthony Thiselton has applied this work to biblical interpretation. Some scholars infer that no reading is neutral. Others warn that this can leave a text with no meaning of its own.
+4. **Historical criticism and faith.** Some scholars hold that historical-critical study is a necessary and beneficial servant of interpretation in the church. Others say it has been taken as a replacement for reading the Bible as Scripture. Many hold that critical study and faithful reading can be combined.
+5. **Contextual readings.** Liberation, feminist, womanist, postcolonial, and other approaches argue that readers' social location affects interpretation and that the Bible should be read with attention to the poor and the marginalized. Their critics ask how such readings are tested against the text. The debate continues and is not settled by this article.
+6. **Applying ancient texts.** Traditions differ about how commands given to Israel or to the early church apply to later believers, and about which instructions are bound to their time and which are lasting. The discussion of the law of Moses, of the role of women in ministry, and of war and violence are well-known examples, and each has its own article.
+
+## Historical Context
+
+**Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.
+
+**The New Testament and the early church.** The New Testament writers read the Old Testament in light of Jesus, using typology and other methods. In the early church, the school of Alexandria, associated with Origen, favored allegorical interpretation, and the school of Antioch gave more weight to the literal and historical sense, though the difference should not be exaggerated. Augustine of Hippo, in his work on Christian teaching, set out principles that shaped Western interpretation, including that interpretation should serve the love of God and neighbor.
+
+**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary took the form of glosses collected in standard compilations. Jewish interpreters such as Rashi produced detailed commentaries attentive to the plain sense. In the twelfth and thirteenth centuries, interpretation was taught in the schools and universities.
+
+**The Reformation.** Reformers such as Martin Luther and John Calvin criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of salvation. They did not discard all spiritual or Christological reading. Catholic writers at the Council of Trent affirmed the church's role in interpretation.
+
+**The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics. Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on revelation. Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.
+
+## Key Scripture References
+
+The passages below are among those most often cited in discussions of interpretation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Luke 10:26.** Jesus asks how the lawyer reads the Law.
+- **Luke 24:27.** The risen Jesus interprets the Scriptures concerning himself.
+- **2 Peter 3:15-16.** Difficulty in understanding Paul and the danger of distorting Scripture.
+- **Galatians 4:24.** Paul's interpretation of Hagar and Sarah as two covenants.
+- **2 Corinthians 3:6.** The contrast of the letter and the Spirit, which has been read in many ways.
+- **2 Timothy 2:15.** The charge to handle the word of truth accurately.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- Scripture and Its Authority
+- Biblical Theology
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Interpretation and method**
+
+- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+
+**Text and history**
+
+- Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Church teaching**
+
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
