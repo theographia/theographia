@@ -1,0 +1,69 @@
+# Theographia batch runbook (for Claude, including unattended scheduled runs)
+
+One run = one batch of 5 articles, written, reviewed, audited, merged. Jonathan McGill (owner, a math teacher, not a developer) authorized this on 2026-12-15: Claude may merge its own batch pull requests and its own review corrections after self-audit. He does not review articles himself, so the review in step 5 is the only review. Do it properly.
+
+If anything below cannot be done, STOP, leave the repo untouched on `main`, and say why in the final message. Never work around a failure by guessing.
+
+## 0. Start
+1. Attach the repo with push access (`add_repo`, owner `theographia`, repo `theographia`, access `push`), clone it, register it.
+2. Read the project doc `claude/theographia-status-and-plan.md` (Projects tool) for the current state and decisions. Read the project instructions too.
+3. `git checkout main`, sync, then `git checkout -b batch-NN-short-name`.
+4. Confirm the Bible connector works (fetch John 3:16 with `get_verse`, translation BSB). If it does not, STOP: never quote Scripture from memory.
+5. Make a task list. Say in one line which reading you took if anything was ambiguous.
+
+## 1. Pick the batch
+`python3 scripts/next-batch.py 5` prints the next 5 article IDs, titles, categories, prerequisites and related titles. The order is the index's order: the fixed first 26 (done), then remaining P0, P1, P2, with unfinished prerequisites inserted first. IDs and titles come from `sources/article-index.csv` and are never changed or invented.
+
+Folder: the script prints it. Theology & Doctrine goes to `systematic-theology`, except apologetics, philosophy of religion, natural theology, faith and reason and the problem of evil, which go to `apologetics-and-philosophy`.
+
+## 2. Research (Gate B)
+- Cite ONLY works in `sources/register.json` (see `sources/README.md`). To add a work: verify the ISBN in Open Library (title, publisher, year must match), add it to `register.json`, run `node scripts/check-citations.mjs`, regenerate the table with `--table`. Never guess a year, edition, publisher or locator. Cite works, not chapters or pages.
+- Online primary texts: CCEL, Vatican, Fordham. The Christian Open Library connector's `check_quote` can verify a quotation word for word. Quote a non-Scripture source only if verified that way (or from the text itself); otherwise paraphrase.
+- Keep claims at the level of the sources. Consensus claims plainly; contested claims tied to a named scholar or tradition.
+
+## 3. Draft (Gate C)
+Follow the standard exactly. Use an existing article of the same kind as the template (for example `src/content/docs/systematic-theology/grace.md`).
+- File name: lowercase hyphenated title slug, no ID. Front matter exactly: `title`, `description`, `id: "THG-####"` (quote the title if it has a colon). No H1 in the body.
+- Sections, in this order: `## Quick Summary`, `## Core Concepts` (or a topic-specific second heading), `## Historical Context`, `## Key Scripture References`, `## Related Articles`, `## Selected Bibliography`.
+- Related Articles: exact titles from the index. Link only pages that exist; list the rest as plain text.
+- Whenever the text says "the article on X": link it if X is published, otherwise say "a planned article".
+- Tone: scholarly, plain, even-handed. Each tradition in its own terms (what a tradition teaches versus what historians can show). No false balance on settled matters. Sensitive topics (other religions, groups outside historic Christianity, ethics, sexuality, life and death) get extra care and the fairest wording.
+- Scripture quotes: fetch each verse with the Bible connector (BSB), copy exactly, block-quote with the reference and `(BSB)` on its own `>` line:
+  ```
+  > Verse text.
+  >
+  > John 3:16 (BSB)
+  ```
+  Keep quotes short (about 3 to 6 per article). Never quote the deuterocanon; give the reference only.
+- About 1,800 to 2,400 words per article.
+
+## 4. Mechanical audit (Gate E)
+1. Save every fetched verse in a file `verses.json` kept outside the repo (scratchpad): `{"John 3:16": "exact BSB text", ...}`.
+2. `python3 scripts/audit-articles.py --verses verses.json <the 5 files>` must print `PROBLEMS: 0`.
+3. `npx astro build` must pass. `node scripts/check-citations.mjs` and `node scripts/check-citations.mjs --articles` must pass.
+
+## 5. Review pass (Gate D, internal; this is the real check)
+Re-read each article as an adversary looking for errors. Do not skim. For each article check:
+- Every date, name, council, office and attribution (who said or wrote what). If you are not certain, soften or remove it. Remember an earlier review caught: a wrong claim about which Bibles the medieval West used; invented "articles" that did not exist.
+- Every quoted phrase that is not Scripture: verified, or turned into a paraphrase.
+- Every "the article on ..." and Related Articles entry: link if published, "planned" if not. No self-links.
+- Fairness: would a thoughtful member of each tradition recognize the description? Any "all Christians" or "always" that is too strong? Any claim that really belongs to one tradition stated as general?
+- Consensus claims the register's sources can support; contested claims named as contested.
+- Cross-check: does it contradict an already-published article?
+Fix what you find, then re-run section 4. Make a list of claims you could not verify (for the PR).
+
+## 6. Commit, pull request, merge
+1. One commit per article: `Add article: <Title> (THG-####)`. A separate commit for link updates in older articles (turn plain-text Related Articles and "article on" mentions of the new pages into links).
+2. `git -c push.negotiate=true push -u origin <branch>`.
+3. Open ONE pull request with `gh api repos/theographia/theographia/pulls --input pr.json` (`gh pr create` is blocked). Body: the 5 articles; `review_status` (gates A, B, C, D self-review done and NOT independent, E done, F preview not viewed); the self-audit results; the list of unverified claims; plain-text related titles; "Merged by Claude under Jonathan's standing authority (batches of 5, self-audited and reviewed)".
+4. Merge only if all of section 4 and 5 passed: `gh api -X PUT repos/theographia/theographia/pulls/N/merge -f merge_method=merge -f commit_title="Merge pull request #N from theographia/<branch>"`. If anything failed and cannot be fixed, do NOT merge; leave the PR open and say why.
+
+## 7. Finish
+- Update `claude/theographia-status-and-plan.md` (Projects tool, `edits`): batch merged, PR number, articles, how many are live, anything flagged as sensitive or unverified. Keep it short.
+- Final message: the 5 titles, PR number and merged or not, anything that needs Jonathan's attention. Two or three plain sentences.
+
+## Never
+- Push to `main`, delete anything, connect accounts, or change an article ID or title.
+- Quote Scripture or a source from memory.
+- Cite a work that is not in the register or add a page/chapter you have not read.
+- Disable or filter a check so it passes.
