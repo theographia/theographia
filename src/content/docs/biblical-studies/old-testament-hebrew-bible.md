@@ -1,0 +1,119 @@
+---
+title: Old Testament (Hebrew Bible)
+description: An introduction to the Old Testament, or Hebrew Bible, covering its names, divisions, languages, contents, major themes, and the different ways Jews and Christians receive and read it.
+id: "THG-0339"
+---
+
+## Quick Summary
+
+The Old Testament is the first part of the Christian Bible and, in the form of the Hebrew Bible, the Scripture of Judaism. It is a collection of writings in Hebrew, with some passages in Aramaic, that tells of creation, of God's call of Abraham and his descendants, of the people of Israel and their law, kings, prophets, exile, and return, and that includes poetry, proverbs, and prayers. It was written over many centuries, and the scholarly study of how and when it took shape is an active field.
+
+The names matter. Jews commonly call these writings the Tanakh, an acronym of the three divisions Torah (Law), Nevi'im (Prophets), and Ketuvim (Writings). Christians call them the Old Testament, in contrast to the New Testament, and arrange the books in a different order. Scholars and writers often use "Hebrew Bible" as a neutral term that does not imply a Christian reading, though some Christians and some Jews have objected to this term, and other names, such as "First Testament," are also used. This encyclopedia uses "Old Testament (Hebrew Bible)" and tries to describe both Jewish and Christian understandings in their own terms.
+
+Jews and Christians share the same writings and read them differently. For Jews the Tanakh is complete in itself and is read with the Talmud and later commentary. For Christians the Old Testament is read as the first part of one Bible whose center is Jesus Christ. This article describes the collection, its contents and themes, and the points on which traditions and scholars differ. It builds on the overview in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
+
+## Core Concepts
+
+### Names and divisions
+
+- **Tanakh.** The Jewish name, from the initial letters of *Torah*, *Nevi'im*, and *Ketuvim*. The **Torah** is the five books of Moses: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. The **Nevi'im** are the Former Prophets (Joshua, Judges, Samuel, and Kings) and the Latter Prophets (Isaiah, Jeremiah, Ezekiel, and the Book of the Twelve). The **Ketuvim** include the Psalms, Proverbs, Job, the five scrolls (Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther), Daniel, Ezra and Nehemiah, and Chronicles.
+- **Christian arrangement.** Christian Bibles usually arrange the books by type: the Pentateuch (the five books of the Torah), the historical books, the poetry and wisdom books, and the prophets. In this arrangement, the prophets come last, leading into the New Testament.
+- **Number of books.** The books in the Protestant Old Testament are the same writings as the Tanakh, counted and divided differently. Catholic and Orthodox Old Testaments include additional books and parts of books, discussed in the article on the biblical canon.
+
+The New Testament refers to the divisions of the Hebrew Scriptures in words of Jesus after the resurrection:
+
+> Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
+>
+> Luke 24:44 (BSB)
+
+### Language and text
+
+Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The oldest complete Hebrew text in common use is the Masoretic Text, preserved and vocalized by Jewish scribes known as the Masoretes. Other important witnesses include the Greek translation called the Septuagint, the Dead Sea Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on textual criticism of the Bible.
+
+### Contents
+
+- **The Pentateuch (Torah).** Genesis opens with the creation of the world, the first human beings, and the early history of humanity, and then tells of Abraham, Isaac, Jacob, and Joseph. Exodus tells of Israel's deliverance from Egypt and the giving of the law at Sinai. Leviticus, Numbers, and Deuteronomy contain laws, wanderings in the wilderness, and Moses's farewell.
+- **The historical books.** These tell of Israel's settlement in the land, the judges, the monarchy under Saul, David, and Solomon, the division into two kingdoms, the fall of Israel and Judah, the exile in Babylon, and the return. They include Joshua through Esther in Christian arrangements, and in the Jewish arrangement are divided between the Prophets and the Writings.
+- **Poetry and wisdom.** Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs deal with prayer and praise, suffering, the conduct of life, and the limits of human wisdom.
+- **The prophets.** The prophetic books record the messages of figures such as Isaiah, Jeremiah, Ezekiel, and the twelve shorter books, addressed to Israel and Judah and to the nations before, during, and after the exile. They call for justice and faithfulness to the covenant and speak of judgment and hope.
+
+### Major themes
+
+Scholars and traditions identify different organizing themes, and no single list is accepted by all. The following appear repeatedly.
+
+- **One God, creator of all.** The Old Testament presents the LORD as the God who made the heavens and the earth, and Israel is commanded to love him exclusively. Its first verse and its best-known confession are:
+
+  > In the beginning God created the heavens and the earth.
+  >
+  > Genesis 1:1 (BSB)
+
+  > Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength.
+  >
+  > Deuteronomy 6:4-5 (BSB)
+
+- **Covenant.** God enters into binding relationships with Noah, Abraham, Israel at Sinai, and David. The law is given within this relationship.
+- **Law and justice.** The law of Moses governs worship, community life, and care for the vulnerable, and the prophets appeal to it in calling Israel to account.
+- **Kingship, temple, and land.** The history of Israel is told around the land, the monarchy, and the temple in Jerusalem, and their loss and restoration.
+- **Judgment and hope.** The prophets announce judgment on unfaithfulness and also the promise of restoration and a renewed relationship, including the promise of a new covenant:
+
+  > Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah.
+  >
+  > Jeremiah 31:31 (BSB)
+
+### Jewish and Christian readings
+
+Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted in the light of the oral tradition, which the rabbis recorded in the Mishnah and the Talmud, and in generations of commentary. Christians read the Old Testament in the light of Jesus. For them, it is the first part of the Bible and the context for the New Testament, and many Christian readers see in it a promise and expectation that find their fulfillment in Christ. This reading has sometimes been used to disparage Judaism and the Old Testament itself, and the early church rejected the proposal of Marcion in the second century to discard it. Many Christian scholars and churches now stress that the Old Testament has its own integrity and that Christian readings should not silence its original setting or the Jewish interpretation of it. The relation between the Testaments is discussed in the article on biblical theology.
+
+### Disputed questions
+
+1. **Dating and composition.** Scholars disagree about when the books were written and how they reached their present form. A traditional view attributes the Pentateuch to Moses and many other books to the figures named in them. Critical scholars have proposed that the Pentateuch drew on several sources and was edited over centuries, and that other books also had a long history of composition. The proposals are debated, and conservative and critical scholars reach different conclusions.
+2. **History.** The relation of the biblical narratives to the evidence of archaeology and other ancient records is debated, particularly for the periods of the patriarchs, the exodus and conquest, and the early monarchy. Positions range from a high degree of confidence in the historical reliability of the accounts to deep skepticism, with many scholars in between. Readers should distinguish what a tradition teaches from what historians can show.
+3. **Authority and violence.** Some passages describe warfare and laws that raise difficult moral questions, and Jews and Christians have interpreted them in various ways, including by historical context, by moral development within Scripture, and by reading them symbolically.
+4. **Relation to the New Testament.** Christians differ on how far the law of Moses applies to believers, and on the nature of the continuity between the Testaments.
+
+## Historical Context
+
+**Before the exile.** The oldest parts of the Old Testament may reflect traditions from Israel's early history, and the books preserve laws, songs, and narratives that were told and written during the period of the monarchy. Dating them precisely is difficult.
+
+**Exile and return.** The destruction of Jerusalem and the exile to Babylon in the sixth century BC was a crisis that shaped the collection. The books record reflection on the loss and a return in the following decades, and many scholars hold that much of the collection was edited and gathered in the exilic and post-exilic periods.
+
+**The Second Temple period.** From the return until the first century AD, Jewish communities in the land of Israel and in the Diaspora read, copied, and interpreted the writings. A Greek translation, the Septuagint, was begun in the Hellenistic period for Greek-speaking Jews, and the writings were commented on at Qumran and elsewhere. The Greek-speaking early church received the Old Testament largely in this form.
+
+**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East and West were based on the Septuagint and other versions until the Reformation.
+
+**The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text. Historical criticism, archaeology, and the discovery of the Dead Sea Scrolls in the twentieth century have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.
+
+## Key Scripture References
+
+The passages below illustrate the divisions, themes, and use of the Old Testament. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Luke 24:44.** The Law of Moses, the Prophets, and the Psalms.
+- **Genesis 1:1.** The creation of the heavens and the earth.
+- **Deuteronomy 6:4-5.** The confession that the LORD is one and the command to love him.
+- **Jeremiah 31:31.** The promise of a new covenant.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Biblical Theology](/systematic-theology/biblical-theology/)
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Text and history**
+
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Reading the Old Testament**
+
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
