@@ -1,0 +1,133 @@
+---
+title: Biblical Canon
+description: An introduction to the biblical canon, meaning the list of books that Jews and Christians receive as Scripture, with how the Old and New Testament collections took shape, the differences among traditions, and the questions about how and why the canon was formed.
+id: "THG-0341"
+---
+
+## Quick Summary
+
+The *canon* of Scripture is the list of books that a community receives as Scripture and as its authoritative rule of faith and life. The word comes from the Greek *kanōn*, meaning a rod, rule, or standard. Asking about the canon means asking which writings belong in the Bible, how that was decided, and what authority the decision has.
+
+Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. All the major Christian traditions receive the same twenty-seven books of the New Testament.
+
+The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that the church recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences, and presents these positions in their own terms. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/), and [New Testament](/biblical-studies/new-testament/).
+
+## Core Concepts
+
+### What "canon" means
+
+Writers use the word in two related senses. In one sense, a *closed canon* is a fixed list that no book can be added to or removed from. In another sense, the canon is the body of writings that actually functioned as Scripture in a community, whether or not a formal list existed. The history of the canon includes both: writings were used as authoritative before lists were drawn up, and lists were later made.
+
+The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* ("second canon") books, a name that reflects the fact that they were received later or were debated. Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical* or *pseudepigrapha*.
+
+### The Old Testament canon
+
+The history of the Old Testament canon before the first century is uncertain. The following points are widely discussed.
+
+- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the Torah and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the Psalms, appear in Jewish and Christian sources. The New Testament refers to the three divisions in these words of Jesus:
+
+  > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
+  >
+  > Luke 24:44 (BSB)
+
+- **The Writings.** When and how the third division was fixed is disputed. Some scholars hold that the limits of the Hebrew canon were settled before the time of Jesus. Others hold that the process continued into the first and second centuries AD. An older view, that a council at Jamnia around AD 90 closed the canon, is now widely doubted by scholars.
+- **The Septuagint and the early church.** The early church used the Greek translation known as the Septuagint, which included books and additions that are not in the Hebrew Bible. Early Christian writers varied in how they treated these books, and some, such as Jerome, argued that the Hebrew list should be the standard for the Old Testament, while others, such as Augustine, accepted the broader list.
+- **The later divisions.** In the Reformation, Protestant churches adopted the Hebrew canon as their Old Testament and set the additional books apart, while the Council of Trent in 1546 listed the books it received, including the deuterocanonical books. Orthodox churches have a broader Old Testament, the extent of which varies somewhat among them, and the Ethiopian Orthodox Tewahedo Church has a still larger canon. The traditions differ, and none of them is described here as correct or incorrect.
+
+### The New Testament canon
+
+The New Testament canon took shape in the first four centuries.
+
+- **Earliest use.** Christians read the Jewish Scriptures in worship and soon began to read and circulate the letters of the apostles and accounts of Jesus. One New Testament letter asks that it be read in another church, and another refers to Paul's letters alongside "the rest of the Scriptures." A letter also cites two sayings as Scripture, one from the Old Testament and one that agrees with a saying of Jesus recorded in a Gospel:
+
+  > For the Scripture says, “Do not muzzle an ox while it is treading out the grain,” and, “The worker is worthy of his wages.”
+  >
+  > 1 Timothy 5:18 (BSB)
+
+  > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
+  >
+  > 2 Peter 3:15-16 (BSB)
+
+- **The second century.** The four Gospels and the letters of Paul were widely used by about the second century. The need to respond to those who proposed a more limited set of writings, such as Marcion, and to those who used other gospels and writings, increased the pressure to say which books the church received.
+- **Lists.** By the fourth century, writers in various regions gave lists of the books they received. A letter of Athanasius of Alexandria in the year 367 lists the twenty-seven books of the New Testament, and regional councils in the late fourth century in North Africa also gave lists. Some books, among them Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation, were disputed in some regions for a time. Bruce Metzger's *The Canon of the New Testament* is a standard account of this process.
+- **Criteria.** Scholars list several considerations that appear in the discussions of the early church: connection with an apostle, agreement with the church's received faith (sometimes called the rule of faith), widespread use among the churches, and, for some, age. Historians discuss how far these criteria were applied consistently.
+
+### Writings outside the canon
+
+The Bible itself refers to writings that are not in the canon. The letter of Jude cites a prophecy attributed to Enoch:
+
+> Enoch, the seventh from Adam, also prophesied about them: “Behold, the Lord is coming with myriads of His holy ones to execute judgment on everyone, and to convict all the ungodly of every ungodly act of wickedness and every harsh word spoken against Him by ungodly sinners.”
+>
+> Jude 1:14-15 (BSB)
+
+Scholars commonly connect this passage with the book of 1 Enoch, which is a Jewish work of the Second Temple period that most churches do not include in their canons, though the Ethiopian Orthodox Tewahedo Church does. The passage shows that the citation of a work and its canonical status are different questions. Christians have used noncanonical works for devotion and instruction, and traditions differ on how they should be regarded.
+
+### Different understandings of the canon
+
+Traditions differ about what the formation of the canon means.
+
+- **Catholic and Orthodox view.** The church, guided by the Holy Spirit, discerned and defined which books are Scripture, and the canon is received as part of the church's tradition. The Catholic Church holds that the Council of Trent defined its list, and the Orthodox churches hold that the canon is known through the life and tradition of the church.
+- **Protestant view.** Many Protestants hold that the books are Scripture because they are God's word, and that the church recognized or received them and did not make them canonical. Different Protestant confessions state the list and give reasons for it. Some Protestant writers say that the books bear their own marks of divine origin, and others stress the testimony of the Holy Spirit.
+- **Historical and critical views.** Some scholars describe the canon as the result of a long social and theological process shaped by debates, and they stress that other outcomes were possible. Others stress that the core of the canon was in use early and was not imposed by a single decision.
+- **Open or closed questions.** Some Christian groups hold that no further writings can be added. Others have accepted additional scriptures, such as the Church of Jesus Christ of Latter-day Saints, whose canon is different from that of the historic churches.
+
+### Revelation 22 and closure
+
+The last chapter of the Bible includes a warning against adding to or taking from the book of Revelation:
+
+> I testify to everyone who hears the words of prophecy in this book: If anyone adds to them, God will add to him the plagues described in this book. And if anyone takes away from the words of this book of prophecy, God will take away his share in the tree of life and the holy city, which are described in this book.
+>
+> Revelation 22:18-19 (BSB)
+
+Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Scholars generally observe that similar warnings appear elsewhere in ancient literature, including in the Old Testament.
+
+## Historical Context
+
+**Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. Different Jewish groups used somewhat different sets of writings, as the Dead Sea Scrolls show.
+
+**The early church and the Septuagint.** The church received the Jewish Scriptures in Greek and added the writings of the apostles. In the second century, debates with Marcion and with Gnostic movements led to greater attention to which books were authoritative.
+
+**The fourth century and after.** Lists from the fourth century, including Athanasius's of 367, and the decisions of regional councils in the West, fixed the New Testament list as it is received today in the Catholic, Orthodox, and Protestant churches. The extent of the Old Testament continued to differ among regions.
+
+**The Reformation.** Reformers argued over the books of the Old Testament that are not in the Hebrew Bible. Luther's Bible placed them in a separate section, and Reformed confessions set them apart. In 1546, the Council of Trent listed the books of the Old and New Testaments as canonical, including the deuterocanonical books.
+
+**The modern period.** The study of ancient manuscripts and of Jewish and Christian writings outside the canon, including the discoveries at Qumran and Nag Hammadi, has added to what is known about the formation of the canon.
+
+## Key Scripture References
+
+The passages below are among those most often cited in discussions of the canon. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Luke 24:44.** The Law, the Prophets, and the Psalms.
+- **1 Timothy 5:18.** The citing of sayings as Scripture.
+- **2 Peter 3:15-16.** Paul's letters and "the rest of the Scriptures."
+- **Jude 1:14-15.** A citation of a prophecy attributed to Enoch.
+- **Revelation 22:18-19.** The warning against adding to or taking from the book.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- New Testament Canon and Its Formation
+- Old Testament Canon and Its Traditions
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Canon and text**
+
+- Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+- Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+
+**History and reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
