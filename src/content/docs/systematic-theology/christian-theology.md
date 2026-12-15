@@ -133,8 +133,8 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [History of Christianity](/church-history/history-of-christianity/)
-- Biblical Theology
-- Biblical Interpretation (Hermeneutics)
+- [Biblical Theology](/systematic-theology/biblical-theology/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 
 ## Selected Bibliography
 
