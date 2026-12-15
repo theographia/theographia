@@ -71,7 +71,7 @@ Most scholars hold that the stories and sayings of Jesus were told orally in the
 
 ### The Gospels as historical sources
 
-Historians use the Gospels, with other sources, to study Jesus. Scholars differ widely in how much confidence they place in them, from a high view of their historical reliability to a skeptical one, with many positions between. They also differ on what criteria should be used to assess the material, and on what kind of picture of Jesus results. The article on Jesus of Nazareth treats these questions. Christians receive the Gospels as the church's authoritative witness to Jesus whatever method is used by historians, and traditions differ about how the claims of faith and of historical study are related.
+Historians use the Gospels, with other sources, to study Jesus. Scholars differ widely in how much confidence they place in them, from a high view of their historical reliability to a skeptical one, with many positions between. They also differ on what criteria should be used to assess the material, and on what kind of picture of Jesus results. The article on [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/) treats these questions. Christians receive the Gospels as the church's authoritative witness to Jesus whatever method is used by historians, and traditions differ about how the claims of faith and of historical study are related.
 
 ### Differences among the Gospels
 
@@ -79,7 +79,7 @@ The Gospels sometimes give different accounts of the same event or of the order 
 
 ### Gospels outside the New Testament
 
-Other writings called gospels circulated in early Christianity, such as the Gospel of Thomas, and some scholars give them weight in the study of Jesus. The church did not receive them as Scripture. The reasons are discussed in the article on the biblical canon.
+Other writings called gospels circulated in early Christianity, such as the Gospel of Thomas, and some scholars give them weight in the study of Jesus. The church did not receive them as Scripture. The reasons are discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).
 
 ### Disputed questions
 

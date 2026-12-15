@@ -69,7 +69,7 @@ The following models are often distinguished. Each is named by later writers, an
 Traditions disagree on several related questions.
 
 - **For whom did Christ die?** Some Reformed theologians hold that Christ died effectively for the elect, a position called limited or particular atonement. Others, including Lutherans, Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Many Reformed theologians distinguish its sufficiency for all from its efficacy for the elect.
-- **How is it applied?** Churches differ on how the benefits of Christ's work come to individuals, whether by faith, the sacraments, or both. These questions belong to the article on salvation.
+- **How is it applied?** Churches differ on how the benefits of Christ's work come to individuals, whether by faith, the sacraments, or both. These questions belong to the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 - **The role of the resurrection.** Most traditions stress that the death of Christ cannot be separated from his resurrection and ascension, and that the resurrection is God's vindication of the cross and the beginning of the new creation. The Eastern tradition places special emphasis on it.
 
 ### Differences among traditions

@@ -52,7 +52,7 @@ The Gospels record questions about who Jesus was. In one scene, Peter's answer t
 >
 > Matthew 16:15-16 (BSB)
 
-Christians confess that Jesus is the Messiah of Israel and is also the Son of God in a unique sense, truly God and truly human. The development of this confession is described in the article on Christology. Scholars of history disagree on what Jesus said about himself and on how the early church's confession arose, and some hold that it grew out of his own claims and others that it developed after his death.
+Christians confess that Jesus is the Messiah of Israel and is also the Son of God in a unique sense, truly God and truly human. The development of this confession is described in the article on [Christology](/systematic-theology/christology/). Scholars of history disagree on what Jesus said about himself and on how the early church's confession arose, and some hold that it grew out of his own claims and others that it developed after his death.
 
 ### Death and resurrection
 
@@ -86,7 +86,7 @@ Since the eighteenth century, scholars have attempted to recover the "historical
 
 **Roman Judea and Galilee.** Jesus lived under the rule of Rome, in territories governed by local rulers and Roman officials. The time was one of political tension and of hope among many Jews for God's deliverance. The temple in Jerusalem was the center of worship.
 
-**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, creeds, and worship grew out of this proclamation, as described in the article on early Christianity.
+**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, creeds, and worship grew out of this proclamation, as described in the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
 **Later reflection.** The church's reflection on the person of Jesus led to the confession that he is both God and human, as expressed in the councils of the fourth and fifth centuries and in the creeds. In art, music, and literature, Jesus has been represented in countless ways across cultures, and he has been understood and used in many different ways in history, sometimes for ends that his followers have since regretted.
 

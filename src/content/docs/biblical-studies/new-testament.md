@@ -16,7 +16,7 @@ The New Testament is studied as a theological witness and as a body of ancient l
 
 ### Language and text
 
-The New Testament was written in Koine Greek, the common Greek of the eastern Mediterranean in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into Latin, Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on textual criticism of the Bible. Bruce Metzger's *The Text of the New Testament* is a standard account.
+The New Testament was written in Koine Greek, the common Greek of the eastern Mediterranean in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into Latin, Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.
 
 ### Contents
 
@@ -49,7 +49,7 @@ The writers of the New Testament books did not always identify themselves, and t
 - **The Gospel of John and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
 - **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.
 
-Christian tradition holds that the books were produced by the church under the guidance of the Holy Spirit and are the church's authoritative witness to Christ. How this relates to the findings of historical study is discussed in the article on Scripture and its authority.
+Christian tradition holds that the books were produced by the church under the guidance of the Holy Spirit and are the church's authoritative witness to Christ. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Major themes
 
@@ -77,7 +77,7 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 
 **Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were circulated widely early, as the letter of Paul to the Colossians shows.
 
-**Gathering of the collection.** Over the second to fourth centuries, the church recognized a group of writings as authoritative, and a list of twenty-seven books became standard. This process is described in the article on the biblical canon. The New Testament writers themselves began this process; the second letter of Peter, for example, refers to Paul's letters alongside "the rest of the Scriptures":
+**Gathering of the collection.** Over the second to fourth centuries, the church recognized a group of writings as authoritative, and a list of twenty-seven books became standard. This process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). The New Testament writers themselves began this process; the second letter of Peter, for example, refers to Paul's letters alongside "the rest of the Scriptures":
 
 > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
 >

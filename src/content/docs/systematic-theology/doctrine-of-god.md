@@ -67,7 +67,7 @@ Theologians describe God's character through attributes. Several schemes are use
   >
   > 1 John 4:8 (BSB)
 
-  How God's love and justice are related, and how they are expressed in the cross of Christ, are the subjects of the articles on the atonement and salvation.
+  How God's love and justice are related, and how they are expressed in the cross of Christ, are the subjects of the articles on [Atonement](/systematic-theology/atonement/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ### Divine simplicity and other classical themes
 
@@ -89,7 +89,7 @@ Twentieth-century and more recent theologians have debated whether the classical
 1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with creation in Christ or in love. Positions differ on whether this is compatible with God's changelessness.
 2. **God and time.** Is God timeless or everlasting?
 3. **Foreknowledge and freedom.** How divine knowledge of the future relates to human freedom is answered differently in Reformed, Arminian, Catholic, and open-theist accounts.
-4. **God and evil.** The question of why a good and powerful God permits evil is discussed in the article on the problem of evil.
+4. **God and evil.** The question of why a good and powerful God permits evil is planned as a separate article on the problem of evil.
 5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.
 
 ## Historical Context

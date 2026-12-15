@@ -51,7 +51,7 @@ Theology presupposes that God can be known, and most of the tradition holds that
 >
 > Hebrews 1:1-2 (BSB)
 
-John Calvin (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1). Many theologians outside the Reformed tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.
+John Calvin (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the Reformed tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.
 
 ### The main topics
 

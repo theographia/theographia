@@ -6,7 +6,7 @@ id: "THG-0078"
 
 ## Quick Summary
 
-Christology is the part of Christian theology that treats the person of Jesus Christ: who he is and how he is both God and human. Its central claim, expressed in the creeds and the decisions of the early councils, is that Jesus Christ is the eternal Son of God who became human, so that he is truly God and truly human in one person. A related subject, the work of Christ in saving humanity, is treated in the article on the atonement.
+Christology is the part of Christian theology that treats the person of Jesus Christ: who he is and how he is both God and human. Its central claim, expressed in the creeds and the decisions of the early councils, is that Jesus Christ is the eternal Son of God who became human, so that he is truly God and truly human in one person. A related subject, the work of Christ in saving humanity, is treated in the article on [Atonement](/systematic-theology/atonement/).
 
 The doctrine took shape through reflection on the New Testament and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, Catholic, Eastern Orthodox, and Protestant, accept these definitions. The Oriental Orthodox churches and the Church of the East did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
 

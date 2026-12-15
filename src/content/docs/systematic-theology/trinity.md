@@ -53,7 +53,7 @@ Christians point to several kinds of evidence in the New Testament.
 - **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of creation and the forgiveness of sins. The article on Christology describes these texts.
 - **The Old Testament.** Some Christian writers see hints of plurality in God in the Old Testament, and others hold that the doctrine is based on the New Testament revelation.
 
-How best to read these texts is part of what Christians and others discuss. The article on the doctrine of God treats the attributes of the one God.
+How best to read these texts is part of what Christians and others discuss. The article on [Doctrine of God](/systematic-theology/doctrine-of-god/) treats the attributes of the one God.
 
 ### Key terms
 

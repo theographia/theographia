@@ -10,7 +10,7 @@ In its first three centuries, Christianity grew from a small Jewish movement aro
 
 Our knowledge of this period rests on the New Testament, on the writings of early Christian authors, on the reports of non-Christian writers, and on inscriptions, buildings, and other physical remains. The evidence is uneven, and many questions about the earliest decades are debated. Historians also differ about how much diversity there was in the early church and how the church's later teaching relates to it.
 
-This article gives an outline of the period and notes the main points of discussion. It builds on [History of Christianity](/church-history/history-of-christianity/), and it is followed by the articles on later centuries.
+This article gives an outline of the period and notes the main points of discussion. It builds on [History of Christianity](/church-history/history-of-christianity/), and it is followed by further articles on later periods of church history, which are planned.
 
 ## Core Concepts
 
@@ -58,7 +58,7 @@ Traditions differ about how the Lord's Supper was understood and celebrated in t
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. Catholic, Orthodox, and some Protestant churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on ecclesiology treats the question.
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. Catholic, Orthodox, and some Protestant churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.
 
 ### Christians and the Roman Empire
 
@@ -74,7 +74,7 @@ Christian writers in this period addressed both the church and the wider world. 
 
 ### Scripture and canon
 
-During these centuries, Christians read the Jewish Scriptures in Greek and gathered the Gospels and the letters of the apostles. By the end of the period, the main outlines of the New Testament were clear, though the edges were still discussed. The process is described in the article on the biblical canon.
+During these centuries, Christians read the Jewish Scriptures in Greek and gathered the Gospels and the letters of the apostles. By the end of the period, the main outlines of the New Testament were clear, though the edges were still discussed. The process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).
 
 ### Disputed questions
 
