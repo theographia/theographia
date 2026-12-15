@@ -1,0 +1,135 @@
+---
+title: Grace
+description: An introduction to the Christian doctrine of grace, God's undeserved favor and gift in Christ, covering its biblical language, the debates between Augustine and Pelagius, and the differing accounts of grace among Catholic, Orthodox, Lutheran, Reformed, Wesleyan, and other traditions.
+id: "THG-0131"
+---
+
+## Quick Summary
+
+In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of Jesus Christ and the new life that he gives. The word translates the Greek *charis*, which has the sense of a gift freely given. Christians hold that salvation, and everything good in the Christian life, comes from God's initiative and not from human merit.
+
+All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in the church and the sacraments. These differences go back to the disputes in the early church over Pelagius and Augustine and to the divisions of the sixteenth-century Reformation.
+
+This article describes the biblical language, the main terms and distinctions, the history of the debates, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), and it is followed by the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+
+## Core Concepts
+
+### Grace in the Bible
+
+The Old Testament speaks of God's gracious dealings with Israel, with words that describe God as gracious and abounding in loving devotion, and the New Testament uses the word *charis* very widely, especially in the letters of Paul. Several texts are central.
+
+> For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
+>
+> Ephesians 2:8-9 (BSB)
+
+> And if it is by grace, then it is no longer by works. Otherwise, grace would no longer be grace.
+>
+> Romans 11:6 (BSB)
+
+The New Testament also says that grace is not only forgiveness but also power for life and a teacher of conduct:
+
+> For the grace of God has appeared, bringing salvation to everyone. It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age,
+>
+> Titus 2:11-12 (BSB)
+
+Paul tells of his own experience of grace as strength in weakness:
+
+> But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me.
+>
+> 2 Corinthians 12:9 (BSB)
+
+### Terms and distinctions
+
+The tradition has developed a number of terms, which different churches use in different ways.
+
+- **Common grace and saving grace.** Some traditions, especially the Reformed, distinguish the grace by which God gives good gifts to all people, such as rain, order, and conscience, from the grace that saves.
+- **Prevenient grace.** Grace that comes before and prepares the human will for faith. It is taught in Catholic and Wesleyan theology and in other traditions, though the term is used differently. In Wesleyan thought, prevenient grace is given to everyone and enables a free response, while in Reformed thought a similar idea is expressed by effectual calling.
+- **Operating and cooperating grace.** Augustine distinguished the grace that works to heal and move the will from the grace that works with the willing person. The distinction passed into medieval Western theology.
+- **Actual and habitual (sanctifying) grace.** Catholic theology distinguishes God's help in particular acts from the abiding gift of grace in the soul that makes the person holy and pleasing to God.
+- **Irresistible, resistible, and sufficient grace.** These terms are used in debates over whether human beings can reject the grace that God gives.
+- **Means of grace.** The channels God uses to give grace, such as the word, prayer, baptism, and the Lord's Supper. Traditions differ on how many there are and how they work.
+
+### Grace and human freedom
+
+The most contested question is how divine grace and human freedom and effort are related. In the early fifth century, the British monk Pelagius was understood by Augustine and others to teach that human beings can, by their natural capacities, choose good and keep God's commandments, and that grace is chiefly the instruction and example given in the law and in Christ. Augustine replied that because of sin human beings cannot turn to God by their own strength, and that even the beginning of faith is a gift. Several regional councils, and later the churches in East and West, rejected Pelagianism, and Augustine's teaching on grace shaped Western theology. Some later writers, called Semi-Pelagian by their critics, held that the first step of faith lies with the person, and the Council of Orange (529) rejected this view and affirmed the necessity of grace from the beginning, though without adopting Augustine's teaching on predestination.
+
+The major traditions have given different answers.
+
+- **Catholic teaching.** Grace is a supernatural gift that heals and elevates human nature. The Council of Trent taught that the beginning of conversion is the work of prevenient grace, that human beings are free to cooperate with it or reject it, and that justification involves an inner renewal and not only a declaration. Catholic theologians have disagreed among themselves, as in the debates between Dominicans and Jesuits in the sixteenth century, about how grace and freedom are related.
+- **Eastern Orthodox teaching.** The Orthodox tradition speaks of grace as the uncreated energies of God by which human beings are healed and drawn into communion with him, a process often called theosis or deification. It speaks of the cooperation, or *synergy*, of divine grace and human freedom, and it has generally not adopted Augustine's doctrine of original sin and predestination as it was developed in the West.
+- **Lutheran teaching.** Lutherans teach that sinners are justified by grace alone through faith alone, and that grace is God's favor and gift given in Christ. Faith itself is the work of the Holy Spirit through the word and the sacraments. Lutherans stress that grace can be resisted by sinners and that those who are saved owe it entirely to God.
+- **Reformed teaching.** The Reformed tradition, following Calvin, emphasizes the sovereignty of grace, teaching that God by grace chooses, calls, and preserves those whom he saves. The Synod of Dort (1618-1619) responded to the Arminians by affirming a set of teachings commonly summarized as total depravity, unconditional election, limited atonement, irresistible grace, and perseverance of the saints. Reformed theologians differ on details and on how the teaching should be presented.
+- **Arminian and Wesleyan teaching.** Jacobus Arminius and John Wesley taught that grace is freely offered to all and enables human beings to respond, but may be resisted, and that believers can fall away. Wesley stressed prevenient grace, justifying grace, and sanctifying grace, and the possibility of growth in holiness.
+- **Pentecostal and charismatic traditions** share the stress on grace and add an emphasis on the presence and gifts of the Holy Spirit.
+
+### Grace and works
+
+The question of whether salvation is by grace or by works is central to the Protestant and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on salvation. In 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.
+
+### Grace and the church
+
+Most traditions teach that grace is given through the life of the church, in the preaching of the word, in prayer, and in the sacraments. Catholic and Orthodox teaching holds that the sacraments confer grace, and the Catholic doctrine of the sacraments describes them as efficacious signs of grace. Protestant churches differ, with Lutherans and Anglicans holding that the sacraments are means of grace, and some other Protestant groups holding that they are primarily signs and acts of obedience. The articles on the sacraments will describe these differences.
+
+### Disputed questions
+
+1. **Monergism and synergism.** Whether God alone works in conversion, or God and the human being cooperate, is the main division between Reformed and Lutheran teaching on one side and Catholic, Orthodox, and Arminian teaching on the other, though each tradition qualifies the terms.
+2. **Predestination.** Whether grace is given to all or to the elect is discussed in the article on salvation and election.
+3. **Grace and nature.** Whether grace builds on nature or contradicts it, and how far human beings can know God without grace, is discussed.
+4. **Cheap grace.** Dietrich Bonhoeffer's criticism of the use of grace as an excuse for a lack of discipleship has been widely taken up, and Christians of all traditions have said that grace and obedience belong together.
+
+## Historical Context
+
+**The Bible and the early church.** Paul's letters present grace as central to the gospel and as the basis for the inclusion of the gentiles. The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.
+
+**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.
+
+**The Middle Ages.** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.
+
+**The Reformation.** Luther rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.
+
+**The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of grace. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Ephesians 2:8-9.** Saved by grace through faith, as a gift of God.
+- **Romans 11:6.** Grace and works as incompatible grounds.
+- **Titus 2:11-12.** The grace of God that appears, brings salvation, and instructs.
+- **2 Corinthians 12:9.** God's grace is sufficient.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Christology](/systematic-theology/christology/)
+- Letter to the Romans
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**Traditions and confessions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and primary texts**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
