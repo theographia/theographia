@@ -1,0 +1,127 @@
+---
+title: Eschatology
+description: An introduction to the Christian doctrine of the last things, covering the biblical hope of resurrection, judgment, and the new creation, the traditional topics of death, intermediate state, return of Christ, heaven, and hell, and the differing views of Catholic, Orthodox, and Protestant traditions, including millennial interpretations.
+id: "THG-0191"
+---
+
+## Quick Summary
+
+Eschatology is the part of Christian theology that treats the last things: death, the final destiny of individuals, the return of Christ, the resurrection of the dead, the judgment, and the renewal of all creation. The name comes from the Greek *eschaton*, which means the end or the last.
+
+Christians hold, in all the major traditions, that history is moving toward a goal that God will bring about, that Jesus Christ will return, that the dead will be raised, and that God will judge the world and make all things new. They differ on the order and nature of these events, on the state of the dead before the resurrection, on the fate of those who do not believe, and on how to read the symbolic language of books such as Daniel and Revelation.
+
+This article describes the biblical hope, the traditional topics, and the main interpretations, and it presents the traditions on their own terms. It builds on [Christian Theology](/systematic-theology/christian-theology/) and the article on the [New Testament](/biblical-studies/new-testament/).
+
+## Core Concepts
+
+### The biblical hope
+
+The Old Testament looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
+
+The New Testament sets out the hope for the renewal of creation in vivid images.
+
+> Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more. I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband. And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”
+>
+> Revelation 21:1-4 (BSB)
+
+Paul describes the destruction of death as the last stage of Christ's victory.
+
+> The last enemy to be destroyed is death.
+>
+> 1 Corinthians 15:26 (BSB)
+
+### Death and the intermediate state
+
+Christians have held different views on what happens between a person's death and the resurrection. The Catholic Church teaches that the soul is judged at death, and that those who die in grace but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most Protestant churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
+
+### The return of Christ
+
+All the major traditions confess that Jesus will come again. The New Testament speaks of this as a visible and public event.
+
+> For the Lord Himself will descend from heaven with a loud command, with the voice of an archangel, and with the trumpet of God, and the dead in Christ will be the first to rise. After that, we who are alive and remain will be caught up together with them in the clouds to meet the Lord in the air. And so we will always be with the Lord.
+>
+> 1 Thessalonians 4:16-17 (BSB)
+
+The New Testament also teaches that the time is not known.
+
+> No one knows about that day or hour, not even the angels in heaven, nor the Son, but only the Father.
+>
+> Matthew 24:36 (BSB)
+
+Christians have drawn two lessons from this saying. The first is that the church should be ready and watchful. The second is that predictions of the date have a long record of failure and have been regarded by the major traditions as contrary to Jesus's teaching.
+
+### Resurrection and judgment
+
+The Apostles' Creed and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.
+
+### Heaven, hell, and final destiny
+
+The traditions agree that the final hope is life with God. Many understand it as life in a renewed creation and not only as a departure to a heavenly place, a view that has been emphasized in much recent biblical theology. On the destiny of those who reject God, the main positions are these.
+
+- **Eternal conscious punishment.** This has been the majority view in Catholic, Orthodox, and Protestant teaching, which holds that hell is a final and lasting state. The traditions differ in describing its nature.
+- **Annihilationism, or conditional immortality.** Some Christians, including some evangelical theologians, hold that the unrepentant will cease to exist, and that only those given eternal life will live forever.
+- **Universal reconciliation.** Some Christians, in both ancient and modern times, hope or teach that God will in the end bring all to salvation. Origen is often named in this connection, and his views were later condemned. The Orthodox writer Gregory of Nyssa is also cited. The major churches have not accepted universalism as doctrine, though Catholic and Orthodox writers have spoken of the hope that all may be saved.
+
+### Millennial views
+
+The book of Revelation speaks of a reign of Christ for a thousand years. Christians have interpreted this in several ways, and the views are usually grouped as follows.
+
+- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. This is the view of the Catholic and Orthodox churches and of the main Lutheran and Reformed confessions.
+- **Postmillennialism.** The gospel will bring a period of blessing on earth, and Christ will return after it.
+- **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.
+
+Each view is held by serious interpreters who appeal to the same texts. Christians have often regarded the question as one on which they can disagree without dividing, while holding the central confession of Christ's return in common.
+
+## Historical Context
+
+**The Old Testament and the Second Temple period.** Jewish writings of the centuries before Jesus developed hopes of resurrection, judgment, and a coming kingdom, often in apocalyptic writings that use symbolic visions. Historians use this background to read the New Testament.
+
+**The early church.** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of Augustine, the amillennial reading became general in the West.
+
+**The Middle Ages.** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.
+
+**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.
+
+**The modern period.** Modern biblical scholars, among them Albert Schweitzer, argued that the preaching of Jesus was thoroughly eschatological, which led to a lasting discussion of how far Jesus expected an imminent end. Theologians in the twentieth century, such as Jürgen Moltmann, renewed attention to hope as central to Christian faith. Christians continue to debate how to read prophecy and what the hope means for the care of the earth and the pursuit of justice.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of the last things. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Revelation 21:1-4.** A new heaven and new earth.
+- **1 Corinthians 15:26.** Death as the last enemy.
+- **1 Thessalonians 4:16-17.** The Lord's descent and the resurrection of the dead in Christ.
+- **Matthew 24:36.** The day and hour are known only to the Father.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- Book of Revelation
+- Second Coming of Christ
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**Traditions and confessions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and primary texts**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
