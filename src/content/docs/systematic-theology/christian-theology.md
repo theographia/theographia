@@ -129,10 +129,10 @@ The passages below are among those most often cited for the nature and purpose o
 
 ## Related Articles
 
-The following articles are planned and are listed by title. They will become links as they are published.
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Biblical Studies: Scope and Methods
-- History of Christianity
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- [History of Christianity](/church-history/history-of-christianity/)
 - Biblical Theology
 - Biblical Interpretation (Hermeneutics)
 
