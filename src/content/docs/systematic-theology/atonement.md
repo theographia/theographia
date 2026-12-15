@@ -1,0 +1,146 @@
+---
+title: Atonement
+description: An introduction to the Christian doctrine of the atonement, the teaching about how the life, death, and resurrection of Jesus Christ reconcile humanity to God, covering the biblical language, the main historical models, and the differences among traditions.
+id: "THG-0080"
+---
+
+## Quick Summary
+
+The atonement is the Christian teaching about how the death of Jesus Christ, with his life and resurrection, accomplishes the reconciliation of human beings to God and the forgiveness of sins. The English word comes from "at-one-ment," meaning to bring into unity. Christians hold that Christ's death was the means by which God overcame the separation caused by sin, and they have used several images and models to explain it.
+
+The church has never defined a single theory of how the atonement works in the way that it defined the doctrines of the Trinity and the person of Christ. The creeds confess that Christ died "for us" and "for our salvation," and traditions have explained this in different ways, often drawing on different biblical images: sacrifice, ransom, victory over evil powers, satisfaction of justice, substitution, reconciliation, and moral and spiritual example. Most scholars and theologians hold that these models are complementary and each captures part of what the New Testament says.
+
+This article describes the biblical language, the principal models and their history, the differences among traditions, and the main questions in contemporary discussion. It builds on [Christology](/systematic-theology/christology/), and it prepares for the articles on grace and salvation.
+
+## Core Concepts
+
+### The biblical language
+
+The New Testament speaks of the meaning of Christ's death in many ways and does not present a single theory. The main images and their sources include the following.
+
+- **Ransom.** Jesus describes his mission in these terms:
+
+  > For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”
+  >
+  > Mark 10:45 (BSB)
+
+- **Suffering servant and bearing sin.** The New Testament writers read the suffering servant of Isaiah as foretelling the death of Christ:
+
+  > But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all.
+  >
+  > Isaiah 53:5-6 (BSB)
+
+- **Atoning sacrifice and justification.** Paul speaks of redemption and of God's presenting Christ as an atoning sacrifice, and the first letter of John uses similar terms:
+
+  > for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus. God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand.
+  >
+  > Romans 3:23-25 (BSB)
+
+  > He Himself is the atoning sacrifice for our sins, and not only for ours but also for the sins of the whole world.
+  >
+  > 1 John 2:2 (BSB)
+
+  The Greek word translated "atoning sacrifice" in these verses, *hilastērion* or a related term, is also translated "propitiation" or "expiation" in other versions, and scholars and traditions differ on whether it means the turning away of God's wrath, the removal of sin, or both.
+
+- **Reconciliation.** Paul speaks of God's action to restore a broken relationship:
+
+  > that God was reconciling the world to Himself in Christ, not counting men’s trespasses against them. And He has committed to us the message of reconciliation.
+  >
+  > 2 Corinthians 5:19 (BSB)
+
+- **Victory over the powers.** The letter to the Colossians describes the cross as a triumph:
+
+  > And having disarmed the powers and authorities, He made a public spectacle of them, triumphing over them by the cross.
+  >
+  > Colossians 2:15 (BSB)
+
+### The main models
+
+The following models are often distinguished. Each is named by later writers, and the divisions are not sharp. Many theologians, ancient and modern, combine them.
+
+- **Ransom and Christus Victor.** In the early church, many writers described Christ's death as a ransom or as a victory over sin, death, and the devil. Irenaeus spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and Origen and Gregory of Nyssa used the image of a ransom. In the twentieth century, the Swedish theologian Gustaf Aulén called this the "classic" view and named it *Christus Victor*, and it is especially influential in the Eastern Orthodox tradition. Some early formulations of the ransom theory, in which the ransom is paid to the devil, were criticized by later theologians, and the details are discussed.
+- **Satisfaction.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* that sin dishonors God, that human beings cannot repay what is owed, and that the God-man alone can make satisfaction on their behalf. The idea of satisfaction was developed by Thomas Aquinas and became central in Western Catholic thought.
+- **Penal substitution.** The Reformers, particularly John Calvin, taught that Christ bore in his own person the penalty that sin deserves, in the place of sinners, so that God's justice and mercy are both upheld. This is held by many Protestants, especially in the Reformed and evangelical traditions, and it is the most debated model today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son.
+- **Moral influence or exemplar.** Peter Abelard, in the twelfth century, taught that Christ's death shows God's love and so moves human beings to love in return. This view was important in modern liberal theology, and others have argued that it is insufficient by itself.
+- **Other models.** These include the *governmental* theory associated with Hugo Grotius, according to which Christ's death upholds the moral order of God's government, and the views of various modern theologians who stress Christ's solidarity with the suffering, such as in liberation theology, or the cross as a critique of violence.
+
+### The scope and effect of the atonement
+
+Traditions disagree on several related questions.
+
+- **For whom did Christ die?** Some Reformed theologians hold that Christ died effectively for the elect, a position called limited or particular atonement. Others, including Lutherans, Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Many Reformed theologians distinguish its sufficiency for all from its efficacy for the elect.
+- **How is it applied?** Churches differ on how the benefits of Christ's work come to individuals, whether by faith, the sacraments, or both. These questions belong to the article on salvation.
+- **The role of the resurrection.** Most traditions stress that the death of Christ cannot be separated from his resurrection and ascension, and that the resurrection is God's vindication of the cross and the beginning of the new creation. The Eastern tradition places special emphasis on it.
+
+### Differences among traditions
+
+- **Catholic teaching** draws on the satisfaction tradition of Anselm and Aquinas, and on the language of sacrifice, in the Eucharist as the re-presentation of Christ's sacrifice. It does not require one theory.
+- **Eastern Orthodox teaching** emphasizes the incarnation, the victory over death and the devil, and the healing and deification of humanity. Orthodox theologians have often been critical of the penal substitution model, though some Orthodox writers use the language of sacrifice and redemption.
+- **Protestant churches** typically stress that Christ's death was a sacrifice and a substitute for sinners. Lutherans hold to a strong view of Christ as victor and as substitute, and Reformed theology gives particular weight to penal substitution. Other Protestant groups, including Anabaptists and some Wesleyan and liberal writers, have stressed other models.
+
+### Disputed questions
+
+1. **Is one model primary?** Some theologians hold that one image is the center of the biblical witness, and others hold that no single model can be.
+2. **God's wrath and justice.** How the New Testament language of wrath, propitiation, and justice should be understood is debated.
+3. **The violence of the cross.** Some contemporary theologians, including feminist and womanist writers, have asked whether theories of the atonement can encourage the acceptance of suffering or violence, and others have defended traditional models against this charge.
+4. **Is the death of Christ necessary?** Anselm argued that it was, and others, such as Aquinas, held that God could have saved in other ways, though the cross was fitting.
+
+## Historical Context
+
+**The New Testament.** The earliest Christian writings already state that Christ died for sins "according to the Scriptures," and the New Testament uses many images from the Old Testament sacrificial system, from the language of slavery and redemption, and from the courts and the battlefield.
+
+**The early church.** The Fathers, East and West, spoke of redemption, ransom, recapitulation, and victory. Athanasius, in his work on the incarnation, stressed that the Word became human to restore humanity and overcome death, and Augustine taught that Christ is both priest and sacrifice and the mediator who reconciles.
+
+**The Middle Ages.** Anselm's satisfaction theory is a landmark, and Abelard's emphasis on love was a response. Aquinas wove them into a fuller account.
+
+**The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.
+
+**The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories, the recovery of Christus Victor by Aulén, and new emphases on the solidarity of Christ with the oppressed. Recent scholarship in biblical studies and systematic theology has emphasized the plurality of images.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of the atonement. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Mark 10:45.** The Son of Man gives his life as a ransom for many.
+- **Isaiah 53:5-6.** The suffering servant pierced for our transgressions.
+- **Romans 3:23-25.** Redemption and the atoning sacrifice in Christ.
+- **2 Corinthians 5:19.** God reconciling the world to himself in Christ.
+- **Colossians 2:15.** Victory over the powers by the cross.
+- **1 John 2:2.** Christ as the atoning sacrifice for the sins of the whole world.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- Satisfaction Theory of Atonement
+- Penal Substitutionary Atonement
+- Christus Victor
+- [Christology](/systematic-theology/christology/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**History and traditions**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**Primary texts and reference**
+
+- Thomas Aquinas. *Summa Theologica*, III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
