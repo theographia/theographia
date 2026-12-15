@@ -1,0 +1,137 @@
+---
+title: Christian Ethics
+description: An introduction to Christian ethics, covering its biblical sources in the law, the prophets, and the teaching of Jesus, the main approaches to moral reasoning, the place of love, virtue, and natural law, and the differing accounts of the moral life in Catholic, Orthodox, and Protestant traditions.
+id: "THG-0208"
+---
+
+## Quick Summary
+
+Christian ethics is the study of how Christians understand the good life and right action in the light of faith in God. It asks what God requires, how Scripture and the church's tradition guide conduct, how reason and conscience are used, and how the moral life is related to grace, the church, and the world.
+
+All Christian traditions teach that the moral life is a response to what God has done in Christ, and that love of God and neighbor is its center. They differ on the sources of moral knowledge, on the place of natural law and reason alongside Scripture, on how rules, virtues, and consequences are to be weighed, and on particular questions that divide Christians, such as war, wealth, sexuality, and the taking of life. This article describes the sources and approaches and does not argue for a position on the contested questions.
+
+It builds on [Christian Theology](/systematic-theology/christian-theology/).
+
+## Core Concepts
+
+### Biblical sources
+
+The Old Testament gives the law, including the Ten Commandments, which begin with a statement of who God is and what he has done.
+
+> And God spoke all these words: “I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me.
+>
+> Exodus 20:1-3 (BSB)
+
+The prophets summarize what God asks in terms of justice and humility.
+
+> He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?
+>
+> Micah 6:8 (BSB)
+
+In the Gospels, Jesus names two commandments as the heart of the law.
+
+> Jesus declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’ This is the first and greatest commandment. And the second is like it: ‘Love your neighbor as yourself.’ All the Law and the Prophets hang on these two commandments.”
+>
+> Matthew 22:37-40 (BSB)
+
+The Sermon on the Mount, in Matthew 5 to 7, gathers much of Jesus's moral teaching, including his teaching on love of enemies.
+
+> You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’ But I tell you, love your enemies and pray for those who persecute you,
+>
+> Matthew 5:43-44 (BSB)
+
+The letters of the New Testament connect the moral life with the gospel. Paul, for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person.
+
+> Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
+>
+> Romans 12:1-2 (BSB)
+
+### Approaches to moral reasoning
+
+Christian ethicists have used several approaches, often in combination.
+
+- **Command and law.** Ethics is obedience to God's revealed commands, found in Scripture and applied by the church. Divine command ethics stresses that the moral law rests on God's will.
+- **Natural law.** Thomas Aquinas and the Catholic tradition teach that God has made a moral order accessible to human reason, so that all people can know basic goods and duties, and that this natural law is completed by divine law and grace. Some Protestant traditions accept a version of natural law, and others, following Karl Barth, have been critical of it.
+- **Virtue.** Drawing on Aristotle and the New Testament, many traditions describe the moral life as the formation of character. They speak of the cardinal virtues, prudence, justice, courage, and temperance, and of the theological virtues of faith, hope, and love. In recent decades, Protestant and Catholic ethicists have both returned to virtue, with some stressing that character is formed within the church's worship and practices.
+- **Love and consequences.** Some ethicists make love the one principle, and ask what action best serves the neighbor. Critics reply that love needs content from Scripture and tradition, and that the approach can neglect rules and the rights of individuals.
+- **Discipleship and witness.** Writers such as Dietrich Bonhoeffer and Stanley Hauerwas have stressed that Christian ethics is shaped by following Jesus and by the life of the church, and not mainly by general principles. These writers are in different traditions and are not always in agreement.
+
+### Grace and the moral life
+
+The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The Lutheran tradition distinguishes law and gospel and holds that good works are the fruit of faith. The Reformed tradition speaks of the law as a guide to the grateful life of believers. The Wesleyan tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+
+### Sources of moral knowledge
+
+Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law. Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the Fathers, and the life of the church. The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+
+### Areas of moral concern
+
+The traditions have developed teaching on many areas of life. The most discussed include the following.
+
+- **Life and death.** Questions of abortion, euthanasia, and the use of medical technology, on which the Catholic and Orthodox churches and many Protestant churches hold that human life is to be protected from conception to natural death, while other Protestant churches and Christians hold a range of other positions.
+- **War and peace.** Christians have held three main positions: pacifism, which rejects violence, the just war tradition, which sets conditions under which force may be used, and, in some periods, the crusade. Early Christian writers were more often critical of military service, and the just war theory was developed by Augustine and later writers. The historic peace churches, such as the Mennonites and Quakers, hold to nonviolence.
+- **Wealth and poverty.** The Bible speaks often of care for the poor and warns about riches. Traditions differ on how this applies to economic life and to the role of the state.
+- **Sexuality, marriage, and family.** The churches have historically taught that sexual relations belong within marriage between a man and a woman, a teaching still held by the Catholic and Orthodox churches and many Protestant churches. Some churches and Christians have in recent decades changed their teaching on questions of divorce, contraception, and same-sex relationships, and these are among the most disputed matters between and within denominations.
+- **Church and state.** Christians have taught obedience to authority and also the right to resist injustice, and the traditions give varied accounts of how the church should relate to political life.
+- **Creation and the environment.** Christians increasingly speak of care for creation as a moral duty, based on the doctrine of [Creation](/systematic-theology/creation/).
+
+### Disputed questions
+
+1. **Whether there is a distinctively Christian ethics** or whether Christians share a common human morality, with faith adding motive and power.
+2. **The relation of law and gospel,** and whether the commands of the Old Testament still bind Christians. The tradition has often distinguished moral, ceremonial, and civil law.
+3. **The place of the church's teaching authority** against the individual conscience.
+4. **How far Christians should seek to shape public life** and by what means.
+
+## Historical Context
+
+**The early church.** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.
+
+**Augustine and the Middle Ages.** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.
+
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Anabaptists emphasized discipleship, nonviolence, and the separation of the church from the state.
+
+**The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.
+
+## Key Scripture References
+
+The passages below are among those most often cited in Christian ethics. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Exodus 20:1-3.** The opening of the Ten Commandments.
+- **Micah 6:8.** To act justly, love mercy, and walk humbly.
+- **Matthew 22:37-40.** The two great commandments.
+- **Matthew 5:43-44.** Love of enemies.
+- **Romans 12:1-2.** A life offered to God and a renewed mind.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- Sermon on the Mount
+- Christian Social Teaching
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**Traditions and confessions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and primary texts**
+
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
