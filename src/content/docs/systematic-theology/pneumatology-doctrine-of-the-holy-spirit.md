@@ -1,0 +1,132 @@
+---
+title: "Pneumatology (Doctrine of the Holy Spirit)"
+description: An introduction to the Christian doctrine of the Holy Spirit, covering the biblical witness, the Spirit's place in the Trinity, the Filioque dispute between East and West, the Spirit's work in the church and in the believer, and the differing emphases of Catholic, Orthodox, Protestant, and Pentecostal traditions.
+id: "THG-0101"
+---
+
+## Quick Summary
+
+Pneumatology is the part of Christian theology that treats the Holy Spirit: who the Spirit is, how the Spirit is related to the Father and the Son, and what the Spirit does in creation, in the church, and in the lives of believers. The name comes from the Greek *pneuma*, which means breath, wind, or spirit.
+
+The historic churches confess the Holy Spirit as the third person of the Trinity, worshiped and glorified together with the Father and the Son. The great majority of Christians hold this, and they differ on how the Spirit is related to the Son within the life of God, on how the Spirit works through the church and its sacraments, and on how far the Spirit's gifts are to be expected in ordinary church life today.
+
+This article describes the biblical witness, the main points of doctrine, the history of the debates, and the positions of the major traditions. It presupposes [Christian Theology](/systematic-theology/christian-theology/) and the article on the [Trinity](/systematic-theology/trinity/).
+
+## Core Concepts
+
+### The Spirit in the Bible
+
+The Old Testament speaks of the Spirit of God as present at creation, as empowering prophets, judges, and craftsmen, and as promised to all God's people in the age to come.
+
+> Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters.
+>
+> Genesis 1:2 (BSB)
+
+The New Testament speaks of the Spirit's work in the conception and baptism of Jesus, in his ministry, and, after his resurrection, in the church. In the Gospel of John, Jesus promises the Spirit as one who will continue his teaching.
+
+> But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all things and will remind you of everything I have told you.
+>
+> John 14:26 (BSB)
+
+The coming of the Spirit on the first Christians is described in the book of Acts.
+
+> When the day of Pentecost came, they were all together in one place. Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting. They saw tongues like flames of fire that separated and came to rest on each of them. And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
+>
+> Acts 2:1-4 (BSB)
+
+The letters of Paul describe the Spirit as the one who dwells in believers, who produces Christian character, and who gives varied gifts to the church.
+
+> But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.
+>
+> Galatians 5:22-23 (BSB)
+
+> There are different gifts, but the same Spirit. There are different ministries, but the same Lord. There are different ways of working, but the same God works all things in all people. Now to each one the manifestation of the Spirit is given for the common good.
+>
+> 1 Corinthians 12:4-7 (BSB)
+
+### The Spirit as a person
+
+Christians generally teach that the Spirit is not an impersonal force but a divine person. Reasons given include the language of the New Testament, in which the Spirit teaches, speaks, intercedes, and can be grieved, and the baptismal formula and benedictions that name the Spirit together with the Father and the Son. The article on the [Trinity](/systematic-theology/trinity/) describes how the church came to speak of one God in three persons. Some groups, including Unitarians and Jehovah's Witnesses, do not accept this teaching and understand the Spirit differently, for instance as God's active power. The historic churches regard the personal and divine status of the Spirit as part of the faith of the church.
+
+### The Spirit and the Trinity
+
+The Nicene Creed in its later form, associated with the Council of Constantinople in 381, confesses the Spirit as Lord and giver of life, as proceeding from the Father, and as worshiped and glorified together with the Father and the Son. The creed does not say more on how the Spirit is related to the Son. The theologians of the fourth century, among them Athanasius and the Cappadocian Fathers, argued that the Spirit shares the one divine nature, and the doctrine of the Trinity took its classical form in these debates.
+
+### The Filioque
+
+The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the Catholic and most Protestant churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.
+
+### The work of the Spirit
+
+Christian teaching describes the Spirit's work under several headings, which the traditions weigh differently.
+
+- **Creation and providence.** The Spirit is the giver of life and is active in all of creation.
+- **Inspiration.** The church confesses that the Spirit spoke through the prophets and inspired the Scriptures, as discussed in the articles on [Revelation](/systematic-theology/revelation/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+- **Christ.** The Spirit is bound to the person and work of Jesus Christ, as the one by whom he was conceived and anointed, and who applies his work to believers. Some theologians speak of a "Spirit Christology" that gives the Spirit a larger place in the account of Jesus's life.
+- **Salvation.** The Spirit brings people to faith, unites them to Christ, and makes them holy. The traditions differ on the order and nature of these actions, as the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and the article on [Grace](/systematic-theology/grace/) explain.
+- **The church.** The Spirit is said to form, gather, guide, and empower the church, to give gifts for ministry, and to be present in worship and the sacraments.
+- **The last things.** The Spirit is spoken of in the New Testament as the first installment or pledge of the age to come.
+
+### Gifts of the Spirit
+
+The New Testament lists gifts such as teaching, service, prophecy, healing, and speaking in tongues. Christians differ on whether all of these gifts are meant to be present throughout the history of the church. Some traditions, often called cessationist, hold that certain miraculous gifts were given for the age of the apostles and ceased. Pentecostal and charismatic churches hold that all the gifts are available today, and they often teach a distinct experience of being filled with the Spirit, sometimes called baptism in the Spirit, which they understand in different ways. Catholic, Orthodox, and many other Protestant churches hold that the Spirit continues to give varied gifts to the church, without this particular teaching. All agree that, according to the New Testament, gifts are for the common good and are to be tested and ordered by love.
+
+## Historical Context
+
+**The New Testament and the early church.** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
+
+**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.
+
+**East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.
+
+**The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical Reformation groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.
+
+**Revival and Pentecostalism.** Wesleyan and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.
+
+**The twentieth century and after.** Catholic and Protestant theologians renewed attention to the Spirit, and ecumenical conversations have returned to the Filioque. Orthodox theology has also given the Spirit a central place in its account of the church and of deification.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of the Holy Spirit. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Genesis 1:2.** The Spirit of God at creation.
+- **John 14:26.** The Advocate sent by the Father in the name of Jesus.
+- **Acts 2:1-4.** The Spirit comes at Pentecost.
+- **Galatians 5:22-23.** The fruit of the Spirit.
+- **1 Corinthians 12:4-7.** Varied gifts from the same Spirit for the common good.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Trinity](/systematic-theology/trinity/)
+- Holy Spirit in Luke–Acts
+- The Filioque
+- Pentecostal and Charismatic Christianity
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**Traditions and confessions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and primary texts**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
