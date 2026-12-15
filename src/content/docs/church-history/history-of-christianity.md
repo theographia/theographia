@@ -1,0 +1,122 @@
+---
+title: History of Christianity
+description: A survey of Christian history from the first followers of Jesus to the present, covering the major periods, divisions, movements, and the ways historians and traditions tell the story.
+id: "THG-0228"
+---
+
+## Quick Summary
+
+Christianity began in the first century among Jewish followers of Jesus of Nazareth in Roman Judea. Within a few generations it had spread through the cities of the Roman Empire and beyond, and in the following centuries it became a majority religion in Europe, took root in Africa and Asia, and, through migration, mission, and conquest, spread to nearly every part of the world. Today it is the largest religion by number of adherents, with its numerical center increasingly in Africa, Latin America, and Asia.
+
+The story has several turning points that this article follows: the formation of the early church, the age of the councils and the church's relation to the Roman state, the long development of Eastern and Western Christianity and their separation, the Reformation and the division of Western Christianity, the age of missions and modern encounters with science and politics, and the shift of Christianity's center to the global South.
+
+Christian history is told in different ways. Churches tell it as the history of a community of faith with its own sense of continuity and authority, and historians tell it using the methods of the discipline, which are the same for every subject. This article tries to say what each tradition holds and what historians can show, and to mark where they differ.
+
+## Core Concepts
+
+### Periods and their names
+
+Historians divide Christian history into periods, and the divisions are conveniences that vary by author. A common outline is:
+
+- **Early Christianity** (first to early fourth century): the apostles and their successors, the writing of the New Testament, growth under Roman rule, and periods of local and empire-wide persecution.
+- **Late antiquity** (fourth to seventh centuries): the church's new legal standing in the Roman Empire, the great councils, the rise of monasticism, and the development of creeds.
+- **The Middle Ages** (roughly the seventh to the fifteenth centuries): the growth of Western Latin Christendom, the Byzantine world, the monastic and scholastic traditions, the Crusades, and the separation of East and West.
+- **The Reformation and early modern period** (sixteenth and seventeenth centuries): the Protestant and Catholic reforms, the wars of religion, and early overseas missions.
+- **The modern period** (eighteenth century to the present): the Enlightenment, revivals, the modern missionary movement, secularization in parts of the world, ecumenical efforts, and the growth of Christianity outside Europe and North America.
+
+Some historians prefer to avoid a single line of "progress" or "decline" and to write instead about many Christianities that developed in different places at the same time. That emphasis is useful for understanding the Church of the East, Ethiopian Christianity, and other communities that are often left out of accounts centered on Rome and Western Europe.
+
+### How the story is told
+
+Churches have long told their own histories. For many believers, the history of the church is bound up with a claim about God's guidance and about the continuity of the apostolic faith. Catholic and Orthodox accounts typically stress unbroken continuity of teaching and succession. Protestant accounts often stress recovery of the apostolic message after periods of error. Historians who write without such commitments use evidence, argument, and comparison in the same way as for any other topic, and they often reach conclusions that traditions do not draw for themselves.
+
+Readers will find that the same event can be described very differently. The conversion of the emperor Constantine, the separation of the Eastern and Western churches, and the Reformation are all described in sharply contrasting ways depending on the author's tradition, and each has produced a large body of scholarship. This encyclopedia aims to state these accounts in terms their own supporters would accept.
+
+### Recurring themes
+
+Several questions run through the whole history.
+
+- **Unity and division.** How are Christians to be one, and what counts as legitimate diversity? The creeds, the councils, and the great schisms are all answers to this question and its failures.
+- **Church and political power.** The relation of the church to emperors, kings, and states has ranged from persecution to establishment to separation.
+- **Authority.** The roles of Scripture, tradition, bishops, councils, and individual conscience have been argued over in every age.
+- **Mission and culture.** Christianity has moved across languages and cultures, and each movement has led to translation, adaptation, and sometimes conflict.
+- **Faith and reason.** Christians have sought to relate their beliefs to philosophy, science, and the arts, with varied results.
+
+## Historical Context
+
+**Origins in the first century.** Christianity began with the followers of Jesus after his crucifixion in Roman Judea. The New Testament presents the early movement as spreading outward from Jerusalem, and the book of Acts frames that growth with a commission given before Jesus's ascension:
+
+> But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”
+>
+> Acts 1:8 (BSB)
+
+The same book reports that the name "Christian" first arose in the Syrian city of Antioch:
+
+> and when he found him, he brought him back to Antioch. So for a full year they met together with the church and taught large numbers of people. The disciples were first called Christians at Antioch.
+>
+> Acts 11:26 (BSB)
+
+The apostle Paul's letters, among the earliest Christian writings that survive, show congregations in cities of the eastern Mediterranean and the questions that faced them, including how gentiles were to be included alongside Jewish believers. The relationship between the early Christian movement and Judaism, and the process by which the two came to be distinct religions, is a subject of continuing scholarly discussion.
+
+**The second and third centuries.** Christian communities grew in the cities of the Roman Empire and beyond. Writers known as the apostolic fathers and apologists wrote to instruct churches and to answer objections. Teachers such as Irenaeus argued against rival interpretations of the faith, and the churches developed shared statements of belief, forms of worship, and structures of leadership, in which bishops had a growing role. Christians were sometimes persecuted, in some regions and periods by local action and at times by imperial order. The extent and frequency of persecution are debated.
+
+**The fourth and fifth centuries.** The emperor Constantine's support for Christianity in the early fourth century changed the church's legal and social position, and later in the century Christianity became the favored religion of the empire. In this period, disputes over the Trinity and the person of Christ were addressed at the councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451). The Nicene Creed emerged from this process. Some churches did not accept Chalcedon, and their descendants form the Oriental Orthodox communion today. Monasticism grew from the deserts of Egypt and Syria into a movement across the church, and theologians such as Athanasius, the Cappadocians, Ambrose, Jerome, and Augustine shaped later teaching.
+
+**The early Middle Ages.** After the western part of the empire fragmented, the church in the West worked with new kingdoms and carried its mission to peoples across Europe, while the Eastern empire centered on Constantinople continued as the Byzantine world. Christianity also existed and grew outside the empire, in Persia and beyond in the Church of the East, in Armenia, in Ethiopia, and in Nubia. From the seventh century, the rise of Islam brought most of the Middle East and North Africa under Muslim rule, and Christians there lived as minorities, a condition that continues in many places.
+
+**The high and later Middle Ages.** In the West, the papacy, monastic reform movements, cathedral schools, and universities shaped a distinctive Latin Christian culture, and scholastic theologians produced systematic works. The Crusades, military expeditions authorized by the pope, brought Western Christians into conflict with Muslims and, in 1204, with Eastern Christians at Constantinople. The separation of the Latin and Greek churches, often dated by a mutual excommunication in 1054, developed over a long period through disputes over papal authority, the wording of the creed, and other matters. In the East, Orthodox Christianity continued within the Byzantine tradition and spread among the Slavic peoples. Late medieval Europe also saw reform movements, calls for a council to reform the church, and a growing lay devotion.
+
+**The Reformation.** In the sixteenth century, Martin Luther's challenge to the practice and teaching of indulgences, beginning in 1517, grew into a broader movement. Luther, Ulrich Zwingli, John Calvin, and others in different regions, along with Anabaptists and the Church of England, established new church orders and confessions, and the Western church divided into Catholic and Protestant churches, which in turn took many forms. The Catholic Church responded with the reforming Council of Trent (1545-1563), with new religious orders such as the Jesuits, and with overseas missions. Warfare and political conflict followed in much of Europe, and by the middle of the seventeenth century a settlement of religious boundaries had been worked out in many places.
+
+**The early modern and modern periods.** From the eighteenth century, Christianity in Europe and its colonies faced the Enlightenment, historical criticism of the Bible, and new political orders that separated church and state in varying degrees. Pietism, Methodism, and the evangelical revivals renewed devotion, especially in the English-speaking world. The nineteenth century saw a large missionary expansion from Europe and North America, often entangled with colonial power, and the growth of indigenous churches that eventually led their own communities. In the twentieth century, Christians experienced severe persecution under some regimes, took part in world wars and in movements for and against social change, and entered the ecumenical movement. The Second Vatican Council (1962-1965) reshaped Catholic life, and Pentecostal and charismatic Christianity grew rapidly worldwide. Secularization reduced church participation in much of Western Europe, while Christianity grew in Africa, Latin America, and parts of Asia, so that most Christians now live in the global South.
+
+The book of Revelation closes the New Testament with a vision that Christians have often connected with the church's worldwide reach:
+
+> After this I looked and saw a multitude too large to count, from every nation and tribe and people and tongue, standing before the throne and before the Lamb. They were wearing white robes and holding palm branches in their hands.
+>
+> Revelation 7:9 (BSB)
+
+## Key Scripture References
+
+The passages below are among those often cited in accounts of the church's beginnings and spread. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Acts 1:8.** The commission to bear witness from Jerusalem to the ends of the earth.
+- **Acts 11:26.** The first use of the name "Christians" at Antioch.
+- **Revelation 7:9.** A multitude from every nation, tribe, people, and tongue.
+
+## Related Articles
+
+The following articles are planned and are listed by title. They will become links as they are published.
+
+- Acts of the Apostles
+- Early Christianity (First–Third Centuries)
+
+## Selected Bibliography
+
+The works below are standard surveys and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**General histories**
+
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. (UK edition; the US edition is titled *Christianity: The First Three Thousand Years*.)
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
+
+**Doctrine and creeds**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+
+**Reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Older works and primary texts**
+
+- Schaff, Philip. *History of the Christian Church*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/hcc1.html). A nineteenth-century work, useful as a source of primary-text references but not for current scholarly consensus.
+- Roberts, Alexander, and James Donaldson, eds. *Ante-Nicene Fathers*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/anf01.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
