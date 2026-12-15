@@ -1,0 +1,136 @@
+---
+title: "Early Christianity (First–Third Centuries)"
+description: A survey of the first three centuries of Christianity, covering the Jerusalem church, the mission to the gentiles, worship and organization, relations with Rome, the struggle over teaching, and the emergence of the church's shared rule of faith and Scriptures.
+id: "THG-0229"
+---
+
+## Quick Summary
+
+In its first three centuries, Christianity grew from a small Jewish movement around Jesus of Nazareth into a network of churches across the Roman Empire and beyond. The period begins with the first followers of Jesus in Jerusalem, includes the mission to non-Jews and the writing of the New Testament, and continues through two centuries in which Christians organized their communities, worshiped, argued over the true teaching, and lived as a minority religion that was sometimes tolerated and sometimes persecuted.
+
+Our knowledge of this period rests on the New Testament, on the writings of early Christian authors, on the reports of non-Christian writers, and on inscriptions, buildings, and other physical remains. The evidence is uneven, and many questions about the earliest decades are debated. Historians also differ about how much diversity there was in the early church and how the church's later teaching relates to it.
+
+This article gives an outline of the period and notes the main points of discussion. It builds on [History of Christianity](/church-history/history-of-christianity/), and it is followed by the articles on later centuries.
+
+## Core Concepts
+
+### Sources
+
+- **The New Testament.** The earliest and most important Christian sources are the letters of Paul and other writers, the Gospels, and the book of Acts, which tells of the church's early spread.
+- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as Clement of Rome and Ignatius of Antioch, are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
+- **Outside sources.** A few Roman and Jewish writers refer to Christians, and inscriptions and archaeological remains give further evidence of Christian life.
+
+### The Jerusalem church and the Jewish setting
+
+The first Christians were Jews who believed that Jesus was the Messiah and that God had raised him from the dead. Acts presents their community in Jerusalem as one of shared devotion:
+
+> They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.
+>
+> Acts 2:42 (BSB)
+
+The first believers continued to take part in the life of Judaism, and the relationship between the followers of Jesus and other Jews was close, and at times strained. How and when Christianity and Judaism came to be distinct religions is a subject of active scholarly discussion, and most historians describe it as a gradual process that took place at different rates in different places.
+
+### The mission to the gentiles
+
+The church soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of Moses:
+
+> It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: You must abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality. You will do well to avoid these things. Farewell.
+>
+> Acts 15:28-29 (BSB)
+
+Paul's letters present the unity of Jews and gentiles in Christ as central to the gospel:
+
+> There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.
+>
+> Galatians 3:28 (BSB)
+
+Christians differ in how they interpret these texts for questions of church life and society.
+
+### Worship and community
+
+Early Christians met in homes and later in buildings set aside for worship. Their gatherings included the reading of Scripture, teaching, prayer, singing, baptism, and the Lord's Supper. Paul recalls the tradition that he received about the meal:
+
+> For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.” For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.
+>
+> 1 Corinthians 11:23-26 (BSB)
+
+Traditions differ about how the Lord's Supper was understood and celebrated in this period and what it means. Early writers also describe Sunday as the day of worship, instruction of converts before baptism, care for the poor, and ethical standards that set Christians apart in their cities.
+
+### Organization and leadership
+
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. Catholic, Orthodox, and some Protestant churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on ecclesiology treats the question.
+
+### Christians and the Roman Empire
+
+Christians were often regarded with suspicion because they refused to take part in the worship of the gods and the emperor, and they were sometimes subject to local hostility and legal action. Some emperors ordered persecutions, and the third century saw empire-wide measures against Christians. Many Christians were killed for their faith and were honored as martyrs. Historians differ on how widespread and constant persecution was before the fourth century, and on the numbers affected, though they agree that Christians lived under real risk in many places and times.
+
+### Teaching, dissent, and the rule of faith
+
+From the beginning, Christians disagreed about the right understanding of Jesus and the gospel. In the second century, several movements and teachers were opposed by leaders of the main churches. These included Marcion, who rejected the Old Testament and parts of the New, various teachers commonly called Gnostic, who taught a secret knowledge and often a sharp division between the spiritual and material worlds, and the movement of Montanus, which stressed new prophecy. The main churches responded by appealing to the teaching received from the apostles, expressed in a summary called the *rule of faith*, to the Scriptures, and to the succession of teachers in the churches. Scholars debate how to describe this period, with some stressing early diversity and others stressing early continuity. Both emphases appear in the sources, and modern descriptions use terms such as "orthodoxy" and "heresy" with care.
+
+### Writers and thinkers
+
+Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of salvation from creation to redemption. Tertullian of Carthage wrote in Latin on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later theology.
+
+### Scripture and canon
+
+During these centuries, Christians read the Jewish Scriptures in Greek and gathered the Gospels and the letters of the apostles. By the end of the period, the main outlines of the New Testament were clear, though the edges were still discussed. The process is described in the article on the biblical canon.
+
+### Disputed questions
+
+1. **Continuity and diversity.** Whether early Christianity was a single movement with varied expressions or a group of different movements is debated.
+2. **Jewish Christianity.** The place of Jewish followers of Jesus who continued to observe the law, and their fate, are discussed.
+3. **Origins of church offices.** The development of the offices of bishop and elder is debated, with different traditions drawing different conclusions.
+4. **Extent of persecution.** Historians disagree about how systematic and widespread persecution was.
+5. **Numbers.** The size of the early Christian population and the rate of its growth are estimated in various ways, and the estimates are uncertain.
+
+## Historical Context
+
+**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to Judea, Samaria, Syria, Asia Minor, Greece, and Rome. Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.
+
+**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and Polycarp gave guidance on unity and teaching, and Christianity spread into Egypt, North Africa, Gaul, and the East.
+
+**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced empire-wide persecution under emperors such as Decius and Valerian, which was followed by a period of relative peace. The Christian community entered the fourth century as a significant presence in the Roman world.
+
+## Key Scripture References
+
+The passages below are among those most often cited in accounts of the early church. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Acts 2:42.** The devotion of the first believers.
+- **Acts 15:28-29.** The Jerusalem decision on gentile believers.
+- **Galatians 3:28.** Unity in Christ across social and ethnic lines.
+- **1 Corinthians 11:23-26.** The tradition of the Lord's Supper.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- The Apostolic Fathers
+- Acts of the Apostles
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Histories**
+
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. (UK edition.)
+
+**Doctrine and canon**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+
+**Primary texts and reference**
+
+- Roberts, Alexander, and James Donaldson, eds. *Ante-Nicene Fathers*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/anf01.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
