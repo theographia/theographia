@@ -50,7 +50,7 @@ The creation account in Genesis says repeatedly that what God made was good, and
 >
 > Genesis 1:31 (BSB)
 
-Christians hold that the material world is not evil in itself and that its flaws are the result of sin and its effects, not of the act of creation. This conviction underlies the Christian attitude toward the body, work, the sacraments, and care for the natural world. The article on the problem of evil discusses how the goodness of creation is related to the existence of evil.
+Christians hold that the material world is not evil in itself and that its flaws are the result of sin and its effects, not of the act of creation. This conviction underlies the Christian attitude toward the body, work, the sacraments, and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
 
 ### The distinction between Creator and creature
 
@@ -64,7 +64,7 @@ Genesis presents human beings as the creatures made in God's image:
 >
 > Genesis 1:26-27 (BSB)
 
-The meaning of "image of God" has been interpreted in several ways. Some have held that it refers to a capacity, such as reason or moral freedom. Others hold that it refers to the relationship of human beings to God and to one another, and others that it refers to a function, such as the exercise of care over creation. Many theologians combine these. Christians also see Christ as the true image of God, in whom the image is restored. Traditions also differ over the effect of sin on the image, from holding that it is marred but not lost to holding that it is lost in some aspects. The doctrine of humanity and sin is a topic with its own articles.
+The meaning of "image of God" has been interpreted in several ways. Some have held that it refers to a capacity, such as reason or moral freedom. Others hold that it refers to the relationship of human beings to God and to one another, and others that it refers to a function, such as the exercise of care over creation. Many theologians combine these. Christians also see Christ as the true image of God, in whom the image is restored. Traditions also differ over the effect of sin on the image, from holding that it is marred but not lost to holding that it is lost in some aspects. The doctrine of humanity and sin is planned as a topic for its own articles.
 
 ### The new creation
 

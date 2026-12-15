@@ -10,7 +10,7 @@ Christians receive the Bible as Scripture: a collection of writings that has a u
 
 Nearly all Christian traditions confess that the Bible is God's word in some real sense and that it is the church's primary witness to God's revelation in Israel and in Jesus Christ. They disagree about the details. Catholic teaching holds that Scripture and Sacred Tradition together form one deposit of the word of God, authoritatively interpreted by the church's teaching office. Orthodox churches read Scripture within the living tradition of the church. Protestant churches generally hold that Scripture is the final norm for faith and practice and that all other authorities are subordinate to it, though they apply this principle in different ways. Some modern theologians use other language, speaking of Scripture as a witness to revelation rather than as revelation itself.
 
-This article sets out the main elements of the doctrine and the principal points of agreement and difference. The question of which books are in the Bible is treated in the article on the biblical canon, and the methods by which Scripture is read are treated in [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/).
+This article sets out the main elements of the doctrine and the principal points of agreement and difference. The question of which books are in the Bible is treated in the article on [Biblical Canon](/biblical-studies/biblical-canon/), and the methods by which Scripture is read are treated in [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/).
 
 ## Core Concepts
 
@@ -94,7 +94,7 @@ The modern study of the Bible raised new questions about authority. Some scholar
 
 ## Historical Context
 
-**The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the Jewish Scriptures, as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on the biblical canon. Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.
+**The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the Jewish Scriptures, as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.
 
 **The Fathers and the Middle Ages.** Writers in the East and West treated Scripture as the source of doctrine and gave it a central place in liturgy, preaching, and monastic life. The medieval West saw Scripture and the church's tradition as complementary, and theologians debated the relation between them. Scholastic theologians such as Thomas Aquinas treated sacred doctrine as based on revelation contained in Scripture.
 

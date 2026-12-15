@@ -64,7 +64,7 @@ The major traditions have given different answers.
 
 ### Grace and works
 
-The question of whether salvation is by grace or by works is central to the Protestant and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on salvation. In 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.
+The question of whether salvation is by grace or by works is central to the Protestant and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). In 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.
 
 ### Grace and the church
 
@@ -73,7 +73,7 @@ Most traditions teach that grace is given through the life of the church, in the
 ### Disputed questions
 
 1. **Monergism and synergism.** Whether God alone works in conversion, or God and the human being cooperate, is the main division between Reformed and Lutheran teaching on one side and Catholic, Orthodox, and Arminian teaching on the other, though each tradition qualifies the terms.
-2. **Predestination.** Whether grace is given to all or to the elect is discussed in the article on salvation and election.
+2. **Predestination.** Whether grace is given to all or to the elect is discussed in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 3. **Grace and nature.** Whether grace builds on nature or contradicts it, and how far human beings can know God without grace, is discussed.
 4. **Cheap grace.** Dietrich Bonhoeffer's criticism of the use of grace as an excuse for a lack of discipleship has been widely taken up, and Christians of all traditions have said that grace and obedience belong together.
 
