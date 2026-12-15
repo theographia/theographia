@@ -1,0 +1,155 @@
+---
+title: Christology
+description: An introduction to Christology, the Christian doctrine of the person of Jesus Christ as fully God and fully human, covering its biblical basis, the councils of Nicaea and Chalcedon, the differences among Catholic, Eastern Orthodox, Oriental Orthodox, and Protestant churches, and modern discussions.
+id: "THG-0078"
+---
+
+## Quick Summary
+
+Christology is the part of Christian theology that treats the person of Jesus Christ: who he is and how he is both God and human. Its central claim, expressed in the creeds and the decisions of the early councils, is that Jesus Christ is the eternal Son of God who became human, so that he is truly God and truly human in one person. A related subject, the work of Christ in saving humanity, is treated in the article on the atonement.
+
+The doctrine took shape through reflection on the New Testament and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, Catholic, Eastern Orthodox, and Protestant, accept these definitions. The Oriental Orthodox churches and the Church of the East did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
+
+This article describes the biblical basis, the terms and councils, the positions of the main traditions, and the questions that modern theologians discuss. It builds on [Christian Theology](/systematic-theology/christian-theology/) and [Trinity](/systematic-theology/trinity/), and it draws on the historical account in [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/).
+
+## Core Concepts
+
+### The biblical witness
+
+The New Testament presents Jesus as human and as having a unique relationship with God. Christians point to several kinds of text.
+
+- **His divinity.** The opening of the Gospel of John says of the Word:
+
+  > In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through Him all things were made, and without Him nothing was made that has been made.
+  >
+  > John 1:1-3 (BSB)
+
+  The Gospel also records the confession of Thomas, and Paul calls Christ the image of God:
+
+  > Thomas replied, “My Lord and my God!”
+  >
+  > John 20:28 (BSB)
+
+  > The Son is the image of the invisible God, the firstborn over all creation.
+  >
+  > Colossians 1:15 (BSB)
+
+- **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died. The letter to the Hebrews stresses that he shares human weakness:
+
+  > For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
+  >
+  > Hebrews 4:15 (BSB)
+
+- **Both together.** Several texts speak of the Son's descent and humiliation, and of his lineage and resurrection, as in the letter to the Philippians and the letter to the Romans:
+
+  > Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death — even death on a cross.
+  >
+  > Philippians 2:5-8 (BSB)
+
+  > regarding His Son, who was a descendant of David according to the flesh, and who through the Spirit of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord.
+  >
+  > Romans 1:3-4 (BSB)
+
+Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. Christians commonly hold that the later doctrine expresses what the earlier witness implied.
+
+### Key terms
+
+- **Incarnation.** The Son of God's taking of human nature, from the Latin for "becoming flesh."
+- **Nature** (Greek *physis*): what something is. Christ is said to have a divine nature and a human nature.
+- **Person** (Greek *hypostasis* or *prosōpon*): who someone is. Christ is one person.
+- **Hypostatic union.** The union of the divine and human natures in the one person of the Son.
+- **Kenosis.** The "emptying" of the Son, a term drawn from the letter to the Philippians, whose meaning is debated: whether it describes a laying aside of divine attributes or a taking on of humility and servanthood.
+- **Communication of properties** (*communicatio idiomatum*): the practice of attributing to the one person what belongs to either nature, so that one can say that the Son of God died, though the divine nature does not die.
+
+### Positions the church rejected
+
+In the first centuries, various proposals were judged to fail to hold together the full divinity and full humanity of Christ. The summaries below follow how the church's teachers described them, and historians debate how closely these descriptions match the views of the people involved.
+
+- **Docetism.** Christ only appeared to be human.
+- **Ebionism** and adoptionism. Christ was a mere man who was adopted by God or given divine power.
+- **Arianism.** The Son is a creature, though the highest, and was not eternally God.
+- **Apollinarianism.** Christ had a human body and a human soul but the divine Word took the place of the human mind.
+- **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.
+- **Monophysitism** or Eutychianism. The divine and human natures were so mixed that Christ has a single nature, which is neither fully divine nor fully human.
+
+### The councils
+
+- **Nicaea (325)** responded to Arius by affirming that the Son is *homoousios* (of one substance) with the Father.
+- **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.
+- **Ephesus (431)** affirmed that Mary can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.
+- **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.
+- **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.
+
+### Differences among the churches
+
+- **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.
+- **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with Cyril of Alexandria, and they reject the teaching of Eutyches. Dialogues with the Catholic and Eastern Orthodox churches in recent decades have concluded in many cases that the churches hold the same faith in different terms, though official reunions have not followed.
+- **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms, and modern dialogues have made declarations with the Catholic Church that recognize a shared faith.
+- **Protestant churches.** The Reformers accepted the early creeds and councils, and Lutheran and Reformed theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the Lord's Supper. Some modern Protestant groups, such as Unitarians, reject the doctrine of the incarnation, and some others hold different views of the person of Christ, and the historic churches do not generally count them as holding the same teaching on this point.
+
+### Modern discussions
+
+In the modern period, Christology has been shaped by historical study of Jesus and by new philosophical questions. Some theologians proposed a Christology "from below," beginning with the human Jesus of history, and others a Christology "from above," beginning with the eternal Son. Many theologians combine the two. Modern discussions include the meaning of kenosis, the question of how Christ could be fully human and know and act as God, the relevance of Christ's maleness, the contributions of liberation, feminist, Black, and Asian theologies, which have asked how Christ is understood in different contexts, and the relation of Christ to other religions. Karl Barth made Christ central to all of theology, and theologians such as Wolfhart Pannenberg and Jürgen Moltmann emphasized the resurrection and the cross.
+
+### Disputed questions
+
+1. **How early was Jesus understood as divine?** Scholars differ, and Christian traditions hold that the doctrine is faithful to the biblical witness.
+2. **What does Chalcedon mean?** Different churches understand its terms in different ways, and some regard its philosophical vocabulary as a limit as well as an aid.
+3. **The nature of the incarnation.** Whether the Son in becoming human gave up or limited some divine attributes is discussed.
+4. **The scope of Christ's saving work and its relation to other religions.** This is treated in other articles.
+
+## Historical Context
+
+**The New Testament and the second century.** The earliest Christians worshiped Jesus and confessed him as Lord. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.
+
+**The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with Alexandria and Antioch, emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
+
+**The Middle Ages.** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human salvation, and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.
+
+**The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
+
+## Key Scripture References
+
+The passages below are among those most often cited in Christology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **John 1:1-3.** The Word with God and as God.
+- **John 20:28.** Thomas confesses Jesus as Lord and God.
+- **Colossians 1:15.** The Son as the image of the invisible God.
+- **Hebrews 4:15.** A high priest who sympathizes with human weakness.
+- **Philippians 2:5-8.** The Son existing in the form of God, who emptied himself.
+- **Romans 1:3-4.** The Son descended from David and declared Son of God by his resurrection.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- Hypostatic Union
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- Council of Chalcedon (451)
+- First Council of Nicaea (325)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Doctrine and history**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). (A nineteenth-century collection, used for the text of the creeds.)
+
+**Traditions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**Systematic treatments and reference**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
