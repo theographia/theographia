@@ -1,0 +1,133 @@
+---
+title: Biblical Theology
+description: An introduction to biblical theology, the study of the theological teaching of the Bible's books and the themes that connect them, with its history, methods, relation to systematic theology, and the main points of debate.
+id: "THG-0004"
+---
+
+## Quick Summary
+
+Biblical theology is the study of what the Bible teaches about God and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through Scripture, such as covenant, kingdom, promise and fulfillment, exile and return, and temple.
+
+The name covers more than one approach. In one sense, biblical theology is descriptive and historical: it sets out the theology of the Old Testament, the New Testament, or an individual author in its original setting, without necessarily asking how the parts agree. In another sense, it is a theological reading of the whole Christian Bible as one story that centers on Jesus Christ. Many scholars work with both, and others hold that the two aims are in tension.
+
+Biblical theology stands between the study of the biblical texts, described in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and systematic theology, which arranges Christian teaching by topic. This article describes the field, its history, its main themes, and its debates. It assumes the background in [Christian Theology](/systematic-theology/christian-theology/).
+
+## Core Concepts
+
+### What biblical theology is and is not
+
+Writers use the term in several ways, and readers should notice which sense is intended.
+
+- **Historical-descriptive.** The study of the theology found in the biblical writings, arranged by author, book, or period, using historical methods. The aim is to say what these writers taught and meant, without imposing later categories.
+- **Whole-Bible or canonical.** The study of the theology of the whole Bible as a unified collection, tracing themes and the development of the story from creation to new creation. This is the more common sense among many Christian scholars and pastors.
+- **Thematic.** The study of a single theme, such as covenant, kingdom, or temple, through the Bible.
+- **Distinguished from other fields.** It differs from *exegesis*, which interprets a particular passage, and from *systematic theology*, which organizes teaching by topic, such as the doctrine of God or the doctrine of salvation, and states it for the present. It differs also from *historical theology*, which follows how doctrines developed after the Bible. The boundaries between these fields are not sharp, and each depends on the others.
+
+### The story and its themes
+
+Many whole-Bible approaches present the Bible as a story in several stages, such as creation, fall, the calling of Israel, the coming of Christ, the life of the church, and the new creation. The themes below are widely traced, though scholars differ on which are central and on how they are related.
+
+- **Promise and covenant.** God's promise to Abraham is a recurring reference point, and later biblical writers see it as the setting for what follows:
+
+  > Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”
+  >
+  > Genesis 12:1-3 (BSB)
+
+  The apostle Paul reads this promise as an announcement of the gospel to the nations:
+
+  > The Scripture foresaw that God would justify the Gentiles by faith, and foretold the gospel to Abraham: “All nations will be blessed through you.”
+  >
+  > Galatians 3:8 (BSB)
+
+- **The new covenant.** The prophets speak of a renewal of God's relationship with his people, an expectation that Christians understand as fulfilled in Christ:
+
+  > Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah.
+  >
+  > Jeremiah 31:31 (BSB)
+
+- **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the Gospels take up in the message of Jesus.
+- **Temple and presence.** Tabernacle and temple represent God's dwelling among his people, and the New Testament speaks of that presence in Christ and in the church.
+- **Exile and return.** The loss of the land and the promise of restoration give shape to much of the prophets and are used in the New Testament to describe salvation.
+- **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the Ephesians:
+
+  > And He has made known to us the mystery of His will according to His good pleasure, which He purposed in Christ as a plan for the fullness of time, to bring all things in heaven and on earth together in Christ.
+  >
+  > Ephesians 1:9-10 (BSB)
+
+### Unity and diversity
+
+A central question is how the Bible's unity and its diversity are related. The Bible contains many authors, periods, and genres, and the biblical writers sometimes differ in emphasis or perspective. Some scholars emphasize the diversity of the biblical witness and doubt that a single theology can be derived from it. Others hold that the Bible has a coherent message, often described as centering on Christ, the covenant, the kingdom, or God's redeeming purpose, and that diversity enriches rather than contradicts it. Many hold a middle view: unity in the main lines of the story, with real variety in how individual writers state it.
+
+### The two Testaments
+
+Christian biblical theology must say how the two Testaments are related. Several terms recur: *promise and fulfillment*, *typology* (the pattern by which persons, events, or institutions foreshadow what comes later), *continuity and discontinuity*, and *covenant*. Jesus is reported to have described the relationship in the Sermon on the Mount:
+
+> Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them.
+>
+> Matthew 5:17 (BSB)
+
+Christians differ on what this fulfillment means for the law of Moses, for Israel, and for the church, and Jewish readers do not read the Hebrew Scriptures in this way. A responsible biblical theology states that the Old Testament has its own integrity and does not simply serve the New.
+
+### Relation to other fields
+
+- **Hermeneutics.** Biblical theology depends on the principles of interpretation and, in turn, shapes them, since reading a passage in its place in the whole Bible is itself a hermeneutical decision.
+- **Systematic theology.** Systematic theology draws on biblical theology and tests its own claims against it. Biblical theology, in turn, is criticized when its own work is seen to be shaped by assumptions that come from later doctrine.
+- **Historical theology.** The history of how the church has read the Bible can correct and enlarge biblical theology.
+
+### Differences among traditions
+
+Traditions differ in how they relate biblical theology to church teaching. Catholic and Orthodox writers typically read the Bible as part of the church's tradition and in the light of the creeds and the Fathers, and they stress the unity of the Bible in the church's faith. Many Protestant writers, especially in the Reformed tradition, speak of the Bible's covenantal structure and of the progress of revelation through history, while Lutheran writers often stress the distinction of law and gospel as a key to Scripture. Dispensational and other traditions have also developed distinctive accounts of the structure of the Bible's story. Critical scholars outside confessional commitments often work with the historical-descriptive approach and are wary of claims about the unity of the Bible.
+
+### Disputed questions
+
+1. **Can there be a single theology of the Bible?** Some scholars deny it, and others defend it. The answer depends partly on one's view of the Bible's authority and unity.
+2. **Is there a center?** Proposals include covenant, the kingdom of God, God's presence, the person of Christ, and the promise to Abraham. None has won general agreement.
+3. **Historical description or theological reading?** Whether biblical theology should be done as a historical discipline that sets aside the claims of faith, or as a theological discipline within the church, is a long-standing disagreement.
+4. **How far should the New Testament's reading of the Old Testament be followed?** Some argue that the New Testament writers' interpretations are a model for later readers, and others hold that they reflect first-century methods that cannot be repeated.
+
+## Historical Context
+
+**The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
+
+**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.
+
+**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field was shaped by historical criticism and by studies of the religious development of Israel and the early church.
+
+**The twentieth century.** The Dutch American theologian Geerhardus Vos developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the United States, emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined. Brevard Childs and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.
+
+## Key Scripture References
+
+The passages below are among those most often cited in biblical theology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Genesis 12:1-3.** The promise to Abraham.
+- **Galatians 3:8.** The gospel foretold to Abraham.
+- **Jeremiah 31:31.** The promise of a new covenant.
+- **Matthew 5:17.** Jesus's fulfillment of the Law and the Prophets.
+- **Ephesians 1:9-10.** The plan for the fullness of time, to bring all things together in Christ.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Method and interpretation**
+
+- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+
+**Systematic and historical context**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
