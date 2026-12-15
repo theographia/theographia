@@ -1,0 +1,131 @@
+---
+title: "Biblical Studies: Scope and Methods"
+description: An introduction to the academic and theological study of the Bible, covering its subject matter, the main fields of inquiry, the principal methods of reading, and the points on which scholars and traditions differ.
+id: "THG-0338"
+---
+
+## Quick Summary
+
+Biblical studies is the organized study of the Bible: the texts themselves, the languages they were written in, the worlds that produced them, the history of how they were copied, collected, and translated, and the many ways readers have understood them. It is pursued in universities, seminaries, monasteries, synagogues, and congregations, and it is practiced by people who hold the Bible sacred and by people who do not.
+
+The field has no single method. Some approaches ask what an ancient author most likely meant and to whom. Others ask how a text came to its present form, how it works as literature, how a community has received it, or what it says to a reader today. These approaches answer different questions, and many scholars combine them. Traditions also differ about how far critical study should shape the church's reading of Scripture, and about how the Bible relates to tradition and doctrine.
+
+This article maps the field. It describes the Bible's subject matter, the main areas of study, the methods in common use, and the disagreements a reader will meet. Questions of canon, authority, and theology each have their own articles.
+
+## Core Concepts
+
+### The subject matter
+
+The word *Bible* comes from the Greek *ta biblia*, "the books." That plural is accurate: the Bible is a collection of writings produced over a long period in Hebrew, Aramaic, and Greek, in many literary forms, including narrative, law, poetry, proverb, prophecy, letter, and apocalypse. Christians divide it into an Old Testament and a New Testament. The Old Testament is the scripture of Israel, which Jewish tradition calls the Tanakh and Christians received as the first part of their own Bible. The New Testament consists of early Christian writings about Jesus and the life of the first churches.
+
+The books counted as Scripture are not the same in every community. Protestant churches use a shorter Old Testament than Catholic and Orthodox churches, which also receive books and parts of books known as the deuterocanonical writings, and some Orthodox and Oriental Orthodox churches receive still more. Biblical studies treats the extent of the canon as a historical and theological question, and it is covered in the article on the biblical canon. This encyclopedia uses the Berean Standard Bible (BSB), a public-domain English translation of the 66 books common to all Christian traditions, for quotations.
+
+### Main areas of study
+
+Biblical studies is usually divided into several overlapping fields.
+
+- **Languages.** Hebrew, Aramaic, and Greek are basic tools for reading the text closely. Scholars also use related ancient languages, such as Akkadian, Ugaritic, Syriac, and Latin, to understand vocabulary, grammar, and the early versions of the text.
+- **Textual criticism.** Scholars compare surviving manuscripts and early translations to establish the most probable wording of the text and to trace how it changed in copying. The ancient Greek translation of the Old Testament known as the Septuagint, the Hebrew manuscripts found near the Dead Sea, and the thousands of Greek manuscripts of the New Testament are major bodies of evidence. Standard treatments are Emanuel Tov's *Textual Criticism of the Hebrew Bible* and Bruce Metzger's *The Text of the New Testament*.
+- **Canon and formation.** This field asks when and why particular books were written, gathered, and recognized as Scripture. Metzger's *The Canon of the New Testament* is a standard account for the New Testament.
+- **History and archaeology.** Scholars study the history of Israel, the Second Temple period, the Roman Empire, and the early church, using the Bible together with inscriptions, documents, and excavations. Where the Bible and other sources disagree, or where the evidence is thin, scholars disagree about what can be known.
+- **Literary study.** This field looks at genre, structure, style, and the way a text creates meaning, treating books as designed wholes as well as collections of sources.
+- **Exegesis.** Exegesis is the detailed interpretation of a particular passage, drawing on all of the above.
+- **History of interpretation.** Also called reception history, this field follows how Jews and Christians have read particular texts across the centuries, in commentaries, sermons, liturgy, art, and law.
+- **Biblical theology.** This field describes the teaching of the biblical writers and the themes that connect the books. Its relation to systematic theology is treated in the article on biblical theology.
+
+### Methods of reading
+
+The following methods are in common use. They are not rival schools in every case. Many scholars use several together.
+
+- **Historical-critical method.** This is an umbrella term for approaches that read the Bible as an ancient collection, asking when, where, by whom, and for whom each text was written, and how it reached its present form. It includes several named procedures. *Source criticism* looks for earlier written sources behind a book, as in debates about the composition of the first five books of the Old Testament or the literary relationship among Matthew, Mark, and Luke. *Form criticism* classifies short units by genre and asks what setting in life produced them. *Redaction criticism* studies how an editor or author shaped inherited material. The method came to prominence in European universities from the eighteenth century, and it has been criticized and revised from within and without. Its conclusions vary widely, and no summary of "what critical scholarship says" can be reduced to one position.
+- **Grammatical-historical interpretation.** Many conservative Protestant interpreters describe their method as seeking the meaning the human author intended for the original readers, through close attention to grammar, vocabulary, and historical setting. It overlaps with the historical-critical method in technique, though it often reaches different conclusions about authorship, dating, and the reliability of the narratives.
+- **Literary and narrative criticism.** These approaches read the final form of a text as a unified work, attending to plot, character, point of view, repetition, and structure, without necessarily deciding how the text was composed.
+- **Canonical approaches.** Some scholars, such as Brevard Childs, have urged that the Bible be read as a single canon whose final shape carries theological meaning, in addition to the study of its separate parts.
+- **Social-scientific criticism.** This approach uses sociology and anthropology to understand family, honor and shame, economics, purity, patronage, and religious practice in the ancient world.
+- **Reader-oriented and contextual approaches.** These ask how readers' social location, experience, and community shape interpretation. They include liberation, feminist, womanist, postcolonial, and African, Asian, and Latin American readings. Their defenders say they expose assumptions that other methods leave unexamined. Their critics worry that they can let present concerns control the text. Both are fair descriptions of a continuing debate.
+- **Premodern and theological interpretation.** Jewish and Christian readers read Scripture for many centuries with methods that differ from modern criticism. Rabbinic interpretation worked through midrash and commentary. Many Christian writers, from the New Testament authors onward, read the Old Testament as pointing to Christ and distinguished literal from allegorical, moral, and anagogical senses. Recent "theological interpretation of Scripture" seeks to recover some of these practices alongside modern scholarship.
+
+The text itself shows that reading with guidance and with care is an old concern. The account of Ezra's public reading describes teaching as part of it:
+
+> So they read from the Book of the Law of God, explaining it and giving insight, so that the people could understand what was being read.
+>
+> Nehemiah 8:8 (BSB)
+
+The New Testament also shows readers asking for help and examining the text for themselves:
+
+> So Philip ran up and heard the man reading Isaiah the prophet. “Do you understand what you are reading?” Philip asked. “How can I,” he said, “unless someone guides me?” And he invited Philip to come up and sit with him.
+>
+> Acts 8:30-31 (BSB)
+
+> Now the Bereans were more noble-minded than the Thessalonians, for they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true.
+>
+> Acts 17:11 (BSB)
+
+The New Testament also records a way of reading the Old Testament that Christians have continued to use, in which earlier Scripture is understood in light of Jesus:
+
+> And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.
+>
+> Luke 24:27 (BSB)
+
+### Where scholars and traditions differ
+
+Disagreements in biblical studies fall into a few recurring kinds.
+
+1. **Faith and criticism.** Some scholars hold that the Bible should be studied like any other ancient literature, setting aside belief about its divine origin as a matter for another discipline. Others argue that the Bible is best understood from within the faith community that received it, and that neutral reading is neither possible nor desirable. Many work between these positions.
+2. **Dating and authorship.** Scholars disagree about when many books were written and by whom, including the books of the Pentateuch, Isaiah, Daniel, several letters attributed to Paul, and the Gospels. Conservative and critical scholars often reach different conclusions, and so do scholars within each group.
+3. **History and the biblical narrative.** The degree to which biblical narratives can be matched with other evidence is debated, as in discussions of the early history of Israel. A reader should distinguish what a tradition teaches from what historians can show by their own methods.
+4. **The relation of Scripture, tradition, and church teaching.** Catholic and Orthodox traditions treat the church's tradition as part of the setting in which Scripture is rightly read. Many Protestant traditions give priority to Scripture as the norm for doctrine while still valuing the church's history of interpretation. How these positions affect method is discussed in the article on Scripture and its authority.
+5. **Single or multiple meanings.** Some interpreters seek one determinate meaning, usually that intended by the human author. Others, including many premodern and some modern readers, hold that a text may carry further senses within the church's reading of the whole Bible.
+
+An encyclopedia article cannot settle these disputes. Theographia aims to state each position in terms its own supporters would accept, to say who holds it, and to separate the claims of tradition from the conclusions of historical inquiry.
+
+## Historical Context
+
+**Interpretation within the Bible and in Second Temple Judaism.** The Bible contains the earliest examples of its own interpretation. Later biblical writers reuse and reinterpret earlier texts, as when prophets draw on the exodus or when Chronicles retells material from Samuel and Kings. In the Second Temple period (roughly the sixth century BC to the first century AD), Jewish communities produced translations, paraphrases, and commentaries. The community at Qumran, known from the Dead Sea Scrolls, wrote commentaries that read the prophets as speaking of its own time.
+
+**The early church.** The first Christians read the Jewish Scriptures in Greek and Hebrew and read them in light of Jesus. Writers such as Origen in the third century produced textual and interpretive work on a large scale, and Jerome in the late fourth and early fifth centuries translated the Bible into Latin from the Hebrew and Greek. In the same period, the church debated which Christian writings belonged with the Old Testament, a process described in the article on the biblical canon.
+
+**Medieval interpretation.** In the Latin West, interpreters commonly distinguished a literal or historical sense from spiritual senses. In Jewish communities, rabbinic commentators such as Rashi gave close attention to language and plain meaning (*peshat*) alongside homiletic readings. In the East, interpretation continued within the liturgical and patristic tradition.
+
+**The Renaissance and Reformation.** Renaissance humanists returned to the original languages. Erasmus published a printed Greek New Testament early in the sixteenth century, and the Reformers placed new weight on the plain or literal sense of the text and on translation into the languages of ordinary people. Roman Catholic, Lutheran, Reformed, and Radical reformers disagreed sharply about interpretation and authority, which shaped the later history of the field.
+
+**The modern era.** From the eighteenth century, European scholars developed historical criticism, and by the nineteenth century critical study of the Bible was established in many universities. Manuscript discoveries, notably the Dead Sea Scrolls in the middle of the twentieth century, added greatly to the evidence for the text. Over the twentieth century, new methods of literary, social-scientific, and contextual reading were added, and Catholic scholarship formally embraced critical study in the middle of the century. Since then the field has become global, with scholars from every continent and every religious tradition, and with continuing discussion of how critical, confessional, and theological readings relate.
+
+## Key Scripture References
+
+The passages below illustrate reading, teaching, and examining Scripture. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Nehemiah 8:8.** Public reading of the Law with explanation.
+- **Luke 24:27.** The risen Jesus interprets the Scriptures concerning himself.
+- **Acts 8:30-31.** Philip and the Ethiopian official on understanding what is read.
+- **Acts 17:11.** The Bereans examine the Scriptures to test what they hear.
+
+## Related Articles
+
+The following articles are planned and are listed by title. They will become links as they are published.
+
+- Scripture and Its Authority
+- Biblical Theology
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works for the topics above. Claims in this article about the history of the field and the range of methods rest on the general consensus of these works; chapter and page references are not given.
+
+**Textual history and canon**
+
+- Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+- Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+
+**Interpretation**
+
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+
+**Reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
