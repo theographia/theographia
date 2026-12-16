@@ -6,7 +6,7 @@ id: "THG-0045"
 
 ## Quick Summary
 
-The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and the church say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and Holy Spirit. The last question has its own article on the Trinity.
+The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and the church say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and Holy Spirit. The last question has its own article, [Trinity](/systematic-theology/trinity/).
 
 Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in Jesus Christ. They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood: whether God is changeless, whether God can suffer, how God's knowledge of the future relates to human freedom, and how God's transcendence relates to God's presence in the world.
 
