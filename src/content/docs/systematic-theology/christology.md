@@ -54,7 +54,7 @@ Scholars differ on how these texts should be read, for example on whether the ea
 
 ### Key terms
 
-- **Incarnation.** The Son of God's taking of human nature, from the Latin for "becoming flesh."
+- **Incarnation.** The Son of God's taking of human nature, from the Latin for "becoming flesh." See the article on [Incarnation](/systematic-theology/incarnation/).
 - **Nature** (Greek *physis*): what something is. Christ is said to have a divine nature and a human nature.
 - **Person** (Greek *hypostasis* or *prosōpon*): who someone is. Christ is one person.
 - **Hypostatic union.** The union of the divine and human natures in the one person of the Son.

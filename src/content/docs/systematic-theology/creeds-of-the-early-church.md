@@ -1,0 +1,147 @@
+---
+title: Creeds of the Early Church
+description: An introduction to the creeds of the early church, the short statements of Christian faith used in baptism, worship, and teaching, covering their roots in the New Testament, the rule of faith, the Apostles' Creed, the creeds of Nicaea and Constantinople, and how the major traditions use them.
+id: "THG-0026"
+---
+
+## Quick Summary
+
+A creed is a short, authorized statement of what Christians believe. The English word comes from the Latin *credo*, "I believe." The early church used creeds when it baptized new believers, when it gathered for worship, when it taught the faith to newcomers, and when it had to say what it did and did not hold in the face of rival teachings. The Greek word for a creed, *symbolon*, was explained by the fourth-century writer Rufinus as meaning both a token by which believers recognize one another and a joint contribution.
+
+The creeds that matter most for the early church are the Apostles' Creed, the Creed of Nicaea (325), the Nicene-Constantinopolitan Creed (commonly called the Nicene Creed), and, in the Latin West, the Athanasian Creed. The Definition of Chalcedon (451) is a statement of faith of a different kind, but it is often counted with them. Catholic, Eastern Orthodox, Oriental Orthodox, Anglican, Lutheran, Reformed, and many other churches confess the first creeds of this list, though not always in the same words, and some churches hold that creeds should not be used as tests of faith at all.
+
+This article describes what the early creeds are, where they came from, how they developed, and how the churches use them. It builds on [Christian Theology](/systematic-theology/christian-theology/). The individual creeds will have their own articles.
+
+## Core Concepts
+
+### What a creed is and what it does
+
+Creeds have several uses, and the churches stress them differently.
+
+- **A confession of faith.** At baptism, candidates in the early church were asked questions about their faith in the Father, the Son, and the Holy Spirit and answered them, and over time these questions and answers took the form of a fixed statement.
+- **A summary of teaching.** A creed gathers the main points of the Christian message into a form that can be learned and remembered, and it was used in preparing candidates for baptism.
+- **A rule for reading Scripture.** The early writers spoke of a "rule of faith," the outline of the apostolic message that guided the reading of the Bible. The creeds fixed and extended it.
+- **A boundary.** When teachers disagreed, councils drew up statements that excluded some answers. The Creed of Nicaea is the best-known example.
+- **A bond among churches.** Churches in different places that confess the same creed recognize each other as holding the same faith.
+
+### Roots in the New Testament
+
+The New Testament contains short confessions and summaries that are older than any creed. Several appear in the letters of Paul. In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
+
+> For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
+>
+> 1 Corinthians 15:3-4 (BSB)
+
+Most scholars regard the language of "received" and "passed on" as the language of tradition, which shows that a fixed summary of the gospel was already in use within a few decades of the death of Jesus. Other short confessions are also found in Paul:
+
+> that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved.
+>
+> Romans 10:9 (BSB)
+
+The confession of one God comes from Israel and is carried into the church:
+
+> Hear, O Israel: The LORD our God, the LORD is One.
+>
+> Deuteronomy 6:4 (BSB)
+
+The command to baptize in the threefold name gave the shape of the later baptismal creeds:
+
+> Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
+>
+> Matthew 28:19 (BSB)
+
+Many scholars also think that the hymn in the Letter to the Philippians, which ends with the confession "Jesus Christ is Lord," preserves an early Christian confession of Christ, though this is a scholarly judgment and not something the text states. The Letter of Jude speaks of "the faith entrusted once for all to the saints," a phrase that is often read as referring to a body of teaching that was handed on.
+
+### The rule of faith
+
+Writers of the second and third centuries, among them Irenaeus and Tertullian, describe a "rule of faith" or "rule of truth" that the churches received from the apostles. It was a summary of the faith in one God the Father and creator, one Lord Jesus Christ, his birth, death, and resurrection, the Holy Spirit, and the hope of judgment and life. The writers give it in somewhat different wording in different places, and for this reason historians do not think of it as a single fixed text. It is better understood as a common pattern, with local forms, that was used in baptism and teaching and appealed to against teachers, such as the Gnostics, whose accounts of God and creation the church leaders judged to be false.
+
+### The Apostles' Creed
+
+The Apostles' Creed is the best known of the creeds in the West. Its structure, in three parts for the Father, the Son, and the Holy Spirit, follows the baptismal questions. Its earliest forms come from the church at Rome. Historians call the earlier Roman text the Old Roman Creed, and they generally hold that its core goes back to the second century, though the dating is debated. The text known to most Western Christians today is a fuller form that is found in the eighth century.
+
+A tradition recorded by Rufinus about the year 400 held that the apostles themselves composed the creed before they dispersed, each contributing a sentence. Historians do not accept this account. The creed is called "apostolic" because it summarizes the teaching of the apostles and not because the apostles wrote it. The Eastern churches did not use the Apostles' Creed in their liturgy, and in the East the Nicene-Constantinopolitan Creed is the creed of the baptismal and eucharistic services.
+
+### The Creed of Nicaea (325)
+
+The council held at Nicaea in 325, called by the emperor Constantine, was concerned with the teaching of Arius, a presbyter of Alexandria who was understood to teach that the Son was a creature and that there was a time when he was not. The council issued a creed that confessed the Son as begotten of the Father and "of one substance" (Greek *homoousios*) with him, and it appended condemnations of the teaching of Arius. The creed's central point is that the Son belongs to the being of God and is not part of creation. The wording was disputed in the decades that followed, as the article on the [Trinity](/systematic-theology/trinity/) explains, and the controversy continued for decades before it was largely settled at the Council of Constantinople in 381.
+
+### The Nicene-Constantinopolitan Creed
+
+The creed that is recited in churches as "the Nicene Creed" is not the text of 325. It is the longer creed that is attributed to the Council of Constantinople of 381, which expands the teaching on the Holy Spirit. The earliest record of the text as the creed of the 150 fathers is in the proceedings of the Council of Chalcedon (451), which read out both the Creed of Nicaea and the creed of the "150 fathers" who met at Constantinople, and many historians think that the creed of 381 was based on an earlier baptismal creed and was not a fresh composition. The details are debated among scholars. In the Eastern churches and in the Latin West alike, this is the creed used in the liturgy.
+
+The Latin churches added the words *Filioque*, "and the Son," to the statement that the Holy Spirit proceeds from the Father. The addition appears first in Spain, at the Third Council of Toledo in 589, and later came into use at Rome. The Eastern churches object both to the content of the addition, which they hold to compromise the unique place of the Father as the source of the Godhead, and to the fact that it was made without the agreement of the whole church. Western churches defend it as a true statement of the Spirit's relation to the Son. The difference remains one of the standing issues between Catholic and Orthodox churches, and the question has been treated in many ecumenical discussions.
+
+### The Athanasian Creed and the Definition of Chalcedon
+
+The Athanasian Creed, also called by its opening words *Quicunque vult*, is named after Athanasius of Alexandria, but historians do not think he wrote it. It was composed in Latin, probably in the fifth or sixth century, and it is used in the Western churches. It sets out the doctrine of the Trinity and of the person of Christ in a form that is more detailed than the Nicene Creed.
+
+The Definition of Chalcedon (451) is a statement of the faith about Christ rather than a creed in the liturgical sense. It confirmed the creeds of Nicaea and Constantinople and taught that Christ is one person in two natures, as discussed in the article on [Christology](/systematic-theology/christology/). The Oriental Orthodox churches did not accept Chalcedon, and the churches therefore differ on how far the list of authoritative statements extends.
+
+### How the traditions use the creeds
+
+- **Catholic Church.** The Catholic Church treats the Apostles' Creed and the Nicene-Constantinopolitan Creed as authoritative summaries of the faith, and the Catechism of the Catholic Church is organized around the Apostles' Creed.
+- **Eastern Orthodox churches.** The Orthodox recite the Nicene-Constantinopolitan Creed in the Divine Liturgy without the *Filioque*. They accept the creeds as statements of the faith declared by the ecumenical councils.
+- **Oriental Orthodox and the Church of the East.** The Oriental Orthodox churches confess the Nicene-Constantinopolitan Creed, while differing from the Catholic and Eastern Orthodox churches about Chalcedon. The Church of the East has its own history of reception of the councils.
+- **Lutheran, Anglican, and Reformed churches.** The sixteenth-century Reformers kept the ancient creeds. The Lutheran *Book of Concord* opens with the three ecumenical creeds, and the Anglican Thirty-Nine Articles say that the Nicene, Athanasian, and Apostles' creeds should be received and believed.
+- **Churches that do not use creeds as tests.** Some churches, among them many Baptist congregations and the churches of the Stone-Campbell (Restoration) movement, hold that only Scripture is the rule of faith and that creeds are human statements that cannot be made binding. Many of these churches nevertheless agree with the content of the creeds.
+- **Groups that reject the creeds' teaching.** Unitarian churches and non-Trinitarian groups such as Jehovah's Witnesses do not accept the creeds' doctrine of the Trinity and of Christ, and they understand the Christian faith differently. The historic churches hold that the creeds state the faith of the Bible, and these groups hold that they add to it.
+
+## Historical Context
+
+**The first three centuries.** Before Nicaea, there was no creed accepted by all the churches. Local churches had baptismal creeds that were similar in structure and differed in wording, and teachers appealed to the rule of faith. Historians study the earliest forms to trace how the churches' common faith was put into words. The study of this period is described in the article on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
+
+**The age of the councils.** After Constantine, bishops met in councils that could speak for the church across the empire. The councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451) produced statements of faith in response to specific disputes. The church later called these the first four of the ecumenical councils, a topic for the planned article on Ecumenical Councils. The process was gradual, was affected by imperial politics, and was marked by serious disagreement, and historians describe it in this way while the churches also see in it the guidance of the Holy Spirit.
+
+**The Middle Ages and the Reformation.** In the West, the Apostles' Creed became the creed of catechesis and the Nicene Creed the creed of the Mass. The Reformation produced new confessions in many churches, which were written alongside and not in place of the ancient creeds, as the planned article on Creeds and Confessions will describe.
+
+**The modern period.** Modern scholarship has studied the origins and texts of the creeds closely, and ecumenical work has sought agreement on the Nicene Creed as a common statement of the faith. Some churches have discussed whether the *Filioque* can be dropped in the West or understood in a way that the East can accept.
+
+## Key Scripture References
+
+The passages below are among those most often cited in discussions of the early confessions of faith. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **1 Corinthians 15:3-4.** An early summary of the gospel, received and handed on.
+- **Romans 10:9.** The confession "Jesus is Lord."
+- **Deuteronomy 6:4.** The confession of one God.
+- **Matthew 28:19.** Baptism in the name of the Father, the Son, and the Holy Spirit.
+- **Philippians 2:6-11.** A passage often thought to preserve an early confession of Christ.
+- **Jude 1:3.** The faith entrusted once for all to the saints.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Trinity](/systematic-theology/trinity/)
+- [Christology](/systematic-theology/christology/)
+- Ecumenical Councils
+- Nicene-Constantinopolitan Creed
+- Apostles' Creed
+- Creeds and Confessions
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Texts and collections of the creeds**
+
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). A nineteenth-century work, useful for the texts and not for current scholarship.
+- Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
+- Rufinus. *A Commentary on the Apostles' Creed*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf203.vi.html).
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**History and doctrine**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Cambridge: Cambridge University Press, 2006.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).

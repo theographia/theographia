@@ -1,0 +1,166 @@
+---
+title: Sin
+description: An introduction to the Christian doctrine of sin, covering its biblical vocabulary, the understanding of sin as act, condition, and power, the distinctions of mortal and venial sin, and the differing accounts of sin and its effects among Catholic, Orthodox, Lutheran, Reformed, Wesleyan, and other traditions.
+id: "THG-0114"
+---
+
+## Quick Summary
+
+In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some New Testament writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people, against oneself, and against creation.
+
+The major traditions agree that all human beings sin, that sin has damaged human life and is the root of death and alienation, and that God forgives sin in Christ. They differ on how sin is passed on from Adam, on how far it damages the human will, on how to classify the gravity of sins, and on how forgiveness is received. Jewish and Muslim teaching also treats sin as a serious matter, and Jewish tradition does not teach that sin is inherited in the way that most Christian churches have taught.
+
+This article describes the biblical language, the main concepts, the history, and the positions of the traditions. It builds on [Theological Anthropology](/systematic-theology/theological-anthropology/). The inheritance of sin is treated in the planned articles on The Fall of Humanity and Original Sin, and the remedy for sin in the articles on the [Atonement](/systematic-theology/atonement/), [Grace](/systematic-theology/grace/), and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+
+## Core Concepts
+
+### The language of sin in the Bible
+
+The Bible uses many words for sin, and they bring out different aspects of it. In the Hebrew Bible, the commonest root, *chata'*, is used for missing a mark or a way, and by extension for wrongdoing. Another word, *pesha'*, means a transgression or a rebellion, and *'avon* means iniquity or guilt and its consequences. Wrongdoing is also described as uncleanness, as idolatry, and as breaking the covenant. In the New Testament, the commonest Greek word is *hamartia*, which is often explained as "missing the mark," and others include *parabasis* (transgression), *anomia* (lawlessness), and *adikia* (unrighteousness). Scholars caution that the meaning of a word is set by how it is used and not only by its root, and so these meanings should be treated as aids to understanding and not as definitions.
+
+The Bible presents sin in several ways. It is disobedience to a command, as in the account of the first human beings:
+
+> When the woman saw that the tree was good for food and pleasing to the eyes, and that it was desirable for obtaining wisdom, she took the fruit and ate it. She also gave some to her husband who was with her, and he ate it.
+>
+> Genesis 3:6 (BSB)
+
+It is universal:
+
+> for all have sinned and fall short of the glory of God,
+>
+> Romans 3:23 (BSB)
+
+It is a matter of the heart, as Jesus teaches in the Gospel of Mark when he says that evil comes from within a person, and a matter of the whole of life. It is, above all, an offense against God, as the penitent speaker in the Psalms confesses:
+
+> For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge. Surely I was brought forth in iniquity; I was sinful when my mother conceived me.
+>
+> Psalm 51:3-5 (BSB)
+
+The last line of this passage has been read in several ways. Augustine and many later theologians took it as a reference to the sinfulness that every human being has from the beginning of life. Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. The passage is not a settled proof for either side.
+
+In the letters of Paul, sin is also described as a power that enters the world and rules over human beings:
+
+> Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned.
+>
+> Romans 5:12 (BSB)
+
+Paul's account of sin, death, and the law in Romans 5 to 8 has had more influence on the doctrine than any other text. The last words of Romans 5:12 have been translated in different ways. The Latin Bible that Augustine read rendered them in a way that he understood as saying that all sinned "in" Adam, while the Greek is now generally translated as "because all sinned," as in the BSB. The meaning of the verse, and of Paul's relation of Adam to the human race, is discussed among scholars and in the churches.
+
+### Sin as act, condition, and power
+
+Christian theology distinguishes several senses of the word.
+
+- **Actual sins.** Particular thoughts, words, deeds, and omissions that are contrary to God's will. The tradition speaks of sins of commission and of omission.
+- **Sinfulness, or the sinful condition.** The disordered state of the human heart from which actual sins arise, which many traditions call original sin.
+- **Sin as a power.** In Paul, sin is almost a personified force that enslaves human beings and from which Christ sets them free. This sense is prominent in Lutheran and Reformed accounts and in many modern studies of Paul.
+- **Sin as relational.** Sin damages four relations: to God, to other people, to oneself, and to the created world. Some theologians stress this more than the language of law and guilt.
+
+### The nature of sin
+
+Theologians have offered several accounts of what is basic in sin.
+
+- **Pride and the turning from God.** Augustine taught that sin begins with pride, the turning of the will from God, who is the highest good, to lesser goods. He and, after him, Thomas Aquinas described evil as a privation, a lack of the good that ought to be, and not a thing with its own being. This has been the main line of Western thought, and it makes sense of the claim that sin is real and harmful, while God is not its creator.
+- **Unbelief and distrust.** Luther described the root of sin as unbelief, the failure to trust God, from which the works of sin follow.
+- **Pride and sensuality.** The American theologian Reinhold Niebuhr, in the twentieth century, described sin as arising from human anxiety, which leads either to pride, in which a person puts himself in the place of God, or to sensuality, which is flight from freedom into lesser things.
+- **Pride, sloth, and falsehood.** Karl Barth described sin as pride, sloth (a refusal of the call to act), and falsehood, in his doctrine of reconciliation.
+- **Self-denial.** Some feminist theologians, beginning with Valerie Saiving in 1960, have said that an account of sin as pride does not fit the experience of many women, for whom the temptation may be the loss of self, and they have urged that sin includes a refusal to be the person God has made.
+- **Estrangement.** The twentieth-century theologian Paul Tillich described sin as estrangement from God, from others, and from oneself.
+
+These descriptions are not exclusive, and many theologians use several of them.
+
+### Degrees and kinds of sin
+
+- **Mortal and venial sin.** Catholic teaching distinguishes mortal sin, which destroys the love of God in the heart and, if it is not repented, separates a person from God, from venial sin, which weakens but does not destroy that love. A sin is mortal when it concerns a grave matter and is committed with full knowledge and deliberate consent. The distinction rests in part on a reading of the First Letter of John, and it has a large role in the Catholic practice of penance.
+- **Orthodox teaching.** The Orthodox churches do not use the Catholic classification. They speak of sin as a sickness of the soul and a missing of the mark, and of repentance as a healing, and they have generally not taught that human beings inherit the guilt of Adam's sin, though they hold that human beings inherit the effects of the fall, including mortality and a tendency to sin.
+- **Protestant teaching.** Many of the Reformers rejected the distinction of mortal and venial sin as it was used in the late medieval church, holding that every sin deserves God's judgment and that every sin is forgiven in Christ. Protestant traditions differ on other classifications. John Wesley distinguished "sin properly so called," a voluntary transgression of a known law of God, from involuntary shortcomings, in his teaching on Christian perfection.
+- **The seven deadly sins.** A list of seven vices, pride, greed, lust, envy, gluttony, anger, and sloth, which developed from the teaching of Evagrius of Pontus on eight evil thoughts and was given its Western form by Gregory the Great around the end of the sixth century. It has been used in preaching and the examination of conscience.
+
+### Social and structural sin
+
+Christians have always known that sin is more than a private matter. In the twentieth century, the teaching of the church and the work of theologians gave more attention to the ways in which sin is built into the structures of society, such as laws, economic systems, and cultures that damage people. The Social Gospel movement, led by Walter Rauschenbusch, and the liberation theologies of Latin America and elsewhere made this a major theme, and Pope John Paul II used the phrase "structures of sin" in his 1987 encyclical *Sollicitudo rei socialis*. Theologians differ on how this language should be used, and some warn that it can reduce the responsibility of individuals. Others hold that without it much of the Bible's concern with injustice cannot be understood.
+
+### The consequences of sin and its forgiveness
+
+The Christian tradition describes the consequences of sin in several ways: as guilt, which is the liability to judgment, as corruption, which is damage to the person, as bondage, and as death, physical and spiritual. Paul connects sin and death in Romans 5 and 6, and the tradition has taken death as both a consequence of sin and a sign of it.
+
+The Christian message is that sin is forgiven and its power broken through Christ, whose death and resurrection are the subject of the article on the [Atonement](/systematic-theology/atonement/). The practice of repentance and confession has had a central place in worship:
+
+> If we say we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
+>
+> 1 John 1:8-9 (BSB)
+
+The churches differ on the form of confession. The Catholic Church teaches that sins committed after baptism are forgiven in the sacrament of penance, in which a priest pronounces absolution. The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, though it is less common in practice. Many other Protestant churches stress confession to God, common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
+
+### Sin and responsibility
+
+Christian teaching distinguishes sin from temptation, from the limits of being a creature, from suffering, and from sickness. The New Testament says that Jesus was tempted and did not sin, a point discussed in the article on [Christology](/systematic-theology/christology/). The churches teach that human beings are responsible for their sins, and they also recognize that guilt can be lessened by ignorance, by compulsion, or by illness, and that sin is often shaped by forces which the person did not choose. How freedom, responsibility, and the effects of sin on the will are related is the question of the traditions' differences on grace and freedom.
+
+### Disputed questions
+
+1. **The inheritance of sin.** Whether human beings inherit guilt from Adam, or only a corruption and a mortal condition, divides the Augustinian West from the Eastern tradition, and the traditions of the West differ among themselves.
+2. **The extent of corruption.** Whether sin leaves any capacity for good in the will, which the Reformed answer in the language of total depravity and the Catholic, Orthodox, and Arminian traditions answer differently.
+3. **Whether sin can be overcome in this life.** Wesleyan and Holiness traditions teach that Christians can be made perfect in love in this life, and other traditions hold that sin remains in believers until death.
+4. **The reality of sin in modern thought.** Some modern writers treat the idea of sin as outdated, and others interpret it in psychological or social terms. Christian theologians reply that the concept names a reality that is obvious in human experience and that it is more than a feeling of guilt.
+
+## Historical Context
+
+**The Bible and Judaism.** The Hebrew Bible knows the seriousness of sin and the possibility of forgiveness through repentance and sacrifice, and it uses the account of Genesis 3 in a limited way. Jewish thought developed the idea of two impulses in the human heart, the inclination to good and the inclination to evil, which a person must master, and it does not teach that guilt is inherited from Adam. The New Testament proclaims that in Christ God has dealt with sin, and Paul's letters connect sin with Adam and Christ with the new humanity.
+
+**The early church.** Early Christian writers stressed free will and moral responsibility against Gnostic teachers who held that human beings are determined by their nature. Several writers taught that Adam's sin brought death and weakness on the human race. Augustine, in the early fifth century, in his dispute with Pelagius, taught that human beings inherit both the punishment and the guilt of Adam's sin and that the will cannot turn to God without grace. Pelagius was understood to teach that human beings can avoid sin by their own power. The councils and the churches rejected Pelagianism, as described in the article on [Grace](/systematic-theology/grace/). Many of the Eastern Fathers wrote of the effects of the fall as mortality and weakness, and not of inherited guilt.
+
+**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.
+
+**The Reformation.** Luther and Calvin taught that sin affects the whole person and that human beings cannot please God by their own efforts. The Council of Trent affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.
+
+**The modern period.** Enlightenment optimism about human nature challenged the doctrine, and twentieth-century experience of war, genocide, and oppression led many theologians to take it up again. Niebuhr, Barth, Tillich, and others restated it, and Catholic and liberation theologians stressed its social dimension.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of sin. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Genesis 3:6.** The first disobedience.
+- **Romans 3:23.** All have sinned.
+- **Romans 5:12.** Sin and death enter the world through one man.
+- **Psalm 51:3-5.** A confession of sin against God alone.
+- **1 John 1:8-9.** Confession and forgiveness.
+- **Romans 5 to 8; Mark 7:20-23; Hebrews 4:15.** Sin and death, sin from the heart, and the sinless Christ.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Theological Anthropology](/systematic-theology/theological-anthropology/)
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Atonement](/systematic-theology/atonement/)
+- [Grace](/systematic-theology/grace/)
+- Book of Genesis
+- The Fall of Humanity
+- Original Sin
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+
+**Traditions and confessions**
+
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+
+**History and primary texts**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).

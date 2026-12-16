@@ -1,0 +1,145 @@
+---
+title: Providence
+description: An introduction to the Christian doctrine of providence, the teaching that God sustains and guides creation, covering its biblical basis, its main terms, the history of its development, and the differing accounts of divine action, human freedom, and evil among Catholic, Orthodox, Reformed, Lutheran, Arminian, and other traditions.
+id: "THG-0048"
+---
+
+## Quick Summary
+
+In Christian teaching, providence is God's continuing care for and rule over the world that he has made. The English word comes from the Latin *providentia*, "foresight," and it translates the Greek *pronoia*, which was a word of Greek philosophy before Christians used it. Christians hold that God does not create the world and then leave it, but sustains every creature, acts in the course of events, and guides all things toward the end that he intends.
+
+All the major traditions confess the doctrine, and they describe it differently. The main questions are how God's action in the world relates to the ordinary causes that operate in it, how God's rule relates to human freedom, whether God foreknows and wills every event or leaves some events open, and how God can be said to govern a world in which there is great suffering and evil. The last of these questions is treated in the planned article on The Problem of Evil and Theodicy.
+
+This article describes the biblical basis, the main terms, the history, and the main positions. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/) and it follows the article on [Creation](/systematic-theology/creation/).
+
+## Core Concepts
+
+### Providence in the Bible
+
+The word "providence" is not a common biblical term. The teaching rests on the many passages in which God is said to care for creatures, to rule over nations, and to bring about his purposes through human actions. Several are central. Jesus speaks of the Father's care for the least of creatures:
+
+> Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father. And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows.
+>
+> Matthew 10:29-31 (BSB)
+
+The story of Joseph is often taken as an example of God's work through human actions, including wrongful ones:
+
+> As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this— to preserve the lives of many people.
+>
+> Genesis 50:20 (BSB)
+
+Proverbs sets human planning alongside divine direction:
+
+> A man’s heart plans his course, but the LORD determines his steps.
+>
+> Proverbs 16:9 (BSB)
+
+Paul speaks of God's purpose in the lives of believers and in the whole of history:
+
+> And we know that God works all things together for the good of those who love Him, who are called according to His purpose.
+>
+> Romans 8:28 (BSB)
+
+> In Him we were also chosen as God’s own, having been predestined according to the plan of Him who works out everything by the counsel of His will,
+>
+> Ephesians 1:11 (BSB)
+
+Other passages, such as the Psalms that praise God for sustaining the creatures, the Book of Daniel with its account of God's rule over kingdoms, and the Book of Job with its questions about God's ways, bear on the same teaching. Christians read these texts differently. Romans 8:28 is translated and understood in more than one way, and the passages on predestination are interpreted differently by the Reformed, Lutheran, Catholic, Orthodox, and Arminian traditions.
+
+### Terms and distinctions
+
+The tradition has developed a vocabulary that different churches use in different ways.
+
+- **Preservation (or conservation).** God keeps creatures in being at every moment. Most traditions hold that creation depends on God not only for its beginning but for its continuing existence.
+- **Concurrence (or cooperation).** God acts together with created causes in each event, so that the event is wholly the act of the creature and wholly the act of God, in different respects. Thomas Aquinas and many later Catholic and Protestant theologians taught this in different forms. It is rejected or qualified by some theologians who think it makes God too directly the cause of every act.
+- **Governance.** God directs all things to the ends that he has chosen.
+- **General and special providence.** General providence is God's care of the world as a whole, and special providence is God's particular care for persons, for the church, and for his people.
+- **Primary and secondary causes.** A tradition going back to the medieval scholastics distinguishes God as the first cause from the created causes through which he acts. The terms are used to say that God's action does not replace the ordinary working of nature and of human choice.
+- **Permission.** Many theologians say that God permits some things that he does not will in the same way that he wills the good. The meaning of permission is disputed.
+- **Miracle.** An act of God that goes beyond or against the usual course of nature, which most traditions distinguish from God's ordinary providence, though some say that all events are equally God's work.
+
+### Positions in the churches
+
+- **Catholic teaching.** The Catholic Church teaches that God guides creation toward its perfection and that he does so through created causes, which God gives their own real agency. The *Catechism of the Catholic Church* treats providence in its discussion of creation. It teaches that God is in no way the cause of moral evil but permits it and is able to bring good out of it. Catholic theologians have differed about how God's knowledge and will relate to human freedom. In the sixteenth and seventeenth centuries, Dominican theologians and Jesuit theologians disagreed on this point. The Jesuits followed the proposal of Luis de Molina that God knows what free creatures would do in any circumstance. The church allowed both schools to continue and did not condemn either.
+- **Eastern Orthodox teaching.** Orthodox theology speaks of God's providence as his loving care for the world and as the work of the Trinity in which human beings take part. It draws on the Greek Fathers and has generally been cautious about systems that describe providence as a complete plan that determines every event, stressing human freedom and the cooperation of human beings with God.
+- **Lutheran teaching.** Lutherans hold that God preserves and governs all things and that he cares for believers, and that he is not the cause of sin. Lutheran theology has often spoken of the mystery that remains in God's dealings with the world.
+- **Reformed teaching.** The Reformed tradition, following Calvin, has given the most detailed account of providence as God's continual and universal government of all things, including human actions, while denying that God is the author of sin or that human beings are not responsible. Calvin's *Institutes* discusses the doctrine at length in the first book. Many Reformed theologians describe the relation of divine and human action as one of compatibility, that is, that a free act can also be one that God has ordained.
+- **Arminian and Wesleyan teaching.** Arminian and Wesleyan theologians affirm God's providence and hold that God has foreknowledge of the free acts of creatures, which God does not cause, and that human freedom is real and can resist God's purposes.
+- **Open theism.** Some evangelical theologians, among them Clark Pinnock and John Sanders, hold that God's knowledge of the future is not exhaustive because the free acts of creatures are not yet settled, and that God takes risks and responds to events. Other traditions criticize this view as inconsistent with the Bible's account of God's knowledge, and open theists reply that it is more faithful to the biblical picture of God.
+- **Process theology.** Process theology, which draws on the philosophy of Alfred North Whitehead, holds that God persuades and does not control. It is a minority position in the churches and is rejected by most traditional theologians.
+
+### Providence, freedom, and evil
+
+Three questions are most often asked. The first is the relation of divine action to human freedom, which is discussed above and in the article on [Grace](/systematic-theology/grace/) and the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). The second is the relation of providence to the natural order. Many Christian thinkers hold that the regularities that science describes, and even chance events, are consistent with God's providence, and that God works through them. Others hold that this goes too far or not far enough. The third is the problem of evil. If God is good and rules all things, why does he allow suffering? The traditions have given answers from the free-will defense, which stresses human freedom, to the view that God's purposes are beyond human understanding, and to the claim that God shares in suffering in Christ. These are discussed in the planned article on The Problem of Evil and Theodicy.
+
+### Providence and prayer
+
+Christians pray because they hold that God cares for them and acts in answer. The traditions explain petitionary prayer in different ways. Some hold that God has ordained prayer as a means by which he accomplishes his ends, and others that God's response can depend on the prayer. All say that prayer is a form of trust and not a means of controlling God.
+
+### Disputed questions
+
+1. **Meticulous or general providence.** Whether God determines every event, or sets the bounds within which creatures act, divides Reformed from Arminian and Orthodox teaching.
+2. **Foreknowledge.** Whether God knows what free creatures will do and how that knowledge is related to his will is discussed in the planned article on God's Decree and Contingency.
+3. **Providence and divine sovereignty.** The relation is discussed in the planned article on Divine Sovereignty.
+4. **God's action in nature.** Whether God acts in particular events or only sustains the whole is debated, as is the relation of providence to the sciences.
+
+## Historical Context
+
+**The ancient world.** Greek philosophy spoke of *pronoia*, the forethought of the divine mind that orders the world. The Stoics taught that a rational providence governs all things, and the Epicureans denied that the gods are concerned with the world. Early Christian writers took over the language of providence and set it within the biblical account of a personal Creator. They defended it against views that the world is ruled by fate or by the stars, and against the view of some Gnostic teachers that the material world is the work of a lesser power.
+
+**The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and Augustine wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the Middle Ages.
+
+**The Middle Ages.** Thomas Aquinas treated providence in the first part of the *Summa Theologica*, discussing God's plan for all things and the government of the world through created causes. Medieval writers developed the distinction of primary and secondary causes and the account of how God can act in an event that is also the act of a creature.
+
+**The Reformation.** Luther and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.
+
+**The modern period.** The Enlightenment brought a view, called deism, that God made the world and does not intervene in it. The earthquake of Lisbon in 1755 raised in an acute form the question of how a good God could govern a world with such disasters. The rise of modern science, and in particular the theory of evolution, prompted new discussion of how God acts in nature. In the twentieth century, the events of the two world wars and the Holocaust led many theologians to rethink the doctrine. Karl Barth treated providence within his doctrine of creation, as God's faithful accompaniment of creatures in the light of Christ. Process, open, and liberation theologies offered new accounts, which the traditions have criticized and discussed.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of providence. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Matthew 10:29-31.** The Father's care for sparrows and for the hairs of the head.
+- **Genesis 50:20.** God's purpose in the evil done to Joseph.
+- **Proverbs 16:9.** Human plans and the direction of the Lord.
+- **Romans 8:28.** God works for the good of those who love him.
+- **Ephesians 1:11.** God works out everything according to the counsel of his will.
+- **Psalm 104; Daniel 4; the Book of Job.** God as sustainer of creatures, ruler of the nations, and the one whose ways exceed human understanding.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Doctrine of God](/systematic-theology/doctrine-of-god/)
+- [Creation](/systematic-theology/creation/)
+- [Grace](/systematic-theology/grace/)
+- The Problem of Evil and Theodicy
+- God's Decree and Contingency
+- Divine Sovereignty
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+
+**Traditions and confessions**
+
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+
+**History and primary texts**
+
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Thomas Aquinas. *Summa Theologica*, Part I. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).

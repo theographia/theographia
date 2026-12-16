@@ -1,0 +1,156 @@
+---
+title: Incarnation
+description: An introduction to the Christian doctrine of the incarnation, the teaching that the eternal Son of God became a human being in Jesus of Nazareth, covering its biblical basis, the early controversies and councils, the questions of kenosis and the purpose of the incarnation, and the differing emphases of the major traditions.
+id: "THG-0079"
+---
+
+## Quick Summary
+
+The incarnation is the Christian teaching that the eternal Son, or Word, of God became a human being in Jesus of Nazareth. The word comes from the Latin *in carne*, "in the flesh." In the language that the church adopted in the fourth and fifth centuries, the one person of Jesus Christ is truly God and truly human, so that he is not a human being who was given a divine role, nor God in the mere appearance of a man.
+
+This teaching is the center of the Christian understanding of Jesus. The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Christian churches confess it. They explain what it means in different ways: how the divine and the human are related in Christ, whether the Son gave up or set aside anything in becoming human, why God became human, and what the incarnation says about the value of the human and the material. Jews and Muslims, who hold firmly to the unity of God, do not accept the doctrine. Some groups that call themselves Christian, such as Unitarians, understand Jesus as a human being who is the supreme revealer of God and do not hold that he is God incarnate.
+
+This article describes the biblical basis, the history of the doctrine, its main terms, and the positions of the traditions. It builds on [Christology](/systematic-theology/christology/), which treats the person and work of Christ as a whole, and it draws on the article on the [Trinity](/systematic-theology/trinity/).
+
+## Core Concepts
+
+### The biblical basis
+
+The incarnation is stated in several New Testament texts, and Christians hold that it also underlies the whole of the New Testament's portrait of Jesus. The most direct statement is in the opening of the Gospel of John:
+
+> The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.
+>
+> John 1:14 (BSB)
+
+Paul writes of the Son who was sent into the world:
+
+> But when the time had fully come, God sent His Son, born of a woman, born under the law, to redeem those under the law, that we might receive our adoption as sons.
+>
+> Galatians 4:4-5 (BSB)
+
+The Letter to the Hebrews connects the incarnation with the death of Christ:
+
+> Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,
+>
+> Hebrews 2:14 (BSB)
+
+The First Letter of John treats the confession that Jesus Christ has come in the flesh as a test of the true faith:
+
+> By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God, and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you have heard is coming and which is already in the world at this time.
+>
+> 1 John 4:2-3 (BSB)
+
+The passage in the Letter to the Philippians has been central to the discussion of what the incarnation involved:
+
+> Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death — even death on a cross. Therefore God exalted Him to the highest place and gave Him the name above all names, that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.
+>
+> Philippians 2:6-11 (BSB)
+
+Scholars interpret this passage differently. Many read it as describing the choice of a pre-existent Son to become human and to die. Some, such as James D. G. Dunn, have argued that it presents Christ as a second Adam who, unlike the first, did not grasp at equality with God, and who was exalted at the end. The church's tradition has read it in the first way, and the question remains debated in modern scholarship. The birth narratives in Matthew and Luke, which are the subject of the planned article on the Virgin Birth, are one part of the New Testament witness to the incarnation, though the doctrine does not rest on them alone.
+
+### What the doctrine says
+
+The classical formulation, which was set out at the Council of Chalcedon in 451, holds that Christ is one person who has two natures, divine and human, and that these natures are united without being mixed or changed and without being divided or separated. The doctrine has several parts.
+
+- **The Son is truly God.** The one who became incarnate is the eternal Son, who is of one substance with the Father, as the Council of Nicaea taught.
+- **The Son is truly human.** He took a full human nature, with body and soul, a human mind and will, and he was born, grew, hungered, suffered, and died.
+- **The two natures are united in one person.** The person of Christ is the eternal Son. It is not a union of two persons. The union is sometimes called the hypostatic union, from the Greek *hypostasis*, "person."
+- **The incarnation is not a change in God.** The tradition holds that in becoming human the Son did not cease to be God and did not turn into something else. What is new is that the Son took on a human nature.
+- **The incarnation is permanent.** Christians hold that the risen Christ remains human, and that the Son did not lay aside his humanity after his resurrection.
+
+### Why God became human
+
+The tradition gives several reasons, which are often joined.
+
+- **To reveal God.** In Christ, God is made known in a human life, as the Gospel of John says.
+- **To redeem.** Many Fathers argued that the Son had to become human in order to save human beings. Athanasius of Alexandria wrote in his work *On the Incarnation of the Word*, in the standard nineteenth-century English translation, that "He was made man that we might be made God." Later writers, especially in the East, took this as a statement of *theosis*, or deification, the sharing of human beings in the life of God. Gregory of Nazianzus argued in a letter to Cledonius against the teaching of Apollinaris that the Son had a human body but not a human mind, and he said that "that which He has not assumed He has not healed." The point is that Christ must have taken all of human nature in order to heal all of it.
+- **To make atonement.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* ("Why God Became Man") that only a person who is both God and human could make satisfaction for human sin. The article on the [Atonement](/systematic-theology/atonement/) describes this and other accounts.
+- **To unite God and creation.** Some theologians, among them Irenaeus and many Eastern writers, have seen the incarnation as the aim of creation, which the Son enters in order to bring it to its end.
+
+Medieval theologians also asked whether the Son would have become human if human beings had not sinned. Thomas Aquinas judged that the Scriptures speak of the incarnation as God's response to sin, and that it is more fitting to say that the Son would not have become incarnate without it. Duns Scotus and others held that the incarnation was always intended, as the fulfillment of creation. The churches have not settled this question.
+
+### Kenosis
+
+The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippians 2:7, names the question of what the Son gave up in becoming human. The traditional answer is that the Son did not give up his divine nature or its attributes but took on the humble condition of a servant. In the nineteenth century, some theologians, such as Gottfried Thomasius, proposed that the Son set aside some divine attributes, such as omnipotence or omniscience, during his earthly life. Many other theologians have criticized this view, because it seems to make the Son something less than God, while others have defended modified forms. The discussion remains open in Protestant and Catholic theology.
+
+### The traditions
+
+- **Catholic teaching.** The Catholic Church holds the doctrine as defined at Nicaea, Ephesus, Chalcedon, and the later councils. It stresses the unity of the person and the fullness of both natures, and it teaches that the incarnation is the basis of the sacramental life of the church.
+- **Eastern Orthodox teaching.** The Orthodox churches accept the doctrine as defined by the seven ecumenical councils and give a central place to the incarnation as the beginning of the deification of humanity. The feast of the Annunciation, the Nativity, and the iconography of the church all express this.
+- **Oriental Orthodox teaching.** The Oriental Orthodox churches (the Coptic, Syrian, Armenian, Ethiopian, and others) did not accept the Definition of Chalcedon. They teach that Christ is one incarnate nature of the divine Word, using a phrase from Cyril of Alexandria, and they hold that this is consistent with the full humanity of Christ. Twentieth-century joint declarations between these churches and the Catholic and Eastern Orthodox churches have said that the disagreement was largely one of language, while the churches differ on how far the question is settled.
+- **Lutheran teaching.** Lutherans hold that the properties of the two natures are shared in the one person, so that what is said of the human Christ can be said of the person who is God. This is called the communication of attributes. It is used in the Lutheran teaching on the Lord's Supper, in which Lutherans hold that the body and blood of Christ are present.
+- **Reformed teaching.** Reformed theologians stress the distinction of the two natures, and they hold that the Son, in taking a human nature, was not confined to it. This teaching, which Lutheran critics named the *extra Calvinisticum* ("the Calvinist extra"), says that the Word is also present beyond the flesh he assumed.
+- **Anglican, Methodist, Baptist, Pentecostal, and other Protestant churches.** These churches confess the incarnation in the words of the ancient creeds and in their own confessions, and they have in general stressed the reality of the humanity of Christ and the saving purpose of his coming.
+- **Liberal and modern theologies.** Since the nineteenth century, some theologians, beginning with Friedrich Schleiermacher, have reinterpreted the doctrine in terms of Jesus' unique consciousness of God. A collection of essays titled *The Myth of God Incarnate* (1977), edited by John Hick, argued that the language of incarnation should be understood as a mythological expression of Jesus' significance, and it provoked a large response from theologians who defended the traditional doctrine. Karl Barth and others in the twentieth century gave the incarnation a central place in the whole of theology.
+
+### Disputed questions
+
+1. **The meaning of Chalcedon.** Whether the Chalcedonian categories of nature and person state the doctrine well or are tied to a vocabulary that the modern world does not share is discussed, as in the article on [Christology](/systematic-theology/christology/).
+2. **Kenosis.** What, if anything, the Son set aside in becoming human.
+3. **Whether the incarnation was conditional on sin.** The question between Thomist and Scotist views.
+4. **The relation of the incarnation to other religions and to the cosmos.** Some theologians ask whether the incarnation has meaning for the whole of creation, and what it implies for relations with other faiths.
+
+## Historical Context
+
+**The New Testament and the second century.** The earliest Christians confessed Jesus as Lord, and the New Testament shows the growth of language that speaks of his pre-existence and of his being sent. In the second century, some teachers held that Christ's body was a mere appearance, a view known as Docetism, and Ignatius of Antioch wrote against those who said that Christ only seemed to suffer. Irenaeus argued against the Gnostics that the Son of God truly became human in order to sum up and renew humanity, a theme often called recapitulation.
+
+**The fourth century.** The Council of Nicaea (325) responded to the teaching of Arius that the Son was a creature, and affirmed that the Son is of one substance with the Father. The Council of Constantinople (381) rejected the view of Apollinaris that Christ had no human mind. The great theologians of the century, among them Athanasius and the Cappadocian Fathers, stressed that in the incarnation God took human nature in order to heal it.
+
+**The fifth century.** The Council of Ephesus (431) dealt with the teaching associated with Nestorius, who was understood to separate the divine and the human in Christ so far that the Virgin Mary could not be called *Theotokos*, "Mother of God" or "God-bearer." The council affirmed the title. In 451, the Council of Chalcedon, which will be described in the planned article on the Council of Chalcedon (451), defined the union of two natures in one person against both the separation of the natures and their confusion. Its decision was accepted by the Catholic and Eastern Orthodox churches and was not accepted by the Oriental Orthodox churches. The Church of the East, which stood outside the Roman Empire, did not accept the decisions of Ephesus and did not take part in Chalcedon.
+
+**The later councils.** The Second Council of Constantinople (553) and the Third Council of Constantinople (680-681) interpreted Chalcedon further, the latter teaching that Christ has two wills, divine and human, in harmony.
+
+**The Middle Ages and the Reformation.** Anselm, Aquinas, and others developed the theology of the incarnation in the West. At the Reformation, the Lutheran and Reformed traditions developed different accounts of how the properties of the natures are related, partly in the debate on the Lord's Supper.
+
+**The modern period.** Since the Enlightenment, the study of the historical Jesus and the criticism of the ancient categories have challenged the doctrine, and theologians have defended, reinterpreted, or rejected it. The topic is described in the article on [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/).
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of the incarnation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **John 1:14.** The Word became flesh.
+- **Galatians 4:4-5.** God sent his Son, born of a woman.
+- **Hebrews 2:14.** The Son shared in human flesh and blood.
+- **1 John 4:2-3.** The confession that Jesus Christ has come in the flesh.
+- **Philippians 2:6-11.** The Son who emptied himself and was exalted.
+- **Colossians 1:15-20; Romans 1:3-4; Romans 8:3.** Further New Testament statements on the Son's person and coming.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christology](/systematic-theology/christology/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Trinity](/systematic-theology/trinity/)
+- [Atonement](/systematic-theology/atonement/)
+- Virgin Birth
+- Council of Chalcedon (451)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+
+**History and primary texts**
+
+- Athanasius. *On the Incarnation of the Word*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf204.vii.html).
+- Gregory of Nazianzus. *Letter 101, to Cledonius*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf207.iv.html).
+- Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+- Thomas Aquinas. *Summa Theologica*, Part III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Traditions and confessions**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
