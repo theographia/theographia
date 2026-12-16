@@ -311,5 +311,114 @@
 		"url": "https://ccel.org/ccel/schaff/npnf214.vii.html",
 		"expect": "The Seven Ecumenical Councils",
 		"note": "Public-domain English translations of the council documents with nineteenth-century notes; use for what the councils said, not for current scholarship."
+	},
+	{
+		"id": "gonzalez-sc2",
+		"kind": "book",
+		"who": "González, Justo L.",
+		"title": "The Story of Christianity, vol. 2",
+		"publisher": "HarperOne",
+		"year": "2010",
+		"isbn": "9780061855894",
+		"note": "Catalog subtitle: The Reformation to the Present Day."
+	},
+	{
+		"id": "macculloch-reformation",
+		"kind": "book",
+		"who": "MacCulloch, Diarmaid",
+		"title": "Reformation: Europe's House Divided, 1490-1700",
+		"publisher": "Allen Lane",
+		"year": "2003",
+		"isbn": "9780713993707",
+		"note": "UK edition. The US edition has a different title (The Reformation: A History, Viking, 2004), and page numbers differ."
+	},
+	{
+		"id": "janz-reformation-reader",
+		"kind": "book",
+		"who": "Janz, Denis R., ed.",
+		"title": "A Reformation Reader: Primary Texts with Introductions",
+		"publisher": "Fortress Press",
+		"year": "2002",
+		"isbn": "9780800634735",
+		"note": "Edition not confirmed by the catalog record; a revised edition appeared later."
+	},
+	{
+		"id": "bebbington-evangelicalism",
+		"kind": "book",
+		"who": "Bebbington, D. W.",
+		"title": "Evangelicalism in Modern Britain: A History from the 1730s to the 1980s",
+		"publisher": "Routledge",
+		"year": "1993",
+		"isbn": "9780415104647",
+		"note": "The book first appeared in 1989; the catalog date is a 1993 printing. Source of the four-mark description of evangelicalism often called the Bebbington quadrilateral."
+	},
+	{
+		"id": "jenkins-next-christendom",
+		"kind": "book",
+		"who": "Jenkins, Philip",
+		"title": "The Next Christendom: The Coming of Global Christianity",
+		"publisher": "Oxford University Press",
+		"year": "2011",
+		"isbn": "9780199767465",
+		"note": "The 2011 edition is the third; confirm from the title page before citing an edition."
+	},
+	{
+		"id": "hastings-africa",
+		"kind": "book",
+		"who": "Hastings, Adrian",
+		"title": "The Church in Africa, 1450-1950",
+		"publisher": "Oxford University Press",
+		"year": "1996",
+		"isbn": "9780198263999",
+		"note": "Oxford History of the Christian Church."
+	},
+	{
+		"id": "sanneh-disciples",
+		"kind": "book",
+		"who": "Sanneh, Lamin",
+		"title": "Disciples of All Nations: Pillars of World Christianity",
+		"publisher": "Oxford University Press",
+		"year": "2007",
+		"isbn": "9780195189605",
+		"note": "Catalog record lists a 2007 date; a 2008 paperback also exists, so confirm before citing a year."
+	},
+	{
+		"id": "baden-composition",
+		"kind": "book",
+		"who": "Baden, Joel S.",
+		"title": "The Composition of the Pentateuch: Renewing the Documentary Hypothesis",
+		"publisher": "Yale University Press",
+		"year": "2012",
+		"isbn": "9780300152630",
+		"note": "Anchor Yale Reference Library. Argues for a revised documentary hypothesis."
+	},
+	{
+		"id": "ska-pentateuch",
+		"kind": "book",
+		"who": "Ska, Jean Louis",
+		"title": "Introduction to Reading the Pentateuch",
+		"publisher": "Eisenbrauns",
+		"year": "2006",
+		"isbn": "9781575061221",
+		"note": "A Catholic scholar's survey of the book and of the history of its study."
+	},
+	{
+		"id": "jewish-study-bible",
+		"kind": "book",
+		"who": "Berlin, Adele, and Marc Zvi Brettler, eds.",
+		"title": "The Jewish Study Bible",
+		"publisher": "Oxford University Press",
+		"year": "2014",
+		"isbn": "9780199978465",
+		"note": "Second edition (Jewish Publication Society Tanakh translation, with essays and notes); the catalog record does not state the edition."
+	},
+	{
+		"id": "trent-waterworth",
+		"kind": "online",
+		"who": "Council of Trent",
+		"title": "The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive)",
+		"url": "https://archive.org/details/TheCanonsAndDecrees",
+		"expect": "Canons and Decrees",
+		"note": "Nineteenth-century English translation, scanned text. Fourth session (8 April 1546) on Scripture and traditions and sixth session on justification were read through the Christian Open Library; the page check proves only that the scan page loads. Use it for what the council decreed, not for current scholarship."
 	}
 ]
