@@ -91,7 +91,7 @@ The Definition of Chalcedon (451) is a statement of the faith about Christ rathe
 
 **The first three centuries.** Before Nicaea, there was no creed accepted by all the churches. Local churches had baptismal creeds that were similar in structure and differed in wording, and teachers appealed to the rule of faith. Historians study the earliest forms to trace how the churches' common faith was put into words. The study of this period is described in the article on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
-**The age of the councils.** After Constantine, bishops met in councils that could speak for the church across the empire. The councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451) produced statements of faith in response to specific disputes. The church later called these the first four of the ecumenical councils, a topic for the planned article on Ecumenical Councils. The process was gradual, was affected by imperial politics, and was marked by serious disagreement, and historians describe it in this way while the churches also see in it the guidance of the Holy Spirit.
+**The age of the councils.** After Constantine, bishops met in councils that could speak for the church across the empire. The councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451) produced statements of faith in response to specific disputes. The church later called these the first four of the ecumenical councils, described in the article on [Ecumenical Councils](/church-history/ecumenical-councils/). The process was gradual, was affected by imperial politics, and was marked by serious disagreement, and historians describe it in this way while the churches also see in it the guidance of the Holy Spirit.
 
 **The Middle Ages and the Reformation.** In the West, the Apostles' Creed became the creed of catechesis and the Nicene Creed the creed of the Mass. The Reformation produced new confessions in many churches, which were written alongside and not in place of the ancient creeds, as the planned article on Creeds and Confessions will describe.
 
@@ -115,7 +115,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Trinity](/systematic-theology/trinity/)
 - [Christology](/systematic-theology/christology/)
-- Ecumenical Councils
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
 - Nicene-Constantinopolitan Creed
 - Apostles' Creed
 - Creeds and Confessions
