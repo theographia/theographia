@@ -1,0 +1,143 @@
+---
+title: Sacraments and Ordinances
+description: An introduction to the Christian sacraments and ordinances, the rites of baptism, the Lord's Supper, and others through which Christians understand God to act or to be remembered, covering their biblical basis, the history of the doctrine, and the differing teaching of Catholic, Orthodox, Lutheran, Reformed, Anglican, Baptist, and other traditions.
+id: "THG-0164"
+---
+
+## Quick Summary
+
+Sacraments and ordinances are the rites that Christian churches practice in obedience to Christ and as a way of living in the gospel. Baptism and the Lord's Supper, also called the Eucharist or Holy Communion, are practiced by almost all churches. The word "sacrament" comes from the Latin *sacramentum*, which the early Latin church used to translate the Greek *mysterion*, "mystery." Many Protestant churches prefer the word "ordinance," to stress that these rites were ordained or commanded by Christ and are acts of obedience.
+
+The churches agree that baptism and the Lord's Supper have been given by Christ and are important for Christian life. They differ on how many such rites there are, on how God acts in them, on who may receive them and who may administer them, and on what is present in the Lord's Supper. Some groups, such as the Quakers and the Salvation Army, do not practice the outward rites of baptism and communion at all, and understand the baptism and the supper of the New Testament as spiritual realities.
+
+This article describes the biblical basis, the main concepts, the history of the doctrine, and the teaching of the traditions. It builds on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/). The individual rites will have their own articles.
+
+## Core Concepts
+
+### The biblical basis
+
+The New Testament speaks of baptism and the Lord's Supper as rites that go back to Jesus. At the end of the Gospel of Matthew, the risen Christ commands baptism:
+
+> Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”
+>
+> Matthew 28:19-20 (BSB)
+
+Paul interprets baptism as sharing in the death and resurrection of Christ:
+
+> Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life.
+>
+> Romans 6:3-4 (BSB)
+
+In the Acts of the Apostles, Peter links baptism with repentance, forgiveness, and the gift of the Spirit:
+
+> Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.
+>
+> Acts 2:38 (BSB)
+
+Paul also records the words of Jesus at the last supper as a tradition that he received and passed on:
+
+> For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.” For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.
+>
+> 1 Corinthians 11:23-26 (BSB)
+
+The Gospels of Matthew, Mark, and Luke also report the last supper. The Gospel of John, which does not describe the supper itself, contains a discourse on the bread of life that many Christians connect with the Lord's Supper, though others read it as speaking of faith in Christ. The New Testament also describes other practices, such as the laying on of hands, anointing of the sick, and marriage, which some traditions count as sacraments, and which others do not.
+
+### What a sacrament is
+
+Augustine described a sacrament as a visible sign of an invisible grace, and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.
+
+### The number of sacraments
+
+- **Seven.** The Catholic Church counts seven sacraments: baptism, confirmation, the Eucharist, penance (reconciliation), the anointing of the sick, holy orders, and matrimony. The number was set out by Peter Lombard in the twelfth century and was confirmed by the Council of Florence (1439) and the Council of Trent. The Eastern Orthodox churches commonly list seven "mysteries" as well, including chrismation (which is given at baptism), though they have not always held to a fixed number and do not draw the same distinctions as the West.
+- **Two or "two and others."** Lutheran, Reformed, Methodist, and many other Protestant churches count baptism and the Lord's Supper as the sacraments instituted by Christ. The Lutheran confessions also call absolution a sacrament in some places. The Anglican Articles speak of two "sacraments of the gospel" and of five other rites "commonly called sacraments" that have grown out of corrupt practice or are states of life.
+- **Ordinances.** Baptist, Pentecostal, and many other evangelical and free churches speak of ordinances. They hold that Christ commanded baptism and the Lord's Supper to be observed, and they do not teach that these rites convey grace by the act itself, while many of them hold that the Lord is present to those who observe them in faith.
+- **No outward rites.** Quakers and the Salvation Army understand the baptism and supper of the New Testament as inward and do not practice water baptism or communion.
+
+### Baptism
+
+The churches agree that baptism is the rite of entrance into the Christian life, and that it is administered with water in the name of the Father, the Son, and the Holy Spirit. They differ on several points.
+
+- **Meaning.** Catholic, Orthodox, Lutheran, and Anglican churches teach that baptism confers grace, including the forgiveness of sins and new birth. Reformed churches teach that it is a sign and seal of the covenant of grace. Baptist and similar churches teach that it is a public testimony to faith and obedience.
+- **Subjects.** Most churches baptize infants as well as adults, and they understand it as an act of God's grace that does not depend on the child's decision. Baptist and Pentecostal churches, and the churches that descend from the Anabaptists, baptize only those who profess faith, and they regard infant baptism as not supported by Scripture. These traditions have been in conflict over this since the sixteenth century, as described in the planned article on Infant Baptism and Believer's Baptism.
+- **Mode.** Immersion, pouring, and sprinkling are used. The Orthodox practice is immersion, and Baptist churches baptize by immersion. Many other churches accept the other modes.
+
+### The Lord's Supper
+
+The churches agree that Christ is present in the Lord's Supper in some way and that the Supper is a means of fellowship with him and with one another. Their accounts of how differ, and this has been one of the main points of division.
+
+- **Catholic teaching.** The bread and wine become the body and blood of Christ in the Eucharist. The Fourth Lateran Council (1215) used the term transubstantiation, and the Council of Trent taught that the whole substance of the bread and wine is changed into the substance of the body and blood of Christ while the appearances remain. The Mass is also understood as the re-presentation of the sacrifice of Christ.
+- **Eastern Orthodox teaching.** The Orthodox hold that the bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy, and they have generally declined to define how, describing it as a mystery.
+- **Lutheran teaching.** Lutherans hold that Christ's body and blood are truly present "in, with, and under" the bread and wine, and are received by all who communicate, a teaching often called the sacramental union. They reject transubstantiation.
+- **Reformed teaching.** Reformed churches teach that Christ is truly present to the believer who receives the Supper in faith, by the power of the Holy Spirit, who lifts the believer to Christ, but not bodily in the bread and wine. This is often described as the spiritual presence. Calvin held this view, and it differs from the view of Zwingli.
+- **Memorial views.** Zwingli and the churches that follow him, including many Baptist and evangelical churches, teach that the Supper is chiefly a remembrance of Christ's death and a pledge of the believer's faith, though many hold that Christ is spiritually present among those who gather.
+- **Practice.** Churches differ on the frequency of communion, on whether the cup is shared with all the people, on the kind of bread and wine used, and on who may receive. The Catholic and Orthodox churches generally restrict communion to their own members, and many Protestant churches invite all baptized believers, and some invite all believers of any church.
+
+### Who administers the sacraments
+
+The Catholic, Orthodox, and Anglican churches teach that the sacraments are administered by those who are ordained, bishops and priests, and in the case of baptism, in an emergency, by any person. Protestant churches generally authorize ordained ministers or those appointed by the congregation. Augustine's teaching in the dispute with the Donatists that a sacrament depends on Christ and not on the worthiness of the minister has been widely accepted. Later Catholic theology expressed this by saying that the sacraments work *ex opere operato*, "from the work done," meaning that their effect does not depend on the holiness of the minister, though it does require the right disposition in the person who receives.
+
+### Disputed questions
+
+1. **Baptismal regeneration.** Whether baptism itself regenerates, treated in a planned article on Baptismal Regeneration.
+2. **The presence of Christ in the Supper.** The planned articles on the Eucharist (Lord's Supper) and the Real Presence in the Eucharist describe the positions.
+3. **The place of the sacraments in salvation.** The relation of the sacraments to grace and to faith, as in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+4. **Open and closed communion.** Who may take part in the Supper, which relates to the unity of the churches.
+5. **Ministry.** Who may preside, and the role of women and the laity.
+
+## Historical Context
+
+**The early church.** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.
+
+**The Fathers and the Middle Ages.** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.
+
+**The Reformation.** The Reformers questioned the sacramental system of the medieval church. Luther reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.
+
+**The modern period.** The liturgical movement of the twentieth century encouraged more frequent communion and a renewed interest in baptism. Ecumenical discussion, notably the document *Baptism, Eucharist and Ministry* (1982) of the Faith and Order Commission of the World Council of Churches, has set out wide agreement on some matters, while differences remain on others.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of the sacraments and ordinances. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Matthew 28:19-20.** The command to baptize.
+- **Romans 6:3-4.** Baptism into the death and resurrection of Christ.
+- **Acts 2:38.** Repentance, baptism, forgiveness, and the Spirit.
+- **1 Corinthians 11:23-26.** The institution of the Lord's Supper.
+- **John 3:5; John 6; Matthew 26:26-28; 1 Corinthians 10:16-17.** Further texts on baptism and the Supper, read differently by the traditions.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- Early Christian Worship and Community
+- Baptism
+- Eucharist (Lord's Supper)
+- Infant Baptism and Believer's Baptism
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+
+**Traditions and confessions**
+
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+
+**History and primary texts**
+
+- Thomas Aquinas. *Summa Theologica*, Part III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).

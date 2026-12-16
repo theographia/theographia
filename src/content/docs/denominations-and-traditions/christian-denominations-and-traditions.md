@@ -116,7 +116,7 @@ The passages below are among those most often cited in discussions of church uni
 The following articles are planned and are listed by title. They will become links as they are published.
 
 - The Great Schism of 1054
-- Ecumenical Councils
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
 
 This article assumes the background given in [History of Christianity](/church-history/history-of-christianity/).
 

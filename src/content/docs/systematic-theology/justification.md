@@ -1,0 +1,134 @@
+---
+title: Justification
+description: An introduction to the Christian doctrine of justification, how a sinner is put right with God through Christ, covering the biblical language, the Pauline and Jacobean texts, the history from Augustine to the Reformation and Trent, and the differing accounts among Catholic, Orthodox, Lutheran, Reformed, Anglican, and Methodist traditions.
+id: "THG-0133"
+---
+
+## Quick Summary
+
+Justification is the Christian teaching about how sinful human beings are put in a right relation with God. The Greek verb translated "justify," *dikaioō*, comes from the vocabulary of the law court, where it means to declare a person righteous or to acquit. In the letters of Paul, justification is God's gracious act in Christ, received through faith, by which sinners are accepted by God and are no longer under condemnation.
+
+All the main Christian traditions hold that justification is the gift of God and not something that human beings earn. They differ on what justification is. In the Lutheran and Reformed traditions, justification is chiefly God's declaration that the sinner is righteous, on account of the righteousness of Christ, which is counted as the believer's own. In Catholic teaching, justification includes both the forgiveness of sins and an inner renewal of the person by grace. Eastern Orthodox teaching places the topic within the broader account of salvation as healing and union with God. These differences were among the main causes of the divisions of the sixteenth-century Reformation, and in the twentieth century, they were the subject of a series of ecumenical agreements.
+
+This article describes the biblical language, the history, and the positions of the churches. It builds on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and draws on the article on [Grace](/systematic-theology/grace/).
+
+## Core Concepts
+
+### Justification in the Bible
+
+The Hebrew Bible uses the language of justice and righteousness for God's faithfulness to his covenant and for the verdict of a judge. The central New Testament texts are in the letters of Paul, who writes that no human being can be justified by keeping the law, and that justification comes through faith in Christ:
+
+> for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus.
+>
+> Romans 3:23-24 (BSB)
+
+> Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ,
+>
+> Romans 5:1 (BSB)
+
+> know that a man is not justified by works of the law, but by faith in Jesus Christ. So we, too, have believed in Christ Jesus, that we may be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified.
+>
+> Galatians 2:16 (BSB)
+
+The Letter to the Ephesians states that salvation is by grace through faith and is not from works:
+
+> For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
+>
+> Ephesians 2:8-9 (BSB)
+
+The Letter of James appears to say something different:
+
+> As you can see, a man is justified by his deeds and not by faith alone.
+>
+> James 2:24 (BSB)
+
+Christians have understood the relation between these texts in several ways. A common view in many traditions is that Paul and James use the word "justify" in different senses or address different errors. Paul is concerned with how a person is accepted by God in the first place and opposes the idea that one must keep the law to be accepted, while James is concerned with the claim to have faith that has no effect on life, and he says that such faith is dead. Martin Luther, in his early preface to the New Testament, spoke of James as an "epistle of straw" in comparison with the Gospel of John and the letters of Paul, though he kept it in his Bible. Catholic and Orthodox writers have given James more weight in the account of justification.
+
+### Questions in the doctrine
+
+The doctrine of justification raises several questions that the traditions answer differently.
+
+- **What is justification?** Is it a declaration that a person is righteous, or the act of making a person righteous, or both? The Latin verb *iustificare* is formed from *iustum facere*, "to make righteous," and Augustine and the Catholic tradition after him read the word in the sense of making righteous. The Reformers, drawing on the Greek and the language of the law court, read it as a declaration.
+- **What is the ground of justification?** The righteousness of Christ, counted as the believer's, or the righteousness that God gives and works in the believer, or both.
+- **What is the place of faith?** Faith is the means by which the sinner receives justification. Traditions differ on whether faith is only trust or includes love and obedience, and on whether faith alone is enough.
+- **How are justification and sanctification related?** Whether being made righteous by God is the same as, distinct from, or a stage in the process of being made holy.
+- **What is the place of works?** Whether good works are the fruit of justification, a condition of its continuing or growth, or have a part in final salvation.
+- **Can justification be lost or increased?** Whether it is complete once and for all or can grow or be lost through mortal sin.
+
+### Positions in the churches
+
+- **Catholic teaching.** The Council of Trent, in its decree on justification (1547), taught that justification is not only the forgiveness of sins but also the sanctification and renewal of the inner person. It taught that God's grace precedes any human merit and that faith is the beginning of salvation and the foundation and root of justification, and that human beings, moved by grace, cooperate in their justification. Justified persons, it taught, grow in righteousness by good works done in grace, and a person can lose justification by mortal sin, which can be restored through the sacrament of penance. Catholic teaching describes the merit of good works as itself the gift of grace. The Council also rejected the teaching that justifying faith is only confidence that one's sins are forgiven.
+- **Lutheran teaching.** Lutherans confess, in the Augsburg Confession (1530), that people are justified freely for Christ's sake through faith, when they believe that they are received into favor and their sins forgiven. Luther taught that the righteousness of Christ is counted to the believer from outside (an "alien" righteousness), and that the Christian is at the same time righteous and a sinner (*simul iustus et peccator*). Lutherans teach that justification is the article by which the church stands or falls, and that good works follow faith as its fruit.
+- **Reformed teaching.** Calvin taught that justification is God's acceptance of the sinner, consisting in forgiveness and in the imputation of Christ's righteousness, received by faith alone. He held that justification is always joined to sanctification, the work of the Spirit in making the believer holy, though they are distinct, and he described both as the fruits of union with Christ. The Reformed confessions follow this teaching.
+- **Anglican teaching.** The Thirty-Nine Articles say that people are accounted righteous before God only for the merit of Christ by faith, and not for their own works. Anglican theologians have given different weights to the Reformation and Catholic elements of this inheritance.
+- **Methodist and Wesleyan teaching.** John Wesley taught justification by faith alone as the forgiveness of sins and acceptance with God, and he distinguished it from the new birth and from sanctification, the work of grace by which believers grow in holiness. Wesleyan churches stress the way in which the two belong together.
+- **Eastern Orthodox teaching.** The language of justification is less prominent in Orthodox theology than the language of healing, illumination, and deification, as described in the article on [Grace](/systematic-theology/grace/). Orthodox theologians have often said that the Western debate about justification rests on a legal framework that is not the main way in which the East understands salvation, and that justification and sanctification are aspects of a single process of union with Christ. Some Orthodox theologians have found in the New Testament language of justification a place for the Western debates, and others have not.
+- **Other traditions.** Baptist, Pentecostal, and many other evangelical churches follow the Reformation teaching on justification by faith, and Anabaptist traditions have stressed the inseparability of faith and discipleship.
+
+### Recent discussions
+
+Two developments in recent decades have changed the discussion.
+
+The first is the "new perspective on Paul." Beginning with E. P. Sanders's book *Paul and Palestinian Judaism* (1977), many scholars argued that first-century Judaism was not a religion of earning salvation by works, as the Reformers were thought to have assumed, but a religion of covenant grace in which obedience was the response of the members. James D. G. Dunn gave the movement its name, and N. T. Wright has been one of its best-known supporters. They argue that Paul's phrase "works of the law" refers chiefly to the practices that marked out the Jewish people, such as circumcision, and that justification concerns who belongs to the covenant family of God. Critics, among them many Reformed and Lutheran scholars, hold that this reading underestimates Paul's teaching on human sinfulness and on the righteousness that comes from God, and the debate continues.
+
+The second is ecumenical. In 1999, the Lutheran World Federation and the Catholic Church signed the *Joint Declaration on the Doctrine of Justification*, which states that a consensus exists on the basic truths of the doctrine and that the remaining differences of explanation are not church-dividing, and that the condemnations of the sixteenth century do not apply to the teaching as set out in the Declaration. Other churches, including the World Methodist Council, have since associated themselves with it. Some Lutheran theologians and others criticized the Declaration as not resolving the differences. The Finnish school of Luther interpretation, associated with Tuomo Mannermaa, has also argued that Luther taught that Christ is present in faith and that this has a place for the Eastern idea of participation, a reading that is debated among Luther scholars.
+
+## Historical Context
+
+**The New Testament and the early church.** Paul wrote of justification in letters that dealt with the place of gentile believers and the Jewish law, in particular Galatians and Romans. The early Fathers wrote less about justification as a distinct topic, and they stressed the forgiveness of sins in baptism and the life of the Christian. Augustine, in the controversy with Pelagius, gave the doctrine a central place and taught that justification is the work of God's grace that heals and renews the will.
+
+**The Middle Ages.** Medieval theologians developed the teaching on the infusion of grace, the role of the sacraments, and the merit of works done in grace. Thomas Aquinas taught that justification is the movement of God by which the sinner is turned from sin to God. Some late medieval theologians taught that God would give grace to those who did what lay within their power, and the Reformers took this to be a sign of a doctrine of earning grace, though historians debate how widespread and how far removed from the teaching of Aquinas this teaching was.
+
+**The Reformation.** Luther came to the view that justification is received by faith alone, and he set it at the center of his teaching, in the context of the dispute over indulgences in 1517. Philip Melanchthon gave the doctrine its form in the Lutheran confessions, and Calvin developed it in the Reformed churches. Catholic theologians replied, and the Council of Trent set out the Catholic teaching in 1547. The doctrine was the main point of disagreement between the churches.
+
+**The modern period.** The Pietists, the Methodists, and the evangelical movements stressed the personal experience of forgiveness. Liberal Protestant theology of the nineteenth century often reinterpreted the doctrine, and twentieth-century theologians such as Karl Barth and Rudolf Bultmann returned to it in different ways. Ecumenical dialogues from the 1960s led to the Joint Declaration.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the doctrine of justification. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Romans 3:23-24.** Justified freely by grace through redemption in Christ.
+- **Romans 5:1.** Justified through faith, with peace with God.
+- **Galatians 2:16.** Justified by faith in Christ and not by works of the law.
+- **Ephesians 2:8-9.** Saved by grace through faith, not by works.
+- **James 2:24.** Justified by deeds and not by faith alone.
+- **Romans 4; Galatians 3.** Abraham as the example of justification by faith.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Grace](/systematic-theology/grace/)
+- [Atonement](/systematic-theology/atonement/)
+- Letter to the Galatians
+- Catholic Reformation and Council of Trent
+- Martin Luther
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+
+**Traditions and confessions**
+
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+
+**History and primary texts**
+
+- Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
