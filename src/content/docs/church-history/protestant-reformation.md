@@ -1,0 +1,137 @@
+---
+title: Protestant Reformation
+description: An introduction to the sixteenth-century Reformation in Western Europe, covering its late medieval background, Martin Luther and the Lutheran movement, the Reformed churches, the Anabaptists, the English Reformation, the central teachings at issue, the religious wars, and the different ways Protestants, Catholics, Orthodox, and historians understand it.
+id: "THG-0285"
+---
+
+## Quick Summary
+
+The Protestant Reformation was the movement of the sixteenth century in which large parts of Western Europe broke away from the authority of the pope and the Roman Catholic Church and formed new churches. It is usually dated from 1517, when the German monk and professor Martin Luther issued a challenge to the church's practice of selling indulgences. Within a generation the movement had spread through Germany, Switzerland, Scandinavia, the Low Countries, France, Scotland, England, and Eastern Europe, and had produced several distinct families of churches: Lutheran, Reformed, Anabaptist, and Anglican.
+
+The reformers disagreed with one another on many points, but most shared a concern with how a sinner is put right with God, with the authority of Scripture over later church tradition, and with the worship and organization of the church. Those who remained loyal to Rome responded with a program of reform and clarification, described in the article on [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/). The Reformation also became tangled with politics. Princes, city councils, and kings chose sides, and the century that followed saw long wars in which religion and political power were bound together.
+
+This article gives an overview of the events and the teachings. It builds on [History of Christianity](/church-history/history-of-christianity/) and [Medieval Christianity](/church-history/medieval-christianity/). It describes each tradition as it understands itself, and it separates what traditions teach from what historians can show.
+
+## Core Concepts
+
+### The late medieval background
+
+Historians still argue about whether the late medieval church was in decline or in a period of strong religious life, and many say that it was both. Several conditions mattered for what followed. Many Christians called for the reform of the whole church, its head and its members, and the councils of Constance and Basel had tried to deal with the divisions and the abuses of the papacy. Lay piety was strong, and was expressed in pilgrimage, devotion to the saints, and the purchase of masses for the dead. Critics such as John Wyclif and Jan Hus had already attacked the church's wealth and authority. Humanist scholars, of whom Erasmus of Rotterdam was the best known, returned to the original Greek and Hebrew texts and in 1516 Erasmus published the first printed Greek New Testament. The printing press, in use since the mid-fifteenth century, allowed pamphlets and Bibles to spread more quickly than ever before. Politically, the rulers of Germany and other lands were jealous of their independence from Rome, and many resented the money that flowed to the papal court.
+
+### Martin Luther and the beginning of the Lutheran movement
+
+Martin Luther (1483-1546) was an Augustinian friar and a professor of Scripture at the University of Wittenberg. His own search for assurance of God's favor led him, by his own later account, to a new understanding of Paul's teaching that the righteousness of God is given to the believer as a gift. He came to teach that a person is put right with God through faith in Christ, and not by works of merit. The article on [Justification](/systematic-theology/justification/) sets out the doctrine and the way different traditions put it. Paul writes:
+
+> For we maintain that a man is justified by faith apart from works of the law.
+>
+> Romans 3:28 (BSB)
+
+The immediate occasion of the break was the preaching of an indulgence in 1517, to raise money for the building of St. Peter's in Rome and to help the archbishop of Mainz repay a debt. An indulgence, in Catholic teaching, is the remission before God of the temporal punishment due to sins that are already forgiven. Luther wrote ninety-five propositions for academic debate, traditionally dated 31 October 1517, which criticized the preaching of indulgences and questioned the pope's power over purgatory. Many historians doubt the familiar story that he nailed them to the church door at Wittenberg, and it is certain that he also sent them to the archbishop. They were printed and spread widely, and Luther became famous.
+
+The conflict escalated quickly. In 1519 Luther debated Johann Eck at Leipzig and was led to say that church councils as well as popes could err. In 1520 he published three major works, including *To the Christian Nobility of the German Nation*, *The Babylonian Captivity of the Church*, and *The Freedom of a Christian*. The pope condemned his teaching and Luther was excommunicated in 1521. Summoned by the young emperor Charles V to the Diet of Worms in the same year, Luther refused to withdraw his writings unless he was shown his errors from Scripture and reason. The emperor declared him an outlaw. He was sheltered by his ruler, Frederick the Wise of Saxony, at the Wartburg castle, where he translated the New Testament into German. The complete German Bible followed in 1534.
+
+Luther's colleagues, above all Philip Melanchthon, helped to organize the new church. The Lutheran confession of faith, the Augsburg Confession, was presented to Charles V in 1530, and it was joined with other documents in the Lutheran collection of confessions, the *Book of Concord* (1580). Lutheran lands reformed worship, the training of ministers, and the care of the poor, and kept much of the medieval liturgy and a sacramental view of baptism and the Lord's Supper. Luther's reform was not only a movement of theologians. Peasants appealed to his teaching of Christian freedom in the Peasants' War of 1524 and 1525, and Luther sided against them with the princes in a harsh pamphlet, a decision that many later Lutherans have regretted. Late in his life Luther also wrote violently against the Jews. His writings against the Jews have been widely condemned, and Lutheran churches, among them the Evangelical Lutheran Church in America, have repudiated them.
+
+### Switzerland and the Reformed tradition
+
+Ulrich Zwingli began reforming the church in Zurich in 1519, preaching through the books of the Bible and abolishing the Mass and the use of images in worship. He and Luther met at Marburg in 1529 and agreed on most points but not on the presence of Christ in the Lord's Supper, as the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/) describes. Zwingli was killed in battle in 1531 and was succeeded in Zurich by Heinrich Bullinger.
+
+John Calvin, a French humanist and lawyer who fled France, published the first edition of his *Institutes of the Christian Religion* in 1536 and worked in Geneva, with an interruption of a few years when he was expelled, until his death in 1564. His enlarged *Institutes* became the standard presentation of what came to be called the Reformed tradition. Calvin emphasized the sovereignty of God, the authority of Scripture, and the church ordered by pastors, teachers, elders, and deacons. His teaching on predestination is discussed in the article on [Election and Predestination](/systematic-theology/election-and-predestination/). Geneva became a center from which pastors were sent to France, the Netherlands, Scotland, and elsewhere. John Knox brought the Reformed faith to Scotland, and Reformed churches were established in parts of Germany, Hungary, and Poland. Reformed churches are also called Presbyterian when they are governed by councils of elders.
+
+### The Anabaptists and other radical movements
+
+A group of Zurich reformers broke with Zwingli in 1525, when they concluded that infant baptism had no basis in Scripture and began to baptize adult believers again. Their opponents called them Anabaptists, meaning rebaptizers. The Anabaptists taught that the church is a community of those who have chosen to follow Christ, and many of them refused to swear oaths, to hold office, or to bear the sword. Their confession of 1527, the Schleitheim Articles, set out such convictions. Catholic, Lutheran, and Reformed authorities all persecuted them, and many were executed. The tradition continues among the Mennonites, the Amish, and the Hutterites, and it is one root of the later Baptist churches. Historians often call the Anabaptists and other groups that went beyond the main reformers the Radical Reformation, though these groups were very different from one another. Some, such as those who tried to set up a kingdom at Münster in 1534 and 1535, were violent, while most were peaceful.
+
+### The English Reformation
+
+The English Reformation began with politics. King Henry VIII, who had earlier written against Luther and been named Defender of the Faith by the pope, sought an annulment of his marriage to Catherine of Aragon. When the pope did not grant it, Parliament, in the Act of Supremacy of 1534, declared the king the supreme head of the Church of England. Historians debate how far English people wanted religious change before this and how much of the change was imposed from above. Under Edward VI (1547-1553) the church moved in a Protestant direction, and Thomas Cranmer's *Book of Common Prayer* appeared in 1549. Queen Mary I restored obedience to Rome and had a number of Protestants burned. Under Elizabeth I, a settlement in 1559 established a church that was Protestant in doctrine and that kept bishops and much of the traditional shape of worship. It is the origin of Anglicanism, which understands itself as both Catholic and Reformed. Puritans wanted the English church to be reformed further, and some separated from it, a movement that led to the Congregational and Baptist churches and to the settlement of New England.
+
+### What was at stake: the central teachings
+
+The reformers did not agree on everything, but several concerns were shared. Later Protestants summarized them in short Latin phrases, called the "solas," though the formulas as a set belong to a later time.
+
+- **Scripture.** The reformers held that Scripture is the supreme authority for faith and life and that the teaching of popes, councils, and tradition must be judged by it. They translated the Bible into the languages of the people. They appealed to passages such as this one:
+
+> All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
+>
+> 2 Timothy 3:16-17 (BSB)
+
+The Catholic response was that Scripture and apostolic tradition together are the source of the faith and that the church has the right to interpret both. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+
+- **Grace and faith.** The reformers held that salvation is the gift of God, received by faith and not earned. They read Paul in this way:
+
+> For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
+>
+> Ephesians 2:8-9 (BSB)
+
+Catholic theologians agreed that grace is the beginning and root of justification but taught that the justified person is truly made righteous and cooperates with grace, and they pointed to the words of James:
+
+> As you can see, a man is justified by his deeds and not by faith alone.
+>
+> James 2:24 (BSB)
+
+Lutheran and Reformed theologians replied that James speaks of the works that show a living faith. The difference was the main matter of the controversy, and it has been discussed carefully in recent ecumenical dialogues. See the articles on [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/).
+
+- **The church and the ministry.** The reformers taught that all believers share in the priesthood of Christ, and denied that a clergy set apart by ordination holds a spiritual status above the laity. They rejected the authority of the pope over the whole church, in different degrees of sharpness, and they reduced or reshaped the ministry. Their views of the church differed: Lutherans and Anglicans kept more of the medieval structure, while Reformed churches and Anabaptists reordered the church more thoroughly.
+
+- **The sacraments and worship.** Most Protestant churches recognize two sacraments, baptism and the Lord's Supper, and rejected the Catholic teaching of the Mass as a sacrifice. They changed the language and the form of worship and gave a larger place to preaching. Lutherans, Reformed, and Anglicans differed on how Christ is present in the Supper.
+
+### The spread, the wars, and the settlements
+
+In the Holy Roman Empire, the Lutheran princes formed an alliance for self-defense, the Schmalkaldic League, in 1531, and the emperor fought them in a war in 1546 and 1547. The Peace of Augsburg of 1555 allowed each ruler of the empire to choose between the Catholic and the Lutheran faith for his territory, and his subjects were to follow or move away. Calvinism was not included until 1648. Denmark-Norway and Sweden became Lutheran in the 1520s and 1530s. France had a long series of civil wars between Catholics and Huguenots, as French Reformed Protestants were called, beginning in 1562, with the massacre of St. Bartholomew's Day in 1572, and a limited toleration was given by the Edict of Nantes in 1598. The Dutch revolt against Spain was fought in part over religion and led to a Reformed church in the northern Netherlands. The Thirty Years' War (1618-1648), which began as a religious conflict in the empire and became a European struggle, was ended by the Peace of Westphalia. Poland and Hungary became places of unusually wide religious variety. Southern Europe, Ireland, and large parts of Poland and southern Germany remained Catholic.
+
+## Historical Context
+
+Each tradition tells the story in its own way. Lutheran, Reformed, and other Protestant churches see the Reformation as a recovery of the gospel and of the authority of Scripture after centuries in which these had been obscured, though they differ on how complete the recovery was. Catholic writers have long seen it as a tragic division of the church, caused in part by real abuses that needed reform but carried too far by the rejection of the church's authority and of important doctrines. Catholic scholars today often describe the divisions as a wound to be healed, and the Second Vatican Council's Decree on Ecumenism, *Unitatis Redintegratio*, speaks of the communities that arose in the West with a respect that earlier Catholic writing did not show. The Eastern Orthodox churches did not take part in the quarrel. The patriarch of Constantinople, Jeremias II, exchanged letters with Lutheran theologians at Tübingen in the 1570s and 1580s, and the exchange showed differences about grace, the sacraments, and tradition.
+
+Historians use many sources and have changed their accounts. Older writers on both sides concentrated on theology and on great men. Social historians have studied how ordinary people took up or resisted the new teachings in towns and villages. Many scholars now prefer to speak of Reformations, in the plural, to show that there were several movements with different causes, and to include the Catholic reforms in the account. They also discuss how far political interests, as opposed to religious conviction, explain which territories became Protestant. Most agree that both mattered. The consequences for the history of Europe were large: the end of the unity of the Western church, new relations of church and state, increased literacy and education, the translation of the Bible into vernacular languages, and, over time, arguments for religious toleration. The later history of the churches is taken up in [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).
+
+## Key Scripture References
+
+The passages below are among those most often cited in the Reformation controversies. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Romans 1:17 and 3:21-28.** The righteousness of God, and justification by faith, central for Luther and Calvin.
+- **Ephesians 2:8-9.** Salvation by grace through faith.
+- **James 2:14-26.** Faith and works, the passage cited by Catholic theologians and read by the reformers as describing a living faith.
+- **2 Timothy 3:16-17.** The inspiration and usefulness of Scripture.
+- **1 Peter 2:9.** The royal priesthood of believers, cited in support of the priesthood of all believers.
+- **Matthew 16:18-19.** The words to Peter, at the center of the dispute about the authority of the pope.
+- **Matthew 26:26-28 and 1 Corinthians 11:23-26.** The institution of the Lord's Supper.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [History of Christianity](/church-history/history-of-christianity/)
+- [Medieval Christianity](/church-history/medieval-christianity/)
+- [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
+- [Justification](/systematic-theology/justification/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
+- Lutheran Reformation
+- John Calvin
+- Martin Luther
+- Protestant Christianity
+
+## Selected Bibliography
+
+The works below are standard histories and primary-source collections. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**General histories**
+
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Primary texts**
+
+- Janz, Denis R., ed. *A Reformation Reader: Primary Texts with Introductions*. Minneapolis: Fortress Press, 2002.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Second Vatican Council. *Unitatis Redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
