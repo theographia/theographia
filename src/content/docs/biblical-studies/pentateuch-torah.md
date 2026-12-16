@@ -1,0 +1,130 @@
+---
+title: Pentateuch (Torah)
+description: An introduction to the first five books of the Bible, Genesis, Exodus, Leviticus, Numbers, and Deuteronomy, covering their contents and structure, their central themes, Jewish and Christian ways of reading them as Torah and as Law, the question of authorship and the documentary hypothesis, the debate about history, and the early text and translations.
+id: "THG-0372"
+---
+
+## Quick Summary
+
+The Pentateuch is the name for the first five books of the Bible: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. The word comes from Greek and means "five scrolls" or "five-volume work." In Judaism these books are the Torah, a Hebrew word that means "teaching" or "instruction," and they are the most important part of the Hebrew Bible. Christians include them at the beginning of the Old Testament and call them the Law, the Books of Moses, or the Pentateuch.
+
+The Pentateuch tells a continuous story that runs from the creation of the world to the death of Moses on the edge of the promised land, and it contains the laws that govern the life of Israel. The story has a clear shape: God creates the world and the human race, calls Abraham and promises him descendants and a land, rescues Abraham's descendants from slavery in Egypt, makes a covenant with them at Mount Sinai, and leads them through the wilderness to the border of Canaan. Jews and Christians have read these books as the foundation of their faith, though they read them in different ways.
+
+This article gives an overview of the contents, the themes, the interpretation, and the main questions of modern scholarship. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). It describes each tradition as it understands itself and separates what traditions teach from what historians and literary scholars say about the text.
+
+## Core Concepts
+
+### The five books
+
+**Genesis** ("beginning") has two parts. The first, chapters 1 to 11, deals with the world and humanity as a whole: the creation, the first human beings, the disobedience in the garden, Cain and Abel, the flood and Noah, and the tower of Babel. The second, chapters 12 to 50, tells the stories of Abraham and Sarah, Isaac and Rebekah, Jacob and his twelve sons, and Joseph, and ends with Jacob's family in Egypt. The call of Abraham is the turning point of the book:
+
+> I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”
+>
+> Genesis 12:2-3 (BSB)
+
+**Exodus** ("going out") tells of the Israelites' slavery in Egypt, the call of Moses, the plagues, the escape through the sea, and the arrival at Mount Sinai. There God gives the Ten Commandments and the laws of the covenant, and the book closes with the building of the tabernacle, the tent of worship.
+
+**Leviticus** is named for the tribe of Levi, from which the priests came. It consists mainly of laws about sacrifices, the priesthood, ritual purity and impurity, the Day of Atonement, and the call to holiness for the whole people, including the holiness code of chapters 17 to 26.
+
+**Numbers** takes its name from the censuses of the people at the beginning and near the end of the book. It tells of the years in the wilderness after Sinai, the complaints and rebellions of the people, the sending of the spies into Canaan and the refusal to enter, the forty years of wandering that followed, and the approach to the land.
+
+**Deuteronomy** ("second law") is mostly made up of speeches by Moses on the plains of Moab, before the entry into the land. He recalls the events of the exodus and the wilderness, restates the law, urges the people to love and obey God, and sets before them the blessings and curses of the covenant. The book ends with the commissioning of Joshua and the death of Moses.
+
+### The main themes
+
+**One God and the covenant.** The Pentateuch presents a God who creates, who calls, and who binds himself to a people by promises and agreements, which are called covenants. The covenants with Noah, Abraham, and Israel at Sinai are the key stages, and the theme is treated more fully in the planned article on Covenant in the Bible. The first of the Ten Commandments sets out what the covenant rests on:
+
+> “I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me.
+>
+> Exodus 20:2-3 (BSB)
+
+Deuteronomy gives the central statement of Israel's faith, the Shema, named from its first word in Hebrew, "Hear":
+
+> Hear, O Israel: The LORD our God, the LORD is One. And you shall love the LORD your God with all your heart and with all your soul and with all your strength.
+>
+> Deuteronomy 6:4-5 (BSB)
+
+**Creation, human sin, and the promise.** The opening chapters of Genesis set out the goodness of creation and the human turn away from God, as discussed in [Creation](/systematic-theology/creation/) and [Sin](/systematic-theology/sin/), and the call of Abraham is taken as the beginning of God's answer. The planned article on the Biblical Story of Creation, Fall, and Restoration traces the theme through the whole Bible.
+
+**Deliverance and law.** The exodus from Egypt is the central act of rescue in the Hebrew Bible, and it is recalled again and again by later writers. The law given at Sinai is presented as the response that God asks from the people he has rescued. The laws deal with worship, with the courts and property, with family life, with the care of the poor, the foreigner, and the slave, and with ritual purity.
+
+**Land, worship, and holiness.** The promise of the land runs through the books. So does the idea of a holy God present among his people, in the tabernacle, and the call to a people to be holy.
+
+### Torah in Jewish understanding
+
+In Judaism the Torah is the heart of Scripture. The Torah scroll is read aloud in the synagogue in a yearly cycle of weekly portions, and the festival of Simchat Torah marks the end and the new start of the reading. The word "Torah" means teaching and is not limited to law. In a wider sense, it can refer to the whole of Jewish teaching. The rabbinic tradition holds that God gave Moses both a Written Torah, which is the five books, and an Oral Torah, which was handed down and later written in the Mishnah and the Talmud, and that the oral teaching explains how the written commands are to be kept. Jewish tradition counts 613 commandments in the Torah, a count found in rabbinic literature and developed by later authors, though the lists differ. Jewish commentators such as Rashi in the eleventh century, whose notes are still read, have written on the text for many centuries, and *The Jewish Study Bible* gives the traditional and modern readings together.
+
+### The Law in Christian understanding
+
+Christians have received the Pentateuch as part of the Christian Bible and as the beginning of the story that leads to Christ. The New Testament speaks of "the Law of Moses" as part of the Scriptures that speak of Jesus:
+
+> Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
+>
+> Luke 24:44 (BSB)
+
+Christians have differed on how the commands of the Pentateuch apply to them. The apostle Paul and the other writers of the New Testament discussed the relation of the law and the gospel, and the early church decided that Gentile believers were not required to keep the whole Mosaic law, as the book of Acts describes. A common way of dealing with the laws in the Christian tradition, found in Thomas Aquinas and in the Reformed confessions, divides them into moral laws, such as the Ten Commandments, which are held to be binding on all, and ceremonial and civil laws, which were given to Israel and are fulfilled in Christ or no longer binding. Some scholars criticize this division because the text does not make it. Lutheran theology distinguishes between law and gospel, and Catholic and Orthodox traditions have their own ways of describing the continuing authority of the Old Testament. The articles on [Christian Ethics](/systematic-theology/christian-ethics/) and [Biblical Theology](/systematic-theology/biblical-theology/) discuss how the two Testaments are related. Early Christian writers also read the stories and laws in a spiritual or allegorical way, as the article on [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/) describes.
+
+### Authorship and the documentary hypothesis
+
+The Pentateuch does not name its author. Parts of it say that Moses wrote down certain laws and speeches, and the Jewish and Christian traditions for most of their history held that Moses wrote the whole, with the exception of the account of his death. Ancient readers, however, observed that this account must have been added, and some Jewish interpreters in the Middle Ages and some writers in the seventeenth century raised other questions, such as remarks that look back from a later time, and a note that the Canaanites were then living in the land. The philosopher Baruch Spinoza argued in 1670 that Moses could not have written the whole, and in 1753 the French physician Jean Astruc suggested that Genesis was put together from earlier sources that could be told apart by the different names for God.
+
+In the nineteenth century, these observations were developed into the **documentary hypothesis**, which is linked with the German scholar Julius Wellhausen. It holds that the Pentateuch was formed from four main sources, which were combined by editors over centuries. They are called J, from the German spelling of Yahweh, the name of God used by this source; E, which uses the name Elohim for God; D, the Deuteronomist, which is found chiefly in Deuteronomy; and P, the Priestly source, which has an interest in ritual, genealogy, and order. In Wellhausen's form of the theory, the sources date from the time of the monarchy to the time after the exile in Babylon, and the Pentateuch reached something like its present form in the fifth century BC or later. The theory explained doublets, such as two accounts of the creation and two accounts of the covenant with Abraham, and differences in style and in view.
+
+Since the 1970s, many scholars have questioned the hypothesis, and there is no longer a consensus. Some propose that the Pentateuch grew by the addition of shorter blocks of material, or that a later editor supplemented one main narrative, and many date the sources or the editing later than Wellhausen did. Others defend a revised form of the theory, and Joel Baden's *The Composition of the Pentateuch* argues that the old approach still best explains the evidence. Conservative Jewish and Christian scholars defend the Mosaic authorship of the Pentateuch, or at least a Mosaic core of laws and narrative, with later additions and editing. They point to the Egyptian background of parts of the story and to the statements in the text that Moses wrote. Roman Catholic teaching, in the Constitution *Dei Verbum*, encourages the study of the literary forms and circumstances of the biblical books, and Catholic scholars take part in the critical debate. The article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/) describes how different traditions understand the relation of inspiration and human authorship. Jean Louis Ska's *Introduction to Reading the Pentateuch* gives a Catholic scholar's overview of the history of study.
+
+### The question of history
+
+Another question is how far the Pentateuch is history in the modern sense. Jewish and Christian tradition has generally taken it as an account of real events, though a number of traditions have also read the opening chapters in other ways. Historians and archaeologists study the evidence for the periods it describes. There is wide agreement that the stories of the patriarchs and of the exodus cannot be confirmed from outside sources in the form in which they are told, and no Egyptian text records the departure of the Israelites. There is also evidence of Semitic peoples living in Egypt in the second millennium BC, and some scholars have compared the laws, and the form of Deuteronomy, with ancient Near Eastern law collections and treaties. Scholars therefore differ widely. Some hold that the stories are largely later literary creations that carry memories and beliefs of the people who told them, some that they preserve an older historical core, and some that they are substantially accurate. Whatever the view of history, scholars generally agree that the Pentateuch has been the foundation of the identity of Israel and of Judaism from at least the time after the exile. The Pentateuch is also set in the ancient world and shares features with other ancient literature, such as flood stories and law collections, which the planned articles on the biblical world discuss.
+
+### Text and translation
+
+The Pentateuch is the oldest part of the Hebrew Bible to have been translated. It was translated into Greek in Alexandria, probably in the third century BC, in what became the beginning of the Septuagint. Fragments of the Pentateuch were found among the Dead Sea Scrolls, and the Samaritan community has its own version of the Pentateuch, which differs from the Jewish text in several places and is of interest in the study of the history of the text. See [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/) and [Biblical Canon](/biblical-studies/biblical-canon/). In the Jewish and Protestant canon, the five books are the first division of the Bible, and in Judaism they have the highest standing among the Scriptures.
+
+## Historical Context
+
+The Pentateuch has been used and interpreted in many ways. In Second Temple Judaism, it was the base of the life of the community and of the temple, and the Jewish writers Philo and Josephus, in the first century, wrote about it for their readers. After the destruction of the temple in AD 70, the rabbis made the study of Torah central to Jewish life. The early church used the books for teaching, preaching, and worship, and the Fathers wrote commentaries and homilies on Genesis and Exodus. In the Reformation, Luther and Calvin both wrote on the books and discussed the use of the law. Since the Enlightenment, historical criticism has been applied to them, and the debate between traditional and critical approaches continues, in a way that is not simply a division between believers and unbelievers, since there are scholars in all traditions who accept critical methods and those who do not. Interpretation is also affected by the questions raised today, among them the ethics of certain commands and stories, the status of women, slavery, and violence in the narratives, which Jews and Christians discuss within their traditions of reading.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the study of the Pentateuch. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Genesis 1:1-2:3.** The creation account.
+- **Genesis 12:1-3.** The call of Abraham and the promise of blessing for all the families of the earth.
+- **Exodus 3:1-15.** The call of Moses and the revelation of the divine name.
+- **Exodus 19-20.** The covenant at Sinai and the Ten Commandments.
+- **Leviticus 19.** The call to holiness and love of neighbor.
+- **Numbers 14.** The refusal to enter the land.
+- **Deuteronomy 6:4-9.** The Shema.
+- **Deuteronomy 34.** The death of Moses.
+- **Luke 24:44.** The Law of Moses, the Prophets, and the Psalms as the Scriptures that speak of Christ.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Creation](/systematic-theology/creation/)
+- Covenant in the Bible
+- Biblical Story of Creation, Fall, and Restoration
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works. The general outline in this article rests on the consensus of these works, and where scholars disagree the article says so; chapter and page references are not given.
+
+**The Pentateuch and its study**
+
+- Baden, Joel S. *The Composition of the Pentateuch: Renewing the Documentary Hypothesis*. New Haven: Yale University Press, 2012.
+- Ska, Jean Louis. *Introduction to Reading the Pentateuch*. Winona Lake, Ind.: Eisenbrauns, 2006.
+- Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
+
+**Text, interpretation, and reference**
+
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).

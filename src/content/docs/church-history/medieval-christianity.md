@@ -84,7 +84,7 @@ The medieval church also faced groups it regarded as heretics, among them the Ca
 
 The fourteenth and fifteenth centuries brought a series of crises. The Black Death of 1347 to 1351 killed a large part of Europe's population and raised questions of God's judgment. The papacy was based at Avignon, in southern France, from 1309 to 1377, and from 1378 to 1417 the Western church was divided between rival popes, a division called the Western Schism, which the Council of Constance ended. In this period, reformers such as John Wyclif in England, who died in 1384, and Jan Hus in Bohemia, who was burned at the stake in 1415 at Constance, criticized the church's wealth and authority and called for a return to Scripture. Lay piety flourished in pilgrimage, in devotion to saints and relics, in confraternities, and in movements such as the Brethren of the Common Life, with their emphasis on inner devotion. In the East, the Byzantine Empire declined, and Constantinople fell to the Ottoman Turks in 1453.
 
-These developments prepared the way for the Reformation of the sixteenth century, though historians disagree about whether the late medieval church was in decline or in a period of vigorous religious life, and many argue that it was both.
+These developments prepared the way for the [Protestant Reformation](/church-history/protestant-reformation/) of the sixteenth century, though historians disagree about whether the late medieval church was in decline or in a period of vigorous religious life, and many argue that it was both.
 
 ### Christianity beyond the empires
 

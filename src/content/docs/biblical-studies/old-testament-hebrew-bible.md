@@ -32,7 +32,7 @@ Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, 
 
 ### Contents
 
-- **The Pentateuch (Torah).** Genesis opens with the creation of the world, the first human beings, and the early history of humanity, and then tells of Abraham, Isaac, Jacob, and Joseph. Exodus tells of Israel's deliverance from Egypt and the giving of the law at Sinai. Leviticus, Numbers, and Deuteronomy contain laws, wanderings in the wilderness, and Moses's farewell.
+- **The [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).** Genesis opens with the creation of the world, the first human beings, and the early history of humanity, and then tells of Abraham, Isaac, Jacob, and Joseph. Exodus tells of Israel's deliverance from Egypt and the giving of the law at Sinai. Leviticus, Numbers, and Deuteronomy contain laws, wanderings in the wilderness, and Moses's farewell.
 - **The historical books.** These tell of Israel's settlement in the land, the judges, the monarchy under Saul, David, and Solomon, the division into two kingdoms, the fall of Israel and Judah, the exile in Babylon, and the return. They include Joshua through Esther in Christian arrangements, and in the Jewish arrangement are divided between the Prophets and the Writings.
 - **Poetry and wisdom.** Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs deal with prayer and praise, suffering, the conduct of life, and the limits of human wisdom.
 - **The prophets.** The prophetic books record the messages of figures such as Isaiah, Jeremiah, Ezekiel, and the twelve shorter books, addressed to Israel and Judah and to the nations before, during, and after the exile. They call for justice and faithfulness to the covenant and speak of judgment and hope.
