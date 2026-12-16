@@ -1,0 +1,144 @@
+---
+title: Medieval Christianity
+description: An introduction to Christianity in the Middle Ages, from about 500 to about 1500, covering the Latin West and the Byzantine East, the papacy, monasticism, the schism between Rome and Constantinople, scholastic theology, the Crusades, heresy and reform, and the churches under Muslim rule and beyond the empire.
+id: "THG-0265"
+---
+
+## Quick Summary
+
+Medieval Christianity is the history of the Christian church in the period that historians call the Middle Ages, from about the fifth or sixth century to about 1500. The period is defined by European history, and in it Christianity became the common religion of Europe and shaped its law, learning, art, and social life. Christianity in the same period was also the religion of the Byzantine Empire, of communities under Muslim rule in Asia and Africa, and of churches reaching as far as India and China.
+
+Three developments stand out. In the West, the bishops of Rome gained a greater authority and the church became a large and wealthy institution with its own law, in a world of rival kings. In the East, the Byzantine Empire preserved the Greek Christian tradition, and Christianity spread among the Slavs. The two halves of the church drifted apart and separated in a process that is traditionally dated to 1054 and was completed over the following centuries. The period also saw new forms of religious life, in the monasteries and the mendicant orders, the rise of the universities and of scholastic theology, and a succession of movements of reform and dissent that led to the Reformation.
+
+This article gives an overview. It builds on [History of Christianity](/church-history/history-of-christianity/) and on the article on [Ecumenical Councils](/church-history/ecumenical-councils/), and each of the topics has its own planned article.
+
+## Core Concepts
+
+### The shape of the period
+
+Historians divide the Middle Ages in various ways. A common division is into the early Middle Ages (about 500 to 1000), the high Middle Ages (about 1000 to 1300), and the late Middle Ages (about 1300 to 1500). The older idea that the early centuries were a "dark age" of ignorance is not accepted by most historians today, who point to the continuity of Roman culture and the creative work of monks and scholars, as well as to real losses of learning and of political order in the West.
+
+Christianity in the period existed in three main regions.
+
+- **The Latin West.** The area of the former Western Roman Empire and of the peoples who settled it, where the church used Latin and recognized the bishop of Rome as its head. It is the region of the church that later divided into Catholic and Protestant churches.
+- **The Greek East.** The Byzantine Empire, with its capital at Constantinople, and the churches that came from it among the Slavic and other peoples. This is the region of the church that became the Eastern Orthodox Church.
+- **The churches of Asia and Africa.** Communities in Egypt, Syria, Armenia, Ethiopia, Persia, and India, some of which did not accept the council of Chalcedon, and which lived for much of the period under Muslim rulers.
+
+### The early Middle Ages in the West
+
+The Western Roman Empire is conventionally said to have ended in 476. The new Germanic kingdoms that took its place became Christian over a period of centuries, in some cases first as Arians and then as Catholics. The Frankish king Clovis, who was baptized about the year 500, is one of the best-known examples. Missionaries such as Patrick in Ireland, Augustine of Canterbury, who was sent to England by Pope Gregory the Great in 597, and Boniface in Germany in the eighth century, carried the faith to new peoples.
+
+Gregory the Great, pope from 590 to 604, is a leading figure of the age. He was a monk who became a bishop, a writer on pastoral care and on Scripture, and an administrator who took responsibility for the city of Rome in a time of political weakness. His writings were widely read throughout the Middle Ages, and some historians see in his work the beginning of the medieval papacy.
+
+In the late eighth and early ninth centuries, the Frankish king Charlemagne conquered a large part of western Europe and was crowned emperor by Pope Leo III on Christmas Day in the year 800. His court promoted learning, the copying of manuscripts, and church reform, in what is called the Carolingian renaissance. The relation of pope and emperor, and of church and state, remained a central issue for the rest of the Middle Ages.
+
+### Monasticism
+
+Monastic life, which began in the deserts of Egypt and Syria in the third and fourth centuries, grew into a large movement in the medieval West. Its roots are in passages of the New Testament that monks took as a call. Jesus says to a rich man:
+
+> Jesus told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.”
+>
+> Matthew 19:21 (BSB)
+
+The early church in Jerusalem is described as a community of shared goods:
+
+> The multitude of believers was one in heart and soul. No one claimed that any of his possessions was his own, but they shared everything they owned.
+>
+> Acts 4:32 (BSB)
+
+Benedict of Nursia wrote a Rule for monks in the sixth century, which became the standard rule in the West. It organized the life of a monastery around common prayer, work, and study, under an abbot. Monasteries were centers of prayer, learning, hospitality, and agriculture, and their libraries and scriptoria preserved and copied the texts of the ancient world. Reform movements arose repeatedly, among them the abbey of Cluny, founded in 910, and the Cistercians, who began at Cîteaux in 1098. In the thirteenth century, the mendicant orders, the Franciscans and the Dominicans, founded by Francis of Assisi and Dominic, took a new form of religious life in the towns, based on poverty, preaching, and study. Religious women also lived in convents, and some, such as Hildegard of Bingen in the twelfth century, were important writers and leaders. The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.
+
+### The papacy and the reform of the church
+
+The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and Paul in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.
+
+The church in the West developed a body of law, called canon law, and a large administration. It was a major landowner and its bishops and abbots were often also political rulers. Many in the church criticized its wealth and worldliness, and the demand for reform recurs throughout the period.
+
+### The Christian East
+
+The Byzantine Empire continued the Roman Empire in the East until 1453. Under the Emperor Justinian (527-565), it reached a high point of power and built the great church of Hagia Sophia, completed in 537. The Eastern church was shaped by the councils described in the article on [Ecumenical Councils](/church-history/ecumenical-councils/) and by a liturgical and monastic life in which the veneration of icons had a large place. The controversy over icons, known as iconoclasm, lasted, with a break, from the 720s to 843, and was ended by the restoration of icons that the Orthodox celebrate as the Triumph of Orthodoxy.
+
+The Byzantine church sent missions to the Slavs. Cyril and Methodius, brothers from Thessalonica, worked among the Slavs in the ninth century and are credited with the creation of a Slavic alphabet and a Slavic liturgy. The conversion of Rus', the ancestor of Russia, Ukraine, and Belarus, is traditionally dated to the baptism of Prince Vladimir of Kyiv in 988. Later, the monastic spirituality of hesychasm, defended by Gregory Palamas in the fourteenth century, shaped Orthodox theology.
+
+### The rise of Islam and the Christians under Muslim rule
+
+In the seventh century, Arab armies conquered Syria, Palestine, Egypt, and North Africa, and later much of Spain, which had been Christian lands. Christians continued to live in these areas as minorities under Muslim rulers, who allowed them to practice their religion on condition of paying a tax and accepting limits on their public life. Conditions varied by place and time, and there were periods of cooperation, as when Christians took part in the translation of Greek philosophy into Arabic, and periods of pressure and violence. Many Christian communities declined over the centuries, and others, such as the Copts in Egypt and the Syriac, Armenian, and Ethiopian churches, survived. Western Christians and Muslims also met in the wars in Spain, Sicily, and the Holy Land.
+
+### The break between East and West
+
+The Greek and Latin churches had long differed in language, in culture, in the claims of the bishop of Rome, and in practices such as the use of leavened or unleavened bread in the Eucharist. The addition of the *Filioque* to the creed in the West was a major point of dispute. A quarrel in the ninth century involving the patriarch Photius showed the strain. In 1054, a papal legate, Cardinal Humbert, and the patriarch of Constantinople, Michael Cerularius, exchanged excommunications. Historians now generally see this event as one stage in a gradual process, and not as the single moment of schism, though it is the date commonly used in tradition. The sack of Constantinople by the armies of the Fourth Crusade in 1204 deepened the hostility. Attempts at reunion at the councils of Lyon (1274) and Florence (1439) did not last because they were not accepted by the Eastern clergy and people. The planned article on The Great Schism of 1054 treats the break in detail.
+
+### Scholastic theology and learning
+
+Medieval theology began in the monastic and cathedral schools and was transformed in the twelfth and thirteenth centuries by the rise of the universities, at Paris, Bologna, Oxford, and elsewhere. The method called scholasticism sought to set out the faith in orderly argument, using the logic of Aristotle, whose works became available in Latin in this period. Anselm of Canterbury (died 1109) gave arguments for the existence of God and for the incarnation, as discussed in the article on the [Incarnation](/systematic-theology/incarnation/). Peter Abelard (died 1142) was a brilliant and controversial teacher of logic and theology. Peter Lombard compiled the *Sentences* in the twelfth century, which became the standard textbook for theology for centuries. Thomas Aquinas (died 1274), a Dominican, wrote the *Summa Theologica*, the most influential work of medieval theology. Bonaventure, Duns Scotus, and William of Ockham gave other directions to scholastic thought. Scholastic theologians discussed the sacraments, as described in the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/), as well as grace, the nature of God, and the destiny of the soul, and the church's teaching on purgatory, indulgences, and penance became more precise in this period. The language of the church and of learning in the West was Latin.
+
+The Middle Ages also produced a rich mystical tradition, including Bernard of Clairvaux in the twelfth century, and later Meister Eckhart, Catherine of Siena, and Julian of Norwich, as the planned article on Medieval Mysticism describes. Art and architecture, in the Romanesque and Gothic cathedrals, and in poetry such as Dante's *Divine Comedy*, expressed the Christian vision of the world.
+
+### The Crusades, heresy, and persecution
+
+In 1095, Pope Urban II called at Clermont for an expedition to help the Byzantine Empire and to take Jerusalem from Muslim rule, and the First Crusade took Jerusalem in 1099. Later crusades continued until the end of the Middle Ages and extended to wars in Spain, the Baltic, and against heretics. The crusades involved acts of great violence against Muslims, Jews, and also Eastern Christians. In 1096, crusaders and others killed Jewish communities in the Rhineland. Historians study the motives of the crusaders, which included piety, the hope of spiritual reward, loyalty, and the hope of land and wealth, and they note that the crusades left a lasting memory of hostility between Christians and Muslims. The planned article on The Crusades describes them.
+
+The medieval church also faced groups it regarded as heretics, among them the Cathars, a dualist movement in southern France that was the target of a crusade from 1209, and the Waldensians, a lay movement of preaching and poverty. In the 1230s, the papacy began to use inquisitors to investigate heresy, and church courts and the state used execution in some cases. Jews in medieval Europe suffered from restrictions, expulsions, and violence. Church leaders sometimes defended Jewish communities against attack and sometimes encouraged restrictions and accusations against them. Historians have documented this history, and many churches have since acknowledged and repented of it.
+
+### Late medieval crises and reform
+
+The fourteenth and fifteenth centuries brought a series of crises. The Black Death of 1347 to 1351 killed a large part of Europe's population and raised questions of God's judgment. The papacy was based at Avignon, in southern France, from 1309 to 1377, and from 1378 to 1417 the Western church was divided between rival popes, a division called the Western Schism, which the Council of Constance ended. In this period, reformers such as John Wyclif in England, who died in 1384, and Jan Hus in Bohemia, who was burned at the stake in 1415 at Constance, criticized the church's wealth and authority and called for a return to Scripture. Lay piety flourished in pilgrimage, in devotion to saints and relics, in confraternities, and in movements such as the Brethren of the Common Life, with their emphasis on inner devotion. In the East, the Byzantine Empire declined, and Constantinople fell to the Ottoman Turks in 1453.
+
+These developments prepared the way for the Reformation of the sixteenth century, though historians disagree about whether the late medieval church was in decline or in a period of vigorous religious life, and many argue that it was both.
+
+### Christianity beyond the empires
+
+In Asia, the Church of the East, often called Nestorian by its critics, spread across Persia, Central Asia, India, and China. A stone monument set up in the Chinese capital in 781 records the presence of Christians in the Tang dynasty. Armenia and Georgia were Christian kingdoms, and Ethiopia had a church linked with the Coptic Church of Egypt. These churches are described in the planned article on Christianity in Medieval China and in other articles.
+
+## Historical Context
+
+The period has been told in different ways by different traditions. Catholic writers have stressed the unity of Christendom, the achievements of its theology and art, and the development of the papacy. Orthodox writers stress the continuity of the Eastern church with the councils and the Fathers, and regard the Western developments in papal authority and the *Filioque* as departures. Protestant writers have often seen a growing corruption that led to the Reformation, while many Protestant and secular historians now stress the vitality and variety of medieval religion. Historians study the period using sources such as monastic chronicles, church records, saints' lives, sermons, and art.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the history of medieval Christianity. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Matthew 19:21.** The call to sell possessions and follow Christ, a text important for the monks.
+- **Acts 4:32.** The shared life of the early believers, the model of the common life of monasteries.
+- **Matthew 16:18-19.** The passage on Peter that is at the center of the discussion of papal primacy.
+- **Matthew 28:19-20.** The command to make disciples of all nations, which lay behind the missions.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [History of Christianity](/church-history/history-of-christianity/)
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
+- Eastern Orthodox Church
+- Catholic Church (Catholicism)
+- The Great Schism of 1054
+- The Crusades
+- Scholasticism
+- Thomas Aquinas
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**General histories**
+
+- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**The Eastern church and the councils**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
+
+**Theology and primary texts**
+
+- Thomas Aquinas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Anselm of Canterbury. *Proslogium*. [Fordham Internet Medieval Sourcebook](https://www.fordham.edu/halsall/basis/anselm-proslogium.asp).
+- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
