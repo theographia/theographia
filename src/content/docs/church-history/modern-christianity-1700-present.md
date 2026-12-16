@@ -1,0 +1,129 @@
+---
+title: Modern Christianity (1700–Present)
+description: An introduction to the history of Christianity from about 1700 to the present, covering the Enlightenment and its challenges, evangelical revivals, the modern missionary movement, revolution and the changing place of the churches in society, Catholic and Orthodox developments, liberal and conservative responses, Pentecostalism, the ecumenical movement, and the shift of Christianity to the Global South.
+id: "THG-0303"
+---
+
+## Quick Summary
+
+The period from about 1700 to the present is one in which Christianity lost much of its legal and cultural dominance in Europe and, at the same time, became a worldwide religion. Four large changes shape the story. The Enlightenment and the rise of modern science and historical criticism challenged older ways of reading the Bible and understanding the world, and Christians responded in different ways. A series of revivals, beginning in the eighteenth century, produced the evangelical movements that now shape much of Protestantism. A new missionary movement carried the faith to Asia, Africa, the Pacific, and elsewhere. And revolution, the separation of church and state, and the growth of secular societies changed the position of the churches in Europe and North America.
+
+In the twentieth century, Christianity faced world wars, totalitarian states, and the persecution of the churches in some countries, and it also saw the rise of Pentecostalism, a new movement toward Christian unity, and the reforms of the Second Vatican Council. By the end of the century, the largest numbers of Christians lived in Africa, Asia, and Latin America and not in Europe or North America, a change that is described in the article on [Global Christianity](/church-history/global-christianity/).
+
+This article gives an overview. It builds on [History of Christianity](/church-history/history-of-christianity/), the [Protestant Reformation](/church-history/protestant-reformation/), and the [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/). The movements and denominations named here are described in the article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+
+## Core Concepts
+
+### The age of reason and the response
+
+In the seventeenth and eighteenth centuries, European thinkers began to rely on reason and observation more than on church authority. The new science of Galileo and Newton changed the picture of the universe, and the Enlightenment philosophers criticized superstition, religious intolerance, and the claim that revelation could override reason. Some, called deists, believed in a creator but doubted that God acts in history or has given a special revelation. Scholars began to study the Bible as they studied other ancient books, asking who wrote each part and when, as discussed in [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/) and [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/). In the nineteenth century, new historical research on the origins of Christianity, and theories such as Charles Darwin's account of evolution, raised further questions for many believers.
+
+Christians answered in several ways, and the differences have continued. Some, in the tradition of liberal Protestantism, argued that Christianity should be restated in terms that fit modern knowledge. Friedrich Schleiermacher (1768-1834), often called the father of modern Protestant theology, defined religion in terms of the feeling of absolute dependence on God and sought to defend it to educated critics. Others defended the traditional teaching of the churches and the authority of Scripture, and in the United States a movement later called fundamentalism took shape in the early twentieth century, taking its name from a series of booklets, *The Fundamentals*, published from 1910 to 1915. Some tried to hold together a modern outlook and orthodox belief, and Roman Catholic thinkers faced similar choices. In the twentieth century, Karl Barth (1886-1968) in Switzerland led a return to a theology centered on God's revelation in Jesus Christ, against what he saw as the weaknesses of liberal theology. Debates on how Christianity should relate to modern thought and science have not ended.
+
+### Pietism, revival, and the rise of evangelicalism
+
+The Reformation had led to established churches in which state and church were closely bound. In reaction to what some saw as dry doctrine and a nominal faith, movements of personal and heartfelt religion arose. German Pietism, associated with Philipp Jakob Spener and August Hermann Francke in the late seventeenth century, emphasized Bible study, small groups, and a changed life. The Moravian Church, renewed under Count Nikolaus von Zinzendorf in the 1720s, combined this devotion with a notable zeal for missions.
+
+In the 1730s and 1740s, revivals spread in Britain and in the American colonies, which are known as the Great Awakening in America. Jonathan Edwards in New England was a theologian and pastor of the revival, and George Whitefield was a preaching evangelist who travelled across the Atlantic. In England, John Wesley (1703-1791) and his brother Charles founded the Methodist movement, which taught that all can be saved, that believers can know that they are forgiven, and that the Christian life should grow in holiness. In 1738 Wesley had a religious experience, at a meeting in London, in which he felt assured of God's forgiveness, and he organized his followers in small groups and sent out lay preachers. Methodism later became a separate church and spread rapidly in the United States.
+
+The historian David Bebbington has described the evangelical movement that came out of these revivals by four marks: conversionism, the belief that lives need to be changed through conversion; activism, the expression of the gospel in effort; biblicism, a special regard for the Bible; and what he calls crucicentrism, a stress on Christ's sacrifice on the cross. Many scholars use this description, though they discuss its limits. Jesus tells Nicodemus:
+
+> Jesus replied, “Truly, truly, I tell you, no one can see the kingdom of God unless he is born again.”
+>
+> John 3:3 (BSB)
+
+Evangelicalism was never a single church. It runs across many denominations, including Baptists, Methodists, Presbyterians, Anglicans, and independent churches, and has been a main force in English-speaking Protestantism. It had a large part in social reform, including the movement to abolish the slave trade and slavery in Britain, led in Parliament by the evangelical William Wilberforce, and in the foundation of schools, hospitals, and charitable societies. Christians were also found on every side of the issue of slavery. In the American South, many churches defended slavery and used Scripture to do so, and in the same period African American Christians developed their own churches and read the Bible as a book of liberation from bondage. The Black church was later central to the American civil rights movement of the 1950s and 1960s.
+
+### The missionary movement
+
+Catholic missions had gone with the Spanish and Portuguese empires since the sixteenth century. A new Protestant missionary movement began in the late eighteenth century. William Carey, an English Baptist, published an argument for missions in 1792 and went to India in 1793, and mission societies were founded in Britain, the United States, and Germany. Missionaries translated the Bible into hundreds of languages, founded schools and hospitals, and planted churches in India, China, Africa, the Pacific, and elsewhere. Their motive was the command of Christ:
+
+> Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”
+>
+> Matthew 28:19-20 (BSB)
+
+The history of missions is judged in different ways. Historians point to the close relation of missions and Western colonial power, to the missionaries' frequent lack of respect for local cultures, and to the ways in which missions supported colonial rule. They also point to missionaries who defended local people against exploitation, to the importance of translation in preserving and raising the status of local languages, and above all to the fact that the churches that resulted became independent and are now led by the people of those lands. A World Missionary Conference in Edinburgh in 1910 is often seen as the beginning of the modern ecumenical movement. The article on Mission and Evangelism is planned.
+
+### Revolution, state, and church
+
+The American and French revolutions changed the relation of church and state. The First Amendment to the United States Constitution (1791) forbade a national established church and protected the free exercise of religion, and the American churches came to depend on voluntary support, which encouraged competition and revival. In France, the revolution attacked the Catholic Church, seized its property, and for a time sought to replace Christianity by new cults. In the nineteenth and twentieth centuries, many European states ended the legal privileges of their churches, and the state came to take over education and charity that the church had provided. Historians call the long weakening of the public role of religion in Europe secularization, and they argue about its causes and about whether it is an inevitable result of modernity. Church attendance declined in most of Western Europe in the twentieth century, though the Church of England, the Lutheran churches of Scandinavia, and other churches continued as national institutions.
+
+### Catholic developments
+
+The Catholic Church lost much of its political power in Europe in the age of revolution. Pope Pius IX lost the Papal States to the new Italian kingdom in 1870, and the First Vatican Council, held in 1869 and 1870, defined the authority of the pope, including the teaching that the pope is infallible when he speaks ex cathedra, that is, when he defines a doctrine of faith or morals for the whole church under certain conditions. The nineteenth century also saw a Catholic revival of devotion and the founding of many new missionary and teaching orders. Catholic social teaching began with Pope Leo XIII's encyclical *Rerum Novarum* (1891), on the condition of workers.
+
+The Second Vatican Council (1962-1965), called by Pope John XXIII, was the largest event of Catholic life in the twentieth century. It allowed the Mass to be celebrated in the local languages, encouraged the reading of Scripture, as in the Constitution on Divine Revelation, *Dei Verbum*, and the active part of the laity in the church, and affirmed religious liberty. Its Decree on Ecumenism, *Unitatis Redintegratio*, encouraged dialogue with other Christians, and the council's declaration *Nostra Aetate* changed the church's way of speaking about the Jews and other religions. The interpretation of the council, and the pace of change after it, has been a subject of continuing debate among Catholics.
+
+### The Orthodox churches
+
+The Orthodox churches faced very different conditions. In the Ottoman Empire, Orthodox Christians lived as a protected but subordinate community until the empire's end. In Russia, the church was closely tied to the state under the tsars. After the Russian Revolution of 1917, the communist state attacked the church, and thousands of priests and believers were imprisoned or killed, particularly in the 1920s and 1930s. Similar persecution took place in other communist countries. After 1989 and 1991, the Orthodox churches revived in Russia and Eastern Europe, and they also grew in the West, through emigration. Orthodox theologians in Paris and elsewhere in the twentieth century renewed the study of the Fathers, and Orthodox churches joined in the ecumenical movement, with some reservations.
+
+### Social gospel, Pentecostalism, and new movements
+
+In the late nineteenth and early twentieth centuries, many Protestants responded to the problems of industrial cities with the Social Gospel, associated with Walter Rauschenbusch, which argued that the church must work for social justice as part of the kingdom of God. Others stressed personal conversion and held that social change would follow from changed lives, and the relative weight of the two has been debated since.
+
+Pentecostalism began in the early twentieth century, with its roots in the holiness movement, and a revival at Azusa Street in Los Angeles in 1906, led by the African American preacher William Seymour, is often taken as its beginning. Pentecostals stress the experience of the Holy Spirit, speaking in tongues, healing, and prophecy, and they find the model in the day of Pentecost:
+
+> And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
+>
+> Acts 2:4 (BSB)
+
+The movement, together with the charismatic renewal that brought similar practices into Catholic and older Protestant churches from the 1960s, became one of the fastest-growing forms of Christianity. See also [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
+
+### Wars, totalitarianism, and ecumenism
+
+The two world wars shook confidence in Western Christian civilization. In Germany, many church leaders supported or accepted the Nazi regime, and some resisted. The Confessing Church, which issued the Barmen Declaration in 1934, rejected the claims of the state over the church, and individuals such as Dietrich Bonhoeffer, a Lutheran pastor, were executed for their part in resisting. Christian churches also had to face the role of Christian anti-Jewish teaching in preparing the ground for the Holocaust, and many churches have since made statements repudiating it.
+
+The ecumenical movement, which grew from the missionary conferences of the early twentieth century, led to the founding of the World Council of Churches at Amsterdam in 1948, and to a series of unions of churches, such as the Church of South India in 1947. Dialogue between churches produced agreements on once divisive matters, as in the case of Catholic and Lutheran agreement on justification described in the article on [Justification](/systematic-theology/justification/). Not all Christians have supported the movement, and many evangelical, Pentecostal, and Orthodox groups have taken part with reservations or have stayed apart.
+
+In the late twentieth century, the churches also took different positions on questions such as the ordination of women, on which the Catholic and Orthodox churches hold that ordination is reserved to men while many Protestant and Anglican churches ordain women, on the place of the poor, on which Latin American Catholic theologians developed what is called liberation theology, and on the moral questions that are described in [Christian Ethics](/systematic-theology/christian-ethics/). Some of these disputes have caused divisions within churches and communions.
+
+## Historical Context
+
+The period has been told in different ways. Older Protestant histories told of progress, as the Bible was translated and missions spread, while secular histories told of decline, as science and reason replaced faith. Many historians now reject both stories. They note that Christianity declined in some places and grew in others, that revivals and secularization have gone side by side, and that the old picture of a single movement toward unbelief does not fit the evidence from Africa, Asia, and Latin America. Catholic and Orthodox historians stress the continuity of tradition in a time of change, while liberal Protestants stress the benefit of adaptation, and conservative Protestants stress faithfulness to the received teaching. Historians also study what the churches did and failed to do in regard to slavery, colonialism, war, and the Holocaust, and these chapters are treated in a more critical spirit than in the older church histories.
+
+## Key Scripture References
+
+The passages below are among those most often cited in the movements of the modern period. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **John 3:3-8.** The new birth, central to evangelical preaching.
+- **Matthew 28:19-20.** The Great Commission, the charter of the modern missionary movement.
+- **Acts 2:1-4.** The day of Pentecost, the model for Pentecostal and charismatic renewal.
+- **Luke 4:18-19.** The proclamation of good news to the poor, cited in the Social Gospel and in liberation theology.
+- **John 17:20-23.** The prayer of Jesus that his followers may be one, cited by the ecumenical movement.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [History of Christianity](/church-history/history-of-christianity/)
+- [Protestant Reformation](/church-history/protestant-reformation/)
+- [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
+- [Global Christianity](/church-history/global-christianity/)
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- Mission and Evangelism
+
+## Selected Bibliography
+
+The works below are standard histories and primary texts. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**General histories**
+
+- González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Evangelicalism, missions, and world Christianity**
+
+- Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. London: Routledge, 1993.
+- Sanneh, Lamin. *Disciples of All Nations: Pillars of World Christianity*. New York: Oxford University Press, 2007.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+
+**Church documents**
+
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+- Second Vatican Council. *Unitatis Redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
