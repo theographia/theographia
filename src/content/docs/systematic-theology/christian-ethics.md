@@ -129,7 +129,7 @@ The works below are standard introductions and primary texts for the topics abov
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 

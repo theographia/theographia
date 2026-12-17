@@ -146,7 +146,7 @@ The works below are standard introductions and primary texts for the topics abov
 **History and reference**
 
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Primary texts**
 

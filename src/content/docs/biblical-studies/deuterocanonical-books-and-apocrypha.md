@@ -8,7 +8,7 @@ id: "THG-0361"
 
 Several ancient Jewish writings are accepted as Scripture by some Christian churches and not by others. They are in the Greek Old Testament that the early church used and in the Latin Vulgate, but they are not in the Hebrew Bible. The Catholic Church calls them the **deuterocanonical** books, a term meaning "of the second canon," and receives them as fully inspired Scripture. Most Protestant churches call them the **Apocrypha**, a Greek word meaning "hidden" or "set apart," and do not count them as Scripture, though many have valued them for reading. The Orthodox churches receive them in their Old Testaments, with some differences of list, and use them in worship.
 
-The differences are old. In the fourth century Athanasius and Jerome, both widely respected, treated these books as outside the canon but useful for reading, while Augustine and regional councils in North Africa counted them in. The question became a dividing line in the sixteenth century, when the Council of Trent defined its list and the Protestant Reformers set the books apart. Today the question is mostly a matter of which tradition one stands in, though the books are read with interest by scholars of every tradition because they are the main record of Jewish thought between the Old and New Testaments.
+The differences are old. In the fourth century Athanasius and Jerome, both widely respected, treated some of these books (for example Wisdom, Sirach, Judith, and Tobit) as outside the canon but useful for reading, while Augustine and regional councils in North Africa counted them in. The question became a dividing line in the sixteenth century, when the Council of Trent defined its list and the Protestant Reformers set the books apart. Today the question is mostly a matter of which tradition one stands in, though the books are read with interest by scholars of every tradition because they are an important record of Jewish thought between the Old and New Testaments.
 
 This article gives an overview of the books, the history of their reception, and the positions of the churches. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), and it describes each tradition on its own terms. The books are taken one at a time in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/).
 
@@ -56,7 +56,7 @@ Where, when, and by whom the limits of the Jewish canon were fixed is a debated 
 
 ### In the early church
 
-The writers of the New Testament, when they quote the Old Testament, mostly follow the Greek. Scholars do not agree on any instance in which a New Testament writer quotes one of the books discussed here with an introductory formula such as "it is written," though they have noted parallels in language and thought, for instance between Wisdom 7 and the description of the Son in Hebrews 1:3, and between the story of the Maccabean martyrs and Hebrews 11:35. Such parallels do not show that a New Testament writer treated the books as Scripture, and traditions assess them differently.
+The writers of the New Testament, when they quote the Old Testament, mostly follow the Greek. No New Testament writer is generally agreed to quote one of the books discussed here with an introductory formula such as "it is written," though they have noted parallels in language and thought, for instance between Wisdom 7 and the description of the Son in Hebrews 1:3, and between the story of the Maccabean martyrs and Hebrews 11:35. Such parallels do not show that a New Testament writer treated the books as Scripture, and traditions assess them differently.
 
 > The Son is the radiance of God’s glory and the exact representation of His nature, upholding all things by His powerful word. After He had provided purification for sins, He sat down at the right hand of the Majesty on high.
 >
@@ -138,7 +138,7 @@ The works below are standard introductions and reference works. The general outl
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 
 **Translation used**

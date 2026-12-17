@@ -83,11 +83,11 @@ An encyclopedia article cannot settle these disputes. Theographia aims to state 
 
 **Interpretation within the Bible and in Second Temple Judaism.** The Bible contains the earliest examples of its own interpretation. Later biblical writers reuse and reinterpret earlier texts, as when prophets draw on the exodus or when Chronicles retells material from Samuel and Kings. In the Second Temple period (roughly the sixth century BC to the first century AD), Jewish communities produced translations, paraphrases, and commentaries. The community at Qumran, known from the Dead Sea Scrolls, wrote commentaries that read the prophets as speaking of its own time.[^odcc]
 
-**The early church.** The first Christians read the Jewish Scriptures in Greek and Hebrew and read them in light of Jesus. Writers such as Origen in the third century produced textual and interpretive work on a large scale, and Jerome in the late fourth and early fifth centuries translated the Bible into Latin from the Hebrew and Greek. In the same period, the church debated which Christian writings belonged with the Old Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^odcc]
+**The early church.** The first Christians read the Jewish Scriptures in Greek and Hebrew and read them in light of Jesus. Writers such as Origen in the third century produced textual and interpretive work on a large scale, and Jerome in the late fourth and early fifth centuries produced a Latin version of most of the Old Testament from the Hebrew and revised the Latin Gospels against the Greek. In the same period, the church debated which books belonged in the Old Testament and which Christian writings should be received as the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^odcc]
 
 **Medieval interpretation.** In the Latin West, interpreters commonly distinguished a literal or historical sense from spiritual senses. In Jewish communities, rabbinic commentators such as Rashi gave close attention to language and plain meaning (*peshat*) alongside homiletic readings. In the East, interpretation continued within the liturgical and patristic tradition.
 
-**The Renaissance and Reformation.** Renaissance humanists returned to the original languages. Erasmus published a printed Greek New Testament early in the sixteenth century, and the Reformers placed new weight on the plain or literal sense of the text and on translation into the languages of ordinary people. Roman Catholic, Lutheran, Reformed, and Radical reformers disagreed sharply about interpretation and authority, which shaped the later history of the field.[^odcc]
+**The Renaissance and Reformation.** Renaissance humanists returned to the original languages. Erasmus published a printed Greek New Testament early in the sixteenth century, and the Reformers placed fresh emphasis on the literal sense as against the fourfold scheme of the text and on translation into the languages of ordinary people. Roman Catholic, Lutheran, Reformed, and Radical writers disagreed sharply about interpretation and authority, which shaped the later history of the field.[^odcc]
 
 **The modern era.** From the eighteenth century, European scholars developed historical criticism, and by the nineteenth century critical study of the Bible was established in many universities. Manuscript discoveries, notably the Dead Sea Scrolls in the middle of the twentieth century, added greatly to the evidence for the text. Over the twentieth century, new methods of literary, social-scientific, and contextual reading were added, and Catholic scholarship formally embraced critical study in the middle of the century. Since then the field has become global, with scholars from every continent and every religious tradition, and with continuing discussion of how critical, confessional, and theological readings relate.[^thiselton-hermeneutics]
 
@@ -115,7 +115,7 @@ The works below are standard introductions and reference works for the topics ab
 
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
 
 **Interpretation**
 
@@ -124,7 +124,7 @@ The works below are standard introductions and reference works for the topics ab
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 

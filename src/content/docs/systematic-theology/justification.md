@@ -127,7 +127,7 @@ The works below are standard introductions and primary texts for the topics abov
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 

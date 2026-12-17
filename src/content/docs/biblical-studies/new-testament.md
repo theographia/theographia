@@ -8,9 +8,9 @@ id: "THG-0340"
 
 The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of Jesus in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of Jesus of Nazareth and to the life and teaching of the first churches. It consists of four Gospels, the Acts of the Apostles, twenty-one letters, and the book of Revelation.
 
-Christians receive the New Testament as Scripture alongside the Old Testament. Jews do not, and the New Testament is not part of the Tanakh. Within Christianity, all major traditions accept the same twenty-seven books, though some ancient churches in the East have at times used slightly different lists.
+Christians receive the New Testament as Scripture alongside the Old Testament. Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
 
-The New Testament is studied as a theological witness and as a body of ancient literature. Scholars ask who wrote each book, for whom, when, and why, and how the writings relate to one another and to the Judaism and the Greco-Roman world in which they arose. This article describes the collection, its contents, and the main questions that traditions and scholars discuss. It builds on the overview in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
+The New Testament is studied as a theological witness and as a body of ancient literature. Scholars ask who wrote each book, for whom, when, and why, and how the writings relate to one another and to Second Temple Judaism and the Greco-Roman world in which they arose. This article describes the collection, its contents, and the main questions that traditions and scholars discuss. It builds on the overview in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
 ## Core Concepts
 
@@ -49,7 +49,7 @@ The writers of the New Testament books did not always identify themselves, and t
 - **The Gospel of John and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
 - **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.[^odcc]
 
-Christian tradition holds that the books were produced by the church under the guidance of the Holy Spirit and are the church's authoritative witness to Christ. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Major themes
 
@@ -62,7 +62,7 @@ Christian tradition holds that the books were produced by the church under the g
 
 ### Relation to the Old Testament
 
-The New Testament writers continually refer to the Scriptures of Israel, quoting and interpreting them, and their message is told as the fulfillment of Israel's story. The New Testament cannot be understood apart from the Old. Jews do not accept the Christian reading, and the New Testament also reflects disputes between early Christians and other Jews that have been misused, in later centuries, to support hostility toward Jews. Christian scholars and churches now stress the need to read these texts in their first-century setting.
+The New Testament writers continually refer to the Scriptures of Israel, quoting and interpreting them, and their message is told as the fulfillment of Israel's story. The New Testament cannot be understood apart from the Old. Jews do not accept the Christian reading, and the New Testament also reflects disputes between early Christians and other Jews that have been misused, in later centuries, to support hostility toward Jews. Many Many Christian scholars and churches now stress the need to read these texts in their first-century setting.
 
 ### Disputed questions
 
@@ -116,7 +116,7 @@ The works below are standard introductions and reference works for the topics ab
 **Reading the New Testament**
 
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
