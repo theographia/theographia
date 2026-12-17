@@ -31,7 +31,7 @@ The New Testament was written in Koine Greek, the common Greek of the eastern Me
   > John 20:30-31 (BSB)
 
 - **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the early church from Jerusalem into the wider Roman world, with a focus on the apostles Peter and Paul.
-- **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of the church.
+- **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of the church. See [Pauline Letters](/biblical-studies/pauline-letters/).
 - **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in Asia Minor. It uses symbolic imagery and has been read in many ways.
 
 The letters were written to be read aloud in congregations and passed from church to church, as one letter of Paul states:
