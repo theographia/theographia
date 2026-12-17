@@ -16,7 +16,7 @@ Textual critics of all traditions work with the same methods and often reach sha
 
 ### Why textual criticism is needed
 
-Scribes copied the text by hand, usually carefully, and sometimes made mistakes: they skipped or repeated words, confused similar-looking letters, misheard words read aloud, or altered a passage to remove a difficulty or to bring it into line with a parallel. Over centuries, these changes accumulated, and different lines of copying developed different readings. Textual criticism, also called lower criticism, tries to sort the readings. It is distinguished from higher criticism, which deals with authorship, date, and sources.
+Scribes copied the text by hand, usually carefully, and sometimes made mistakes: they skipped or repeated words, confused similar-looking letters, misheard words read aloud, or altered a passage to remove a difficulty or to bring it into line with a parallel. Over centuries, these changes accumulated, and different lines of copying developed different readings. Textual criticism, also called lower criticism, tries to sort the readings. It is distinguished from higher criticism, which deals with authorship, date, and sources.[^tov-tc][^metzger-text]
 
 The Bible itself shows that the care of the text was a concern. Jesus speaks of its smallest details as lasting, and the book of Revelation closes with a warning against altering the book:
 
@@ -30,18 +30,18 @@ The Bible itself shows that the care of the text was a concern. Jesus speaks of 
 
 ### The evidence for the Old Testament
 
-- **The Masoretic Text.** The standard Hebrew text of the Jewish tradition, preserved and annotated by scribes known as the Masoretes in the early Middle Ages. Its oldest complete manuscripts date from around the end of the first millennium AD, though the text itself is older.
-- **The Dead Sea Scrolls.** Hebrew and Aramaic manuscripts found near the Dead Sea in the middle of the twentieth century include portions of nearly every book of the Hebrew Bible, many centuries older than the Masoretic manuscripts. They show that more than one form of some books circulated in the Second Temple period, and they often agree with the Masoretic Text and sometimes with other witnesses.
-- **The Septuagint and other versions.** The Greek translation known as the Septuagint, and later translations into Aramaic (the Targums), Syriac, Latin, and other languages, preserve readings that sometimes differ from the Masoretic Text and are useful for reconstructing earlier forms.
-- **The Samaritan Pentateuch.** A form of the Torah preserved by the Samaritan community, differing in some readings from the Masoretic Text.
+- **The Masoretic Text.** The standard Hebrew text of the Jewish tradition, preserved and annotated by scribes known as the Masoretes in the early Middle Ages. Its oldest complete manuscripts date from around the end of the first millennium AD, though the text itself is older.[^tov-tc]
+- **The Dead Sea Scrolls.** Hebrew and Aramaic manuscripts found near the Dead Sea in the middle of the twentieth century include portions of nearly every book of the Hebrew Bible, many centuries older than the Masoretic manuscripts. They show that more than one form of some books circulated in the Second Temple period, and they often agree with the Masoretic Text and sometimes with other witnesses.[^tov-tc]
+- **The Septuagint and other versions.** The Greek translation known as the Septuagint, and later translations into Aramaic (the Targums), Syriac, Latin, and other languages, preserve readings that sometimes differ from the Masoretic Text and are useful for reconstructing earlier forms.[^tov-tc]
+- **The Samaritan Pentateuch.** A form of the Torah preserved by the Samaritan community, differing in some readings from the Masoretic Text.[^tov-tc]
 
 Emanuel Tov's *Textual Criticism of the Hebrew Bible* is a standard account of this evidence and its use.
 
 ### The evidence for the New Testament
 
-- **Greek manuscripts.** These number in the thousands and include papyri (the earliest, mostly fragmentary, from the second and third centuries), great parchment codices of the fourth and later centuries, later minuscule manuscripts, and lectionaries used for readings in worship.
-- **Early translations.** Translations into Latin, Syriac, Coptic, and other languages from the second century onward show what the Greek text looked like in various regions.
-- **Quotations in early writers.** Church fathers quoted the New Testament in sermons and commentaries, and their quotations help date and place readings.
+- **Greek manuscripts.** These number in the thousands and include papyri (the earliest, mostly fragmentary, from the second and third centuries), great parchment codices of the fourth and later centuries, later minuscule manuscripts, and lectionaries used for readings in worship.[^metzger-text]
+- **Early translations.** Translations into Latin, Syriac, Coptic, and other languages from the second century onward show what the Greek text looked like in various regions.[^metzger-text]
+- **Quotations in early writers.** Church fathers quoted the New Testament in sermons and commentaries, and their quotations help date and place readings.[^metzger-text]
 
 Bruce Metzger's *The Text of the New Testament* is a standard account of the New Testament evidence and of the history of its study.
 
@@ -54,7 +54,7 @@ Most variants are unintentional, such as errors of sight or hearing, and some ar
 Textual critics weigh two kinds of evidence together.
 
 - **External evidence.** This concerns the manuscripts: their age, their geographical spread, their relationship to each other, and their general reliability. A reading attested early and in widely separated regions is usually preferred over one found in only one line of copying.
-- **Internal evidence.** This concerns the readings themselves. Two commonly used guidelines are that the more difficult reading is often to be preferred, since scribes tended to smooth out difficulties, and that the shorter reading is often to be preferred, since scribes tended to add. Critics also ask which reading best explains the origin of the others, and what is typical of the author's style and vocabulary. These guidelines are not mechanical rules, and critics weigh them against each other.
+- **Internal evidence.** This concerns the readings themselves. Two commonly used guidelines are that the more difficult reading is often to be preferred, since scribes tended to smooth out difficulties, and that the shorter reading is often to be preferred, since scribes tended to add. Critics also ask which reading best explains the origin of the others, and what is typical of the author's style and vocabulary. These guidelines are not mechanical rules, and critics weigh them against each other.[^metzger-text][^tov-tc]
 
 The approach used by many scholars is often called *eclecticism*, meaning that no single manuscript or family is followed throughout, and each variant is decided on the combined evidence. Critical editions of the Greek New Testament and the Hebrew Bible give the text and a record of the main variants.
 
@@ -71,13 +71,13 @@ Translations differ in their choices. Most modern translations are based on crit
 
 ## Historical Context
 
-**The ancient world.** Jewish scribes copied the Scriptures with great care, and the community at Qumran, the early church, and others each had their own copies. Early Christian writers such as Origen noted differences among manuscripts and produced editions that compared them.
+**The ancient world.** Jewish scribes copied the Scriptures with great care, and the community at Qumran, the early church, and others each had their own copies. Early Christian writers such as Origen noted differences among manuscripts and produced editions that compared them.[^tov-tc][^metzger-text]
 
-**The Middle Ages.** In the West, the Latin Vulgate was copied for centuries, and its text was also altered by copying. Jewish scribes known as the Masoretes recorded the readings and pronunciation of the Hebrew text with extreme care. In the East, Greek copying continued in Byzantine centers.
+**The Middle Ages.** In the West, the Latin Vulgate was copied for centuries, and its text was also altered by copying. Jewish scribes known as the Masoretes recorded the readings and pronunciation of the Hebrew text with extreme care. In the East, Greek copying continued in Byzantine centers.[^metzger-text]
 
-**Printing and the Renaissance.** Printed editions of the Hebrew Bible and the Greek New Testament appeared in the sixteenth century. These editions rested on a small number of manuscripts, and they became the basis of the major Reformation translations.
+**Printing and the Renaissance.** Printed editions of the Hebrew Bible and the Greek New Testament appeared in the sixteenth century. These editions rested on a small number of manuscripts, and they became the basis of the major Reformation translations.[^metzger-text][^tov-tc]
 
-**Modern criticism.** From the seventeenth century on, scholars collected manuscripts and variants, and in the nineteenth and twentieth centuries, they developed methods for classifying them. The discovery of early manuscripts, including papyri in Egypt and the Dead Sea Scrolls, added a great deal of new evidence. Today, scholars work with digital tools and large collections of manuscripts, and critical editions continue to be revised.
+**Modern criticism.** From the seventeenth century on, scholars collected manuscripts and variants, and in the nineteenth and twentieth centuries, they developed methods for classifying them. The discovery of early manuscripts, including papyri in Egypt and the Dead Sea Scrolls, added a great deal of new evidence. Today, scholars work with digital tools and large collections of manuscripts, and critical editions continue to be revised.[^metzger-text][^tov-tc]
 
 ## Key Scripture References
 
@@ -112,3 +112,6 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
+[^metzger-text]: Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.

@@ -16,9 +16,9 @@ Jews and Christians share the same writings and read them differently. For Jews 
 
 ### Names and divisions
 
-- **Tanakh.** The Jewish name, from the initial letters of *Torah*, *Nevi'im*, and *Ketuvim*. The **Torah** is the five books of Moses: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. The **Nevi'im** are the Former Prophets (Joshua, Judges, Samuel, and Kings) and the Latter Prophets (Isaiah, Jeremiah, Ezekiel, and the Book of the Twelve). The **Ketuvim** include the Psalms, Proverbs, Job, the five scrolls (Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther), Daniel, Ezra and Nehemiah, and Chronicles.
+- **Tanakh.** The Jewish name, from the initial letters of *Torah*, *Nevi'im*, and *Ketuvim*. The **Torah** is the five books of Moses: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. The **Nevi'im** are the Former Prophets (Joshua, Judges, Samuel, and Kings) and the Latter Prophets (Isaiah, Jeremiah, Ezekiel, and the Book of the Twelve). The **Ketuvim** include the Psalms, Proverbs, Job, the five scrolls (Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther), Daniel, Ezra and Nehemiah, and Chronicles.[^odcc]
 - **Christian arrangement.** Christian Bibles usually arrange the books by type: the Pentateuch (the five books of the Torah), the historical books, the poetry and wisdom books, and the prophets. In this arrangement, the prophets come last, leading into the New Testament.
-- **Number of books.** The books in the Protestant Old Testament are the same writings as the Tanakh, counted and divided differently. Catholic and Orthodox Old Testaments include additional books and parts of books, discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).
+- **Number of books.** The books in the Protestant Old Testament are the same writings as the Tanakh, counted and divided differently. Catholic and Orthodox Old Testaments include additional books and parts of books, discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^odcc]
 
 The New Testament refers to the divisions of the Hebrew Scriptures in words of Jesus after the resurrection:
 
@@ -28,7 +28,7 @@ The New Testament refers to the divisions of the Hebrew Scriptures in words of J
 
 ### Language and text
 
-Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The oldest complete Hebrew text in common use is the Masoretic Text, preserved and vocalized by Jewish scribes known as the Masoretes. Other important witnesses include the Greek translation called the Septuagint, the Dead Sea Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).
+Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The oldest complete Hebrew text in common use is the Masoretic Text, preserved and vocalized by Jewish scribes known as the Masoretes. Other important witnesses include the Greek translation called the Septuagint, the Dead Sea Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).[^tov-tc]
 
 ### Contents
 
@@ -77,11 +77,11 @@ Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted i
 
 **Exile and return.** The destruction of Jerusalem and the exile to Babylon in the sixth century BC was a crisis that shaped the collection. The books record reflection on the loss and a return in the following decades, and many scholars hold that much of the collection was edited and gathered in the exilic and post-exilic periods.
 
-**The Second Temple period.** From the return until the first century AD, Jewish communities in the land of Israel and in the Diaspora read, copied, and interpreted the writings. A Greek translation, the Septuagint, was begun in the Hellenistic period for Greek-speaking Jews, and the writings were commented on at Qumran and elsewhere. The Greek-speaking early church received the Old Testament largely in this form.
+**The Second Temple period.** From the return until the first century AD, Jewish communities in the land of Israel and in the Diaspora read, copied, and interpreted the writings. A Greek translation, the Septuagint, was begun in the Hellenistic period for Greek-speaking Jews, and the writings were commented on at Qumran and elsewhere. The Greek-speaking early church received the Old Testament largely in this form.[^odcc]
 
-**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on Latin versions, including the Vulgate, which Jerome translated largely from the Hebrew, until the Reformation.
+**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on Latin versions, including the Vulgate, which Jerome translated largely from the Hebrew, until the Reformation.[^odcc][^tov-tc]
 
-**The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text. Historical criticism, archaeology, and the discovery of the Dead Sea Scrolls in the twentieth century have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.
+**The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text. Historical criticism, archaeology, and the discovery of the Dead Sea Scrolls in the twentieth century have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.[^tov-tc]
 
 ## Key Scripture References
 
@@ -117,3 +117,6 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.

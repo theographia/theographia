@@ -16,7 +16,7 @@ The New Testament is studied as a theological witness and as a body of ancient l
 
 ### Language and text
 
-The New Testament was written in Koine Greek, the common Greek of the eastern Mediterranean in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into Latin, Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.
+The New Testament was written in Koine Greek, the common Greek of the eastern Mediterranean in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into Latin, Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.[^metzger-text]
 
 ### Contents
 
@@ -45,9 +45,9 @@ The letters were written to be read aloud in congregations and passed from churc
 The writers of the New Testament books did not always identify themselves, and the ancient titles of the Gospels, for example, do not appear in the text. Traditions have held that the books come from apostles or their associates. Many modern scholars hold that this is true of some books and doubtful or disputed for others. The following are widely discussed.
 
 - **Paul's letters.** Many scholars consider Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon to be certainly by Paul. Ephesians, Colossians, and 2 Thessalonians are debated, and the pastoral letters (1 and 2 Timothy and Titus) are disputed by many critical scholars and defended by others. Paul's letters are generally regarded as the earliest writings in the New Testament.
-- **The Synoptic problem.** Why Matthew, Mark, and Luke agree and differ as they do is a long-debated question. A widely held view is that Mark was written first and that Matthew and Luke used it, along with other material. Other solutions have defenders.
+- **The Synoptic problem.** Why Matthew, Mark, and Luke agree and differ as they do is a long-debated question. A widely held view is that Mark was written first and that Matthew and Luke used it, along with other material. Other solutions have defenders.[^odcc]
 - **The Gospel of John and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
-- **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.
+- **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.[^odcc]
 
 Christian tradition holds that the books were produced by the church under the guidance of the Holy Spirit and are the church's authoritative witness to Christ. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
@@ -73,9 +73,9 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 
 ## Historical Context
 
-**The world of the New Testament.** The writings arose in the Roman Empire, in the Jewish communities of Judea and Galilee and in cities of the Mediterranean world where Jews and gentiles lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.
+**The world of the New Testament.** The writings arose in the Roman Empire, in the Jewish communities of Judea and Galilee and in cities of the Mediterranean world where Jews and gentiles lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.[^chadwick-early]
 
-**Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were circulated widely early, as the letter of Paul to the Colossians shows.
+**Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were circulated widely early, as the letter of Paul to the Colossians shows.[^chadwick-early][^metzger-canon]
 
 **Gathering of the collection.** Over the second to fourth centuries, the church recognized a group of writings as authoritative, and a list of twenty-seven books became standard. This process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). The New Testament writers themselves began this process; the second letter of Peter, for example, refers to Paul's letters alongside "the rest of the Scriptures":
 
@@ -83,7 +83,7 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 >
 > 2 Peter 3:15-16 (BSB)
 
-**Transmission and study.** The books were copied by hand for centuries and translated into many languages. Since the Renaissance, printed editions, critical study, and the discovery of early manuscripts have changed the way the text is established and read.
+**Transmission and study.** The books were copied by hand for centuries and translated into many languages. Since the Renaissance, printed editions, critical study, and the discovery of early manuscripts have changed the way the text is established and read.[^metzger-text]
 
 ## Key Scripture References
 
@@ -121,3 +121,8 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^metzger-text]: Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.

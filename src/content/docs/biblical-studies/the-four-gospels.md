@@ -56,14 +56,14 @@ Each Gospel has its own emphases, and the summaries below describe commonly note
 The similarities and differences among Matthew, Mark, and Luke raise what is called the *Synoptic problem*. The main proposals are as follows.
 
 - **Markan priority.** Mark was written first, and Matthew and Luke used it. This is the most widely held view among scholars.
-- **The Two-Source Hypothesis.** In addition to Mark, Matthew and Luke drew on a collection of sayings, usually called "Q," that is no longer extant. Some scholars modify this theory, and others reject Q.
+- **The Two-Source Hypothesis.** In addition to Mark, Matthew and Luke drew on a collection of sayings, usually called "Q," that is no longer extant. Some scholars modify this theory, and others reject Q.[^odcc]
 - **Other proposals.** Some argue that Matthew was first and Luke used Matthew, with Mark an abbreviation of both, and others have proposed further solutions. The question is still debated.
 
 The relation of John to the Synoptics is also discussed. Some scholars hold that John knew one or more of them, and others hold that he drew on independent tradition.
 
 ### Authorship, date, and setting
 
-The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of Paul, and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.
+The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of Paul, and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
 
 ### Oral tradition and sources
 
@@ -79,7 +79,7 @@ The Gospels sometimes give different accounts of the same event or of the order 
 
 ### Gospels outside the New Testament
 
-Other writings called gospels circulated in early Christianity, such as the Gospel of Thomas, and some scholars give them weight in the study of Jesus. The church did not receive them as Scripture. The reasons are discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).
+Other writings called gospels circulated in early Christianity, such as the Gospel of Thomas, and some scholars give them weight in the study of Jesus. The church did not receive them as Scripture. The reasons are discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^metzger-canon]
 
 ### Disputed questions
 
@@ -91,9 +91,9 @@ Other writings called gospels circulated in early Christianity, such as the Gosp
 
 ## Historical Context
 
-**The first generation.** The first Christians proclaimed Jesus orally and in letters, and the Gospels, as written narratives, appeared a generation or more after his death. They arose in a Jewish and Greco-Roman world in which accounts of notable people and sacred stories were familiar forms.
+**The first generation.** The first Christians proclaimed Jesus orally and in letters, and the Gospels, as written narratives, appeared a generation or more after his death. They arose in a Jewish and Greco-Roman world in which accounts of notable people and sacred stories were familiar forms.[^chadwick-early]
 
-**The second century.** The four Gospels were already widely read in the churches in the second century. Writers such as Irenaeus argued that the church has four Gospels and that these are authoritative, in response to those who preferred a single Gospel or additional ones. The Gospels were read in worship together with the writings of the apostles and the Old Testament.
+**The second century.** The four Gospels were already widely read in the churches in the second century. Writers such as Irenaeus argued that the church has four Gospels and that these are authoritative, in response to those who preferred a single Gospel or additional ones. The Gospels were read in worship together with the writings of the apostles and the Old Testament.[^metzger-canon][^chadwick-early]
 
 **Later history.** The Gospels have been among the most commented-on, preached, and translated texts in history. In the modern period, critical study developed methods of source, form, and redaction criticism on the Gospels, and in recent decades, narrative and literary approaches and the study of oral tradition have added to the picture.
 
@@ -133,3 +133,7 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
