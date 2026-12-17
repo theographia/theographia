@@ -37,6 +37,14 @@ Follow the standard exactly. Use an existing article of the same kind as the tem
   Keep quotes short (about 3 to 6 per article). Never quote the deuterocanon; give the reference only.
 - About 1,800 to 2,400 words per article.
 
+### 3a. Wikipedia-style notes (standard v2, approved by Jonathan 2026-12-17)
+Model: `src/content/docs/systematic-theology/trinity.md`.
+- Keep the Quick Summary to one short opening paragraph.
+- Put numbered notes after claims that rest on a source: write `[^id]` after the sentence (id = the register id, e.g. `[^kelly-ecd]`) and define each at the very end of the file as `[^id]: Author. *Title*. Place: Publisher, Year.` Cite only works in `sources/register.json`, at work level. No page, chapter or section locator unless you have the text in front of you.
+- If a claim has no register source you can verify, either add and verify the work first, or soften the claim, or add `<sup class="theo-needed">source needed</sup>` after it. List every such flag in the PR description. Never invent a source to avoid a flag.
+- Link the first mention in the text of every published article (division folder path, e.g. `/church-history/ecumenical-councils/`). No self-links. Check the target file exists.
+- Selected Bibliography stays, as further reading.
+
 ### 3b. Picture (optional, do not block the batch on it)
 Each article's infobox can show one public-domain picture (artwork, manuscript, icon or old print; no photographs of living people). For each article, search Wikimedia Commons for a relevant file marked Public domain or CC0, then write a specs file and run `python3 scripts/add-article-images.py specs.json` from the repo root. The script refuses any other license, shrinks the image, saves it under `public/images/articles/` and updates `src/data/article-images.json`. Write a short, accurate caption (what the picture is, who made it, roughly when). If Commons rate-limits you (HTTP 429) or nothing suitable is found, skip the picture and say so in the PR; never use a picture whose license you have not seen.
 
@@ -53,7 +61,7 @@ Re-read each article as an adversary looking for errors. Do not skim. For each a
 - Fairness: would a thoughtful member of each tradition recognize the description? Any "all Christians" or "always" that is too strong? Any claim that really belongs to one tradition stated as general?
 - Consensus claims the register's sources can support; contested claims named as contested.
 - Cross-check: does it contradict an already-published article?
-Fix what you find, then re-run section 4. Make a list of claims you could not verify (for the PR).
+Fix what you find, then re-run section 4. Check that every note id used has a definition and every note supports the sentence it follows. Make a list of claims you could not verify, including every `source needed` flag (for the PR).
 
 ## 6. Commit, pull request, merge
 1. One commit per article: `Add article: <Title> (THG-####)`. A separate commit for link updates in older articles (turn plain-text Related Articles and "article on" mentions of the new pages into links).
