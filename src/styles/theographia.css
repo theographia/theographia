@@ -22,23 +22,23 @@
 }
 
 :root[data-theme='light'] {
-	--theo-gold: #8a6420;
-	--theo-gold-bright: #6b4a12;
+	--theo-gold: #7a5a14;
+	--theo-gold-bright: #4f3a0b;
 
-	/* Light theme: parchment and ink. */
-	--sl-color-white: #1f2a25;
-	--sl-color-gray-1: #2b3a33;
-	--sl-color-gray-2: #3c4a43;
-	--sl-color-gray-3: #55605a;
-	--sl-color-gray-4: #7b857e;
-	--sl-color-gray-5: #cfc29b;
-	--sl-color-gray-6: #ece0bf;
-	--sl-color-gray-7: #f5edda;
-	--sl-color-black: #f3e9d2;
-	--sl-color-accent-low: #e9d9a8;
-	--sl-color-accent: #8a6420;
-	--sl-color-accent-high: #5f4310;
-	--sl-color-text-accent: #5f4310;
+	/* Light theme: clean paper and near-black ink, with a dark gold accent. */
+	--sl-color-white: #14140f;
+	--sl-color-gray-1: #1f1f1a;
+	--sl-color-gray-2: #2e2e28;
+	--sl-color-gray-3: #4a4a42;
+	--sl-color-gray-4: #75756b;
+	--sl-color-gray-5: #d8d5c9;
+	--sl-color-gray-6: #f2f0e9;
+	--sl-color-gray-7: #f8f7f2;
+	--sl-color-black: #fdfcf9;
+	--sl-color-accent-low: #efe6c8;
+	--sl-color-accent: #7a5a14;
+	--sl-color-accent-high: #4f3a0b;
+	--sl-color-text-accent: #5a420c;
 }
 
 /* Reading text: EB Garamond runs small, so size it up. */
