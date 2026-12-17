@@ -43,8 +43,32 @@
 
 /* Reading text: EB Garamond runs small, so size it up. */
 .sl-markdown-content {
-	font-size: 1.28rem;
-	line-height: 1.75;
+	font-size: 1.08rem;
+	line-height: 1.6;
+}
+
+/* Smaller headings and menus, closer to an encyclopedia page. */
+:root {
+	--sl-text-h1: 2rem;
+	--sl-text-h2: 1.45rem;
+	--sl-text-h3: 1.2rem;
+	--sl-text-h4: 1.05rem;
+	--sl-text-body: 1.05rem;
+	--sl-text-sm: 0.9rem;
+}
+
+.sidebar-content a,
+.sidebar-content summary {
+	font-size: 0.95rem;
+}
+
+.sidebar-content .large {
+	font-size: 0.95rem;
+}
+
+starlight-toc a,
+.right-sidebar a {
+	font-size: 0.9rem;
 }
 
 .sl-markdown-content :is(li, td, th) {
@@ -79,7 +103,7 @@ h4,
 	float: left;
 	font-family: var(--theo-heading-font);
 	font-weight: 600;
-	font-size: 4.6em;
+	font-size: 3.6em;
 	line-height: 0.8;
 	padding: 0.08em 0.12em 0 0;
 	color: var(--theo-gold);
@@ -149,7 +173,7 @@ h4,
 .theo-tagline {
 	margin: 0.2rem 0 0;
 	font-style: italic;
-	font-size: 1.05rem;
+	font-size: 0.95rem;
 	color: var(--sl-color-gray-3);
 }
 
@@ -161,8 +185,8 @@ h4,
 	border: 1px solid var(--sl-color-gray-5);
 	border-top: 3px solid var(--theo-gold);
 	background: var(--sl-color-gray-6);
-	font-size: 0.98rem;
-	line-height: 1.4;
+	font-size: 0.9rem;
+	line-height: 1.35;
 }
 
 .theo-infobox-title {
@@ -229,7 +253,7 @@ h4,
 	padding: 0.6rem 0.9rem;
 	border: 1px solid var(--sl-color-gray-5);
 	background: var(--sl-color-gray-6);
-	font-size: 1rem;
+	font-size: 0.92rem;
 }
 
 .theo-categories-label {

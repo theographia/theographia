@@ -31,30 +31,34 @@ export default defineConfig({
 				},
 			],
 			sidebar: [
-				{ label: 'All articles', link: '/all-articles/' },
 				{
-					label: 'Biblical Studies',
-					items: [{ autogenerate: { directory: 'biblical-studies' } }],
+					label: 'Navigation',
+					items: [
+						{ label: 'Main page', link: '/' },
+						{ label: 'All articles', link: '/all-articles/' },
+						{ label: 'Random article', link: '/random/' },
+					],
 				},
 				{
-					label: 'Systematic Theology',
-					items: [{ autogenerate: { directory: 'systematic-theology' } }],
+					label: 'Divisions',
+					items: [
+						{ label: 'Biblical Studies', link: '/biblical-studies/' },
+						{ label: 'Systematic Theology', link: '/systematic-theology/' },
+						{ label: 'Church History', link: '/church-history/' },
+						{ label: 'Historical Figures & Councils', link: '/historical-figures-and-councils/' },
+						{ label: 'Apologetics & Philosophy', link: '/apologetics-and-philosophy/' },
+						{ label: 'Denominations & Traditions', link: '/denominations-and-traditions/' },
+					],
 				},
 				{
-					label: 'Church History',
-					items: [{ autogenerate: { directory: 'church-history' } }],
-				},
-				{
-					label: 'Historical Figures & Councils',
-					items: [{ autogenerate: { directory: 'historical-figures-and-councils' } }],
-				},
-				{
-					label: 'Apologetics & Philosophy',
-					items: [{ autogenerate: { directory: 'apologetics-and-philosophy' } }],
-				},
-				{
-					label: 'Denominations & Traditions',
-					items: [{ autogenerate: { directory: 'denominations-and-traditions' } }],
+					label: 'Categories',
+					items: [
+						{ label: 'Biblical Studies', link: '/category/biblical-studies/' },
+						{ label: 'Theology & Doctrine', link: '/category/theology-and-doctrine/' },
+						{ label: 'Church History', link: '/category/church-history/' },
+						{ label: 'Key Figures', link: '/category/key-figures/' },
+						{ label: 'Denominations & Traditions', link: '/category/denominations-and-traditions/' },
+					],
 				},
 			],
 		}),
