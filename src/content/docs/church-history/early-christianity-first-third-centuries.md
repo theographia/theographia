@@ -28,7 +28,7 @@ The first Christians were Jews who believed that Jesus was the Messiah and that 
 >
 > Acts 2:42 (BSB)
 
-The first believers continued to take part in the life of Judaism, and the relationship between the followers of Jesus and other Jews was close, and at times strained. How and when Christianity and Judaism came to be distinct religions is a subject of active scholarly discussion, and most historians describe it as a gradual process that took place at different rates in different places.
+The first believers continued to take part in the life of Judaism, and the relationship between the followers of Jesus and other Jews was close, and at times strained. How and when Christianity and Judaism came to be distinct religions is a subject of active scholarly discussion, and most historians describe it as a gradual process that took place at different rates in different places.[^chc1]
 
 ### The mission to the gentiles
 
@@ -54,27 +54,27 @@ Early Christians met in homes and later in buildings set aside for worship. Thei
 >
 > 1 Corinthians 11:23-26 (BSB)
 
-Traditions differ about how the Lord's Supper was understood and celebrated in this period and what it means. Early writers also describe Sunday as the day of worship, instruction of converts before baptism, care for the poor, and ethical standards that set Christians apart in their cities.
+Traditions differ about how the Lord's Supper was understood and celebrated in this period and what it means. Early writers also describe Sunday as the day of worship, instruction of converts before baptism, care for the poor, and ethical standards that set Christians apart in their cities.[^chc1]
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. Catholic, Orthodox, and some Protestant churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. Catholic, Orthodox, and some Protestant churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.[^chadwick-early][^chc1]
 
 ### Christians and the Roman Empire
 
-Christians were often regarded with suspicion because they refused to take part in the worship of the gods and the emperor, and they were sometimes subject to local hostility and legal action. Some emperors ordered persecutions, and the third century saw empire-wide measures against Christians. Many Christians were killed for their faith and were honored as martyrs. Historians differ on how widespread and constant persecution was before the fourth century, and on the numbers affected, though they agree that Christians lived under real risk in many places and times.
+Christians were often regarded with suspicion because they refused to take part in the worship of the gods and the emperor, and they were sometimes subject to local hostility and legal action. Some emperors ordered persecutions, and the third century saw empire-wide measures against Christians. Many Christians were killed for their faith and were honored as martyrs. Historians differ on how widespread and constant persecution was before the fourth century, and on the numbers affected, though they agree that Christians lived under real risk in many places and times.[^chadwick-early]
 
 ### Teaching, dissent, and the rule of faith
 
-From the beginning, Christians disagreed about the right understanding of Jesus and the gospel. In the second century, several movements and teachers were opposed by leaders of the main churches. These included Marcion, who rejected the Old Testament and parts of the New, various teachers commonly called Gnostic, who taught a secret knowledge and often a sharp division between the spiritual and material worlds, and the movement of Montanus, which stressed new prophecy. The main churches responded by appealing to the teaching received from the apostles, expressed in a summary called the *rule of faith*, to the Scriptures, and to the succession of teachers in the churches. Scholars debate how to describe this period, with some stressing early diversity and others stressing early continuity. Both emphases appear in the sources, and modern descriptions use terms such as "orthodoxy" and "heresy" with care.
+From the beginning, Christians disagreed about the right understanding of Jesus and the gospel. In the second century, several movements and teachers were opposed by leaders of the main churches. These included Marcion, who rejected the Old Testament and parts of the New, various teachers commonly called Gnostic, who taught a secret knowledge and often a sharp division between the spiritual and material worlds, and the movement of Montanus, which stressed new prophecy. The main churches responded by appealing to the teaching received from the apostles, expressed in a summary called the *rule of faith*, to the Scriptures, and to the succession of teachers in the churches. Scholars debate how to describe this period, with some stressing early diversity and others stressing early continuity. Both emphases appear in the sources, and modern descriptions use terms such as "orthodoxy" and "heresy" with care.[^kelly-ecd][^pelikan-ct1]
 
 ### Writers and thinkers
 
-Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of salvation from creation to redemption. Tertullian of Carthage wrote in Latin on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later theology.
+Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of salvation from creation to redemption. Tertullian of Carthage wrote in Latin on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later theology.[^chadwick-early]
 
 ### Scripture and canon
 
-During these centuries, Christians read the Jewish Scriptures in Greek and gathered the Gospels and the letters of the apostles. By the end of the period, the main outlines of the New Testament were clear, though the edges were still discussed. The process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).
+During these centuries, Christians read the Jewish Scriptures in Greek and gathered the Gospels and the letters of the apostles. By the end of the period, the main outlines of the New Testament were clear, though the edges were still discussed. The process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^metzger-canon]
 
 ### Disputed questions
 
@@ -86,11 +86,11 @@ During these centuries, Christians read the Jewish Scriptures in Greek and gathe
 
 ## Historical Context
 
-**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to Judea, Samaria, Syria, Asia Minor, Greece, and Rome. Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.
+**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to Judea, Samaria, Syria, Asia Minor, Greece, and Rome. Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^gonzalez-sc1][^chc1]
 
-**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and Polycarp gave guidance on unity and teaching, and Christianity spread into Egypt, North Africa, Gaul, and the East.
+**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and Polycarp gave guidance on unity and teaching, and Christianity spread into Egypt, North Africa, Gaul, and the East.[^chadwick-early][^gonzalez-sc1]
 
-**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced empire-wide persecution under emperors such as Decius and Valerian, which was followed by a period of relative peace. The Christian community entered the fourth century as a significant presence in the Roman world.
+**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced empire-wide persecution under emperors such as Decius and Valerian, which was followed by a period of relative peace. The Christian community entered the fourth century as a significant presence in the Roman world.[^chadwick-early][^gonzalez-sc1]
 
 ## Key Scripture References
 
@@ -134,3 +134,10 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Cambridge University Press, 2006.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
+[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
