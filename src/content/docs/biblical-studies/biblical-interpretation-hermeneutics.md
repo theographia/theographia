@@ -19,8 +19,8 @@ This article describes the main principles and approaches and explains why tradi
 - **Hermeneutics** is the theory of interpretation. The word comes from the Greek *hermēneuein*, "to interpret" or "to explain."
 - **Exegesis** is the careful interpretation of a text, drawing out its meaning from the words, grammar, and setting. It is often contrasted with *eisegesis*, reading one's own ideas into a text.
 - **Genre** is the kind of writing a passage is, such as narrative, law, poetry, proverb, prophecy, parable, letter, or apocalypse. The conventions of each kind affect how it should be read.
-- **Context** includes the literary context of a passage within its book, the historical and cultural setting, and, for many traditions, the context of the whole canon.
-- **The hermeneutical circle** is the idea that the parts of a text are understood in light of the whole and the whole in light of the parts. Many writers apply the idea to the reader as well, who brings questions and assumptions to the text and may have them reshaped by it.
+- **Context** includes the literary context of a passage within its book, the historical and cultural setting, and, for many traditions, the context of the whole canon.[^fee-stuart]
+- **The hermeneutical circle** is the idea that the parts of a text are understood in light of the whole and the whole in light of the parts. Many writers apply the idea to the reader as well, who brings questions and assumptions to the text and may have them reshaped by it.[^thiselton-hermeneutics]
 
 ### What interpretation involves
 
@@ -29,7 +29,7 @@ Most accounts of interpretation include several steps, though writers divide the
 1. **Establishing the text.** Because the Bible survives in many manuscripts and ancient versions, the first step is to decide what the text says. Textual criticism addresses this question.
 2. **Understanding the language.** Interpreters study the vocabulary, grammar, and idiom of the original Hebrew, Aramaic, and Greek, or rely on translations made by those who have. Translations differ in their aims, from close adherence to the form of the original to a freer rendering of its sense, and no translation can reproduce every feature of the original.
 3. **Placing the passage in context.** This means reading it within its paragraph, its book, and its historical and cultural setting.
-4. **Recognizing the genre.** A parable is read differently from a law code, and a psalm differently from a historical narrative.
+4. **Recognizing the genre.** A parable is read differently from a law code, and a psalm differently from a historical narrative.[^fee-stuart]
 5. **Relating the passage to the wider canon.** Traditions that treat the Bible as one book read each passage in relation to the rest of Scripture.
 6. **Applying the text.** Interpreters in the church, as a rule, ask what the text means for faith and life, though traditions differ about how application relates to interpretation.
 
@@ -43,9 +43,9 @@ A well-known New Testament passage shows the difficulty of understanding the tex
 
 Jewish and Christian interpreters have often spoken of more than one sense in a text.
 
-- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In rabbinic interpretation, the corresponding term is *peshat*.
-- **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the Middle Ages names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).
-- **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the Old Testament are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.
+- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In rabbinic interpretation, the corresponding term is *peshat*.[^odcc]
+- **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the Middle Ages names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).[^odcc]
+- **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the Old Testament are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.[^odcc]
 
 The New Testament itself uses several of these. In the letter to the Galatians, Paul describes the stories of Hagar and Sarah in a way that many scholars call an allegory:
 
@@ -63,7 +63,7 @@ In the Gospel of Luke, the risen Jesus is said to have read the whole of the Old
 
 Different traditions have given rules of interpretation. A few appear in many of them.
 
-- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. This is a principle of the Reformation, but it also appears in earlier writers.
+- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. This is a principle of the Reformation, but it also appears in earlier writers.[^odcc]
 - **The rule of faith.** Early Christian writers such as Irenaeus appealed to the church's received teaching about God and Christ as a guide to reading Scripture as a whole. Catholic and Orthodox traditions continue to emphasize the role of the church's tradition.
 - **Attention to the human author and original setting.** This is stressed by historical, grammatical, and literary study, and by many Protestants.
 - **Humility and prayer.** Many traditions add that interpretation is a spiritual task for which the reader needs to be open to correction, and that it is done within a community.
@@ -82,7 +82,7 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 ### Disputed questions
 
-1. **Authority and the church.** Catholic teaching holds that the task of authentically interpreting the word of God has been entrusted to the church's teaching office, the Magisterium. Orthodox churches emphasize interpretation within the church's tradition and the writings of the Fathers. Many Protestant traditions hold that Scripture is clear on essential matters and that individual believers, guided by the Holy Spirit and aided by the church, can read it for themselves, though they also have confessions and teachers.
+1. **Authority and the church.** Catholic teaching holds that the task of authentically interpreting the word of God has been entrusted to the church's teaching office, the Magisterium. Orthodox churches emphasize interpretation within the church's tradition and the writings of the Fathers. Many Protestant traditions hold that Scripture is clear on essential matters and that individual believers, guided by the Holy Spirit and aided by the church, can read it for themselves, though they also have confessions and teachers.[^dei-verbum]
 2. **One meaning or many.** Some interpreters hold that a text has one determinate meaning, usually that of its human author. Others hold that texts can have a "fuller" sense, unknown to the human author but intended by God, within the context of the whole Bible.
 3. **The role of the reader.** Twentieth-century philosophers of interpretation, such as Hans-Georg Gadamer and Paul Ricoeur, argued that every reader brings a horizon of understanding to the text. Anthony Thiselton has applied this work to biblical interpretation. Some scholars infer that no reading is neutral. Others warn that this can leave a text with no meaning of its own.
 4. **Historical criticism and faith.** Some scholars hold that historical-critical study is a necessary and beneficial servant of interpretation in the church. Others say it has been taken as a replacement for reading the Bible as Scripture. Many hold that critical study and faithful reading can be combined.
@@ -91,15 +91,15 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 ## Historical Context
 
-**Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.
+**Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^odcc]
 
 **The New Testament and the early church.** The New Testament writers read the Old Testament in light of Jesus, using typology and other methods. In the early church, the school of Alexandria, associated with Origen, favored allegorical interpretation, and the school of Antioch gave more weight to the literal and historical sense, though the difference should not be exaggerated. Augustine of Hippo, in his work on Christian teaching, set out principles that shaped Western interpretation, including that interpretation should serve the love of God and neighbor.
 
-**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary took the form of glosses collected in standard compilations. Jewish interpreters such as Rashi produced detailed commentaries attentive to the plain sense. In the twelfth and thirteenth centuries, interpretation was taught in the schools and universities.
+**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary took the form of glosses collected in standard compilations. Jewish interpreters such as Rashi produced detailed commentaries attentive to the plain sense. In the twelfth and thirteenth centuries, interpretation was taught in the schools and universities.[^odcc]
 
-**The Reformation.** Reformers such as Martin Luther and John Calvin criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of salvation. They did not discard all spiritual or Christological reading. Catholic writers at the Council of Trent affirmed the church's role in interpretation.
+**The Reformation.** Reformers such as Martin Luther and John Calvin criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of salvation. They did not discard all spiritual or Christological reading. Catholic writers at the Council of Trent affirmed the church's role in interpretation.[^odcc]
 
-**The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics. Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on revelation. Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.
+**The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics. Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on revelation. Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.[^thiselton-hermeneutics]
 
 ## Key Scripture References
 
@@ -142,3 +142,8 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
+[^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^dei-verbum]: Second Vatican Council. Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965).
