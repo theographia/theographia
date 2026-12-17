@@ -50,7 +50,7 @@ Scholars interpret this passage differently. Many read it as describing the choi
 
 ### What the doctrine says
 
-The classical formulation, which was set out at the Council of Chalcedon in 451, holds that Christ is one person who has two natures, divine and human, and that these natures are united without being mixed or changed and without being divided or separated. The doctrine has several parts.
+The classical formulation, which was set out at the Council of Chalcedon in 451, holds that Christ is one person who has two natures, divine and human, and that these natures are united without being mixed or changed and without being divided or separated.[^percival-councils][^kelly-ecd] The doctrine has several parts.
 
 - **The Son is truly God.** The one who became incarnate is the eternal Son, who is of one substance with the Father, as the Council of Nicaea taught.
 - **The Son is truly human.** He took a full human nature, with body and soul, a human mind and will, and he was born, grew, hungered, suffered, and died.
@@ -63,11 +63,11 @@ The classical formulation, which was set out at the Council of Chalcedon in 451,
 The tradition gives several reasons, which are often joined.
 
 - **To reveal God.** In Christ, God is made known in a human life, as the Gospel of John says.
-- **To redeem.** Many Fathers argued that the Son had to become human in order to save human beings. Athanasius of Alexandria wrote in his work *On the Incarnation of the Word*, in the standard nineteenth-century English translation, that "He was made man that we might be made God." Later writers, especially in the East, took this as a statement of *theosis*, or deification, the sharing of human beings in the life of God. Gregory of Nazianzus argued in a letter to Cledonius against the teaching of Apollinaris that the Son had a human body but not a human mind, and he said that "that which He has not assumed He has not healed." The point is that Christ must have taken all of human nature in order to heal all of it.
+- **To redeem.** Many Fathers argued that the Son had to become human in order to save human beings. Athanasius of Alexandria wrote in his work *On the Incarnation of the Word*, in the standard nineteenth-century English translation, that "He was made man that we might be made God."[^athanasius-incarnation] Later writers, especially in the East, took this as a statement of *theosis*, or deification, the sharing of human beings in the life of God. Gregory of Nazianzus argued in a letter to Cledonius against the teaching of Apollinaris that the Son had a human body but not a human mind, and he said that "that which He has not assumed He has not healed." The point is that Christ must have taken all of human nature in order to heal all of it.
 - **To make atonement.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* ("Why God Became Man") that only a person who is both God and human could make satisfaction for human sin. The article on the [Atonement](/systematic-theology/atonement/) describes this and other accounts.
 - **To unite God and creation.** Some theologians, among them Irenaeus and many Eastern writers, have seen the incarnation as the aim of creation, which the Son enters in order to bring it to its end.
 
-Medieval theologians also asked whether the Son would have become human if human beings had not sinned. Thomas Aquinas judged that the Scriptures speak of the incarnation as God's response to sin, and that it is more fitting to say that the Son would not have become incarnate without it. Duns Scotus and others held that the incarnation was always intended, as the fulfillment of creation. The churches have not settled this question.
+Medieval theologians also asked whether the Son would have become human if human beings had not sinned. Thomas Aquinas judged that the Scriptures speak of the incarnation as God's response to sin, and that it is more fitting to say that the Son would not have become incarnate without it.[^aquinas-summa] Duns Scotus and others held that the incarnation was always intended, as the fulfillment of creation. The churches have not settled this question.
 
 ### Kenosis
 
@@ -75,10 +75,10 @@ The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippi
 
 ### The traditions
 
-- **Catholic teaching.** The Catholic Church holds the doctrine as defined at Nicaea, Ephesus, Chalcedon, and the later councils. It stresses the unity of the person and the fullness of both natures, and it teaches that the incarnation is the basis of the sacramental life of the church.
-- **Eastern Orthodox teaching.** The Orthodox churches accept the doctrine as defined by the seven ecumenical councils and give a central place to the incarnation as the beginning of the deification of humanity. The feast of the Annunciation, the Nativity, and the iconography of the church all express this.
+- **Catholic teaching.** The Catholic Church holds the doctrine as defined at Nicaea, Ephesus, Chalcedon, and the later councils. It stresses the unity of the person and the fullness of both natures, and it teaches that the incarnation is the basis of the sacramental life of the church.[^ccc]
+- **Eastern Orthodox teaching.** The Orthodox churches accept the doctrine as defined by the seven ecumenical councils and give a central place to the incarnation as the beginning of the deification of humanity.[^ware-orthodox][^louth-eo] The feast of the Annunciation, the Nativity, and the iconography of the church all express this.
 - **Oriental Orthodox teaching.** The Oriental Orthodox churches (the Coptic, Syrian, Armenian, Ethiopian, and others) did not accept the Definition of Chalcedon. They teach that Christ is one incarnate nature of the divine Word, using a phrase from Cyril of Alexandria, and they hold that this is consistent with the full humanity of Christ. Twentieth-century joint declarations between these churches and the Catholic and Eastern Orthodox churches have said that the disagreement was largely one of language, while the churches differ on how far the question is settled.
-- **Lutheran teaching.** Lutherans hold that the properties of the two natures are shared in the one person, so that what is said of the human Christ can be said of the person who is God. This is called the communication of attributes. It is used in the Lutheran teaching on the Lord's Supper, in which Lutherans hold that the body and blood of Christ are present.
+- **Lutheran teaching.** Lutherans hold that the properties of the two natures are shared in the one person, so that what is said of the human Christ can be said of the person who is God. This is called the communication of attributes. It is used in the Lutheran teaching on the Lord's Supper, in which Lutherans hold that the body and blood of Christ are present.[^book-of-concord]
 - **Reformed teaching.** Reformed theologians stress the distinction of the two natures, and they hold that the Son, in taking a human nature, was not confined to it. This teaching, which Lutheran critics named the *extra Calvinisticum* ("the Calvinist extra"), says that the Word is also present beyond the flesh he assumed.
 - **Anglican, Methodist, Baptist, Pentecostal, and other Protestant churches.** These churches confess the incarnation in the words of the ancient creeds and in their own confessions, and they have in general stressed the reality of the humanity of Christ and the saving purpose of his coming.
 - **Liberal and modern theologies.** Since the nineteenth century, some theologians, beginning with Friedrich Schleiermacher, have reinterpreted the doctrine in terms of Jesus' unique consciousness of God. A collection of essays titled *The Myth of God Incarnate* (1977), edited by John Hick, argued that the language of incarnation should be understood as a mythological expression of Jesus' significance, and it provoked a large response from theologians who defended the traditional doctrine. Karl Barth and others in the twentieth century gave the incarnation a central place in the whole of theology.
@@ -94,7 +94,7 @@ The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippi
 
 **The New Testament and the second century.** The earliest Christians confessed Jesus as Lord, and the New Testament shows the growth of language that speaks of his pre-existence and of his being sent. In the second century, some teachers held that Christ's body was a mere appearance, a view known as Docetism, and Ignatius of Antioch wrote against those who said that Christ only seemed to suffer. Irenaeus argued against the Gnostics that the Son of God truly became human in order to sum up and renew humanity, a theme often called recapitulation.
 
-**The fourth century.** The Council of Nicaea (325) responded to the teaching of Arius that the Son was a creature, and affirmed that the Son is of one substance with the Father. The Council of Constantinople (381) rejected the view of Apollinaris that Christ had no human mind. The great theologians of the century, among them Athanasius and the Cappadocian Fathers, stressed that in the incarnation God took human nature in order to heal it.
+**The fourth century.** The Council of Nicaea (325) responded to the teaching of Arius that the Son was a creature, and affirmed that the Son is of one substance with the Father. The Council of Constantinople (381) rejected the view of Apollinaris that Christ had no human mind.[^kelly-ecd] The great theologians of the century, among them Athanasius and the Cappadocian Fathers, stressed that in the incarnation God took human nature in order to heal it.
 
 **The fifth century.** The Council of Ephesus (431) dealt with the teaching associated with Nestorius, who was understood to separate the divine and the human in Christ so far that the Virgin Mary could not be called *Theotokos*, "Mother of God" or "God-bearer." The council affirmed the title. In 451, the Council of Chalcedon, which will be described in the planned article on the Council of Chalcedon (451), defined the union of two natures in one person against both the separation of the natures and their confusion. Its decision was accepted by the Catholic and Eastern Orthodox churches and was not accepted by the Oriental Orthodox churches. The Church of the East, which stood outside the Roman Empire, did not accept the decisions of Ephesus and did not take part in Chalcedon.
 
@@ -154,3 +154,12 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^athanasius-incarnation]: Athanasius of Alexandria. On the Incarnation of the Word (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

@@ -68,17 +68,17 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Docetism.** Christ only appeared to be human.
 - **Ebionism** and adoptionism. Christ was a mere man who was adopted by God or given divine power.
 - **Arianism.** The Son is a creature, though the highest, and was not eternally God.
-- **Apollinarianism.** Christ had a human body and a human soul but the divine Word took the place of the human mind.
-- **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.
+- **Apollinarianism.** Christ had a human body and a human soul but the divine Word took the place of the human mind.[^kelly-ecd]
+- **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
 - **Monophysitism** or Eutychianism. The divine and human natures were so mixed that Christ has a single nature, which is neither fully divine nor fully human.
 
 ### The councils
 
 - **Nicaea (325)** responded to Arius by affirming that the Son is *homoousios* (of one substance) with the Father.
-- **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.
-- **Ephesus (431)** affirmed that Mary can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.
-- **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.
-- **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.
+- **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.[^kelly-ecd]
+- **Ephesus (431)** affirmed that Mary can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.[^kelly-ecd][^percival-councils]
+- **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.[^kelly-ecd][^percival-councils]
+- **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.[^odcc]
 
 ### Differences among the churches
 
@@ -100,11 +100,11 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 ## Historical Context
 
-**The New Testament and the second century.** The earliest Christians worshiped Jesus and confessed him as Lord. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.
+**The New Testament and the second century.** The earliest Christians worshiped Jesus and confessed him as Lord. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with Alexandria and Antioch, emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
-**The Middle Ages.** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human salvation, and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.
+**The Middle Ages.** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human salvation, and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
 **The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
 
@@ -153,3 +153,9 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.

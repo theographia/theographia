@@ -18,8 +18,8 @@ This article describes the main elements of the doctrine and the principal disag
 
 The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the early church and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that it is true but not literal in the same way that it is of creatures, and the traditions describe this in different terms.
 
-- **Analogy.** Western writers, especially Thomas Aquinas, taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.
-- **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.
+- **Analogy.** Western writers, especially Thomas Aquinas, taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
+- **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
 - **Metaphor and revealed names.** Many writers hold that God's self-revelation, especially in naming himself and in Christ, authorizes the use of certain names and images.
 
 The prophet Isaiah gives an expression of the difference between God and human beings:
@@ -71,7 +71,7 @@ Theologians describe God's character through attributes. Several schemes are use
 
 ### Divine simplicity and other classical themes
 
-Classical theism, the main line of thought in early and medieval Christianity, describes God as simple (not composed of parts), changeless, without passions as creatures have them (*impassible*), and independent of the world, while also free, personal, and loving. The doctrine of divine simplicity holds that God's attributes are not separate parts of God but are all identical with God's being, and it has been central in Catholic, Orthodox, and many Protestant accounts, though it has also been criticized.
+Classical theism, the main line of thought in early and medieval Christianity, describes God as simple (not composed of parts), changeless, without passions as creatures have them (*impassible*), and independent of the world, while also free, personal, and loving.[^erickson-ct] The doctrine of divine simplicity holds that God's attributes are not separate parts of God but are all identical with God's being, and it has been central in Catholic, Orthodox, and many Protestant accounts, though it has also been criticized.
 
 ### Eastern and Western emphases
 
@@ -150,3 +150,8 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
