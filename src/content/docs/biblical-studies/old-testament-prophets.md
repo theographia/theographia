@@ -1,0 +1,144 @@
+---
+title: Old Testament Prophets
+description: An introduction to the prophets of the Old Testament and the books that bear their names, covering what prophecy was in ancient Israel, the call and message of the prophets, the books of Isaiah, Jeremiah, Ezekiel, Daniel, and the Twelve, the historical crises they addressed, and the different ways Jews and Christians have read them.
+id: "THG-0391"
+---
+
+## Quick Summary
+
+The prophets of the Old Testament are people who spoke in the name of the LORD, the God of Israel, to the people and rulers of their own time. Their words are collected in the prophetic books, which make up a large part of the Hebrew Bible. In Jewish arrangement the section called the Prophets (*Nevi'im*) has two parts: the Former Prophets (Joshua, Judges, Samuel, and Kings), which are historical narratives in which prophets such as Samuel, Nathan, Elijah, and Elisha appear, and the Latter Prophets, which are the books of Isaiah, Jeremiah, Ezekiel, and the Twelve (Hosea through Malachi). Christian Bibles place the prophetic books last in the Old Testament, and they add Lamentations after Jeremiah and Daniel after Ezekiel.
+
+The prophets spoke into political and religious crises: the threat of Assyria in the eighth century BC, the rise of Babylon and the destruction of Jerusalem in 586 BC, the exile, and the return under Persian rule. Their message was mainly about the covenant between God and Israel. They denounced idolatry and injustice, announced judgment, and also spoke of hope and restoration. They were not mainly foretellers of the distant future, although prediction is part of what they do, and later Jews and Christians have read their words in different ways.
+
+This article gives an overview of prophecy, the books, and their interpretation. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/) and treats the Jewish and Christian readings each on its own terms, while separating what traditions teach from what historians can show.
+
+## Core Concepts
+
+### What a prophet was
+
+The Hebrew word usually translated "prophet" is *navi*, which probably means one who is called or one who speaks for another. A prophet in the Bible is a messenger. The most common mark of the prophetic word is the opening "Thus says the LORD," which is the formula of a messenger delivering the words of the one who sent him. Prophets also appear as intercessors, who pray for the people, and as advisers to kings, and some acted as well as spoke. The Old Testament mentions women among the prophets, including Miriam, Deborah, and Huldah. It also records that there were false prophets and that Israel was given tests for telling them apart, among them whether the prophet spoke in the name of the LORD and whether the word came to pass (Deuteronomy 13 and 18).
+
+A common summary says that prophets "forth-tell" and do not "fore-tell," that they speak God's word to the present and do not predict the future. This is half right. The prophets are mainly concerned with the faithfulness of Israel in the present, and their predictions of coming judgment are conditional on the people's response. But the prophetic books also contain promises about what God will do in the future, and some of these have been central to the hopes of Jews and Christians. Scholars of every tradition accept that both aspects are present.
+
+Prophets report that their message came by a call, by a vision, or by the word of the LORD coming to them. The call of Isaiah is one of the best known:
+
+> Then I heard the voice of the Lord saying: “Whom shall I send? Who will go for Us?” And I said: “Here am I. Send me!”
+>
+> Isaiah 6:8 (BSB)
+
+Their speech takes many forms. Scholars have identified the oracle of judgment, which states a charge and announces a sentence; the "woe" oracle; the covenant lawsuit, in which God brings a case against Israel; the promise of salvation; the vision report; and the symbolic action, in which the prophet acts out the message, as Ezekiel does when he draws a city on a brick or Jeremiah when he wears a yoke. Much of the prophetic material is poetry, in the style described in [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/), and some is prose narrative.
+
+### The main themes
+
+**Covenant and idolatry.** The prophets hold Israel to the covenant that, in the account of the Pentateuch, was made at Sinai (see [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)). They call the worship of other gods unfaithfulness, and Hosea pictures it as a marriage broken by the wife's adultery.
+
+**Justice and worship.** A strong theme, especially in Amos, Isaiah, and Micah, is that worship cannot stand in the place of justice. The prophets condemn the oppression of the poor, dishonest dealing, and corrupt courts, and they say that festivals and sacrifices offered by those who do these things are rejected. Amos says in the name of the LORD:
+
+> But let justice roll on like a river, and righteousness like an ever-flowing stream.
+>
+> Amos 5:24 (BSB)
+
+Micah sums up what is asked in a verse that is often quoted:
+
+> He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?
+>
+> Micah 6:8 (BSB)
+
+**Judgment and the day of the LORD.** The prophets warn that God will judge his people, through invasion, defeat, and exile. The phrase "the day of the LORD" refers to a decisive act of God, which Amos warns will be a day of darkness and not of light for those who expect it to bring them only good.
+
+**Hope, the remnant, and restoration.** The prophets also look beyond judgment. They speak of a remnant who will survive, of a return from exile, of a renewed city and land, of a coming ruler from the line of David, and of a time of peace for the nations. Isaiah's vision of the nations coming to the mountain of the LORD includes the promise:
+
+> Then He will judge between the nations and arbitrate for many peoples. They will beat their swords into plowshares and their spears into pruning hooks. Nation will no longer take up the sword against nation, nor train anymore for war.
+>
+> Isaiah 2:4 (BSB)
+
+**The new covenant.** Jeremiah promises that after the fall of Jerusalem God will make a new covenant with his people, which is written on the heart and not on tablets of stone:
+
+> “But this is the covenant I will make with the house of Israel after those days, declares the LORD. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people.
+>
+> Jeremiah 31:33 (BSB)
+
+In Christian reading, this promise is taken up in the New Testament and applied to the work of Christ. In Jewish reading, the promise concerns the renewal of the covenant between God and Israel, and Jewish interpreters understand it in relation to the Torah and to the future restoration of the people. The article on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/) notes the same difference of emphasis.
+
+### The prophetic books
+
+**Isaiah** is the first of the Latter Prophets and has sixty-six chapters, the most of any prophetic book (Jeremiah is longer by word count). It begins with the prophet's ministry in Jerusalem in the later eighth century BC, during the Assyrian crisis, and it includes oracles against the nations, the story of King Hezekiah, and, in its later chapters, words of comfort for a people in exile (chapters 40 to 55) and for the community that returned (chapters 56 to 66). Since the work of Bernhard Duhm in 1892, many critical scholars have held that the book grew over time and that the three sections come from different periods, while many Jewish and Christian readers hold that the whole book comes from the eighth-century prophet. The book contains the Servant passages, the best known of which is Isaiah 52:13 to 53:12. Christians have read this passage as describing the suffering and death of Christ, a reading found in the New Testament, while Jewish interpreters have commonly understood the Servant as Israel, or as a righteous individual or group, and some in earlier centuries read it of the Messiah. The passage that Christians cite in Isaiah 7:14 uses a Hebrew word (*almah*) that means a young woman; the Greek translation, which Matthew's Gospel cites (Matthew 1:22-23), uses a word that is commonly taken to mean a virgin. Traditions differ on how the verse is to be read, and the difference is part of the wider debate about the Messiah discussed in the planned article on Messianic Expectations in Second Temple Judaism.
+
+**Jeremiah** was a priest from Anathoth who prophesied from the late seventh century until after the fall of Jerusalem in 586 BC. His book gives an unusually personal picture, including his "confessions," in which he complains to God. His scribe Baruch is named in the book, which describes how Jeremiah's words were written on a scroll that the king burned and then written again (chapter 36). The Greek version of Jeremiah is shorter than the Hebrew and arranges the material in a different order, which is one of the examples that textual critics use to study the history of the biblical text (see [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/)).
+
+**Ezekiel** was a priest who was taken to Babylon in the first deportation, and who prophesied among the exiles. The book is known for its visions, among them the vision of the throne and living creatures in chapter 1, the valley of dry bones in chapter 37, and the vision of a new temple in chapters 40 to 48. The book has strong priestly interests, in the temple, in purity, and in the glory of God present among his people.
+
+**Daniel** is placed in different places in different canons. Christian Bibles put it among the prophets, and the Hebrew Bible places it in the Writings. It has stories about Daniel and his friends at the court of Babylon and Persia (chapters 1 to 6), and visions of the kingdoms of the world and of the end (chapters 7 to 12), written in a style called apocalyptic. Part of the book is in Aramaic. Traditional readers date the book to the sixth century BC, and most critical scholars date it to the time of the persecution of the Jews by Antiochus IV Epiphanes, in the 160s BC. Catholic and Orthodox Bibles include additions to Daniel (Susanna, the Prayer of Azariah and Song of the Three Young Men, and Bel and the Dragon), as described in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/).
+
+**The Twelve** (Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi) are counted in Jewish tradition as one book, the "Book of the Twelve," written on a single scroll. In Christian usage they are called the Minor Prophets, because of their length, and not because of their importance; Isaiah, Jeremiah, Ezekiel, and sometimes Daniel are called the Major Prophets. The Twelve range from the eighth century (Hosea, Amos, Micah) to the Persian period (Haggai, Zechariah, Malachi). Jonah is mainly a story about a prophet, and it is unusual among the prophetic books in this respect.
+
+## Historical Context
+
+The prophets of the books are placed by the books themselves in particular reigns, and the order of the main crises is widely agreed.
+
+**The Assyrian period (eighth century BC).** Amos and Hosea spoke in the northern kingdom of Israel, and Isaiah and Micah in the southern kingdom of Judah, while the empire of Assyria was expanding. The northern kingdom fell to Assyria, and its capital Samaria was taken around 722 to 720 BC.
+
+**The Babylonian period (late seventh to sixth century BC).** After Assyria weakened, Babylon became the dominant power. Nahum speaks of the fall of Nineveh, and Habakkuk and Zephaniah belong to this time of upheaval, and Jeremiah and Ezekiel speak in the crisis that led to Jerusalem's destruction in 586 BC and the exile of part of its population.
+
+**The exile and return (sixth to fifth century BC).** The Persian ruler Cyrus conquered Babylon in 539 BC and allowed exiled peoples to return. Haggai and Zechariah encouraged the rebuilding of the temple, and Malachi comes from the period after it. The rabbinic tradition holds that prophecy ceased with the last of these prophets, and it spoke of the Holy Spirit as having departed from Israel.
+
+Because the books preserve the words of prophets over several centuries, and because they were edited and arranged by later hands, scholars study both the prophets as historical persons and the books as the shaped works that the communities of faith received. Joseph Blenkinsopp's *A History of Prophecy in Israel* and Marvin Sweeney's *The Prophetic Literature* are standard introductions to these questions, and Abraham Joshua Heschel's *The Prophets* is a classic Jewish study of the prophets' message and their sense of God's concern for human life.
+
+**Reception.** In Judaism, readings from the prophets, called the *haftarah*, are read in the synagogue after the weekly reading from the Torah. The New Testament quotes the prophets frequently and reads them in relation to Jesus, who is said to have taught that the Scriptures, including the Prophets, speak about him:
+
+> Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
+>
+> Luke 24:44 (BSB)
+
+The writers of the early church read the prophets as pointing to Christ and to the church. In the Reformation, John Calvin wrote commentaries on most of the prophetic books, and the Reformers took the prophets as models of preaching that applies the word of God to the present. Since the Enlightenment, historical criticism has asked about the date of each oracle and the shape of each book, and the question of how far a prophecy is a prediction and how far it is a message addressed to its own time is still discussed among scholars of every tradition. Catholic teaching, in *Dei Verbum*, holds that the books of the Old Testament keep their own value and are also fulfilled in the New, and Protestant traditions place different weights on promise and fulfillment. Modern movements for social reform, among them Christian and Jewish movements, have often appealed to the prophets' demand for justice.
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Isaiah 2:1-5.** The vision of the nations at the mountain of the LORD.
+- **Isaiah 6.** The call of Isaiah.
+- **Isaiah 40.** The words of comfort in exile.
+- **Isaiah 52:13 to 53:12.** The passage on the Servant.
+- **Jeremiah 1.** The call of Jeremiah.
+- **Jeremiah 29.** The letter to the exiles.
+- **Jeremiah 31:31-34.** The new covenant.
+- **Ezekiel 1 to 3.** The vision of the throne and the call of Ezekiel.
+- **Ezekiel 37.** The valley of dry bones.
+- **Daniel 7.** The vision of the four beasts and the one like a son of man.
+- **Hosea 11.** God's love for Israel.
+- **Amos 5.** The call for justice.
+- **Jonah 3 to 4.** The repentance of Nineveh and Jonah's anger.
+- **Micah 6:1-8.** The covenant lawsuit and what the LORD requires.
+- **Luke 24:44.** The Prophets among the Scriptures that speak of Christ.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/)
+- Messianic Expectations in Second Temple Judaism
+- Biblical Literary Genres
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works. The general outline in this article rests on the consensus of these works, and where scholars disagree the article says so; chapter and page references are not given.
+
+**The prophets and their books**
+
+- Blenkinsopp, Joseph. *A History of Prophecy in Israel*. Louisville: Westminster John Knox Press, 1996.
+- Sweeney, Marvin A. *The Prophetic Literature*. Nashville: Abingdon Press, 2005.
+- Heschel, Abraham J. *The Prophets*. New York: Perennial, 2001.
+
+**Reference and reading**
+
+- Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
