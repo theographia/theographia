@@ -32,7 +32,7 @@ Other biblical writers speak of creation by God's word and as the work of the So
 >
 > Colossians 1:16-17 (BSB)
 
-Christians therefore speak of creation as the work of the whole Trinity: the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene Creed, which confesses God as "maker of heaven and earth."
+Christians therefore speak of creation as the work of the whole Trinity: the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene Creed, which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
 
 ### Creation from nothing
 
@@ -54,7 +54,7 @@ Christians hold that the material world is not evil in itself and that its flaws
 
 ### The distinction between Creator and creature
 
-Christians teach that God is distinct from creation. God is not part of the world and does not depend on it, and creation is not divine. This distinction separates the Christian view from pantheism, which identifies God and the world, and from views in which the world emanates from God by necessity. At the same time, Christians teach that God is present to the world and sustains it at every moment. The traditional terms are *transcendence* (God is above and beyond the world) and *immanence* (God is present in the world). Many theologians use the word *providence* for God's continuing care and governance of what he has made, and traditions differ on how God's action relates to the freedom of creatures and to natural causes.
+Christians teach that God is distinct from creation. God is not part of the world and does not depend on it, and creation is not divine. This distinction separates the Christian view from pantheism, which identifies God and the world, and from views in which the world emanates from God by necessity. At the same time, Christians teach that God is present to the world and sustains it at every moment. The traditional terms are *transcendence* (God is above and beyond the world) and *immanence* (God is present in the world). Many theologians use the word *providence* for God's continuing care and governance of what he has made, and traditions differ on how God's action relates to the freedom of creatures and to natural causes.[^erickson-ct]
 
 ### Human beings in the image of God
 
@@ -64,7 +64,7 @@ Genesis presents human beings as the creatures made in God's image:
 >
 > Genesis 1:26-27 (BSB)
 
-The meaning of "image of God" has been interpreted in several ways. Some have held that it refers to a capacity, such as reason or moral freedom. Others hold that it refers to the relationship of human beings to God and to one another, and others that it refers to a function, such as the exercise of care over creation. Many theologians combine these. Christians also see Christ as the true image of God, in whom the image is restored. Traditions also differ over the effect of sin on the image, from holding that it is marred but not lost to holding that it is lost in some aspects. The doctrine of humanity and sin is planned as a topic for its own articles.
+The meaning of "image of God" has been interpreted in several ways. Some have held that it refers to a capacity, such as reason or moral freedom. Others hold that it refers to the relationship of human beings to God and to one another, and others that it refers to a function, such as the exercise of care over creation. Many theologians combine these. Christians also see Christ as the true image of God, in whom the image is restored. Traditions also differ over the effect of sin on the image, from holding that it is marred but not lost to holding that it is lost in some aspects. The doctrine of humanity and sin is planned as a topic for its own articles.[^erickson-ct]
 
 ### The new creation
 
@@ -100,13 +100,13 @@ Christians who hold these views are in dialogue within and among the churches. T
 
 **The Old Testament and Judaism.** The Old Testament speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
 
-**The early church.** The church affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and Augustine wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.
+**The early church.** The church affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and Augustine wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.[^kelly-ecd]
 
-**The Middle Ages.** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the doctrine can be affirmed by faith and not proven that the world had a beginning in time. Medieval theology also discussed providence and the order of the world.
+**The Middle Ages.** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the doctrine can be affirmed by faith and not proven that the world had a beginning in time. Medieval theology also discussed providence and the order of the world.[^aquinas-summa]
 
-**The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations. In the sixteenth and seventeenth centuries, many early modern scientists were Christians who regarded the study of nature as the study of God's work.
+**The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations. In the sixteenth and seventeenth centuries, many early modern scientists were Christians who regarded the study of nature as the study of God's work.[^odcc]
 
-**The modern period.** The geological discoveries of the nineteenth century and Charles Darwin's *On the Origin of Species* (1859) led to a wide debate about creation and evolution. Some Christians rejected evolution, and others accepted it and reinterpreted the doctrine. In the twentieth century, creationist movements arose, especially in the United States, and others developed dialogue between theology and science. In recent decades, the doctrine of creation has also been central to Christian discussions of ecology.
+**The modern period.** The geological discoveries of the nineteenth century and Charles Darwin's *On the Origin of Species* (1859) led to a wide debate about creation and evolution. Some Christians rejected evolution, and others accepted it and reinterpreted the doctrine. In the twentieth century, creationist movements arose, especially in the United States, and others developed dialogue between theology and science. In recent decades, the doctrine of creation has also been central to Christian discussions of ecology.[^odcc]
 
 ## Key Scripture References
 
@@ -156,3 +156,9 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.

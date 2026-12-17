@@ -20,7 +20,7 @@ The English word *theology* comes from two Greek words, *theos* ("God") and *log
 
 ### Faith seeking understanding
 
-A phrase long associated with theological method is "faith seeking understanding." In the preface to his *Proslogium*, Anselm of Canterbury (eleventh century) records that he first gave the work the title *Faith Seeking Understanding* and wrote it, in the translator's rendering, "in the person of one who strives to lift his mind to the contemplation of God, and seeks to understand what he believes." The idea is that theology begins from trust in what God has revealed and then tries to grasp it more fully, rather than first requiring proof from neutral ground. Other thinkers have approached the task differently, starting from questions that believers and non-believers share, but the pattern Anselm describes shaped much of the Western tradition.
+A phrase long associated with theological method is "faith seeking understanding." In the preface to his *Proslogium*, Anselm of Canterbury (eleventh century) records that he first gave the work the title *Faith Seeking Understanding* and wrote it, in the translator's rendering, "in the person of one who strives to lift his mind to the contemplation of God, and seeks to understand what he believes." The idea is that theology begins from trust in what God has revealed and then tries to grasp it more fully, rather than first requiring proof from neutral ground. Other thinkers have approached the task differently, starting from questions that believers and non-believers share, but the pattern Anselm describes shaped much of the Western tradition.[^anselm-proslogium]
 
 Theology is also pursued for the sake of the life it serves. The New Testament speaks of readiness to explain Christian hope to others:
 
@@ -51,7 +51,7 @@ Theology presupposes that God can be known, and most of the tradition holds that
 >
 > Hebrews 1:1-2 (BSB)
 
-John Calvin (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the Reformed tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.
+John Calvin (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the Reformed tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.[^calvin-inst-wjk]
 
 ### The main topics
 
@@ -87,7 +87,7 @@ Theology is commonly divided into branches, which overlap.
 
 - **Biblical theology** studies the teaching of the biblical books and the themes that run through them, usually with close attention to the setting and literary form of each text.
 - **Historical theology** traces how doctrines were formed, debated, and expressed across the centuries.
-- **Systematic theology** (also called dogmatic theology) sets out Christian teaching as a connected whole, topic by topic, and tests how its parts cohere.
+- **Systematic theology** (also called dogmatic theology) sets out Christian teaching as a connected whole, topic by topic, and tests how its parts cohere.[^erickson-ct]
 - **Practical theology** deals with ministry, preaching, worship, pastoral care, and the church's work in society.
 - **Philosophical theology** and **apologetics** examine questions of God, knowledge, and evil with philosophical tools and defend or explain Christian claims to others.
 
@@ -106,15 +106,15 @@ A reader should keep these disagreements in view when using this encyclopedia. T
 
 ## Historical Context
 
-**The apostolic age and the early church.** Christian teaching began with the preaching of the apostles about Jesus, preserved in the writings later collected as the New Testament. In the second and third centuries, writers such as Irenaeus and Origen worked to state the faith against rival interpretations and to answer objections from outside the church. The concern with defining the rule of faith, the core of what the church received from the apostles, shaped later creeds.
+**The apostolic age and the early church.** Christian teaching began with the preaching of the apostles about Jesus, preserved in the writings later collected as the New Testament. In the second and third centuries, writers such as Irenaeus and Origen worked to state the faith against rival interpretations and to answer objections from outside the church. The concern with defining the rule of faith, the core of what the church received from the apostles, shaped later creeds.[^kelly-ecd][^pelikan-ct1]
 
-**The age of the councils.** In the fourth and fifth centuries, disputes about the Trinity and the person of Christ led to the councils of Nicaea (325), Constantinople (381), and Chalcedon (451), whose definitions became a shared reference point for most later Christian traditions. The Eastern theologians known as the Cappadocians and the Western theologian Augustine of Hippo gave much of the vocabulary and the questions that later theology inherited. The councils did not end all disagreement. Several churches in the East did not accept the Chalcedonian definition, which is why the Oriental Orthodox churches are separate from the Eastern Orthodox and Catholic communions.
+**The age of the councils.** In the fourth and fifth centuries, disputes about the Trinity and the person of Christ led to the councils of Nicaea (325), Constantinople (381), and Chalcedon (451), whose definitions became a shared reference point for most later Christian traditions. The Eastern theologians known as the Cappadocians and the Western theologian Augustine of Hippo gave much of the vocabulary and the questions that later theology inherited. The councils did not end all disagreement. Several churches in the East did not accept the Chalcedonian definition, which is why the Oriental Orthodox churches are separate from the Eastern Orthodox and Catholic communions.[^kelly-ecd][^pelikan-ct1]
 
-**The Middle Ages.** In the East, theology developed within monastic life and the liturgy, with figures such as Maximus the Confessor, John of Damascus, and, later, Gregory Palamas. In the West, monastic and cathedral schools gave way in the twelfth and thirteenth centuries to the universities, where scholastic method, careful argument with objections and replies, produced works such as Thomas Aquinas's *Summa Theologiae*. Anselm, mentioned above, is often counted among the founders of this style.
+**The Middle Ages.** In the East, theology developed within monastic life and the liturgy, with figures such as Maximus the Confessor, John of Damascus, and, later, Gregory Palamas. In the West, monastic and cathedral schools gave way in the twelfth and thirteenth centuries to the universities, where scholastic method, careful argument with objections and replies, produced works such as Thomas Aquinas's *Summa Theologiae*. Anselm, mentioned above, is often counted among the founders of this style.[^odcc][^ware-orthodox]
 
-**The Reformation and its aftermath.** In the sixteenth century, Martin Luther, John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the Council of Trent (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.
+**The Reformation and its aftermath.** In the sixteenth century, Martin Luther, John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the Council of Trent (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.[^odcc][^gonzalez-sc2]
 
-**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches. In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.
+**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches. In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.[^odcc]
 
 ## Key Scripture References
 
@@ -169,3 +169,12 @@ The works below are standard introductions and reference works for the topics ab
 - Calvin, John. *Institutes of the Christian Religion*, 1.1.1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.iii.ii.html).
 - Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation), 10. [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^anselm-proslogium]: Anselm of Canterbury. Proslogium (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook).
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.

@@ -52,23 +52,23 @@ Christians have drawn two lessons from this saying. The first is that the church
 
 ### Resurrection and judgment
 
-The Apostles' Creed and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.
+The Apostles' Creed and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
 
 ### Heaven, hell, and final destiny
 
 The traditions agree that the final hope is life with God. Many understand it as life in a renewed creation and not only as a departure to a heavenly place, a view that has been emphasized in much recent biblical theology. On the destiny of those who reject God, the main positions are these.
 
-- **Eternal conscious punishment.** This has been the majority view in Catholic, Orthodox, and Protestant teaching, which holds that hell is a final and lasting state. The traditions differ in describing its nature.
-- **Annihilationism, or conditional immortality.** Some Christians, including some evangelical theologians, hold that the unrepentant will cease to exist, and that only those given eternal life will live forever.
+- **Eternal conscious punishment.** This has been the majority view in Catholic, Orthodox, and Protestant teaching, which holds that hell is a final and lasting state. The traditions differ in describing its nature.[^kelly-ecd]
+- **Annihilationism, or conditional immortality.** Some Christians, including some evangelical theologians, hold that the unrepentant will cease to exist, and that only those given eternal life will live forever.[^erickson-ct]
 - **Universal reconciliation.** Some Christians, in both ancient and modern times, hope or teach that God will in the end bring all to salvation. Origen is often named in this connection, and his views were later condemned. The Orthodox writer Gregory of Nyssa is also cited. The major churches have not accepted universalism as doctrine, though Catholic and Orthodox writers have spoken of the hope that all may be saved.
 
 ### Millennial views
 
 The book of Revelation speaks of a reign of Christ for a thousand years. Christians have interpreted this in several ways, and the views are usually grouped as follows.
 
-- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. This is the view of the Catholic and Orthodox churches and of the main Lutheran and Reformed confessions.
+- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. This is the view of the Catholic and Orthodox churches and of the main Lutheran and Reformed confessions.[^erickson-ct]
 - **Postmillennialism.** The gospel will bring a period of blessing on earth, and Christ will return after it.
-- **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.
+- **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.[^erickson-ct]
 
 Each view is held by serious interpreters who appeal to the same texts. Christians have often regarded the question as one on which they can disagree without dividing, while holding the central confession of Christ's return in common.
 
@@ -76,11 +76,11 @@ Each view is held by serious interpreters who appeal to the same texts. Christia
 
 **The Old Testament and the Second Temple period.** Jewish writings of the centuries before Jesus developed hopes of resurrection, judgment, and a coming kingdom, often in apocalyptic writings that use symbolic visions. Historians use this background to read the New Testament.
 
-**The early church.** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of Augustine, the amillennial reading became general in the West.
+**The early church.** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of Augustine, the amillennial reading became general in the West.[^kelly-ecd]
 
-**The Middle Ages.** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.
+**The Middle Ages.** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc]
 
-**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.
+**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^book-of-concord]
 
 **The modern period.** Modern biblical scholars, among them Albert Schweitzer, argued that the preaching of Jesus was thoroughly eschatological, which led to a lasting discussion of how far Jesus expected an imminent end. Theologians in the twentieth century, such as Jürgen Moltmann, renewed attention to hope as central to Christian faith. Christians continue to debate how to read prophecy and what the hope means for the care of the earth and the pursuit of justice.
 
@@ -125,3 +125,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
+[^pelikan-creeds]: Pelikan, Jaroslav. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
