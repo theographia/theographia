@@ -485,3 +485,55 @@ h4,
 	text-decoration-style: dotted;
 	text-underline-offset: 0.18em;
 }
+
+/* ---------- Notes (footnotes) and "source needed" flags ---------- */
+
+.sl-markdown-content section.footnotes {
+	margin-top: 2.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid var(--sl-color-gray-5);
+	font-size: 0.92rem;
+}
+
+.sl-markdown-content section.footnotes h2.sr-only {
+	position: static;
+	width: auto;
+	height: auto;
+	margin: 0 0 0.6rem;
+	clip: auto;
+	overflow: visible;
+	white-space: normal;
+	border: 0;
+	color: var(--sl-color-text-accent);
+	font-size: 1.45rem;
+}
+
+.sl-markdown-content section.footnotes ol {
+	padding-inline-start: 1.4rem;
+}
+
+.sl-markdown-content section.footnotes li {
+	margin: 0.2rem 0;
+}
+
+.sl-markdown-content sup a[data-footnote-ref] {
+	text-decoration: none;
+	font-size: 0.78em;
+	padding: 0 0.1em;
+}
+
+.theo-needed {
+	color: var(--sl-color-gray-3);
+	font-style: italic;
+	font-size: 0.75em;
+	white-space: nowrap;
+	cursor: help;
+}
+
+.theo-needed::before {
+	content: '[';
+}
+
+.theo-needed::after {
+	content: ']';
+}

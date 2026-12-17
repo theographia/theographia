@@ -57,7 +57,7 @@ How best to read these texts is part of what Christians and others discuss. The 
 
 ### Key terms
 
-The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified.
+The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified.[^odcc]
 
 - **Substance or essence** (Greek *ousia*, Latin *substantia* or *essentia*): what God is, the one divine being that the three share.
 - **Person** (Greek *hypostasis* or *prosōpon*, Latin *persona*): who the three are, the distinct subjects Father, Son, and Spirit. It is not the same as "person" in modern psychology, and the church has cautioned that the term is used because no human word is adequate.
@@ -70,29 +70,29 @@ The doctrine was expressed in Greek and Latin terms whose meaning was gradually 
 In defining the doctrine, the church rejected several positions as inadequate. These descriptions are of how the church's teachers characterized them, and scholars debate how far the historical figures held the views attributed to them.
 
 - **Modalism** (often called Sabellianism): that Father, Son, and Spirit are three modes or manifestations of one person, so that the same person acts in different roles.
-- **Arianism**: that the Son is a creature, the first and highest, and was not eternally God. Arius, a priest of Alexandria in the early fourth century, was associated with this view.
+- **Arianism**: that the Son is a creature, the first and highest, and was not eternally God. Arius, a priest of Alexandria in the early fourth century, was associated with this view.[^kelly-ecd]
 - **Tritheism**: that there are three separate gods.
 - **Subordinationism**: views that make the Son and Spirit lower in divinity than the Father. Some early writers used language that later was judged to be subordinationist, and scholars discuss how it should be understood.
 
 ### The councils and creeds
 
-The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and affirmed the divinity of the Holy Spirit, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils. The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*. The councils are planned as separate articles; the Spirit's place in the doctrine is also treated in [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
+The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and affirmed the divinity of the Holy Spirit, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils.[^kelly-ecd][^pelikan-ct1] The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*.[^kelly-ecd] The [Ecumenical Councils](/church-history/ecumenical-councils/) article treats the councils in general, and the creeds are treated in [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/); individual councils are planned as separate articles; the Spirit's place in the doctrine is also treated in [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
 
 ### Eastern and Western approaches
 
 The Eastern and Western churches have emphasized different aspects of the doctrine, and scholars debate how great the difference is.
 
-- **Eastern emphasis.** Orthodox theology often starts from the three persons and understands the unity of God as grounded in the Father, who is the source of the Son and the Spirit. It emphasizes the mutual communion of the persons.
-- **Western emphasis.** Western theology, following Augustine, often begins with the unity of the divine being and then considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.
-- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The Eastern churches reject the addition, on the grounds of both the wording and the theology, and this issue has been one of the points of dispute between East and West. It is treated in its own article.
+- **Eastern emphasis.** Orthodox theology often starts from the three persons and understands the unity of God as grounded in the Father, who is the source of the Son and the Spirit. It emphasizes the mutual communion of the persons.[^ware-orthodox][^louth-eo]
+- **Western emphasis.** Western theology, following Augustine, often begins with the unity of the divine being and then considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
+- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The Eastern churches reject the addition, on the grounds of both the wording and the theology, and this issue has been one of the points of dispute between East and West.[^ware-orthodox] It is treated in its own article.
 
 ### Modern discussions
 
-In the twentieth century, there was a renewal of interest in the Trinity. Karl Barth made the doctrine central to his account of revelation, and the Catholic theologian Karl Rahner proposed that the "economic" Trinity, God as revealed in history, is the same as the "immanent" Trinity, God as God is in himself. Other theologians have developed "social" accounts, which emphasize the communion of the three persons as a model for human community, and critics argue that this risks tritheism. Feminist and other theologians have asked about the use of Father and Son language. The Trinity is discussed within ecumenical dialogue, in which Orthodox, Catholic, and Protestant churches have found much common ground.
+In the twentieth century, there was a renewal of interest in the Trinity. Karl Barth made the doctrine central to his account of revelation, and the Catholic theologian Karl Rahner proposed that the "economic" Trinity, God as revealed in history, is the same as the "immanent" Trinity, God as God is in himself. Other theologians have developed "social" accounts, which emphasize the communion of the three persons as a model for human community, and critics argue that this risks tritheism. Feminist and other theologians have asked about the use of Father and Son language. The Trinity is discussed within ecumenical dialogue, in which Orthodox, Catholic, and Protestant churches have found much common ground. <sup class="theo-needed">source needed</sup>
 
 ### Those who do not hold the doctrine
 
-The Trinity is a point of difference between historic Christianity and several other groups. Judaism and Islam affirm the oneness of God, and many Jews and Muslims believe the doctrine of the Trinity compromises it. Christians respond that the doctrine does not teach three gods, and they hold that it is the way to speak of the one God made known in Jesus Christ and the Spirit. Some groups that arose from Christian movements, such as Unitarians and Jehovah's Witnesses, reject the doctrine, and the Church of Jesus Christ of Latter-day Saints holds a different view of the Godhead. The historic churches do not generally count these groups as part of the same tradition on this point, and each group describes its own teaching in its own terms.
+The Trinity is a point of difference between historic Christianity and several other groups. Judaism and Islam affirm the oneness of God, and many Jews and Muslims believe the doctrine of the Trinity compromises it. Christians respond that the doctrine does not teach three gods, and they hold that it is the way to speak of the one God made known in Jesus Christ and the Spirit. Some groups that arose from Christian movements, such as Unitarians and Jehovah's Witnesses, reject the doctrine, and the Church of Jesus Christ of Latter-day Saints holds a different view of the Godhead. The historic churches do not generally count these groups as part of the same tradition on this point, and each group describes its own teaching in its own terms. <sup class="theo-needed">source needed</sup>
 
 ### Disputed questions
 
@@ -103,13 +103,13 @@ The Trinity is a point of difference between historic Christianity and several o
 
 ## Historical Context
 
-**The New Testament and the second century.** The first Christians worshiped Jesus and prayed to God by the Spirit, and they used triadic expressions for the faith. Writers of the second century, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with the formula of one substance in three persons.
+**The New Testament and the second century.** The first Christians worshiped Jesus and prayed to God by the Spirit, and they used triadic expressions for the faith. Writers of the second century, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with the formula of one substance in three persons.[^kelly-ecd][^pelikan-ct1]
 
-**The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West.
+**The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West.[^kelly-ecd]
 
-**The Middle Ages.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.
+**The Middle Ages** (see [Medieval Christianity](/church-history/medieval-christianity/))**.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.[^odcc]
 
-**The Reformation and after.** The Reformers accepted the early creeds and the doctrine of the Trinity, although some radical groups rejected it. In the following centuries, Unitarian movements arose in several places, and the Enlightenment brought critical questions. In the twentieth century, the doctrine regained a central place in theology.
+**The Reformation and after** (see [Protestant Reformation](/church-history/protestant-reformation/))**.** The Reformers accepted the early creeds and the doctrine of the Trinity, although some radical groups rejected it. In the following centuries, Unitarian movements arose in several places, and the Enlightenment brought critical questions. In the twentieth century, the doctrine regained a central place in theology. <sup class="theo-needed">source needed</sup>
 
 ## Key Scripture References
 
@@ -156,3 +156,9 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
