@@ -75,7 +75,7 @@ h4,
 }
 
 /* Illuminated opening letter on the first paragraph. */
-:root:not([data-has-hero]) .sl-markdown-content > .sl-heading-wrapper:first-child + p::first-letter {
+:root:not([data-has-hero]) .sl-markdown-content > .sl-heading-wrapper:first-of-type + p::first-letter {
 	float: left;
 	font-family: var(--theo-heading-font);
 	font-weight: 600;
@@ -142,4 +142,125 @@ h4,
 .sidebar-content .large {
 	font-family: var(--theo-heading-font);
 	letter-spacing: 0.04em;
+}
+
+/* ---------- Encyclopedia chrome: tagline, infobox, categories, lists ---------- */
+
+.theo-tagline {
+	margin: 0.2rem 0 0;
+	font-style: italic;
+	font-size: 1.05rem;
+	color: var(--sl-color-gray-3);
+}
+
+.theo-infobox {
+	float: right;
+	clear: right;
+	width: min(21rem, 100%);
+	margin: 0.4rem 0 1.2rem 1.6rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-top: 3px solid var(--theo-gold);
+	background: var(--sl-color-gray-6);
+	font-size: 0.98rem;
+	line-height: 1.4;
+}
+
+.theo-infobox-title {
+	padding: 0.55rem 0.8rem;
+	text-align: center;
+	font-family: var(--theo-heading-font);
+	letter-spacing: 0.04em;
+	color: var(--sl-color-text-accent);
+	background: var(--sl-color-accent-low);
+}
+
+.sl-markdown-content .theo-infobox table {
+	display: table;
+	width: 100%;
+	margin: 0;
+	border-collapse: collapse;
+}
+
+.sl-markdown-content .theo-infobox :is(th, td) {
+	padding: 0.35rem 0.7rem;
+	vertical-align: top;
+	text-align: left;
+	border: 0;
+	border-top: 1px solid var(--sl-color-gray-5);
+	font-size: inherit;
+}
+
+.sl-markdown-content .theo-infobox th {
+	width: 32%;
+	color: var(--sl-color-gray-3);
+	font-weight: 600;
+	background: none;
+}
+
+.sl-markdown-content .theo-infobox ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.sl-markdown-content .theo-infobox li {
+	margin: 0 0 0.2rem;
+}
+
+.theo-planned {
+	color: var(--sl-color-gray-3);
+	cursor: help;
+}
+
+@media (max-width: 50rem) {
+	.theo-infobox {
+		float: none;
+		width: 100%;
+		margin: 0 0 1.2rem;
+	}
+}
+
+.theo-categories {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem 1rem;
+	align-items: baseline;
+	margin-top: 2.5rem;
+	padding: 0.6rem 0.9rem;
+	border: 1px solid var(--sl-color-gray-5);
+	background: var(--sl-color-gray-6);
+	font-size: 1rem;
+}
+
+.theo-categories-label {
+	font-family: var(--theo-heading-font);
+	letter-spacing: 0.04em;
+	color: var(--sl-color-text-accent);
+}
+
+.sl-markdown-content ul.theo-article-list {
+	list-style: none;
+	padding: 0;
+	margin-top: 0.8rem;
+}
+
+.sl-markdown-content ul.theo-article-list li {
+	margin: 0 0 0.55rem;
+}
+
+.theo-article-desc {
+	color: var(--sl-color-gray-3);
+	font-size: 0.95em;
+}
+
+.theo-alpha-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+	font-family: var(--theo-heading-font);
+}
+
+/* Internal links: gold with a dotted underline, as a reader's cue that the term has a page. */
+.sl-markdown-content a:not(:where(.not-content *)):not([href^='http']) {
+	text-decoration-style: dotted;
 }

@@ -1,0 +1,11 @@
+---
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+import { isDivisionIndex, loadIndex } from '../lib/encyclopedia';
+
+const entry = Astro.locals.starlightRoute?.entry;
+const id: string = entry?.id ?? '';
+const isArticle = id.includes('/') && !isDivisionIndex(id) && loadIndex().some((r) => r.title === entry?.data?.title);
+---
+
+<Default {...Astro.props}><slot /></Default>
+{isArticle && <p class="theo-tagline">From Theographia, the scholarly Christian encyclopedia</p>}

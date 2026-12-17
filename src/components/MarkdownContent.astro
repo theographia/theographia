@@ -1,0 +1,25 @@
+---
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+import Infobox from './Infobox.astro';
+import ArticleList from './ArticleList.astro';
+import { getPublished, isDivisionIndex, loadIndex } from '../lib/encyclopedia';
+
+const entry = Astro.locals.starlightRoute?.entry;
+const id: string = entry?.id ?? '';
+const title: string | undefined = entry?.data?.title;
+const index = loadIndex();
+const row = id.includes('/') && !isDivisionIndex(id) ? index.find((r) => r.title === title) : undefined;
+const published = await getPublished();
+const publishedMap = new Map(published.map((p) => [p.title, p.url]));
+const divisionKey = DIVISION_OF(id);
+function DIVISION_OF(i: string) {
+	return i.split('/')[0];
+}
+const divisionList = isDivisionIndex(id) ? published.filter((p) => p.division === divisionKey) : null;
+---
+
+<Default>
+	{row && <Infobox row={row} division={divisionKey} published={publishedMap} />}
+	<slot />
+	{divisionList && (divisionList.length ? <ArticleList items={divisionList} /> : <p>No articles in this division have been published yet.</p>)}
+</Default>

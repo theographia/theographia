@@ -1,0 +1,19 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { DIVISIONS, isDivisionIndex, loadIndex, slugify } from '../lib/encyclopedia';
+
+const entry = Astro.locals.starlightRoute?.entry;
+const id: string = entry?.id ?? '';
+const row = id.includes('/') && !isDivisionIndex(id) ? loadIndex().find((r) => r.title === entry?.data?.title) : undefined;
+const div = DIVISIONS.find((d) => d.slug === id.split('/')[0]);
+---
+
+{row && (
+	<nav class="theo-categories" aria-label="Categories">
+		<span class="theo-categories-label">Categories</span>
+		{div && <a href={`/${div.slug}/`}>{div.label}</a>}
+		<a href={`/category/${slugify(row.category)}/`}>{row.category}</a>
+		<a href={`/category/${slugify(row.category)}/${slugify(row.subcategory)}/`}>{row.subcategory}</a>
+	</nav>
+)}
+<Default {...Astro.props}><slot /></Default>

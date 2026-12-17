@@ -8,6 +8,11 @@ export default defineConfig({
 			title: 'Theographia',
 			description: 'A Scholarly Christian Encyclopedia',
 			customCss: ['./src/styles/theographia.css'],
+			components: {
+				MarkdownContent: './src/components/MarkdownContent.astro',
+				PageTitle: './src/components/PageTitle.astro',
+				Footer: './src/components/Footer.astro',
+			},
 			head: [
 				{ tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
 				{ tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' } },
@@ -26,6 +31,7 @@ export default defineConfig({
 				},
 			],
 			sidebar: [
+				{ label: 'All articles', link: '/all-articles/' },
 				{
 					label: 'Biblical Studies',
 					items: [{ autogenerate: { directory: 'biblical-studies' } }],

@@ -10,4 +10,3 @@ Biographies of the people, and accounts of the councils and creeds, that shaped 
 
 ## Articles
 
-Articles in this division are being written. They will appear here and in the sidebar as they are published.
