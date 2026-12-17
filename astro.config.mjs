@@ -10,6 +10,8 @@ export default defineConfig({
 			customCss: ['./src/styles/theographia.css'],
 			components: {
 				MarkdownContent: './src/components/MarkdownContent.astro',
+				Sidebar: './src/components/Sidebar.astro',
+				PageSidebar: './src/components/PageSidebar.astro',
 				PageTitle: './src/components/PageTitle.astro',
 				Footer: './src/components/Footer.astro',
 			},
@@ -27,7 +29,13 @@ export default defineConfig({
 					// Open in the dark theme unless the reader has chosen one.
 					tag: 'script',
 					content:
-						"try{if(!localStorage.getItem('starlight-theme'))localStorage.setItem('starlight-theme','dark')}catch(e){}",
+						"try{if(localStorage.getItem('starlight-theme')===null)localStorage.setItem('starlight-theme','dark')}catch(e){}",
+				},
+				{
+					// Apply the reader's saved Appearance choices before the page paints.
+					tag: 'script',
+					content:
+						"try{var d=document.documentElement,t=localStorage.getItem('theo-text'),w=localStorage.getItem('theo-width');if(t)d.dataset.theoText=t;if(w)d.dataset.theoWidth=w}catch(e){}",
 				},
 			],
 			sidebar: [
