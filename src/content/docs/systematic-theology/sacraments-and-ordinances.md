@@ -44,11 +44,11 @@ The Gospels of Matthew, Mark, and Luke also report the last supper. The Gospel o
 
 ### What a sacrament is
 
-Augustine described a sacrament as a visible sign of an invisible grace, and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.
+Augustine described a sacrament as a visible sign of an invisible grace, and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.[^odcc]
 
 ### The number of sacraments
 
-- **Seven.** The Catholic Church counts seven sacraments: baptism, confirmation, the Eucharist, penance (reconciliation), the anointing of the sick, holy orders, and matrimony. The number was set out by Peter Lombard in the twelfth century and was confirmed by the Council of Florence (1439) and the Council of Trent. The Eastern Orthodox churches commonly list seven "mysteries" as well, including chrismation (which is given at baptism), though they have not always held to a fixed number and do not draw the same distinctions as the West.
+- **Seven.** The Catholic Church counts seven sacraments: baptism, confirmation, the Eucharist, penance (reconciliation), the anointing of the sick, holy orders, and matrimony. The number was set out by Peter Lombard in the twelfth century and was confirmed by the Council of Florence (1439) and the Council of Trent. The Eastern Orthodox churches commonly list seven "mysteries" as well, including chrismation (which is given at baptism), though they have not always held to a fixed number and do not draw the same distinctions as the West.[^ccc]
 - **Two or "two and others."** Lutheran, Reformed, Methodist, and many other Protestant churches count baptism and the Lord's Supper as the sacraments instituted by Christ. The Lutheran confessions also call absolution a sacrament in some places. The Anglican Articles speak of two "sacraments of the gospel" and of five other rites "commonly called sacraments" that have grown out of corrupt practice or are states of life.
 - **Ordinances.** Baptist, Pentecostal, and many other evangelical and free churches speak of ordinances. They hold that Christ commanded baptism and the Lord's Supper to be observed, and they do not teach that these rites convey grace by the act itself, while many of them hold that the Lord is present to those who observe them in faith.
 - **No outward rites.** Quakers and the Salvation Army understand the baptism and supper of the New Testament as inward and do not practice water baptism or communion.
@@ -65,10 +65,10 @@ The churches agree that baptism is the rite of entrance into the Christian life,
 
 The churches agree that Christ is present in the Lord's Supper in some way and that the Supper is a means of fellowship with him and with one another. Their accounts of how differ, and this has been one of the main points of division.
 
-- **Catholic teaching.** The bread and wine become the body and blood of Christ in the Eucharist. The Fourth Lateran Council (1215) used the term transubstantiation, and the Council of Trent taught that the whole substance of the bread and wine is changed into the substance of the body and blood of Christ while the appearances remain. The Mass is also understood as the re-presentation of the sacrifice of Christ.
-- **Eastern Orthodox teaching.** The Orthodox hold that the bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy, and they have generally declined to define how, describing it as a mystery.
-- **Lutheran teaching.** Lutherans hold that Christ's body and blood are truly present "in, with, and under" the bread and wine, and are received by all who communicate, a teaching often called the sacramental union. They reject transubstantiation.
-- **Reformed teaching.** Reformed churches teach that Christ is truly present to the believer who receives the Supper in faith, by the power of the Holy Spirit, who lifts the believer to Christ, but not bodily in the bread and wine. This is often described as the spiritual presence. Calvin held this view, and it differs from the view of Zwingli.
+- **Catholic teaching.** The bread and wine become the body and blood of Christ in the Eucharist. The Fourth Lateran Council (1215) used the term transubstantiation, and the Council of Trent taught that the whole substance of the bread and wine is changed into the substance of the body and blood of Christ while the appearances remain. The Mass is also understood as the re-presentation of the sacrifice of Christ.[^ccc]
+- **Eastern Orthodox teaching.** The Orthodox hold that the bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy, and they have generally declined to define how, describing it as a mystery.[^ware-orthodox]
+- **Lutheran teaching.** Lutherans hold that Christ's body and blood are truly present "in, with, and under" the bread and wine, and are received by all who communicate, a teaching often called the sacramental union. They reject transubstantiation.[^book-of-concord]
+- **Reformed teaching.** Reformed churches teach that Christ is truly present to the believer who receives the Supper in faith, by the power of the Holy Spirit, who lifts the believer to Christ, but not bodily in the bread and wine. This is often described as the spiritual presence. Calvin held this view, and it differs from the view of Zwingli.[^calvin-inst-wjk]
 - **Memorial views.** Zwingli and the churches that follow him, including many Baptist and evangelical churches, teach that the Supper is chiefly a remembrance of Christ's death and a pledge of the believer's faith, though many hold that Christ is spiritually present among those who gather.
 - **Practice.** Churches differ on the frequency of communion, on whether the cup is shared with all the people, on the kind of bread and wine used, and on who may receive. The Catholic and Orthodox churches generally restrict communion to their own members, and many Protestant churches invite all baptized believers, and some invite all believers of any church.
 
@@ -86,13 +86,13 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 ## Historical Context
 
-**The early church.** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.
+**The early church.** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^odcc][^gonzalez-sc1]
 
-**The Fathers and the Middle Ages.** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.
+**The Fathers and the Middle Ages.** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^odcc][^aquinas-summa]
 
-**The Reformation.** The Reformers questioned the sacramental system of the medieval church. Luther reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.
+**The Reformation.** The Reformers questioned the sacramental system of the medieval church. Luther reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.[^macculloch-history][^calvin-inst-wjk]
 
-**The modern period.** The liturgical movement of the twentieth century encouraged more frequent communion and a renewed interest in baptism. Ecumenical discussion, notably the document *Baptism, Eucharist and Ministry* (1982) of the Faith and Order Commission of the World Council of Churches, has set out wide agreement on some matters, while differences remain on others.
+**The modern period.** The liturgical movement of the twentieth century encouraged more frequent communion and a renewed interest in baptism. Ecumenical discussion, notably the document *Baptism, Eucharist and Ministry* (1982) of the Faith and Order Commission of the World Council of Churches, has set out wide agreement on some matters, while differences remain on others.[^odcc]
 
 ## Key Scripture References
 
@@ -141,3 +141,12 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.

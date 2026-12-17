@@ -80,10 +80,10 @@ Why some come to faith and others do not is one of the most discussed questions.
 
 The tradition has interpreted this and related texts in several ways.
 
-- **Augustinian and Reformed views.** God has from eternity chosen those who will be saved, unconditionally, and gives them faith and perseverance. Calvin and the Reformed confessions teach this, and some Reformed theologians also speak of a decree of reprobation, while others stress that God's decree to pass over the non-elect differs from his decree to save. Lutherans teach that God has elected believers in Christ but do not teach a decree of reprobation.
+- **Augustinian and Reformed views.** God has from eternity chosen those who will be saved, unconditionally, and gives them faith and perseverance. Calvin and the Reformed confessions teach this, and some Reformed theologians also speak of a decree of reprobation, while others stress that God's decree to pass over the non-elect differs from his decree to save. Lutherans teach that God has elected believers in Christ but do not teach a decree of reprobation.[^calvin-inst-wjk]
 - **Arminian and Wesleyan views.** God's election is conditioned on his foreknowledge of faith, or is corporate, referring to the people in Christ, and salvation is offered to all, with grace enabling but not compelling a response.
-- **Catholic teaching.** The church teaches that God predestines to glory but not to damnation, and that human freedom is real and not overridden, and it has allowed various explanations of how they are related.
-- **Eastern Orthodox teaching.** The Orthodox churches generally do not teach unconditional predestination and speak instead of God's foreknowledge and the cooperation of human freedom with grace.
+- **Catholic teaching.** The church teaches that God predestines to glory but not to damnation, and that human freedom is real and not overridden, and it has allowed various explanations of how they are related.[^ccc]
+- **Eastern Orthodox teaching.** The Orthodox churches generally do not teach unconditional predestination and speak instead of God's foreknowledge and the cooperation of human freedom with grace.[^ware-orthodox][^louth-eo]
 
 ### Can the saved fall away?
 
@@ -108,13 +108,13 @@ Christians differ on questions about the scope of salvation. The main traditions
 
 ## Historical Context
 
-**The New Testament and the early church.** The New Testament offers many images for salvation. The early church taught that Christ saves by his incarnation, death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.
+**The New Testament and the early church.** The New Testament offers many images for salvation. The early church taught that Christ saves by his incarnation, death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
 
-**The Middle Ages.** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by Anselm, Thomas Aquinas, and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.
+**The Middle Ages.** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by Anselm, Thomas Aquinas, and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century Reformation, and Calvin and others developed Reformed teaching on election and perseverance. The Council of Trent set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.
+**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century Reformation, and Calvin and others developed Reformed teaching on election and perseverance. The Council of Trent set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.[^book-of-concord][^calvin-inst-wjk]
 
-**The modern period.** In the eighteenth century, Wesley and the revival movements emphasized conversion, assurance, and holiness. Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue has produced statements on justification and salvation that have brought some churches closer.
+**The modern period.** In the eighteenth century, Wesley and the revival movements emphasized conversion, assurance, and holiness. Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue has produced statements on justification and salvation that have brought some churches closer.[^odcc]
 
 ## Key Scripture References
 
@@ -162,3 +162,12 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

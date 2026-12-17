@@ -47,7 +47,7 @@ The meaning of the "image of God" has been discussed from the early church to th
 >
 > Colossians 3:9-10 (BSB)
 
-Some of the Fathers, beginning with Irenaeus, distinguished the "image" from the "likeness" in Genesis 1:26, taking the image as a given capacity and the likeness as the goal toward which human beings grow in God. This reading is common in Eastern Christianity. Many modern scholars hold that the two Hebrew words are used together without a sharp distinction.
+Some of the Fathers, beginning with Irenaeus, distinguished the "image" from the "likeness" in Genesis 1:26, taking the image as a given capacity and the likeness as the goal toward which human beings grow in God. This reading is common in Eastern Christianity. Many modern scholars hold that the two Hebrew words are used together without a sharp distinction.[^kelly-ecd]
 
 The traditions differ on the effect of sin on the image. The medieval Catholic tradition distinguished human nature, which keeps the image, from the supernatural gift of grace that was lost in the fall and restored in Christ. Luther and many Lutherans spoke of the image as lost in the fall, and Calvin and the Reformed tradition spoke of it as marred and defaced but not wholly destroyed. In many accounts, a distinction is drawn between a broad sense of the image, which every human being keeps, and a narrower sense of a right relation to God, which is restored in Christ.
 
@@ -66,7 +66,7 @@ The Bible uses a range of words for human beings, such as the Hebrew *nephesh* (
 - **Dichotomy.** The human being is composed of two elements, body and soul (or spirit), and the soul survives death. This has been the most common view in the history of the church.
 - **Trichotomy.** The human being has three parts, body, soul, and spirit. It has been held in some Eastern writers and in some modern Protestant groups, and has been criticized by many theologians as resting on a particular reading of a few texts.
 - **Holistic or monistic views.** The human being is a single living whole, and the soul is not a separate substance. Many modern biblical scholars and theologians, in the churches of the Reformation and in Catholic thought, have taken views of this kind, often in combination with the doctrine of the resurrection of the body, in which the whole person is raised.
-- **The soul as the form of the body.** Thomas Aquinas, drawing on Aristotle, taught that the rational soul is the form of the body, so that the human person is a unity of body and soul. The Council of Vienne (1311-1312) taught that the rational soul is of itself the form of the human body, and the Catholic Church has kept this language.
+- **The soul as the form of the body.** Thomas Aquinas, drawing on Aristotle, taught that the rational soul is the form of the body, so that the human person is a unity of body and soul. The Council of Vienne (1311-1312) taught that the rational soul is of itself the form of the human body, and the Catholic Church has kept this language.[^aquinas-summa][^ccc]
 
 The early church was influenced in different ways by Platonic philosophy, which stressed the separation of the soul from the body. Christian teaching differed from it in holding that the body is part of God's good creation, that the human being is not complete without it, and that the end of the Christian hope is the resurrection of the body and not only the immortality of the soul. These topics are discussed in the planned articles on Soul, Spirit, and Body and on Humanity as Embodied Persons, and the hope of resurrection in the article on [Eschatology](/systematic-theology/eschatology/).
 
@@ -93,13 +93,13 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 
 ## Historical Context
 
-**The Bible and the early church.** The biblical accounts of creation, the Psalms, the wisdom literature, and the letters of Paul, with his contrast of Adam and Christ, are the main sources. The Fathers gave an account of the human being in dialogue with Greek philosophy. Irenaeus saw human beings as created to grow toward God, Gregory of Nyssa wrote a treatise *On the Making of Man*, and Augustine saw in the human mind an image of the Trinity, in memory, understanding, and will.
+**The Bible and the early church.** The biblical accounts of creation, the Psalms, the wisdom literature, and the letters of Paul, with his contrast of Adam and Christ, are the main sources. The Fathers gave an account of the human being in dialogue with Greek philosophy. Irenaeus saw human beings as created to grow toward God, Gregory of Nyssa wrote a treatise *On the Making of Man*, and Augustine saw in the human mind an image of the Trinity, in memory, understanding, and will.[^kelly-ecd][^pelikan-ct1]
 
-**The Middle Ages.** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with Maximus the Confessor and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.
+**The Middle Ages.** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with Maximus the Confessor and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.[^aquinas-summa][^odcc]
 
-**The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between Erasmus and Luther in the 1520s, belong to the history of the doctrine.
+**The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between Erasmus and Luther in the 1520s, belong to the history of the doctrine.[^calvin-inst-wjk][^book-of-concord]
 
-**The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as Friedrich Schleiermacher, Karl Barth, Karl Rahner, and Wolfhart Pannenberg gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.
+**The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as Friedrich Schleiermacher, Karl Barth, Karl Rahner, and Wolfhart Pannenberg gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.[^odcc]
 
 ## Key Scripture References
 
@@ -151,3 +151,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
