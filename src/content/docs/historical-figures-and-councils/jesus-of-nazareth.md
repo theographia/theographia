@@ -16,14 +16,14 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
 
 ### Sources
 
-- **The Gospels.** Matthew, Mark, Luke, and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and scholars differ on how to use them as history.
+- **The Gospels.** Matthew, Mark, Luke, and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and scholars differ on how to use them as history.[^fee-stuart]
 - **Other New Testament writings.** Paul's letters, written within a few decades of the crucifixion, refer to Jesus's teaching, death, and resurrection, and give early summaries of the Christian message, such as the one Paul says he passed on:
 
   > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
   >
   > 1 Corinthians 15:3-5 (BSB)
 
-- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers. Most historians take these to confirm that he lived and was crucified under Pilate, while holding that they add little else.
+- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers. Most historians take these to confirm that he lived and was crucified under Pilate, while holding that they add little else.[^odcc]
 - **Other early Christian writings.** Writings outside the New Testament, such as the Gospel of Thomas, contain sayings and stories attributed to Jesus. Scholars differ on their historical value.
 
 ### His Jewish setting
@@ -72,7 +72,7 @@ Christians hold that God raised Jesus from the dead on the third day and that he
 
 ### The quest for the historical Jesus
 
-Since the eighteenth century, scholars have attempted to recover the "historical Jesus" by critical study of the Gospels. This work is often described in "quests." The first quest, in the nineteenth century, produced many portraits and was criticized by Albert Schweitzer for reflecting the writers' own ideals. A second quest began in the middle of the twentieth century, and a "third quest" in recent decades has put more weight on Jesus's Jewish context. Scholars use criteria such as multiple attestation and dissimilarity or embarrassment to judge which sayings and events are likely to go back to Jesus, and these criteria are themselves debated. The resulting portraits differ: some describe an apocalyptic prophet, some a teacher of wisdom, some a social reformer, and others combine features.
+Since the eighteenth century, scholars have attempted to recover the "historical Jesus" by critical study of the Gospels. This work is often described in "quests." The first quest, in the nineteenth century, produced many portraits and was criticized by Albert Schweitzer for reflecting the writers' own ideals. A second quest began in the middle of the twentieth century, and a "third quest" in recent decades has put more weight on Jesus's Jewish context. Scholars use criteria such as multiple attestation and dissimilarity or embarrassment to judge which sayings and events are likely to go back to Jesus, and these criteria are themselves debated. The resulting portraits differ: some describe an apocalyptic prophet, some a teacher of wisdom, some a social reformer, and others combine features.[^odcc]
 
 ### Disputed questions
 
@@ -86,9 +86,9 @@ Since the eighteenth century, scholars have attempted to recover the "historical
 
 **Roman Judea and Galilee.** Jesus lived under the rule of Rome, in territories governed by local rulers and Roman officials. The time was one of political tension and of hope among many Jews for God's deliverance. The temple in Jerusalem was the center of worship.
 
-**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, creeds, and worship grew out of this proclamation, as described in the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
+**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, creeds, and worship grew out of this proclamation, as described in the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).[^chadwick-early]
 
-**Later reflection.** The church's reflection on the person of Jesus led to the confession that he is both God and human, as expressed in the councils of the fourth and fifth centuries and in the creeds. In art, music, and literature, Jesus has been represented in countless ways across cultures, and he has been understood and used in many different ways in history, sometimes for ends that his followers have since regretted.
+**Later reflection.** The church's reflection on the person of Jesus led to the confession that he is both God and human, as expressed in the councils of the fourth and fifth centuries and in the creeds. In art, music, and literature, Jesus has been represented in countless ways across cultures, and he has been understood and used in many different ways in history, sometimes for ends that his followers have since regretted.[^kelly-ecd][^chadwick-early]
 
 ## Key Scripture References
 
@@ -126,3 +126,8 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.

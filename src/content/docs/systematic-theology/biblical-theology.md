@@ -21,7 +21,7 @@ Writers use the term in several ways, and readers should notice which sense is i
 - **Historical-descriptive.** The study of the theology found in the biblical writings, arranged by author, book, or period, using historical methods. The aim is to say what these writers taught and meant, without imposing later categories.
 - **Whole-Bible or canonical.** The study of the theology of the whole Bible as a unified collection, tracing themes and the development of the story from creation to new creation. This is the more common sense among many Christian scholars and pastors.
 - **Thematic.** The study of a single theme, such as covenant, kingdom, or temple, through the Bible.
-- **Distinguished from other fields.** It differs from *exegesis*, which interprets a particular passage, and from *systematic theology*, which organizes teaching by topic, such as the doctrine of God or the doctrine of salvation, and states it for the present. It differs also from *historical theology*, which follows how doctrines developed after the Bible. The boundaries between these fields are not sharp, and each depends on the others.
+- **Distinguished from other fields.** It differs from *exegesis*, which interprets a particular passage, and from *systematic theology*, which organizes teaching by topic, such as the doctrine of God or the doctrine of salvation, and states it for the present. It differs also from *historical theology*, which follows how doctrines developed after the Bible. The boundaries between these fields are not sharp, and each depends on the others.[^thiselton-hermeneutics]
 
 ### The story and its themes
 
@@ -70,8 +70,8 @@ Christians differ on what this fulfillment means for the law of Moses, for Israe
 
 ### Relation to other fields
 
-- **Hermeneutics.** Biblical theology depends on the principles of interpretation and, in turn, shapes them, since reading a passage in its place in the whole Bible is itself a hermeneutical decision.
-- **Systematic theology.** Systematic theology draws on biblical theology and tests its own claims against it. Biblical theology, in turn, is criticized when its own work is seen to be shaped by assumptions that come from later doctrine.
+- **Hermeneutics.** Biblical theology depends on the principles of interpretation and, in turn, shapes them, since reading a passage in its place in the whole Bible is itself a hermeneutical decision.[^thiselton-hermeneutics]
+- **Systematic theology.** Systematic theology draws on biblical theology and tests its own claims against it. Biblical theology, in turn, is criticized when its own work is seen to be shaped by assumptions that come from later doctrine.[^erickson-ct]
 - **Historical theology.** The history of how the church has read the Bible can correct and enlarge biblical theology.
 
 ### Differences among traditions
@@ -89,11 +89,11 @@ Traditions differ in how they relate biblical theology to church teaching. Catho
 
 **The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
 
-**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.
+**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.[^odcc]
 
-**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field was shaped by historical criticism and by studies of the religious development of Israel and the early church.
+**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field was shaped by historical criticism and by studies of the religious development of Israel and the early church.[^odcc]
 
-**The twentieth century.** The Dutch American theologian Geerhardus Vos developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the United States, emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined. Brevard Childs and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.
+**The twentieth century.** The Dutch American theologian Geerhardus Vos developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the United States, emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined. Brevard Childs and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.[^odcc]
 
 ## Key Scripture References
 
@@ -131,3 +131,7 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.

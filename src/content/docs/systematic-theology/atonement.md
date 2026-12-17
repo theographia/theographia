@@ -58,10 +58,10 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
 
 The following models are often distinguished. Each is named by later writers, and the divisions are not sharp. Many theologians, ancient and modern, combine them.
 
-- **Ransom and Christus Victor.** In the early church, many writers described Christ's death as a ransom or as a victory over sin, death, and the devil. Irenaeus spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and Origen and Gregory of Nyssa used the image of a ransom. In the twentieth century, the Swedish theologian Gustaf Aulén called this the "classic" view and named it *Christus Victor*, and the theme of victory over death and the devil is prominent in Eastern Orthodox theology. Some early formulations of the ransom theory, in which the ransom is paid to the devil, were criticized by later theologians, and the details are discussed.
-- **Satisfaction.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* that sin dishonors God, that human beings cannot repay what is owed, and that the God-man alone can make satisfaction on their behalf. The idea of satisfaction was developed by Thomas Aquinas and became central in Western Catholic thought.
-- **Penal substitution.** The Reformers, particularly John Calvin, taught that Christ bore in his own person the penalty that sin deserves, in the place of sinners, so that God's justice and mercy are both upheld. This is held by many Protestants, especially in the Reformed and evangelical traditions, and it is the most debated model today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son.
-- **Moral influence or exemplar.** Peter Abelard, in the twelfth century, taught that Christ's death shows God's love and so moves human beings to love in return. This view was important in modern liberal theology, and others have argued that it is insufficient by itself.
+- **Ransom and Christus Victor.** In the early church, many writers described Christ's death as a ransom or as a victory over sin, death, and the devil. Irenaeus spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and Origen and Gregory of Nyssa used the image of a ransom. In the twentieth century, the Swedish theologian Gustaf Aulén called this the "classic" view and named it *Christus Victor*, and the theme of victory over death and the devil is prominent in Eastern Orthodox theology. Some early formulations of the ransom theory, in which the ransom is paid to the devil, were criticized by later theologians, and the details are discussed.[^kelly-ecd][^pelikan-ct1]
+- **Satisfaction.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* that sin dishonors God, that human beings cannot repay what is owed, and that the God-man alone can make satisfaction on their behalf. The idea of satisfaction was developed by Thomas Aquinas and became central in Western Catholic thought.[^aquinas-summa][^odcc]
+- **Penal substitution.** The Reformers, particularly John Calvin, taught that Christ bore in his own person the penalty that sin deserves, in the place of sinners, so that God's justice and mercy are both upheld. This is held by many Protestants, especially in the Reformed and evangelical traditions, and it is the most debated model today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son.[^calvin-inst-wjk][^erickson-ct]
+- **Moral influence or exemplar.** Peter Abelard, in the twelfth century, taught that Christ's death shows God's love and so moves human beings to love in return. This view was important in modern liberal theology, and others have argued that it is insufficient by itself.[^odcc]
 - **Other models.** These include the *governmental* theory associated with Hugo Grotius, according to which Christ's death upholds the moral order of God's government, and the views of various modern theologians who stress Christ's solidarity with the suffering, such as in liberation theology, or the cross as a critique of violence.
 
 ### The scope and effect of the atonement
@@ -74,8 +74,8 @@ Traditions disagree on several related questions.
 
 ### Differences among traditions
 
-- **Catholic teaching** draws on the satisfaction tradition of Anselm and Aquinas, and on the language of sacrifice, in the Eucharist as the re-presentation of Christ's sacrifice. It does not require one theory.
-- **Eastern Orthodox teaching** emphasizes the incarnation, the victory over death and the devil, and the healing and deification of humanity. Orthodox theologians have often been critical of the penal substitution model, though some Orthodox writers use the language of sacrifice and redemption.
+- **Catholic teaching** draws on the satisfaction tradition of Anselm and Aquinas, and on the language of sacrifice, in the Eucharist as the re-presentation of Christ's sacrifice. It does not require one theory.[^ccc]
+- **Eastern Orthodox teaching** emphasizes the incarnation, the victory over death and the devil, and the healing and deification of humanity. Orthodox theologians have often been critical of the penal substitution model, though some Orthodox writers use the language of sacrifice and redemption.[^ware-orthodox][^louth-eo]
 - **Protestant churches** typically stress that Christ's death was a sacrifice and a substitute for sinners. Lutherans hold to a strong view of Christ as victor and as substitute, and Reformed theology gives particular weight to penal substitution. Other Protestant groups, including Anabaptists and some Wesleyan and liberal writers, have stressed other models.
 
 ### Disputed questions
@@ -89,11 +89,11 @@ Traditions disagree on several related questions.
 
 **The New Testament.** The earliest Christian writings already state that Christ died for sins "according to the Scriptures," and the New Testament uses many images from the Old Testament sacrificial system, from the language of slavery and redemption, and from the courts and the battlefield.
 
-**The early church.** The Fathers, East and West, spoke of redemption, ransom, recapitulation, and victory. Athanasius, in his work on the incarnation, stressed that the Word became human to restore humanity and overcome death, and Augustine taught that Christ is both priest and sacrifice and the mediator who reconciles.
+**The early church.** The Fathers, East and West, spoke of redemption, ransom, recapitulation, and victory. Athanasius, in his work on the incarnation, stressed that the Word became human to restore humanity and overcome death, and Augustine taught that Christ is both priest and sacrifice and the mediator who reconciles.[^kelly-ecd][^pelikan-ct1]
 
-**The Middle Ages.** Anselm's satisfaction theory is a landmark, and Abelard's emphasis on love was a response. Aquinas wove them into a fuller account.
+**The Middle Ages.** Anselm's satisfaction theory is a landmark, and Abelard's emphasis on love was a response. Aquinas wove them into a fuller account.[^odcc][^aquinas-summa]
 
-**The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.
+**The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.[^calvin-inst-wjk][^book-of-concord]
 
 **The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories, the recovery of Christus Victor by Aulén, and new emphases on the solidarity of Christ with the oppressed. Recent scholarship in biblical studies and systematic theology has emphasized the plurality of images.
 
@@ -144,3 +144,14 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
