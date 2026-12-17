@@ -30,9 +30,9 @@ The history of the Old Testament canon before the first century is uncertain. Th
   >
   > Luke 24:44 (BSB)
 
-- **The Writings.** When and how the third division was fixed is disputed. Some scholars hold that the limits of the Hebrew canon were settled before the time of Jesus. Others hold that the process continued into the first and second centuries AD. An older view, that a council at Jamnia around AD 90 closed the canon, is now widely doubted by scholars.
-- **The Septuagint and the early church.** The early church used the Greek translation known as the Septuagint, which included books and additions that are not in the Hebrew Bible. Early Christian writers varied in how they treated these books, and some, such as Jerome, argued that the Hebrew list should be the standard for the Old Testament, while others, such as Augustine, accepted the broader list.
-- **The later divisions.** In the Reformation, Protestant churches adopted the Hebrew canon as their Old Testament and set the additional books apart (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)), while the Council of Trent in 1546 listed the books it received, including the deuterocanonical books. Orthodox churches have a broader Old Testament, the extent of which varies somewhat among them, and the Ethiopian Orthodox Tewahedo Church has a still larger canon. The traditions differ, and none of them is described here as correct or incorrect.
+- **The Writings.** When and how the third division was fixed is disputed. Some scholars hold that the limits of the Hebrew canon were settled before the time of Jesus. Others hold that the process continued into the first and second centuries AD. An older view, that a council at Jamnia around AD 90 closed the canon, is now widely doubted by scholars.[^odcc]
+- **The Septuagint and the early church.** The early church used the Greek translation known as the Septuagint, which included books and additions that are not in the Hebrew Bible. Early Christian writers varied in how they treated these books, and some, such as Jerome, argued that the Hebrew list should be the standard for the Old Testament, while others, such as Augustine, accepted the broader list.[^odcc][^chadwick-early]
+- **The later divisions.** In the Reformation, Protestant churches adopted the Hebrew canon as their Old Testament and set the additional books apart (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)), while the Council of Trent in 1546 listed the books it received, including the deuterocanonical books. Orthodox churches have a broader Old Testament, the extent of which varies somewhat among them, and the Ethiopian Orthodox Tewahedo Church has a still larger canon. The traditions differ, and none of them is described here as correct or incorrect.[^odcc]
 
 ### The New Testament canon
 
@@ -48,9 +48,9 @@ The New Testament canon took shape in the first four centuries.
   >
   > 2 Peter 3:15-16 (BSB)
 
-- **The second century.** The four Gospels and the letters of Paul were widely used by about the second century. The need to respond to those who proposed a more limited set of writings, such as Marcion, and to those who used other gospels and writings, increased the pressure to say which books the church received.
-- **Lists.** By the fourth century, writers in various regions gave lists of the books they received. A letter of Athanasius of Alexandria in the year 367 lists the twenty-seven books of the New Testament, and regional councils in the late fourth century in North Africa also gave lists. Some books, among them Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation, were disputed in some regions for a time. Bruce Metzger's *The Canon of the New Testament* is a standard account of this process.
-- **Criteria.** Scholars list several considerations that appear in the discussions of the early church: connection with an apostle, agreement with the church's received faith (sometimes called the rule of faith), widespread use among the churches, and, for some, age. Historians discuss how far these criteria were applied consistently.
+- **The second century.** The four Gospels and the letters of Paul were widely used by about the second century. The need to respond to those who proposed a more limited set of writings, such as Marcion, and to those who used other gospels and writings, increased the pressure to say which books the church received.[^metzger-canon][^chadwick-early]
+- **Lists.** By the fourth century, writers in various regions gave lists of the books they received. A letter of Athanasius of Alexandria in the year 367 lists the twenty-seven books of the New Testament, and regional councils in the late fourth century in North Africa also gave lists. Some books, among them Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation, were disputed in some regions for a time. Bruce Metzger's *The Canon of the New Testament* is a standard account of this process.[^metzger-canon]
+- **Criteria.** Scholars list several considerations that appear in the discussions of the early church: connection with an apostle, agreement with the church's received faith (sometimes called the rule of faith), widespread use among the churches, and, for some, age. Historians discuss how far these criteria were applied consistently.[^metzger-canon]
 
 ### Writings outside the canon
 
@@ -83,13 +83,13 @@ Many readers take the warning to refer to the book itself, and not to the whole 
 
 ## Historical Context
 
-**Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. Different Jewish groups used somewhat different sets of writings, as the Dead Sea Scrolls show.
+**Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. Different Jewish groups used somewhat different sets of writings, as the Dead Sea Scrolls show.[^odcc]
 
-**The early church and the Septuagint.** The church received the Jewish Scriptures in Greek and added the writings of the apostles. In the second century, debates with Marcion and with Gnostic movements led to greater attention to which books were authoritative.
+**The early church and the Septuagint.** The church received the Jewish Scriptures in Greek and added the writings of the apostles. In the second century, debates with Marcion and with Gnostic movements led to greater attention to which books were authoritative.[^chadwick-early][^odcc]
 
-**The fourth century and after.** Lists from the fourth century, including Athanasius's of 367, and the decisions of regional councils in the West, fixed the New Testament list as it is received today in the Catholic, Orthodox, and Protestant churches. The extent of the Old Testament continued to differ among regions.
+**The fourth century and after.** Lists from the fourth century, including Athanasius's of 367, and the decisions of regional councils in the West, fixed the New Testament list as it is received today in the Catholic, Orthodox, and Protestant churches. The extent of the Old Testament continued to differ among regions.[^metzger-canon][^odcc]
 
-**The Reformation.** Reformers argued over the books of the Old Testament that are not in the Hebrew Bible. Luther's Bible placed them in a separate section, and Reformed confessions set them apart. In 1546, the Council of Trent listed the books of the Old and New Testaments as canonical, including the deuterocanonical books.
+**The Reformation.** Reformers argued over the books of the Old Testament that are not in the Hebrew Bible. Luther's Bible placed them in a separate section, and Reformed confessions set them apart. In 1546, the Council of Trent listed the books of the Old and New Testaments as canonical, including the deuterocanonical books.[^odcc]
 
 **The modern period.** The study of ancient manuscripts and of Jewish and Christian writings outside the canon, including the discoveries at Qumran and Nag Hammadi, has added to what is known about the formation of the canon.
 
@@ -131,3 +131,7 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
