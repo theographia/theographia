@@ -111,7 +111,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
-- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Cambridge: Cambridge University Press, 2006.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.

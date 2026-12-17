@@ -146,11 +146,12 @@ The works below are standard introductions and reference works for the topics ab
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
-- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 
 **Systematic and confessional works**
 
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003-.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
@@ -164,7 +165,7 @@ The works below are standard introductions and reference works for the topics ab
 
 **Primary texts quoted or cited**
 
-- Anselm of Canterbury. *Proslogium*, preface. Translated by Sidney Norton Deane. [Fordham University Internet Medieval Sourcebook](https://www.fordham.edu/halsall/basis/anselm-proslogium.asp).
+- Anselm of Canterbury. *Proslogium*, preface. Translated by Sidney Norton Deane. [Fordham University Internet Medieval Sourcebook](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp).
 - Thomas Aquinas. *Summa Theologica* I, q. 1, a. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.FP_Q1_A1.html).
 - Calvin, John. *Institutes of the Christian Religion*, 1.1.1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.iii.ii.html).
 - Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation), 10. [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).

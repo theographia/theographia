@@ -124,7 +124,7 @@ The works below are standard introductions and reference works for the topics ab
 
 **Systematic and historical context**
 
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 

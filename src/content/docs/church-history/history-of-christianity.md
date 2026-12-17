@@ -97,7 +97,7 @@ The works below are standard surveys and reference works for the topics above. T
 
 **General histories**
 
-- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. (UK edition; the US edition is titled *Christianity: The First Three Thousand Years*.)
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009. (UK edition; the US edition is titled *Christianity: The First Three Thousand Years*.)
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.

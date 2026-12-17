@@ -16,7 +16,7 @@ This article describes the main elements of the doctrine and the principal disag
 
 ### Naming and speaking of God
 
-The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the early church and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that it is true but not literal in the same way that it is of creatures, and the traditions describe this in different terms.
+The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the early church and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures, and the traditions describe this in different terms.
 
 - **Analogy.** Western writers, especially Thomas Aquinas, taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
 - **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
@@ -128,7 +128,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Systematic treatments**
 
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 
 **Eastern and Western traditions**
 
