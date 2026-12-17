@@ -107,13 +107,12 @@ The works below are standard introductions and primary texts for the topics abov
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
-- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
 
 **Traditions and confessions**
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
-- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **History and primary texts**
@@ -127,7 +126,7 @@ The works below are standard introductions and primary texts for the topics abov
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
-[^pelikan-creeds]: Pelikan, Jaroslav. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
+[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.

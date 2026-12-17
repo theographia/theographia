@@ -139,7 +139,7 @@ The works below are standard introductions and primary texts for the topics abov
 **Confessions and history**
 
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
-- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
 
 **Canon and interpretation**

@@ -136,7 +136,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 - Thomas Aquinas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Anselm of Canterbury. *Proslogium*. [Fordham Internet Medieval Sourcebook](https://www.fordham.edu/halsall/basis/anselm-proslogium.asp).
-- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **Translation used**

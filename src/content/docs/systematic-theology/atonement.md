@@ -60,7 +60,7 @@ The following models are often distinguished. Each is named by later writers, an
 
 - **Ransom and Christus Victor.** In the early church, many writers described Christ's death as a ransom or as a victory over sin, death, and the devil. Irenaeus spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and Origen and Gregory of Nyssa used the image of a ransom. In the twentieth century, the Swedish theologian Gustaf Aulén called this the "classic" view and named it *Christus Victor*, and the theme of victory over death and the devil is prominent in Eastern Orthodox theology. Some early formulations of the ransom theory, in which the ransom is paid to the devil, were criticized by later theologians, and the details are discussed.[^kelly-ecd][^pelikan-ct1]
 - **Satisfaction.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* that sin dishonors God, that human beings cannot repay what is owed, and that the God-man alone can make satisfaction on their behalf. The idea of satisfaction was developed by Thomas Aquinas and became central in Western Catholic thought.[^aquinas-summa][^odcc]
-- **Penal substitution.** The Reformers, particularly John Calvin, taught that Christ bore in his own person the penalty that sin deserves, in the place of sinners, so that God's justice and mercy are both upheld. This is held by many Protestants, especially in the Reformed and evangelical traditions, and it is the most debated model today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son.[^calvin-inst-wjk][^erickson-ct]
+- **Penal substitution.** The Reformers, including Martin Luther and John Calvin, taught that Christ bore in his own person the penalty that sin deserves, in the place of sinners, so that God's justice and mercy are both upheld. This is held by many Protestants, especially in the Reformed and evangelical traditions, and it is among the most debated models today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son.[^calvin-inst-wjk][^erickson-ct]
 - **Moral influence or exemplar.** Peter Abelard, in the twelfth century, taught that Christ's death shows God's love and so moves human beings to love in return. This view was important in modern liberal theology, and others have argued that it is insufficient by itself.[^odcc]
 - **Other models.** These include the *governmental* theory associated with Hugo Grotius, according to which Christ's death upholds the moral order of God's government, and the views of various modern theologians who stress Christ's solidarity with the suffering, such as in liberation theology, or the cross as a critique of violence.
 
@@ -68,7 +68,7 @@ The following models are often distinguished. Each is named by later writers, an
 
 Traditions disagree on several related questions.
 
-- **For whom did Christ die?** Some Reformed theologians hold that Christ died effectively for the elect, a position called limited or particular atonement. Others, including Lutherans, Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Many Reformed theologians distinguish its sufficiency for all from its efficacy for the elect.
+- **For whom did Christ die?** The classical Reformed position, affirmed at the Synod of Dort, is that Christ died effectively for the elect, called limited or particular atonement. Others, including Lutherans, Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Reformed theologians who hold the classical view distinguish the sufficiency of his death for all from its efficacy for the elect.
 - **How is it applied?** Churches differ on how the benefits of Christ's work come to individuals, whether by faith, the sacraments, or both. These questions belong to the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 - **The role of the resurrection.** Most traditions stress that the death of Christ cannot be separated from his resurrection and ascension, and that the resurrection is God's vindication of the cross and the beginning of the new creation. The Eastern tradition places special emphasis on it.
 
@@ -124,7 +124,6 @@ The works below are standard introductions and primary texts for the topics abov
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
-- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
 
 **History and traditions**
 

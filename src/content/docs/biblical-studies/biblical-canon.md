@@ -8,7 +8,7 @@ id: "THG-0341"
 
 The *canon* of Scripture is the list of books that a community receives as Scripture and as its authoritative rule of faith and life. The word comes from the Greek *kanōn*, meaning a rod, rule, or standard. Asking about the canon means asking which writings belong in the Bible, how that was decided, and what authority the decision has.
 
-Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. All the major Christian traditions receive the same twenty-seven books of the New Testament.
+Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. Nearly all Christian traditions receive the same twenty-seven books of the New Testament; the Ethiopian Orthodox canon adds further texts.
 
 The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that the church recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences, and presents these positions in their own terms. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/), and [New Testament](/biblical-studies/new-testament/).
 
@@ -18,13 +18,13 @@ The process by which these collections took shape was gradual, and historians de
 
 Writers use the word in two related senses. In one sense, a *closed canon* is a fixed list that no book can be added to or removed from. In another sense, the canon is the body of writings that actually functioned as Scripture in a community, whether or not a formal list existed. The history of the canon includes both: writings were used as authoritative before lists were drawn up, and lists were later made.
 
-The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* ("second canon") books, a name that reflects the fact that they were received later or were debated. Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical* or *pseudepigrapha*.
+The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* ("second canon") books, a name that reflects that their place in the canon was questioned by some and later confirmed at the Council of Trent. Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical*. Jewish writings of this kind are often called *pseudepigrapha*, and early Christian ones *New Testament apocrypha*.
 
 ### The Old Testament canon
 
 The history of the Old Testament canon before the first century is uncertain. The following points are widely discussed.
 
-- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the Torah and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the Psalms, appear in Jewish and Christian sources. The New Testament refers to the three divisions in these words of Jesus:
+- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the Torah and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the Psalms, appear in Jewish and Christian sources. In the Gospel of Luke, Jesus refers to the Law, the Prophets, and the Psalms, which many take as a reference to a threefold collection:
 
   > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
   >
@@ -66,7 +66,7 @@ Scholars commonly connect this passage with the book of 1 Enoch, which is a Jewi
 
 Traditions differ about what the formation of the canon means.
 
-- **Catholic and Orthodox view.** The church, guided by the Holy Spirit, discerned and defined which books are Scripture, and the canon is received as part of the church's tradition. The Catholic Church holds that the Council of Trent defined its list, and the Orthodox churches hold that the canon is known through the life and tradition of the church.
+- **Catholic and Orthodox view.** The church, guided by the Holy Spirit, discerned and defined which books are Scripture, and the canon is received as part of the church's tradition. The Catholic Church holds that the church discerned the canon over time and that the Council of Trent defined it as a matter of faith. The Orthodox churches emphasize the canon as received in the church's life and worship, without a single definition for every church.
 - **Protestant view.** Many Protestants hold that the books are Scripture because they are God's word, and that the church recognized or received them and did not make them canonical. Different Protestant confessions state the list and give reasons for it. Some Protestant writers say that the books bear their own marks of divine origin, and others stress the testimony of the Holy Spirit.
 - **Historical and critical views.** Some scholars describe the canon as the result of a long social and theological process shaped by debates, and they stress that other outcomes were possible. Others stress that the core of the canon was in use early and was not imposed by a single decision.
 - **Open or closed questions.** Some Christian groups hold that no further writings can be added. Others have accepted additional scriptures, such as the Church of Jesus Christ of Latter-day Saints, whose canon is different from that of the historic churches.
@@ -83,11 +83,11 @@ Many readers take the warning to refer to the book itself, and not to the whole 
 
 ## Historical Context
 
-**Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. Different Jewish groups used somewhat different sets of writings, as the Dead Sea Scrolls show.[^odcc]
+**Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. The Dead Sea Scrolls include copies of many books later in the Hebrew Bible and other works such as 1 Enoch, and scholars debate how far this shows that different groups held different sets of Scripture.[^tov-tc]
 
 **The early church and the Septuagint.** The church received the Jewish Scriptures in Greek and added the writings of the apostles. In the second century, debates with Marcion and with Gnostic movements led to greater attention to which books were authoritative.[^chadwick-early][^odcc]
 
-**The fourth century and after.** Lists from the fourth century, including Athanasius's of 367, and the decisions of regional councils in the West, fixed the New Testament list as it is received today in the Catholic, Orthodox, and Protestant churches. The extent of the Old Testament continued to differ among regions.[^metzger-canon][^odcc]
+**The fourth century and after.** Lists from the fourth century, including Athanasius's of 367, and the decisions of regional councils in the West, gave lists that match the present twenty-seven books, which became the form the Latin church received. In the East the list was settled more gradually, and Revelation in particular was disputed for longer. The extent of the Old Testament continued to differ among regions.[^metzger-canon][^odcc]
 
 **The Reformation.** Reformers argued over the books of the Old Testament that are not in the Hebrew Bible. Luther's Bible placed them in a separate section, and Reformed confessions set them apart. In 1546, the Council of Trent listed the books of the Old and New Testaments as canonical, including the deuterocanonical books.[^odcc]
 
@@ -119,7 +119,7 @@ The works below are standard introductions and reference works for the topics ab
 **Canon and text**
 
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
-- Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
 
 **History and reference**
@@ -132,6 +132,7 @@ The works below are standard introductions and reference works for the topics ab
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+[^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.

@@ -135,7 +135,6 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Systematic treatments**
 
-- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
 - Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
 
 **Eastern and Western traditions**

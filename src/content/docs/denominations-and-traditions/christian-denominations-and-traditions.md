@@ -129,7 +129,7 @@ The works below are standard introductions and reference works for the topics ab
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. (UK edition.)
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
-- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 
 **Eastern churches**
 

@@ -126,7 +126,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Texts and collections of the creeds**
 
-- Pelikan, Jaroslav, ed. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). A nineteenth-century work, useful for the texts and not for current scholarship.
 - Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
 - Rufinus. *A Commentary on the Apostles' Creed*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf203.vi.html).
@@ -147,7 +147,7 @@ The works below are standard introductions and primary texts for the topics abov
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^rufinus-creed]: Rufinus of Aquileia. A Commentary on the Apostles' Creed (Nicene and Post-Nicene Fathers, 2nd series, vol. 3; Christian Classics Ethereal Library).
-[^pelikan-creeds]: Pelikan, Jaroslav. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
+[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.

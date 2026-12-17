@@ -22,7 +22,7 @@
 	{
 		"id": "pelikan-creeds",
 		"kind": "book",
-		"who": "Pelikan, Jaroslav",
+		"who": "Pelikan, Jaroslav, and Valerie Hotchkiss, eds.",
 		"title": "Creeds and Confessions of Faith in the Christian Tradition",
 		"publisher": "Yale University Press",
 		"year": "2003",
@@ -52,12 +52,12 @@
 	{
 		"id": "metzger-text",
 		"kind": "book",
-		"who": "Metzger, Bruce M.",
+		"who": "Metzger, Bruce M., and Bart D. Ehrman",
 		"title": "The Text of the New Testament: Its Transmission, Corruption, and Restoration",
 		"publisher": "Oxford University Press",
 		"year": "2005",
 		"isbn": "9780195161229",
-		"note": "Catalog record lists Metzger only. The 2005 edition is the fourth, with Bart D. Ehrman as co-author; confirm from the title page before citing."
+		"note": "4th edition (2005), Metzger and Ehrman. Catalog record lists Metzger only; co-author confirmed by blind review."
 	},
 	{
 		"id": "tov-tc",
