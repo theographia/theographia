@@ -130,7 +130,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Reference and history**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 
 **Primary texts cited**

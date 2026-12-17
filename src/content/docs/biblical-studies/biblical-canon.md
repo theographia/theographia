@@ -120,11 +120,11 @@ The works below are standard introductions and reference works for the topics ab
 
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
 
 **History and reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
 

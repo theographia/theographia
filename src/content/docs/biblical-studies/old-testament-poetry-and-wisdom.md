@@ -6,7 +6,7 @@ id: "THG-0390"
 
 ## Quick Summary
 
-The poetry and wisdom books are the part of the Old Testament that speaks most directly in the language of prayer, reflection, and instruction. In the usual Christian arrangement they are Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs, with Lamentations often placed beside the prophets. In the Hebrew Bible most of them belong to the third division, the Writings (*Ketuvim*). Poetry is not confined to these books: much of the prophetic literature, and many short songs inside the narratives, are also poetry.
+The poetry and wisdom books are the part of the Old Testament that speaks most directly in the language of prayer, reflection, and instruction. In the usual Christian arrangement they are Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs, with Lamentations often placed beside the prophets. In the Hebrew Bible all of them belong to the third division, the Writings (*Ketuvim*). Poetry is not confined to these books: much of the prophetic literature, and many short songs inside the narratives, are also poetry.
 
 Two things set these books apart. First, they are written in a poetic style whose main feature is not rhyme or fixed meter but the pairing of lines, so that a second line repeats, sharpens, or contrasts with the first. Second, they hold a share of the Old Testament that is less about the story of Israel's history than about human experience before God: praise, grief, doubt, the ordering of daily life, the problem of suffering, and love. The wisdom books in particular reflect a tradition of teaching found across the ancient Near East, which Israel's writers used and reshaped around the belief that wisdom begins with reverence for the LORD.
 
@@ -16,7 +16,7 @@ This article is an overview of the books, their forms, and their reception. It b
 
 ### The character of Hebrew poetry
 
-Biblical Hebrew poetry has no rhyme in the English sense and no system of meter that scholars agree on. Its most noticeable feature is **parallelism**, a pairing of short lines in which the second line stands in some relation to the first. The eighteenth-century Oxford scholar Robert Lowth drew attention to this feature in his lectures on Hebrew poetry, published in Latin in 1753, and classified the relations as synonymous (the second line repeats the idea in other words), antithetical (it contrasts), and synthetic or "progressive" (it extends the thought). Modern scholars have argued that Lowth's scheme is too simple. Robert Alter and James Kugel, in different ways, have shown that the second line usually does more than restate the first: it often intensifies, specifies, or carries the thought forward, and the relation between the lines is part of the art. Poetry in these books also uses compressed language, vivid images, wordplay, repeated sounds, and structural devices such as the acrostic, in which successive lines or verses begin with successive letters of the Hebrew alphabet (Psalm 119, parts of Proverbs 31, and the poems of Lamentations are acrostics). Translation loses much of this, which is one reason readers are advised to compare translations and to read the notes in a study Bible.[^alter-poetry][^kugel-poetry]
+Biblical Hebrew poetry has no rhyme in the English sense and no system of meter that scholars agree on. Its most noticeable feature is **parallelism**, a pairing of short lines in which the second line stands in some relation to the first. The eighteenth-century Oxford scholar Robert Lowth drew attention to this feature in his lectures on Hebrew poetry, published in Latin in 1753, and classified the relations as synonymous (the second line repeats the idea in other words), antithetical (it contrasts), and synthetic or "progressive" (it extends the thought). Modern scholars have argued that Lowth's scheme is too simple. Robert Alter and James Kugel, in different ways, have argued that the second line usually does more than restate the first: it often intensifies, specifies, or carries the thought forward, and the relation between the lines is part of the art. Poetry in these books also uses compressed language, vivid images, wordplay, repeated sounds, and structural devices such as the acrostic, in which successive lines or verses begin with successive letters of the Hebrew alphabet (Psalm 119, parts of Proverbs 31, and the poems of Lamentations are acrostics). Translation loses much of this, which is one reason readers are advised to compare translations and to read the notes in a study Bible.[^alter-poetry][^kugel-poetry]
 
 A short example from the psalms shows the pairing of lines:
 
@@ -152,7 +152,7 @@ The works below are standard introductions and reference works. The general outl
 
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 

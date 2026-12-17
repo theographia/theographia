@@ -28,7 +28,7 @@ The New Testament refers to the divisions of the Hebrew Scriptures in words of J
 
 ### Language and text
 
-Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The oldest complete Hebrew text in common use is the Masoretic Text, preserved and vocalized by Jewish scribes known as the Masoretes. Other important witnesses include the Greek translation called the Septuagint, the Dead Sea Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).[^tov-tc]
+Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The standard Hebrew text is the Masoretic Text, preserved and vocalized by the Masoretes; its oldest complete manuscript is the Leningrad Codex (early eleventh century), preserved and vocalized by Jewish scribes known as the Masoretes. Other important witnesses include the Greek translation called the Septuagint, the Dead Sea Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).[^tov-tc]
 
 ### Contents
 
@@ -106,8 +106,8 @@ The works below are standard introductions and reference works for the topics ab
 
 **Text and history**
 
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Reading the Old Testament**
 

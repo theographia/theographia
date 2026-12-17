@@ -8,7 +8,7 @@ id: "THG-0342"
 
 Hermeneutics is the theory and practice of interpretation: the study of how a text is to be understood. Biblical hermeneutics asks what the Bible means, how a reader can know, and what difference the reader's own situation makes. Its everyday work is exegesis, the interpretation of particular passages. Its wider questions include how a document written long ago in other languages can speak to a present community, and how the church's reading relates to the work of historians and linguists.
 
-Jews and Christians have interpreted their Scriptures for as long as the texts have existed, and they have not interpreted them in the same way. Ancient and medieval readers often distinguished several senses of a text, such as a literal sense and various spiritual senses. The Reformers emphasized the plain or literal sense and the clarity of Scripture on central matters. Modern scholars added the historical, literary, and social study of the text. In the last half-century there has been a lively discussion over the roles of the author, the text, and the reader.
+Jews and Christians have interpreted their Scriptures from very early in the history of the texts, and they have not interpreted them in the same way. Ancient and medieval readers often distinguished several senses of a text, such as a literal sense and various spiritual senses. The Reformers emphasized the plain or literal sense and the clarity of Scripture on central matters. Modern scholars added the historical, literary, and social study of the text. In the last half-century there has been a lively discussion over the roles of the author, the text, and the reader.
 
 This article describes the main principles and approaches and explains why traditions differ. It assumes the overview of the field in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
@@ -43,7 +43,7 @@ A well-known New Testament passage shows the difficulty of understanding the tex
 
 Jewish and Christian interpreters have often spoken of more than one sense in a text.
 
-- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In rabbinic interpretation, the corresponding term is *peshat*.[^odcc]
+- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In Jewish interpretation, the closest term is *peshat*, though the two are not identical.[^odcc]
 - **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the Middle Ages names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).[^odcc]
 - **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the Old Testament are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.[^odcc]
 
@@ -97,7 +97,7 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 **The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary took the form of glosses collected in standard compilations. Jewish interpreters such as Rashi produced detailed commentaries attentive to the plain sense. In the twelfth and thirteenth centuries, interpretation was taught in the schools and universities.[^odcc]
 
-**The Reformation.** Reformers such as Martin Luther and John Calvin criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of salvation. They did not discard all spiritual or Christological reading. Catholic writers at the Council of Trent affirmed the church's role in interpretation.[^odcc]
+**The Reformation.** Reformers such as Martin Luther and John Calvin criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of salvation. They did not discard all spiritual or Christological reading. The Council of Trent (1546) declared that, in matters of faith and morals, no one should interpret Scripture contrary to the sense held by the church or the unanimous consent of the Fathers.[^odcc]
 
 **The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics. Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on revelation. Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.[^thiselton-hermeneutics]
 
@@ -132,8 +132,8 @@ The works below are standard introductions and reference works for the topics ab
 **Text and history**
 
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Church teaching**
 

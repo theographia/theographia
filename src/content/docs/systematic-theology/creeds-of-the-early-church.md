@@ -140,7 +140,7 @@ The works below are standard introductions and primary texts for the topics abov
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Cambridge: Cambridge University Press, 2006.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 

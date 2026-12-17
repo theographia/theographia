@@ -148,7 +148,7 @@ The works below are standard introductions and primary texts for the topics abov
 **Systematic treatments and reference**
 
 - Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 

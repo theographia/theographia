@@ -125,7 +125,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **The Eastern church and the councils**
 

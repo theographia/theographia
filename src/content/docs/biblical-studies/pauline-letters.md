@@ -136,7 +136,7 @@ The works below are standard introductions and reference works. The general outl
 **Reference and reading**
 
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Waterworth, J., trans. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 
 **Translation used**
