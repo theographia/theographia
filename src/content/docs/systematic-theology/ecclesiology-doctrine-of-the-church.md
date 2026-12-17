@@ -50,18 +50,18 @@ The book of Acts describes the common life of the first community.
 
 ### The marks of the church
 
-The Nicene Creed, in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.
+The Nicene Creed, in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.[^odcc]
 
-- **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.
+- **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.[^ccc]
 - **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the early church, and later movements, held that the church must be a community of the pure. The majority tradition, especially after Augustine's controversy with the Donatists, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.
 - **Catholic.** The word means universal or whole. It points to the church's extension through all places and times, and to its fullness of faith. The word is also the name of the Roman Catholic Church, and the Orthodox, Anglican, and Lutheran churches also use it of themselves in the creedal sense.
 - **Apostolic.** The church is founded on the apostles and keeps their teaching and mission. Churches differ on whether apostolicity is preserved chiefly by the faithful keeping of apostolic teaching or also by the historic succession of bishops, a question that a planned article on apostolic succession will treat.
 
 ### Ministry, order, and authority
 
-The New Testament mentions apostles, elders or presbyters, overseers or bishops, deacons, and others, and scholars debate how the offices developed in the first and second centuries. By the early second century, in many places, a single bishop led the church in a city, and this pattern became general. The churches now fall into three broad patterns.
+The New Testament mentions apostles, elders or presbyters, overseers or bishops, deacons, and others, and scholars debate how the offices developed in the first and second centuries. By the early second century, in many places, a single bishop led the church in a city, and this pattern became general. The churches now fall into three broad patterns.[^odcc]
 
-- **Episcopal.** Authority is held by bishops, who are regarded as successors of the apostles. This is the pattern of the Catholic, Orthodox, and Anglican churches, and of some Lutheran churches. The Catholic Church teaches that the bishop of Rome has a primacy of jurisdiction over the whole church, which the Orthodox churches do not accept, who give the bishop of Rome at most a primacy of honor.
+- **Episcopal.** Authority is held by bishops, who are regarded as successors of the apostles. This is the pattern of the Catholic, Orthodox, and Anglican churches, and of some Lutheran churches. The Catholic Church teaches that the bishop of Rome has a primacy of jurisdiction over the whole church, which the Orthodox churches do not accept, who give the bishop of Rome at most a primacy of honor.[^ccc][^ware-orthodox]
 - **Presbyterian.** Authority is held by elders in representative assemblies, as in the Reformed and Presbyterian churches.
 - **Congregational.** Authority rests in the local congregation, as in Baptist and many other free churches.
 
@@ -69,7 +69,7 @@ Most Protestant churches also teach the priesthood of all believers, drawing on 
 
 ### Word, sacrament, and discipline
 
-Many Protestant churches in the Reformation tradition describe the true church by its marks of the right preaching of the word and the right administration of the sacraments, with some also naming discipline. Catholic and Orthodox churches stress the sacraments, the apostolic ministry, and communion with the bishops. The sacraments themselves are the subject of other articles. Catholic and Orthodox churches count seven principal sacraments, and most Protestant churches count two, baptism and the Lord's Supper, as instituted by Christ.
+Many Protestant churches in the Reformation tradition describe the true church by its marks of the right preaching of the word and the right administration of the sacraments, with some also naming discipline. Catholic and Orthodox churches stress the sacraments, the apostolic ministry, and communion with the bishops. The sacraments themselves are the subject of other articles. Catholic and Orthodox churches count seven principal sacraments, and most Protestant churches count two, baptism and the Lord's Supper, as instituted by Christ.[^book-of-concord][^calvin-inst-wjk]
 
 > For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.” For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.
 >
@@ -77,7 +77,7 @@ Many Protestant churches in the Reformation tradition describe the true church b
 
 ### Visible and invisible church
 
-Augustine and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible. The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.
+Augustine and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible. The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.[^odcc]
 
 ### Mission and the church's purpose
 
@@ -85,15 +85,15 @@ All traditions hold that the church exists to worship God, to teach and nurture 
 
 ## Historical Context
 
-**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.
+**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.[^chadwick-early]
 
-**The age of the councils.** After the conversion of Constantine, the church was publicly recognized, and the ecumenical councils defined the faith and the order of the church. The patriarchates of Rome, Constantinople, Alexandria, Antioch, and Jerusalem became centers of authority, and the question of the primacy of Rome became more acute.
+**The age of the councils.** After the conversion of Constantine, the church was publicly recognized, and the ecumenical councils defined the faith and the order of the church. The patriarchates of Rome, Constantinople, Alexandria, Antioch, and Jerusalem became centers of authority, and the question of the primacy of Rome became more acute.[^chadwick-early][^gonzalez-sc1]
 
-**East and West.** The churches of East and West drifted apart, and the break between Rome and Constantinople, commonly dated to 1054, is regarded by historians as the result of a long process.
+**East and West.** The churches of East and West drifted apart, and the break between Rome and Constantinople, commonly dated to 1054, is regarded by historians as the result of a long process.[^ware-orthodox]
 
-**The Middle Ages and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, Anabaptist, and Anglican traditions with differing views of the church, and the Catholic Church responded at the Council of Trent.
+**The Middle Ages and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, Anabaptist, and Anglican traditions with differing views of the church, and the Catholic Church responded at the Council of Trent.[^gonzalez-sc2][^odcc]
 
-**The modern period.** Denominations multiplied, and the missionary movement spread them worldwide. The modern ecumenical movement sought visible unity, and the Second Vatican Council (1962-1965) renewed Catholic teaching on the church and opened the way to dialogue. Today most Christians live outside Europe and North America, and the church's center of gravity has moved to the global South.
+**The modern period.** Denominations multiplied, and the missionary movement spread them worldwide. The modern ecumenical movement sought visible unity, and the Second Vatican Council (1962-1965) renewed Catholic teaching on the church and opened the way to dialogue. Today most Christians live outside Europe and North America, and the church's center of gravity has moved to the global South.[^gonzalez-sc2]
 
 ## Key Scripture References
 
@@ -142,3 +142,12 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
+[^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
