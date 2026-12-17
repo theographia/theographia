@@ -51,7 +51,7 @@ The letters of the New Testament connect the moral life with the gospel. Paul, f
 Christian ethicists have used several approaches, often in combination.
 
 - **Command and law.** Ethics is obedience to God's revealed commands, found in Scripture and applied by the church. Divine command ethics stresses that the moral law rests on God's will.
-- **Natural law.** Thomas Aquinas and the Catholic tradition teach that God has made a moral order accessible to human reason, so that all people can know basic goods and duties, and that this natural law is completed by divine law and grace. Some Protestant traditions accept a version of natural law, and others, following Karl Barth, have been critical of it.
+- **Natural law.** Thomas Aquinas and the Catholic tradition teach that God has made a moral order accessible to human reason, so that all people can know basic goods and duties, and that this natural law is completed by divine law and grace. Some Protestant traditions accept a version of natural law, and others, following Karl Barth, have been critical of it.[^aquinas-summa][^ccc]
 - **Virtue.** Drawing on Aristotle and the New Testament, many traditions describe the moral life as the formation of character. They speak of the cardinal virtues, prudence, justice, courage, and temperance, and of the theological virtues of faith, hope, and love. In recent decades, Protestant and Catholic ethicists have both returned to virtue, with some stressing that character is formed within the church's worship and practices.
 - **Love and consequences.** Some ethicists make love the one principle, and ask what action best serves the neighbor. Critics reply that love needs content from Scripture and tradition, and that the approach can neglect rules and the rights of individuals.
 - **Discipleship and witness.** Writers such as Dietrich Bonhoeffer and Stanley Hauerwas have stressed that Christian ethics is shaped by following Jesus and by the life of the church, and not mainly by general principles. These writers are in different traditions and are not always in agreement.
@@ -84,13 +84,13 @@ The traditions have developed teaching on many areas of life. The most discussed
 
 ## Historical Context
 
-**The early church.** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.
+**The early church.** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.[^chadwick-early]
 
-**Augustine and the Middle Ages.** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.
+**Augustine and the Middle Ages.** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
 
-**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Anabaptists emphasized discipleship, nonviolence, and the separation of the church from the state.
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Anabaptists emphasized discipleship, nonviolence, and the separation of the church from the state.[^calvin-inst-wjk][^book-of-concord]
 
-**The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.
+**The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.[^odcc]
 
 ## Key Scripture References
 
@@ -135,3 +135,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

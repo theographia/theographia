@@ -17,8 +17,8 @@ These families share a great deal. Nearly all confess one God as Father, Son, an
 ### Words used for church groupings
 
 - **Church** can mean the whole Christian community, a particular body such as the Catholic Church, a regional or national church, or a local congregation. Writers must be read with attention to which sense they intend.
-- **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.
-- **Communion** names a fellowship of churches that recognize each other's teaching and sacraments and are in full fellowship, as in the Anglican Communion or the communion of the Eastern Orthodox churches.
+- **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.[^odcc]
+- **Communion** names a fellowship of churches that recognize each other's teaching and sacraments and are in full fellowship, as in the Anglican Communion or the communion of the Eastern Orthodox churches.[^odcc]
 - **Tradition** is used for a family with a shared inheritance, for example the Reformed tradition or the Wesleyan tradition. The word also means, in Catholic and Orthodox usage, the teaching handed on in the church.
 - **Confession** refers to a body defined by a written statement of faith, such as the Lutheran confessions collected in the *Book of Concord*.
 
@@ -62,25 +62,25 @@ The New Testament records Jesus's prayer for unity and urges believers to avoid 
 
 #### The Catholic Church
 
-The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The Second Vatican Council (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the Eastern churches in sections 14-18 and of the churches and communities of the West in sections 19-23.
+The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The Second Vatican Council (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the Eastern churches in sections 14-18 and of the churches and communities of the West in sections 19-23.[^ccc][^odcc]
 
 #### The Eastern Orthodox churches
 
-The Eastern Orthodox churches are a communion of self-governing churches, such as the Ecumenical Patriarchate of Constantinople and the Russian, Serbian, Romanian, Greek, and Antiochian churches, that hold the faith of the first seven ecumenical councils. Each is led by bishops, and the patriarch of Constantinople holds a place of honor. They do not recognize the universal jurisdiction of the pope. Their worship is liturgical and sacramental, with a strong emphasis on icons and on the monastic tradition. Standard introductions are Kallistos Ware's *The Orthodox Church* and Andrew Louth's *Introducing Eastern Orthodox Theology*.
+The Eastern Orthodox churches are a communion of self-governing churches, such as the Ecumenical Patriarchate of Constantinople and the Russian, Serbian, Romanian, Greek, and Antiochian churches, that hold the faith of the first seven ecumenical councils. Each is led by bishops, and the patriarch of Constantinople holds a place of honor. They do not recognize the universal jurisdiction of the pope. Their worship is liturgical and sacramental, with a strong emphasis on icons and on the monastic tradition. Standard introductions are Kallistos Ware's *The Orthodox Church* and Andrew Louth's *Introducing Eastern Orthodox Theology*.[^ware-orthodox][^louth-eo]
 
 #### The Oriental Orthodox churches
 
-The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of Chalcedon, and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.
+The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of Chalcedon, and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^odcc][^ware-orthodox]
 
 #### The Church of the East
 
-The Church of the East grew in the Persian Empire and spread across Asia. It did not accept the Council of Ephesus (431) and is often, though disputed by its members, labeled "Nestorian." Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in communion with Rome.
+The Church of the East grew in the Persian Empire and spread across Asia. It did not accept the Council of Ephesus (431) and is often, though disputed by its members, labeled "Nestorian." Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in communion with Rome.[^odcc]
 
 #### The Protestant churches
 
 Protestant Christianity arose from the sixteenth-century Reformation and is not a single church. Its principal early streams were:
 
-- **Lutheran**, following Martin Luther, with an emphasis on justification by grace through faith and on the *Book of Concord* as its confession.
+- **Lutheran**, following Martin Luther, with an emphasis on justification by grace through faith and on the *Book of Concord* as its confession.[^book-of-concord]
 - **Reformed and Presbyterian**, following John Calvin, Ulrich Zwingli, and others, with an emphasis on the sovereignty of God and on covenant, and with confessions such as the Heidelberg Catechism and the Westminster Confession.
 - **Anglican**, arising from the Church of England, which holds a middle place between Catholic and Protestant traditions in its own self-understanding, and is now the worldwide Anglican Communion.
 - **Anabaptist**, including Mennonite and Amish churches, which practice believers' baptism and stress discipleship and separation from state power.
@@ -93,15 +93,15 @@ Some groups, such as the Church of Jesus Christ of Latter-day Saints, Jehovah's 
 
 ## Historical Context
 
-**The early church.** The first Christian communities were in contact with each other and held common teaching, but they also differed in language, custom, and emphasis. The councils of the fourth and fifth centuries defined the faith about the Trinity and the person of Christ. Disputes over these definitions produced the first lasting divisions: the Church of the East after Ephesus (431) and the Oriental Orthodox churches after Chalcedon (451).
+**The early church.** The first Christian communities were in contact with each other and held common teaching, but they also differed in language, custom, and emphasis. The councils of the fourth and fifth centuries defined the faith about the Trinity and the person of Christ. Disputes over these definitions produced the first lasting divisions: the Church of the East after Ephesus (431) and the Oriental Orthodox churches after Chalcedon (451).[^macculloch-history][^gonzalez-sc1]
 
-**East and West.** The Greek-speaking East and the Latin-speaking West developed different languages, customs, and approaches to authority over many centuries. Disagreements over the authority of the pope, over a clause added in the West to the Nicene Creed, and over other matters culminated in a break that is often dated to 1054, although historians stress that it developed gradually and that mutual condemnations did not at the time end all contact. The relationship was further damaged by the sack of Constantinople in 1204. In 1965, Pope Paul VI and Patriarch Athenagoras of Constantinople lifted the mutual excommunications of 1054, though full communion has not been restored.
+**East and West.** The Greek-speaking East and the Latin-speaking West developed different languages, customs, and approaches to authority over many centuries. Disagreements over the authority of the pope, over a clause added in the West to the Nicene Creed, and over other matters culminated in a break that is often dated to 1054, although historians stress that it developed gradually and that mutual condemnations did not at the time end all contact. The relationship was further damaged by the sack of Constantinople in 1204. In 1965, Pope Paul VI and Patriarch Athenagoras of Constantinople lifted the mutual excommunications of 1054, though full communion has not been restored.[^ware-orthodox][^macculloch-history]
 
-**The Reformation.** In the sixteenth century, the Western church divided into Catholic and Protestant churches, with Protestants themselves dividing over questions of the sacraments, church order, and the relation of church and state. Catholic reform followed at the Council of Trent (1545-1563).
+**The Reformation.** In the sixteenth century, the Western church divided into Catholic and Protestant churches, with Protestants themselves dividing over questions of the sacraments, church order, and the relation of church and state. Catholic reform followed at the Council of Trent (1545-1563).[^macculloch-history][^gonzalez-sc2]
 
-**Later movements.** In the following centuries, further movements, among them Pietism, Methodism, the evangelical revivals, the holiness movement, and, from the early twentieth century, Pentecostalism, produced new churches. Missions from Europe and North America established churches on every continent, and many of them have since become independent and given rise to new movements.
+**Later movements.** In the following centuries, further movements, among them Pietism, Methodism, the evangelical revivals, the holiness movement, and, from the early twentieth century, Pentecostalism, produced new churches. Missions from Europe and North America established churches on every continent, and many of them have since become independent and given rise to new movements.[^gonzalez-sc2][^macculloch-history]
 
-**The ecumenical movement.** Christians in the twentieth century began new efforts toward unity. The modern ecumenical movement is often traced to the World Missionary Conference at Edinburgh in 1910, and the World Council of Churches was founded in Amsterdam in 1948. The Catholic Church entered ecumenical dialogue formally at the Second Vatican Council. Dialogues among churches have produced agreements on many topics, and in some regions churches have united, while in others new divisions have occurred.
+**The ecumenical movement.** Christians in the twentieth century began new efforts toward unity. The modern ecumenical movement is often traced to the World Missionary Conference at Edinburgh in 1910, and the World Council of Churches was founded in Amsterdam in 1948. The Catholic Church entered ecumenical dialogue formally at the Second Vatican Council. Dialogues among churches have produced agreements on many topics, and in some regions churches have united, while in others new divisions have occurred.[^macculloch-history][^unitatis-redintegratio]
 
 ## Key Scripture References
 
@@ -145,3 +145,13 @@ The works below are standard introductions and reference works for the topics ab
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
+[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
+[^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
+[^unitatis-redintegratio]: Second Vatican Council. Unitatis Redintegratio (Decree on Ecumenism, 1964).
