@@ -55,8 +55,7 @@ for s in specs:
             im = Image.open(io.BytesIO(data)); im.load()
             if im.width > 640:
                 im = im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
-            if name.endswith('.png') and im.mode in ('RGBA', 'P', 'LA'):
-                im = im.convert('RGB'); name = name[:-4] + '.jpg'
+            name = os.path.splitext(name)[0] + '.jpg'  # always saved as JPEG
             im.convert('RGB').save(f'{REPO}/public/images/articles/{name}', 'JPEG', quality=84, optimize=True)
             ok = True; break
         except Exception as e:

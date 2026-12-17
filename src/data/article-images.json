@@ -28,7 +28,7 @@
 		"source": "https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._142r_-_2_Corinthians_11,33-12,9.jpg"
 	},
 	"THG-0341": {
-		"file": "thg-0341.png",
+		"file": "thg-0341.jpg",
 		"caption": "The Muratorian fragment, an early list of New Testament books.",
 		"credit": "Biblioteca Ambrosiana, Milan",
 		"license": "Public domain",
@@ -229,5 +229,89 @@
 		"credit": "Abba Garima Monastery",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Illumination-from-Abba-Garima-gospel.jpg"
+	},
+	"THG-0026": {
+		"file": "thg-0026.jpg",
+		"caption": "Icon of Constantine and the bishops of the First Council of Nicaea holding the Nicene Creed.",
+		"credit": "Orthodox icon",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Nicaea_icon.jpg"
+	},
+	"THG-0130": {
+		"file": "thg-0130.jpg",
+		"caption": "The Harrowing of Hell, from a medieval illuminated manuscript.",
+		"credit": "Medieval manuscript",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Harrowhell.jpg"
+	},
+	"THG-0114": {
+		"file": "thg-0114.jpg",
+		"caption": "The Garden of Eden with the Fall of Man, by Jan Brueghel the Elder and Peter Paul Rubens.",
+		"credit": "Brueghel and Rubens",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg"
+	},
+	"THG-0191": {
+		"file": "thg-0191.jpg",
+		"caption": "The Four Horsemen of the Apocalypse, woodcut by Albrecht Dürer (1498).",
+		"credit": "Albrecht Dürer",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:The_Four_Horsemen_(CBL_WEp_0021).jpg"
+	},
+	"THG-0291": {
+		"file": "thg-0291.jpg",
+		"caption": "Faith, or The Church Triumphant, by Bartolomé Esteban Murillo.",
+		"credit": "Bartolomé Esteban Murillo",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Esteban_Murillo,_Faith_or_The_Church_Triumphant_as,_165_x_251_cm.jpg"
+	},
+	"THG-0436": {
+		"file": "thg-0436.jpg",
+		"caption": "The apostle Paul, painting by Rembrandt.",
+		"credit": "Rembrandt",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_163.jpg"
+	},
+	"THG-0390": {
+		"file": "thg-0390.jpg",
+		"caption": "A scroll of the Book of Psalms (Hebrew: Tehillim).",
+		"credit": "Wikimedia Commons",
+		"license": "CC0",
+		"source": "https://commons.wikimedia.org/wiki/File:Psalms_scroll.PNG"
+	},
+	"THG-0391": {
+		"file": "thg-0391.jpg",
+		"caption": "The prophet Isaiah, by Michelangelo, Sistine Chapel ceiling.",
+		"credit": "Michelangelo",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Jesaja_(Michelangelo).jpg"
+	},
+	"THG-0414": {
+		"file": "thg-0414.jpg",
+		"caption": "Judith Beheading Holofernes, by Caravaggio (about 1598-99).",
+		"credit": "Caravaggio",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Judith_Beheading_Holofernes-Caravaggio_(c.1598-9).jpg"
+	},
+	"THG-0361": {
+		"file": "thg-0361.jpg",
+		"caption": "A page of Codex Vaticanus containing 1 Esdras, a book outside the Protestant Old Testament.",
+		"credit": "Codex Vaticanus",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Codex_Vaticanus_(1_Esdras_1-55_to_2-5)_(The_S.S._Teacher%27s_Edition-The_Holy_Bible).jpg"
+	},
+	"THG-0133": {
+		"file": "thg-0133.jpg",
+		"caption": "The Ninety-five Theses of Martin Luther (1517).",
+		"credit": "Martin Luther",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Luther_95_Thesen.png"
+	},
+	"THG-0503": {
+		"file": "thg-0503.jpg",
+		"caption": "The Council of Florence (1431-49), a woodcut from the Nuremberg Chronicle (1493).",
+		"credit": "Nuremberg Chronicle",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_f_244v_2_Concilium_florentinum.jpg"
 	}
 }
