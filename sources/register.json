@@ -420,5 +420,143 @@
 		"url": "https://archive.org/details/TheCanonsAndDecrees",
 		"expect": "Canons and Decrees",
 		"note": "Nineteenth-century English translation, scanned text. Fourth session (8 April 1546) on Scripture and traditions and sixth session on justification were read through the Christian Open Library; the page check proves only that the scan page loads. Use it for what the council decreed, not for current scholarship."
+	},
+	{
+		"id": "alter-poetry",
+		"kind": "book",
+		"who": "Alter, Robert",
+		"title": "The Art of Biblical Poetry",
+		"publisher": "Basic Books",
+		"year": "2011",
+		"isbn": "9780465022564",
+		"note": "Revised edition of a book first published in 1985; the catalog record does not state the edition, so confirm from the title page before citing it."
+	},
+	{
+		"id": "kugel-poetry",
+		"kind": "book",
+		"who": "Kugel, James L.",
+		"title": "The Idea of Biblical Poetry: Parallelism and Its History",
+		"publisher": "Johns Hopkins University Press",
+		"year": "1998",
+		"isbn": "9780801859441",
+		"note": "A reprint of the 1981 Yale University Press edition."
+	},
+	{
+		"id": "crenshaw-wisdom",
+		"kind": "book",
+		"who": "Crenshaw, James L.",
+		"title": "Old Testament Wisdom: An Introduction",
+		"publisher": "Westminster John Knox Press",
+		"year": "1998",
+		"isbn": "9780664254629",
+		"note": "The catalog record gives 1998 (a revised and enlarged edition of a book first published in 1981); a later edition exists, so confirm from the title page before citing an edition."
+	},
+	{
+		"id": "blenkinsopp-prophecy",
+		"kind": "book",
+		"who": "Blenkinsopp, Joseph",
+		"title": "A History of Prophecy in Israel",
+		"publisher": "Westminster John Knox Press",
+		"year": "1996",
+		"isbn": "9780664256395",
+		"note": "Revised and enlarged edition of a book first published in 1983; confirm the edition from the title page."
+	},
+	{
+		"id": "sweeney-prophetic",
+		"kind": "book",
+		"who": "Sweeney, Marvin A.",
+		"title": "The Prophetic Literature",
+		"publisher": "Abingdon Press",
+		"year": "2005",
+		"isbn": "9780687008445",
+		"note": "Interpreting Biblical Texts series."
+	},
+	{
+		"id": "heschel-prophets",
+		"kind": "book",
+		"who": "Heschel, Abraham J.",
+		"title": "The Prophets",
+		"publisher": "Perennial",
+		"year": "2001",
+		"isbn": "9780060936990",
+		"note": "A reprint of a work first published in 1962 (Harper & Row); the catalog date is the 2001 Perennial printing."
+	},
+	{
+		"id": "harrington-apocrypha",
+		"kind": "book",
+		"who": "Harrington, Daniel J.",
+		"title": "Invitation to the Apocrypha",
+		"publisher": "Eerdmans",
+		"year": "1999",
+		"isbn": "9780802846334",
+		"note": "A Catholic scholar's introduction to the books."
+	},
+	{
+		"id": "desilva-apocrypha",
+		"kind": "book",
+		"who": "deSilva, David A.",
+		"title": "Introducing the Apocrypha: Message, Context, and Significance",
+		"publisher": "Baker Academic",
+		"year": "2018",
+		"isbn": "9780801097416",
+		"note": "Catalog record gives 2018; the book is commonly cited as the second edition, so confirm from the title page."
+	},
+	{
+		"id": "nickelsburg-jewish-lit",
+		"kind": "book",
+		"who": "Nickelsburg, George W. E.",
+		"title": "Jewish Literature between the Bible and the Mishnah: A Literary and Historical Introduction",
+		"publisher": "Fortress Press",
+		"year": "2005",
+		"isbn": "9780800637798",
+		"note": "Described in the catalog as a 2005 printing of a work first published in 1981; confirm the edition from the title page."
+	},
+	{
+		"id": "dunn-paul",
+		"kind": "book",
+		"who": "Dunn, James D. G.",
+		"title": "The Theology of Paul the Apostle",
+		"publisher": "Eerdmans",
+		"year": "1998",
+		"isbn": "9780802838445",
+		"note": "Also published by T&T Clark in 1998."
+	},
+	{
+		"id": "sanders-ppj",
+		"kind": "book",
+		"who": "Sanders, E. P.",
+		"title": "Paul and Palestinian Judaism",
+		"publisher": "1517 Media",
+		"year": "2017",
+		"isbn": "9781506438450",
+		"note": "The 40th anniversary edition, published under the Fortress Press imprint of 1517 Media; the book first appeared in 1977."
+	},
+	{
+		"id": "fredriksen-paul",
+		"kind": "book",
+		"who": "Fredriksen, Paula",
+		"title": "Paul: The Pagans' Apostle",
+		"publisher": "Yale University Press",
+		"year": "2018",
+		"isbn": "9780300231366",
+		"note": "The catalog record gives 2018 (the paperback); the book first appeared in 2017."
+	},
+	{
+		"id": "athanasius-letter39",
+		"kind": "online",
+		"who": "Athanasius of Alexandria",
+		"title": "Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf204.xxv.html",
+		"expect": "Athanasius: Select Works and Letters",
+		"note": "Public-domain English translation (1892). Section 7 lists books outside the canon that the Fathers appointed to be read by those newly joining the church. The page check proves only that the volume page loads; the wording of section 7 was checked with the Christian Open Library."
+	},
+	{
+		"id": "jerome-prefaces",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Prefaces to the books of the Vulgate (Nicene and Post-Nicene Fathers, 2nd series, vol. 6; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf206.vii.html",
+		"expect": "The Principal Works of St. Jerome",
+		"note": "Public-domain English translation (1892). The Preface to Samuel and Kings (the 'helmeted' preface) and the Preface to the books of Solomon were read through the Christian Open Library. The page check proves only that the volume page loads."
 	}
 ]

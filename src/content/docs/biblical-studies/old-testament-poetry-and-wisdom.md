@@ -1,0 +1,159 @@
+---
+title: Old Testament Poetry and Wisdom
+description: An introduction to the poetic and wisdom books of the Old Testament, Psalms, Job, Proverbs, Ecclesiastes, the Song of Songs, and Lamentations, covering the character of Hebrew poetry, the main kinds of psalm, the wisdom tradition and its ancient Near Eastern setting, the questions each book raises, and the ways Jews and Christians have read and used them.
+id: "THG-0390"
+---
+
+## Quick Summary
+
+The poetry and wisdom books are the part of the Old Testament that speaks most directly in the language of prayer, reflection, and instruction. In the usual Christian arrangement they are Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs, with Lamentations often placed beside the prophets. In the Hebrew Bible most of them belong to the third division, the Writings (*Ketuvim*). Poetry is not confined to these books: much of the prophetic literature, and many short songs inside the narratives, are also poetry.
+
+Two things set these books apart. First, they are written in a poetic style whose main feature is not rhyme or fixed meter but the pairing of lines, so that a second line repeats, sharpens, or contrasts with the first. Second, they hold a share of the Old Testament that is less about the story of Israel's history than about human experience before God: praise, grief, doubt, the ordering of daily life, the problem of suffering, and love. The wisdom books in particular reflect a tradition of teaching found across the ancient Near East, which Israel's writers used and reshaped around the belief that wisdom begins with reverence for the LORD.
+
+This article is an overview of the books, their forms, and their reception. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). It describes each tradition's reading on its own terms, and it separates what traditions teach from what historians and literary scholars can show.
+
+## Core Concepts
+
+### The character of Hebrew poetry
+
+Biblical Hebrew poetry has no rhyme in the English sense and no system of meter that scholars agree on. Its most noticeable feature is **parallelism**, a pairing of short lines in which the second line stands in some relation to the first. The eighteenth-century Oxford scholar Robert Lowth drew attention to this feature in his lectures on Hebrew poetry, published in Latin in 1753, and classified the relations as synonymous (the second line repeats the idea in other words), antithetical (it contrasts), and synthetic or "progressive" (it extends the thought). Modern scholars have argued that Lowth's scheme is too simple. Robert Alter and James Kugel, in different ways, have shown that the second line usually does more than restate the first: it often intensifies, specifies, or carries the thought forward, and the relation between the lines is part of the art. Poetry in these books also uses compressed language, vivid images, wordplay, repeated sounds, and structural devices such as the acrostic, in which successive lines or verses begin with successive letters of the Hebrew alphabet (Psalm 119, parts of Proverbs 31, and the poems of Lamentations are acrostics). Translation loses much of this, which is one reason readers are advised to compare translations and to read the notes in a study Bible.
+
+A short example from the psalms shows the pairing of lines:
+
+> Day after day they pour forth speech; night after night they reveal knowledge.
+>
+> Psalm 19:2 (BSB)
+
+The two halves pair day with night and speech with knowledge, and the pairing gives the verse its rhythm. Within this poetic style, the books use several distinct modes of speech: prayer and song (Psalms and Lamentations), proverb and instruction (Proverbs), dialogue and argument (Job), reflection (Ecclesiastes), and love poetry (the Song of Songs).
+
+### Psalms
+
+The Book of Psalms is a collection of 150 poems, which Jewish and Christian tradition has used as the prayer book of the people of God. The collection is arranged in five books (Psalms 1 to 41, 42 to 72, 73 to 89, 90 to 106, and 107 to 150), each closing with a short doxology, a form of praise. Many psalms carry headings that name a person, such as David, Asaph, or the sons of Korah, give a musical direction, or name an occasion. The headings are old, and traditional readers took the phrase "of David" to mean authorship. Many scholars hold that the phrase may mean "of the Davidic tradition" or "for the king," and the psalms as a whole were composed over several centuries and gathered in stages. How far individual psalms go back to David himself is debated, and traditions differ on the question.
+
+The German scholar Hermann Gunkel, in the early twentieth century, grouped the psalms by form and by the setting in life they presuppose, and the main types he identified are still widely used:
+
+- **Lament** (individual and communal): a cry to God out of distress, usually with a plea, an expression of trust, and a vow of praise. Laments are the most numerous kind of psalm.
+- **Praise or hymn**: a call to praise God for who he is, as creator and king.
+- **Thanksgiving**: a report to the community of how God answered a prayer.
+- **Royal psalms**: psalms about the king, the Davidic line, and the nations, including some that Jewish and Christian readers have linked with the hope for an anointed king.
+- **Wisdom and Torah psalms**: psalms that reflect on the two ways of life, and that praise the law of God, as Psalm 1 does.
+
+Psalm 1 is placed at the head of the collection and serves as a doorway into it. It speaks of the person who is blessed because of a delight in the law of God:
+
+> But his delight is in the Law of the LORD, and on His law he meditates day and night.
+>
+> Psalm 1:2 (BSB)
+
+The most famous psalm in the collection is Psalm 23, a song of trust that uses the image of the shepherd:
+
+> He makes me lie down in green pastures; He leads me beside quiet waters. He restores my soul; He guides me in the paths of righteousness for the sake of His name.
+>
+> Psalm 23:2-3 (BSB)
+
+Scholars have also asked how the five books were arranged, and some have found a progression in the whole collection, from the opening call to obey the law, through lament, toward the praise that fills the last psalms. Whether this arrangement was deliberate is debated.
+
+### Wisdom literature
+
+Scholars use the term **wisdom literature** for Proverbs, Job, and Ecclesiastes, which share an interest in how human beings can live well in the world as it is. Some psalms, and the books of Sirach and the Wisdom of Solomon in the Catholic and Orthodox Old Testaments, belong to the same tradition. The word "wisdom" (in Hebrew *hokhmah*) names skill in living: knowing how things work, acting well, and speaking at the right time. The wisdom writers argue mostly from observation and experience, not from the history of Israel or the giving of the law, though the books are not at odds with those traditions.
+
+Wisdom of this kind was cultivated across the ancient Near East. Collections of instructions and sayings survive from Egypt and Mesopotamia, and a section of Proverbs, 22:17 to 24:22, is widely held by scholars to be related to an Egyptian text called the Instruction of Amenemope, though the exact relation is debated. The biblical books look back to Solomon as a patron of wisdom, and the book of Proverbs says that "the men of Hezekiah" copied out further sayings of his (Proverbs 25:1). The Old Testament writers took the common stock of proverbial teaching and gave it a theological center, which Proverbs states at its start:
+
+> The fear of the LORD is the beginning of knowledge, but fools despise wisdom and discipline.
+>
+> Proverbs 1:7 (BSB)
+
+### Proverbs
+
+Proverbs is a collection of collections. It opens with a long section of speeches from a father to a son, in which Wisdom is personified as a woman who calls out in the streets and who was present with God at creation (chapters 1 to 9), and it continues with short sayings that deal with work, speech, money, family, justice, and the use of power. The book closes with the portrait of a capable wife, a poem that is an acrostic. Readers often take proverbs as promises, and a careful reading shows that they are generalizations about how life usually goes, which the book sometimes sets against one another (Proverbs 26:4 and 26:5 give contrary advice about answering a fool). They need discernment about when each one applies, a point the book makes about itself, and a point that Job and Ecclesiastes press further.
+
+### Job
+
+Job is a long poem with a prose frame. The prose opening and ending tell of a man who is upright and who loses his children, his property, and his health. The center of the book is a series of speeches in which Job and three friends argue, a fourth speaker (Elihu) adds his own view, and God answers out of the whirlwind. The friends hold that suffering follows sin, and they urge Job to repent. Job denies that his suffering is deserved and demands an answer from God. God does not explain Job's suffering. He speaks about the creation and its order, and at the close he says that the friends have not spoken rightly about him (Job 42:7). The divine speeches begin with a question:
+
+> Where were you when I laid the foundations of the earth? Tell Me, if you have understanding.
+>
+> Job 38:4 (BSB)
+
+Readers have taken Job in different ways: as a challenge to the doctrine that suffering is always deserved, as a lesson in trust when no answer is given, or as a study of the limits of human understanding. The book is a major source for later reflection on the problem of evil, which the planned article on The Problem of Evil and Theodicy takes up. Its date, unity, and background are debated; many scholars regard the dialogue as the older part and the speeches of Elihu as a later addition, while others hold that the whole was composed together.
+
+### Ecclesiastes
+
+Ecclesiastes presents the words of "the Teacher" (in Hebrew, *Qohelet*), who is identified in the opening verse as a son of David, king in Jerusalem, and who has traditionally been taken to be Solomon. Many modern scholars consider the book to be later and anonymous, written in a form of Hebrew that they date after the exile, and treat the royal identity as a literary device. The book's repeated word is *hebel*, which means breath or vapor, and which the BSB translates as "futility":
+
+> “Futility of futilities,” says the Teacher, “futility of futilities! Everything is futile!”
+>
+> Ecclesiastes 1:2 (BSB)
+
+The Teacher examines wealth, pleasure, work, and wisdom itself, and finds that none of them can secure what a person hopes for, since death comes to the wise and to the foolish alike. He also recommends enjoying food, work, and companionship as gifts of God. Readers have disagreed about how the book fits together. Some take the Teacher's questioning as the book's own message, others take the closing verses, which urge the fear of God and the keeping of his commandments, as the editor's conclusion that frames the rest, and others read the whole book as one voice that holds doubt and faith together.
+
+### The Song of Songs and Lamentations
+
+The Song of Songs is a collection of love poems, spoken by a woman and a man and by a chorus, and it celebrates desire and union in the language of gardens, spices, and the countryside. Its references to God, if there are any, are open to doubt. Readers of both faiths have long held that it is about more than human love. Jewish interpretation, from the early centuries, read the poem as a picture of the love between God and Israel, and it is read in synagogues at Passover. Christian interpreters from Origen onward read it as a picture of Christ and the church or of Christ and the soul, and Bernard of Clairvaux in the twelfth century preached a series of sermons on it. Many modern readers take the poems first as love poetry about human lovers and hold that this is compatible with a further, theological reading. Different traditions put these two kinds of reading in different relations.
+
+Lamentations is a set of five poems, four of them acrostics, that mourn the destruction of Jerusalem by the Babylonians in 586 BC. It is Jewish custom to read it on the ninth of Av, the day of mourning for the destruction of both temples. It joins the lament psalms in showing that grief and protest have a place in the faith of Israel.
+
+## Historical Context
+
+The poetry and wisdom books come from many periods. Some psalms, such as those in praise of the king, probably come from the time of the monarchy, and others, such as the lament by the rivers of Babylon (Psalm 137), come from the exile. Proverbs has a core that is probably older than the rest, and the book reached its present form after the exile. Ecclesiastes and probably Song of Songs are generally dated by critical scholars to the Persian or Hellenistic periods, while traditional readers hold to a Solomonic origin. Job cannot be dated with certainty. These dates are the judgment of scholars, and the books themselves give little help in fixing them.
+
+In the Jewish tradition the books belong to the Writings, and several have a place in the liturgy: Psalms in daily and festival prayer, and five short books, the Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther, read on festivals and fast days as the *Megillot* (scrolls). Rabbinic sources record discussion about whether certain books, including Ecclesiastes and the Song of Songs, should be counted as Scripture, and the discussion ended in their acceptance.
+
+In the early church, the Psalms were the first book of prayer and song, and Christian writers read them, as the New Testament does, as speaking of Christ; Jesus himself spoke of what the Psalms say about him, as Luke records:
+
+> Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
+>
+> Luke 24:44 (BSB)
+
+Monastic communities prayed the whole Psalter on a regular cycle (the Rule of Benedict in the sixth century sets it for each week), and the Reformers produced commentaries and metrical versions of the Psalms for congregational singing, among them the Genevan Psalter. Wisdom was read in Christian theology with attention to Christ. The portrait of Wisdom in Proverbs 8 became part of the debate about the Son of God in the fourth century, when Arius and his opponents argued about the sense of a verse in the Greek translation of that chapter, and the New Testament writers used the language of wisdom of Jesus. Gregory the Great's commentary on Job, written in the sixth century, was one of the most influential books of the Middle Ages.
+
+The Old Testaments of Catholic and Orthodox churches also include the wisdom books of Sirach and the Wisdom of Solomon, which Protestants place among the Apocrypha. These are described in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/) and in [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/). The prophets, whose writings are largely poetic, are the subject of [Old Testament Prophets](/biblical-studies/old-testament-prophets/).
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Psalm 1.** The two ways, and the delight in the law of God.
+- **Psalm 19.** The witness of creation and the praise of the law.
+- **Psalm 22 and Psalm 51.** A lament and a prayer of repentance.
+- **Psalm 23.** The LORD as shepherd.
+- **Psalm 119.** An acrostic poem in praise of the word of God.
+- **Psalm 137.** A lament from the exile.
+- **Proverbs 1 to 9.** The father's instruction and the call of Wisdom.
+- **Proverbs 8.** Wisdom and the creation.
+- **Job 1 to 2 and 38 to 42.** The test of Job and the answer from the whirlwind.
+- **Ecclesiastes 1 and 12.** The Teacher's opening and closing words.
+- **Song of Songs 2.** The poem of the lovers in the spring.
+- **Lamentations 3.** A poem of hope in the midst of grief.
+- **Luke 24:44.** The Psalms among the Scriptures that speak of Christ.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Old Testament Prophets](/biblical-studies/old-testament-prophets/)
+- [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)
+- Messianic Expectations in Second Temple Judaism
+- Biblical Literary Genres
+- The Problem of Evil and Theodicy
+
+## Selected Bibliography
+
+The works below are standard introductions and reference works. The general outline in this article rests on the consensus of these works, and where scholars disagree the article says so; chapter and page references are not given.
+
+**Hebrew poetry and wisdom**
+
+- Alter, Robert. *The Art of Biblical Poetry*. New York: Basic Books, 2011.
+- Kugel, James L. *The Idea of Biblical Poetry: Parallelism and Its History*. Baltimore: Johns Hopkins University Press, 1998.
+- Crenshaw, James L. *Old Testament Wisdom: An Introduction*. Louisville: Westminster John Knox Press, 1998.
+
+**Reference and reading**
+
+- Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
+- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
