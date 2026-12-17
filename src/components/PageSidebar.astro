@@ -1,0 +1,19 @@
+---
+// Right column, as in Wikipedia's infobox: picture and facts, then page tools.
+import MobileTableOfContents from 'virtual:starlight/components/MobileTableOfContents';
+import Infobox from './Infobox.astro';
+import ArticleTools from './ArticleTools.astro';
+import { articleContext } from '../lib/encyclopedia';
+
+const { toc, entry } = Astro.locals.starlightRoute;
+const ctx = await articleContext(entry);
+---
+
+{toc && <div class="lg:sl-hidden"><MobileTableOfContents /></div>}
+
+{ctx && (
+	<div class="theo-side sl-hidden lg:sl-block">
+		<Infobox row={ctx.row} division={ctx.division} published={ctx.publishedMap} image={ctx.image} />
+		<ArticleTools title={ctx.row.title} id={ctx.row.id} />
+	</div>
+)}

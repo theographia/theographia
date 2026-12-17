@@ -37,6 +37,9 @@ Follow the standard exactly. Use an existing article of the same kind as the tem
   Keep quotes short (about 3 to 6 per article). Never quote the deuterocanon; give the reference only.
 - About 1,800 to 2,400 words per article.
 
+### 3b. Picture (optional, do not block the batch on it)
+Each article's infobox can show one public-domain picture (artwork, manuscript, icon or old print; no photographs of living people). For each article, search Wikimedia Commons for a relevant file marked Public domain or CC0, then write a specs file and run `python3 scripts/add-article-images.py specs.json` from the repo root. The script refuses any other license, shrinks the image, saves it under `public/images/articles/` and updates `src/data/article-images.json`. Write a short, accurate caption (what the picture is, who made it, roughly when). If Commons rate-limits you (HTTP 429) or nothing suitable is found, skip the picture and say so in the PR; never use a picture whose license you have not seen.
+
 ## 4. Mechanical audit (Gate E)
 1. Save every fetched verse in a file `verses.json` kept outside the repo (scratchpad): `{"John 3:16": "exact BSB text", ...}`.
 2. `python3 scripts/audit-articles.py --verses verses.json <the 5 files>` must print `PROBLEMS: 0`.

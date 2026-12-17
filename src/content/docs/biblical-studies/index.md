@@ -10,4 +10,3 @@ The Old and New Testaments, how the canon took shape, how the texts were transmi
 
 ## Articles
 
-Articles in this division are being written. They will appear here and in the sidebar as they are published.

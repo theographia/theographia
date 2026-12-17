@@ -1,0 +1,18 @@
+---
+// Left column, as on Wikipedia: the article's Contents first, then the site menu.
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import TableOfContents from '@astrojs/starlight/components/TableOfContents.astro';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+
+const { sidebar, toc } = Astro.locals.starlightRoute;
+---
+
+{toc && <div class="theo-contents"><TableOfContents /></div>}
+
+<details class="theo-mainmenu" open={!toc}>
+	<summary>Main menu</summary>
+	<SidebarPersister><SidebarSublist sublist={sidebar} /></SidebarPersister>
+</details>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>

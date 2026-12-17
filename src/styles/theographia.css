@@ -43,8 +43,32 @@
 
 /* Reading text: EB Garamond runs small, so size it up. */
 .sl-markdown-content {
-	font-size: 1.28rem;
-	line-height: 1.75;
+	font-size: 1.08rem;
+	line-height: 1.6;
+}
+
+/* Smaller headings and menus, closer to an encyclopedia page. */
+:root {
+	--sl-text-h1: 2rem;
+	--sl-text-h2: 1.45rem;
+	--sl-text-h3: 1.2rem;
+	--sl-text-h4: 1.05rem;
+	--sl-text-body: 1.05rem;
+	--sl-text-sm: 0.9rem;
+}
+
+.sidebar-content a,
+.sidebar-content summary {
+	font-size: 0.95rem;
+}
+
+.sidebar-content .large {
+	font-size: 0.95rem;
+}
+
+starlight-toc a,
+.right-sidebar a {
+	font-size: 0.9rem;
 }
 
 .sl-markdown-content :is(li, td, th) {
@@ -75,11 +99,11 @@ h4,
 }
 
 /* Illuminated opening letter on the first paragraph. */
-:root:not([data-has-hero]) .sl-markdown-content > .sl-heading-wrapper:first-child + p::first-letter {
+:root:not([data-has-hero]) .sl-markdown-content > .sl-heading-wrapper:first-of-type + p::first-letter {
 	float: left;
 	font-family: var(--theo-heading-font);
 	font-weight: 600;
-	font-size: 4.6em;
+	font-size: 3.6em;
 	line-height: 0.8;
 	padding: 0.08em 0.12em 0 0;
 	color: var(--theo-gold);
@@ -142,4 +166,322 @@ h4,
 .sidebar-content .large {
 	font-family: var(--theo-heading-font);
 	letter-spacing: 0.04em;
+}
+
+/* ---------- Encyclopedia chrome: tagline, infobox, categories, lists ---------- */
+
+.theo-tagline {
+	margin: 0.2rem 0 0;
+	font-style: italic;
+	font-size: 0.95rem;
+	color: var(--sl-color-gray-3);
+}
+
+.theo-infobox {
+	float: right;
+	clear: right;
+	width: min(21rem, 100%);
+	margin: 0.4rem 0 1.2rem 1.6rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-top: 3px solid var(--theo-gold);
+	background: var(--sl-color-gray-6);
+	font-size: 0.9rem;
+	line-height: 1.35;
+}
+
+.theo-infobox-title {
+	padding: 0.55rem 0.8rem;
+	text-align: center;
+	font-family: var(--theo-heading-font);
+	letter-spacing: 0.04em;
+	color: var(--sl-color-text-accent);
+	background: var(--sl-color-accent-low);
+}
+
+.theo-infobox table {
+	display: table;
+	width: 100%;
+	margin: 0;
+	border-collapse: collapse;
+}
+
+.theo-infobox :is(th, td) {
+	padding: 0.35rem 0.7rem;
+	vertical-align: top;
+	text-align: left;
+	border: 0;
+	border-top: 1px solid var(--sl-color-gray-5);
+	font-size: inherit;
+}
+
+.theo-infobox th {
+	width: 32%;
+	color: var(--sl-color-gray-3);
+	font-weight: 600;
+	background: none;
+}
+
+.theo-infobox ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.theo-infobox li {
+	margin: 0 0 0.2rem;
+}
+
+.theo-planned {
+	color: var(--sl-color-gray-3);
+	cursor: help;
+}
+
+@media (max-width: 50rem) {
+	.theo-infobox {
+		float: none;
+		width: 100%;
+		margin: 0 0 1.2rem;
+	}
+}
+
+.theo-categories {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem 1rem;
+	align-items: baseline;
+	margin-top: 2.5rem;
+	padding: 0.6rem 0.9rem;
+	border: 1px solid var(--sl-color-gray-5);
+	background: var(--sl-color-gray-6);
+	font-size: 0.92rem;
+}
+
+.theo-categories-label {
+	font-family: var(--theo-heading-font);
+	letter-spacing: 0.04em;
+	color: var(--sl-color-text-accent);
+}
+
+.sl-markdown-content ul.theo-article-list {
+	list-style: none;
+	padding: 0;
+	margin-top: 0.8rem;
+}
+
+.sl-markdown-content ul.theo-article-list li {
+	margin: 0 0 0.55rem;
+}
+
+.theo-article-desc {
+	color: var(--sl-color-gray-3);
+	font-size: 0.95em;
+}
+
+.theo-alpha-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6rem;
+	font-family: var(--theo-heading-font);
+}
+
+/* Internal links: gold with a dotted underline, as a reader's cue that the term has a page. */
+.sl-markdown-content a:not(:where(.not-content *)):not([href^='http']) {
+	text-decoration-style: dotted;
+}
+
+/* ---------- Wikipedia-style layout: Contents left, Appearance right ---------- */
+
+:root[data-has-sidebar] {
+	--sl-content-width: 50rem;
+}
+
+
+/* The lead has no heading, as on Wikipedia; the Contents list still shows it as "Quick Summary". */
+.sl-markdown-content > .sl-heading-wrapper:has(#quick-summary) {
+	display: none;
+}
+
+.theo-contents {
+	margin-bottom: 1.2rem;
+}
+
+.theo-contents h2 {
+	font-family: var(--theo-heading-font);
+	font-size: 1.05rem;
+	letter-spacing: 0.05em;
+	margin: 0 0 0.5rem;
+	padding-bottom: 0.3rem;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+	color: var(--sl-color-white);
+}
+
+.theo-mainmenu {
+	border-top: 1px solid var(--sl-color-gray-5);
+	padding-top: 0.6rem;
+}
+
+.theo-mainmenu > summary {
+	cursor: pointer;
+	font-family: var(--theo-heading-font);
+	font-size: 1.05rem;
+	letter-spacing: 0.05em;
+	margin-bottom: 0.5rem;
+	color: var(--sl-color-white);
+}
+
+
+.theo-contents a {
+	display: block;
+	padding: 0.12rem 0;
+	font-size: 0.92rem;
+	line-height: 1.35;
+	text-decoration: none;
+	color: var(--sl-color-gray-2);
+	overflow-wrap: anywhere;
+}
+
+.theo-contents a:hover,
+.theo-contents a[aria-current='true'] {
+	color: var(--sl-color-text-accent);
+}
+
+.theo-contents ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.theo-contents ul ul {
+	padding-inline-start: 0.9rem;
+}
+
+/* ---------- Right column: picture, infobox, tools ---------- */
+
+.theo-side {
+	padding: 1rem var(--sl-sidebar-pad-x);
+}
+
+.theo-side .theo-infobox {
+	float: none;
+	width: 100%;
+	margin: 0 0 1rem;
+}
+
+/* The inline copy (inside the text) is for narrow screens; wide screens use the right column. */
+@media (min-width: 72rem) {
+	.theo-infobox-inline {
+		display: none;
+	}
+}
+
+.theo-infobox-image {
+	margin: 0;
+	padding: 0.6rem 0.6rem 0.2rem;
+	text-align: center;
+	border-top: 1px solid var(--sl-color-gray-5);
+}
+
+.theo-infobox-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-height: 24rem;
+	object-fit: contain;
+	margin: 0 auto;
+}
+
+.theo-infobox-image figcaption {
+	padding: 0.4rem 0.2rem 0.5rem;
+	font-size: 0.82rem;
+	line-height: 1.35;
+	color: var(--sl-color-gray-3);
+}
+
+.theo-credit {
+	opacity: 0.85;
+}
+
+.theo-tools {
+	font-size: 0.9rem;
+	border: 1px solid var(--sl-color-gray-5);
+	background: var(--sl-color-gray-6);
+	padding: 0.6rem 0.8rem 0.8rem;
+}
+
+.theo-tools h2 {
+	font-family: var(--theo-heading-font);
+	font-size: 1.05rem;
+	letter-spacing: 0.05em;
+	margin: 0 0 0.5rem;
+	color: var(--sl-color-white);
+}
+
+.theo-tools button {
+	font: inherit;
+	font-size: 0.85rem;
+	cursor: pointer;
+	color: var(--sl-color-text-accent);
+	background: none;
+	border: 1px solid var(--sl-color-gray-5);
+	padding: 0.15rem 0.55rem;
+	margin: 0 0.3rem 0.4rem 0;
+}
+
+.theo-tools button:hover {
+	border-color: var(--theo-gold);
+}
+
+.theo-tools summary {
+	cursor: pointer;
+	margin: 0.2rem 0 0.4rem;
+	color: var(--sl-color-gray-2);
+}
+
+.theo-cites p {
+	margin: 0 0 0.6rem;
+	font-size: 0.82rem;
+	line-height: 1.4;
+	overflow-wrap: anywhere;
+	color: var(--sl-color-gray-2);
+}
+
+.theo-review {
+	margin: 0.6rem 0 0;
+	font-size: 0.82rem;
+	line-height: 1.4;
+	color: var(--sl-color-gray-3);
+}
+
+@media print {
+	.theo-side,
+	.theo-contents,
+	.theo-mainmenu {
+		display: none !important;
+	}
+	.theo-infobox-inline {
+		display: block !important;
+	}
+}
+
+.theo-side {
+	box-sizing: border-box;
+	width: var(--sl-sidebar-width);
+	max-width: 100%;
+}
+
+.theo-side .theo-infobox,
+.theo-side .theo-tools {
+	box-sizing: border-box;
+}
+
+.theo-infobox-title {
+	font-size: 1.05rem;
+	line-height: 1.3;
+}
+
+.theo-infobox a,
+.theo-tools a {
+	color: var(--sl-color-text-accent);
+	text-decoration-style: dotted;
+	text-underline-offset: 0.18em;
 }

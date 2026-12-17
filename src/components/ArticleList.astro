@@ -1,0 +1,16 @@
+---
+import type { Published } from '../lib/encyclopedia';
+interface Props {
+	items: Published[];
+}
+const { items } = Astro.props;
+---
+
+<ul class="theo-article-list">
+	{items.map((a) => (
+		<li>
+			<a href={a.url}>{a.title}</a>
+			{a.description && <span class="theo-article-desc"> — {a.description}</span>}
+		</li>
+	))}
+</ul>

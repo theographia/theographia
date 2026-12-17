@@ -8,6 +8,13 @@ export default defineConfig({
 			title: 'Theographia',
 			description: 'A Scholarly Christian Encyclopedia',
 			customCss: ['./src/styles/theographia.css'],
+			components: {
+				MarkdownContent: './src/components/MarkdownContent.astro',
+				Sidebar: './src/components/Sidebar.astro',
+				PageSidebar: './src/components/PageSidebar.astro',
+				PageTitle: './src/components/PageTitle.astro',
+				Footer: './src/components/Footer.astro',
+			},
 			head: [
 				{ tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
 				{ tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' } },
@@ -22,33 +29,38 @@ export default defineConfig({
 					// Open in the dark theme unless the reader has chosen one.
 					tag: 'script',
 					content:
-						"try{if(!localStorage.getItem('starlight-theme'))localStorage.setItem('starlight-theme','dark')}catch(e){}",
+						"try{if(localStorage.getItem('starlight-theme')===null)localStorage.setItem('starlight-theme','dark')}catch(e){}",
 				},
 			],
 			sidebar: [
 				{
-					label: 'Biblical Studies',
-					items: [{ autogenerate: { directory: 'biblical-studies' } }],
+					label: 'Navigation',
+					items: [
+						{ label: 'Main page', link: '/' },
+						{ label: 'All articles', link: '/all-articles/' },
+						{ label: 'Random article', link: '/random/' },
+					],
 				},
 				{
-					label: 'Systematic Theology',
-					items: [{ autogenerate: { directory: 'systematic-theology' } }],
+					label: 'Divisions',
+					items: [
+						{ label: 'Biblical Studies', link: '/biblical-studies/' },
+						{ label: 'Systematic Theology', link: '/systematic-theology/' },
+						{ label: 'Church History', link: '/church-history/' },
+						{ label: 'Historical Figures & Councils', link: '/historical-figures-and-councils/' },
+						{ label: 'Apologetics & Philosophy', link: '/apologetics-and-philosophy/' },
+						{ label: 'Denominations & Traditions', link: '/denominations-and-traditions/' },
+					],
 				},
 				{
-					label: 'Church History',
-					items: [{ autogenerate: { directory: 'church-history' } }],
-				},
-				{
-					label: 'Historical Figures & Councils',
-					items: [{ autogenerate: { directory: 'historical-figures-and-councils' } }],
-				},
-				{
-					label: 'Apologetics & Philosophy',
-					items: [{ autogenerate: { directory: 'apologetics-and-philosophy' } }],
-				},
-				{
-					label: 'Denominations & Traditions',
-					items: [{ autogenerate: { directory: 'denominations-and-traditions' } }],
+					label: 'Categories',
+					items: [
+						{ label: 'Biblical Studies', link: '/category/biblical-studies/' },
+						{ label: 'Theology & Doctrine', link: '/category/theology-and-doctrine/' },
+						{ label: 'Church History', link: '/category/church-history/' },
+						{ label: 'Key Figures', link: '/category/key-figures/' },
+						{ label: 'Denominations & Traditions', link: '/category/denominations-and-traditions/' },
+					],
 				},
 			],
 		}),

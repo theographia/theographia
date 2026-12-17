@@ -10,4 +10,3 @@ The major churches and traditions, including Catholic, Eastern Orthodox, Orienta
 
 ## Articles
 
-Articles in this division are being written. They will appear here and in the sidebar as they are published.

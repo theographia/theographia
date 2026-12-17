@@ -1,0 +1,60 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getPublished, loadIndex, slugify } from '../../lib/encyclopedia';
+
+export async function getStaticPaths() {
+	const rows = loadIndex();
+	const cats = [...new Set(rows.map((r) => r.category))];
+	const paths = cats.map((c) => ({ params: { slug: slugify(c) }, props: { category: c, subcategory: null as string | null } }));
+	const subs = new Map<string, { category: string; subcategory: string }>();
+	for (const r of rows) subs.set(`${r.category}|${r.subcategory}`, { category: r.category, subcategory: r.subcategory });
+	for (const s of subs.values())
+		paths.push({ params: { slug: `${slugify(s.category)}/${slugify(s.subcategory)}` }, props: s });
+	return paths;
+}
+
+const { category, subcategory } = Astro.props;
+const rows = loadIndex();
+const published = await getPublished();
+const url = new Map(published.map((p) => [p.title, p.url]));
+const inCat = rows.filter((r) => r.category === category);
+const shown = subcategory ? inCat.filter((r) => r.subcategory === subcategory) : inCat;
+const subs = [...new Set(inCat.map((r) => r.subcategory))];
+const count = (rs: typeof rows) => `${rs.filter((r) => url.has(r.title)).length} of ${rs.length} published`;
+const title = subcategory ?? category;
+---
+
+<StarlightPage frontmatter={{ title: `Category: ${title}`, description: `Articles in the category ${title}.`, tableOfContents: false }}>
+	{subcategory ? (
+		<p>Part of <a href={`/category/${slugify(category)}/`}>{category}</a>. {count(shown)}. Planned articles are shown without a link until they are written.</p>
+	) : (
+		<>
+			<p>{count(inCat)}. Planned articles are shown without a link until they are written.</p>
+			<h2 id="topics">Topics</h2>
+			<ul>
+				{subs.map((s) => (
+					<li>
+						<a href={`/category/${slugify(category)}/${slugify(s)}/`}>{s}</a> ({count(inCat.filter((r) => r.subcategory === s))})
+					</li>
+				))}
+			</ul>
+		</>
+	)}
+	{subcategory && (
+		<ul class="theo-article-list">
+			{shown.map((r) => (
+				<li>{url.has(r.title) ? <a href={url.get(r.title)}>{r.title}</a> : <span class="theo-planned" title="This article is planned">{r.title}</span>}</li>
+			))}
+		</ul>
+	)}
+	{!subcategory && (
+		<>
+			<h2 id="published">Published articles</h2>
+			{inCat.some((r) => url.has(r.title)) ? (
+				<ul class="theo-article-list">
+					{inCat.filter((r) => url.has(r.title)).map((r) => <li><a href={url.get(r.title)}>{r.title}</a></li>)}
+				</ul>
+			) : <p>None yet.</p>}
+		</>
+	)}
+</StarlightPage>

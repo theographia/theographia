@@ -10,4 +10,3 @@ Reasoned questions about faith: arguments about God, the problem of evil, faith 
 
 ## Articles
 
-Articles in this division are being written. They will appear here and in the sidebar as they are published.

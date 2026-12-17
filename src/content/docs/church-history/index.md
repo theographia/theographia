@@ -10,4 +10,3 @@ The history of Christianity from the apostolic age to the present, including the
 
 ## Articles
 
-Articles in this division are being written. They will appear here and in the sidebar as they are published.
