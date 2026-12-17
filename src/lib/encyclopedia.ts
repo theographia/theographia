@@ -103,3 +103,28 @@ export async function getPublished(): Promise<Published[]> {
 }
 
 export const isDivisionIndex = (id: string) => DIVISIONS.some((d) => d.slug === id || `${d.slug}/index` === id);
+
+export type ArticleImage = { file: string; caption: string; credit: string; license: string; source: string };
+
+export function loadImages(): Record<string, ArticleImage> {
+	try {
+		return JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', 'article-images.json'), 'utf-8'));
+	} catch {
+		return {};
+	}
+}
+
+// Everything the article chrome needs for one docs entry, or null when the page is not an article.
+export async function articleContext(entry: { id: string; data: { title: string } } | undefined) {
+	const id = entry?.id ?? '';
+	if (!entry || !id.includes('/') || isDivisionIndex(id)) return null;
+	const row = loadIndex().find((r) => r.title === entry.data.title);
+	if (!row) return null;
+	const published = await getPublished();
+	return {
+		row,
+		division: id.split('/')[0],
+		publishedMap: new Map(published.map((p) => [p.title, p.url])),
+		image: loadImages()[row.id] ?? null,
+	};
+}

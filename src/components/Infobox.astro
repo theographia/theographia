@@ -1,12 +1,14 @@
 ---
-import { DIVISIONS, slugify, type IndexRow } from '../lib/encyclopedia';
+import { DIVISIONS, slugify, type ArticleImage, type IndexRow } from '../lib/encyclopedia';
 
 interface Props {
 	row: IndexRow;
 	division: string;
 	published: Map<string, string>;
+	image?: ArticleImage | null;
+	inline?: boolean;
 }
-const { row, division, published } = Astro.props;
+const { row, division, published, image = null, inline = false } = Astro.props;
 const div = DIVISIONS.find((d) => d.slug === division);
 const catUrl = `/category/${slugify(row.category)}/`;
 const subUrl = `/category/${slugify(row.category)}/${slugify(row.subcategory)}/`;
@@ -16,8 +18,16 @@ const lists = [
 ].filter((l) => l.items.length);
 ---
 
-<aside class="theo-infobox" aria-label="Article information">
+<aside class:list={['theo-infobox', { 'theo-infobox-inline': inline }]} aria-label="Article information">
 	<div class="theo-infobox-title">{row.title}</div>
+	{image && (
+		<figure class="theo-infobox-image">
+			<img src={`/images/articles/${image.file}`} alt={image.caption} />
+			<figcaption>
+				{image.caption} <span class="theo-credit">({image.credit}, <a href={image.source}>{image.license}</a>)</span>
+			</figcaption>
+		</figure>
+	)}
 	<table>
 		<tbody>
 			{div && (

@@ -31,12 +31,6 @@ export default defineConfig({
 					content:
 						"try{if(localStorage.getItem('starlight-theme')===null)localStorage.setItem('starlight-theme','dark')}catch(e){}",
 				},
-				{
-					// Apply the reader's saved Appearance choices before the page paints.
-					tag: 'script',
-					content:
-						"try{var d=document.documentElement,t=localStorage.getItem('theo-text'),w=localStorage.getItem('theo-width');if(t)d.dataset.theoText=t;if(w)d.dataset.theoWidth=w}catch(e){}",
-				},
 			],
 			sidebar: [
 				{

@@ -1,0 +1,62 @@
+---
+interface Props {
+	title: string;
+	id: string;
+}
+const { title, id } = Astro.props;
+---
+
+<section class="theo-tools" data-title={title} aria-label="Tools">
+	<h2>Tools</h2>
+	<div class="theo-tool-buttons">
+		<button type="button" data-action="copy-link">Copy link</button>
+		<button type="button" data-action="print">Print / save as PDF</button>
+	</div>
+	<details>
+		<summary>Cite this page</summary>
+		<div class="theo-cites" data-cites></div>
+	</details>
+	<p class="theo-review">
+		<strong>{id}.</strong> AI-drafted and self-reviewed. It has not yet had an independent human review.
+	</p>
+</section>
+
+<script>
+	for (const box of document.querySelectorAll<HTMLElement>('.theo-tools')) {
+		const title = box.dataset.title ?? document.title;
+		const url = location.origin + location.pathname;
+		const now = new Date();
+		const long = now.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+		const mla = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).replace('Sept', 'Sep');
+		const cites: [string, string][] = [
+			['APA', `Theographia. (n.d.). ${title}. In Theographia: A Scholarly Christian Encyclopedia. ${url}`],
+			['Chicago', `"${title}." Theographia: A Scholarly Christian Encyclopedia. Accessed ${long}. ${url}.`],
+			['MLA', `"${title}." Theographia: A Scholarly Christian Encyclopedia, ${url.replace(/^https?:\/\//, '')}. Accessed ${mla}.`],
+		];
+		const host = box.querySelector('[data-cites]');
+		for (const [name, text] of cites) {
+			const p = document.createElement('p');
+			const b = document.createElement('strong');
+			b.textContent = name + ': ';
+			p.append(b, text + ' ');
+			const btn = document.createElement('button');
+			btn.type = 'button';
+			btn.textContent = 'Copy';
+			btn.addEventListener('click', () => copy(text, btn));
+			p.append(btn);
+			host?.append(p);
+		}
+		box.querySelector('[data-action="copy-link"]')?.addEventListener('click', (e) => copy(url, e.currentTarget as HTMLButtonElement));
+		box.querySelector('[data-action="print"]')?.addEventListener('click', () => window.print());
+	}
+	function copy(text: string, btn: HTMLButtonElement) {
+		const old = btn.textContent;
+		navigator.clipboard?.writeText(text).then(
+			() => {
+				btn.textContent = 'Copied';
+				setTimeout(() => (btn.textContent = old), 1500);
+			},
+			() => {},
+		);
+	}
+</script>
