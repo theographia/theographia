@@ -44,7 +44,7 @@ The tradition has developed a number of terms, which different churches use in d
 
 - **Common grace and saving grace.** Some traditions, especially the Reformed, distinguish the grace by which God gives good gifts to all people, such as rain, order, and conscience, from the grace that saves.
 - **Prevenient grace.** Grace that comes before and prepares the human will for faith. It is taught in Catholic and Wesleyan theology and in other traditions, though the term is used differently. In Wesleyan thought, prevenient grace is given to everyone and enables a free response, while in Reformed thought a similar idea is expressed by effectual calling.
-- **Operating and cooperating grace.** Augustine distinguished the grace that works to heal and move the will from the grace that works with the willing person. The distinction passed into medieval Western theology.
+- **Operating and cooperating grace.** Augustine distinguished the grace that works to heal and move the will from the grace that works with the willing person. The distinction passed into medieval Western theology.[^odcc]
 - **Actual and habitual (sanctifying) grace.** Catholic theology distinguishes God's help in particular acts from the abiding gift of grace in the soul that makes the person holy and pleasing to God.
 - **Irresistible, resistible, and sufficient grace.** These terms are used in debates over whether human beings can reject the grace that God gives.
 - **Means of grace.** The channels God uses to give grace, such as the word, prayer, baptism, and the Lord's Supper. Traditions differ on how many there are and how they work.
@@ -55,10 +55,10 @@ The most contested question is how divine grace and human freedom and effort are
 
 The major traditions have given different answers.
 
-- **Catholic teaching.** Grace is a supernatural gift that heals and elevates human nature. The Council of Trent taught that the beginning of conversion is the work of prevenient grace, that human beings are free to cooperate with it or reject it, and that justification involves an inner renewal and not only a declaration. Catholic theologians have disagreed among themselves, as in the debates between Dominicans and Jesuits in the sixteenth century, about how grace and freedom are related.
-- **Eastern Orthodox teaching.** The Orthodox tradition speaks of grace as the uncreated energies of God by which human beings are healed and drawn into communion with him, a process often called theosis or deification. It speaks of the cooperation, or *synergy*, of divine grace and human freedom, and it has generally not adopted Augustine's doctrine of original sin and predestination as it was developed in the West.
-- **Lutheran teaching.** Lutherans teach that sinners are justified by grace alone through faith alone, and that grace is God's favor and gift given in Christ. Faith itself is the work of the Holy Spirit through the word and the sacraments. Lutherans stress that grace can be resisted by sinners and that those who are saved owe it entirely to God.
-- **Reformed teaching.** The Reformed tradition, following Calvin, emphasizes the sovereignty of grace, teaching that God by grace chooses, calls, and preserves those whom he saves. The Synod of Dort (1618-1619) responded to the Arminians by affirming a set of teachings commonly summarized as total depravity, unconditional election, limited atonement, irresistible grace, and perseverance of the saints. Reformed theologians differ on details and on how the teaching should be presented.
+- **Catholic teaching.** Grace is a supernatural gift that heals and elevates human nature. The Council of Trent taught that the beginning of conversion is the work of prevenient grace, that human beings are free to cooperate with it or reject it, and that justification involves an inner renewal and not only a declaration. Catholic theologians have disagreed among themselves, as in the debates between Dominicans and Jesuits in the sixteenth century, about how grace and freedom are related.[^ccc]
+- **Eastern Orthodox teaching.** The Orthodox tradition speaks of grace as the uncreated energies of God by which human beings are healed and drawn into communion with him, a process often called theosis or deification. It speaks of the cooperation, or *synergy*, of divine grace and human freedom, and it has generally not adopted Augustine's doctrine of original sin and predestination as it was developed in the West.[^ware-orthodox]
+- **Lutheran teaching.** Lutherans teach that sinners are justified by grace alone through faith alone, and that grace is God's favor and gift given in Christ. Faith itself is the work of the Holy Spirit through the word and the sacraments. Lutherans stress that grace can be resisted by sinners and that those who are saved owe it entirely to God.[^book-of-concord]
+- **Reformed teaching.** The Reformed tradition, following Calvin, emphasizes the sovereignty of grace, teaching that God by grace chooses, calls, and preserves those whom he saves. The Synod of Dort (1618-1619) responded to the Arminians by affirming a set of teachings commonly summarized as total depravity, unconditional election, limited atonement, irresistible grace, and perseverance of the saints. Reformed theologians differ on details and on how the teaching should be presented.[^calvin-inst-wjk]
 - **Arminian and Wesleyan teaching.** Jacobus Arminius and John Wesley taught that grace is freely offered to all and enables human beings to respond, but may be resisted, and that believers can fall away. Wesley stressed prevenient grace, justifying grace, and sanctifying grace, and the possibility of growth in holiness.
 - **Pentecostal and charismatic traditions** share the stress on grace and add an emphasis on the presence and gifts of the Holy Spirit.
 
@@ -79,15 +79,15 @@ Most traditions teach that grace is given through the life of the church, in the
 
 ## Historical Context
 
-**The Bible and the early church.** Paul's letters present grace as central to the gospel and as the basis for the inclusion of the gentiles. The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.
+**The Bible and the early church.** Paul's letters present grace as central to the gospel and as the basis for the inclusion of the gentiles. The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
 
-**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.
+**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd][^odcc]
 
-**The Middle Ages.** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.
+**The Middle Ages.** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.
+**The Reformation.** Luther rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord]
 
-**The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.
+**The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.[^odcc]
 
 ## Key Scripture References
 
@@ -133,3 +133,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).

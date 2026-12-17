@@ -50,11 +50,11 @@ Christians generally teach that the Spirit is not an impersonal force but a divi
 
 ### The Spirit and the Trinity
 
-The Nicene Creed in its later form, associated with the Council of Constantinople in 381, confesses the Spirit as Lord and giver of life, as proceeding from the Father, and as worshiped and glorified together with the Father and the Son. The creed does not say more on how the Spirit is related to the Son. The theologians of the fourth century, among them Athanasius and the Cappadocian Fathers, argued that the Spirit shares the one divine nature, and the doctrine of the Trinity took its classical form in these debates.
+The Nicene Creed in its later form, associated with the Council of Constantinople in 381, confesses the Spirit as Lord and giver of life, as proceeding from the Father, and as worshiped and glorified together with the Father and the Son. The creed does not say more on how the Spirit is related to the Son. The theologians of the fourth century, among them Athanasius and the Cappadocian Fathers, argued that the Spirit shares the one divine nature, and the doctrine of the Trinity took its classical form in these debates.[^schaff-creeds][^kelly-ecd]
 
 ### The Filioque
 
-The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the Catholic and most Protestant churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.
+The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the Catholic and most Protestant churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox][^odcc]
 
 ### The work of the Spirit
 
@@ -75,15 +75,15 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **The New Testament and the early church.** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
 
-**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.
+**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd][^odcc]
 
-**East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.
+**East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.[^ware-orthodox]
 
-**The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical Reformation groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.
+**The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical Reformation groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
 
-**Revival and Pentecostalism.** Wesleyan and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.
+**Revival and Pentecostalism.** Wesleyan and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.[^odcc]
 
-**The twentieth century and after.** Catholic and Protestant theologians renewed attention to the Spirit, and ecumenical conversations have returned to the Filioque. Orthodox theology has also given the Spirit a central place in its account of the church and of deification.
+**The twentieth century and after.** Catholic and Protestant theologians renewed attention to the Spirit, and ecumenical conversations have returned to the Filioque. Orthodox theology has also given the Spirit a central place in its account of the church and of deification.[^odcc]
 
 ## Key Scripture References
 
@@ -130,3 +130,9 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
