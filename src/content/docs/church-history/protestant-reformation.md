@@ -121,7 +121,7 @@ The works below are standard histories and primary-source collections. The gener
 
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
-- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Primary texts**

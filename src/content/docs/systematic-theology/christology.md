@@ -24,7 +24,7 @@ The New Testament presents Jesus as human and as having a unique relationship wi
   >
   > John 1:1-3 (BSB)
 
-  The Gospel also records the confession of Thomas, and Paul calls Christ the image of God:
+  The Gospel also records the confession of Thomas, and The letter to the Colossians calls Christ the image of God:
 
   > Thomas replied, “My Lord and my God!”
   >
@@ -54,7 +54,7 @@ Scholars differ on how these texts should be read, for example on whether the ea
 
 ### Key terms
 
-- **Incarnation.** The Son of God's taking of human nature, from the Latin for "becoming flesh." See the article on [Incarnation](/systematic-theology/incarnation/).
+- **Incarnation.** The Son of God's taking of human nature, from the Latin for "taking flesh." See the article on [Incarnation](/systematic-theology/incarnation/).
 - **Nature** (Greek *physis*): what something is. Christ is said to have a divine nature and a human nature.
 - **Person** (Greek *hypostasis* or *prosōpon*): who someone is. Christ is one person.
 - **Hypostatic union.** The union of the divine and human natures in the one person of the Son.
@@ -68,7 +68,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Docetism.** Christ only appeared to be human.
 - **Ebionism** and adoptionism. Christ was a mere man who was adopted by God or given divine power.
 - **Arianism.** The Son is a creature, though the highest, and was not eternally God.
-- **Apollinarianism.** Christ had a human body and a human soul but the divine Word took the place of the human mind.[^kelly-ecd]
+- **Apollinarianism.** Christ had a human body and a lower (animal) soul, but the divine Word took the place of the rational human mind.[^kelly-ecd]
 - **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
 - **Monophysitism** or Eutychianism. The divine and human natures were so mixed that Christ has a single nature, which is neither fully divine nor fully human.
 
@@ -85,7 +85,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.
 - **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with Cyril of Alexandria, and they reject the teaching of Eutyches. Dialogues with the Catholic and Eastern Orthodox churches in recent decades have concluded in many cases that the churches hold the same faith in different terms, though official reunions have not followed.
 - **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms, and modern dialogues have made declarations with the Catholic Church that recognize a shared faith.
-- **Protestant churches.** The Reformers accepted the early creeds and councils, and Lutheran and Reformed theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the Lord's Supper. Some modern Protestant groups, such as Unitarians, reject the doctrine of the incarnation, and some others hold different views of the person of Christ, and the historic churches do not generally count them as holding the same teaching on this point.
+- **Protestant churches.** The Reformers accepted the early creeds and councils, and Lutheran and Reformed theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the Lord's Supper. Some groups that arose from the Protestant era, such as historic Unitarians, reject the incarnation, and the historic churches do not count them as holding the same teaching, and the historic churches do not generally count them as holding the same teaching on this point.
 
 ### Modern discussions
 
@@ -147,7 +147,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Systematic treatments and reference**
 
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**

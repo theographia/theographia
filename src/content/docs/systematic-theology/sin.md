@@ -143,7 +143,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Systematic treatments**
 
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 
 **Traditions and confessions**
 

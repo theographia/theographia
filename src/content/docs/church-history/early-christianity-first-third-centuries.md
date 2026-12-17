@@ -118,7 +118,7 @@ The works below are standard introductions and reference works for the topics ab
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
-- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. (UK edition.)
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009. (UK edition.)
 
 **Doctrine and canon**
 

@@ -32,7 +32,7 @@ Other biblical writers speak of creation by God's word and as the work of the So
 >
 > Colossians 1:16-17 (BSB)
 
-Christians therefore speak of creation as the work of the whole Trinity: the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene Creed, which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
+Christians therefore speak of creation as the work of the whole Trinity: the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
 
 ### Creation from nothing
 
@@ -50,7 +50,7 @@ The creation account in Genesis says repeatedly that what God made was good, and
 >
 > Genesis 1:31 (BSB)
 
-Christians hold that the material world is not evil in itself and that its flaws are the result of sin and its effects, not of the act of creation. This conviction underlies the Christian attitude toward the body, work, the sacraments, and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
+Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to sin and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the sacraments, and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
 
 ### The distinction between Creator and creature
 
@@ -58,7 +58,7 @@ Christians teach that God is distinct from creation. God is not part of the worl
 
 ### Human beings in the image of God
 
-Genesis presents human beings as the creatures made in God's image:
+Genesis presents human beings as made in God's image:
 
 > Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the sea and the birds of the air, over the livestock, and over all the earth itself and every creature that crawls upon it.” So God created man in His own image; in the image of God He created him; male and female He created them.
 >
@@ -102,7 +102,7 @@ Christians who hold these views are in dialogue within and among the churches. T
 
 **The early church.** The church affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and Augustine wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.[^kelly-ecd]
 
-**The Middle Ages.** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the doctrine can be affirmed by faith and not proven that the world had a beginning in time. Medieval theology also discussed providence and the order of the world.[^aquinas-summa]
+**The Middle Ages.** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the world's dependence on God can be shown by reason, but that the world had a beginning in time is known by faith and cannot be demonstrated. Medieval theology also discussed providence and the order of the world.[^aquinas-summa]
 
 **The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations. In the sixteenth and seventeenth centuries, many early modern scientists were Christians who regarded the study of nature as the study of God's work.[^odcc]
 
@@ -135,7 +135,7 @@ The works below are standard introductions and primary texts for the topics abov
 
 **Systematic treatments**
 
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 
 **Eastern and Western traditions**
 
