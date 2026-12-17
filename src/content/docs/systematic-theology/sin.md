@@ -70,8 +70,8 @@ These descriptions are not exclusive, and many theologians use several of them.
 
 ### Degrees and kinds of sin
 
-- **Mortal and venial sin.** Catholic teaching distinguishes mortal sin, which destroys the love of God in the heart and, if it is not repented, separates a person from God, from venial sin, which weakens but does not destroy that love. A sin is mortal when it concerns a grave matter and is committed with full knowledge and deliberate consent. The distinction rests in part on a reading of the First Letter of John, and it has a large role in the Catholic practice of penance.
-- **Orthodox teaching.** The Orthodox churches do not use the Catholic classification. They speak of sin as a sickness of the soul and a missing of the mark, and of repentance as a healing, and they have generally not taught that human beings inherit the guilt of Adam's sin, though they hold that human beings inherit the effects of the fall, including mortality and a tendency to sin.
+- **Mortal and venial sin.** Catholic teaching distinguishes mortal sin, which destroys the love of God in the heart and, if it is not repented, separates a person from God, from venial sin, which weakens but does not destroy that love. A sin is mortal when it concerns a grave matter and is committed with full knowledge and deliberate consent. The distinction rests in part on a reading of the First Letter of John, and it has a large role in the Catholic practice of penance.[^ccc][^aquinas-summa]
+- **Orthodox teaching.** The Orthodox churches do not use the Catholic classification. They speak of sin as a sickness of the soul and a missing of the mark, and of repentance as a healing, and they have generally not taught that human beings inherit the guilt of Adam's sin, though they hold that human beings inherit the effects of the fall, including mortality and a tendency to sin.[^ware-orthodox][^louth-eo]
 - **Protestant teaching.** Many of the Reformers rejected the distinction of mortal and venial sin as it was used in the late medieval church, holding that every sin deserves God's judgment and that every sin is forgiven in Christ. Protestant traditions differ on other classifications. John Wesley distinguished "sin properly so called," a voluntary transgression of a known law of God, from involuntary shortcomings, in his teaching on Christian perfection.
 - **The seven deadly sins.** A list of seven vices, pride, greed, lust, envy, gluttony, anger, and sloth, which developed from the teaching of Evagrius of Pontus on eight evil thoughts and was given its Western form by Gregory the Great around the end of the sixth century. It has been used in preaching and the examination of conscience.
 
@@ -104,15 +104,15 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 
 ## Historical Context
 
-**The Bible and Judaism.** The Hebrew Bible knows the seriousness of sin and the possibility of forgiveness through repentance and sacrifice, and it uses the account of Genesis 3 in a limited way. Jewish thought developed the idea of two impulses in the human heart, the inclination to good and the inclination to evil, which a person must master, and it does not teach that guilt is inherited from Adam. The New Testament proclaims that in Christ God has dealt with sin, and Paul's letters connect sin with Adam and Christ with the new humanity.
+**The Bible and Judaism.** The Hebrew Bible knows the seriousness of sin and the possibility of forgiveness through repentance and sacrifice, and it uses the account of Genesis 3 in a limited way. Jewish thought developed the idea of two impulses in the human heart, the inclination to good and the inclination to evil, which a person must master, and it does not teach that guilt is inherited from Adam. The New Testament proclaims that in Christ God has dealt with sin, and Paul's letters connect sin with Adam and Christ with the new humanity.[^odcc]
 
-**The early church.** Early Christian writers stressed free will and moral responsibility against Gnostic teachers who held that human beings are determined by their nature. Several writers taught that Adam's sin brought death and weakness on the human race. Augustine, in the early fifth century, in his dispute with Pelagius, taught that human beings inherit both the punishment and the guilt of Adam's sin and that the will cannot turn to God without grace. Pelagius was understood to teach that human beings can avoid sin by their own power. The councils and the churches rejected Pelagianism, as described in the article on [Grace](/systematic-theology/grace/). Many of the Eastern Fathers wrote of the effects of the fall as mortality and weakness, and not of inherited guilt.
+**The early church.** Early Christian writers stressed free will and moral responsibility against Gnostic teachers who held that human beings are determined by their nature. Several writers taught that Adam's sin brought death and weakness on the human race. Augustine, in the early fifth century, in his dispute with Pelagius, taught that human beings inherit both the punishment and the guilt of Adam's sin and that the will cannot turn to God without grace. Pelagius was understood to teach that human beings can avoid sin by their own power. The councils and the churches rejected Pelagianism, as described in the article on [Grace](/systematic-theology/grace/). Many of the Eastern Fathers wrote of the effects of the fall as mortality and weakness, and not of inherited guilt.[^kelly-ecd][^pelikan-ct1]
 
-**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.
+**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther and Calvin taught that sin affects the whole person and that human beings cannot please God by their own efforts. The Council of Trent affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.
+**The Reformation.** Luther and Calvin taught that sin affects the whole person and that human beings cannot please God by their own efforts. The Council of Trent affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord]
 
-**The modern period.** Enlightenment optimism about human nature challenged the doctrine, and twentieth-century experience of war, genocide, and oppression led many theologians to take it up again. Niebuhr, Barth, Tillich, and others restated it, and Catholic and liberation theologians stressed its social dimension.
+**The modern period.** Enlightenment optimism about human nature challenged the doctrine, and twentieth-century experience of war, genocide, and oppression led many theologians to take it up again. Niebuhr, Barth, Tillich, and others restated it, and Catholic and liberation theologians stressed its social dimension.[^odcc]
 
 ## Key Scripture References
 
@@ -164,3 +164,13 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
