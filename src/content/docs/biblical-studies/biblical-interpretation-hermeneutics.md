@@ -131,7 +131,7 @@ The works below are standard introductions and reference works for the topics ab
 
 **Text and history**
 
-- Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
 

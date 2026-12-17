@@ -101,7 +101,7 @@ The works below are standard introductions and reference works for the topics ab
 
 **Textual criticism**
 
-- Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Minneapolis: Fortress Press, 2011.
 
 **Canon and reference**
@@ -114,4 +114,4 @@ The works below are standard introductions and reference works for the topics ab
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
-[^metzger-text]: Metzger, Bruce M. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
+[^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
