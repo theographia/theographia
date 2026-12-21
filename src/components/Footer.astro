@@ -15,5 +15,6 @@ const div = DIVISIONS.find((d) => d.slug === id.split('/')[0]);
 		<a href={`/category/${slugify(row.category)}/`}>{row.category}</a>
 		<a href={`/category/${slugify(row.category)}/${slugify(row.subcategory)}/`}>{row.subcategory}</a>
 	</nav>
+	<p class="theo-report"><a href={`mailto:jmcgill56@gmail.com?subject=${encodeURIComponent('Theographia error report: ' + row.title)}`}>Report an error in this article</a></p>
 )}
 <Default {...Astro.props}><slot /></Default>

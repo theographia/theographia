@@ -30,4 +30,4 @@ Bible quotations come only from the Berean Standard Bible (BSB), a public-domain
 - **Notes cite whole works.** Numbered notes point to a work, not to a page. They have not been checked against the books page by page.
 - **Unverified claims are listed.** Each batch of articles is published with a list of claims or sources that could not be checked. Claims with no verified source are marked "source needed" in the text.
 
-If you find a mistake, it will be corrected, and the article's note will say what changed.
+If you find a mistake, please [email jmcgill56@gmail.com](mailto:jmcgill56@gmail.com?subject=Theographia%20error%20report) with the article title and what is wrong. It will be corrected, and the article's note will say what changed.
