@@ -453,5 +453,26 @@
 		"credit": "David Castor",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Nestorian_stele_1.jpg"
+	},
+	"THG-0506": {
+		"file": "thg-0506.jpg",
+		"caption": "The Resurrection of Jesus, Coptic icon (late 18th or early 19th century).",
+		"credit": "Anonymous",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Resurrection_of_Jesus_(coptic_icon).jpg"
+	},
+	"THG-0529": {
+		"file": "thg-0529.jpg",
+		"caption": "The Baptism of the Eunuch, etching by Rembrandt van Rijn (1641).",
+		"credit": "Rembrandt van Rijn; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/13096"
+	},
+	"THG-0551": {
+		"file": "thg-0551.jpg",
+		"caption": "The Pentecost, miniature from a French Book of Hours (c. 1430).",
+		"credit": "French (possibly Loire Valley); Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/76969"
 	}
 }
