@@ -1,0 +1,33 @@
+---
+// Turns the references in "Key Scripture References" into links to the Berean Standard Bible text.
+// Only books of the 66-book Protestant canon are linked; other texts stay plain.
+---
+
+<script>
+	const BOOKS = new Set(
+		'Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1 Samuel,2 Samuel,1 Kings,2 Kings,1 Chronicles,2 Chronicles,Ezra,Nehemiah,Esther,Job,Psalm,Psalms,Proverbs,Ecclesiastes,Song of Songs,Song of Solomon,Isaiah,Jeremiah,Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Matthew,Mark,Luke,John,Acts,Romans,1 Corinthians,2 Corinthians,Galatians,Ephesians,Philippians,Colossians,1 Thessalonians,2 Thessalonians,1 Timothy,2 Timothy,Titus,Philemon,Hebrews,James,1 Peter,2 Peter,1 John,2 John,3 John,Jude,Revelation'.split(','),
+	);
+	const RE = /^((?:[123] )?[A-Z][a-z]+(?: of [A-Z][a-z]+)?) (\d[\d:,\-–; ]*(?: to \d[\d:]*)?)\.?$/;
+	const h = [...document.querySelectorAll('.sl-markdown-content h2')].find((x) => /key scripture references/i.test(x.textContent ?? ''));
+	if (h) {
+		let el: Element | null = (h.closest('.sl-heading-wrapper') ?? h).nextElementSibling;
+		while (el && !/^H2$/.test(el.tagName) && !el.querySelector?.('h2')) {
+			el.querySelectorAll('li > strong:first-child').forEach((s) => {
+				const text = (s.textContent ?? '').trim();
+				const m = RE.exec(text);
+				if (!m || !BOOKS.has(m[1])) return;
+				const ref = (m[1] + ' ' + m[2].replace(/ to /, '-')).replace(/\s+/g, ' ').trim();
+				const a = document.createElement('a');
+				a.href = 'https://www.biblegateway.com/passage/?version=BSB&search=' + encodeURIComponent(ref);
+				a.rel = 'noopener';
+				a.target = '_blank';
+				a.className = 'theo-scripture-link';
+				a.title = 'Read ' + ref + ' (BSB) on Bible Gateway';
+				a.textContent = s.textContent ?? '';
+				s.textContent = '';
+				s.appendChild(a);
+			});
+			el = el.nextElementSibling;
+		}
+	}
+</script>

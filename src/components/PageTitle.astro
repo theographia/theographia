@@ -5,6 +5,17 @@ import { verses } from '../lib/verses';
 
 const entry = Astro.locals.starlightRoute?.entry;
 const id: string = entry?.id ?? '';
+const words = isArticleBody(entry?.body);
+function isArticleBody(b?: string) {
+	if (!b) return 0;
+	return b
+		.split('## Selected Bibliography')[0]
+		.replace(/\[\^[^\]]+\]/g, '')
+		.replace(/\]\([^)]*\)/g, ']')
+		.split(/\s+/)
+		.filter(Boolean).length;
+}
+const minutes = Math.max(1, Math.round(words / 220));
 const isHome = Astro.url.pathname === '/';
 const isArticle = id.includes('/') && !isDivisionIndex(id) && loadIndex().some((r) => r.title === entry?.data?.title);
 ---
@@ -31,4 +42,4 @@ const isArticle = id.includes('/') && !isDivisionIndex(id) && loadIndex().some((
 ) : (
 	<Default {...Astro.props}><slot /></Default>
 )}
-{isArticle && <p class="theo-tagline">From Theographia, the scholarly Christian encyclopedia</p>}
+{isArticle && <p class="theo-tagline">From Theographia, the scholarly Christian encyclopedia<span class="theo-readtime"> · About {minutes} min read ({words.toLocaleString('en-US')} words)</span></p>}

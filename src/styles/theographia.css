@@ -1110,3 +1110,33 @@ h4,
 .theo-keyterms[hidden] {
 	display: none;
 }
+
+/* Reading time, scripture links, related-article cards, timeline */
+.theo-readtime { opacity: 0.8; }
+.theo-scripture-link { text-decoration: underline dotted; text-underline-offset: 3px; }
+.theo-scripture-link:hover { text-decoration-style: solid; }
+.sl-markdown-content .sl-heading-wrapper:has(> #related-articles) + p + ul {
+	list-style: none;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+	gap: 0.6rem;
+}
+.sl-markdown-content .sl-heading-wrapper:has(> #related-articles) + p + ul > li {
+	margin: 0;
+	padding: 0.55rem 0.8rem;
+	border: 1px solid var(--sl-color-hairline);
+	border-left: 3px solid var(--sl-color-accent);
+	border-radius: 4px;
+	background: var(--sl-color-bg-nav);
+}
+.sl-markdown-content .sl-heading-wrapper:has(> #related-articles) + p + ul > li:not(:has(a)) { opacity: 0.65; border-left-color: var(--sl-color-hairline); }
+.theo-timeline { list-style: none; padding: 0 0 0 1.1rem; margin: 1.5rem 0; border-left: 2px solid var(--sl-color-accent); }
+.theo-timeline li { position: relative; display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.8rem; margin: 0 0 1rem; padding: 0; }
+.theo-timeline li::before { content: ''; position: absolute; left: -1.5rem; top: 0.55rem; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--sl-color-accent); }
+.theo-tl-year { font-weight: 700; color: var(--sl-color-accent-high); font-variant-numeric: tabular-nums; }
+@media print {
+	.theo-term { border-bottom: 0; }
+	.theo-keyterms, .theo-tip { display: none !important; }
+	.sl-markdown-content .sl-heading-wrapper:has(> #related-articles) + p + ul { display: block; }
+}
