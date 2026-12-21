@@ -110,7 +110,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
 - John Calvin
-- Martin Luther
+- [Martin Luther](/historical-figures-and-councils/martin-luther/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 
 ## Selected Bibliography

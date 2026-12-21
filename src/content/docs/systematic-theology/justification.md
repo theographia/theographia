@@ -103,7 +103,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Atonement](/systematic-theology/atonement/)
 - Letter to the Galatians
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
-- Martin Luther
+- [Martin Luther](/historical-figures-and-councils/martin-luther/)
 
 ## Selected Bibliography
 
