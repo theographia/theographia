@@ -10,7 +10,7 @@ The first five books of the Bible tell one continuous story, from the [creation]
 
 The Pentateuch also contains the laws that govern the life of Israel. Its story, which begins with the creation of the world, has a clear shape: God creates the world and the human race, calls Abraham and promises him descendants and a land, rescues Abraham's descendants from slavery in Egypt, makes a [covenant](/biblical-studies/covenant-in-the-bible/) with them at Mount Sinai, and leads them through the wilderness to the border of Canaan. Jews and Christians have read these books as the foundation of their faith, though they read them in different ways.
 
-This article gives an overview of the contents, the themes, the interpretation, and the main questions of modern scholarship. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and Old Testament (Hebrew Bible). It describes each tradition as it understands itself and separates what traditions teach from what historians and literary scholars say about the text.
+This article gives an overview of the contents, the themes, the interpretation, and the main questions of modern scholarship. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). It describes each tradition as it understands itself and separates what traditions teach from what historians and literary scholars say about the text.
 
 ## Core Concepts
 
@@ -78,10 +78,6 @@ The two creation accounts show what is meant. Genesis 1:1-2:3 tells of creation 
 
 Since the 1970s, many scholars have questioned the hypothesis, and there is no longer a consensus. Some propose that the Pentateuch grew by the addition of shorter blocks of material, or that a later editor supplemented one main narrative, and many date the sources or the editing later than Wellhausen did. Others defend revised forms of the theory, and Joel Baden's *The Composition of the Pentateuch* is a recent argument that the older source approach still best explains the evidence. Orthodox Jewish and conservative Christian scholars defend the Mosaic authorship of the Pentateuch, or at least a Mosaic core of laws and narrative, with later additions and editing. They point to the Egyptian background of parts of the story and to the statements in the text that Moses wrote. Roman Catholic teaching, in the Constitution *Dei Verbum*, encourages the study of the literary forms and circumstances of the biblical books, and Catholic scholars take part in the critical debate. The article on Scripture and Its Authority describes how different traditions understand the relation of inspiration and human authorship. Jean Louis Ska's *Introduction to Reading the Pentateuch* gives a Catholic scholar's overview of the history of study.[^baden-composition][^ska-pentateuch]
 
-### Where things stand
-
-Scholars agree that the Pentateuch is a composite work that reached its present form over a long time, and that Jewish and Christian traditions have long read it as the foundation of their faith, but they disagree about how it was composed, how early its material is, and how far it is history. Traditional communities hold to Mosaic authorship in some form, and critical scholars debate the documentary hypothesis and its rivals. The answers matter because the five books shape how Jews and Christians understand God, covenant, and law, and every account of their origin affects how they are read.
-
 ### The question of history
 
 Another question is how far the Pentateuch is history in the modern sense. Jewish and Christian tradition has generally taken it as an account of real events, though a number of traditions have also read the opening chapters in other ways. Historians and archaeologists study the evidence for the periods it describes. There is wide agreement that the stories of the patriarchs and of the exodus cannot be confirmed from outside sources in the form in which they are told, and no Egyptian text records the departure of the Israelites. There is also evidence of Semitic peoples living in Egypt in the second millennium BC, and some scholars have compared the laws, and the form of Deuteronomy, with ancient Near Eastern law collections and treaties. Scholars therefore differ widely. Some hold that the stories are largely later literary creations that carry memories and beliefs of the people who told them, some that they preserve an older historical core, and some that they are substantially accurate. Whatever the view of history, scholars generally agree that the Pentateuch has been the foundation of the identity of Israel and of Judaism from at least the time after the exile. The Pentateuch is also set in the ancient world and shares features with other ancient literature, such as flood stories and law collections, which the planned articles on the biblical world discuss.
@@ -108,6 +104,10 @@ The passages below are among those most often cited in the study of the Pentateu
 - **Deuteronomy 34.** The death of Moses.
 - **Luke 24:44.** The Law of Moses, the Prophets, and the Psalms as the Scriptures that speak of Christ.
 
+## Where Things Stand
+
+Scholars agree that the Pentateuch is a composite work that reached its present form over a long time, and that Jewish and Christian traditions have long read it as the foundation of their faith, but they disagree about how it was composed, how early its material is, and how far it is history. Traditional communities hold to Mosaic authorship in some form, and critical scholars debate the documentary hypothesis and its rivals. The answers matter because the five books shape how Jews and Christians understand God, covenant, and law, and every account of their origin affects how they are read.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -115,6 +115,8 @@ The passages below are among those most often cited in the study of the Pentateu
 - [Creation](/systematic-theology/creation/)
 - [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
 - [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
+- [Biblical Canon](/biblical-studies/biblical-canon/)
+- [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/)
 
 ## Selected Bibliography
 

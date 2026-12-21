@@ -42,10 +42,6 @@ Several questions run through the whole history.
 - **Mission and culture.** Christianity has moved across languages and cultures, and each movement has led to translation, adaptation, and sometimes conflict.
 - **Faith and reason.** Christians have sought to relate their beliefs to philosophy, science, and the arts, with varied results.
 
-### Where things stand
-
-Historians and the churches agree on the main turning points of the story, from the first Jewish followers of Jesus to the shift of Christianity's center toward Africa, Latin America, and Asia. They differ on how to interpret them: Catholic and Orthodox accounts stress continuity, Protestant accounts stress recovery, and historians weigh the evidence without those commitments. The difference matters because the same event, such as the conversion of Constantine or the Reformation, can look very different depending on who tells it, and the article is meant to let each account be heard on its own terms.
-
 ## Historical Context
 
 **Origins in the first century.** Christianity began with the followers of Jesus after his crucifixion in Roman Judea. The New Testament presents the early movement as spreading outward from Jerusalem, and the [book of Acts](/biblical-studies/acts-of-the-apostles/) frames that growth with a commission given before Jesus's ascension:
@@ -87,6 +83,10 @@ The passages below are among those often cited in accounts of the church's begin
 - **Acts 1:8.** The commission to bear witness from Jerusalem to the ends of the earth.
 - **Acts 11:26.** The first use of the name "Christians" at Antioch.
 - **Revelation 7:9.** A multitude from every nation, tribe, people, and tongue.
+
+## Where Things Stand
+
+Historians and the churches agree on the main turning points of the story, from the first Jewish followers of Jesus to the shift of Christianity's center toward Africa, Latin America, and Asia. They differ on how to interpret them: Catholic and Orthodox accounts stress continuity, Protestant accounts stress recovery, and historians weigh the evidence without those commitments. The difference matters because the same event, such as the conversion of Constantine or the Reformation, can look very different depending on who tells it, and the article is meant to let each account be heard on its own terms.
 
 ## Related Articles
 

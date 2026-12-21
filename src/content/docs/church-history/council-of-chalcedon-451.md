@@ -78,10 +78,6 @@ Official dialogues in the twentieth and twenty-first centuries between the Orien
 3. **Was the dispute mostly about words?** Many modern scholars and church dialogues say that the language of "nature" had different senses for different parties. Others hold that real questions about the unity of Christ were at stake.
 4. **Who was at fault for the division?** Church historians of different traditions differ, and the older polemical accounts are now often corrected by shared historical research.
 
-### Where things stand
-
-The churches that accept the Definition agree on its core: Christ is one person, fully God and fully human, and the council did not explain how the two natures are united. The Oriental Orthodox hold that Christ is fully God and fully human as well, and official dialogues have in many cases found the same faith behind different words, but the churches have not been reunited. Whether the Definition was a faithful balance or a product of imperial pressure, and how much of the quarrel was about words, remains open, and the answer shapes how the fifteen-century division is judged.
-
 ## Historical Context
 
 **Before Chalcedon.** The path from Nicaea to Chalcedon is set out above. It cannot be understood without the struggle between the sees of Alexandria and Constantinople for influence, and without the role of the emperors in calling the councils. Cyril of Alexandria had defeated Nestorius, and Dioscorus tried to continue his policy.[^davis-councils][^meyendorff-imperial]
@@ -90,7 +86,7 @@ The churches that accept the Definition agree on its core: Christ is one person,
 
 **Later councils.** The Third Council of Constantinople (680-681) condemned monothelitism, the teaching that Christ has only one will, and affirmed two wills, in harmony, and it is understood by the Catholic and Eastern Orthodox churches as drawing out the consequences of Chalcedon. See [Ecumenical Councils](/church-history/ecumenical-councils/).[^davis-councils]
 
-**The [Middle Ages](/church-history/medieval-christianity/) and after.** The Definition became part of the faith of the churches of the West and of the Byzantine world, and the Reformers of the sixteenth century affirmed it. In the modern period, historical study of the councils and of the sources that remain in Greek, Latin, and Syriac has given a richer account of the debates, and has been one basis of the ecumenical dialogues between the churches. See Catholic Church (Catholicism) and Eastern Orthodox Church.[^pelikan-ct1]
+**The [Middle Ages](/church-history/medieval-christianity/) and after.** The Definition became part of the faith of the churches of the West and of the Byzantine world, and the Reformers of the sixteenth century affirmed it. In the modern period, historical study of the councils and of the sources that remain in Greek, Latin, and Syriac has given a richer account of the debates, and has been one basis of the ecumenical dialogues between the churches. See [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/) and [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/).[^pelikan-ct1]
 
 ## Key Scripture References
 
@@ -100,14 +96,19 @@ The churches that accept the Definition agree on its core: Christ is one person,
 - **Philippians 2:6-11.** Christ in the form of God who took the form of a servant.
 - **1 Timothy 2:5.** One mediator between God and men, the man Christ Jesus.
 
+## Where Things Stand
+
+The churches that accept the Definition agree on its core: Christ is one person, fully God and fully human, and the council did not explain how the two natures are united. The Oriental Orthodox hold that Christ is fully God and fully human as well, and official dialogues have in many cases found the same faith behind different words, but the churches have not been reunited. Whether the Definition was a faithful balance or a product of imperial pressure, and how much of the quarrel was about words, remains open, and the answer shapes how the fifteen-century division is judged.
+
 ## Related Articles
 
-- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
+- [Christology](/systematic-theology/christology/)
+- [Incarnation](/systematic-theology/incarnation/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
-- [Trinity](/systematic-theology/trinity/)
+- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
-- Hypostatic Union
+- [Trinity](/systematic-theology/trinity/)
 
 ## Selected Bibliography
 

@@ -74,10 +74,6 @@ The Catholic *Catechism* calls such arguments "proofs for the existence of God" 
 - **Is it faithful to the gospel?** Barth's objection is that natural theology makes God an object that we can know by our own powers, instead of the one who makes himself known in Christ.
 - **Science and religion.** Some critics hold that the natural sciences have made arguments from the design of living things unnecessary, while others hold that the findings of science, such as the origin of the universe and the fine-tuning of its laws, provide new material for natural theology.
 
-### Where things stand
-
-Christians agree that creation says something about its Creator, since the Bible says so, and the traditions treat natural theology as a real question and not an idle one. They differ on how much human reason can know of God, on whether the classical arguments are sound, and on whether sin leaves any place for such arguments in Christian theology. The disagreement matters because it governs how reason and revelation are related, and whether knowledge of God from creation can prepare a hearer for the gospel or only leaves people without excuse.
-
 ## Historical Context
 
 **The ancient world.** Greek philosophers, among them Plato, Aristotle, and the Stoics, reasoned about the divine from the order of the cosmos, and the [early church](/church-history/early-christianity-first-third-centuries/) had to decide what to take from them. Some Christian writers, such as Justin Martyr in the second century, held that the truth found among the philosophers was a partial sharing in the divine Word, while others, like Tertullian, were more wary of Greek philosophy, though he also appealed to the witness of creation and of the soul. The fathers regularly used Romans 1 and Acts 17 and drew on Greek thought in stating the doctrine of God.[^kelly-ecd][^chadwick-early]
@@ -104,13 +100,19 @@ The passages below are among those most cited in discussions of natural theology
 - **Acts 17:22-31.** Paul's speech in Athens.
 - **Wisdom 13:1-9.** Reasoning from the beauty of creation to its maker (reference only).
 
+## Where Things Stand
+
+Christians agree that creation says something about its Creator, since the Bible says so, and the traditions treat natural theology as a real question and not an idle one. They differ on how much human reason can know of God, on whether the classical arguments are sound, and on whether sin leaves any place for such arguments in Christian theology. The disagreement matters because it governs how reason and revelation are related, and whether knowledge of God from creation can prepare a hearer for the gospel or only leaves people without excuse.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
+- [Revelation](/systematic-theology/revelation/)
+- [General and Special Revelation](/systematic-theology/general-and-special-revelation/)
+- [Creation](/systematic-theology/creation/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
-- [General and Special Revelation](/systematic-theology/general-and-special-revelation/)
-- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 
 ## Selected Bibliography
 
