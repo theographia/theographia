@@ -1,0 +1,134 @@
+---
+title: Pentecostal and Charismatic Christianity
+description: An introduction to Pentecostal and Charismatic Christianity, the movements that stress the present work of the Holy Spirit in baptism in the Spirit, spiritual gifts, healing, and prophecy, covering their roots in the holiness and revival movements, the Azusa Street revival, the main Pentecostal families, the charismatic renewal in older churches, worldwide growth, and the questions on which Christians differ about them.
+id: "THG-0551"
+---
+
+## Quick Summary
+
+Pentecostal and Charismatic Christianity is the name for a cluster of movements that give central place to the experience of the Holy Spirit and to the gifts of the Spirit, such as speaking in tongues, prophecy, and healing, which they believe to be given to the church today as they were in the New Testament. Pentecostal churches arose from the revivals of the early twentieth century, and Charismatic Christians are those in older churches and independent groups who share these emphases, especially since the 1960s.[^anderson-pentecostalism][^synan-holiness-pentecostal] Taken together, they are the fastest-growing part of world Christianity in the last century, with great strength in Africa, Latin America, and Asia, and they are also the subject of strong disagreement among other Christians.[^cox-fire][^jenkins-next-christendom] This article presents the movements in their own terms and notes where others differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+
+## Core Concepts
+
+### Terms
+
+Three terms are often used and should be kept apart.[^anderson-pentecostalism]
+
+- **Pentecostal** (or "classical Pentecostal") names the churches that came out of the revivals beginning about 1900, such as the Assemblies of God, the Church of God in Christ, the Church of God (Cleveland, Tennessee), the Pentecostal Holiness Church, and the Foursquare Church, together with their counterparts and offshoots on every continent.
+- **Charismatic** names the renewal that began in the 1960s among Catholics, Anglicans, Lutherans, Presbyterians, and others, who received experiences and gifts like those of the Pentecostals but stayed in their own churches. The word comes from the Greek *charisma*, "gift of grace." See the planned article on Charismatic Renewal.
+- **Neo-charismatic** or "independent" is used by scholars of the many newer networks and churches, often founded after 1970, that share the emphases but are not part of the older Pentecostal denominations or of the renewal within them.
+
+Scholars often use the single phrase "Pentecostal and Charismatic" or the word "renewalist" for all three, and many prefer to speak of "Pentecostalisms" in the plural, because of the great variety of the movement.[^anderson-pentecostalism][^hollenweger-pentecostalism]
+
+### Baptism in the Holy Spirit
+
+The central teaching of classical Pentecostalism is that there is an experience of the Holy Spirit, called "baptism in the Holy Spirit," by which believers are filled with the Spirit and given power for witness and service. Pentecostals take it from the story of the day of Pentecost, when the first believers were filled with the Spirit and spoke in other tongues:
+
+> When the day of Pentecost came, they were all together in one place. Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting. They saw tongues like flames of fire that separated and came to rest on each of them. And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
+>
+> Acts 2:1-4 (BSB)
+
+and from Jesus' promise just before his ascension:
+
+> But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”
+>
+> Acts 1:8 (BSB)
+
+Most classical Pentecostals teach that this baptism is distinct from conversion and follows it, and many teach that speaking in tongues is the "initial physical evidence" of it, as the Assemblies of God does in its Statement of Fundamental Truths, though some bodies, such as the Foursquare Church, do not make it a requirement.<sup class="theo-needed">source needed</sup> Many other Christians, including most Catholics, Orthodox, Lutherans, Reformed, and Baptists, teach that believers receive the Holy Spirit at conversion or in baptism, and that the New Testament does not require a separate experience of Spirit baptism, and they take the stories of Acts to describe unique events in the founding of the church. Catholic charismatics have often described the experience as a "release" of the Spirit already given in baptism and confirmation, while many Protestant charismatics describe a distinct experience after conversion.[^synan-holiness-pentecostal][^anderson-pentecostalism] See [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and the planned articles on Baptism in the Holy Spirit and Work of the Holy Spirit in Salvation.
+
+### Gifts of the Spirit
+
+Pentecostal and Charismatic Christians hold that the gifts of the Spirit listed by Paul continue in the church:
+
+> Now to each one the manifestation of the Spirit is given for the common good. To one there is given through the Spirit the message of wisdom, to another the message of knowledge by the same Spirit, to another faith by the same Spirit, to another gifts of healing by that one Spirit, to another the working of miracles, to another prophecy, to another distinguishing between spirits, to another speaking in various tongues, and to still another the interpretation of tongues. All these are the work of one and the same Spirit, who apportions them to each one as He determines.
+>
+> 1 Corinthians 12:7-11 (BSB)
+
+Their worship therefore leaves room for prayer for healing, for words of prophecy and of knowledge, and for speaking and singing in tongues, and they report many experiences of healing and of guidance. Other Christians have taken different positions. Some, called cessationists, hold that the "sign gifts," such as tongues, prophecy, and miraculous healing, were given to establish the apostolic church and have ceased; this view has been held by many Reformed and Baptist Christians, for example the Presbyterian B. B. Warfield, and by many dispensationalists, though other Reformed and Baptist Christians are continuationists. Others, including most Catholics and Orthodox outside the charismatic movements, hold that God still works miracles and heals, but they do not look to the gifts as the Pentecostals do, and they test claims of miracle by the church's teaching and discipline.[^cox-fire][^wacker-heaven-below] Pentecostals too stress that gifts are to be tested and used for the good of the church, and they cite Paul's own words:
+
+> So, my brothers, be eager to prophesy, and do not forbid speaking in tongues. But everything must be done in a proper and orderly manner.
+>
+> 1 Corinthians 14:39-40 (BSB)
+
+See the planned articles on Gifts of the Holy Spirit and Discernment of Spirits.
+
+### The full gospel and the Spirit-filled life
+
+Early Pentecostals summarized their message as the "full gospel": Jesus Christ as Savior, as the one who baptizes in the Holy Spirit, as healer, and as coming king. In the holiness bodies it also included Christ as sanctifier. Pentecostals have stressed prayer for the sick, and many teach that healing is provided for in the work of Christ, though they disagree about how this is to be understood and about why some are not healed. They have also stressed the soon return of Christ, and the sense that the outpouring of the Spirit is a sign of the last days, which they find in the words of Joel as Peter applied them at Pentecost:
+
+> And afterward, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your old men will dream dreams, your young men will see visions. Even on My menservants and maidservants, I will pour out My Spirit in those days.
+>
+> Joel 2:28-29 (BSB)
+
+Most Pentecostals hold the Trinity, the deity of Christ, and salvation by grace through faith as conservative evangelical Protestants do, though Oneness Pentecostals differ on the Trinity and some groups differ on salvation, and Pentecostals have regarded the Bible as the supreme authority.[^anderson-pentecostalism] See [Eschatology](/systematic-theology/eschatology/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+
+### Worship and life
+
+Pentecostal worship is expressive and participatory: lively music, spontaneous prayer aloud, testimony, preaching, prayer at the altar, and the exercise of gifts by members, and not only by clergy. It has drawn from African American, European, and many other forms of spirituality, and in each region it has taken local forms.[^wacker-heaven-below][^cox-fire] The movement has been notable for its use of lay leadership and for the place that women have had as preachers, evangelists, and founders. Many Pentecostal bodies, among them the Assemblies of God and the Foursquare Church, ordain women, while others, such as the Church of God in Christ, do not ordain women as pastors.<sup class="theo-needed">source needed</sup> Pentecostal churches have often been strong among the poor and among migrants, and in many places they run schools, clinics, and other works of service.[^jenkins-next-christendom]
+
+## Historical Context
+
+**Roots.** Pentecostalism grew from several sources: the Wesleyan holiness movement of the nineteenth century, which taught that there is a second blessing of holiness after conversion, as described in [Wesleyan and Methodist Traditions](/denominations-and-traditions/wesleyan-and-methodist-traditions/); the Keswick teaching on the Spirit-filled life; the movements for divine healing; the expectation of the soon return of Christ; and the revivals of the late nineteenth and early twentieth centuries, among them the Welsh revival of 1904-1905 and awakenings in India.[^synan-holiness-pentecostal][^hollenweger-pentecostalism] It also drew on African American Christianity, with its tradition of ecstatic worship and testimony.[^wacker-heaven-below] See the planned article on Holiness Movement.
+
+**Topeka and Azusa Street.** In January 1901, at a Bible school in Topeka, Kansas, led by the holiness teacher Charles F. Parham, a student, Agnes Ozman, spoke in tongues, and Parham taught that speaking in tongues is the sign of baptism in the Spirit.<sup class="theo-needed">source needed</sup> One of Parham's students in Houston, William J. Seymour, an African American holiness preacher, carried the teaching to Los Angeles, where, beginning in April 1906, meetings at the Apostolic Faith Mission on Azusa Street drew people of many races and from many countries, and reports of them were spread by visitors and by a newspaper. The Azusa Street revival is commonly regarded as the beginning of the worldwide movement, though scholars point out that similar revivals took place elsewhere, in India, Wales, and Korea, and Pentecostal outpourings in Chile, and that Pentecostalism had several centers from the start.[^anderson-pentecostalism][^hollenweger-pentecostalism][^synan-holiness-pentecostal] See the planned articles on The Azusa Street Revival (1906), Origins of Modern Pentecostalism, and William J. Seymour.
+
+**Spread and division.** Within a few years the movement reached Europe, Latin America, Africa, and Asia. In Chile a Methodist pastor, Willis Hoover, led a Pentecostal revival in Valparaiso in 1909, and in Brazil, the Swedish-born missionaries Gunnar Vingren and Daniel Berg began the work in 1911 that became the Assemblies of God of Brazil.<sup class="theo-needed">source needed</sup> Early Pentecostalism included believers of different races, but the movement in the United States divided largely along racial lines in the decades that followed. The Assemblies of God was formed in 1914, and the Church of God in Christ, a Black body founded by Charles H. Mason, became the largest African American Pentecostal church. In 1994, white and Black Pentecostal leaders in North America dissolved the white Pentecostal Fellowship of North America, founded in 1948, and formed a new interracial body, the Pentecostal/Charismatic Churches of North America, in an act that they called the "Memphis Miracle."<sup class="theo-needed">source needed</sup> The Pentecostal churches also divided over doctrine. Wesleyan-holiness Pentecostals taught three stages (conversion, entire sanctification, baptism in the Spirit), and the "Finished Work" teaching of William Durham, adopted by the Assemblies of God, taught that sanctification begins at conversion and is progressive.<sup class="theo-needed">source needed</sup> A further family, the Oneness Pentecostals, arose about 1913 to 1916 and holds that the one God is Jesus, revealed as Father, Son, and Spirit, rather than three persons, and they baptize in the name of Jesus. Trinitarian Christians, including most Pentecostals, hold that this departs from the doctrine of the Trinity, and Oneness Pentecostals reply that they hold the teaching of the New Testament; see [Trinity](/systematic-theology/trinity/) and the planned articles on Classical Trinitarian Pentecostalism and Oneness Pentecostalism.[^synan-holiness-pentecostal][^anderson-pentecostalism]
+
+**The charismatic renewal.** In 1960, Dennis Bennett, an Episcopal priest in Van Nuys, California, spoke publicly of his experience of the Spirit, and the renewal soon spread among Episcopalians, Lutherans, and Presbyterians. In 1967 it came to Catholics, beginning at a retreat of students and faculty from Duquesne University in Pittsburgh, and the Catholic Charismatic Renewal spread rapidly in many countries.<sup class="theo-needed">source needed</sup> The South African-born Pentecostal minister David du Plessis became a bridge to the older churches and to the ecumenical movement, though the Assemblies of God withdrew his ministerial credentials in 1962 over it, and Catholics and Pentecostals have held a dialogue since 1972.<sup class="theo-needed">source needed</sup> In the 1980s, the "Third Wave," associated with groups such as the Vineyard, brought similar teaching into evangelical churches that did not use the word "Pentecostal." See the planned articles on Charismatic Renewal and Charismatic Christianity.[^synan-holiness-pentecostal]
+
+**Global growth.** In the second half of the twentieth century, Pentecostal and charismatic churches grew rapidly, especially in Latin America, sub-Saharan Africa, and parts of Asia, where they number in the hundreds of millions, and in the United States and Europe among migrant communities.[^jenkins-next-christendom][^cox-fire]<sup class="theo-needed">source needed</sup> Large Pentecostal churches have been built in South Korea, Brazil, and Nigeria, among other countries. Scholars give many reasons: the movement's appeal to the poor, its use of local languages and music, its emphasis on healing and on the power of God in daily life, and its use of lay leaders and new media. See [Global Christianity](/church-history/global-christianity/) and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).
+
+**Disputed questions.** Within the movement and among other Christians there are several controversies. Pentecostals themselves differ about speaking in tongues as the necessary evidence of Spirit baptism, about the Trinity, and about the place of women and of the old holiness standards of dress and conduct. Many Christians outside it have doubted that the gifts of the New Testament have continued in the form that Pentecostals describe, have questioned particular claims of healing and prophecy, and have criticized the emotionalism, or the authority, of some leaders. The "prosperity gospel" or "Word of Faith" teaching, which holds that God gives health and wealth to those who have faith and give generously, has been taken up in some Pentecostal and charismatic churches, and has been strongly criticized by many Pentecostals and many other Christians as contrary to the gospel, while its defenders say that it expresses God's goodness and meets the needs of the poor.[^cox-fire][^anderson-pentecostalism] See [Christian Ethics](/systematic-theology/christian-ethics/).
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Acts 2:1-4.** The day of Pentecost, the model for Pentecostal and charismatic renewal.
+- **Acts 1:8.** The promise of power for witness.
+- **1 Corinthians 12:7-11.** The manifestation of the Spirit and the gifts.
+- **Joel 2:28-29.** The promise of the outpouring of the Spirit.
+- **1 Corinthians 14:39-40.** Prophecy and tongues, to be used in order.
+- **Acts 8:14-17, 10:44-46, 19:1-7.** Other accounts in Acts of the coming of the Spirit.
+- **Galatians 5:22-23.** The fruit of the Spirit.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Wesleyan and Methodist Traditions](/denominations-and-traditions/wesleyan-and-methodist-traditions/)
+- [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
+- Work of the Holy Spirit in Salvation
+- [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
+- Baptism in the Holy Spirit
+- Gifts of the Holy Spirit
+- The Azusa Street Revival (1906)
+- Origins of Modern Pentecostalism
+- Charismatic Renewal
+- Classical Trinitarian Pentecostalism
+- Oneness Pentecostalism
+- William J. Seymour
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**History and theology**
+
+- Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
+- Synan, Vinson. *The Holiness-Pentecostal Tradition: Charismatic Movements in the Twentieth Century*. Grand Rapids: Eerdmans, 1997.
+- Hollenweger, Walter J. *Pentecostalism: Origins and Developments Worldwide*. Peabody, MA: Hendrickson, 1997.
+- Wacker, Grant. *Heaven Below: Early Pentecostals and American Culture*. Cambridge, MA: Harvard University Press, 2001.
+- Cox, Harvey. *Fire from Heaven: The Rise of Pentecostal Spirituality and the Reshaping of Religion in the Twenty-first Century*. Reading, MA: Addison-Wesley, 1995.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^anderson-pentecostalism]: Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
+[^synan-holiness-pentecostal]: Synan, Vinson. *The Holiness-Pentecostal Tradition: Charismatic Movements in the Twentieth Century*. Grand Rapids: Eerdmans, 1997.
+[^hollenweger-pentecostalism]: Hollenweger, Walter J. *Pentecostalism: Origins and Developments Worldwide*. Peabody, MA: Hendrickson, 1997.
+[^wacker-heaven-below]: Wacker, Grant. *Heaven Below: Early Pentecostals and American Culture*. Cambridge, MA: Harvard University Press, 2001.
+[^cox-fire]: Cox, Harvey. *Fire from Heaven: The Rise of Pentecostal Spirituality and the Reshaping of Religion in the Twenty-first Century*. Reading, MA: Addison-Wesley, 1995.
+[^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
