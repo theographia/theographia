@@ -1041,3 +1041,7 @@ h4,
 .sl-markdown-content .theo-box > .sl-heading-wrapper + ul {
 	margin-top: 0.3rem !important;
 }
+
+.sl-markdown-content .theo-banner{margin:1rem 0 1.25rem;border:1px solid var(--sl-color-hairline);border-radius:6px;overflow:hidden;background:var(--sl-color-black)}
+.sl-markdown-content .theo-banner img{display:block;width:100% !important;height:clamp(110px,18vw,200px) !important;object-fit:cover;object-position:center;margin:0;filter:brightness(.9) sepia(.15)}
+.sl-markdown-content .theo-banner figcaption{font-size:.78rem;color:var(--sl-color-gray-3);padding:.4rem .75rem}
