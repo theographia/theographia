@@ -74,11 +74,13 @@ A fuller account is given in [Eastern Orthodox Church](/denominations-and-tradit
 
 #### The Oriental Orthodox churches
 
-The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of the [Council of Chalcedon](/church-history/council-of-chalcedon-451/), and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^odcc][^ware-orthodox]
+The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of the [Council of Chalcedon](/church-history/council-of-chalcedon-451/), and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^odcc][^ware-orthodox] A fuller account is given in [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/).
 
 #### The Church of the East
 
-The Church of the East grew in the Persian Empire and spread across Asia. It did not accept the Council of Ephesus (431) and is often, though disputed by its members, labeled "Nestorian." Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in communion with Rome.[^odcc]
+The Church of the East grew in the Persian Empire and spread across Asia. It did not accept the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) and is often, though disputed by its members, labeled "Nestorian." Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in communion with Rome.[^odcc]
+
+A fuller account is given in [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
 
 #### The Protestant churches
 
@@ -89,7 +91,7 @@ Protestant Christianity arose from the sixteenth-century Reformation and is not 
 - **Anglican**, arising from the Church of England, which holds a middle place between Catholic and Protestant traditions in its own self-understanding, and is now the worldwide Anglican Communion.
 - **Anabaptist**, including Mennonite and Amish churches, which practice believers' baptism and stress discipleship and separation from state power.
 
-Later movements added further families: **Baptist** churches, **Methodist** and Wesleyan churches, the holiness movement, **Pentecostal and charismatic** churches, and numerous evangelical and non-denominational congregations. Many Protestant bodies belong to national or world councils, and others stand apart from them.
+Later movements added further families: **Baptist** churches, **Methodist** and Wesleyan churches, the holiness movement, **Pentecostal and charismatic** churches, and numerous evangelical and non-denominational congregations. Many Protestant bodies belong to national or world councils, and others stand apart from them. A fuller account is given in [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
 
 #### Other groups and independent churches
 

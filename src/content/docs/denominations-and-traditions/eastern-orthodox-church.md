@@ -14,7 +14,7 @@ The Orthodox understand themselves as the continuation of the church of the apos
 
 ### Names
 
-The word *Orthodox* comes from Greek words that mean right belief and right worship or glory. "Eastern Orthodox" is used to distinguish these churches from the Oriental Orthodox churches (the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches), which did not accept the Council of Chalcedon, and which are described in the planned article on the Oriental Orthodox Churches (see also [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)). The Orthodox commonly call themselves the Orthodox Church, or the Orthodox Catholic Church, using *catholic* in the sense of the whole church. "Greek Orthodox" refers, strictly, to the Greek-speaking churches, though it is sometimes used of all of them.[^ware-orthodox]
+The word *Orthodox* comes from Greek words that mean right belief and right worship or glory. "Eastern Orthodox" is used to distinguish these churches from the Oriental Orthodox churches (the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches), which did not accept the Council of Chalcedon, and which are described in [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/) (see also [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)). The Orthodox commonly call themselves the Orthodox Church, or the Orthodox Catholic Church, using *catholic* in the sense of the whole church. "Greek Orthodox" refers, strictly, to the Greek-speaking churches, though it is sometimes used of all of them.[^ware-orthodox]
 
 ### A communion of self-governing churches
 

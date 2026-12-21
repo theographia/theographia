@@ -16,7 +16,7 @@ The council also deposed Dioscorus, the bishop of Alexandria, and it passed cano
 
 The councils of Nicaea (325) and Constantinople (381) had confessed that the Son is fully God and of one substance with the Father. The next question was how, in the one Jesus Christ, divinity and humanity are related. The two main schools of theological thought in the East, centered in Alexandria and Antioch, tended to answer in different ways. Alexandrian writers emphasized the unity of Christ, the one Word of God who became flesh. Antiochene writers emphasized that his humanity is real and complete and was not absorbed by his divinity. Historians caution that these are broad tendencies and not fixed parties.[^kelly-ecd][^pelikan-ct1]
 
-At the Council of Ephesus (431), the teaching associated with Nestorius, the bishop of Constantinople, who was understood to separate the divine and the human in Christ, was condemned under the leadership of Cyril of Alexandria, and the council affirmed that Mary may be called the *Theotokos*, the God-bearer. In 433, Cyril and John of Antioch reached an agreement, called the Formula of Union, which spoke of two natures united in one Christ. Many in both camps were not satisfied.[^kelly-ecd]
+At the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/), the teaching associated with Nestorius, the bishop of Constantinople, who was understood to separate the divine and the human in Christ, was condemned under the leadership of Cyril of Alexandria, and the council affirmed that Mary may be called the *Theotokos*, the God-bearer. In 433, Cyril and John of Antioch reached an agreement, called the Formula of Union, which spoke of two natures united in one Christ. Many in both camps were not satisfied.[^kelly-ecd]
 
 The new dispute arose in Constantinople. Eutyches, an elderly monastic leader, who opposed Nestorius, was understood by his opponents to teach that after the union the humanity of Christ was absorbed into the divinity, so that Christ was of one nature, and not of the same nature as other human beings. Flavian, the patriarch of Constantinople, condemned Eutyches at a local synod in 448. The Emperor Theodosius II, who was supported by Dioscorus of Alexandria, called a second council at Ephesus in 449, which restored Eutyches and deposed Flavian, who died soon afterward. Pope Leo I, who had sent a letter to Flavian setting out his view of the matter, known as the *Tome*, did not have it read at the council, and later described the council as a "brigandage" (*latrocinium*), from which the name "Robber Council" comes. The council of 449 is not counted as ecumenical by any church.[^kelly-ecd][^davis-councils][^frend-monophysite]
 
@@ -61,7 +61,7 @@ The council issued a number of canons on church discipline, on monks and clergy,
 
 Many Christians in Egypt and Syria, and later in Armenia and elsewhere, did not accept the Definition. They held to a formula of Cyril of Alexandria that speaks of one nature of God the Word incarnate, and they saw in "two natures" a concession to Nestorius. They are often called "Monophysite" ("one-nature") by their opponents, a name that the Oriental Orthodox themselves do not accept, because it suggests the view of Eutyches that they also reject. They hold that Christ is fully God and fully human, that the divinity and humanity are united without mixture, and that there is one nature of the incarnate Word, a position that scholars often call miaphysite. The Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches belong to this family.[^frend-monophysite][^odcc]
 
-Official dialogues in the twentieth and twenty-first centuries between the Oriental Orthodox churches and the Eastern Orthodox and the Catholic churches have in many cases concluded that the two sides share the same faith in Christ and that the differences are in large part questions of the meaning of words, though the churches have not been reunited and some questions of authority and of the later councils remain.<sup class="theo-needed">source needed</sup> See the planned article on the Oriental Orthodox Churches.
+Official dialogues in the twentieth and twenty-first centuries between the Oriental Orthodox churches and the Eastern Orthodox and the Catholic churches have in many cases concluded that the two sides share the same faith in Christ and that the differences are in large part questions of the meaning of words, though the churches have not been reunited and some questions of authority and of the later councils remain.<sup class="theo-needed">source needed</sup> See [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/).
 
 ### Disputed questions
 
@@ -94,7 +94,7 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Oriental Orthodox Churches
+- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
 - Hypostatic Union
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Trinity](/systematic-theology/trinity/)
