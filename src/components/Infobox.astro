@@ -14,12 +14,10 @@ const catUrl = `/category/${slugify(row.category)}/`;
 const subUrl = `/category/${slugify(row.category)}/${slugify(row.subcategory)}/`;
 const lists = [
 	{ label: 'Read first', items: row.prerequisites },
-	{ label: 'Related', items: row.related },
 ].filter((l) => l.items.length);
 ---
 
 <aside class:list={['theo-infobox', { 'theo-infobox-inline': inline }]} aria-label="Article information">
-	<div class="theo-infobox-title">{row.title}</div>
 	{image && (
 		<figure class="theo-infobox-image">
 			<img src={`/images/articles/${image.file}`} alt={image.caption} />
@@ -30,20 +28,6 @@ const lists = [
 	)}
 	<table>
 		<tbody>
-			{div && (
-				<tr>
-					<th scope="row">Division</th>
-					<td><a href={`/${div.slug}/`}>{div.label}</a></td>
-				</tr>
-			)}
-			<tr>
-				<th scope="row">Category</th>
-				<td><a href={catUrl}>{row.category}</a></td>
-			</tr>
-			<tr>
-				<th scope="row">Topic</th>
-				<td><a href={subUrl}>{row.subcategory}</a></td>
-			</tr>
 			<tr>
 				<th scope="row">Article ID</th>
 				<td>{row.id}</td>
