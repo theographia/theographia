@@ -8,7 +8,7 @@ id: "THG-0001"
 
 Christian theology is the disciplined, reasoned study of Christian belief. It asks what [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) teaches about God and about everything else in relation to God: [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), [salvation](/systematic-theology/salvation-soteriology/), the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), the church, and the end of all things. It also asks how those teachings are known, how they fit together, and how they bear on worship, ethics, and daily life.
 
-Christians have practiced theology from the apostolic age to the present, and they have not always agreed on how it should be done. Almost all traditions treat the Bible as the primary witness to God's self-disclosure in Israel and in Jesus Christ. They differ on how [Scripture](/systematic-theology/scripture-and-its-authority/) relates to church tradition, to the [creeds](/systematic-theology/creeds-of-the-early-church/) and councils, to human reason, and to present experience. Those differences account for much of the variety among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), [Protestant](/denominations-and-traditions/protestant-christianity/), and other Christian communities.
+Christians have practiced theology from the apostolic age to the present, and they have not always agreed on how it should be done. Most traditions treat the Bible as the primary witness to God's self-disclosure in Israel and in Jesus Christ. They differ on how [Scripture](/systematic-theology/scripture-and-its-authority/) relates to church tradition, to the [creeds](/systematic-theology/creeds-of-the-early-church/) and councils, to human reason, and to present experience. Those differences account for much of the variety among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), [Protestant](/denominations-and-traditions/protestant-christianity/), and other Christian communities.
 
 This article describes the subject as a whole. It gives the main sources and methods of theology, its branches, a short history, and the questions on which traditions differ. Each topic named here has, or will have, its own article.
 
@@ -55,7 +55,7 @@ Theology presupposes that God can be known, and most of the tradition holds that
 
 ### The main topics
 
-Theology is usually arranged around a set of topics, sometimes called loci. The order varies by author and tradition, but the following areas appear in nearly all treatments.
+Theology is usually arranged around a set of topics, sometimes called loci. The order varies by author and tradition, but the following areas appear in many treatments.
 
 - **God.** The existence, nature, and [attributes of God](/systematic-theology/doctrine-of-god/), and the doctrine of the [Trinity](/systematic-theology/trinity/): one God in three persons, Father, Son, and Holy Spirit. The Gospel of John opens with a statement that later Trinitarian and Christological doctrine takes as a starting point:
 
@@ -75,7 +75,7 @@ Theology is usually arranged around a set of topics, sometimes called loci. The 
 - **The [last things](/systematic-theology/eschatology/).** Death, resurrection, judgment, and the final state of creation, a subject called eschatology.
 - **Christian life and ethics.** How belief shapes conduct, vocation, and public life.
 
-The commission that ends the Gospel of Matthew joins several of these topics and shows why doctrine has always been tied to teaching and practice:
+The commission that ends the Gospel of Matthew joins several of these topics and shows why doctrine has been tied to teaching and practice:
 
 > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.
 >
@@ -138,7 +138,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and reference works for the topics above. Specific claims in this article about the history of doctrine rest on the general consensus of these works; chapter and page references are not given.
+The works below are standard introductions and reference works for the topics above. Specific claims in this article about the history of doctrine draw on these works; chapter and page references are not given.
 
 **Reference and surveys**
 

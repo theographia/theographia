@@ -16,7 +16,7 @@ This article describes the biblical hope, the traditional topics, and the main i
 
 ### The biblical hope
 
-The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment. Scholars name the emphasis in different ways. "Realized eschatology," associated with C. H. Dodd, stresses that the kingdom has arrived in Jesus's ministry. "Inaugurated eschatology," associated with Oscar Cullmann and George Eldon Ladd, holds that the kingdom has begun but is still to be consummated. Albert Schweitzer's "consistent eschatology" read Jesus as expecting an imminent end.
 
 The New Testament sets out the hope for the renewal of creation in vivid images.
 
@@ -58,19 +58,25 @@ The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the 
 
 The traditions agree that the final hope is life with God. Many understand it as life in a renewed creation and not only as a departure to a heavenly place, a view that has been emphasized in much recent biblical theology. On the destiny of those who reject God, the main positions are these.
 
-- **Eternal conscious punishment.** This has been the majority view in Catholic, Orthodox, and Protestant teaching, which holds that hell is a final and lasting state. The traditions differ in describing its nature.[^kelly-ecd]
-- **Annihilationism, or conditional immortality.** Some Christians, including some evangelical theologians, hold that the unrepentant will cease to exist, and that only those given eternal life will live forever.[^erickson-ct]
+- **Eternal conscious punishment.** This has been a long-standing view in Catholic, Orthodox, and Protestant teaching, which holds that hell is a final and lasting state. The traditions differ in describing its nature.[^kelly-ecd]
+- **Annihilationism and conditional immortality.** These are related but not identical. Annihilationism is the view that the unrepentant will finally cease to exist, whether at once or after a period of punishment. Conditional immortality is the view that the human soul is not immortal by nature and that eternal life is God's gift to those who are saved. Many who hold the second also hold the first. Some Christians, including some evangelical theologians, hold these views, and other traditions have rejected them.[^erickson-ct]
 - **Universal reconciliation.** Some Christians, in both ancient and modern times, hope or teach that God will in the end bring all to salvation. Origen is often named in this connection, and his views were later condemned. The Orthodox writer Gregory of Nyssa is also cited. The major churches have not accepted universalism as doctrine, though Catholic and Orthodox writers have spoken of the hope that all may be saved.
 
 ### Millennial views
 
 The book of Revelation speaks of a reign of Christ for a thousand years. Christians have interpreted this in several ways, and the views are usually grouped as follows.
 
-- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. This is the view of the Catholic and Orthodox churches and of the main [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions.[^erickson-ct]
+- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. It is the reading most often assumed in Catholic and Orthodox teaching, which have not defined a doctrine of the millennium; the Catechism of the Catholic Church (section 676) rejects forms of millenarianism. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions, such as the Augsburg Confession (article 17) and the Second Helvetic Confession (chapter 11), reject expectations of an earthly kingdom before the final resurrection.[^erickson-ct]
 - **Postmillennialism.** The gospel will bring a period of blessing on earth, and Christ will return after it.
-- **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.[^erickson-ct]
+- **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, an event they call the rapture, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.[^erickson-ct]
+
+The word "rapture" is not a biblical term. It comes from the Latin Vulgate's *rapiemur*, "we will be caught up," in 1 Thessalonians 4:17, quoted above. Christians agree that the passage describes the gathering of believers to Christ at his coming, and they differ on whether it is a separate event before the tribulation or part of a single return.
 
 Each view is held by serious interpreters who appeal to the same texts. Christians have often regarded the question as one on which they can disagree without dividing, while holding the central confession of Christ's return in common.
+
+### Disputed questions
+
+Beyond the millennium, Christians disagree about how Daniel and Revelation relate to history. Preterist readings take most of their visions to refer to events of the first century, such as the fall of Jerusalem in AD 70 or the conflict with Rome. Historicist readings see them as a sequence running through church history, a view common among the [Reformers](/church-history/protestant-reformation/). Futurist readings place most of them at the end of the age. Idealist readings treat them as symbols of recurring struggles between God and evil, not tied to particular events. Many interpreters combine elements of these approaches. Christians also differ on the state of the dead, on the nature of hell, and on whether the "tribulation" is future or past, and the traditions generally treat these as matters on which the central confession of Christ's return leaves room for disagreement.
 
 ## Historical Context
 
@@ -102,7 +108,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

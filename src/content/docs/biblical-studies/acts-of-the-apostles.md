@@ -32,7 +32,7 @@ A saying of the risen Jesus at the beginning of the book is often taken as its o
 >
 > Acts 1:8 (BSB)
 
-- **Jerusalem (chapters 1 to 7).** The ascension of Jesus, the choice of a replacement for Judas, the coming of the Spirit at Pentecost, the preaching of Peter and the other apostles, the common life of the believers, the arrest and trial of apostles before the Jewish council, and the death of Stephen, the first martyr.
+- **Jerusalem (chapters 1 to 7).** The ascension of Jesus, the choice of a replacement for Judas, the coming of the Spirit at Pentecost, the preaching of Peter and the other apostles, the common life of the believers, the arrest and trial of apostles before the Jewish council, and the death of Stephen, whom Christian tradition calls the first martyr.
 - **Judea, Samaria, and beyond (chapters 8 to 12).** The preaching of Philip in Samaria and to an Ethiopian official, the call of Saul, the visit of Peter to the Roman centurion Cornelius, and the first church of mixed Jewish and gentile believers at Antioch. The persecution under Herod Agrippa I, in which James the brother of John was killed, ends this part.
 - **To the ends of the earth (chapters 13 to 28).** The missionary journeys of Paul and his companions through Cyprus, Asia Minor, Macedonia, and Greece; the council at Jerusalem about gentile believers (chapter 15); Paul's arrest in Jerusalem, his hearings before Roman governors and King Agrippa II, and his voyage and shipwreck on the way to Rome. The book ends with Paul in Rome, preaching under guard.
 
@@ -60,13 +60,13 @@ The book's most prominent subject is the entry of non-Jews into the movement. Co
 >
 > Acts 11:26 (BSB)
 
-The question of what gentile believers must do is settled at Jerusalem, where the apostles and elders decide not to require circumcision, and they ask for a short list of abstentions:
+Acts presents the question of what gentile believers must do as settled at Jerusalem, where the apostles and elders decide not to require circumcision, and they ask for a short list of abstentions:
 
 > It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: You must abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality. You will do well to avoid these things. Farewell.
 >
 > Acts 15:28-29 (BSB)
 
-The meaning of this decree is discussed. Some scholars read it as ritual rules based on the commands for gentiles living among Israel, and others read it as moral rules, and the wording differs in some manuscripts.[^metzger-text][^keener-acts1] Many churches, including the Catholic and Orthodox, treat the meeting at Jerusalem as the model for the later councils of the church (see [Ecumenical Councils](/church-history/ecumenical-councils/)).
+The meaning of this decree is discussed. Some scholars read it as ritual rules based on the commands for gentiles living among Israel, and others read it as moral rules. The manuscripts differ: the so-called Western text omits "the meat of strangled animals" and adds a negative form of the golden rule, which favors the moral reading. Paul's own account of the Jerusalem meeting in Galatians 2 does not mention the decree.[^metzger-text][^keener-acts1] Many churches, including the Catholic and Orthodox, treat the meeting at Jerusalem as the model for the later councils of the church (see [Ecumenical Councils](/church-history/ecumenical-councils/)).
 
 ### Paul in Acts
 
@@ -86,7 +86,7 @@ In four places the narrative shifts from "they" to "we" (Acts 16:10-17; 20:5-15;
 
 ### Historical value
 
-Defenders of the book's accuracy point to its detailed references to the cities, officials, titles, and customs of the eastern Roman world, many of which have been confirmed by inscriptions and other evidence, and they argue that the author knew the places he described. Colin Hemer made a detailed case of this kind. Critics point to the speeches, to the differences from Paul's letters, and to the author's interest in presenting the church as united and harmonious, and they hold that these reflect the aims of a later writer. Most scholars take a middle path, treating Acts as a valuable source whose evidence should be weighed with the letters of Paul.[^hemer-acts][^keener-acts1]
+Defenders of the book's accuracy point to its detailed references to the cities, officials, titles, and customs of the eastern Roman world, many of which have been confirmed by inscriptions and other evidence, and they argue that the author knew the places he described. Colin Hemer made a detailed case of this kind. Critics point to the speeches, to the differences from Paul's letters, and to the author's interest in presenting the church as united and harmonious, and they hold that these reflect the aims of a later writer. Many scholars take a middle path, treating Acts as a valuable source whose evidence should be weighed with the letters of Paul.[^hemer-acts][^keener-acts1]
 
 ### The Jewish people in Acts
 
@@ -104,7 +104,7 @@ Acts has sometimes been read in ways that have harmed Jews, especially in its ac
 
 **The setting.** The events fall between about the year 30 and the early 60s, in the Roman Empire. Judea was under Roman rule, Jewish communities were spread through the empire, and Greek was the common language of cities. The movement spread along the roads and sea lanes of the eastern Mediterranean, often by way of synagogues and trading cities. Gallio, proconsul of Achaia, is mentioned at Corinth in Acts 18. He is known from an inscribed letter of the emperor Claudius at Delphi, which points to a term of office about 51 to 52 and is one of the fixed points used to date Paul's ministry, though the details are discussed.[^hemer-acts]
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** Acts is little quoted before Irenaeus, who made it central. He argued from it against Gnostic teachers and named Luke as its author, and by the end of the century it was received in the churches that were forming the New Testament canon (see [Biblical Canon](/biblical-studies/biblical-canon/) and Early Christianity (First–Third Centuries)).[^metzger-canon]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** Acts is seldom cited by name in the earliest Christian writings, and its use grows in the later second century. Irenaeus made it central. He argued from it against Gnostic teachers and named Luke as its author, and by the end of the century it was received in the churches that were forming the New Testament canon (see [Biblical Canon](/biblical-studies/biblical-canon/) and Early Christianity (First–Third Centuries)).[^metzger-canon]
 
 **Later periods.** The Fathers, among them John Chrysostom, wrote homilies on the book, and it was read in the churches in the season after Easter, as the Catholic lectionary still does.[^ccel-chrysostom-acts][^catholic-resources-acts] In the nineteenth century critical scholars, beginning with the Tübingen school of F. C. Baur, argued that Acts smoothed over conflict between the parties of Peter and Paul, while others, such as the archaeologist William Ramsay, defended its accuracy. The twentieth century saw detailed work on the speeches, the sources, and the theology of the book, which continues in the commentaries named below.[^hemer-acts][^fitzmyer-acts]
 
@@ -136,7 +136,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard commentaries and introductions for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard commentaries and introductions for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Commentaries**
 

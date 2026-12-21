@@ -104,7 +104,7 @@ In the [early church](/church-history/early-christianity-first-third-centuries/)
 >
 > Luke 24:44 (BSB)
 
-Monastic communities prayed the whole Psalter on a regular cycle (the Rule of Benedict in the sixth century sets it for each week), and the [Reformers](/church-history/protestant-reformation/) produced commentaries and metrical versions of the Psalms for congregational singing, among them the Genevan Psalter. Wisdom was read in Christian theology with attention to Christ. The portrait of Wisdom in Proverbs 8 became part of the debate about the Son of God in the fourth century, when Arius and his opponents argued about the sense of a verse in the Greek translation of that chapter, and the New Testament writers used the language of wisdom of Jesus. Gregory the Great's commentary on Job, written in the sixth century, was one of the most influential books of the [Middle Ages](/church-history/medieval-christianity/).[^odcc]
+Monastic communities prayed the whole Psalter on a regular cycle (the Rule of Benedict in the sixth century sets it for each week), and the [Reformers](/church-history/protestant-reformation/) produced commentaries and metrical versions of the Psalms for congregational singing, among them the Genevan Psalter. Wisdom was read in Christian theology with attention to Christ. The portrait of Wisdom in Proverbs 8 became part of the debate about the Son of God in the fourth century, when Arius and his opponents argued about the sense of a verse in the Greek translation of that chapter, and the New Testament writers used the language of wisdom of Jesus. Gregory the Great's commentary on Job, written in the sixth century, was an influential book of the [Middle Ages](/church-history/medieval-christianity/).[^odcc]
 
 The Old Testaments of Catholic and Orthodox churches also include the wisdom books of Sirach and the Wisdom of Solomon, which [Protestants](/denominations-and-traditions/protestant-christianity/) place among the [Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/). These are described in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/) and in Deuterocanonical Books and Apocrypha. The prophets, whose writings are largely poetic, are the subject of Old Testament Prophets.
 
@@ -140,7 +140,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and reference works. The general outline in this article rests on the consensus of these works, and where scholars disagree the article says so; chapter and page references are not given.
+The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **Hebrew poetry and wisdom**
 

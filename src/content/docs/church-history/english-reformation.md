@@ -92,7 +92,7 @@ All three articles are published and linked.
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The English Reformation**
 

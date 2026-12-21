@@ -6,7 +6,7 @@ id: "THG-0046"
 
 ## Quick Summary
 
-The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and by nearly all [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
+The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches, by the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), and by most [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
 
 The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
 
@@ -82,9 +82,11 @@ The council of Nicaea (325) responded to the dispute over Arius by affirming tha
 
 The Eastern and Western churches have emphasized different aspects of the doctrine, and scholars debate how great the difference is.
 
-- **Eastern emphasis.** Orthodox theology often starts from the three persons and understands the unity of God as grounded in the Father, who is the source of the Son and the Spirit. It emphasizes the mutual communion of the persons.[^ware-orthodox][^louth-eo]
-- **Western emphasis.** Western theology, following [Augustine](/historical-figures-and-councils/augustine-of-hippo/), often begins with the unity of the divine being and then considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
-- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and this issue has been one of the points of dispute between East and West.[^ware-orthodox] It is treated in its own article.
+- **Eastern emphasis.** Orthodox theology often speaks of the unity of God as grounded in the Father, who is the source of the Son and the Spirit, and it emphasizes the mutual communion of the persons.[^ware-orthodox][^louth-eo]
+- **Western emphasis.** Western theology, following [Augustine](/historical-figures-and-councils/augustine-of-hippo/), often gives more attention to the unity of the divine being and considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
+
+These are tendencies of emphasis, not a strict division. Both traditions confess one divine being in three persons, and the common picture that the East begins with the persons and the West with the unity has been criticized by recent historians of doctrine, who find the Cappadocians and Augustine closer to one another than that picture suggests.
+- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The addition appeared in Spain in the later sixth century (the Third Council of Toledo, 589, is the usual reference point), spread through the Frankish lands, and was adopted in the liturgy at Rome only in the early eleventh century, in 1014. It was made by local and regional authority and not by an ecumenical council. The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and the issue has been one of the points of dispute between East and West.[^ware-orthodox][^odcc] It is treated in its own article.
 
 ### Modern discussions
 
@@ -103,7 +105,7 @@ The Trinity is a point of difference between historic Christianity and several o
 
 ## Historical Context
 
-**The New Testament and the second and third centuries.** The first Christians gave Jesus a devotion that many scholars describe as worship, prayed to God by the Spirit, and they used triadic expressions for the faith. Writers of the second and early third centuries, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with the formula of one substance in three persons.[^kelly-ecd][^pelikan-ct1]
+**The New Testament and the second and third centuries.** Many scholars, among them Larry Hurtado, hold that the earliest Christians gave Jesus a devotion that included hymns, prayer, and baptism in his name, and that this arose within Jewish monotheism. Whether and how far to call this "worship", and how it related to the exaltation of a human or angelic agent of God, is debated. The early Christians also prayed to God by the Spirit and used triadic expressions for the faith. Writers of the second and early third centuries, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with a formula of one substance in three persons. His terms did not yet carry the technical meanings they later received: for example, his *persona* is not the later, more developed notion of a person, and the later Nicene vocabulary was worked out after him.[^kelly-ecd][^pelikan-ct1]
 
 **The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West, though the creed of 381 states the Spirit's place by saying that he is worshiped and glorified with the Father and the Son.[^kelly-ecd]
 
@@ -132,7 +134,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Doctrine and history**
 

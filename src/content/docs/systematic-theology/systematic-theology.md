@@ -52,7 +52,7 @@ In practice, the branches cannot be fully separated, and many writers work in mo
 
 Systematic theologians draw on several sources, and traditions give them different weights.
 
-- **Scripture** is for nearly all Christians the primary source and, for [Protestants](/denominations-and-traditions/protestant-christianity/), the final norm of doctrine. For Catholic and Orthodox theology, Scripture and the church's living tradition are received together.
+- **Scripture** is for most Christians the primary source and, for [Protestants](/denominations-and-traditions/protestant-christianity/), the final norm of doctrine. For Catholic and Orthodox theology, Scripture and the church's living tradition are received together.
 - **Tradition** includes the [creeds](/systematic-theology/creeds-of-the-early-church/), the decisions of councils, the liturgy, and the writings of the fathers and later teachers. See Creeds of the Early Church.
 - **Reason** is used to clarify concepts, to test arguments, and, in some traditions, to show what can be known of God apart from revelation.
 - **Experience** is given a larger role in some Protestant, [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and modern liberal theology, and in the contextual theologies that begin from a particular community's situation.
@@ -63,7 +63,7 @@ The traditions differ on how these sources relate. They also differ on who has t
 
 - **Catholic.** Catholic theologians distinguish theology from the teaching office of the church, the magisterium, which states doctrine authoritatively. The *Catechism of the Catholic Church*, promulgated in 1992, is a systematic summary of the faith in four parts: the profession of faith, the celebration of the Christian mystery (liturgy and the sacraments), life in Christ, and prayer. Medieval scholastic theology, above all that of Thomas Aquinas, is a major source of Catholic method, and Catholic theology was renewed in the twentieth century through study of the Bible and the fathers and through the Second Vatican Council.[^ccc][^odcc]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theologians have commonly stressed that theology is rooted in worship, prayer, and the experience of God in the life of the church, and that it is guided by the Scriptures, the fathers, and the councils. Many are wary of treating theology as a closed system, and they place weight on what cannot be fully put into words. There are Orthodox summaries of the faith, but the typical Orthodox presentation is less often a single comprehensive work than a study of the fathers and the liturgy.[^ware-orthodox][^louth-eo]
-- **Protestant.** The Reformation churches wrote confessions and catechisms and produced large works of theology in which Scripture is the supreme authority (Anglicans and Methodists also give tradition and reason a secondary place). [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), [Baptist](/denominations-and-traditions/baptist-traditions/), [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/), and Pentecostal writers have each produced their own systematic works, and evangelical theology has stressed the authority and sufficiency of Scripture.[^erickson-ct]
+- **Protestant.** The Reformation churches wrote confessions and catechisms and produced large works of theology in which Scripture is the supreme authority ([Anglicans](/denominations-and-traditions/anglican-communion/) and [Methodists](/denominations-and-traditions/wesleyan-and-methodist-traditions/) also give tradition and reason a secondary place). [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), Anglican, [Baptist](/denominations-and-traditions/baptist-traditions/), Wesleyan, and Pentecostal writers have each produced their own systematic works, and evangelical theology has stressed the authority and sufficiency of Scripture.[^erickson-ct]
 - **Modern and contextual.** From the nineteenth century some theologians have rebuilt systematic theology around religious experience, history, or the questions of modern culture. In the twentieth century, liberation, Black, feminist, and other contextual theologians argued that all theology is shaped by the situation of those who write it, and they wrote systematic theology from the standpoint of the poor, the oppressed, and the churches of Africa, Asia, and Latin America.[^odcc]
 
 ### Criticisms and disputes
@@ -131,7 +131,7 @@ Published articles are linked.
 
 ## Selected Bibliography
 
-The works below are standard introductions, reference works, and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions, reference works, and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Introductions and reference**
 

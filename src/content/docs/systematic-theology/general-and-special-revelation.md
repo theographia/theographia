@@ -8,7 +8,7 @@ id: "THG-0008"
 
 Christians have long distinguished two ways in which God makes himself known. *General revelation* is his self-disclosure to all people, at all times and places, through the created world, the human conscience, and the course of history. *Special revelation* is his self-disclosure to particular people at particular times, in the events and words of the history of Israel and, for Christians, above all in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and in the Scriptures that bear witness to it.[^allison-baker-dict][^holman-concise-dict]
 
-Nearly all Christians accept some form of the distinction, and they differ about how the two are related: whether general revelation gives knowledge that human reason can use on its own, how far [sin](/systematic-theology/sin/) damages it, whether it can lead to [salvation](/systematic-theology/salvation-soteriology/), and whether it has any independent standing apart from Christ. This article describes the distinction and its biblical basis, the views of the main traditions, and the disputed questions. It builds on [Revelation](/systematic-theology/revelation/), which treats the whole doctrine, and on [Christian Theology](/systematic-theology/christian-theology/), and it is closely related to [Natural Theology](/apologetics-and-philosophy/natural-theology/).
+Most Christians accept some form of the distinction, and they differ about how the two are related: whether general revelation gives knowledge that human reason can use on its own, how far [sin](/systematic-theology/sin/) damages it, whether it can lead to [salvation](/systematic-theology/salvation-soteriology/), and whether it has any independent standing apart from Christ. This article describes the distinction and its biblical basis, the views of the main traditions, and the disputed questions. It builds on [Revelation](/systematic-theology/revelation/), which treats the whole doctrine, and on [Christian Theology](/systematic-theology/christian-theology/), and it is closely related to [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 
 ## Core Concepts
 
@@ -115,7 +115,7 @@ Published articles are linked.
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Revelation in theology**
 

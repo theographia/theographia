@@ -8,7 +8,7 @@ id: "THG-0003"
 
 Christians receive the Bible as Scripture: a collection of writings that has a unique place in the life, worship, and teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). The doctrine of Scripture asks what that means. It deals with how the books came to be written under God's guidance (inspiration), in what sense they are authoritative, whether and in what way they are free from error, how clearly they speak, and how they relate to church tradition and teaching authority.
 
-Nearly all Christian traditions confess that the Bible is God's word in some real sense and that it is the church's primary witness to God's revelation in Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They disagree about the details. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching holds that Scripture and Sacred Tradition together form one deposit of the word of God, authoritatively interpreted by the church's teaching office. Orthodox churches read Scripture within the living tradition of the church. [Protestant](/denominations-and-traditions/protestant-christianity/) churches generally hold that Scripture is the final norm for faith and practice and that all other authorities are subordinate to it, though they apply this principle in different ways. Some modern theologians use other language, speaking of Scripture as a witness to revelation rather than as revelation itself.
+Most Christian traditions confess that the Bible is God's word in some real sense and that it is the church's primary witness to God's revelation in Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They disagree about the details. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching holds that Scripture and Sacred Tradition together form one deposit of the word of God, authoritatively interpreted by the church's teaching office. Orthodox churches read Scripture within the living tradition of the church. [Protestant](/denominations-and-traditions/protestant-christianity/) churches generally hold that Scripture is the final norm for faith and practice and that all other authorities are subordinate to it, though they apply this principle in different ways. Some modern theologians use other language, speaking of Scripture as a witness to revelation rather than as revelation itself.
 
 This article sets out the main elements of the doctrine and the principal points of agreement and difference. The question of which books are in the Bible is treated in the article on [Biblical Canon](/biblical-studies/biblical-canon/), and the methods by which Scripture is read are treated in [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/).
 
@@ -122,7 +122,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

@@ -19,7 +19,7 @@ The Oriental Orthodox hold that Christ is fully God and fully human, and they ex
 ### The churches
 
 - **The Coptic Orthodox Church of Alexandria,** in Egypt, which is led by the Pope of Alexandria. It traces its origin to the evangelist Mark, according to its tradition, and it is the largest Christian community in the Middle East. The Copts speak Arabic today, and the liturgy uses the Coptic language, the last stage of the ancient Egyptian language, together with Arabic.[^binns-orthodox]
-- **The Ethiopian Orthodox Tewahedo Church,** the largest of the family. Christianity came to the kingdom of Aksum in the fourth century, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) long received its chief bishop from Alexandria. It became autocephalous in the twentieth century. The word *Tewahedo* means "made one" and expresses the teaching of the unity of Christ. The Book of Acts tells of an Ethiopian official who had come to Jerusalem to worship and was baptized, and the church sees in him a sign of the early presence of Christianity in Africa:
+- **The Ethiopian Orthodox Tewahedo Church,** the largest of the family by most estimates. Christianity came to the kingdom of Aksum in the fourth century, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) long received its chief bishop from Alexandria. It became autocephalous in the twentieth century. The word *Tewahedo* means "made one" and expresses the teaching of the unity of Christ. The Book of Acts tells of an Ethiopian official who had come to Jerusalem to worship and was baptized, and the church sees in him a sign of the early presence of Christianity in Africa:
 
   > So he started out, and on his way he met an Ethiopian eunuch, a court official in charge of the entire treasury of Candace, queen of the Ethiopians. He had gone to Jerusalem to worship,
   >
@@ -96,7 +96,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The Oriental Orthodox churches**
 

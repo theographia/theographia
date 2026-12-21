@@ -71,7 +71,7 @@ Lutheran churches have ordained pastors who are called to preach and administer 
 
 **Worldwide Lutheranism.** Lutheran missionaries from Germany and the Nordic countries founded churches in Africa, India, and Asia during the eighteenth, nineteenth, and twentieth centuries, and several of these are now among the largest Lutheran churches. The Lutheran World Federation, a communion of churches, was founded in 1947. A large share of Lutherans now live in Africa and Asia. See [Global Christianity](/church-history/global-christianity/).[^jenkins-next-christendom]
 
-**Dialogue with other churches.** Lutherans have taken part in many ecumenical dialogues. Lutheran and Reformed churches in Europe came into fellowship in the Leuenberg Agreement (1973), and many Lutheran churches are in communion with [Anglican](/denominations-and-traditions/anglican-communion/) churches. The Joint Declaration on the Doctrine of Justification of 1999, signed by the Lutheran World Federation and the Catholic Church, declares that the mutual condemnations of the sixteenth century do not apply to the teaching set out in the Declaration, and that the churches hold a consensus on basic truths of justification. Some Lutheran theologians have criticized it, as have some Catholic theologians.
+**Dialogue with other churches.** Lutherans have taken part in many ecumenical dialogues. Lutheran and Reformed churches in Europe came into fellowship in the Leuenberg Agreement (1973), and many Lutheran churches are in communion with [Anglican](/denominations-and-traditions/anglican-communion/) churches. The Joint Declaration on the Doctrine of Justification of 1999, signed by the Lutheran World Federation and the Catholic Church, declares that the mutual condemnations of the sixteenth century do not apply to the teaching set out in the Declaration, and that the churches hold a consensus on basic truths of justification.[^lwf-jddj][^jddj-pccu] Some Lutheran theologians have criticized it, as have some Catholic theologians.
 
 **Disputed questions.** Lutherans differ among themselves about the ordination of women, about how the Bible is to be read, about relations with other Christians and the practice of open communion, and in recent decades about sexuality and marriage. Some Lutheran churches, such as the ELCA, have changed their practice on the ordination of those in same-sex relationships and have permitted pastors to bless or officiate at same-sex marriages where state law allows, and others, such as the Missouri Synod, have held to the traditional teaching. Some groups have left the ELCA over these matters. The articles on [Christian Ethics](/systematic-theology/christian-ethics/) and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) describe wider debates.
 
@@ -100,7 +100,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History and theology**
 
@@ -132,3 +132,5 @@ The works below are standard introductions and primary texts for the topics abov
 [^ccc]: Catholic Church. *Catechism of the Catholic Church*.
 [^wcc-stuttgart-1945]: World Council of Churches. [German church commemorates 1945 declaration](https://www.oikoumene.org/news/german-church-commemorates-1945-declaration-that-opened-the-door-to-reconciliation-with-former-enemies).
 [^elca-history]: Evangelical Lutheran Church in America. [History](https://www.elca.org/about-the-elca/who-we-are/history).
+[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).

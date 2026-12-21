@@ -68,7 +68,7 @@ The relation of faith and works is a central point of division. Paul teaches tha
 >
 > James 2:24 (BSB)
 
-Traditions interpret these texts in different ways, and the differences are often a matter of how the words *justify*, *faith*, and *works* are used. Protestants generally hold that James speaks of the evidence of faith and Paul of the ground of justification, and that genuine faith always produces good works. Catholic teaching holds that justification is by grace, through faith, and includes the renewal of the person, and that good works done in grace are meritorious by God's gift and contribute to growth in grace and to eternal life. The Orthodox tradition does not generally frame the matter in these terms, and speaks of salvation as a life of cooperation with God's grace. Many ecumenical dialogues have concluded that the churches' teachings on justification, as explained in each tradition's own terms, are closer than the historic polemics suggested. The 1999 Joint Declaration of the Lutheran World Federation and the Catholic Church is the best-known example.
+Traditions interpret these texts in different ways, and the differences are often a matter of how the words *justify*, *faith*, and *works* are used. Protestants generally hold that James speaks of the evidence of faith and Paul of the ground of justification, and that genuine faith always produces good works. Catholic teaching holds that justification is by grace, through faith, and includes the renewal of the person, and that good works done in grace are meritorious by God's gift and contribute to growth in grace and to eternal life. The Orthodox tradition does not generally frame the matter in these terms, and speaks of salvation as a life of cooperation with God's grace. Many ecumenical dialogues have concluded that the churches' teachings on justification, as explained in each tradition's own terms, are closer than the historic polemics suggested. The 1999 Joint Declaration of the Lutheran World Federation and the Catholic Church is the best-known example.[^lwf-jddj][^jddj-pccu]
 
 ### Election and free will
 
@@ -137,7 +137,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 
@@ -170,3 +170,5 @@ The works below are standard introductions and primary texts for the topics abov
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).

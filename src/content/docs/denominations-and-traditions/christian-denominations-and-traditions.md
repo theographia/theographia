@@ -10,7 +10,7 @@ Christians are organized in many churches. The word *denomination* is used mainl
 
 The main families are the Catholic Church, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches, the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) and its descendants, and the churches of the [Protestant Reformation](/church-history/protestant-reformation/) and their offshoots, which include [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), [Baptist](/denominations-and-traditions/baptist-traditions/), [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/), [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
 
-These families share a great deal. Nearly all confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is Lord, and honor the Bible. They differ on the nature of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and its authority, on the [sacraments](/systematic-theology/sacraments-and-ordinances/), on how [salvation](/systematic-theology/salvation-soteriology/) is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
+These families share a great deal. Most confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is Lord, and honor the Bible. They differ on the nature of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and its authority, on the [sacraments](/systematic-theology/sacraments-and-ordinances/), on how [salvation](/systematic-theology/salvation-soteriology/) is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
 
 ## Core Concepts
 
@@ -128,7 +128,7 @@ This article assumes the background given in [History of Christianity](/church-h
 
 ## Selected Bibliography
 
-The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Histories and reference**
 
