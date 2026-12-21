@@ -31,6 +31,8 @@ const divisionPictures: Record<string, string> = {
 	'apologetics-and-philosophy': 'THG-0001',
 	'denominations-and-traditions': 'THG-0503',
 };
+const divisionCount: Record<string, number> = {};
+for (const d of DIVISIONS) divisionCount[d.slug] = published.filter((p) => p.division === d.slug).length;
 const divisionText: Record<string, string> = {
 	'biblical-studies': 'The texts, their languages, and the methods used to read them.',
 	'systematic-theology': 'The doctrines of the church, set out in order.',
@@ -47,11 +49,6 @@ const dates = [
 	{ m: 12, d: 4, label: '4 December 1563', text: 'The Council of Trent closes.', title: 'Catholic Reformation and Council of Trent' },
 ].map((x) => ({ ...x, url: published.find((p) => p.title === x.title)?.url }));
 
-const clip = (t: string, n = 150) => {
-	if (t.length <= n) return t;
-	const cut = t.slice(0, n).replace(/\s+\S*$/, '').replace(/[,;:]$/, '');
-	return cut + '…';
-};
 const total = index.length;
 let recentList: { title: string; url: string; added: string }[] = [];
 try {
@@ -65,7 +62,7 @@ try {
 } catch (e) {}
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
-const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, description: clip(w.description), file: w.img.file, caption: w.img.caption }));
+const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, description: w.description, file: w.img.file, caption: w.img.caption }));
 ---
 
 {part === 'ribbon' && (
@@ -83,11 +80,12 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 		{DIVISIONS.map((d, i) => {
 			const img = images[divisionPictures[d.slug]];
 			return (
-				<a class="theo-div-card" href={`/${d.slug}/`}>
+				<a class={`theo-div-card theo-div-${d.slug}`} href={`/${d.slug}/`}>
 					{img && <img src={src(img.file)} alt={img.caption} loading="lazy" />}
 					<span class="theo-div-text">
 						<strong>{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}. {d.label}</strong>
 						<span>{divisionText[d.slug]}</span>
+						<span class="theo-div-count">{divisionCount[d.slug]} {divisionCount[d.slug] === 1 ? 'article' : 'articles'}</span>
 					</span>
 				</a>
 			);
@@ -96,29 +94,19 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 )}
 
 {part === 'featured' && (
-	<div class="theo-feature-wrap">
-		<div class="theo-box">
-			<h2>Featured article</h2>
-			<div id="theo-featured" class="theo-featured">
-				{candidates[0] && (
-					<>
-						<a href={candidates[0].url}><img src={src(candidates[0].file)} alt={candidates[0].caption} /></a>
-						<div>
-							<p><strong><a href={candidates[0].url}>{candidates[0].title}</a></strong></p>
-							<p>{candidates[0].description}</p>
-							<p class="theo-small"><a href={candidates[0].url}>Read the article</a></p>
-						</div>
-					</>
-				)}
-			</div>
-		</div>
-		<div class="theo-box">
-			<h2>Did you know</h2>
-			<ul id="theo-dyk">
-				{candidates.slice(1, 4).map((c) => (
-					<li><a href={c.url}>{c.title}</a>: {c.description}</li>
-				))}
-			</ul>
+	<div class="theo-box" id="theo-featured-box">
+		<h2>Featured article</h2>
+		<div id="theo-featured" class="theo-featured">
+			{candidates[0] && (
+				<>
+					<a href={candidates[0].url}><img src={src(candidates[0].file)} alt={candidates[0].caption} /></a>
+					<div>
+						<p><strong><a href={candidates[0].url}>{candidates[0].title}</a></strong></p>
+						<p>{candidates[0].description}</p>
+						<p class="theo-small"><a href={candidates[0].url}>Read the article</a></p>
+					</div>
+				</>
+			)}
 		</div>
 		<script type="application/json" id="theo-candidates" set:html={JSON.stringify(candidates)} />
 		<script is:inline>
@@ -127,21 +115,37 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 					var c = JSON.parse(document.getElementById('theo-candidates').textContent);
 					if (c.length < 2) return;
 					var day = Math.floor(Date.now() / 86400000);
-					var f = c[day % c.length];
+					var fi = day % c.length;
+					var f = c[fi];
 					var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); };
 					document.getElementById('theo-featured').innerHTML =
 						'<a href="' + esc(f.url) + '"><img src="/images/articles/' + esc(f.file) + '" alt="' + esc(f.caption) + '"></a>' +
 						'<div><p><strong><a href="' + esc(f.url) + '">' + esc(f.title) + '</a></strong></p><p>' + esc(f.description) +
 						'</p><p class="theo-small"><a href="' + esc(f.url) + '">Read the article</a></p></div>';
-					var html = '';
-					for (var i = 1; i <= 3; i++) {
-						var x = c[(day * 3 + i + 7) % c.length];
-						html += '<li><a href="' + esc(x.url) + '">' + esc(x.title) + '</a>: ' + esc(x.description) + '</li>';
+					var also = document.getElementById('theo-also');
+					if (also) {
+						var html = '';
+						for (var i = 1; i <= 4; i++) {
+							var x = c[(fi + i * 7) % c.length];
+							if (x === f) continue;
+							html += '<li><a href="' + esc(x.url) + '">' + esc(x.title) + '</a></li>';
+						}
+						also.innerHTML = html;
 					}
-					document.getElementById('theo-dyk').innerHTML = html;
 				} catch (e) {}
 			})();
 		</script>
+	</div>
+)}
+
+{part === 'also' && (
+	<div class="theo-box">
+		<h2>Also worth reading</h2>
+		<ul id="theo-also">
+			{candidates.slice(1).filter((_, i) => i % 7 === 0).slice(0, 4).map((c) => (
+				<li><a href={c.url}>{c.title}</a></li>
+			))}
+		</ul>
 	</div>
 )}
 
@@ -171,12 +175,14 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 
 {part === 'top' && (
 	<div class="theo-top">
+		<p class="theo-promise">Each article presents the major Christian traditions in their own terms, keeps what a church teaches apart from what historians can show, cites its sources, and says what remains uncertain.</p>
 		<button type="button" class="theo-bigsearch" id="theo-bigsearch">
 			<span>Search Theographia</span><kbd>Ctrl K</kbd>
 		</button>
 		<p class="theo-quick">
-			<a href="/all-articles/">All articles</a> · <a href="/category/theology-and-doctrine/">By category</a> · <a href="/random/">Random article</a> · <a href="#theo-recent">Recently added</a>
+			<a href="/all-articles/">All articles</a> · <a href="/category/theology-and-doctrine/">By category</a> · <a href="/random/">Random article</a>
 		</p>
+		<p class="theo-notice">Every article is drafted with AI and cites its sources, but none has yet had independent human review. <a href="/how-we-work/">How we work</a></p>
 		<script is:inline>
 			(function () {
 				try {
@@ -192,7 +198,7 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 )}
 
 {part === 'recent' && recentList.length > 0 && (
-	<div class="theo-box theo-box-wide" id="theo-recent">
+	<div class="theo-box" id="theo-recent">
 		<h2>Recently added</h2>
 		<ul>
 			{recentList.map((r) => (
@@ -204,8 +210,7 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 
 {part === 'bottom' && (
 	<div class="theo-bottom">
-		<p class="theo-count"><strong>{published.length}</strong> of {total} planned articles are published, and more are added every day.</p>
-		<p class="theo-about">Every article is drafted with AI, reviewed under a set of checks, and cites its sources in numbered notes. None has yet had independent human review, and each says what has not been verified. <a href="/how-we-work/">How we work</a></p>
+		<p class="theo-count"><strong>{published.length}</strong> of {total} planned articles are published, and more are added regularly. <a href="/how-we-work/">How we work</a></p>
 		<p class="theo-counter">
 			
 			<img src="https://hits.sh/theographia.pages.dev.svg?style=flat-square&label=visitors&color=2d6a3a&labelColor=0f1b16&extraCount=0" alt="Visitor counter" height="20" onerror="this.parentElement.style.display='none'" />

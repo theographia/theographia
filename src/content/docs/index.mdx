@@ -2,6 +2,8 @@
 title: Theographia
 description: A scholarly Christian encyclopedia covering biblical studies, systematic theology, church history, historical figures, and Christian philosophy.
 tableOfContents: false
+prev: false
+next: false
 ---
 
 import HomeShowcase from '../../components/HomeShowcase.astro';
@@ -12,9 +14,22 @@ import HomeShowcase from '../../components/HomeShowcase.astro';
   <HomeShowcase part="top" />
 </div>
 
-<HomeShowcase part="ribbon" />
-
 <div class="theo-main-grid">
+
+<div class="theo-box">
+
+## Start reading
+
+- [Christian Theology](/systematic-theology/christian-theology/): a first overview of the whole field
+- [History of Christianity](/church-history/history-of-christianity/): the story in outline
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/): how the Bible is studied
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/): the major churches
+
+</div>
+
+<HomeShowcase part="featured" />
+
+</div>
 
 <div class="theo-box theo-box-wide">
 
@@ -24,38 +39,11 @@ import HomeShowcase from '../../components/HomeShowcase.astro';
 
 </div>
 
-</div>
-
-<HomeShowcase part="featured" />
-
-<HomeShowcase part="recent" />
-
 <div class="theo-main-grid">
 
-<div class="theo-box">
+<HomeShowcase part="also" />
 
-## Start reading
-
-- [Christian Theology](/systematic-theology/christian-theology/)
-- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
-- [History of Christianity](/church-history/history-of-christianity/)
-- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
-- [Trinity](/systematic-theology/trinity/)
-- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
-
-</div>
-
-<div class="theo-box">
-
-## Browse
-
-- [All articles](/all-articles/)
-- [A random article](/random/)
-- [By category](/category/theology-and-doctrine/)
-
-Articles are being written division by division. Each article cites its sources in numbered notes and says plainly what has not been checked.
-
-</div>
+<HomeShowcase part="recent" />
 
 </div>
 

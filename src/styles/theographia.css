@@ -907,3 +907,137 @@ h4,
 	line-height: 1.4;
 	color: var(--theo-gold-bright);
 }
+
+/* Home page polish after review. */
+.theo-box > h2,
+.theo-box > .sl-heading-wrapper {
+	margin-bottom: 0 !important;
+}
+
+.theo-box > ul,
+.theo-box > .sl-heading-wrapper + ul {
+	margin-top: 0.5rem !important;
+}
+
+.theo-main-grid {
+	align-items: start;
+}
+
+.theo-main-grid > .theo-box,
+.theo-main-grid > * {
+	margin-bottom: 0;
+}
+
+.theo-box-wide {
+	margin: 1rem 0;
+}
+
+.theo-welcome .theo-notice {
+	font-size: 0.9rem;
+	margin: 0.7rem auto 0;
+	max-width: 40rem;
+	padding: 0.4rem 0.8rem;
+	border: 1px solid var(--sl-color-gray-5);
+	color: var(--sl-color-white);
+}
+
+.theo-small,
+.theo-box .theo-small,
+.theo-div-count {
+	font-size: 0.9rem;
+	color: var(--sl-color-gray-2);
+}
+
+.theo-div-count {
+	margin-top: 0.2rem;
+}
+
+.theo-div-card .theo-div-count {
+	font-style: italic;
+}
+
+.theo-div-historical-figures-and-councils img {
+	object-position: center 12%;
+}
+
+.theo-div-church-history img {
+	transform: scale(1.1);
+}
+
+.theo-div-card {
+	overflow: hidden;
+}
+
+.theo-quick a {
+	white-space: nowrap;
+}
+
+.theo-verse figcaption {
+	color: var(--sl-color-gray-2);
+	font-size: 0.9rem;
+}
+
+/* Home page: no Next pager. */
+.theo-home-title ~ * {
+	scroll-margin-top: 4rem;
+}
+
+.theo-counter {
+	color: var(--theo-gold);
+	background: var(--sl-color-black);
+	border: 1px solid var(--sl-color-gray-5);
+	font-family: var(--sl-font);
+}
+
+.theo-counter img {
+	filter: none;
+}
+
+@media (hover: none) {
+	.theo-bigsearch kbd {
+		display: none;
+	}
+}
+
+@media (max-width: 34rem) {
+	.theo-div-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.5rem;
+	}
+
+	.theo-div-card img {
+		height: 80px;
+	}
+
+	.theo-div-text strong {
+		font-size: 0.9rem;
+	}
+
+	.theo-div-text span {
+		font-size: 0.8rem;
+	}
+
+	.theo-featured {
+		flex-direction: column;
+	}
+}
+
+:root[data-theme='light'] .sidebar-content a[aria-current='page'] {
+	background: var(--sl-color-accent-low);
+	color: var(--sl-color-text-accent);
+}
+
+.theo-welcome .theo-promise {
+	font-size: 0.95rem;
+	max-width: 44rem;
+	margin: 0.6rem auto 0;
+	color: var(--sl-color-gray-1);
+}
+
+.sl-markdown-content .theo-box ul {
+	margin-top: 0.3rem !important;
+}
+
+.sl-markdown-content .theo-box > .sl-heading-wrapper + ul {
+	margin-top: 0.3rem !important;
+}

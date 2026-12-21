@@ -12,7 +12,7 @@ for (const p of sorted) groups.set(letter(p.title), [...(groups.get(letter(p.tit
 ---
 
 <StarlightPage frontmatter={{ title: 'All articles', description: 'Every published Theographia article, in alphabetical order.', tableOfContents: false }}>
-	<p>{published.length} of {total} planned articles are published. The rest are listed, unlinked, on the <a href="/category/theology-and-doctrine/">category pages</a>.</p>
+	<p>{published.length} of {total} planned articles are published. The rest are planned and not yet written; their titles are listed, without links, on the <a href="/category/theology-and-doctrine/">category pages</a>.</p>
 	<p class="theo-alpha-nav">
 		{[...groups.keys()].map((l) => <a href={`#letter-${l}`}>{l}</a>)}
 	</p>
