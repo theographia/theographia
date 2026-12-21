@@ -1,0 +1,154 @@
+---
+title: Historical Theology
+description: An introduction to historical theology, the study of how Christian beliefs have been formed, stated, disputed, and handed on from the apostles to the present, covering its aims and methods, its usual periods, the questions of tradition and the development of doctrine as the Catholic, Orthodox, and Protestant traditions understand them, and its relation to church history and systematic theology.
+id: "THG-0006"
+---
+
+## Quick Summary
+
+Historical theology is the study of how Christian teaching has taken shape over time. It asks how the beliefs of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) were stated, why they were stated as they were, who disputed them, and how they were received and changed in each period, from the apostles to the present. It differs from general [church history](/church-history/history-of-christianity/), which treats the whole life of the church, including its institutions, politics, and daily life, by concentrating on doctrine and on the thinkers and controversies that shaped it.[^mcgrath-historical-theology][^pelikan-ct1]
+
+Christians do not agree about what the history of doctrine shows. Some see a faithful growth of understanding, some a faithful preservation of an unchanging faith, some a decline from an earlier purity, and some a human story to be studied like any other. This article describes the discipline, its usual periods and methods, and the main ways in which the traditions understand tradition and change. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [Systematic Theology](/systematic-theology/systematic-theology/).
+
+## Core Concepts
+
+### What historical theology studies
+
+The subject matter is doctrine, the beliefs that the church teaches and confesses as the content of its faith. The historian Jaroslav Pelikan described doctrine as what the church believes, teaches, and confesses on the basis of the word of God, and he made the history of that teaching the subject of his five-volume *The Christian Tradition*.[^pelikan-ct1] Historical theology examines several kinds of evidence.
+
+- **Creeds and confessions.** Statements such as the [creeds of the early church](/systematic-theology/creeds-of-the-early-church/) and the confessions of [the Reformation](/church-history/protestant-reformation/) churches, which are collected in standard editions.[^pelikan-creeds][^schaff-creeds]
+- **Councils.** The decisions of the [ecumenical councils](/church-history/ecumenical-councils/) and of later synods, together with the debates and politics around them.
+- **Theological writings.** Treatises, commentaries on [Scripture](/systematic-theology/scripture-and-its-authority/), sermons, letters, and catechisms.
+- **Worship.** Liturgies, hymns, and prayers, which express and shape what a community believes.
+- **Controversies.** The disputes over the [Trinity](/systematic-theology/trinity/), the person of Christ, [grace](/systematic-theology/grace/), the [sacraments](/systematic-theology/sacraments-and-ordinances/), and the authority of Scripture, in which each side had to say clearly what it held.
+
+### The usual periods
+
+Teachers divide the history in different ways, and the boundaries are matters of convenience. A common scheme has four periods, and the periods are treated in the articles on [early Christianity](/church-history/early-christianity-first-third-centuries/), [medieval Christianity](/church-history/medieval-christianity/), the Reformation, and modern Christianity listed below.
+
+- **The patristic period (to about the fifth century).** The recognition of the [New Testament](/biblical-studies/new-testament/) canon, the creeds, and the doctrines of the Trinity and of the person of [Christ](/systematic-theology/christology/), through the work of the fathers and the first councils. See Early Christianity and [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/).
+- **The medieval period.** The development of scholastic theology in the Latin West, of Byzantine theology, including its monastic and liturgical strands, in the Greek East, and the growing division between East and West. See Medieval Christianity.
+- **The Reformation and post-Reformation period.** The sixteenth-century debates over [justification](/systematic-theology/justification/), the church, and the sacraments, the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) response at [Trent](/church-history/catholic-reformation-and-council-of-trent/), and the confessional orthodoxy of the next century. See Protestant Reformation.
+- **The modern period.** The questions raised by the Enlightenment, historical criticism, and science, and the theologies that responded to them. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/).
+
+### Tradition and the development of doctrine
+
+The central question of historical theology is how the teaching of the church today relates to the teaching of the apostles. The traditions answer in different ways. The following describes how each answers, not which answer is correct.
+
+- **Catholic.** The Catholic Church teaches that the apostolic faith is handed on in Scripture and in tradition together, under the guidance of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and the teaching office of the church. The Second Vatican Council's *Dei Verbum* says that the tradition which comes from the apostles develops in the church with the help of the Holy Spirit, that there is growth in the understanding of what has been handed down, and that this growth comes through the contemplation and study of believers, through their experience of spiritual realities, and through the preaching of the bishops.[^dei-verbum] John Henry Newman's *Essay on the Development of Christian Doctrine* (1845), which he wrote as he moved from the Church of England to the Catholic Church, argued that Christian doctrine grows as a living idea does, by an organic development that unfolds what was present from the beginning and can be distinguished from corruption. His seven "notes" were meant to tell a true development from a false one.[^odcc]
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/).** The Orthodox churches hold that the faith was given once for all and is preserved in the life of the church, in Scripture, the liturgy, the fathers, and the councils, and they generally speak of the church stating the one faith more fully when it is challenged, rather than of development in the Western sense, though some Orthodox theologians accept the word. They give a place of special weight to the seven councils that the Eastern Orthodox accept, and the Oriental Orthodox to the first three.[^ware-orthodox][^louth-eo]
+- **[Protestant](/denominations-and-traditions/protestant-christianity/).** The Reformers held that Scripture, not tradition, is the final norm, and that later teachings and practices must be judged by it. They did not reject history: [Luther](/historical-figures-and-councils/martin-luther/) and [Calvin](/historical-figures-and-councils/john-calvin/) quoted [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and other fathers extensively, affirmed the ancient Trinitarian and christological creeds, while judging the fathers by Scripture, and argued that they were restoring the teaching of the apostles and the fathers against medieval additions. Protestants differ among themselves on how much weight to give the confessions of their own traditions.[^calvin-inst-wjk][^macculloch-reformation]
+- **Restorationist.** Some movements, among them many [Anabaptists](/denominations-and-traditions/anabaptist-traditions/) and the churches that arose from the nineteenth-century restoration movements, hold that the church fell away from its New Testament pattern at an early date, often dated to the time of Constantine, and that the task is to restore it. See [Radical Reformation](/church-history/radical-reformation/) and [Restorationist Christianity](/denominations-and-traditions/restorationist-christianity/).
+- **Modern liberal.** In the nineteenth and twentieth centuries some historians and theologians, notably Adolf von Harnack, argued that the early church had overlaid the simple message of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) with Greek philosophical ideas, a thesis often called the Hellenization of Christianity. Many scholars have since qualified it, noting that Judaism in the Greek-speaking world was already deeply affected by Greek thought, and that the use of Greek terms does not by itself show a change in the content of the faith. Other writers have argued that using the language of the culture was a faithful way to state the gospel.[^pelikan-ct1][^kelly-ecd]
+
+An ancient test of faithful teaching is the rule of Vincent of Lérins, a fifth-century monk, who proposed that what the church holds is what has been believed everywhere, always, and by all. Writers in several traditions have appealed to it, and its application has been much discussed, since the church has not always had a single view on every question.[^odcc]
+
+### How historians work
+
+Historical theology uses the methods of other historical disciplines, with some special features.
+
+- **Reading in context.** A statement is read in the setting of the controversy and the language in which it was made. Words such as "person," "nature," "substance," and "faith" changed their meaning between periods, so that an ancient writer may be misread if his words are taken in a later sense.
+- **Avoiding hindsight.** The doctrines later accepted as orthodox were not always clear in earlier centuries, and historians try to describe the debates as the participants saw them. They also debate how far the categories of "orthodoxy" and "heresy" were clear in the earliest centuries, and they do not assume that either side in a dispute was acting in bad faith.[^kelly-ecd][^chadwick-early]
+- **Telling what a tradition teaches from what historians can show.** A church may hold that a doctrine was given by the apostles, while a historian can only trace when and how it was first stated. The two statements are different in kind, and neither displaces the other.
+- **Fair treatment of losers.** Many of the sources for rejected movements were written by their opponents, and historians read them with caution.
+- **Attention to reception.** The way a text or a council was received, and which parts were remembered, is part of the story of doctrine, and sometimes matters more than the original statement.
+
+### Why it matters
+
+Historical theology serves several purposes. It shows how the church's central teachings arose in response to real questions. It protects against supposing that the questions of one age are those of every age. It supplies the material that systematic theology draws upon. It also helps the churches to understand one another. For example, the 1999 Joint Declaration on the Doctrine of Justification, signed in 1999 by the Lutheran World Federation and the Catholic Church, and since adopted by the World [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/) Council, affirmed in substance by the [Anglican](/denominations-and-traditions/anglican-communion/) Consultative Council, and signed by the World Communion of [Reformed](/denominations-and-traditions/reformed-christianity/) Churches, followed decades of dialogue in which theologians and historians re-examined what each side had meant in the sixteenth century.[^lwf-jddj][^jddj-pccu]
+
+### Examples of historical work
+
+- **The Arian controversy and Nicaea.** Historians study how the fourth-century debate over the relation of the Son to the Father led to the councils of Nicaea (325) and Constantinople (381), and how long it took for their terms to be accepted. See [Trinity](/systematic-theology/trinity/) and [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).[^kelly-ecd]
+- **Chalcedon and its aftermath.** The definition of 451 is treated by most churches as the standard statement of the person of Christ, and the Oriental Orthodox churches did not accept it, though modern dialogues have found much of the difference to be one of wording. See Oriental Orthodox Churches.[^davis-councils][^frend-monophysite]
+- **Augustine and the Pelagian controversy.** The dispute over grace and free will in the early fifth century shaped later Western discussion of [sin](/systematic-theology/sin/) and grace. See Augustine of Hippo and [Grace](/systematic-theology/grace/).
+- **The Reformation debates.** Historians now study the many forms of the Reformation and the teaching on justification before Luther as well as after, so that the sixteenth-century positions are described more accurately than the older polemics allowed. See [Justification](/systematic-theology/justification/).
+
+## Historical Context
+
+**The discipline itself has a history.** Christian writers have always looked back at their predecessors. In the second to fourth centuries, writers such as Irenaeus and Eusebius collected the teachings and the records of earlier generations, and the fathers regularly appealed to the faith received from the apostles. After the Reformation, the churches wrote histories to show that their teaching was the faith of the early church, and Protestant and Catholic historians wrote competing accounts of the origins of the doctrines in dispute.[^chadwick-early][^odcc]
+
+**The nineteenth and twentieth centuries.** The rise of critical history in the nineteenth century made the history of doctrine a distinct field. Newman wrote on the development of doctrine, and Harnack wrote a large history of dogma which argued that dogma was a Greek growth on the gospel. The twentieth century saw both critical and constructive work. Pelikan's multivolume history of the development of doctrine appeared from 1971, and scholars in the Catholic *ressourcement* movement and in the Orthodox revival of patristic study returned to the fathers as living sources for theology. Alister McGrath's textbook and similar works introduced the subject to students in seminaries and universities.[^pelikan-ct1][^mcgrath-historical-theology][^odcc]
+
+**The present.** Historians now give far more attention to the churches of the East, to the Oriental Orthodox and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), and to Africa and Asia, as well as to women, laypeople, and ordinary believers, so that the older story centered on Europe and the great theologians has been widened. See Church of the East Tradition and [Global Christianity](/church-history/global-christianity/).[^moffett-asia1]
+
+## Key Scripture References
+
+The New Testament itself shows an awareness of handing on a received teaching, which later writers used when they discussed tradition. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+> For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
+>
+> 1 Corinthians 15:3-4 (BSB)
+
+> And the things that you have heard me say among many witnesses, entrust these to faithful men who will be qualified to teach others as well.
+>
+> 2 Timothy 2:2 (BSB)
+
+> Therefore, brothers, stand firm and cling to the traditions we taught you, whether by speech or by letter.
+>
+> 2 Thessalonians 2:15 (BSB)
+
+> Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints.
+>
+> Jude 1:3 (BSB)
+
+Catholic and Orthodox writers cite 2 Thessalonians 2:15 as evidence that the apostles passed on teaching by word as well as by letter and that the church holds both. Protestant writers observe that the verse speaks of what the apostles taught, and they hold that the apostolic teaching is now found in the New Testament. Other passages bearing on the subject include:
+
+- **Luke 1:1-4.** The Gospel writer's account of the tradition handed down from eyewitnesses.
+- **Acts 2:42.** The first believers devoted to the apostles' teaching.
+- **1 Corinthians 11:2 and 11:23.** Paul hands on what he received.
+- **Galatians 1:6-9.** A warning against another gospel.
+
+## Related Articles
+
+Published articles are linked.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Histories of doctrine**
+
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+
+**Creeds, councils, and confessions**
+
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
+
+**Tradition in the churches**
+
+- Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+[^schaff-creeds]: Schaff, Philip. [*The Creeds of Christendom*, vol. 1](https://www.ccel.org/ccel/schaff/creeds1.html). Christian Classics Ethereal Library.
+[^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+[^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
+[^frend-monophysite]: Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+[^moffett-asia1]: Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
+[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
