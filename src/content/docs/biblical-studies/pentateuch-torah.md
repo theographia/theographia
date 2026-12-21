@@ -56,7 +56,7 @@ In Judaism the Torah is the heart of Scripture. The Torah scroll is read aloud i
 
 ### The Law in Christian understanding
 
-Christians have received the Pentateuch as part of the Christian Bible and as the beginning of the story that leads to Christ. The New Testament speaks of "the Law of Moses" as part of the Scriptures that speak of Jesus:
+Christians have received the Pentateuch as part of the Christian Bible and as the beginning of the story that leads to Christ. The [New Testament](/biblical-studies/new-testament/) speaks of "the Law of Moses" as part of the Scriptures that speak of Jesus:
 
 > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
 >

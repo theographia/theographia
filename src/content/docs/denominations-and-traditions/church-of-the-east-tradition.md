@@ -8,7 +8,7 @@ id: "THG-0507"
 
 The Church of the East is the ancient Christian tradition that grew up in Mesopotamia and Persia, east of the Roman Empire, and carried the faith across Asia as far as India and China. Its language was Syriac, a form of Aramaic, and its theology was formed in the school of Antioch. It did not accept the condemnation of Nestorius at the Council of Ephesus (431), and so it has stood apart from the Catholic, Eastern Orthodox, and Oriental Orthodox churches. At its greatest extent, in the Middle Ages, it was one of the largest Christian bodies in the world, and it was reduced afterwards by war, persecution, and the collapse of its communities, to small groups in the Middle East and in the diaspora.[^moffett-asia1][^macculloch-history]
 
-The tradition is often called "Nestorian," a name that its members reject, because it ties them to a teacher whom they honor but whose teaching, they say, they do not hold in the form attributed to him. The present descendants of the church are the Assyrian Church of the East, the Ancient Church of the East, and, in communion with Rome, the Chaldean Catholic Church and the Syro-Malabar Catholic Church in India. This article describes the tradition's origins, teaching, worship, history, and present forms. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/).
+The tradition is often called "Nestorian," a name that its members reject, because it ties them to a teacher whom they honor but whose teaching, they say, they do not hold in the form attributed to him. The present descendants of the church are the Assyrian Church of the East, the Ancient Church of the East, and, in communion with Rome, the Chaldean [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and the Syro-Malabar Catholic Church in India. This article describes the tradition's origins, teaching, worship, history, and present forms. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/).
 
 ## Core Concepts
 
@@ -18,7 +18,7 @@ Scholars today generally call this tradition the Church of the East, or the East
 
 ### Origins
 
-Mesopotamia, the land of Babylon and Nineveh, was home to Jewish communities long before the time of Jesus, and the New Testament mentions people from the region among those who heard the apostles at Pentecost:
+Mesopotamia, the land of Babylon and Nineveh, was home to Jewish communities long before the time of Jesus, and the [New Testament](/biblical-studies/new-testament/) mentions people from the region among those who heard the apostles at Pentecost:
 
 > Parthians, Medes, and Elamites; residents of Mesopotamia, Judea and Cappadocia, Pontus and Asia, Phrygia and Pamphylia, Egypt and the parts of Libya near Cyrene; visitors from Rome, both Jews and converts to Judaism; Cretans and Arabs— we hear them declaring the wonders of God in our own tongues!”
 >

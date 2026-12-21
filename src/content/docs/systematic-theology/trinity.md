@@ -22,7 +22,7 @@ The doctrine starts from the confession of Israel, which Christians share:
 >
 > Deuteronomy 6:4-5 (BSB)
 
-The New Testament affirms this faith in one God and, at the same time, speaks of the Father, the Son, and the Spirit in ways that give each a divine role. The Trinity is the attempt to hold these two together.
+The [New Testament](/biblical-studies/new-testament/) affirms this faith in one God and, at the same time, speaks of the Father, the Son, and the Spirit in ways that give each a divine role. The Trinity is the attempt to hold these two together.
 
 ### Biblical basis
 
@@ -51,7 +51,7 @@ Christians point to several kinds of evidence in the New Testament.
   > John 14:16-17 (BSB)
 
 - **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of creation and the forgiveness of sins. The article on [Christology](/systematic-theology/christology/) describes these texts.
-- **The Old Testament.** Some Christian writers see hints of plurality in God in the Old Testament, and others hold that the doctrine is based on the New Testament revelation.
+- **The Old Testament.** Some Christian writers see hints of plurality in God in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and others hold that the doctrine is based on the New Testament revelation.
 
 How best to read these texts is part of what Christians and others discuss. The article on [Doctrine of God](/systematic-theology/doctrine-of-god/) treats the attributes of the one God.
 

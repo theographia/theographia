@@ -16,13 +16,13 @@ This article describes the biblical witness, the main points of doctrine, the hi
 
 ### The Spirit in the Bible
 
-The Old Testament speaks of the Spirit of God as present at creation, as empowering prophets, judges, and craftsmen, and as promised to all God's people in the age to come.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of the Spirit of God as present at creation, as empowering prophets, judges, and craftsmen, and as promised to all God's people in the age to come.
 
 > Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters.
 >
 > Genesis 1:2 (BSB)
 
-The New Testament speaks of the Spirit's work in the conception and baptism of Jesus, in his ministry, and, after his resurrection, in the church. In the Gospel of John, Jesus promises the Spirit as one who will continue his teaching.
+The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of Jesus, in his ministry, and, after his resurrection, in the church. In the Gospel of John, Jesus promises the Spirit as one who will continue his teaching.
 
 > But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all things and will remind you of everything I have told you.
 >
@@ -62,7 +62,7 @@ Christian teaching describes the Spirit's work under several headings, which the
 
 - **Creation and providence.** The Spirit is the giver of life and is active in all of creation.
 - **Inspiration.** The church confesses that the Spirit spoke through the prophets and inspired the Scriptures, as discussed in the articles on [Revelation](/systematic-theology/revelation/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
-- **Christ.** The Spirit is bound to the person and work of Jesus Christ, as the one by whom he was conceived and anointed, and who applies his work to believers. Some theologians speak of a "Spirit Christology" that gives the Spirit a larger place in the account of Jesus's life.
+- **Christ.** The Spirit is bound to the person and work of Jesus Christ, as the one by whom he was conceived and anointed, and who applies his work to believers. Some theologians speak of a "Spirit [Christology](/systematic-theology/christology/)" that gives the Spirit a larger place in the account of Jesus's life.
 - **Salvation.** The Spirit brings people to faith, unites them to Christ, and makes them holy. The traditions differ on the order and nature of these actions, as the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and the article on [Grace](/systematic-theology/grace/) explain.
 - **The church.** The Spirit is said to form, gather, guide, and empower the church, to give gifts for ministry, and to be present in worship and the sacraments.
 - **The last things.** The Spirit is spoken of in the New Testament as the first installment or pledge of the age to come.

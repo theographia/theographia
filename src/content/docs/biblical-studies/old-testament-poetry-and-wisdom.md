@@ -98,7 +98,7 @@ The poetry and wisdom books come from many periods. Some psalms, such as those i
 
 In the Jewish tradition the books belong to the Writings, and several have a place in the liturgy: Psalms in daily and festival prayer, and five short books, the Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther, read on festivals and fast days as the *Megillot* (scrolls). Rabbinic sources record discussion about whether certain books, including Ecclesiastes and the Song of Songs, should be counted as Scripture, and the discussion ended in their acceptance.[^jewish-study-bible]
 
-In the early church, the Psalms were the first book of prayer and song, and Christian writers read them, as the New Testament does, as speaking of Christ; Jesus himself spoke of what the Psalms say about him, as Luke records:
+In the early church, the Psalms were the first book of prayer and song, and Christian writers read them, as the [New Testament](/biblical-studies/new-testament/) does, as speaking of Christ; Jesus himself spoke of what the Psalms say about him, as Luke records:
 
 > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
 >

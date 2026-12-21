@@ -34,7 +34,7 @@ In the late eighth and early ninth centuries, the Frankish king Charlemagne conq
 
 ### Monasticism
 
-Monastic life, which began in the deserts of Egypt and Syria in the third and fourth centuries, grew into a large movement in the medieval West. Its roots are in passages of the New Testament that monks took as a call. Jesus says to a rich man:
+Monastic life, which began in the deserts of Egypt and Syria in the third and fourth centuries, grew into a large movement in the medieval West. Its roots are in passages of the [New Testament](/biblical-studies/new-testament/) that monks took as a call. Jesus says to a rich man:
 
 > Jesus told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.”
 >

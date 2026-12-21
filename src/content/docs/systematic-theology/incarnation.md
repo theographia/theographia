@@ -16,7 +16,7 @@ This article describes the biblical basis, the history of the doctrine, its main
 
 ### The biblical basis
 
-The incarnation is stated in several New Testament texts, and Christians hold that it also underlies the whole of the New Testament's portrait of Jesus. The most direct statement is in the opening of the Gospel of John:
+The incarnation is stated in several [New Testament](/biblical-studies/new-testament/) texts, and Christians hold that it also underlies the whole of the New Testament's portrait of Jesus. The most direct statement is in the opening of the Gospel of John:
 
 > The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.
 >
@@ -75,7 +75,7 @@ The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippi
 
 ### The traditions
 
-- **Catholic teaching.** The Catholic Church holds the doctrine as defined at Nicaea, Ephesus, Chalcedon, and the later councils. It stresses the unity of the person and the fullness of both natures, and it teaches that the incarnation is the basis of the sacramental life of the church.[^ccc]
+- **Catholic teaching.** The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) holds the doctrine as defined at Nicaea, Ephesus, Chalcedon, and the later councils. It stresses the unity of the person and the fullness of both natures, and it teaches that the incarnation is the basis of the sacramental life of the church.[^ccc]
 - **Eastern Orthodox teaching.** The Orthodox churches accept the doctrine as defined by the seven ecumenical councils and give a central place to the incarnation as the beginning of the deification of humanity.[^ware-orthodox][^louth-eo] The feast of the Annunciation, the Nativity, and the iconography of the church all express this.
 - **Oriental Orthodox teaching.** The Oriental Orthodox churches (the Coptic, Syrian, Armenian, Ethiopian, and others) did not accept the Definition of Chalcedon. They teach that Christ is one incarnate nature of the divine Word, using a phrase from Cyril of Alexandria, and they hold that this is consistent with the full humanity of Christ. Twentieth-century joint declarations between these churches and the Catholic and Eastern Orthodox churches have said that the disagreement was largely one of language, while the churches differ on how far the question is settled.
 - **Lutheran teaching.** Lutherans hold that the properties of the two natures are shared in the one person, so that what is said of the human Christ can be said of the person who is God. This is called the communication of attributes. It is used in the Lutheran teaching on the Lord's Supper, in which Lutherans hold that the body and blood of Christ are present.[^book-of-concord]

@@ -27,7 +27,7 @@ The Reformers and the churches that followed them are often described as holding
   > 2 Timothy 3:16-17 (BSB)
 
   See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
-- **Justification by faith.** The central teaching of the Reformation, associated with Martin Luther, was that a person is made right with God by God's grace, received through faith, and not by works. The historic Protestant confessions affirm this teaching, though Protestants differ on how to state it and on its relation to the Christian life:
+- **Justification by faith.** The central teaching of the Reformation, associated with [Martin Luther](/historical-figures-and-councils/martin-luther/), was that a person is made right with God by God's grace, received through faith, and not by works. The historic Protestant confessions affirm this teaching, though Protestants differ on how to state it and on its relation to the Christian life:
 
   > For we maintain that a man is justified by faith apart from works of the law.
   >
@@ -37,7 +37,7 @@ The Reformers and the churches that followed them are often described as holding
   >
   > Ephesians 2:8-9 (BSB)
 
-  See [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/). The Catholic Church teaches that justification involves faith, grace, and the transformation of the believer, and the differences are described in those articles.
+  See [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/). The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that justification involves faith, grace, and the transformation of the believer, and the differences are described in those articles.
 - **The priesthood of all believers.** The Reformers taught that all Christians have direct access to God through Christ and share in the church's calling, and they denied that the clergy have a higher spiritual status before God than the laity. The text that is often cited is this:
 
   > But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of Him who called you out of darkness into His marvelous light.

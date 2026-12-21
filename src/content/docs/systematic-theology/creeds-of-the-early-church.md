@@ -26,7 +26,7 @@ Creeds have several uses, and the churches stress them differently.
 
 ### Roots in the New Testament
 
-The New Testament contains short confessions and summaries that are older than any creed. Several appear in the letters of Paul. In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
+The [New Testament](/biblical-studies/new-testament/) contains short confessions and summaries that are older than any creed. Several appear in the letters of Paul. In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
 
 > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 >
@@ -80,7 +80,7 @@ The Definition of Chalcedon (451) is a statement of the faith about Christ rathe
 
 ### How the traditions use the creeds
 
-- **Catholic Church.** The Catholic Church treats the Apostles' Creed and the Nicene-Constantinopolitan Creed as authoritative summaries of the faith, and the Catechism of the Catholic Church is organized around the Apostles' Creed.[^ccc]
+- **Catholic Church.** The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) treats the Apostles' Creed and the Nicene-Constantinopolitan Creed as authoritative summaries of the faith, and the Catechism of the Catholic Church is organized around the Apostles' Creed.[^ccc]
 - **Eastern Orthodox churches.** The Orthodox recite the Nicene-Constantinopolitan Creed in the Divine Liturgy without the *Filioque*.[^ware-orthodox] They accept the creeds as statements of the faith declared by the ecumenical councils.
 - **Oriental Orthodox and the Church of the East.** The Oriental Orthodox churches confess the Nicene-Constantinopolitan Creed, while differing from the Catholic and Eastern Orthodox churches about Chalcedon. The Church of the East has its own history of reception of the councils.
 - **Lutheran, Anglican, and Reformed churches.** The sixteenth-century Reformers kept the ancient creeds. The Lutheran *Book of Concord* opens with the three ecumenical creeds, and the Anglican Thirty-Nine Articles say that the Nicene, Athanasian, and Apostles' creeds should be received and believed.[^book-of-concord][^pelikan-creeds]

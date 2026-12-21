@@ -16,7 +16,7 @@ This article describes the biblical language, the main terms and distinctions, t
 
 ### Grace in the Bible
 
-The Old Testament speaks of God's gracious dealings with Israel, with words that describe God as gracious and abounding in loving devotion, and the New Testament uses the word *charis* very widely, especially in the letters of Paul. Several texts are central.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God's gracious dealings with Israel, with words that describe God as gracious and abounding in loving devotion, and the [New Testament](/biblical-studies/new-testament/) uses the word *charis* very widely, especially in the letters of Paul. Several texts are central.
 
 > For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
 >
@@ -64,7 +64,7 @@ The major traditions have given different answers.
 
 ### Grace and works
 
-The question of whether salvation is by grace or by works is central to the Protestant and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). In 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.
+The question of whether salvation is by grace or by works is central to the Protestant and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). In 1999 the Lutheran World Federation and the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.
 
 ### Grace and the church
 

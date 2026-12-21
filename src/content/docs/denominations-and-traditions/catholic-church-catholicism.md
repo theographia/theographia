@@ -28,7 +28,7 @@ The Catholic Church teaches that God's revelation is handed on through Scripture
 >
 > 2 Thessalonians 2:15 (BSB)
 
-The Catholic canon of the Old Testament includes the deuterocanonical books (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. Protestants generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the Orthodox share the Catholic respect for tradition but not for the authority of the pope (see [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)).
+The Catholic canon of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) includes the deuterocanonical books (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. Protestants generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the Orthodox share the Catholic respect for tradition but not for the authority of the pope (see [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)).
 
 ### The pope and the bishops
 
@@ -40,7 +40,7 @@ Catholic teaching is that Christ gave a special role to Peter. The text that is 
 
 The Catholic Church holds that this role continues in the bishop of Rome, who has full, supreme, and universal authority over the church, and that the college of bishops, together with the pope as its head, also has supreme authority.[^lumen-gentium] The First Vatican Council (1869-1870) defined that the pope has a primacy of jurisdiction over the whole church and that, when he speaks *ex cathedra*, meaning in the exercise of his office as teacher of all Christians, defining a doctrine of faith or morals to be held by the whole church, he is preserved from error. The Second Vatican Council taught that the bishops, as a college, share in the governance of the whole church and that individual bishops govern their own dioceses in their own right.[^omalley-vatican2]
 
-Other Christians differ. The Orthodox churches accept the early primacy of honor of the bishop of Rome but not his universal jurisdiction or his infallibility. Protestants generally hold that the New Testament does not give a permanent office to Peter's successors, and in ecumenical dialogue Catholics and other Christians have discussed how a ministry of unity might be exercised. See the planned article on the Great Schism of 1054.[^ware-orthodox]
+Other Christians differ. The Orthodox churches accept the early primacy of honor of the bishop of Rome but not his universal jurisdiction or his infallibility. Protestants generally hold that the [New Testament](/biblical-studies/new-testament/) does not give a permanent office to Peter's successors, and in ecumenical dialogue Catholics and other Christians have discussed how a ministry of unity might be exercised. See the planned article on the Great Schism of 1054.[^ware-orthodox]
 
 ### The sacraments and worship
 

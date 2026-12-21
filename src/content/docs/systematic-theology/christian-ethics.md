@@ -16,7 +16,7 @@ It builds on [Christian Theology](/systematic-theology/christian-theology/).
 
 ### Biblical sources
 
-The Old Testament gives the law, including the Ten Commandments, which begin with a statement of who God is and what he has done.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) gives the law, including the Ten Commandments, which begin with a statement of who God is and what he has done.
 
 > And God spoke all these words: “I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me.
 >
@@ -40,7 +40,7 @@ The Sermon on the Mount, in Matthew 5 to 7, gathers much of Jesus's moral teachi
 >
 > Matthew 5:43-44 (BSB)
 
-The letters of the New Testament connect the moral life with the gospel. Paul, for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person.
+The letters of the [New Testament](/biblical-studies/new-testament/) connect the moral life with the gospel. Paul, for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person.
 
 > Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
 >
