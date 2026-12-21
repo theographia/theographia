@@ -20,7 +20,7 @@ Creeds have several uses, and the churches stress them differently.
 
 - **A confession of faith.** At [baptism](/systematic-theology/sacraments-and-ordinances/), candidates in the early church were asked questions about their faith in the Father, the Son, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and answered them, and over time these questions and answers took the form of a fixed statement.
 - **A summary of teaching.** A creed gathers the main points of the Christian message into a form that can be learned and remembered, and it was used in preparing candidates for baptism.
-- **A rule for reading Scripture.** The early writers spoke of a "rule of faith," the outline of the apostolic message that guided the reading of the Bible. The creeds fixed and extended it.
+- **A rule for reading [Scripture](/systematic-theology/scripture-and-its-authority/).** The early writers spoke of a "rule of faith," the outline of the apostolic message that guided the reading of the Bible. The creeds fixed and extended it.
 - **A boundary.** When teachers disagreed, councils drew up statements that excluded some answers. The Creed of Nicaea is the best-known example.
 - **A bond among churches.** Churches in different places that confess the same creed recognize each other as holding the same faith.
 
@@ -38,7 +38,7 @@ Most scholars regard the language of "received" and "passed on" as the language 
 >
 > Romans 10:9 (BSB)
 
-The confession of one God comes from Israel and is carried into the church:
+The confession of one God comes from Israel and is carried into [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/):
 
 > Hear, O Israel: The LORD our God, the LORD is One.
 >
@@ -54,7 +54,7 @@ Many scholars also think that the hymn in the Letter to the Philippians, which e
 
 ### The rule of faith
 
-Writers of the second and third centuries, among them Irenaeus and Tertullian, describe a "rule of faith" or "rule of truth" that the churches received from the apostles. It was a summary of the faith in one God the Father and creator, one Lord Jesus Christ, his birth, death, and resurrection, the Holy Spirit, and the hope of judgment and life. The writers give it in somewhat different wording in different places, and for this reason historians do not think of it as a single fixed text. It is better understood as a common pattern, with local forms, that was used in baptism and teaching and appealed to against teachers, such as the Gnostics, whose accounts of God and creation the church leaders judged to be false.
+Writers of the second and third centuries, among them Irenaeus and Tertullian, describe a "rule of faith" or "rule of truth" that the churches received from the apostles. It was a summary of the faith in one God the Father and creator, one Lord Jesus Christ, his birth, death, and resurrection, the Holy Spirit, and the hope of judgment and life. The writers give it in somewhat different wording in different places, and for this reason historians do not think of it as a single fixed text. It is better understood as a common pattern, with local forms, that was used in baptism and teaching and appealed to against teachers, such as the Gnostics, whose accounts of God and [creation](/systematic-theology/creation/) the church leaders judged to be false.
 
 ### The Apostles' Creed
 
@@ -81,10 +81,10 @@ The Definition of Chalcedon (451) is a statement of the faith about Christ rathe
 ### How the traditions use the creeds
 
 - **Catholic Church.** The Catholic Church treats the Apostles' Creed and the Nicene-Constantinopolitan Creed as authoritative summaries of the faith, and the Catechism of the Catholic Church is organized around the Apostles' Creed.[^ccc]
-- **Eastern Orthodox churches.** The Orthodox recite the Nicene-Constantinopolitan Creed in the Divine Liturgy without the *Filioque*.[^ware-orthodox] They accept the creeds as statements of the faith declared by the [ecumenical councils](/church-history/ecumenical-councils/).
-- **Oriental Orthodox and the Church of the East.** The Oriental Orthodox churches confess the Nicene-Constantinopolitan Creed, while differing from the Catholic and [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches about Chalcedon. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) has its own history of reception of the councils.
-- **Lutheran, Anglican, and Reformed churches.** The sixteenth-century Reformers kept the ancient creeds. The Lutheran *Book of Concord* opens with the three ecumenical creeds, and the [Anglican](/denominations-and-traditions/anglican-communion/) Thirty-Nine Articles say that the Nicene, Athanasian, and Apostles' creeds should be received and believed.[^book-of-concord][^pelikan-creeds]
-- **Churches that do not use creeds as tests.** Some churches, among them many [Baptist](/denominations-and-traditions/baptist-traditions/) congregations and the churches of the Stone-Campbell (Restoration) movement, hold that only [Scripture](/systematic-theology/scripture-and-its-authority/) is the rule of faith and that creeds are human statements that cannot be made binding. Many of these churches nevertheless agree with the content of the creeds.
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches.** The Orthodox recite the Nicene-Constantinopolitan Creed in the Divine Liturgy without the *Filioque*.[^ware-orthodox] They accept the creeds as statements of the faith declared by the [ecumenical councils](/church-history/ecumenical-councils/).
+- **Oriental Orthodox and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/).** The Oriental Orthodox churches confess the Nicene-Constantinopolitan Creed, while differing from the Catholic and Eastern Orthodox churches about Chalcedon. The Church of the East has its own history of reception of the councils.
+- **[Lutheran](/denominations-and-traditions/lutheran-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), and [Reformed churches](/denominations-and-traditions/reformed-christianity/).** The sixteenth-century [Reformers](/church-history/protestant-reformation/) kept the ancient creeds. The Lutheran *Book of Concord* opens with the three ecumenical creeds, and the Anglican Thirty-Nine Articles say that the Nicene, Athanasian, and Apostles' creeds should be received and believed.[^book-of-concord][^pelikan-creeds]
+- **Churches that do not use creeds as tests.** Some churches, among them many [Baptist](/denominations-and-traditions/baptist-traditions/) congregations and the churches of the Stone-Campbell (Restoration) movement, hold that only Scripture is the rule of faith and that creeds are human statements that cannot be made binding. Many of these churches nevertheless agree with the content of the creeds.
 - **Groups that reject the creeds' teaching.** Unitarian churches and non-Trinitarian groups such as Jehovah's Witnesses do not accept the creeds' doctrine of the Trinity and of Christ, and they understand the Christian faith differently. The historic churches hold that the creeds state the faith of the Bible, and these groups hold that they add to it.
 
 ## Historical Context
@@ -93,7 +93,7 @@ The Definition of Chalcedon (451) is a statement of the faith about Christ rathe
 
 **The age of the councils.** After Constantine, bishops met in councils that could speak for the church across the empire. The councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451) produced statements of faith in response to specific disputes. The church later called these the first four of the ecumenical councils, described in the article on Ecumenical Councils. The process was gradual, was affected by imperial politics, and was marked by serious disagreement, and historians describe it in this way while the churches also see in it the guidance of the Holy Spirit.
 
-**The Middle Ages and the Reformation.** In the West, the Apostles' Creed became the creed of catechesis and the Nicene Creed the creed of the Mass. The Reformation produced new confessions in many churches, which were written alongside and not in place of the ancient creeds, as the planned article on Creeds and Confessions will describe.
+**The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** In the West, the Apostles' Creed became the creed of catechesis and the Nicene Creed the creed of the Mass. The Reformation produced new confessions in many churches, which were written alongside and not in place of the ancient creeds, as the planned article on Creeds and Confessions will describe.
 
 **The modern period.** Modern scholarship has studied the origins and texts of the creeds closely, and ecumenical work has sought agreement on the Nicene Creed as a common statement of the faith. Some churches have discussed whether the *Filioque* can be dropped in the West or understood in a way that the East can accept.
 

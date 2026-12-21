@@ -48,7 +48,7 @@ Each Gospel has its own emphases, and the summaries below describe commonly note
 
 - **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death. It presents Jesus as the Son of God whose identity is understood only gradually.
 - **Matthew** is arranged around five major discourses, including the Sermon on the Mount, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
-- **Luke** is the first of two volumes, the second being the book of Acts. It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of salvation.
+- **Luke** is the first of two volumes, the second being the [book of Acts](/biblical-studies/acts-of-the-apostles/). It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of [salvation](/systematic-theology/salvation-soteriology/).
 - **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include the parables that are so prominent in the Synoptics.
 
 ### How the Gospels relate
@@ -63,11 +63,11 @@ The relation of John to the Synoptics is also discussed. Some scholars hold that
 
 ### Authorship, date, and setting
 
-The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
+The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
 
 ### Oral tradition and sources
 
-Most scholars hold that the stories and sayings of Jesus were told orally in the early church before they were written down, and that the evangelists drew on oral and written sources and shaped them for their purposes. Some stress the role of eyewitnesses in this process, and others stress the shaping done by communities. Luke refers to earlier accounts and eyewitnesses in his prologue.
+Most scholars hold that the stories and sayings of Jesus were told orally in the [early church](/church-history/early-christianity-first-third-centuries/) before they were written down, and that the evangelists drew on oral and written sources and shaped them for their purposes. Some stress the role of eyewitnesses in this process, and others stress the shaping done by communities. Luke refers to earlier accounts and eyewitnesses in his prologue.
 
 ### The Gospels as historical sources
 

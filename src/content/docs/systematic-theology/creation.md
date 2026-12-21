@@ -32,7 +32,7 @@ Other biblical writers speak of creation by God's word and as the work of the So
 >
 > Colossians 1:16-17 (BSB)
 
-Christians therefore speak of creation as the work of the whole [Trinity](/systematic-theology/trinity/): the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
+Christians therefore speak of creation as the work of the whole [Trinity](/systematic-theology/trinity/): the Father creates through the Son, in the power of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
 
 ### Creation from nothing
 
@@ -50,7 +50,7 @@ The creation account in Genesis says repeatedly that what God made was good, and
 >
 > Genesis 1:31 (BSB)
 
-Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to sin and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the [sacraments](/systematic-theology/sacraments-and-ordinances/), and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
+Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to [sin](/systematic-theology/sin/) and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the [sacraments](/systematic-theology/sacraments-and-ordinances/), and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
 
 ### The distinction between Creator and creature
 
@@ -64,7 +64,7 @@ Genesis presents human beings as made in God's image:
 >
 > Genesis 1:26-27 (BSB)
 
-The meaning of "image of God" has been interpreted in several ways. Some have held that it refers to a capacity, such as reason or moral freedom. Others hold that it refers to the relationship of human beings to God and to one another, and others that it refers to a function, such as the exercise of care over creation. Many theologians combine these. Christians also see Christ as the true image of God, in whom the image is restored. Traditions also differ over the effect of sin on the image, from holding that it is marred but not lost to holding that it is lost in some aspects. The doctrine of humanity and sin is planned as a topic for its own articles.[^erickson-ct]
+The meaning of "image of God" has been interpreted in several ways. Some have held that it refers to a capacity, such as reason or moral freedom. Others hold that it refers to the relationship of human beings to God and to one another, and others that it refers to a function, such as the exercise of care over creation. Many theologians combine these. Christians also see Christ as the true [image of God](/systematic-theology/theological-anthropology/), in whom the image is restored. Traditions also differ over the effect of sin on the image, from holding that it is marred but not lost to holding that it is lost in some aspects. The doctrine of humanity and sin is planned as a topic for its own articles.[^erickson-ct]
 
 ### The new creation
 
@@ -74,7 +74,7 @@ The Bible's story begins and ends with creation. It speaks of the renewal of all
 >
 > Revelation 21:5 (BSB)
 
-On this view, the final hope of Christians is the renewal of creation and not simply an escape from it, and the doctrine of creation is connected to the doctrine of the last things.
+On this view, the final hope of Christians is the renewal of creation and not simply an escape from it, and the doctrine of creation is connected to the doctrine of the [last things](/systematic-theology/eschatology/).
 
 ### Creation and the interpretation of Genesis
 
@@ -92,17 +92,17 @@ Christians who hold these views are in dialogue within and among the churches. T
 
 1. **How to read Genesis 1-3.** The positions above differ on genre, on historical claims, and on how to relate the text to science.
 2. **Creation from nothing.** Whether it is taught in Scripture directly or is a development, and how it is related to modern cosmology, is discussed.
-3. **Human origins.** How to understand the first human beings, the fall, and [original sin](/systematic-theology/sin/) in light of the evidence of human evolution is discussed in several traditions.
+3. **Human origins.** How to understand the first human beings, the fall, and original sin in light of the evidence of human evolution is discussed in several traditions.
 4. **Care for the earth.** Christians have differed on how the doctrine applies to the environment, and many hold that human beings are called to care for creation as stewards.
 5. **Animals and non-human creation.** Traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
 
 ## Historical Context
 
-**The Old Testament and Judaism.** The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
+**The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and Judaism.** The Old Testament speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
 
-**The early church.** The church affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.[^kelly-ecd]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.[^kelly-ecd]
 
-**The Middle Ages.** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the world's dependence on God can be shown by reason, but that the world had a beginning in time is known by faith and cannot be demonstrated. Medieval theology also discussed providence and the order of the world.[^aquinas-summa]
+**The [Middle Ages](/church-history/medieval-christianity/).** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the world's dependence on God can be shown by reason, but that the world had a beginning in time is known by faith and cannot be demonstrated. Medieval theology also discussed [providence](/systematic-theology/providence/) and the order of the world.[^aquinas-summa]
 
 **The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations. In the sixteenth and seventeenth centuries, many early modern scientists were Christians who regarded the study of nature as the study of God's work.[^odcc]
 

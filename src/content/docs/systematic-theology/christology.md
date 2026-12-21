@@ -8,7 +8,7 @@ id: "THG-0078"
 
 Christology is the part of Christian theology that treats the person of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/): who he is and how he is both God and human. Its central claim, expressed in the [creeds](/systematic-theology/creeds-of-the-early-church/) and the decisions of the early councils, is that Jesus Christ is the eternal Son of God who became human, so that he is truly God and truly human in one person. A related subject, the work of Christ in saving humanity, is treated in the article on [Atonement](/systematic-theology/atonement/).
 
-The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
+The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of [Chalcedon](/church-history/council-of-chalcedon-451/) (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
 
 This article describes the biblical basis, the terms and councils, the positions of the main traditions, and the questions that modern theologians discuss. It builds on [Christian Theology](/systematic-theology/christian-theology/) and [Trinity](/systematic-theology/trinity/), and it draws on the historical account in Jesus of Nazareth.
 
@@ -24,19 +24,19 @@ The New Testament presents Jesus as human and as having a unique relationship wi
   >
   > John 1:1-3 (BSB)
 
-  The Gospel also records the confession of Thomas, and The letter to the Colossians calls Christ the image of God:
+  The Gospel also records the confession of Thomas, and The letter to the Colossians calls Christ the [image of God](/systematic-theology/theological-anthropology/):
 
   > Thomas replied, “My Lord and my God!”
   >
   > John 20:28 (BSB)
 
-  > The Son is the image of the invisible God, the firstborn over all creation.
+  > The Son is the image of the invisible God, the firstborn over all [creation](/systematic-theology/creation/).
   >
   > Colossians 1:15 (BSB)
 
 - **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died. The letter to the Hebrews stresses that he shares human weakness:
 
-  > For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
+  > For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without [sin](/systematic-theology/sin/).
   >
   > Hebrews 4:15 (BSB)
 
@@ -46,7 +46,7 @@ The New Testament presents Jesus as human and as having a unique relationship wi
   >
   > Philippians 2:5-8 (BSB)
 
-  > regarding His Son, who was a descendant of David according to the flesh, and who through the Spirit of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord.
+  > regarding His Son, who was a descendant of David according to the flesh, and who through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord.
   >
   > Romans 1:3-4 (BSB)
 
@@ -54,7 +54,7 @@ Scholars differ on how these texts should be read, for example on whether the ea
 
 ### Key terms
 
-- **Incarnation.** The Son of God's taking of human nature, from the Latin for "taking flesh." See the article on [Incarnation](/systematic-theology/incarnation/).
+- **[Incarnation](/systematic-theology/incarnation/).** The Son of God's taking of human nature, from the Latin for "taking flesh." See the article on Incarnation.
 - **Nature** (Greek *physis*): what something is. Christ is said to have a divine nature and a human nature.
 - **Person** (Greek *hypostasis* or *prosōpon*): who someone is. Christ is one person.
 - **Hypostatic union.** The union of the divine and human natures in the one person of the Son.
@@ -104,7 +104,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with Alexandria and Antioch, emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
-**The Middle Ages.** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human salvation, and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
+**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
 **The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
 

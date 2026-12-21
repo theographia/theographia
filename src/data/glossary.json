@@ -2095,5 +2095,427 @@
 			"vocations"
 		],
 		"varies": true
+	},
+	{
+		"term": "Cessationism",
+		"definition": "The view that certain miraculous gifts of the Spirit, such as prophecy, tongues and healing, were given for the age of the apostles and ceased when it ended. It is held by many Reformed and dispensationalist Protestants; Pentecostal, charismatic and many other Christians hold the opposite view (continuationism).",
+		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"match": [
+			"cessationism",
+			"cessationist",
+			"cessationists"
+		],
+		"varies": true
+	},
+	{
+		"term": "Continuationism",
+		"definition": "The view that all the gifts of the Spirit named in the New Testament continue in the church today. Pentecostal and charismatic churches hold it, as do many other Christians who do not accept every Pentecostal teaching.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"continuationism",
+			"continuationist",
+			"continuationists"
+		],
+		"varies": true
+	},
+	{
+		"term": "Baptism in the Spirit",
+		"definition": "A phrase from the New Testament for being immersed in, or filled with, the Holy Spirit. Pentecostals usually teach a distinct experience after conversion, often with speaking in tongues as its sign; many other Christians understand the phrase as referring to conversion and initiation into the church.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"baptism in the spirit",
+			"baptism in the holy spirit"
+		],
+		"varies": true
+	},
+	{
+		"term": "Montanism",
+		"definition": "A prophetic movement that began in Phrygia in the second century under Montanus and the prophetesses Priscilla and Maximilla. It stressed new prophecy and strict discipline, and church leaders came to reject it as going beyond the apostolic teaching.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"montanism",
+			"montanist",
+			"montanists"
+		]
+	},
+	{
+		"term": "Procession",
+		"definition": "In Trinitarian teaching, the Holy Spirit's way of originating from the Father, from John 15:26. Eastern churches teach that the Spirit proceeds from the Father alone; the Western church added the Filioque, saying the Spirit proceeds from the Father and the Son.",
+		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"match": [
+			"procession of the spirit",
+			"procession of the holy spirit",
+			"procession of the son"
+		],
+		"varies": true
+	},
+	{
+		"term": "Council of Nicaea",
+		"definition": "The first ecumenical council, called by Emperor Constantine in 325. It condemned the teaching of Arius and affirmed that the Son is of the same substance as the Father, and its creed was later expanded into the Nicene Creed.",
+		"article": "Ecumenical Councils",
+		"match": [
+			"council of nicaea (325)",
+			"first council of nicaea",
+			"council of nicaea in 325"
+		]
+	},
+	{
+		"term": "Revival",
+		"definition": "A period of intensified religious concern and conversion in a church or region. The eighteenth-century Great Awakening and the later evangelical and Pentecostal revivals shaped much of modern Protestantism.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"revival",
+			"revivals",
+			"revivalism",
+			"great awakening"
+		]
+	},
+	{
+		"term": "Mainline Protestant",
+		"definition": "A term, used especially in the United States, for the older and historically established Protestant denominations such as the Methodists, Presbyterians, Episcopalians, Lutherans of the ELCA and the United Church of Christ, in contrast with evangelical and Pentecostal bodies.",
+		"article": "Protestant Christianity",
+		"match": [
+			"mainline protestant",
+			"mainline protestants",
+			"mainline"
+		]
+	},
+	{
+		"term": "Spiritual gifts",
+		"definition": "Abilities or services that the New Testament says the Spirit gives to Christians for the good of the church, as in Romans 12, 1 Corinthians 12 and Ephesians 4. Traditions differ on which gifts continue and on how they are to be used and tested.",
+		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"match": [
+			"spiritual gifts",
+			"gifts of the spirit",
+			"charisms",
+			"charismata"
+		],
+		"varies": true
+	},
+	{
+		"term": "Paraclete",
+		"definition": "The Greek word parakletos, used of the Holy Spirit in John 14 to 16 and of Jesus in 1 John 2:1. It is translated Advocate, Helper or Comforter, and means one called alongside to help or speak for another.",
+		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"match": [
+			"paraclete",
+			"parakletos"
+		]
+	},
+	{
+		"term": "Epiclesis",
+		"definition": "A prayer in the liturgy that asks God to send the Holy Spirit. In the Eastern churches and in many Western rites it is part of the Eucharistic prayer, and the traditions differ over the moment at which the bread and wine are changed.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"epiclesis"
+		],
+		"varies": true
+	},
+	{
+		"term": "Chrismation",
+		"definition": "In the Eastern churches, the anointing with blessed oil (chrism) given immediately after baptism, by which the new Christian is sealed with the gift of the Holy Spirit. The Catholic Church has confirmation, which has a similar meaning.",
+		"article": "Eastern Orthodox Church",
+		"match": [
+			"chrismation"
+		],
+		"varies": true
+	},
+	{
+		"term": "Mysticism",
+		"definition": "The side of Christian life and teaching that centers on the direct experience of God in prayer and contemplation. It has been prominent in the Eastern churches, in medieval Catholicism and in some Protestant movements.",
+		"article": "Medieval Christianity",
+		"match": [
+			"mysticism",
+			"mystics",
+			"mystic",
+			"mystical"
+		]
+	},
+	{
+		"term": "Millennialism",
+		"definition": "Belief in a thousand-year reign of Christ, based on Revelation 20. Premillennialists expect Christ to return before it, postmillennialists after it, and amillennialists understand the thousand years as symbolic of the present age.",
+		"article": "Eschatology",
+		"match": [
+			"millennialism",
+			"premillennialism",
+			"postmillennialism",
+			"amillennialism",
+			"premillennial",
+			"postmillennial",
+			"amillennial"
+		],
+		"varies": true
+	},
+	{
+		"term": "Evangelicalism",
+		"definition": "A movement within Protestantism that stresses the authority of the Bible, the need for personal conversion, the cross of Christ and active sharing of the faith. Historians trace it to the revivals of the eighteenth century, and its boundaries are debated.",
+		"article": "Protestant Christianity",
+		"match": [
+			"evangelicalism",
+			"evangelicals"
+		],
+		"varies": true
+	},
+	{
+		"term": "Propitiation",
+		"definition": "A word used in some translations of passages such as Romans 3:25 and 1 John 2:2 for the removal of God's wrath through Christ's death. Some traditions stress this and others prefer words like expiation or atoning sacrifice.",
+		"article": "Atonement",
+		"match": [
+			"propitiation",
+			"propitiatory"
+		],
+		"varies": true
+	},
+	{
+		"term": "Glorification",
+		"definition": "In teaching about salvation, the final stage in which believers are raised and fully conformed to Christ. Reformed and other Protestant teaching often lists it as the last step in the order of salvation.",
+		"article": "Salvation (Soteriology)",
+		"match": [
+			"glorification",
+			"glorified"
+		]
+	},
+	{
+		"term": "Ordo salutis",
+		"definition": "Latin for the order of salvation. It names the logical order of the steps of salvation, such as calling, faith, justification, sanctification and glorification, as set out especially in Reformed and Lutheran theology.",
+		"article": "Salvation (Soteriology)",
+		"match": [
+			"ordo salutis",
+			"order of salvation"
+		],
+		"varies": true
+	},
+	{
+		"term": "Semi-Pelagianism",
+		"definition": "A name given to views, mainly in fifth-century Gaul, that the first movement toward God comes from the human will and grace then helps it. The Council of Orange (529) rejected this and affirmed that the beginning of faith is itself a gift of grace.",
+		"article": "Grace",
+		"match": [
+			"semi-pelagianism",
+			"semi-pelagian",
+			"semipelagianism"
+		]
+	},
+	{
+		"term": "Modalism",
+		"definition": "The teaching that Father, Son and Spirit are three modes or appearances of one God, not three distinct persons. The church rejected it as a denial of real distinction in God.",
+		"article": "Trinity",
+		"match": [
+			"modalism",
+			"modalist",
+			"modalists",
+			"sabellianism"
+		]
+	},
+	{
+		"term": "Subordinationism",
+		"definition": "The teaching that the Son and the Spirit are lesser than the Father in divine nature or rank. Some early writers spoke in ways later seen as subordinationist, and the Nicene teaching rejected the view in its strong form.",
+		"article": "Trinity",
+		"match": [
+			"subordinationism",
+			"subordinationist"
+		],
+		"varies": true
+	},
+	{
+		"term": "Tritheism",
+		"definition": "The error of speaking of the Father, Son and Spirit as three separate gods. Trinitarian teaching holds that there is one God in three persons.",
+		"article": "Trinity",
+		"match": [
+			"tritheism",
+			"tritheist"
+		]
+	},
+	{
+		"term": "Economic Trinity",
+		"definition": "The Trinity as shown in God's saving work in history, in which the Father sends the Son and the Son and the Father send the Spirit. It is distinguished from the immanent Trinity, God's life in himself, though most traditions say these are one and the same God.",
+		"article": "Trinity",
+		"match": [
+			"economic trinity",
+			"immanent trinity"
+		],
+		"varies": true
+	},
+	{
+		"term": "Communicatio idiomatum",
+		"definition": "Latin for the communication of properties. It names the teaching that because the divine and human natures belong to one person, what is true of either nature can be said of the person, as when it is said that God was born or died.",
+		"article": "Christology",
+		"match": [
+			"communicatio idiomatum",
+			"communication of properties",
+			"communication of attributes"
+		],
+		"varies": true
+	},
+	{
+		"term": "Virgin birth",
+		"definition": "The Christian teaching, based on Matthew 1 and Luke 1, that Jesus was conceived by the Holy Spirit and born of Mary, a virgin. It is affirmed in the creeds and is not to be confused with the Immaculate Conception, a Catholic teaching about Mary herself.",
+		"article": "Christology",
+		"match": [
+			"virgin birth",
+			"virginal conception"
+		],
+		"varies": true
+	},
+	{
+		"term": "Imago Dei",
+		"definition": "Latin for image of God. It names the teaching from Genesis 1:26-27 that human beings are made in God's image. Traditions differ on what the image is, such as reason, moral freedom, relationship or a calling to rule.",
+		"article": "Theological Anthropology",
+		"match": [
+			"imago dei",
+			"image of god"
+		],
+		"varies": true
+	},
+	{
+		"term": "Creation out of nothing",
+		"definition": "Teaching that God made the world from nothing and not from pre-existing matter, in Latin creatio ex nihilo. The church held it from the second century onward, and its main support comes from reflection on Scripture and not from a single verse.",
+		"article": "Creation",
+		"match": [
+			"creation out of nothing",
+			"creatio ex nihilo",
+			"ex nihilo"
+		],
+		"varies": true
+	},
+	{
+		"term": "Last Judgment",
+		"definition": "The Christian teaching that at the end of the age Christ will judge all people. The traditions describe it differently, but the creeds speak of Christ coming to judge the living and the dead.",
+		"article": "Eschatology",
+		"match": [
+			"last judgment",
+			"final judgment",
+			"day of judgment",
+			"last judgement"
+		],
+		"varies": true
+	},
+	{
+		"term": "Eschaton",
+		"definition": "A Greek word for the end or last things. Theologians use it for the final consummation of history and of God's purposes, at Christ's return.",
+		"article": "Eschatology",
+		"match": [
+			"eschaton",
+			"eschatological"
+		]
+	},
+	{
+		"term": "Epistle",
+		"definition": "A letter, especially one of the twenty-one letters in the New Testament. The letters of Paul make up thirteen of them, and the others are credited to James, Peter, John, Jude and an unknown author of Hebrews.",
+		"article": "New Testament",
+		"match": [
+			"epistle",
+			"epistles"
+		]
+	},
+	{
+		"term": "Prophecy",
+		"definition": "In the Bible, speaking for God, whether to announce a coming event or to call people back to him. The New Testament also names prophecy as a gift of the Spirit, and churches differ on how it is to be understood today.",
+		"article": "Old Testament Prophets",
+		"match": [
+			"prophecy",
+			"prophecies",
+			"prophesied"
+		],
+		"varies": true
+	},
+	{
+		"term": "Impassibility",
+		"definition": "The teaching that God is not subject to change or to suffering caused from outside. Many theologians affirm it in some form, while others, especially in the twentieth century, have argued that God shares the suffering of his creatures.",
+		"article": "Doctrine of God",
+		"match": [
+			"impassibility",
+			"impassible"
+		],
+		"varies": true
+	},
+	{
+		"term": "Immanence",
+		"definition": "The teaching that God is present in and active within his creation. It is usually held together with transcendence, God's being beyond the world and not part of it.",
+		"article": "Doctrine of God",
+		"match": [
+			"immanence",
+			"immanent"
+		]
+	},
+	{
+		"term": "Synergism",
+		"definition": "The view that God and the human will cooperate in salvation, though God's grace comes first. Eastern Orthodox and Catholic teaching are often described this way, and Reformed and Lutheran teaching describe salvation as God's work alone (monergism).",
+		"article": "Salvation (Soteriology)",
+		"match": [
+			"synergism",
+			"synergist",
+			"synergistic",
+			"monergism"
+		],
+		"varies": true
+	},
+	{
+		"term": "Simul iustus et peccator",
+		"definition": "Latin for at the same time righteous and a sinner. It is Luther's phrase for the believer who is counted righteous before God through Christ while still sinning. Catholic teaching describes the inner renewal of the believer differently.",
+		"article": "Justification",
+		"match": [
+			"simul iustus et peccator"
+		],
+		"varies": true
+	},
+	{
+		"term": "Ekklesia",
+		"definition": "The Greek word, usually translated church, for an assembly or gathering. In the New Testament it names a local congregation and also the whole people of God.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"ekklesia"
+		]
+	},
+	{
+		"term": "Extra Calvinisticum",
+		"definition": "A name given by Lutherans to a Reformed teaching that the eternal Son was fully present in the incarnation and also continued to be present everywhere. Lutherans have disputed it, and Reformed writers regard it as in line with the early church.",
+		"article": "Christology",
+		"match": [
+			"extra calvinisticum"
+		],
+		"varies": true
+	},
+	{
+		"term": "Verbal plenary inspiration",
+		"definition": "The teaching that every word of Scripture, and not only its ideas, is inspired by God. It is held by many evangelical Protestants, while others describe inspiration in other ways.",
+		"article": "Scripture and Its Authority",
+		"match": [
+			"verbal plenary inspiration",
+			"plenary inspiration"
+		],
+		"varies": true
+	},
+	{
+		"term": "Ruach",
+		"definition": "The Hebrew word, translated spirit, breath or wind, used in the Old Testament for the Spirit of God and for the life of living creatures. The Greek equivalent in the New Testament is pneuma.",
+		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"match": [
+			"ruach"
+		]
+	},
+	{
+		"term": "Pneuma",
+		"definition": "The Greek word for spirit, breath or wind. The New Testament uses it for the Holy Spirit and for the human spirit, and it is the root of the word pneumatology.",
+		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"match": [
+			"pneuma"
+		]
+	},
+	{
+		"term": "Nephesh",
+		"definition": "A Hebrew word for a living being, often translated soul or life. It refers to the whole living person and not to a separate part, and scholars differ on how far later ideas of the soul rest on it.",
+		"article": "Theological Anthropology",
+		"match": [
+			"nephesh"
+		],
+		"varies": true
+	},
+	{
+		"term": "Sacramentum",
+		"definition": "Latin word that translated the Greek mysterion (mystery) in the Bible and gave the church the word sacrament. It first meant a pledge or oath, and in Christian use it named a sacred sign or mystery.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"sacramentum",
+			"mysterion"
+		]
 	}
 ]

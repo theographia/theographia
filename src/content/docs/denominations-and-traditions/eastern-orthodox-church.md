@@ -20,7 +20,7 @@ The word *Orthodox* comes from Greek words that mean right belief and right wors
 
 The Orthodox Church is made up of autocephalous (literally "self-headed") churches, each governed by its own synod of bishops and its own primate, and a few autonomous churches with a degree of self-government. The ancient patriarchates of Constantinople, Alexandria, Antioch, and Jerusalem are joined by the churches of Russia, Serbia, Romania, Bulgaria, Georgia, Cyprus, Greece, Poland, Albania, and the Czech Lands and Slovakia, and by others whose status is accepted in varying degrees. The Ecumenical Patriarchate granted autocephaly to a church in Ukraine in 2019, and the Moscow Patriarchate did not accept it, which is an example of the disputes over recognition that exist among the Orthodox.[^cwr-ukraine-2019] The churches are one in faith and are in communion with each other, in general, but each has its own language, customs, and church life.[^ware-orthodox]
 
-The Orthodox understand the unity of the church as a unity of faith and of the eucharistic communion of bishops, and they hold that the highest authority in the church belongs to a council of bishops whose decisions are received by the whole church. The patriarch of Constantinople is the "first among equals" and has a role in convening the churches and in resolving disputes, and how far this role extends is itself discussed among the Orthodox.[^louth-eo]
+The Orthodox understand the unity of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a unity of faith and of the eucharistic communion of bishops, and they hold that the highest authority in the church belongs to a council of bishops whose decisions are received by the whole church. The patriarch of Constantinople is the "first among equals" and has a role in convening the churches and in resolving disputes, and how far this role extends is itself discussed among the Orthodox.[^louth-eo]
 
 ### Holy Tradition and the councils
 
@@ -46,16 +46,16 @@ The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/o
 
 ### God, Christ, and human beings
 
-- **The Trinity.** The Orthodox stress the personal distinctness of Father, Son, and Spirit and the monarchy of the Father as the source of the Son and the Spirit. See [Trinity](/systematic-theology/trinity/).[^louth-eo]
-- **Christ.** The Orthodox hold the faith of Nicaea and Chalcedon (see [Christology](/systematic-theology/christology/) and [Incarnation](/systematic-theology/incarnation/)). Their devotion gives a central place to the resurrection, celebrated at Pascha (Easter), and they speak of Christ's death as the victory over death and the devil as well as the forgiveness of sin.
-- **Sin and the human person.** Orthodox teaching generally holds that Adam's fall brought death and corruption into human nature, and not that his guilt is inherited by all his descendants, a difference from much Western teaching. See [Sin](/systematic-theology/sin/) and [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/).[^ware-orthodox]
-- **Deification (*theosis*).** The Orthodox understand salvation as the healing of human nature and a sharing in the life of God, which they call deification or *theosis*. They find it in the Scriptures:
+- **The [Trinity](/systematic-theology/trinity/).** The Orthodox stress the personal distinctness of Father, Son, and Spirit and the monarchy of the Father as the source of the Son and the Spirit. See Trinity.[^louth-eo]
+- **Christ.** The Orthodox hold the faith of Nicaea and Chalcedon (see [Christology](/systematic-theology/christology/) and [Incarnation](/systematic-theology/incarnation/)). Their devotion gives a central place to the resurrection, celebrated at Pascha (Easter), and they speak of Christ's death as the victory over death and the devil as well as the forgiveness of [sin](/systematic-theology/sin/).
+- **Sin and the human person.** Orthodox teaching generally holds that Adam's fall brought death and corruption into human nature, and not that his guilt is inherited by all his descendants, a difference from much Western teaching. See Sin and [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/).[^ware-orthodox]
+- **Deification (*theosis*).** The Orthodox understand [salvation](/systematic-theology/salvation-soteriology/) as the healing of human nature and a sharing in the life of God, which they call deification or *theosis*. They find it in the Scriptures:
 
   > Through these He has given us His precious and magnificent promises, so that through them you may become partakers of the divine nature, now that you have escaped the corruption in the world caused by evil desires.
   >
   > 2 Peter 1:4 (BSB)
 
-  They teach that this is a participation by grace, and not a becoming God in essence, and they have often said that the human being is transformed by God's grace and remains a creature. The fourteenth-century theologian Gregory Palamas, defending the monastic practice of prayer called hesychasm, taught that God is unknowable in his essence but is truly shared in his uncreated energies, a distinction that councils held in Constantinople in the fourteenth century affirmed, and that is of high standing in Orthodox theology.[^louth-eo]
+  They teach that this is a participation by [grace](/systematic-theology/grace/), and not a becoming God in essence, and they have often said that the human being is transformed by God's grace and remains a creature. The fourteenth-century theologian Gregory Palamas, defending the monastic practice of prayer called hesychasm, taught that God is unknowable in his essence but is truly shared in his uncreated energies, a distinction that councils held in Constantinople in the fourteenth century affirmed, and that is of high standing in Orthodox theology.[^louth-eo]
 - **Apophatic theology.** The Orthodox stress that God is beyond all human concepts, and that the language of theology must be joined by prayer and silence.
 
 ### Worship and the sacraments

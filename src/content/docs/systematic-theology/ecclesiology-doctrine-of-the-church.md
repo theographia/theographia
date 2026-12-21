@@ -42,7 +42,7 @@ The letter to the Ephesians describes the ministries given to the church.
 >
 > Ephesians 4:11-13 (BSB)
 
-The book of Acts describes the common life of the first community.
+The [book of Acts](/biblical-studies/acts-of-the-apostles/) describes the common life of the first community.
 
 > They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.
 >
@@ -62,7 +62,7 @@ The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the for
 The New Testament mentions apostles, elders or presbyters, overseers or bishops, deacons, and others, and scholars debate how the offices developed in the first and second centuries. By the early second century, in many places, a single bishop led the church in a city, and this pattern became general. The churches now fall into three broad patterns.[^odcc]
 
 - **Episcopal.** Authority is held by bishops, who are regarded as successors of the apostles. This is the pattern of the Catholic, Orthodox, and Anglican churches, and of some Lutheran churches. The Catholic Church teaches that the bishop of Rome has a primacy of jurisdiction over the whole church, which the Orthodox churches do not accept, who give the bishop of Rome at most a primacy of honor.[^ccc][^ware-orthodox]
-- **Presbyterian.** Authority is held by elders in representative assemblies, as in the [Reformed](/denominations-and-traditions/reformed-christianity/) and Presbyterian churches.
+- **[Presbyterian](/denominations-and-traditions/reformed-christianity/).** Authority is held by elders in representative assemblies, as in the Reformed and Presbyterian churches.
 - **Congregational.** Authority rests in the local congregation, as in [Baptist](/denominations-and-traditions/baptist-traditions/) and many other free churches.
 
 Most Protestant churches also teach the priesthood of all believers, drawing on texts such as 1 Peter 2:9, which holds that all Christians have access to God and a share in the church's ministry. They have generally not taken this to remove the need for ordained ministers, though they understand ordination differently from the Catholic and Orthodox churches.
@@ -91,7 +91,7 @@ All traditions hold that the church exists to worship God, to teach and nurture 
 
 **East and West.** The churches of East and West drifted apart, and the break between Rome and Constantinople, commonly dated to 1054, is regarded by historians as the result of a long process.[^ware-orthodox]
 
-**The Middle Ages and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and Anglican traditions with differing views of the church, and the Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^gonzalez-sc2][^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and Anglican traditions with differing views of the church, and the Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^gonzalez-sc2][^odcc]
 
 **The modern period.** Denominations multiplied, and the missionary movement spread them worldwide. The modern ecumenical movement sought visible unity, and the Second Vatican Council (1962-1965) renewed Catholic teaching on the church and opened the way to dialogue. Today most Christians live outside Europe and North America, and the church's center of gravity has moved to the global South.[^gonzalez-sc2]
 

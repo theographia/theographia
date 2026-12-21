@@ -6,7 +6,7 @@ id: "THG-0101"
 
 ## Quick Summary
 
-Pneumatology is the part of Christian theology that treats the Holy Spirit: who the Spirit is, how the Spirit is related to the Father and the Son, and what the Spirit does in creation, in the church, and in the lives of believers. The name comes from the Greek *pneuma*, which means breath, wind, or spirit.
+Pneumatology is the part of Christian theology that treats the Holy Spirit: who the Spirit is, how the Spirit is related to the Father and the Son, and what the Spirit does in [creation](/systematic-theology/creation/), in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and in the lives of believers. The name comes from the Greek *pneuma*, which means breath, wind, or spirit.
 
 The historic churches confess the Holy Spirit as the third person of the [Trinity](/systematic-theology/trinity/), worshiped and glorified together with the Father and the Son. The great majority of Christians hold this, and they differ on how the Spirit is related to the Son within the life of God, on how the Spirit works through the church and its [sacraments](/systematic-theology/sacraments-and-ordinances/), and on how far the Spirit's gifts are to be expected in ordinary church life today.
 
@@ -28,7 +28,7 @@ The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's wor
 >
 > John 14:26 (BSB)
 
-The coming of the Spirit on the first Christians is described in the book of Acts.
+The coming of the Spirit on the first Christians is described in the [book of Acts](/biblical-studies/acts-of-the-apostles/).
 
 > When the day of Pentecost came, they were all together in one place. Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting. They saw tongues like flames of fire that separated and came to rest on each of them. And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
 >
@@ -60,20 +60,20 @@ The Latin West came to add the words *Filioque*, "and the Son," to the creed, so
 
 Christian teaching describes the Spirit's work under several headings, which the traditions weigh differently.
 
-- **Creation and providence.** The Spirit is the giver of life and is active in all of creation.
-- **Inspiration.** The church confesses that the Spirit spoke through the prophets and inspired the Scriptures, as discussed in the articles on [Revelation](/systematic-theology/revelation/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+- **Creation and [providence](/systematic-theology/providence/).** The Spirit is the giver of life and is active in all of creation.
+- **Inspiration.** The church confesses that the Spirit spoke through [the prophets](/biblical-studies/old-testament-prophets/) and inspired the Scriptures, as discussed in the articles on [Revelation](/systematic-theology/revelation/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 - **Christ.** The Spirit is bound to the person and work of Jesus Christ, as the one by whom he was conceived and anointed, and who applies his work to believers. Some theologians speak of a "Spirit [Christology](/systematic-theology/christology/)" that gives the Spirit a larger place in the account of Jesus's life.
-- **Salvation.** The Spirit brings people to faith, unites them to Christ, and makes them holy. The traditions differ on the order and nature of these actions, as the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and the article on [Grace](/systematic-theology/grace/) explain.
+- **[Salvation](/systematic-theology/salvation-soteriology/).** The Spirit brings people to faith, unites them to Christ, and makes them holy. The traditions differ on the order and nature of these actions, as the article on Salvation (Soteriology) and the article on [Grace](/systematic-theology/grace/) explain.
 - **The church.** The Spirit is said to form, gather, guide, and empower the church, to give gifts for ministry, and to be present in worship and the sacraments.
-- **The last things.** The Spirit is spoken of in the New Testament as the first installment or pledge of the age to come.
+- **The [last things](/systematic-theology/eschatology/).** The Spirit is spoken of in the New Testament as the first installment or pledge of the age to come.
 
 ### Gifts of the Spirit
 
-The New Testament lists gifts such as teaching, service, prophecy, healing, and speaking in tongues. Christians differ on whether all of these gifts are meant to be present throughout the history of the church. Some traditions, often called cessationist, hold that certain miraculous gifts were given for the age of the apostles and ceased. Pentecostal and charismatic churches hold that all the gifts are available today, and they often teach a distinct experience of being filled with the Spirit, sometimes called baptism in the Spirit, which they understand in different ways. Catholic, Orthodox, and many other Protestant churches hold that the Spirit continues to give varied gifts to the church, without this particular teaching. All agree that, according to the New Testament, gifts are for the common good and are to be tested and ordered by love.
+The New Testament lists gifts such as teaching, service, prophecy, healing, and speaking in tongues. Christians differ on whether all of these gifts are meant to be present throughout the history of the church. Some traditions, often called cessationist, hold that certain miraculous gifts were given for the age of the apostles and ceased. [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches hold that all the gifts are available today, and they often teach a distinct experience of being filled with the Spirit, sometimes called baptism in the Spirit, which they understand in different ways. Catholic, Orthodox, and many other Protestant churches hold that the Spirit continues to give varied gifts to the church, without this particular teaching. All agree that, according to the New Testament, gifts are for the common good and are to be tested and ordered by love.
 
 ## Historical Context
 
-**The New Testament and the early church.** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
+**The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
 
 **The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd][^odcc]
 
@@ -81,7 +81,7 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
 
-**Revival and Pentecostalism.** Wesleyan and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.[^odcc]
+**Revival and Pentecostalism.** [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.[^odcc]
 
 **The twentieth century and after.** Catholic and Protestant theologians renewed attention to the Spirit, and ecumenical conversations have returned to the Filioque. Orthodox theology has also given the Spirit a central place in its account of the church and of deification.[^odcc]
 

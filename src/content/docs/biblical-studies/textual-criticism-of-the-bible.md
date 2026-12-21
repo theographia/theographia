@@ -33,7 +33,7 @@ The Bible itself shows that the care of the text was a concern. [Jesus](/histori
 - **The Masoretic Text.** The standard Hebrew text of the Jewish tradition, preserved and annotated by scribes known as the Masoretes in the early [Middle Ages](/church-history/medieval-christianity/). Its oldest complete manuscripts date from around the end of the first millennium AD, though the text itself is older.[^tov-tc]
 - **The Dead Sea Scrolls.** Hebrew and Aramaic manuscripts found near the Dead Sea in the middle of the twentieth century include portions of nearly every book of the Hebrew Bible, many centuries older than the Masoretic manuscripts. They show that more than one form of some books circulated in the Second Temple period, and they often agree with the Masoretic Text and sometimes with other witnesses.[^tov-tc]
 - **The Septuagint and other versions.** The Greek translation known as the Septuagint, and later translations into Aramaic (the Targums), Syriac, Latin, and other languages, preserve readings that sometimes differ from the Masoretic Text and are useful for reconstructing earlier forms.[^tov-tc]
-- **The Samaritan Pentateuch.** A form of the Torah preserved by the Samaritan community, differing in some readings from the Masoretic Text.[^tov-tc]
+- **The Samaritan [Pentateuch](/biblical-studies/pentateuch-torah/).** A form of the Torah preserved by the Samaritan community, differing in some readings from the Masoretic Text.[^tov-tc]
 
 Emanuel Tov's *Textual Criticism of the Hebrew Bible* is a standard account of this evidence and its use.
 
