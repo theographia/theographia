@@ -1045,3 +1045,8 @@ h4,
 .sl-markdown-content .theo-banner{margin:1rem 0 1.25rem;border:1px solid var(--sl-color-hairline);border-radius:6px;overflow:hidden;background:var(--sl-color-black)}
 .sl-markdown-content .theo-banner img{display:block;width:100% !important;height:clamp(110px,18vw,200px) !important;object-fit:cover;object-position:center;margin:0;filter:brightness(.9) sepia(.15)}
 .sl-markdown-content .theo-banner figcaption{font-size:.78rem;color:var(--sl-color-gray-3);padding:.4rem .75rem}
+
+.sl-markdown-content .theo-box ul.theo-thumblist{list-style:none;padding:0;margin:0.3rem 0 0 !important}
+.sl-markdown-content .theo-thumblist li{display:flex;align-items:center;gap:.7rem;margin:0 0 .55rem;padding:0}
+.sl-markdown-content .theo-thumblist img,.theo-thumb-empty{flex:0 0 auto;width:44px !important;height:44px !important;object-fit:cover;border-radius:4px;border:1px solid var(--sl-color-hairline);margin:0}
+.theo-thumb-empty{display:inline-block;background:var(--sl-color-gray-6)}
