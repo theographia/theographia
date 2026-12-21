@@ -1,0 +1,143 @@
+---
+title: Reformed Christianity
+description: An introduction to Reformed Christianity, the family of Protestant churches that follow the teaching of Calvin, Bullinger and other Reformers, and the Reformed confessions, including the Presbyterian and Continental Reformed churches, covering its convictions on God's sovereignty, Scripture, the covenant, the sacraments, worship, and church order, its main bodies, and the questions on which Reformed Christians differ.
+id: "THG-0527"
+---
+
+## Quick Summary
+
+Reformed Christianity is the family of Protestant churches that came from the Swiss, French, German, Dutch, and Scottish reformations of the sixteenth century and look especially to John Calvin and to Reformed confessions such as the Heidelberg Catechism and the Westminster Standards. Reformed churches called Presbyterian are governed by assemblies of elders, and the name "Reformed" is used more often of the churches of continental Europe and their offshoots.[^benedict-purely][^muller-after-calvin] Reformed Christians are known for their emphasis on the sovereignty and glory of God, the authority of Scripture, God's covenant with his people, a worship centered on the preaching of the word, and the ordering of the church by elders. They are found on every inhabited continent, with historic strength in Switzerland, the Netherlands, Hungary, Scotland, and North America, and large churches today in Korea and parts of Africa and Latin America. This article presents the tradition in its own terms and notes the questions on which Reformed Christians differ. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and on [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/).
+
+## Core Concepts
+
+### Names and families
+
+The word "Reformed" is used in several ways. In the widest sense, it names the churches that arose from the Swiss, French, Dutch, Scottish, and Rhenish reforms, and that hold some form of the teaching associated with Calvin. In this sense it includes the Presbyterian churches of Scotland and its daughters, the Reformed churches of the Netherlands, Switzerland, Germany, and Hungary, and their descendants in other lands. In a narrower sense, "Reformed" is used for churches of the continental type, and "Presbyterian" for churches of the British type, which take their name from the presbyters (elders) who govern them. "Calvinist" is sometimes used for the tradition, but Reformed Christians often prefer "Reformed," since the tradition drew on many teachers besides Calvin, among them Ulrich Zwingli, Heinrich Bullinger, Martin Bucer, and John Knox.[^benedict-purely][^odcc] The planned articles on Presbyterian Churches and Continental Reformed Churches describe the two families.
+
+### The confessions
+
+Reformed churches have not had a single collected body of confessions like the Lutheran *Book of Concord*, but several, each of which has authority in some churches. The Heidelberg Catechism (1563), the Belgic Confession (1561), and the Canons of Dort (1618-1619) are called the Three Forms of Unity and are the standards of the Dutch Reformed churches and their descendants; the Heidelberg Catechism is also used by German and Hungarian Reformed churches. The Westminster Confession of Faith and the Larger and Shorter Catechisms (1640s) are the standards of most Presbyterian churches. Other confessions include the Second Helvetic Confession (1566), the Scots Confession (1560), and, in the twentieth century, the Theological Declaration of Barmen (1934), which Reformed and other churches have adopted among their standards, and the Confession of 1967 in the United States.<sup class="theo-needed">source needed</sup>[^schaff-creeds3][^pelikan-creeds] See the planned articles on Creeds and Confessions, Heidelberg Catechism, Belgic Confession, Canons of Dort, and Westminster Confession of Faith.
+
+### The sovereignty and glory of God
+
+The Reformed tradition gives great weight to God's majesty and rule over all things. Its teaching on providence says that God governs all that happens, and its teaching on election says that salvation is wholly God's gift. The Westminster Shorter Catechism begins with the question of the purpose of human life, which it answers by saying that it is to glorify God and to enjoy him forever.[^schaff-creeds3] The Reformed also teach that all of life, and not only worship, is to be lived for God, a view that they find in Paul's words:
+
+> So whether you eat or drink or whatever you do, do it all to the glory of God.
+>
+> 1 Corinthians 10:31 (BSB)
+
+See [Providence](/systematic-theology/providence/) and the article on [Doctrine of God](/systematic-theology/doctrine-of-god/).
+
+### Scripture
+
+Reformed churches hold that Scripture is the supreme authority for faith and life, and that it is sufficient for the church's teaching and worship. The confessions teach that the Holy Spirit, speaking in and with the word, convinces the believer that Scripture is the word of God. Many Reformed churches hold that Scripture is without error, and others speak of it as the faithful witness to Christ, and Reformed scholars have taken full part in modern biblical scholarship. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^calvin-inst-wjk][^muller-after-calvin]
+
+### Election and salvation
+
+Reformed teaching holds that God from eternity chose those who will be saved, by his grace and not because of any merit foreseen in them:
+
+> For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,
+>
+> Ephesians 1:4-5 (BSB)
+
+The Synod of Dort (1618-1619) answered the Remonstrants, the followers of Jacobus Arminius, with five main points of doctrine, on election, the death of Christ, human corruption and conversion, and the perseverance of the saints. They are often summarized as the "five points of Calvinism" (total depravity, unconditional election, limited atonement, irresistible grace, and perseverance of the saints), and the acronym TULIP is a much later summary. Reformed theologians differ on how the points are to be stated, on how the doctrine is related to the offer of the gospel to all, and on whether Christ died for all or only for the elect. Arminians and many other Christians, among them Catholic, Orthodox, and many Lutheran theologians, reject some of the five points, though they differ among themselves on why and on what they teach instead. See [Election and Predestination](/systematic-theology/election-and-predestination/), [Atonement](/systematic-theology/atonement/), and the planned article on Arminian and Reformed Debates on Salvation.[^muller-after-calvin][^pelikan-creeds]
+
+### Covenant theology
+
+Reformed theologians have often organized the biblical story around the idea of the covenant: God's promise-bearing relationship with humanity, with Abraham and his descendants, and in Christ. From the late sixteenth century and in the seventeenth, many Reformed writers developed this into a system, sometimes called federal theology, with a covenant of works made with Adam and a covenant of grace made through Christ, though some Reformed theologians, among them Karl Barth, have reworked or rejected the covenant of works. Reformed Christians have held that the covenant of grace is one in substance in the Old and New Testaments, and that the church is the people of that covenant. Dispensationalists, who are mostly outside the Reformed tradition, distinguish between God's dealings with Israel and with the church. See [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/).[^muller-after-calvin][^benedict-purely]
+
+### The sacraments
+
+Reformed churches have two sacraments, baptism and the Lord's Supper, which they understand as signs and seals of the covenant of grace. Reformed Christians have baptized infants, on the ground that the promise of the covenant is made to believers and their children. They cite the covenant with Abraham and Peter's words at Pentecost:
+
+> I will establish My covenant as an everlasting covenant between Me and you and your descendants after you, to be your God and the God of your descendants after you.
+>
+> Genesis 17:7 (BSB)
+
+> Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off — to all whom the Lord our God will call to Himself.”
+>
+> Acts 2:38-39 (BSB)
+
+Baptists, including those called Reformed Baptists, who hold much Reformed teaching on grace, hold that baptism is for those who profess faith; see the planned articles on Infant Baptism and Believer's Baptism and Reformed Baptist Traditions. In the Lord's Supper, the Reformed confessions, following Calvin, teach that Christ is truly present to the believer and is received by faith through the Holy Spirit, and that the believer is nourished by him; they have thus differed from Lutherans, who confess that Christ's true body and blood are present in, with, and under the bread and wine, and from those who see the Supper as chiefly a memorial. Many Reformed churches have celebrated the Supper less often than weekly, commonly monthly or quarterly, although Calvin had wished it weekly, and many now celebrate it more often. See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).[^calvin-inst-wjk][^gordon-calvin]
+
+### Worship
+
+Reformed worship has centered on the reading and preaching of the Scriptures, with prayer, the singing of psalms and later of hymns, and the sacraments. Reformed reformers in Zurich, Geneva, and elsewhere removed images from the churches, and the simple style of Reformed worship has often been described as a mark of the tradition. Many Reformed churches have held to the "regulative principle," that worship should include only what Scripture commands or warrants, and others have followed a "normative" principle, which permits what Scripture does not forbid. The Reformed have also valued the keeping of the Lord's Day. They have developed varied styles, from the liturgical Reformed worship of the Church of Scotland and its prayer books to the more informal services of many contemporary churches.[^benedict-purely][^odcc]
+
+### Church order
+
+The Reformed churches teach that Christ has appointed the offices in the church. Calvin spoke of four: pastors, teachers (or doctors), elders, and deacons. In Presbyterian government, the local congregation is led by a session or consistory of the pastor and elders, and elders also sit in a higher body, the presbytery or classis, and in a synod or general assembly, which has authority over a region or a whole church. Reformed churches have held that there is no ranking among ministers of the word, that pastors and ruling elders share the government of the church, each with his own duties, and that bishops do not form a separate order. Some Reformed churches, such as that of Hungary, have bishops by name, and others have congregational forms. Many Reformed churches have ordained women as elders and pastors since the twentieth century, while others, among them the Presbyterian Church in America and many conservative churches, hold that the offices of pastor and elder are for men. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^benedict-purely][^odcc]
+
+## Historical Context
+
+**Sixteenth and seventeenth centuries.** The Reformed faith was shaped in Zurich and Geneva, as told in [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/), and it spread to France, the Netherlands, the German lands, Hungary, and Scotland. Reformed churches suffered persecution, among them the French Huguenots, whose liberties were reduced by Louis XIV, who revoked the Edict of Nantes in 1685, and many fled abroad. In England, the Puritans sought to complete the Reformation of the church on Reformed lines, and the Westminster Assembly produced its standards; see the planned articles on Puritanism and the Westminster Assembly (1643-1653). The Church of Scotland became a Presbyterian church, a settlement that was disputed through the seventeenth century.[^macculloch-reformation][^benedict-purely]
+
+**Migration and expansion.** The Reformed faith was carried by settlers, merchants, and missionaries. Dutch Reformed settlers founded churches in North America, South Africa, and the East Indies. Scottish and Scots-Irish Presbyterians settled in the American colonies in large numbers, and in the eighteenth century the revivals known as the Great Awakening divided and then invigorated the American Presbyterian churches. In the nineteenth and twentieth centuries missionaries from Scotland, the Netherlands, Switzerland, and the United States founded Reformed and Presbyterian churches in Africa, India, Korea, China, and Latin America, and several of them have become very large, especially in Korea and in parts of Africa.<sup class="theo-needed">source needed</sup> See [Global Christianity](/church-history/global-christianity/).[^jenkins-next-christendom]
+
+**Modern thought.** The nineteenth and twentieth centuries brought great changes in Reformed theology. Friedrich Schleiermacher, a Reformed pastor and professor, is often called the father of liberal Protestant theology; the Dutch statesman and theologian Abraham Kuyper developed a program of Reformed engagement with culture and politics; and Karl Barth, a Swiss Reformed theologian, in the 1920s and after, called for a theology based on the word of God. Reformed churches were also drawn into the fundamentalist-modernist controversy in the United States, which led to the reorganization of Princeton Seminary in 1929.<sup class="theo-needed">source needed</sup> See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).
+
+**Race and church.** The Nederduitse Gereformeerde Kerk (Dutch Reformed Church) in South Africa gave theological support to apartheid, and this was condemned by many Reformed bodies elsewhere. In 1982 the World Alliance of Reformed Churches declared that apartheid was a sin and its theological defense a heresy, and the Belhar Confession, written in South Africa and adopted in 1986 by the Dutch Reformed Mission Church, affirms unity, reconciliation, and justice. Several Reformed churches have adopted it as a confession, and in others it has been debated. American Presbyterians divided into northern and southern churches in 1861 over the Civil War and slavery.<sup class="theo-needed">source needed</sup> See [Christian Ethics](/systematic-theology/christian-ethics/).
+
+**Unity and division.** The Reformed family has been divided many times. In 2010 two Reformed bodies, the World Alliance of Reformed Churches and the Reformed Ecumenical Council, joined to form the World Communion of Reformed Churches, which includes many but not all Reformed churches. In 1973 most Lutheran, Reformed, and united churches in Europe entered pulpit and table fellowship through the Leuenberg Agreement.<sup class="theo-needed">source needed</sup>
+
+**Disputed questions.** Reformed Christians differ on the ordination of women, on how Scripture is to be read, on the degree to which the older confessions bind the churches, on the relations of church and state, and in recent decades on questions of marriage and sexuality, over which several Presbyterian and Reformed churches have divided. They also differ on the proper style of worship and on how far the Reformed churches should cooperate with Christians of other traditions. They are not agreed on whether Reformed teaching on election is to be defended as taught by Scripture or approached with more reserve, and Catholic, Orthodox, Lutheran, and Arminian Christians have criticized it from different positions.<sup class="theo-needed">source needed</sup>
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **1 Corinthians 10:31.** Doing everything to the glory of God.
+- **Ephesians 1:4-5.** God's choice of believers before the foundation of the world.
+- **Romans 9:10-24.** God's mercy and choice, the center of the debate about election.
+- **Genesis 17:7.** The covenant with Abraham and his descendants.
+- **Acts 2:38-39.** The promise to believers and their children.
+- **Romans 11:36.** All things are from God, through him, and to him.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- [Protestant Reformation](/church-history/protestant-reformation/)
+- [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
+- [Election and Predestination](/systematic-theology/election-and-predestination/)
+- Creeds and Confessions
+- Presbyterian Churches
+- Continental Reformed Churches
+- John Calvin
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**History and theology**
+
+- Benedict, Philip. *Christ's Churches Purely Reformed: A Social History of Calvinism*. New Haven: Yale University Press, 2002.
+- Muller, Richard A. *After Calvin: Studies in the Development of a Theological Tradition*. Oxford: Oxford University Press, 2003.
+- Gordon, Bruce. *Calvin*. New Haven: Yale University Press, 2009.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+
+**Primary texts**
+
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library. [ccel.org](https://www.ccel.org/ccel/schaff/creeds3.html).
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+
+**Reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^benedict-purely]: Benedict, Philip. *Christ's Churches Purely Reformed: A Social History of Calvinism*. New Haven: Yale University Press, 2002.
+[^muller-after-calvin]: Muller, Richard A. *After Calvin: Studies in the Development of a Theological Tradition*. Oxford: Oxford University Press, 2003.
+[^gordon-calvin]: Gordon, Bruce. *Calvin*. New Haven: Yale University Press, 2009.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+[^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
+[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
