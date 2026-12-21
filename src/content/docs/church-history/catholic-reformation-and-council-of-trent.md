@@ -82,7 +82,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Justification](/systematic-theology/justification/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
-- Catholic Church (Catholicism)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - Protestant Christianity
 
 ## Selected Bibliography

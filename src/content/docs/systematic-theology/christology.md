@@ -125,7 +125,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - Hypostatic Union
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
-- Council of Chalcedon (451)
+- [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
 - First Council of Nicaea (325)
 
 ## Selected Bibliography

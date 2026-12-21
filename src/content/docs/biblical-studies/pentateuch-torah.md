@@ -32,7 +32,7 @@ This article gives an overview of the contents, the themes, the interpretation, 
 
 ### The main themes
 
-**One God and the covenant.** The Pentateuch presents a God who creates, who calls, and who binds himself to a people by promises and agreements, which are called covenants. The covenants with Noah, Abraham, and Israel at Sinai are the key stages, and the theme is treated more fully in the planned article on Covenant in the Bible. The opening of the Ten Commandments sets out what the covenant rests on:
+**One God and the covenant.** The Pentateuch presents a God who creates, who calls, and who binds himself to a people by promises and agreements, which are called covenants. The covenants with Noah, Abraham, and Israel at Sinai are the key stages, and the theme is treated more fully in the article on [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/). The opening of the Ten Commandments sets out what the covenant rests on:
 
 > “I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me.
 >
@@ -44,7 +44,7 @@ Deuteronomy gives the central statement of Israel's faith, the Shema, named from
 >
 > Deuteronomy 6:4-5 (BSB)
 
-**Creation, human sin, and the promise.** The opening chapters of Genesis set out the goodness of creation and the human turn away from God, as discussed in [Creation](/systematic-theology/creation/) and [Sin](/systematic-theology/sin/), and the call of Abraham is taken as the beginning of God's answer. The planned article on the Biblical Story of Creation, Fall, and Restoration traces the theme through the whole Bible.
+**Creation, human sin, and the promise.** The opening chapters of Genesis set out the goodness of creation and the human turn away from God, as discussed in [Creation](/systematic-theology/creation/) and [Sin](/systematic-theology/sin/), and the call of Abraham is taken as the beginning of God's answer. The article on the [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/) traces the theme through the whole Bible.
 
 **Deliverance and law.** The exodus from Egypt is the central act of rescue in the Hebrew Bible, and it is recalled again and again by later writers. The law given at Sinai is presented as the response that God asks from the people he has rescued. The laws deal with worship, with the courts and property, with family life, with the care of the poor, the foreigner, and the slave, and with ritual purity.
 
@@ -105,8 +105,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Creation](/systematic-theology/creation/)
-- Covenant in the Bible
-- Biblical Story of Creation, Fall, and Restoration
+- [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
+- [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
 
 ## Selected Bibliography
 
