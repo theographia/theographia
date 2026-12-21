@@ -60,7 +60,7 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 
 - **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox][^odcc]
 - **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)).
-- **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. Its members reject the label "Nestorian" as inaccurate, and in 1994 a common declaration on Christology was signed by the Catholic pope and the head of the Assyrian Church of the East that found a shared faith in Christ.<sup class="theo-needed">source needed</sup> See [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
+- **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
 - **Protestant churches.** The Lutheran, Anglican, and Reformed confessions in general accept the teaching of the early councils about the Trinity and Christ, while holding that councils may err and are subject to Scripture. Many Protestants use the title *Theotokos* as a way of safeguarding the doctrine of the incarnation, and some prefer to avoid it because of its associations with devotion to Mary.[^pelikan-creeds]
 
 ### Disputed questions
@@ -131,3 +131,4 @@ The works below are standard introductions and primary texts for the topics abov
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 [^moffett-asia1]: Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
 [^frend-monophysite]: Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+[^vatican-christological-1994]: John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
