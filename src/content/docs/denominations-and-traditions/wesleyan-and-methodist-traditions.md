@@ -1,0 +1,138 @@
+---
+title: Wesleyan and Methodist Traditions
+description: An introduction to the Wesleyan and Methodist traditions, the family of churches that descend from the eighteenth-century revival led by John and Charles Wesley, covering their teaching on grace, faith, assurance, and holiness of heart and life, their small-group discipline, hymnody, and social concern, their history from England to the world, and the questions on which Methodist and Wesleyan churches differ.
+id: "THG-0550"
+---
+
+## Quick Summary
+
+The Wesleyan and Methodist traditions are the churches that came from the evangelical revival led in eighteenth-century England by John Wesley, his brother Charles, and their helpers. They teach that God's grace is offered to all, that people are saved through faith in Christ and may know that they are forgiven, and that salvation is a life of growing holiness, whose goal is a heart made perfect in love for God and neighbor.[^heitzenrater-wesley][^collins-wesley] The family includes the United Methodist Church, the African Methodist Episcopal churches, and many other Methodist bodies, and also the holiness churches such as the Wesleyan Church and the Church of the Nazarene, which share much of the same heritage. This article presents the tradition in its own terms and notes where its members differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+
+## Core Concepts
+
+### Grace for all
+
+Wesley's teaching was that of the Church of England, in which he was a priest, as he read it in the Bible and in the early fathers and in the writings of the Reformers, and it was set in a revival that put the weight on personal faith. On the doctrines of human sin and of justification by faith alone he held that he agreed with the Reformers, and he differed from the Reformed on the matter of predestination.[^collins-wesley][^rack-enthusiast] Wesley held that God's grace is offered to every person, and that it is God's grace which first awakens the sinner and gives the power to respond; he called this "prevenient" (or "preventing") grace, the grace that goes before. Those who respond to God's call in faith are justified, forgiven and accepted by God through Christ, and are born anew by the Spirit. Wesley preached against the view that God has decided before all time that some will be saved and others lost, and he held that Christ died for all and that those who are saved may, by their own fault, fall away. This is the Arminian position, and Methodists have held it, in opposition to Calvinism, though though George Whitefield and the Calvinistic Methodists who followed him remained Reformed.[^collins-wesley][^heitzenrater-wesley] See [Election and Predestination](/systematic-theology/election-and-predestination/), [Grace](/systematic-theology/grace/), and [Justification](/systematic-theology/justification/). Wesleyans hold that salvation is a gift, not a reward:
+
+> For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
+>
+> Ephesians 2:8-9 (BSB)
+
+They also hold that true faith works through love and produces a changed life:
+
+> For in Christ Jesus neither circumcision nor uncircumcision has any value. What matters is faith expressing itself through love.
+>
+> Galatians 5:6 (BSB)
+
+### Assurance
+
+Wesley and the early Methodists taught that those who are justified may know it, by the testimony of the Holy Spirit to their own spirits that they are God's children, though Wesley later qualified this by saying that assurance is not essential to justification. They found this in Paul:
+
+> The Spirit Himself testifies with our spirit that we are God’s children.
+>
+> Romans 8:16 (BSB)
+
+This teaching came in part from the Moravians, a Pietist community whose members Wesley met on a voyage to Georgia in 1735 and then in London, among them Peter Böhler. Wesley's own turning point is told in his journal for 24 May 1738, when he went, "very unwillingly," to a society in Aldersgate Street in London, where someone was reading Luther's preface to the Epistle to the Romans, and, as he wrote, "I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone, for salvation; and an assurance was given me that He had taken away my sins, even mine, and saved me from the law of sin and death."[^wesley-journal] Historians agree that the event was important to Wesley, and they differ on how it is to be described, since he had been a devout priest and serious Christian before it, and Wesley himself did not always speak of it as his conversion.[^heitzenrater-wesley][^rack-enthusiast] See [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and the planned article on Work of the Holy Spirit in Salvation.
+
+### Holiness and Christian perfection
+
+The most distinctive teaching of Wesley was that God's grace not only forgives sin but also makes people holy, and that this process can reach a point in this life that he called "Christian perfection" or "perfect love." By this he meant a heart so filled with love to God and neighbor that no sin disturbs it, and not the perfection of an angel, or freedom from mistakes, ignorance, weakness, and temptation, and he said that those who have reached it still need the mercy of Christ and can still grow.[^collins-wesley][^wesley-sermons] He found warrant for it in the commands of Scripture:
+
+> Be perfect, therefore, as your heavenly Father is perfect.’’
+>
+> Matthew 5:48 (BSB)
+
+and in the call to holiness:
+
+> Pursue peace with everyone, as well as holiness, without which no one will see the Lord.
+>
+> Hebrews 12:14 (BSB)
+
+Methodists have understood this teaching in different ways. Wesley himself spoke of both gradual growth and a decisive moment of full consecration. Some, especially in the holiness movement of the nineteenth century, stressed that entire sanctification is a distinct work of grace, received by faith in a moment after conversion. Others, including many mainline Methodists, have stressed the gradual growth of holiness through the whole of life. Other traditions have objected. Reformed and Lutheran Christians have held that believers remain at once righteous and sinners throughout this life, and that to speak of perfection is to underrate sin, and Catholic and Orthodox Christians, who have their own teaching on the perfecting of the soul, understand it in different terms.[^collins-wesley][^oxford-methodist] See [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and the planned articles on Sanctification and Christian Perfection.
+
+### Means of grace and the Methodist way
+
+Wesley taught that God gives grace through ordinary means, which he called the means of grace: prayer, the reading and hearing of Scripture, the Lord's Supper, fasting, and Christian fellowship. He urged Methodists to receive the Lord's Supper often, and he spoke of both "works of piety" and "works of mercy," a care for the soul together with a care for the poor, the sick, and the imprisoned.[^heitzenrater-wesley] He held that "there is no holiness but social holiness" (words from the preface to the 1739 *Hymns and Sacred Poems*, published with his brother Charles), meaning that the Christian life is lived together with others and not alone.<sup class="theo-needed">source needed</sup> To support this life, the Methodists were organized in societies, which were divided into smaller "classes" and "bands" that met weekly for prayer, mutual discipline, and the examination of the believer's progress. They sent out lay preachers, who traveled in "circuits," and the Methodist system of itinerant ministry, and the "connexion" of the societies under an annual conference, came from this practice.[^heitzenrater-wesley][^rack-enthusiast] Methodists baptize both infants and adults, and Methodist churches have differed on the mode of baptism. See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
+
+### Authority and doctrine
+
+Methodists hold that Scripture is the supreme authority for faith and life, and they have valued the early creeds and the Reformation heritage. Wesley's sermons and his *Notes on the New Testament* became the doctrinal standards of British Methodism, and the American Methodists adopted twenty-five Articles of Religion, abridged by Wesley from the Thirty-Nine Articles of the Church of England in twenty-four articles, to which the Americans added a twenty-fifth.[^heitzenrater-wesley]<sup class="theo-needed">source needed</sup> United Methodist theologians in the late twentieth century described the Wesleyan way of reaching theological conclusions in terms of four sources: Scripture, tradition, reason, and experience. The phrase "Wesleyan Quadrilateral" was coined by the American Methodist scholar Albert Outler and was not used by Wesley himself; Outler later regretted it because it seems to give the four equal weight, and other Wesleyan bodies do not treat it as a standard.<sup class="theo-needed">source needed</sup> See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/) and the planned article on Methodist Articles of Religion.
+
+### Worship and song
+
+Methodism came to the world singing. Charles Wesley wrote thousands of hymns, many of which are in use in churches of all kinds, and the singing of hymns taught the doctrines of grace, faith, and holiness to ordinary people.[^heitzenrater-wesley] Methodist worship has taken many forms, from the liturgical services of the Book of Common Prayer tradition, to the camp meetings and revivals of the American frontier, to the informal services of many modern congregations. The tradition has also developed its own services, among them the love feast, the watch-night service, and the covenant service, in which members renew their dedication to God.<sup class="theo-needed">source needed</sup>
+
+## Historical Context
+
+**The Wesleys and the revival.** John Wesley (1703-1791) and Charles Wesley (1707-1788) were sons of the rector of Epworth in Lincolnshire, and their mother, Susanna Wesley, was a strong influence on their upbringing. At Oxford they and their friends formed a small group for study, prayer, and works of charity, which was nicknamed "Methodists" for its regular habits. After an unhappy mission to the colony of Georgia in 1735-1737, and the experience of 1738, the Wesleys joined George Whitefield and others in the evangelical revival. In 1739 Wesley began, at first with reluctance, to preach in the open air, as Whitefield had done, writing that "I look upon all the world as my parish," and he and his helpers preached to crowds in fields, markets, and mining villages across Britain and Ireland.[^wesley-journal][^rack-enthusiast] See the planned articles on John Wesley, Charles Wesley, Susanna Wesley, and George Whitefield, and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).
+
+**Methodism as a movement.** Wesley wished the Methodists to remain within the Church of England, and he worked to the end of his life as a priest of that church. But the Church of England did not welcome them in every parish, there were few clergy who would serve their societies, and Wesley took steps, such as the appointment of lay preachers and, in 1784, the ordination of ministers for America, which led in time to separation. In America the separation came in 1784; in Britain it followed his death in 1791 and took shape over the next decades, with the Plan of Pacification of 1795 and a first secession in 1797.[^heitzenrater-wesley][^bebbington-evangelicalism] Methodists took an active part in the humanitarian causes of the period: Wesley wrote against the slave trade, and Methodists were among those who worked for the abolition of slavery and for education, prison reform, and temperance, though Methodists did not always take the same position, and in the United States some Methodists defended slavery.<sup class="theo-needed">source needed</sup>
+
+**America.** The Methodist Episcopal Church was organized at Baltimore at the end of 1784 under Thomas Coke, whom Wesley had ordained and sent as superintendent, and Francis Asbury, who was already in America and was elected with him.[^heitzenrater-wesley] Its circuit riders, who traveled on horseback through the settled areas and the frontier, and its camp meetings made Methodism one of the largest Protestant bodies in the United States, and by the middle of the nineteenth century the largest.<sup class="theo-needed">source needed</sup> Methodists divided over slavery in 1844-1845, when Northern and Southern Methodists formed separate churches, and the two bodies reunited in 1939, together with the Methodist Protestant Church; in 1968 the Methodist Church merged with the Evangelical United Brethren to form the United Methodist Church.<sup class="theo-needed">source needed</sup> Black Methodists, excluded from full participation in white churches, formed their own bodies: the African Methodist Episcopal Church, founded by Richard Allen in Philadelphia and organized as a denomination in 1816, the African Methodist Episcopal Zion Church, and the Christian Methodist Episcopal Church, which was formed by former slaves in 1870 and was first called the Colored Methodist Episcopal Church. These churches have been of great importance in the history of African American life and of the struggle for civil rights.<sup class="theo-needed">source needed</sup>
+
+**The holiness movement.** In the nineteenth century, a revival of Wesley's teaching on holiness, led by teachers such as Phoebe Palmer, spread through American Methodism. Many who held to it felt that the large Methodist bodies had lost their first fervor, and several formed new bodies, among them the Wesleyan Methodist Connection (1843, which began as an antislavery body and is now part of the Wesleyan Church), the Free Methodist Church (1860), and the Church of the Nazarene (1908). The Salvation Army, founded by William Booth, who had been a Methodist minister, has Methodist and holiness roots, though it does not practice water baptism or the Lord's Supper.<sup class="theo-needed">source needed</sup> The holiness movement was one of the roots of Pentecostalism; see [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/).
+
+**Worldwide.** Methodist missions from Britain and America established churches in the West Indies, Africa, India, China, Korea, and the Pacific, and today Methodist and Wesleyan churches are found in more than a hundred countries. The World Methodist Council, which grew from conferences first held in the nineteenth century, brings many of them together.<sup class="theo-needed">source needed</sup> The United Methodist Church, the largest Methodist body, has grown in parts of Africa and Asia, while membership in the United States and in the British Methodist Church has declined.<sup class="theo-needed">source needed</sup> For the wider shift of Christianity toward the Global South, see [Global Christianity](/church-history/global-christianity/).[^jenkins-next-christendom]
+
+**Ecumenical relations.** Methodists have been active in the ecumenical movement. In 2006 the World Methodist Council affirmed the *Joint Declaration on the Doctrine of Justification*, which the Catholic Church and the Lutheran World Federation had signed in 1999, and Methodists have taken part in dialogue with Catholics, Anglicans, Reformed, and others.<sup class="theo-needed">source needed</sup> See [Justification](/systematic-theology/justification/).
+
+**Disputed questions.** Methodist and Wesleyan churches differ on how Wesley's teaching on holiness should be understood, on the place of women in ministry, which most Methodist churches have opened to women (the Methodist Church in the United States gave women full clergy rights in 1956) and many holiness bodies earlier, such as the Church of the Nazarene, and on the authority and interpretation of Scripture.<sup class="theo-needed">source needed</sup> In recent decades the largest division has been over questions of marriage and human sexuality, which divided the United Methodist Church. Many congregations left from 2019 onward and especially in 2022 and 2023, many of them joining the Global Methodist Church, which began in 2022, and others becoming independent; in 2024 the General Conference of the United Methodist Church removed its bans on the ordination of "self-avowed practicing" homosexual persons and on clergy conducting same-sex weddings.<sup class="theo-needed">source needed</sup> Those on each side appeal to Scripture, to the Wesleyan heritage, and to the church's mission. See [Christian Ethics](/systematic-theology/christian-ethics/) and the planned articles on United Methodist Church and Global Methodist Church.
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Ephesians 2:8-9.** Salvation by grace through faith.
+- **Galatians 5:6.** Faith working through love.
+- **Romans 8:16.** The testimony of the Spirit that believers are God's children.
+- **Matthew 5:48.** The call to be perfect as the heavenly Father is perfect.
+- **Hebrews 12:14.** The pursuit of holiness.
+- **1 Thessalonians 5:23.** Prayer that God would sanctify believers completely.
+- **1 John 4:7-21.** The love of God and neighbor, the heart of Wesley's teaching on perfect love.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
+- Work of the Holy Spirit in Salvation
+- [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/)
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- John Wesley
+- Charles Wesley
+- Methodist Revival
+- Holiness Movement
+- Christian Perfection
+- United Methodist Church
+- Methodist Articles of Religion
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**History and theology**
+
+- Heitzenrater, Richard P. *Wesley and the People Called Methodists*. 2nd ed. Nashville: Abingdon Press, 2013.
+- Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.
+- Rack, Henry D. *Reasonable Enthusiast: John Wesley and the Rise of Methodism*. Trinity Press International, 1989.
+- Abraham, William J., and James E. Kirby, eds. *The Oxford Handbook of Methodist Studies*. Oxford: Oxford University Press, 2009.
+- Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. London: Routledge, 1993.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+
+**Primary texts**
+
+- Wesley, John. *Sermons on Several Occasions*. Christian Classics Ethereal Library. [ccel.org](https://www.ccel.org/ccel/wesley/sermons.html).
+- Wesley, John. *The Journal of John Wesley*. Christian Classics Ethereal Library. [ccel.org](https://www.ccel.org/ccel/wesley/journal.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^heitzenrater-wesley]: Heitzenrater, Richard P. *Wesley and the People Called Methodists*. 2nd ed. Nashville: Abingdon Press, 2013.
+[^collins-wesley]: Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.
+[^rack-enthusiast]: Rack, Henry D. *Reasonable Enthusiast: John Wesley and the Rise of Methodism*. Trinity Press International, 1989.
+[^oxford-methodist]: Abraham, William J., and James E. Kirby, eds. *The Oxford Handbook of Methodist Studies*. Oxford: Oxford University Press, 2009.
+[^bebbington-evangelicalism]: Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. London: Routledge, 1993.
+[^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+[^wesley-sermons]: Wesley, John. *Sermons on Several Occasions*. Christian Classics Ethereal Library.
+[^wesley-journal]: Wesley, John. *The Journal of John Wesley*. Christian Classics Ethereal Library.
