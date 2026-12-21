@@ -102,7 +102,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Trinity](/systematic-theology/trinity/)
 - Holy Spirit in Luke–Acts
 - The Filioque
-- Pentecostal and Charismatic Christianity
+- [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/)
 
 ## Selected Bibliography
 
