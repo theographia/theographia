@@ -11,16 +11,30 @@ const rows = events
 	.map((e) => ({ ...e, url: published.find((p) => p.title === e.title)?.url }))
 	.filter((e) => e.url)
 	.sort((a, b) => a.year - b.year);
+const ordinal = (n: number) => n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th');
+const centuries = new Map<number, typeof rows>();
+for (const e of rows) {
+	const c = Math.floor((e.year - 1) / 100) + 1;
+	centuries.set(c, [...(centuries.get(c) ?? []), e]);
+}
 ---
 
-<StarlightPage frontmatter={{ title: 'Timeline', description: 'Key dates in Christian history, each linked to the article that discusses it.', tableOfContents: false }}>
+<StarlightPage frontmatter={{ title: 'Timeline of Christian History', description: 'Key dates in Christian history, from the first century to the twentieth, each linked to the article that discusses it.', tableOfContents: false }}>
 	<p>Key dates in the history of the church, from the first century to the twentieth. Each entry links to the article that tells the story. Only dates stated in published articles appear here, so the timeline grows as articles are added.</p>
-	<ol class="theo-timeline">
-		{rows.map((e) => (
-			<li>
-				<span class="theo-tl-year">{e.year}</span>
-				<span class="theo-tl-text">{e.text} <a href={e.url}>{e.title}</a></span>
-			</li>
-		))}
-	</ol>
+	<p class="theo-alpha-nav">
+		{[...centuries.keys()].map((c) => <a href={`#century-${c}`}>{ordinal(c)} c.</a>)}
+	</p>
+	{[...centuries.entries()].map(([c, items]) => (
+		<>
+			<h2 id={`century-${c}`}>{ordinal(c)} century</h2>
+			<ol class="theo-timeline">
+				{items.map((e) => (
+					<li>
+						<span class="theo-tl-year">{e.year}</span>
+						<span class="theo-tl-text">{e.text} <a href={e.url}>{e.title}</a></span>
+					</li>
+				))}
+			</ol>
+		</>
+	))}
 </StarlightPage>

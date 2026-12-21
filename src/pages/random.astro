@@ -5,7 +5,7 @@ import { getPublished } from '../lib/encyclopedia';
 const urls = (await getPublished()).map((p) => p.url);
 ---
 
-<StarlightPage frontmatter={{ title: 'Random article', description: 'Opens a random published article.', tableOfContents: false }}>
+<StarlightPage frontmatter={{ title: 'Random article', description: 'Opens a random published article.', tableOfContents: false, head: [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex' } }] }}>
 	<p id="theo-random-msg">Choosing an article… If nothing happens, <a href="/all-articles/">browse all articles</a>.</p>
 	<script is:inline define:vars={{ urls }}>
 		if (urls.length) location.replace(urls[Math.floor(Math.random() * urls.length)]);
