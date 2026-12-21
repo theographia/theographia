@@ -488,5 +488,12 @@
 		"credit": "French (possibly Loire Valley); Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/76969"
+	},
+	"THG-0251": {
+		"file": "thg-0251.jpg",
+		"caption": "The Fourth Ecumenical Council of Chalcedon, painting by Vasily Surikov (1876).",
+		"credit": "Vasily Surikov (1848-1916)",
+		"license": "Public domain (artist died 1916)",
+		"source": "https://commons.wikimedia.org/wiki/File:Fourth_ecumenical_council_of_chalcedon_-_1876.jpg"
 	}
 }
