@@ -1,0 +1,165 @@
+---
+title: Natural Theology
+description: An introduction to natural theology, the attempt to know something of God from the created world, human reason, and conscience, apart from special revelation, covering its biblical roots, the classical arguments, how Catholic, Orthodox, Lutheran, and Reformed traditions have valued or doubted it, the criticisms of Hume, Kant, and Karl Barth, and its place in present-day discussion.
+id: "THG-0007"
+---
+
+## Quick Summary
+
+Natural theology is the study of what can be known about God from the natural world, human reason, and conscience, without relying on a particular revelation such as the Bible. It includes the classical arguments for God's existence, such as arguments from the origin or order of the world, and reflections on what the world and human life suggest about God's power, wisdom, and goodness. It is usually contrasted with revealed theology, which draws on God's self-disclosure in the history of Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and the two are related, in different ways, in each Christian tradition.[^odcc][^mcgrath-open-secret]
+
+Christians agree that [creation](/systematic-theology/creation/) says something about its Creator, since the Bible says so. They disagree about how much can be known from creation, whether human reason can reach it unaided, whether arguments for God's existence are sound or useful, and whether natural theology has a place in Christian theology at all. This article describes the biblical texts, the main arguments, the positions of the traditions, and the criticisms, and it presents each view in its own terms. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [General and Special Revelation](/systematic-theology/general-and-special-revelation/).
+
+## Core Concepts
+
+### What natural theology is
+
+The phrase has been used in several senses, and writers do not always say which they mean.
+
+- **Arguments for God.** Natural theology as a set of reasoned arguments that move from facts about the world, such as that things exist, change, are ordered, or are good, to the existence and some of the [attributes of God](/systematic-theology/doctrine-of-god/).
+- **Knowledge of God from creation.** The wider claim that creation, conscience, and human experience are sources of some true knowledge of God, whether or not they are put in the form of argument.
+- **A preparation for faith.** The view, strong in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) thought, that some truths about God can be known by reason and that they prepare for what is known by revelation.
+- **A way of seeing nature.** A more recent proposal that natural theology is less a proof from neutral ground than an exploration of how the natural world looks when seen in the light of Christian faith.[^mcgrath-open-secret]
+
+It is distinct from **apologetics**, the defense of the Christian faith against objections, though the two overlap, and from the **philosophy of religion**, which examines religious claims and arguments from any standpoint. It is also distinct from *general revelation*, the doctrine that God makes himself known through creation, which natural theology presupposes and which is discussed in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Revelation](/systematic-theology/revelation/).
+
+### Biblical texts
+
+Several passages are cited in the discussion of natural theology. The psalmist sees creation as a witness to God:
+
+> The heavens declare the glory of God; the skies proclaim the work of His hands. Day after day they pour forth speech; night after night they reveal knowledge.
+>
+> Psalm 19:1-2 (BSB)
+
+[Paul](/historical-figures-and-councils/paul-the-apostle/) writes in his letter to the Romans that what may be known about God has been plain from creation:
+
+> For what may be known about God is plain to them, because God has made it plain to them. For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.
+>
+> Romans 1:19-20 (BSB)
+
+He also writes that the conscience of Gentiles bears witness to a moral law:
+
+> Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a law to themselves, even though they do not have the law. So they show that the work of the law is written on their hearts, their consciences also bearing witness, and their thoughts either accusing or defending them
+>
+> Romans 2:14-15 (BSB)
+
+In Acts, Paul speaks to an audience that includes Greek philosophers in Athens. Interpreters differ on whether he starts from what they already know of God or from their religious practice, such as the altar to an unknown god, but he does appeal to God's work in creation and in human life:
+
+> From one man He made every nation of men, that they should inhabit the whole earth; and He determined their appointed times and the boundaries of their lands. God intended that they would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us.
+>
+> Acts 17:26-27 (BSB)
+
+Other passages include Acts 14:15-17, which speaks of God's witness in rain and fruitful seasons, and, for Catholic and Orthodox readers, Wisdom 13:1-9, a [deuterocanonical](/biblical-studies/deuterocanonical-books-and-apocrypha/) text which is cited in the *Catechism of the Catholic Church* on this subject.[^ccc]
+
+These texts are read in different ways. Some interpreters hold that they teach that human beings can reason from creation to God, and others that they teach that God makes himself known in creation but that [sin](/systematic-theology/sin/) leads people to suppress or distort what they see, so that the result is guilt, not saving knowledge. Many hold that both of these things are true.
+
+### The classical arguments
+
+Philosophers and theologians have stated many arguments. The main families are listed here as arguments that have been made, with no judgment on their strength.
+
+- **From motion, causation, and contingency (cosmological arguments).** Things in the world depend on other things for their existence or change. The arguments hold that the chain of dependence cannot go on without end and must rest on something that does not itself depend on another, which, it is argued, is God. In the thirteenth century Thomas Aquinas set out "five ways" of this kind, beginning from motion, from efficient causes, from the difference between what must exist and what need not, from degrees of perfection, and from the directedness of natural things toward ends. Only the first three follow the pattern of an unending chain of dependence.[^aquinas-summa]
+- **From order and purpose (design or teleological arguments).** The world shows order and apparent purpose, and these are best explained by a mind that designed it. William Paley's *Natural Theology* (1802), with its comparison of the world to a watch, is the best-known form in English.
+- **From the idea of God (ontological arguments).** Anselm of Canterbury, in his *Proslogion* (about 1077-1078), argued that God, understood as that than which nothing greater can be thought, must exist in reality and not only in thought. The argument has been defended and rejected ever since.[^anselm-proslogium]
+- **From morality and conscience (moral arguments).** The sense of moral obligation and the existence of objective moral values point to a moral lawgiver.
+- **From religious experience and desire.** The widespread human experience of the sacred, or of a longing that nothing in the world satisfies, is held to point beyond the world.
+
+The Catholic *Catechism* calls such arguments "proofs for the existence of God" and says that it means "converging and convincing arguments" rather than proofs in the sense of the natural sciences. It names two points of departure: the physical world, and the human person with his conscience, longing for truth, beauty, and happiness.[^ccc]
+
+## Historical Context
+
+**The ancient world.** Greek philosophers, among them Plato, Aristotle, and the Stoics, reasoned about the divine from the order of the cosmos, and the [early church](/church-history/early-christianity-first-third-centuries/) had to decide what to take from them. Some Christian writers, such as Justin Martyr in the second century, held that the truth found among the philosophers was a partial sharing in the divine Word, while others, like Tertullian, were more wary of Greek philosophy, though he also appealed to the witness of creation and of the soul. The fathers regularly used Romans 1 and Acts 17 and drew on Greek thought in stating the doctrine of God.[^kelly-ecd][^chadwick-early]
+
+**The [Middle Ages](/church-history/medieval-christianity/).** In the Latin West, Anselm and then Thomas Aquinas gave natural theology a prominent place, although some readers, Karl Barth among them, hold that Anselm's *Proslogion* is an act of faith seeking understanding and not natural theology. Aquinas held that some truths about God, such as that God exists, can be known by reason, while others, such as the [Trinity](/systematic-theology/trinity/), can be known only by revelation, and that sacred doctrine, which rests on revelation, is needed even for the truths reason can reach, since few would reach them without error.[^aquinas-summa][^odcc] In the Greek East, the fathers also held that the creation reveals God, and the Eastern tradition has stressed, in what is called the apophatic approach, that God in his essence is beyond what can be reached by argument or captured in concepts.[^ware-orthodox][^louth-eo]
+
+**The Reformation.** The Reformers did not reject the knowledge of God in creation, and [John Calvin](/historical-figures-and-councils/john-calvin/) gave it a large place, writing that "some sense of Deity" is found in all human beings. He also held that people do not read the evidence rightly, so that "the human mind is, so to speak, a perpetual forge of idols," and that [Scripture](/systematic-theology/scripture-and-its-authority/) is needed to see God truly and to know him as Redeemer (*Institutes*, Henry Beveridge's translation).[^calvin-inst-ccel][^calvin-inst-wjk] [Reformed](/denominations-and-traditions/reformed-christianity/) confessions express the same idea. The Belgic Confession (1561) says that creation is before our eyes "as a most elegant book" that leaves people without excuse, and that God makes himself known "more clearly and fully" by his Word (Philip Schaff's translation).[^schaff-creeds3] See John Calvin.
+
+**The Enlightenment and its critics.** Natural theology flourished in the seventeenth and eighteenth centuries, when many scientists and clergy saw the order of nature as evidence of a Creator. It was also criticized. David Hume's *Dialogues Concerning Natural Religion*, published after his death in 1779, questioned the design argument and the other arguments, and Immanuel Kant's *Critique of Pure Reason* (1781) argued that the traditional arguments, including the ontological argument, cannot succeed. After Charles Darwin's *Origin of Species* (1859), the argument from the adaptation of living things was debated afresh, and some Christians accepted evolutionary biology and others did not. See Creation.[^odcc]
+
+**Vatican I and Karl Barth.** The First Vatican Council (1869-1870) taught that God can be known with certainty by the natural light of human reason from created things, a teaching repeated by the Second Vatican Council in *Dei Verbum* (section 6) and in the *Catechism of the Catholic Church* (sections 31-38). In the *Catechism* the teaching is set beside a statement of the difficulties that sin and human weakness put in the way of that knowledge, so that, it says, people need God's revelation also for the truths reason can reach.[^dei-verbum][^ccc] A notable [Protestant](/denominations-and-traditions/protestant-christianity/) rejection came from the Swiss theologian Karl Barth. In 1934 Emil Brunner, also Swiss, wrote a paper arguing that there is a "point of contact" in human beings for God's word, and Barth replied in a pamphlet entitled *No!*, holding, against what he took Brunner's position to imply, that any natural theology puts human reason beside Christ as a source of the knowledge of God and denies that God is known only in his Word. That year the Barmen Declaration of the German Confessing Church, which Barth helped to draft, rejected the claim that there are other sources of God's revelation beside Jesus Christ. It was aimed at the German Christians, and Barth read it as excluding natural theology, while some Lutheran theologians dissented from that reading. The two essays were later published together in English.[^brunner-barth-nt][^odcc]
+
+**Present discussion.** Philosophers of religion in the English-speaking world have restated and criticized the classical arguments with the tools of modern logic and science, and arguments from the origin of the universe, from the physical constants that make life possible, and from consciousness and morality are discussed on all sides. Many philosophers think the arguments fail, some think a few succeed, and some Christian philosophers think that belief in God can be reasonable without any argument. Theologians such as Alister McGrath have proposed that natural theology should be understood as a Christian way of seeing nature, in which the Christian framework helps to make sense of what we observe, rather than as a proof for those who begin with no belief.[^mcgrath-open-secret]
+
+### How the traditions assess it
+
+- **Catholic.** Natural theology has a settled and positive role. Reason can know that God exists and something of his nature, and these truths are often called preambles to faith. Revelation is nevertheless needed, both for the mysteries that reason cannot reach and so that the truths of reason can be known by all with certainty.[^ccc][^dei-verbum]
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theologians teach that creation reveals God, and that human beings can perceive him there. They are generally cautious about rational proofs, and they place weight on the knowledge of God given in prayer, worship, and the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and on the teaching that God in his essence is beyond all concepts.[^ware-orthodox][^louth-eo]
+- **[Lutheran](/denominations-and-traditions/lutheran-christianity/).** Lutheran theologians have generally affirmed that people have some natural knowledge of God and of the moral law, while holding that this knowledge cannot save and that it is corrupted by sin. Luther himself, and many Lutherans influenced by Barth in the twentieth century, were wary of reasoning about God apart from what is revealed in Christ.[^odcc]
+- **Reformed.** The Reformed tradition, following Calvin and its confessions, holds that God is truly revealed in creation and conscience, so that human beings are without excuse, but that sin darkens the understanding so that the knowledge of God cannot be reliably or savingly had apart from Scripture and the work of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Reformed thinkers have differed over whether this leaves a place for arguments from nature to God.[^calvin-inst-wjk][^schaff-creeds3]
+- **Evangelical traditions.** Some evangelical writers, among them [Baptists](/denominations-and-traditions/baptist-traditions/) and [Wesleyans](/denominations-and-traditions/wesleyan-and-methodist-traditions/), make use of the classical arguments in apologetics and teaching, and hold that general knowledge of God from creation can prepare a hearer for the gospel, though not replace it.
+- **Barth and those who follow him.** Some twentieth-century Protestant theologians hold that Christian theology should begin and end with the revelation in Jesus Christ and that natural theology is a mistake or a distraction.[^brunner-barth-nt]
+
+### Criticisms and disputes
+
+- **Do the arguments work?** Philosophers disagree about whether any of the classical arguments is sound. Critics, including many who are Christians, say that the arguments rest on contested assumptions, such as that an infinite series of causes is impossible. Defenders reply that the arguments have been refined and that their premises are reasonable.
+- **What do they prove?** Even if an argument succeeds, it may establish no more than a first cause or a designer, not the God of Abraham, Isaac, and Jacob and the Father of Jesus Christ. Christian defenders reply that natural theology never claimed more than this and that it prepares for revelation.
+- **Does sin prevent it?** If sin darkens human understanding, then people cannot be expected to reason their way to God. Catholic teaching replies that reason is wounded but not destroyed, and Reformed teaching replies that the knowledge available is real but distorted.
+- **Is it faithful to the gospel?** Barth's objection is that natural theology makes God an object that we can know by our own powers, instead of the one who makes himself known in Christ.
+- **Science and religion.** Some critics hold that the natural sciences have made arguments from the design of living things unnecessary, while others hold that the findings of science, such as the origin of the universe and the fine-tuning of its laws, provide new material for natural theology.
+
+## Key Scripture References
+
+The passages below are among those most cited in discussions of natural theology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain. Wisdom 13:1-9 is a deuterocanonical text and is given by reference only.
+
+- **Psalm 19:1-4.** The heavens declare the glory of God.
+- **Psalm 8 and Psalm 104.** God's work in creation.
+- **Romans 1:18-23.** What may be known of God from creation, and its suppression.
+- **Romans 2:14-16.** The law written on the heart, and conscience.
+- **Acts 14:15-17.** God's witness in the gifts of nature.
+- **Acts 17:22-31.** Paul's speech in Athens.
+- **Wisdom 13:1-9.** Reasoning from the beauty of creation to its maker (reference only).
+
+## Related Articles
+
+Published articles are linked.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Natural theology**
+
+- McGrath, Alister E. *The Open Secret: A New Vision for Natural Theology*. Oxford: Blackwell, 2008.
+- Brunner, Emil, and Karl Barth. *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth*. Eugene, OR: Wipf & Stock, 2002.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Primary texts**
+
+- Aquinas, Thomas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Anselm of Canterbury. *Proslogium*. Translated by Sidney Norton Deane. [Fordham Internet Medieval Sourcebook](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp).
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 3. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds3.html). (Contains the Belgic Confession.)
+
+**Catholic and Orthodox teaching**
+
+- Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965).
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+
+**Early doctrine**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^mcgrath-open-secret]: McGrath, Alister E. *The Open Secret: A New Vision for Natural Theology*. Oxford: Blackwell, 2008.
+[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM), sections 31-38 (on the ways of coming to know God). Vatican website.
+[^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965), section 6, which refers to the First Vatican Council's *Dei Filius* (1870).
+[^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html), Part I, question 1, article 1, and question 2, article 3. Christian Classics Ethereal Library.
+[^anselm-proslogium]: Anselm of Canterbury. [*Proslogium*](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp), trans. Sidney Norton Deane. Fordham Internet Medieval Sourcebook.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+[^calvin-inst-ccel]: Calvin, John. *Institutes of the Christian Religion*, trans. Henry Beveridge. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html). The two phrases quoted were checked against the Christian Open Library's copy of the 1845 Beveridge edition.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The Belgic Confession, article 2, in Schaff's English translation, was checked against the Christian Open Library's copy.
+[^brunner-barth-nt]: Brunner, Emil, and Karl Barth. *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth*. Eugene, OR: Wipf & Stock, 2002.

@@ -1,0 +1,166 @@
+---
+title: General and Special Revelation
+description: An introduction to the Christian distinction between general revelation, God's self-disclosure to all people through creation, conscience, and history, and special revelation, his self-disclosure in particular events and words, above all in Jesus Christ and the Scriptures, covering the biblical basis, how Catholic, Orthodox, Lutheran, and Reformed traditions relate the two, and the disputed questions about salvation, sin, and other religions.
+id: "THG-0008"
+---
+
+## Quick Summary
+
+Christians have long distinguished two ways in which God makes himself known. *General revelation* is his self-disclosure to all people, at all times and places, through the created world, the human conscience, and the course of history. *Special revelation* is his self-disclosure to particular people at particular times, in the events and words of the history of Israel and, for Christians, above all in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and in the Scriptures that bear witness to it.[^allison-baker-dict][^holman-concise-dict]
+
+Nearly all Christians accept some form of the distinction, and they differ about how the two are related: whether general revelation gives knowledge that human reason can use on its own, how far [sin](/systematic-theology/sin/) damages it, whether it can lead to [salvation](/systematic-theology/salvation-soteriology/), and whether it has any independent standing apart from Christ. This article describes the distinction and its biblical basis, the views of the main traditions, and the disputed questions. It builds on [Revelation](/systematic-theology/revelation/), which treats the whole doctrine, and on [Christian Theology](/systematic-theology/christian-theology/), and it is closely related to [Natural Theology](/apologetics-and-philosophy/natural-theology/).
+
+## Core Concepts
+
+### The terms
+
+In the [Protestant](/denominations-and-traditions/protestant-christianity/) tradition the words are *general* and *special* revelation. "General" refers to the audience: the revelation is available to everyone. "Special" refers to its particularity: it is given to certain people, in a certain history. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) writers have more often spoken of *natural* and *supernatural* revelation, or of what can be known by the natural light of reason and what is known only by God's revelation. The vocabularies overlap, though "natural" stresses how the knowledge is reached, by reason, and "general" stresses to whom it is given, everyone.[^odcc]
+
+### General revelation
+
+Christian writers describe several channels of general revelation, based on the biblical texts below.[^allison-baker-dict][^holman-concise-dict]
+
+- **[Creation](/systematic-theology/creation/).** The order, beauty, and power of the world point beyond themselves. The psalmist says that the heavens declare God's glory, and [Paul](/historical-figures-and-councils/paul-the-apostle/) says that God's eternal power and divine nature have been seen in what he has made (Psalm 19:1-4; Romans 1:19-20).
+- **Conscience.** The moral sense of human beings, who know in some measure what is right and wrong even without a written law (Romans 2:14-15).
+- **[Providence](/systematic-theology/providence/) and history.** God's care for human beings in the seasons and gifts of nature, and his ordering of the nations (Acts 14:16-17; Acts 17:26-27).
+- **The human person.** Men and women are made in the [image of God](/systematic-theology/theological-anthropology/), and a sense of the divine is held by many to be part of human nature.
+
+The biblical writers say that the intended response is to honor God and give thanks, and they also say that people have not done so. Paul writes that the result is guilt, because people "are without excuse" (Romans 1:20). For this reason many Christians hold that general revelation is real and clear in itself while human understanding of it is damaged by sin.
+
+> In past generations, He let all nations go their own way. Yet He has not left Himself without testimony to His goodness: He gives you rain from heaven and fruitful seasons, filling your hearts with food and gladness.”
+>
+> Acts 14:16-17 (BSB)
+
+### Special revelation
+
+Special revelation is the self-disclosure of God in particular acts and words. It includes the calling of Abraham, the exodus, the giving of the law, the words of [the prophets](/biblical-studies/old-testament-prophets/), and the history of Israel. Christians hold that it reaches its fulfillment in the coming of Jesus Christ. It also includes the apostolic witness to Christ, and in this way the whole Bible is for Christians the written record and interpretation of what God has done and said.[^holman-concise-dict][^dei-verbum]
+
+> On many past occasions and in many different ways, God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe.
+>
+> Hebrews 1:1-2 (BSB)
+
+> No one has ever seen God, but the one and only Son, who is Himself God and is at the Father’s side, has made Him known.
+>
+> John 1:18 (BSB)
+
+Special revelation is often described by the following features, which the traditions emphasize to different degrees.
+
+- **It is particular.** God chose to make himself known through a people and in a history, and in one person.
+- **It is progressive.** God's disclosure unfolds through the Old and New Testaments, from a lesser to a fuller revelation, with Christ at its center. The article on [Biblical Theology](/systematic-theology/biblical-theology/) describes this unfolding.
+- **It is redemptive.** Its center is God's work of saving human beings, and it tells what general revelation does not, how God saves sinners.
+- **It is personal and also expressed in words.** Christians have differed about whether to say that revelation is first of all God's presence in a person and in events, or the truth that God has communicated in words, and many say that it is both. The theologian Avery Dulles described several "models" of revelation, among them revelation as doctrine, as history, as inner experience, as the presence of God addressing a person, and as a new awareness, and held that each of them has something to teach.[^dulles-models]
+- **Its record is [Scripture](/systematic-theology/scripture-and-its-authority/).** Revelation is distinguished from *inspiration*, the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) in the writing of the Scriptures, and from *illumination*, his work in enabling people to understand them. See Scripture and Its Authority.
+
+> Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation. For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.
+>
+> 2 Peter 1:20-21 (BSB)
+
+### How the traditions relate the two
+
+- **Catholic.** The Catholic Church teaches that God can be known with certainty from created things by the natural light of human reason, and that revelation is nevertheless needed, both for the mysteries that reason cannot reach and so that even the truths reason can reach may be known by all with ease and without error. *Dei Verbum* (1965), section 3, says that God gives an enduring witness to himself in created realities, and sections 4 and 6 say that revelation is completed in Christ and repeat this teaching of the First Vatican Council. The *Catechism* adds that sin and human weakness are obstacles to knowing God by reason alone. In this view [grace](/systematic-theology/grace/) does not cancel nature but completes it.[^dei-verbum][^ccc]
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theologians speak of God as known in creation and in the human person, and above all in the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), in worship, the Scriptures, and the fathers, by the Holy Spirit. Many Orthodox theologians place little weight on a sharp division between natural and supernatural knowledge, and they stress that God in his essence is beyond knowing, so that what is known is God's activities or "energies" through which he makes himself known and shares his life with creatures.[^ware-orthodox][^louth-eo]
+- **[Lutheran](/denominations-and-traditions/lutheran-christianity/).** Lutheran writers have generally taught that human beings know something of God and of the moral law by nature, but that this knowledge, because of sin, does not lead to a right trust in God and cannot save, and that God makes himself known for salvation in his word, the gospel of Christ. They stress that God is to be known where he has chosen to reveal himself, in Christ.[^odcc]
+- **[Reformed](/denominations-and-traditions/reformed-christianity/).** [John Calvin](/historical-figures-and-councils/john-calvin/) taught that there is a knowledge of God as Creator, shown in creation and in the human mind, and a knowledge of God as Redeemer in Christ, given in Scripture. Calvin held that Scripture also teaches the knowledge of the Creator, so the two pairs overlap. Because of sin, he held, people do not read the first rightly, and they need Scripture to see God truly. The Reformed confessions speak of creation as a book that leaves people without excuse and of the Word as the fuller way in which God makes himself known. Later Reformed theologians such as Herman Bavinck described general and special revelation as parts of one revelation of God, in which God's grace restores and does not abolish what he made, and they developed the idea of *common grace*, God's undeserved goodness to all people that is shown in the order of nature, the gifts of the mind, the arts, and the structures of society, while it does not itself save.[^calvin-inst-wjk][^bavinck-rd1][^allison-baker-dict] See John Calvin and Reformed Christianity.
+- **Barth and some modern Protestant theology.** Karl Barth held that God's revelation is Jesus Christ, the Word of God, and that human beings know God only as God makes himself known in him. He rejected the idea of an independent revelation in nature that could serve as a foundation for theology. Others, such as his contemporary Emil Brunner, held that human beings are made for God and have a "point of contact" for revelation, so that general revelation has a real, if limited, place. See [Natural Theology](/apologetics-and-philosophy/natural-theology/).[^brunner-barth-nt]
+- **Liberal and experiential approaches.** Some theologians since Friedrich Schleiermacher have located revelation chiefly in human religious experience and consciousness, with Christ as its fullest expression. Critics hold that this makes revelation depend too much on human feeling, and the proponents hold that it takes the human side of revelation seriously.[^odcc]
+- **[Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic traditions.** These traditions emphasize the Holy Spirit's present work in guiding and speaking to believers. They generally hold that such guidance must be tested by Scripture and does not add to the revelation completed in Christ.
+
+### What general revelation can and cannot do
+
+The Catholic, Lutheran, and Reformed traditions mostly agree on a few points, though Barth would dissent from some of them.
+
+- It shows that God exists and has power, wisdom, and goodness, and it points to a moral order.
+- It does not reveal the gospel, the [Trinity](/systematic-theology/trinity/), the [incarnation](/systematic-theology/incarnation/), or the way of salvation. These are known only in special revelation.
+- It leaves human beings responsible, since Paul says that they are "without excuse."
+- It is a basis for conversation between Christians and others, as in Paul's speech in Athens, where he began with the Athenians' own religious search.
+
+### Disputed questions
+
+- **Does general revelation save?** The Reformed, Lutheran, and many evangelical traditions hold that general revelation is not enough for salvation, and they stress the need to preach the gospel to all. The Catholic Church teaches that people who, through no fault of their own, do not know the gospel but sincerely seek God and try to do his will as conscience shows it, can attain salvation by grace, and it holds that this is always through Christ. Among Protestants, some hold similar views, and others do not. Christians disagree about the fate of those who have not heard the gospel, and the question is treated further in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).[^lumen-gentium]
+- **How far does sin damage human knowledge of God?** Catholic teaching says that reason is wounded but retains its capacity, and Reformed teaching says that the understanding is darkened in every part, though some natural light remains (the Canons of Dort speak of "glimmerings of natural light"),[^schaff-creeds3] with the result that the knowledge is real but distorted, and a few theologians say that no knowledge of God is possible outside Christ. See Sin and Theological Anthropology.
+- **Other religions.** Christians differ on whether the religions of other peoples contain true knowledge of God that comes from general revelation, from earlier revelation, or from both, and on whether to speak of them as preparations for the gospel, as distortions of the truth, or as both. The article on [Revelation](/systematic-theology/revelation/) discusses this further.
+- **Is revelation closed?** The Catholic Church teaches that public revelation was completed with Christ and the apostles, so that no further new public revelation is to be expected before the return of Christ, while private revelations may occur but do not add to the faith. Most Protestants hold that Scripture is complete. Pentecostal and charismatic Christians hold that the Spirit continues to speak, as a guide and not as a source of new doctrine. Some groups that most historic Christian churches do not regard as part of historic Christianity, among them the Latter-day Saints (who regard themselves as Christian), hold that additional scripture and continuing revelation have been given, and historic Christian churches do not accept this.[^dei-verbum]
+- **Science and the arts.** Many Christians hold that the sciences, philosophy, and the arts can uncover truth about the world that is part of God's gifts to all people, and the idea of common grace is one way in which this has been expressed. Others warn that human learning needs to be tested by Scripture.[^allison-baker-dict]
+
+## Historical Context
+
+**The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God's witness in creation and of his word to Israel, and the [New Testament](/biblical-studies/new-testament/) holds that God's word has come in his Son. In the second century, Justin Martyr spoke of the Word, or Logos, as active in the minds of all people, and Irenaeus spoke of the Word as making the Father known through creation, the law and the prophets, and above all in Jesus Christ. For both, the Word is fully present in Christ, which gave them a way to speak of both general and special revelation together.[^kelly-ecd][^pelikan-ct1]
+
+**The [Middle Ages](/church-history/medieval-christianity/).** Thomas Aquinas set out what can be known by natural reason, and what is known only by revelation, and why revelation is needed. This shaped the Catholic teaching on natural and supernatural knowledge.[^aquinas-summa]
+
+**The Reformation and after.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin held that God can be known in creation, and that Scripture is needed to know him rightly as Redeemer. The seventeenth-century Reformed and Lutheran theologians gave the idea its settled form, and the paired terms "general" and "special" revelation became standard mainly in the nineteenth century. In the eighteenth century, the Enlightenment raised the question whether reason alone could give a religion, and some writers, called Deists, held that the knowledge from nature is sufficient and that special revelation is unnecessary, a view the churches rejected.[^calvin-inst-wjk][^odcc]
+
+**The modern period.** The First Vatican Council (1869-1870) restated Catholic teaching, as the *Catechism* and *Dei Verbum* recall. In the twentieth century, Barth and Brunner debated natural theology, and Wolfhart Pannenberg and others argued that revelation is found in the whole course of history and not in isolated events. The Second Vatican Council's *Dei Verbum* presented revelation as God's self-communication, completed in Christ, in words and deeds. Dulles surveyed the options, and theologians in Africa, Asia, and Latin America have asked how God's revelation is related to their own cultures and religious history.[^dei-verbum][^dulles-models][^odcc]
+
+## Key Scripture References
+
+The passages below are among those most cited for the distinction between general and special revelation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Psalm 19:1-4.** The heavens declare the glory of God (general), and verses 7-11 praise the law of the LORD (special).
+- **Romans 1:18-32 and 2:12-16.** God's witness in creation and conscience, and its rejection.
+- **Acts 14:15-17 and 17:22-31.** Paul's speeches to Gentile audiences.
+- **Hebrews 1:1-2.** God's speaking by the prophets and by his Son.
+- **John 1:1-18.** The Word, who gives light to all and became flesh.
+- **Matthew 11:27.** Knowledge of the Father given through the Son.
+- **1 Corinthians 2:9-12.** What God has revealed by his Spirit.
+- **2 Peter 1:20-21.** Prophecy and the work of the Holy Spirit.
+
+## Related Articles
+
+Published articles are linked.
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Revelation in theology**
+
+- Dulles, Avery. *Models of Revelation*. Garden City, NY: Doubleday, 1983.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003-2008. (Volume 1 is the one examined for this site.)
+- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
+- Brunner, Emil, and Karl Barth. *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth*. Eugene, OR: Wipf & Stock, 2002.
+
+**Dictionaries and reference**
+
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Holman Bible Staff. *Holman Concise Bible Dictionary*. Nashville: B&H Publishing, 2011.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Catholic and Orthodox teaching**
+
+- Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965).
+- Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (Dogmatic Constitution on the Church, 1964).
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+
+**Primary texts and early doctrine**
+
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- Aquinas, Thomas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^holman-concise-dict]: Holman Bible Staff. *Holman Concise Bible Dictionary*. Nashville: B&H Publishing, 2011.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965), sections 3, 4, and 6.
+[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM), sections 31-38. Vatican website.
+[^lumen-gentium]: Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (Dogmatic Constitution on the Church, 1964), section 16.
+[^dulles-models]: Dulles, Avery. *Models of Revelation*. Garden City, NY: Doubleday, 1983.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+[^bavinck-rd1]: Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003.
+[^brunner-barth-nt]: Brunner, Emil, and Karl Barth. *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth*. Eugene, OR: Wipf & Stock, 2002.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+[^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html), Part I, question 1, article 1. Christian Classics Ethereal Library.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.

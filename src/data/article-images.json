@@ -495,5 +495,40 @@
 		"credit": "Vasily Surikov (1848-1916)",
 		"license": "Public domain (artist died 1916)",
 		"source": "https://commons.wikimedia.org/wiki/File:Fourth_ecumenical_council_of_chalcedon_-_1876.jpg"
+	},
+	"THG-0660": {
+		"file": "thg-0660.jpg",
+		"caption": "John Calvin, silver medal by Sebastian Dadler (1641).",
+		"credit": "Sebastian Dadler; Metropolitan Museum of Art",
+		"license": "Public domain (CC0)",
+		"source": "https://www.metmuseum.org/art/collection/search/855731"
+	},
+	"THG-0005": {
+		"file": "thg-0005.jpg",
+		"caption": "Saint Thomas Aquinas Aided by Saints Peter and Paul, tempera on wood by Bartolomeo degli Erri (about 1460-1479).",
+		"credit": "Bartolomeo degli Erri; Metropolitan Museum of Art",
+		"license": "Public domain (CC0)",
+		"source": "https://www.metmuseum.org/art/collection/search/435617"
+	},
+	"THG-0006": {
+		"file": "thg-0006.jpg",
+		"caption": "The Dispute of the Church Fathers over the Holy Sacrament, engraving by Cornelis Cort (1575).",
+		"credit": "Cornelis Cort; Metropolitan Museum of Art",
+		"license": "Public domain (CC0)",
+		"source": "https://www.metmuseum.org/art/collection/search/418167"
+	},
+	"THG-0008": {
+		"file": "thg-0008.jpg",
+		"caption": "The Moral and Divine Law: Moses Receives the Law on Mount Sinai, color study for a mural by John La Farge (1903).",
+		"credit": "John La Farge; Metropolitan Museum of Art",
+		"license": "Public domain (CC0)",
+		"source": "https://www.metmuseum.org/art/collection/search/11378"
+	},
+	"THG-0007": {
+		"file": "thg-0007.jpg",
+		"caption": "Distant View of Niagara Falls, painting by Thomas Cole (1830).",
+		"credit": "Thomas Cole; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/90048"
 	}
 }

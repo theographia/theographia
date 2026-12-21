@@ -31,7 +31,7 @@ Biblical studies is usually divided into several overlapping fields.
 - **Literary study.** This field looks at genre, structure, style, and the way a text creates meaning, treating books as designed wholes as well as collections of sources.
 - **Exegesis.** Exegesis is the detailed interpretation of a particular passage, drawing on all of the above.
 - **History of interpretation.** Also called reception history, this field follows how Jews and Christians have read particular texts across the centuries, in commentaries, sermons, liturgy, art, and law.
-- **Biblical theology.** This field describes the teaching of the biblical writers and the themes that connect the books. Its relation to systematic theology is treated in the article on [Biblical Theology](/systematic-theology/biblical-theology/).
+- **Biblical theology.** This field describes the teaching of the biblical writers and the themes that connect the books. Its relation to [systematic theology](/systematic-theology/systematic-theology/) is treated in the article on [Biblical Theology](/systematic-theology/biblical-theology/).
 
 ### Methods of reading
 

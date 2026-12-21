@@ -279,7 +279,7 @@
 	},
 	{
 		"term": "Calvinism",
-		"definition": "The teaching of John Calvin and the Reformed tradition that follows him, marked by stress on God's sovereignty and on election. 'Five points of Calvinism' summarize the positions of the Synod of Dort (1618-1619).",
+		"definition": "The teaching of John Calvin and the Reformed tradition that follows him, marked by stress on God's sovereignty and on election. 'Five points of Calvinism' summarize the positions of the Synod of Dort (1618-1619), not Calvin's own list.",
 		"article": "Reformed Christianity",
 		"varies": true,
 		"match": [
@@ -1455,7 +1455,7 @@
 	{
 		"term": "General revelation",
 		"definition": "God's self-disclosure to all people through creation, conscience and history. Traditions differ on how much it can teach apart from Scripture.",
-		"article": "Revelation",
+		"article": "General and Special Revelation",
 		"varies": true,
 		"match": [
 			"general revelation"
@@ -1464,7 +1464,7 @@
 	{
 		"term": "Special revelation",
 		"definition": "God's self-disclosure in particular acts and words, above all in Israel, in Christ and in Scripture.",
-		"article": "Revelation",
+		"article": "General and Special Revelation",
 		"match": [
 			"special revelation"
 		]
@@ -1472,7 +1472,7 @@
 	{
 		"term": "Natural theology",
 		"definition": "The attempt to know about God by reason and from the world, without appeal to special revelation. Thomas Aquinas defended it, and Karl Barth rejected it.",
-		"article": "Revelation",
+		"article": "Natural Theology",
 		"varies": true,
 		"match": [
 			"natural theology"
@@ -2520,6 +2520,104 @@
 		"match": [
 			"sacramentum",
 			"mysterion"
+		]
+	},
+	{
+		"term": "Systematic theology",
+		"definition": "The branch of theology that sets out Christian teaching topic by topic as a connected whole: God, creation, humanity and sin, Christ, salvation, the church and the last things. Catholic writers often call it dogmatic theology.",
+		"article": "Systematic Theology",
+		"varies": true,
+		"match": [
+			"systematic theology",
+			"systematic theologies",
+			"systematic theologian",
+			"systematic theologians"
+		]
+	},
+	{
+		"term": "Historical theology",
+		"definition": "The study of how Christian beliefs were formed, stated, disputed and handed on from the apostles to the present. It differs from general church history by concentrating on doctrine.",
+		"article": "Historical Theology",
+		"match": [
+			"historical theology"
+		]
+	},
+	{
+		"term": "Prolegomena",
+		"definition": "The opening part of a work of theology, which deals with questions of method before the doctrines themselves: what theology is and how God is known.",
+		"article": "Systematic Theology",
+		"match": [
+			"prolegomena"
+		]
+	},
+	{
+		"term": "Development of doctrine",
+		"definition": "The question of how the church's teaching today relates to that of the apostles. Catholic theology speaks of a living growth in understanding, the Orthodox of fuller statement of one faith, and Protestants test later teaching against Scripture.",
+		"article": "Historical Theology",
+		"varies": true,
+		"match": [
+			"development of doctrine",
+			"development of Christian doctrine"
+		]
+	},
+	{
+		"term": "Common grace",
+		"definition": "God's undeserved kindness to all people, believers and others alike, seen in the order of nature and the gifts of mind, art and society. Reformed theologians distinguish it from saving grace.",
+		"article": "General and Special Revelation",
+		"varies": true,
+		"match": [
+			"common grace"
+		]
+	},
+	{
+		"term": "Ontological argument",
+		"definition": "An argument for God's existence from the idea of God alone. Anselm of Canterbury argued that God, as that than which nothing greater can be thought, must exist in reality and not only in thought. Philosophers have disputed it ever since.",
+		"article": "Natural Theology",
+		"match": [
+			"ontological argument",
+			"ontological arguments"
+		],
+		"hover": false
+	},
+	{
+		"term": "Cosmological argument",
+		"definition": "A family of arguments from the existence, motion or contingency of the world to a first cause or necessary being, which is held to be God. Thomas Aquinas's first three \"ways\" are of this kind.",
+		"article": "Natural Theology",
+		"match": [
+			"cosmological argument",
+			"cosmological arguments"
+		],
+		"hover": false
+	},
+	{
+		"term": "Design argument",
+		"definition": "An argument that the order and apparent purpose of the world are best explained by a mind that designed it. William Paley's comparison of the world to a watch is the best-known form. Also called the teleological argument.",
+		"article": "Natural Theology",
+		"match": [
+			"design argument",
+			"teleological argument",
+			"teleological arguments",
+			"argument from design"
+		],
+		"hover": false
+	},
+	{
+		"term": "Consistory",
+		"definition": "In Calvin's Geneva, the body of pastors and elders that oversaw the conduct of church members and could bar them from the Lord's Supper. In Reformed and Presbyterian churches the word can also mean a local council of elders.",
+		"article": "John Calvin",
+		"varies": true,
+		"match": [
+			"Consistory",
+			"consistory"
+		]
+	},
+	{
+		"term": "Huguenots",
+		"definition": "French Protestants of the Reformed tradition, who were persecuted in the sixteenth and seventeenth centuries and fought a series of religious wars with the Catholic crown from 1562.",
+		"article": "Swiss and Reformed Reformations",
+		"match": [
+			"Huguenots",
+			"Huguenot"
 		]
 	}
 ]

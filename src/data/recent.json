@@ -1,5 +1,25 @@
 [
 	{
+		"file": "src/content/docs/systematic-theology/general-and-special-revelation.md",
+		"added": "2026-12-21T13:59:07-06:00"
+	},
+	{
+		"file": "src/content/docs/apologetics-and-philosophy/natural-theology.md",
+		"added": "2026-12-21T13:59:07-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/historical-theology.md",
+		"added": "2026-12-21T13:59:07-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/systematic-theology.md",
+		"added": "2026-12-21T13:59:06-06:00"
+	},
+	{
+		"file": "src/content/docs/historical-figures-and-councils/john-calvin.md",
+		"added": "2026-12-21T13:59:06-06:00"
+	},
+	{
 		"file": "src/content/docs/historical-figures-and-councils/martin-luther.md",
 		"added": "2026-12-21T04:09:34-06:00"
 	},
@@ -100,187 +120,187 @@
 		"added": "2026-12-20T21:39:38-06:00"
 	},
 	{
-		"file": "src/content/docs/biblical-studies/pauline-letters.md",
-		"added": "2026-12-17T13:34:20-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/deuterocanonical-books-individual-texts.md",
-		"added": "2026-12-17T13:34:20-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/deuterocanonical-books-and-apocrypha.md",
-		"added": "2026-12-17T13:34:20-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/old-testament-prophets.md",
-		"added": "2026-12-17T13:34:20-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/old-testament-poetry-and-wisdom.md",
-		"added": "2026-12-17T13:34:20-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/medieval-christianity.md",
-		"added": "2026-12-16T18:24:00+00:00"
-	},
-	{
-		"file": "src/content/docs/church-history/ecumenical-councils.md",
-		"added": "2026-12-16T18:24:00+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/sacraments-and-ordinances.md",
-		"added": "2026-12-16T18:24:00+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/justification.md",
-		"added": "2026-12-16T18:24:00+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/election-and-predestination.md",
-		"added": "2026-12-16T18:24:00+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/sin.md",
-		"added": "2026-12-16T18:13:23+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/theological-anthropology.md",
-		"added": "2026-12-16T18:13:23+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/incarnation.md",
-		"added": "2026-12-16T18:13:23+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/providence.md",
-		"added": "2026-12-16T18:13:23+00:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/creeds-of-the-early-church.md",
-		"added": "2026-12-16T18:13:23+00:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/pentateuch-torah.md",
-		"added": "2026-12-16T13:33:02-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/global-christianity.md",
-		"added": "2026-12-16T13:33:02-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/modern-christianity-1700-present.md",
-		"added": "2026-12-16T13:33:02-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/catholic-reformation-and-council-of-trent.md",
-		"added": "2026-12-16T13:33:02-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/protestant-reformation.md",
-		"added": "2026-12-16T13:33:02-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/christian-ethics.md",
-		"added": "2026-12-15T14:10:02-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/eschatology.md",
-		"added": "2026-12-15T14:10:02-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/ecclesiology-doctrine-of-the-church.md",
-		"added": "2026-12-15T14:10:02-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/pneumatology-doctrine-of-the-holy-spirit.md",
-		"added": "2026-12-15T14:10:02-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/salvation-soteriology.md",
-		"added": "2026-12-15T13:32:26-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/grace.md",
-		"added": "2026-12-15T13:32:26-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/atonement.md",
-		"added": "2026-12-15T13:32:26-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/christology.md",
-		"added": "2026-12-15T13:32:26-06:00"
-	},
-	{
-		"file": "src/content/docs/historical-figures-and-councils/jesus-of-nazareth.md",
-		"added": "2026-12-15T13:32:25-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/creation.md",
-		"added": "2026-12-15T13:09:40-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/trinity.md",
-		"added": "2026-12-15T13:09:40-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/doctrine-of-god.md",
-		"added": "2026-12-15T13:09:40-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/early-christianity-first-third-centuries.md",
-		"added": "2026-12-15T13:09:40-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/the-four-gospels.md",
-		"added": "2026-12-15T13:09:40-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/biblical-theology.md",
-		"added": "2026-12-15T13:04:12-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/textual-criticism-of-the-bible.md",
-		"added": "2026-12-15T13:04:12-06:00"
-	},
-	{
 		"file": "src/content/docs/biblical-studies/biblical-canon.md",
-		"added": "2026-12-15T13:04:12-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/new-testament.md",
-		"added": "2026-12-15T13:04:12-06:00"
-	},
-	{
-		"file": "src/content/docs/biblical-studies/old-testament-hebrew-bible.md",
-		"added": "2026-12-15T13:04:12-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/scripture-and-its-authority.md",
-		"added": "2026-12-15T12:55:07-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/revelation.md",
-		"added": "2026-12-15T12:51:16-06:00"
+		"added": "2026-12-17T14:52:29-06:00"
 	},
 	{
 		"file": "src/content/docs/biblical-studies/biblical-interpretation-hermeneutics.md",
-		"added": "2026-12-15T12:44:43-06:00"
-	},
-	{
-		"file": "src/content/docs/denominations-and-traditions/christian-denominations-and-traditions.md",
-		"added": "2026-12-15T12:41:58-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/history-of-christianity.md",
-		"added": "2026-12-15T12:39:26-06:00"
+		"added": "2026-12-17T14:52:29-06:00"
 	},
 	{
 		"file": "src/content/docs/biblical-studies/biblical-studies-scope-and-methods.md",
-		"added": "2026-12-15T12:35:29-06:00"
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/new-testament.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/old-testament-hebrew-bible.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/pentateuch-torah.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/textual-criticism-of-the-bible.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/the-four-gospels.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/catholic-reformation-and-council-of-trent.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/early-christianity-first-third-centuries.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/ecumenical-councils.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/global-christianity.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/history-of-christianity.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/medieval-christianity.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/modern-christianity-1700-present.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/protestant-reformation.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/christian-denominations-and-traditions.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/historical-figures-and-councils/jesus-of-nazareth.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/atonement.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/biblical-theology.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/christian-ethics.md",
+		"added": "2026-12-17T14:52:29-06:00"
 	},
 	{
 		"file": "src/content/docs/systematic-theology/christian-theology.md",
-		"added": "2026-12-14T05:22:40-06:00"
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/christology.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/creation.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/creeds-of-the-early-church.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/doctrine-of-god.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/ecclesiology-doctrine-of-the-church.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/election-and-predestination.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/eschatology.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/grace.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/incarnation.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/justification.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/pneumatology-doctrine-of-the-holy-spirit.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/providence.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/revelation.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/sacraments-and-ordinances.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/salvation-soteriology.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/scripture-and-its-authority.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/sin.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/theological-anthropology.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/systematic-theology/trinity.md",
+		"added": "2026-12-17T14:52:29-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/deuterocanonical-books-and-apocrypha.md",
+		"added": "2026-12-17T13:34:21-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/deuterocanonical-books-individual-texts.md",
+		"added": "2026-12-17T13:34:21-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/old-testament-poetry-and-wisdom.md",
+		"added": "2026-12-17T13:34:21-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/old-testament-prophets.md",
+		"added": "2026-12-17T13:34:21-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/pauline-letters.md",
+		"added": "2026-12-17T13:34:21-06:00"
 	}
 ]
