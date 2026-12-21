@@ -16,7 +16,7 @@ Christians receive all four as [Scripture](/systematic-theology/scripture-and-it
 
 ### What the Gospels are
 
-The Gospels are not biographies in the modern sense, and they are not simply theological essays. They are narratives about a historical person, shaped by their authors to say who he was and what his coming means. Many scholars classify them as belonging to the ancient genre of the *bios*, or life, of a notable person, though with distinctive features, and others stress their character as proclamation. Their openings show the differences in their approach.
+The Gospels are not biographies in the modern sense, and they are not simply theological essays. They are narratives about a historical person, shaped by their authors to say who he was and what his coming means. Many scholars classify them as belonging to the ancient genre of the *bios*, or life, of a notable person, though with distinctive features, and others stress their character as proclamation. Richard Burridge's comparison with Graeco-Roman biography is a standard statement of the *bios* case.[^burridge-gospels] All four were written in Greek, whatever earlier traditions in other languages may lie behind them.[^brown-nt] Their openings show the differences in their approach.
 
 > This is the beginning of the gospel of Jesus Christ, the Son of God.
 >
@@ -42,40 +42,51 @@ The last verse of John acknowledges that no Gospel records everything. See John 
 
 Each Gospel has its own emphases, and the summaries below describe commonly noted features, not complete accounts.
 
-- **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death. It presents Jesus as the Son of God whose identity is understood only gradually. Its ending is abrupt: in Mark 16:8 the women flee from the empty tomb trembling and bewildered, and in their fear they say nothing to anyone. Many scholars take this to be where the Gospel originally ended, and some manuscripts add further verses.
-- **Matthew** is often seen as arranged around five major discourses, including the Sermon on the Mount (chapters 5 to 7), which gathers Jesus's teaching on subjects such as the Beatitudes, prayer, and love of enemies, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
-- **Luke** is the first of two volumes, the second being the [book of Acts](/biblical-studies/acts-of-the-apostles/). It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of [salvation](/systematic-theology/salvation-soteriology/). Parables found only in Luke show these concerns, among them the Good Samaritan (Luke 10:25-37), in which a Samaritan, a member of a people regarded with hostility by many Jews, proves a neighbor to a wounded man whom a priest and a Levite passed by, and the Prodigal Son (Luke 15:11-32).
-- **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include the parables that are so prominent in the Synoptics. Among its signs is the raising of Lazarus (John 11), in which Jesus calls a man four days dead out of his tomb, and its "I am" sayings name Jesus as the bread of life (John 6:35), the light of the world (John 8:12), and the resurrection and the life (John 11:25).
+- **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death, and on the announcement of the kingdom of God. It presents Jesus as the Son of God whose identity is understood only gradually, a pattern scholars call the messianic secret. Mark has no infancy narrative. Its ending is abrupt: in Mark 16:8 the women flee from the empty tomb trembling and bewildered, and in their fear they say nothing to anyone. Many scholars take this to be where the Gospel originally ended; the longer ending (Mark 16:9-20) is absent from the earliest surviving complete manuscripts and is usually treated as a later addition, though churches have long read it as part of the book.[^metzger-text]
+- **Matthew** opens with a genealogy and an infancy narrative, and is often seen as arranged around five major discourses, including the Sermon on the Mount (chapters 5 to 7), which gathers Jesus's teaching on the kingdom of heaven, the Beatitudes, prayer, and love of enemies. The five-discourse outline is a scholarly proposal about the book's structure, not a division the text itself announces. Matthew stresses that Jesus fulfills the Law and the Prophets, and it is addressed to a community closely concerned with its Jewish heritage.
+- **Luke**, which also opens with an infancy narrative, is the first of two volumes, the second being the [book of Acts](/biblical-studies/acts-of-the-apostles/). It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of [salvation](/systematic-theology/salvation-soteriology/). Parables found only in Luke show these concerns, among them the Good Samaritan (Luke 10:25-37), in which a Samaritan, a member of a people regarded with hostility by many Jews, proves a neighbor to a wounded man whom a priest and a Levite passed by, and the Prodigal Son (Luke 15:11-32).
+- **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include Synoptic-style parables: John never uses the word *parabolē*, though it has figurative sayings (the Greek word is *paroimia*), such as the Good Shepherd and the True Vine. John 21, after the stated purpose in John 20:30-31, is widely treated as an appendix or epilogue, whether added by the evangelist or by others. Among its signs is the raising of Lazarus (John 11), in which Jesus calls a man four days dead out of his tomb, and its "I am" sayings name Jesus as the bread of life (John 6:35), the light of the world (John 8:12), and the resurrection and the life (John 11:25).
 
 ### How the Gospels relate
 
-The similarities and differences among Matthew, Mark, and Luke raise what is called the *Synoptic problem*. The main proposals are as follows.
+The similarities and differences among Matthew, Mark, and Luke raise what is called the *Synoptic problem*. The data to be explained include material shared by all three in similar order and wording (the triple tradition), material shared by Matthew and Luke but not Mark (the double tradition, much of it sayings), small agreements of Matthew and Luke against Mark (the minor agreements), and material found in only one Gospel (often labelled M for Matthew's special material and L for Luke's). The main proposals are as follows.
 
-- **Markan priority.** Mark was written first, and Matthew and Luke used it. This is the most widely held view among critical scholars. Many [early church](/church-history/early-christianity-first-third-centuries/) writers, by contrast, held that Matthew was written first, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and conservative scholars still do.
-- **The Two-Source Hypothesis.** In addition to Mark, Matthew and Luke drew on a collection of sayings, usually called "Q," that is no longer extant. Some scholars modify this theory, and others reject Q.[^odcc]
-- **Other proposals.** Some argue that Matthew was first and Luke used Matthew, with Mark an abbreviation of both, and others have proposed further solutions. The question is still debated.
+- **The Two-Source Hypothesis.** Mark was written first (Markan priority), and Matthew and Luke used it independently, together with a collection of sayings, usually called "Q," that is no longer extant. This is the most widely held view among critical scholars, though the existence and shape of Q are debated.[^goodacre-synoptic][^brown-nt]
+- **The Farrer hypothesis.** Mark was written first and Matthew used Mark, but Luke used both Mark and Matthew, so no Q is needed. Austin Farrer proposed it, and Michael Goulder and Mark Goodacre have developed it; its supporters point especially to the minor agreements.[^goodacre-synoptic]
+- **The Griesbach, or Two-Gospel, hypothesis.** Matthew was written first, Luke used Matthew, and Mark is a shorter conflation of both. Many early church writers held that Matthew was written first, and some Catholic and conservative scholars still defend Matthean priority in some form.
 
-The relation of John to the Synoptics is also discussed. Some scholars hold that John knew one or more of them, and others hold that he drew on independent tradition.
+No solution has full agreement, and the choice affects how the agreements and differences are weighed as evidence. The relation of John to the Synoptics is also discussed: some scholars hold that John knew one or more of them, and others hold that he drew on independent tradition.
 
 ### Authorship, date, and setting
 
-The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Scholars differ on these attributions. Many regard those to Mark and Luke as possible, many critical scholars doubt that Matthew and John were written by apostles, and others, especially in traditional and conservative scholarship, defend the traditional authors; some propose different authors and settings. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though some argue for earlier or later dates and there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
+None of the four books names its author in the text itself. The titles "According to Matthew," and so on, are second-century evidence: Irenaeus, writing about AD 180, names all four, and early manuscripts such as P66 (about AD 200) carry titles. Earlier witnesses are indirect. Papias, quoted by the later historian Eusebius, speaks of traditions about Mark and Matthew; Justin Martyr, in the mid-second century, calls the books the "memoirs of the apostles"; Luke's prologue places its author among those who received the account from eyewitnesses, not among the eyewitnesses themselves (Luke 1:1-4); and John 21 speaks of the Beloved Disciple as the witness behind the book. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many critical scholars doubt that Matthew and John were written by apostles and treat the titles as the church's attributions rather than authorial signatures, while traditional and conservative scholarship defends the traditional authors; the attributions to Mark and Luke are more widely regarded as possible. Traditions and scholars therefore state the traditional attribution and the critical assessment separately, and readers should not treat either as settled by the titles alone.[^brown-nt][^odcc]
+
+Commonly proposed critical date ranges, with the reasoning most often given, are:
+
+| Gospel | Traditional author | Common critical date | Authorship as usually assessed |
+| --- | --- | --- | --- |
+| Mark | Mark, companion of Peter | about AD 65-75 | Anonymous in the text; attribution possible, debated |
+| Matthew | Matthew the apostle | about AD 80-90 | Anonymous in the text; apostolic authorship doubted by many critical scholars, defended traditionally |
+| Luke | Luke, companion of Paul | about AD 80-90 | Anonymous in the text; attribution possible, debated |
+| John | John the apostle or a disciple of that name | about AD 90-110 in its final form | Anonymous in the text; apostolic authorship doubted by many critical scholars, defended traditionally |
+
+These ranges rest in part on how each book relates to the destruction of the Jerusalem temple in AD 70: Mark is often dated near that event, and Matthew and Luke, which use Mark and reflect on the destruction, after it. Minority proposals date some Gospels earlier or later, and the setting and community of each book remain debated.[^brown-nt]
 
 ### Oral tradition and sources
 
-Many scholars hold that the stories and sayings of Jesus were told orally in the early church before they were written down, and that the evangelists drew on oral and written sources and shaped them for their purposes. Some stress the role of eyewitnesses in this process, and others stress the shaping done by communities. Luke refers to earlier accounts and eyewitnesses in his prologue.
+Many scholars hold that the stories and sayings of Jesus were told orally in the early church before they were written down, and that the evangelists drew on oral and written sources and shaped them for their purposes. Some stress the role of eyewitnesses in this process: Richard Bauckham argues that the Gospels rest closely on eyewitness testimony. Others stress the shaping done by communities, and social-memory approaches ask how communities remember and retell the past rather than treating tradition as either fixed report or free invention. Critics of each approach reply that the evidence can be read the other way, so the mechanism of transmission is itself disputed. Luke refers to earlier accounts and eyewitnesses in his prologue.[^bauckham-eyewitnesses][^brown-nt]
 
 ### The Gospels as historical sources
 
-Historians use the Gospels, with other sources, to study Jesus. Scholars differ widely in how much confidence they place in them, from a high view of their historical reliability to a skeptical one, with many positions between. They also differ on what criteria should be used to assess the material, and on what kind of picture of Jesus results. The article on Jesus of Nazareth treats these questions. Christians receive the Gospels as the church's authoritative witness to Jesus whatever method is used by historians, and traditions differ about how the claims of faith and of historical study are related.
+Historians use the Gospels, with other sources, to study Jesus. Scholars differ widely in how much confidence they place in them, from a high view of their historical reliability to a skeptical one, with many positions between. They also differ on what criteria should be used to assess the material. Criteria often named include multiple attestation (a saying or event appearing in more than one source), embarrassment (material the early church would be unlikely to invent), and dissimilarity (material unlike both contemporary Judaism and the later church). Each criterion has been criticized, dissimilarity especially, and the criteria approach itself is contested; other historians rely more on plausibility within Jesus's Jewish setting and on the overall shape of the evidence. The kind of picture of Jesus that results differs accordingly. The article on Jesus of Nazareth treats these questions. Christians receive the Gospels as the church's authoritative witness to Jesus whatever method is used by historians, and traditions differ about how the claims of faith and of historical study are related.
 
 ### Differences among the Gospels
 
-The Gospels sometimes give different accounts of the same event or of the order of events, and readers have long noticed this. Christians have responded in various ways. Some seek to harmonize the accounts, as in the second-century *Diatessaron* of Tatian, which wove the four Gospels into one narrative. Others treat the differences as the result of the distinct purposes of the evangelists and of the freedom with which each told the story, and see the diversity as part of the church's witness. The church chose to keep four Gospels and not a single harmonized one.
+The Gospels sometimes give different accounts of the same event or of the order of events, and readers have long noticed this. Christians have responded in various ways. Some seek to harmonize the accounts, as in the second-century *Diatessaron* of Tatian (about AD 170), which wove the four Gospels into one narrative. That harmony was not a marginal experiment: it served as the standard Gospel text in much of the Syriac-speaking church for about two centuries, until bishops such as Rabbula and Theodoret replaced it with the four separate Gospels. Others treat the differences as the result of the distinct purposes of the evangelists and of the freedom with which each told the story, and see the diversity as part of the church's witness. The distinction matters: the wider church's canon kept four Gospels rather than one harmony, even where a harmony was the text read in worship for generations.[^metzger-canon]
 
 ### Gospels outside the New Testament
 
-Other writings called gospels circulated in early Christianity, such as the Gospel of Thomas, and some scholars give them weight in the study of Jesus. The church did not receive them as Scripture. The reasons are discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^metzger-canon]
+Other writings called gospels circulated in early Christianity, among them the Gospel of Thomas, the Gospel of Peter, the Gospel of Mary, and infancy gospels. Thomas, a collection of sayings, is usually dated to the second century, though some scholars argue for earlier material within it, and whether it depends on the Synoptic Gospels or preserves independent tradition is debated; some scholars give it weight in the study of Jesus and others little or none. The church did not receive these writings as Scripture. The reasons are discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^metzger-canon][^brown-nt]
 
 ### Disputed questions
 
@@ -83,11 +94,11 @@ Other writings called gospels circulated in early Christianity, such as the Gosp
 2. **Authorship and date.** Traditions and critical scholars differ for each Gospel.
 3. **The relation of history and theology.** Some hold that the Gospels' theological purposes limit their use as history, and others hold that their purposes and their historical reliability are not opposed.
 4. **How to read the differences.** Harmonization and critical study give different accounts of the same passages.
-5. **The Gospels and Judaism.** Some passages, especially in Matthew and John, have been misused to justify hostility toward Jews, and scholars and churches now stress reading them in their first-century setting, as arguments within a Jewish context.
+5. **The Gospels and Judaism.** Some passages have been misused to justify hostility toward Jews, among them Matthew 27:25 and John's repeated references to "the Jews," a phrase whose referent in context is debated and which later readers often took as a charge against all Jews. Scholars and churches now stress reading such passages in their first-century setting, as arguments that began within a Jewish context, and reckoning with their later reception.
 
 ### Where things stand
 
-All four Gospels are received as Scripture, and the church chose to keep four and not one harmonized account. How Matthew, Mark, and Luke are related, who wrote each book, and how far the Gospels can serve as historical sources remain disputed, and traditions and scholars give different answers. The way these questions are answered shapes how the differences among the Gospels are read, whether as problems to be harmonized or as the distinct witness of four evangelists.
+All four Gospels are received as Scripture in the canon, even though a harmonized Gospel was read for generations in parts of the Syriac church. How Matthew, Mark, and Luke are related, who wrote each book, and how far the Gospels can serve as historical sources remain disputed, and traditions and scholars give different answers. The way these questions are answered shapes how the differences among the Gospels are read, whether as problems to be harmonized or as the distinct witness of four evangelists.
 
 ## Historical Context
 
@@ -110,23 +121,27 @@ The passages below are among those most often cited about the purpose and charac
 ## Related Articles
 
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
-- [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [New Testament](/biblical-studies/new-testament/)
-- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
-- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
+- [Biblical Canon](/biblical-studies/biblical-canon/)
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
+- [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/)
+- Gospel of Matthew
+- Gospel of John
 
 ## Selected Bibliography
+
+**The Gospels and the Synoptic problem**
+
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+- Burridge, Richard A. *What Are the Gospels? A Comparison with Graeco-Roman Biography*. 2nd ed. Grand Rapids: Eerdmans, 2004.
+- Goodacre, Mark. *The Synoptic Problem: A Way Through the Maze*. London: T&T Clark, 2004.
+- Bauckham, Richard. *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony*. Grand Rapids: Eerdmans, 2006.
 
 **Text, canon, and history**
 
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
-
-**Reading the Gospels**
-
-- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
@@ -136,3 +151,8 @@ The passages below are among those most often cited about the purpose and charac
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. Doubleday, 1997.
+[^burridge-gospels]: Burridge, Richard A. *What Are the Gospels? A Comparison with Graeco-Roman Biography*. Eerdmans, 2004.
+[^goodacre-synoptic]: Goodacre, Mark. *The Synoptic Problem: A Way Through the Maze*. T&T Clark, 2004.
+[^bauckham-eyewitnesses]: Bauckham, Richard. *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony*. Eerdmans, 2006.
+[^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.

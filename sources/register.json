@@ -1906,5 +1906,45 @@
 		"url": "https://ccel.org/s/schaff/encyc/encyc12/htm/ii.iii.htm",
 		"expect": "Trent",
 		"note": "Nineteenth-century reference work; used for the Protestant envoys and the safe-conduct."
+	},
+	{
+		"id": "brown-nt",
+		"kind": "book",
+		"who": "Brown, Raymond E.",
+		"title": "An Introduction to the New Testament",
+		"publisher": "Doubleday",
+		"year": "1997",
+		"isbn": "9780385247672",
+		"note": "Anchor Bible Reference Library; ISBN verified in Open Library (OL998953M)."
+	},
+	{
+		"id": "burridge-gospels",
+		"kind": "book",
+		"who": "Burridge, Richard A.",
+		"title": "What Are the Gospels? A Comparison with Graeco-Roman Biography",
+		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"year": "2004",
+		"isbn": "9780802809711",
+		"note": "Second edition; ISBN verified in Open Library (OL7903047M). First published 1992."
+	},
+	{
+		"id": "goodacre-synoptic",
+		"kind": "book",
+		"who": "Goodacre, Mark",
+		"title": "The Synoptic Problem: A Way Through the Maze",
+		"publisher": "T. & T. Clark Publishers",
+		"year": "2004",
+		"isbn": "9780567080561",
+		"note": "ISBN verified in Open Library (OL7854051M); first published 2001."
+	},
+	{
+		"id": "bauckham-eyewitnesses",
+		"kind": "book",
+		"who": "Bauckham, Richard",
+		"title": "Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony",
+		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"year": "2006",
+		"isbn": "9780802831620",
+		"note": "ISBN verified in Open Library (OL7903644M); second edition 2017."
 	}
 ]
