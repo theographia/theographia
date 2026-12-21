@@ -10,7 +10,7 @@ The four Gospels, Matthew, Mark, Luke, and John, open the [New Testament](/bibli
 
 The four Gospels are alike and unlike. Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
 
-Christians receive all four as Scripture, and they have never been combined into one in the church's canon. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
+Christians receive all four as [Scripture](/systematic-theology/scripture-and-its-authority/), and they have never been combined into one in the church's canon. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
 
 ## Core Concepts
 

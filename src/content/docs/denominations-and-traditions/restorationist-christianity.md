@@ -36,9 +36,9 @@ A third text, Acts 3:21, speaks of "the restoration of all things." Several rest
 
 The word describes a family of ideas and not a single doctrine. Three questions help to distinguish the groups.
 
-- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of baptism, the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of the Spirit. Some speak of a complete "apostasy" in which the true church disappeared, and others of a gradual corruption in which faithful believers always remained.
+- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of [baptism](/systematic-theology/sacraments-and-ordinances/), the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of the Spirit. Some speak of a complete "apostasy" in which the true church disappeared, and others of a gradual corruption in which faithful believers always remained.
 - **What is the standard?** Some groups hold that the standard is the New Testament, read as a pattern for the church. Others hold that the original church can be restored only by new revelation and new authority.
-- **How is it restored?** Some seek to reform existing churches, some to unite divided churches in a common return to Scripture, and some to establish a new church understood as the restored original.
+- **How is it restored?** Some seek to reform existing churches, some to unite divided churches in a common return to [Scripture](/systematic-theology/scripture-and-its-authority/), and some to establish a new church understood as the restored original.
 
 The label is not accepted by every group. Members of the Stone-Campbell churches often speak of the "Restoration Movement," Latter-day Saints speak of "the Restoration" of the gospel, and Jehovah's Witnesses describe their worship as a return to the practice of first-century Christians, but they do not necessarily use the word "restorationist" of themselves. Scholars use it as a convenient category, and they do not all draw its boundaries in the same place.[^hatch-democratization]
 

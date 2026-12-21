@@ -26,9 +26,9 @@ These families share a great deal. Nearly all confess one God as Father, Son, an
 
 Despite deep divisions, most traditions hold some convictions in common.
 
-- Belief in one God, who is Father, Son, and Holy Spirit. The Nicene Creed, in the form associated with the councils of Nicaea (325) and Constantinople (381), is accepted by Catholic, Orthodox, and most Protestant churches, though traditions differ on a clause about the Spirit that the Western churches added later.
+- Belief in one God, who is Father, Son, and Holy Spirit. The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form associated with the councils of Nicaea (325) and Constantinople (381), is accepted by Catholic, Orthodox, and most Protestant churches, though traditions differ on a clause about the Spirit that the Western churches added later.
 - Belief that Jesus Christ is fully God and fully human, and that he died and rose again for the salvation of the world. The Definition of [Chalcedon](/church-history/council-of-chalcedon-451/) (451) is accepted by Catholic, Eastern Orthodox, and most Protestant churches, and not by the Oriental Orthodox.
-- The authority of the Bible as the church's Scripture, though traditions differ on which books it includes and on how it is interpreted and related to tradition.
+- The authority of the Bible as the church's [Scripture](/systematic-theology/scripture-and-its-authority/), though traditions differ on which books it includes and on how it is interpreted and related to tradition.
 - Baptism, and in most traditions the Lord's Supper or Eucharist, as central acts of Christian life.
 
 ### Where traditions differ

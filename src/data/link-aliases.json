@@ -103,5 +103,26 @@
 		"\\s+(?:Reformation|Encyclopedia|Counter-Reformation)",
 		null
 	],
-	"Catholics": "/denominations-and-traditions/catholic-church-catholicism/"
+	"Catholics": "/denominations-and-traditions/catholic-church-catholicism/",
+	"Nicene Creed": "/systematic-theology/creeds-of-the-early-church/",
+	"Apostles' Creed": "/systematic-theology/creeds-of-the-early-church/",
+	"Apostles’ Creed": "/systematic-theology/creeds-of-the-early-church/",
+	"Church Fathers": "/church-history/early-christianity-first-third-centuries/",
+	"Fathers of the church": "/church-history/early-christianity-first-third-centuries/",
+	"Eucharist": "/systematic-theology/sacraments-and-ordinances/",
+	"Lord's Supper": "/systematic-theology/sacraments-and-ordinances/",
+	"Lord’s Supper": "/systematic-theology/sacraments-and-ordinances/",
+	"baptism": "/systematic-theology/sacraments-and-ordinances/",
+	"Scripture": [
+		"/systematic-theology/scripture-and-its-authority/",
+		"\\s+(?:and Its|alone)",
+		"(?:Holy|Sacred)\\s+$"
+	],
+	"Reformers": [
+		"/church-history/protestant-reformation/",
+		null,
+		"[A-Z][a-z]+\\s+$"
+	],
+	"medieval church": "/church-history/medieval-christianity/",
+	"medieval Christianity": "/church-history/medieval-christianity/"
 }

@@ -86,7 +86,7 @@ The New Testament speaks of a new covenant in several places.
   >
   > Luke 22:20 (BSB)
 
-  A similar saying appears in the [Gospels](/biblical-studies/the-four-gospels/) of Matthew and Mark and in Paul's first letter to the Corinthians. Christians relate the saying to the Eucharist or Lord's Supper (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)) and to the death of Jesus (see [Atonement](/systematic-theology/atonement/)).
+  A similar saying appears in the [Gospels](/biblical-studies/the-four-gospels/) of Matthew and Mark and in Paul's first letter to the Corinthians. Christians relate the saying to the [Eucharist](/systematic-theology/sacraments-and-ordinances/) or Lord's Supper (see Sacraments and Ordinances) and to the death of Jesus (see [Atonement](/systematic-theology/atonement/)).
 - **Paul.** Paul calls himself a servant of a new covenant (2 Corinthians 3:6), contrasts it with the reading of the old covenant (2 Corinthians 3:14), and in Romans 9:4 says that the covenants belong to the Israelites. In Romans 11:29 he writes that the gifts and call of God are irrevocable, a text that has been central to Christian thinking on the status of the Jewish people.[^dunn-paul]
 - **Hebrews.** The letter to the Hebrews quotes Jeremiah 31 at length (Hebrews 8) and argues that Jesus is the mediator of a better covenant, and that the first covenant is becoming obsolete (Hebrews 8:13). Some Christian readers take this as a statement about the sacrificial system and the priesthood, and others as a wider statement about the old covenant. How the letter should be read in relation to Judaism is a question of debate.
 

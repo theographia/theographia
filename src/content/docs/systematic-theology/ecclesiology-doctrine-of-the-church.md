@@ -50,7 +50,7 @@ The book of Acts describes the common life of the first community.
 
 ### The marks of the church
 
-The Nicene Creed, in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.[^odcc]
+The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.[^odcc]
 
 - **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.[^ccc]
 - **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the [early church](/church-history/early-christianity-first-third-centuries/), and later movements, held that the church must be a community of the pure. The majority tradition, especially after Augustine's controversy with the Donatists, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.

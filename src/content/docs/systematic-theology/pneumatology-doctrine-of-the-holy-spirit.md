@@ -50,7 +50,7 @@ Christians generally teach that the Spirit is not an impersonal force but a divi
 
 ### The Spirit and the Trinity
 
-The Nicene Creed in its later form, associated with the Council of Constantinople in 381, confesses the Spirit as Lord and giver of life, as proceeding from the Father, and as worshiped and glorified together with the Father and the Son. The creed does not say more on how the Spirit is related to the Son. The theologians of the fourth century, among them Athanasius and the Cappadocian Fathers, argued that the Spirit shares the one divine nature, and the doctrine of the Trinity took its classical form in these debates.[^schaff-creeds][^kelly-ecd]
+The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) in its later form, associated with the Council of Constantinople in 381, confesses the Spirit as Lord and giver of life, as proceeding from the Father, and as worshiped and glorified together with the Father and the Son. The creed does not say more on how the Spirit is related to the Son. The theologians of the fourth century, among them Athanasius and the Cappadocian Fathers, argued that the Spirit shares the one divine nature, and the doctrine of the Trinity took its classical form in these debates.[^schaff-creeds][^kelly-ecd]
 
 ### The Filioque
 

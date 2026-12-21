@@ -6,7 +6,7 @@ id: "THG-0004"
 
 ## Quick Summary
 
-Biblical theology is the study of what the Bible teaches about God and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through Scripture, such as covenant, kingdom, promise and fulfillment, exile and return, and temple.
+Biblical theology is the study of what the Bible teaches about God and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through [Scripture](/systematic-theology/scripture-and-its-authority/), such as covenant, kingdom, promise and fulfillment, exile and return, and temple.
 
 The name covers more than one approach. In one sense, biblical theology is descriptive and historical: it sets out the theology of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), the [New Testament](/biblical-studies/new-testament/), or an individual author in its original setting, without necessarily asking how the parts agree. In another sense, it is a theological reading of the whole Christian Bible as one story that centers on [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). Many scholars work with both, and others hold that the two aims are in tension.
 

@@ -8,7 +8,7 @@ id: "THG-0340"
 
 The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of Jesus of Nazareth and to the life and teaching of the first churches. It consists of [four Gospels](/biblical-studies/the-four-gospels/), the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), twenty-one letters, and the book of Revelation.
 
-Christians receive the New Testament as Scripture alongside the [Old Testament](/biblical-studies/old-testament-hebrew-bible/). Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
+Christians receive the New Testament as [Scripture](/systematic-theology/scripture-and-its-authority/) alongside the [Old Testament](/biblical-studies/old-testament-hebrew-bible/). Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
 
 The New Testament is studied as a theological witness and as a body of ancient literature. Scholars ask who wrote each book, for whom, when, and why, and how the writings relate to one another and to Second Temple Judaism and the Greco-Roman world in which they arose. This article describes the collection, its contents, and the main questions that traditions and scholars discuss. It builds on the overview in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
@@ -49,7 +49,7 @@ The writers of the New Testament books did not always identify themselves, and t
 - **The Gospel of John and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
 - **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.[^odcc]
 
-Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on Scripture and Its Authority.
 
 ### Major themes
 

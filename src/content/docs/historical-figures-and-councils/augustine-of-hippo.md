@@ -6,7 +6,7 @@ id: "THG-0608"
 
 ## Quick Summary
 
-Augustine (354-430) was a teacher of rhetoric who became a Christian in his thirties and then, for nearly forty years, a priest and bishop in the North African city of Hippo. He is the most influential theologian of the Latin-speaking church. His *Confessions* tell the story of his search for truth and his conversion, and his *City of God* is a long defense and interpretation of Christian history written after the sack of Rome in 410. His work *On the Trinity* shaped Western teaching on God, and his writings against the Pelagians set the terms of later Western discussion of sin, grace, and free will. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) honors him as a saint and doctor of the church, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches commemorate him while holding some of his teaching to be mistaken or not binding,[^ware-orthodox] and the Reformers of the sixteenth century appealed to him constantly.[^brown-augustine][^chadwick-augustine][^fitzgerald-augustine]
+Augustine (354-430) was a teacher of rhetoric who became a Christian in his thirties and then, for nearly forty years, a priest and bishop in the North African city of Hippo. He is the most influential theologian of the Latin-speaking church. His *Confessions* tell the story of his search for truth and his conversion, and his *City of God* is a long defense and interpretation of Christian history written after the sack of Rome in 410. His work *On the Trinity* shaped Western teaching on God, and his writings against the Pelagians set the terms of later Western discussion of sin, grace, and free will. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) honors him as a saint and doctor of the church, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches commemorate him while holding some of his teaching to be mistaken or not binding,[^ware-orthodox] and the [Reformers](/church-history/protestant-reformation/) of the sixteenth century appealed to him constantly.[^brown-augustine][^chadwick-augustine][^fitzgerald-augustine]
 
 This article describes his life, his main works and teaching, the controversies in which he was involved, and the ways in which later traditions have read him. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -33,7 +33,7 @@ He was baptized by Ambrose at Easter in 387. His mother died soon afterward at O
 ### Major works
 
 - ***Confessions*** (about 397 to 400). The story of his life and conversion, with reflections on memory, time, and creation in the last books.
-- ***On Christian Doctrine*** (begun about 396, finished 426 or 427). A guide to the interpretation and teaching of Scripture.
+- ***On Christian Doctrine*** (begun about 396, finished 426 or 427). A guide to the interpretation and teaching of [Scripture](/systematic-theology/scripture-and-its-authority/).
 - ***On the Trinity*** (about 399 to 419). A long treatise on the doctrine of God.
 - ***The City of God*** (413 to about 426). A reply to the charge that Christianity caused the fall of Rome, and a history of the two "cities," the one formed by the love of God and the other by the love of self.
 - **Writings against the Manichaeans, the Donatists, and the Pelagians.** Many treatises and letters in the controversies described below.
@@ -61,7 +61,7 @@ Augustine's own teaching, in outline, was as follows.
   >
   > Romans 5:12 (BSB)
 
-  The last words of this verse are translated and understood in several ways. Augustine read the Latin *in quo* ("in whom") as referring to Adam, while most scholars now take the underlying Greek expression to mean "because" or "on the ground that." See [Sin](/systematic-theology/sin/). Infant baptism, which was already the practice of the church, was for him a sign that even infants need forgiveness.
+  The last words of this verse are translated and understood in several ways. Augustine read the Latin *in quo* ("in whom") as referring to Adam, while most scholars now take the underlying Greek expression to mean "because" or "on the ground that." See [Sin](/systematic-theology/sin/). Infant [baptism](/systematic-theology/sacraments-and-ordinances/), which was already the practice of the church, was for him a sign that even infants need forgiveness.
 - **Grace.** Without God's grace the will cannot turn to God or do any saving good. Grace comes first, heals the will, and enables it to love what is good, and it is not given because of merit.
 - **Predestination.** In his later works he taught that God, apart from any foreseen merit, chooses some persons for salvation and gives them the gift of perseverance. Whether he also held that God chooses the rest for condemnation is debated. He is usually read as saying that God leaves them in the condemnation they deserve. See [Election and Predestination](/systematic-theology/election-and-predestination/).[^kelly-ecd][^pelikan-ct1]
 
@@ -69,7 +69,7 @@ A council at Carthage in 418, backed by an imperial edict and by Pope Zosimus, c
 
 ### The church and the sacraments: the Donatist controversy
 
-North Africa had been divided since the persecution under Diocletian in the early fourth century into two rival churches. The Donatists held that the church must be a community of the pure and that the [sacraments](/systematic-theology/sacraments-and-ordinances/) of ministers who had given up the Scriptures in the persecution were not valid. Augustine argued that the church on earth is a mixed body, made up of good and bad, until the end, as the parable of the wheat and the weeds suggests:
+North Africa had been divided since the persecution under Diocletian in the early fourth century into two rival churches. The Donatists held that the church must be a community of the pure and that the sacraments of ministers who had given up the Scriptures in the persecution were not valid. Augustine argued that the church on earth is a mixed body, made up of good and bad, until the end, as the parable of the wheat and the weeds suggests:
 
 > Let both grow together until the harvest. At that time I will tell the harvesters: First collect the weeds and tie them in bundles to be burned; then gather the wheat into my barn.’”
 >
@@ -116,7 +116,7 @@ The work does not simply equate the city of God with the visible church or the e
 
 **The Middle Ages.** Augustine was among the most quoted authorities in the West after Scripture. Peter Lombard's *Sentences* is full of citations from him, and Thomas Aquinas drew on him, while Anselm and Bonaventure developed his themes. A rule of life attributed to him was adopted by many communities, and the Order of Saint Augustine was formed in the thirteenth century (see Medieval Christianity).[^fitzgerald-augustine]
 
-**The Reformation and after.** The Reformation was in part a conflict over how to read Augustine. Luther and Calvin appealed to him, and the Council of Trent answered the Reformers with a decree on justification, so that both sides claimed his authority (see [Protestant Reformation](/church-history/protestant-reformation/)). In the seventeenth century the Jansenists, following Cornelius Jansen's *Augustinus* (1640), appealed to his anti-Pelagian writings, and propositions drawn from the book were condemned by the pope in 1653.[^cathen-jansenius] In the modern period, Augustine has been studied by historians, philosophers, and theologians of all traditions, and Peter Brown's biography is widely regarded as the standard account of his life.[^brown-augustine][^fitzgerald-augustine]
+**The Reformation and after.** The Reformation was in part a conflict over how to read Augustine. Luther and Calvin appealed to him, and the Council of Trent answered the Reformers with a decree on justification, so that both sides claimed his authority (see Protestant Reformation). In the seventeenth century the Jansenists, following Cornelius Jansen's *Augustinus* (1640), appealed to his anti-Pelagian writings, and propositions drawn from the book were condemned by the pope in 1653.[^cathen-jansenius] In the modern period, Augustine has been studied by historians, philosophers, and theologians of all traditions, and Peter Brown's biography is widely regarded as the standard account of his life.[^brown-augustine][^fitzgerald-augustine]
 
 ## Key Scripture References
 
