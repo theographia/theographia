@@ -79,7 +79,7 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.[^ware-orthodox]
 
-**The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
+**The Reformation.** The Reformers stressed the Spirit's work through the word, with [Calvin](/historical-figures-and-councils/john-calvin/) giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
 
 **Revival and Pentecostalism.** [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.[^odcc]
 

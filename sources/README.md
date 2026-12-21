@@ -124,6 +124,13 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | allison-baker-dict | Allison, Gregg R. | *The Baker Compact Dictionary of Theological Terms* | Baker Books | 2016 | 9781493404858 | Used to check glossary definitions. |
 | holman-concise-dict | Holman Bible Staff | *Holman Concise Bible Dictionary* | Holman Reference | 2011 | 9780805495485 | Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference. |
 | hahn-catholic-dict | Hahn, Scott | *Catholic Bible Dictionary* | Doubleday | 2009 | 9780385512299 | Used to check glossary definitions. |
+| mcgrath-calvin-life | McGrath, Alister E. | *A Life of John Calvin: A Study in the Shaping of Western Culture* | Blackwell | 1990 | 9780631163985 |  |
+| selderhuis-calvin | Selderhuis, Herman J. | *John Calvin: A Pilgrim's Life* | IVP Academic | 2009 | 9780830829217 |  |
+| mckim-calvin-companion | McKim, Donald K., ed. | *The Cambridge Companion to John Calvin* | Cambridge University Press | 2004 | 9780521816472 |  |
+| mcgrath-historical-theology | McGrath, Alister E. | *Historical Theology: An Introduction to the History of Christian Thought* | Wiley-Blackwell | 2012 | 9780470672853 | The catalog record does not state the edition (commonly cited as the 2nd edition); cite the work only. |
+| mcgrath-open-secret | McGrath, Alister E. | *The Open Secret: A New Vision for Natural Theology* | Blackwell | 2008 | 9781405126915 |  |
+| dulles-models | Dulles, Avery | *Models of Revelation* | Doubleday | 1983 | 9780385179751 | Later editions exist (Orbis Books, 1992). |
+| brunner-barth-nt | Brunner, Emil, and Karl Barth | *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth* | Wipf & Stock | 2002 | 9781592441129 | Reprint of the 1946 English translation. |
 
 ## Online texts and documents
 

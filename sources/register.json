@@ -1790,5 +1790,75 @@
 		"url": "https://anglicanjournal.com/conservative-anglican-primates-recognize-proposed-north-american-entity-8454/",
 		"expect": "recognize",
 		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mcgrath-calvin-life",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "A Life of John Calvin: A Study in the Shaping of Western Culture",
+		"publisher": "Blackwell",
+		"year": "1990",
+		"isbn": "9780631163985",
+		"note": ""
+	},
+	{
+		"id": "selderhuis-calvin",
+		"kind": "book",
+		"who": "Selderhuis, Herman J.",
+		"title": "John Calvin: A Pilgrim's Life",
+		"publisher": "IVP Academic",
+		"year": "2009",
+		"isbn": "9780830829217",
+		"note": ""
+	},
+	{
+		"id": "mckim-calvin-companion",
+		"kind": "book",
+		"who": "McKim, Donald K., ed.",
+		"title": "The Cambridge Companion to John Calvin",
+		"publisher": "Cambridge University Press",
+		"year": "2004",
+		"isbn": "9780521816472",
+		"note": ""
+	},
+	{
+		"id": "mcgrath-historical-theology",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Historical Theology: An Introduction to the History of Christian Thought",
+		"publisher": "Wiley-Blackwell",
+		"year": "2012",
+		"isbn": "9780470672853",
+		"note": "The catalog record does not state the edition (commonly cited as the 2nd edition); cite the work only."
+	},
+	{
+		"id": "mcgrath-open-secret",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "The Open Secret: A New Vision for Natural Theology",
+		"publisher": "Blackwell",
+		"year": "2008",
+		"isbn": "9781405126915",
+		"note": ""
+	},
+	{
+		"id": "dulles-models",
+		"kind": "book",
+		"who": "Dulles, Avery",
+		"title": "Models of Revelation",
+		"publisher": "Doubleday",
+		"year": "1983",
+		"isbn": "9780385179751",
+		"note": "Later editions exist (Orbis Books, 1992)."
+	},
+	{
+		"id": "brunner-barth-nt",
+		"kind": "book",
+		"who": "Brunner, Emil, and Karl Barth",
+		"title": "Natural Theology: Comprising \"Nature and Grace\" by Emil Brunner and the Reply \"No!\" by Karl Barth",
+		"publisher": "Wipf & Stock",
+		"year": "2002",
+		"isbn": "9781592441129",
+		"note": "Reprint of the 1946 English translation."
 	}
 ]

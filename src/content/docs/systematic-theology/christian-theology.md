@@ -45,13 +45,13 @@ Christian theologians draw on several sources. Traditions weigh them differently
 
 ### Revelation and the knowledge of God
 
-Theology presupposes that God can be known, and most of the tradition holds that this knowledge comes by God's initiative. Christians commonly distinguish a general revelation, available through creation and conscience, from a special revelation given in the history of Israel and supremely in Jesus Christ. The letter to the Hebrews describes the second in these terms:
+Theology presupposes that God can be known, and most of the tradition holds that this knowledge comes by God's initiative. Christians commonly distinguish a [general revelation](/systematic-theology/general-and-special-revelation/), available through creation and conscience, from a special revelation given in the history of Israel and supremely in Jesus Christ. The letter to the Hebrews describes the second in these terms:
 
 > On many past occasions and in many different ways, God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe.
 >
 > Hebrews 1:1-2 (BSB)
 
-John Calvin (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.[^calvin-inst-wjk]
+[John Calvin](/historical-figures-and-councils/john-calvin/) (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.[^calvin-inst-wjk]
 
 ### The main topics
 

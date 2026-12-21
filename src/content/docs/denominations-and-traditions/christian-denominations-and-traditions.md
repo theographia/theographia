@@ -87,7 +87,7 @@ A fuller account is given in Church of the East Tradition.
 Protestant Christianity arose from the sixteenth-century Reformation and is not a single church. Its principal early streams were:
 
 - **Lutheran**, following [Martin Luther](/historical-figures-and-councils/martin-luther/), with an emphasis on justification by grace through faith and on the *Book of Concord* as its confession.[^book-of-concord]
-- **Reformed and Presbyterian**, following John Calvin, Ulrich Zwingli, and others, with an emphasis on the sovereignty of God and on [covenant](/biblical-studies/covenant-in-the-bible/), and with confessions such as the Heidelberg Catechism and the Westminster Confession.
+- **Reformed and Presbyterian**, following [John Calvin](/historical-figures-and-councils/john-calvin/), Ulrich Zwingli, and others, with an emphasis on the sovereignty of God and on [covenant](/biblical-studies/covenant-in-the-bible/), and with confessions such as the Heidelberg Catechism and the Westminster Confession.
 - **Anglican**, arising from the Church of England, which holds a middle place between Catholic and Protestant traditions in its own self-understanding, and is now the worldwide Anglican Communion.
 - **Anabaptist**, including Mennonite and Amish churches, which practice believers' baptism and stress discipleship and separation from state power.
 
