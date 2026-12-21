@@ -24,7 +24,7 @@ The New Testament does not give one definition of the church. It uses many image
 
 Christians understand this saying in different ways. Catholic teaching sees in it the basis for the office of Peter and his successors, while many Orthodox and Protestant interpreters take the rock to be Peter's confession of faith, or Christ himself, or Peter as the first among the apostles without a successor in a special office. The article on [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/) describes how such differences in reading arise.
 
-Paul speaks of the church as the body of Christ.
+[Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of the church as the body of Christ.
 
 > Now you are the body of Christ, and each of you is a member of it.
 >
@@ -77,7 +77,7 @@ Many Protestant churches in the Reformation tradition describe the true church b
 
 ### Visible and invisible church
 
-Augustine and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible. The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.[^odcc]
+[Augustine](/historical-figures-and-councils/augustine-of-hippo/) and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible. The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.[^odcc]
 
 ### Mission and the church's purpose
 
@@ -85,7 +85,7 @@ All traditions hold that the church exists to worship God, to teach and nurture 
 
 ## Historical Context
 
-**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.[^chadwick-early]
+**The New Testament and the early church.** The first Christians were Jews who believed that [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) was the Messiah, and the mission to the gentiles made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.[^chadwick-early]
 
 **The age of the councils.** After the conversion of Constantine, the church was publicly recognized, and the ecumenical councils defined the faith and the order of the church. The patriarchates of Rome, Constantinople, Alexandria, Antioch, and Jerusalem became centers of authority, and the question of the primacy of Rome became more acute.[^chadwick-early][^gonzalez-sc1]
 

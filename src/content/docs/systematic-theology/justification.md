@@ -6,7 +6,7 @@ id: "THG-0133"
 
 ## Quick Summary
 
-Justification is the Christian teaching about how sinful human beings are put in a right relation with God. The Greek verb translated "justify," *dikaioō*, comes from the vocabulary of the law court, where it means to declare a person righteous or to acquit. In the letters of Paul, justification is God's gracious act in Christ, received through faith, by which sinners are accepted by God and are no longer under condemnation.
+Justification is the Christian teaching about how sinful human beings are put in a right relation with God. The Greek verb translated "justify," *dikaioō*, comes from the vocabulary of the law court, where it means to declare a person righteous or to acquit. In the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), justification is God's gracious act in Christ, received through faith, by which sinners are accepted by God and are no longer under condemnation.
 
 All the main Christian traditions hold that justification is the gift of God and not something that human beings earn. They differ on what justification is. In the Lutheran and Reformed traditions, justification is chiefly God's declaration that the sinner is righteous, on account of the righteousness of Christ, which is counted as the believer's own. In Catholic teaching, justification includes both the forgiveness of sins and an inner renewal of the person by grace. Eastern Orthodox teaching places the topic within the broader account of salvation as healing and union with God. These differences were among the main causes of the divisions of the sixteenth-century Reformation, and in the twentieth century, they were the subject of a series of ecumenical agreements.
 
@@ -48,7 +48,7 @@ Christians have understood the relation between these texts in several ways. A c
 
 The doctrine of justification raises several questions that the traditions answer differently.
 
-- **What is justification?** Is it a declaration that a person is righteous, or the act of making a person righteous, or both? The Latin verb *iustificare* is formed from *iustum facere*, "to make righteous," and Augustine and the Catholic tradition after him read the word in the sense of making righteous. The Reformers, drawing on the Greek and the language of the law court, read it as a declaration.
+- **What is justification?** Is it a declaration that a person is righteous, or the act of making a person righteous, or both? The Latin verb *iustificare* is formed from *iustum facere*, "to make righteous," and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and the Catholic tradition after him read the word in the sense of making righteous. The Reformers, drawing on the Greek and the language of the law court, read it as a declaration.
 - **What is the ground of justification?** The righteousness of Christ, counted as the believer's, or the righteousness that God gives and works in the believer, or both.
 - **What is the place of faith?** Faith is the means by which the sinner receives justification. Traditions differ on whether faith is only trust or includes love and obedience, and on whether faith alone is enough.
 - **How are justification and sanctification related?** Whether being made righteous by God is the same as, distinct from, or a stage in the process of being made holy.

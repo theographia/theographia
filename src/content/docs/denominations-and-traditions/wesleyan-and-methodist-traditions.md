@@ -26,7 +26,7 @@ They also hold that true faith works through love and produces a changed life:
 
 ### Assurance
 
-Wesley and the early Methodists taught that those who are justified may know it, by the testimony of the Holy Spirit to their own spirits that they are God's children, though Wesley later qualified this by saying that assurance is not essential to justification. They found this in Paul:
+Wesley and the early Methodists taught that those who are justified may know it, by the testimony of the Holy Spirit to their own spirits that they are God's children, though Wesley later qualified this by saying that assurance is not essential to justification. They found this in [Paul](/historical-figures-and-councils/paul-the-apostle/):
 
 > The Spirit Himself testifies with our spirit that we are God’s children.
 >

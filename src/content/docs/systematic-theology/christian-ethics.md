@@ -28,7 +28,7 @@ The prophets summarize what God asks in terms of justice and humility.
 >
 > Micah 6:8 (BSB)
 
-In the Gospels, Jesus names two commandments as the heart of the law.
+In the Gospels, [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) names two commandments as the heart of the law.
 
 > Jesus declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’ This is the first and greatest commandment. And the second is like it: ‘Love your neighbor as yourself.’ All the Law and the Prophets hang on these two commandments.”
 >
@@ -40,7 +40,7 @@ The Sermon on the Mount, in Matthew 5 to 7, gathers much of Jesus's moral teachi
 >
 > Matthew 5:43-44 (BSB)
 
-The letters of the [New Testament](/biblical-studies/new-testament/) connect the moral life with the gospel. Paul, for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person.
+The letters of the [New Testament](/biblical-studies/new-testament/) connect the moral life with the gospel. [Paul](/historical-figures-and-councils/paul-the-apostle/), for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person.
 
 > Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
 >
@@ -69,7 +69,7 @@ Christians draw on Scripture, tradition, reason, and experience, and traditions 
 The traditions have developed teaching on many areas of life. The most discussed include the following.
 
 - **Life and death.** Questions of abortion, euthanasia, and the use of medical technology, on which the Catholic and Orthodox churches and many Protestant churches hold that human life is to be protected from conception to natural death, while other Protestant churches and Christians hold a range of other positions.
-- **War and peace.** Christians have held three main positions: pacifism, which rejects violence, the just war tradition, which sets conditions under which force may be used, and, in some periods, the crusade. Early Christian writers were more often critical of military service, and the just war theory was developed by Augustine and later writers. The historic peace churches, such as the Mennonites and Quakers, hold to nonviolence.
+- **War and peace.** Christians have held three main positions: pacifism, which rejects violence, the just war tradition, which sets conditions under which force may be used, and, in some periods, the crusade. Early Christian writers were more often critical of military service, and the just war theory was developed by [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and later writers. The historic peace churches, such as the Mennonites and Quakers, hold to nonviolence.
 - **Wealth and poverty.** The Bible speaks often of care for the poor and warns about riches. Traditions differ on how this applies to economic life and to the role of the state.
 - **Sexuality, marriage, and family.** The churches have historically taught that sexual relations belong within marriage between a man and a woman, a teaching still held by the Catholic and Orthodox churches and many Protestant churches. Some churches and Christians have in recent decades changed their teaching on questions of divorce, contraception, and same-sex relationships, and these are among the most disputed matters between and within denominations.
 - **Church and state.** Christians have taught obedience to authority and also the right to resist injustice, and the traditions give varied accounts of how the church should relate to political life.

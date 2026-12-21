@@ -8,7 +8,7 @@ id: "THG-0131"
 
 In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of Jesus Christ and the new life that he gives. The word translates the Greek *charis*, which has the sense of a gift freely given. Christians hold that salvation, and everything good in the Christian life, comes from God's initiative and not from human merit.
 
-All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in the church and the sacraments. These differences go back to the disputes in the early church over Pelagius and Augustine and to the divisions of the sixteenth-century Reformation.
+All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in the church and the sacraments. These differences go back to the disputes in the early church over Pelagius and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and to the divisions of the sixteenth-century Reformation.
 
 This article describes the biblical language, the main terms and distinctions, the history of the debates, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), and it is followed by the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
@@ -16,7 +16,7 @@ This article describes the biblical language, the main terms and distinctions, t
 
 ### Grace in the Bible
 
-The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God's gracious dealings with Israel, with words that describe God as gracious and abounding in loving devotion, and the [New Testament](/biblical-studies/new-testament/) uses the word *charis* very widely, especially in the letters of Paul. Several texts are central.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God's gracious dealings with Israel, with words that describe God as gracious and abounding in loving devotion, and the [New Testament](/biblical-studies/new-testament/) uses the word *charis* very widely, especially in the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/). Several texts are central.
 
 > For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
 >
@@ -85,7 +85,7 @@ Most traditions teach that grace is given through the life of the church, in the
 
 **The Middle Ages.** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord]
+**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord]
 
 **The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.[^odcc]
 

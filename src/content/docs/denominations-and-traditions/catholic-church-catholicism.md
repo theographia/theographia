@@ -46,7 +46,7 @@ Other Christians differ. The Orthodox churches accept the early primacy of honor
 
 The Catholic Church teaches that there are seven sacraments, which Christ instituted: baptism, confirmation, the Eucharist, penance (reconciliation or confession), anointing of the sick, holy orders, and matrimony. They are signs that give the grace they signify, when they are celebrated rightly, and the church speaks of this as working *ex opere operato*, meaning that they are effective by Christ's action and not by the worthiness of the minister.[^ccc][^trent-waterworth] The general question is treated in [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
 
-The Eucharist is the center of Catholic worship. At the Last Supper Jesus said:
+The Eucharist is the center of Catholic worship. At the Last Supper [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) said:
 
 > And He took the bread, gave thanks and broke it, and gave it to them, saying, “This is My body, given for you; do this in remembrance of Me.”
 >
@@ -85,7 +85,7 @@ The Eastern Catholic churches, which include the Maronite, Melkite, Ukrainian Gr
 
 ## Historical Context
 
-**The early church.** Christians in Rome were among the earliest, and Peter and Paul were remembered there as martyrs. By the second and third centuries, the church of Rome had a special standing, and writers such as Irenaeus gave weight to it as a church whose teaching could be traced to Peter and Paul. Catholic teaching holds that Christ gave this office to Peter, and it sees in these centuries its early exercise and development. Many historians stress that the structure of authority took shape only gradually, and that the bishop of Rome did not exercise in the first centuries the universal jurisdiction that later popes claimed. The early councils described in [Ecumenical Councils](/church-history/ecumenical-councils/) were called by emperors, and the bishops of Rome took part, in most cases, through delegates.[^chadwick-early][^pelikan-ct1]
+**The early church.** Christians in Rome were among the earliest, and Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) were remembered there as martyrs. By the second and third centuries, the church of Rome had a special standing, and writers such as Irenaeus gave weight to it as a church whose teaching could be traced to Peter and Paul. Catholic teaching holds that Christ gave this office to Peter, and it sees in these centuries its early exercise and development. Many historians stress that the structure of authority took shape only gradually, and that the bishop of Rome did not exercise in the first centuries the universal jurisdiction that later popes claimed. The early councils described in [Ecumenical Councils](/church-history/ecumenical-councils/) were called by emperors, and the bishops of Rome took part, in most cases, through delegates.[^chadwick-early][^pelikan-ct1]
 
 **The early Middle Ages.** After the end of the Western Roman Empire, the bishop of Rome became a leading figure in the West, and Gregory the Great (pope 590-604) was an important example. The church converted the peoples of northern and western Europe, and monasteries kept learning alive. The West and the East grew apart in language, practice, and the understanding of papal authority, and the separation that is dated to 1054 is described in the planned article on the Great Schism of 1054.[^gonzalez-sc1]
 

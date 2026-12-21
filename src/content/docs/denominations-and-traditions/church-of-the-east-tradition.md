@@ -18,7 +18,7 @@ Scholars today generally call this tradition the Church of the East, or the East
 
 ### Origins
 
-Mesopotamia, the land of Babylon and Nineveh, was home to Jewish communities long before the time of Jesus, and the [New Testament](/biblical-studies/new-testament/) mentions people from the region among those who heard the apostles at Pentecost:
+Mesopotamia, the land of Babylon and Nineveh, was home to Jewish communities long before the time of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and the [New Testament](/biblical-studies/new-testament/) mentions people from the region among those who heard the apostles at Pentecost:
 
 > Parthians, Medes, and Elamites; residents of Mesopotamia, Judea and Cappadocia, Pontus and Asia, Phrygia and Pamphylia, Egypt and the parts of Libya near Cyrene; visitors from Rome, both Jews and converts to Judaism; Cretans and Arabs— we hear them declaring the wonders of God in our own tongues!”
 >

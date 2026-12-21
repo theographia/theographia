@@ -14,7 +14,7 @@ The council was marked by rivalry and disorder, with two rival assemblies meetin
 
 ### The question
 
-The councils of Nicaea (325) and Constantinople (381) had confessed that the Son of God is fully God. The question that came next was how, in the one Jesus Christ, the Son of God who became human is related to the man Jesus. If Christ is one, then what is true of the man, such as being born and dying, is true of the Son of God, and the way of speaking of this became a matter of dispute. The Bible speaks of the Son as "born of a woman" and of Mary as "the mother of my Lord":
+The councils of Nicaea (325) and Constantinople (381) had confessed that the Son of God is fully God. The question that came next was how, in the one Jesus Christ, the Son of God who became human is related to the man [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). If Christ is one, then what is true of the man, such as being born and dying, is true of the Son of God, and the way of speaking of this became a matter of dispute. The Bible speaks of the Son as "born of a woman" and of Mary as "the mother of my Lord":
 
 > But when the time had fully come, God sent His Son, born of a woman, born under the law,
 >

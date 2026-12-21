@@ -33,7 +33,7 @@ Many whole-Bible approaches present the Bible as a story in several stages, such
   >
   > Genesis 12:1-3 (BSB)
 
-  The apostle Paul reads this promise as an announcement of the gospel to the nations:
+  The apostle [Paul](/historical-figures-and-councils/paul-the-apostle/) reads this promise as an announcement of the gospel to the nations:
 
   > The Scripture foresaw that God would justify the Gentiles by faith, and foretold the gospel to Abraham: “All nations will be blessed through you.”
   >
@@ -45,7 +45,7 @@ Many whole-Bible approaches present the Bible as a story in several stages, such
   >
   > Jeremiah 31:31 (BSB)
 
-- **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the Gospels take up in the message of Jesus.
+- **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the Gospels take up in the message of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).
 - **Temple and presence.** Tabernacle and temple represent God's dwelling among his people, and the New Testament speaks of that presence in Christ and in the church.
 - **Exile and return.** The loss of the land and the promise of restoration give shape to much of the prophets and are used in the New Testament to describe salvation.
 - **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the Ephesians:

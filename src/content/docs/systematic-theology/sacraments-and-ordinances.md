@@ -16,13 +16,13 @@ This article describes the biblical basis, the main concepts, the history of the
 
 ### The biblical basis
 
-The New Testament speaks of baptism and the Lord's Supper as rites that go back to Jesus. At the end of the Gospel of Matthew, the risen Christ commands baptism:
+The New Testament speaks of baptism and the Lord's Supper as rites that go back to [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). At the end of the Gospel of Matthew, the risen Christ commands baptism:
 
 > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”
 >
 > Matthew 28:19-20 (BSB)
 
-Paul interprets baptism as sharing in the death and resurrection of Christ:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) interprets baptism as sharing in the death and resurrection of Christ:
 
 > Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life.
 >
@@ -44,7 +44,7 @@ The Gospels of Matthew, Mark, and Luke also report the last supper. The Gospel o
 
 ### What a sacrament is
 
-Augustine described a sacrament as a visible sign of an invisible grace, and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.[^odcc]
+[Augustine](/historical-figures-and-councils/augustine-of-hippo/) described a sacrament as a visible sign of an invisible grace, and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.[^odcc]
 
 ### The number of sacraments
 
@@ -90,7 +90,7 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 **The Fathers and the Middle Ages.** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^odcc][^aquinas-summa]
 
-**The Reformation.** The Reformers questioned the sacramental system of the medieval church. Luther reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.[^macculloch-history][^calvin-inst-wjk]
+**The Reformation.** The Reformers questioned the sacramental system of the medieval church. [Luther](/historical-figures-and-councils/martin-luther/) reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.[^macculloch-history][^calvin-inst-wjk]
 
 **The modern period.** The liturgical movement of the twentieth century encouraged more frequent communion and a renewed interest in baptism. Ecumenical discussion, notably the document *Baptism, Eucharist and Ministry* (1982) of the Faith and Order Commission of the World Council of Churches, has set out wide agreement on some matters, while differences remain on others.[^odcc]
 

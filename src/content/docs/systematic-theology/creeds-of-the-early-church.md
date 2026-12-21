@@ -26,13 +26,13 @@ Creeds have several uses, and the churches stress them differently.
 
 ### Roots in the New Testament
 
-The [New Testament](/biblical-studies/new-testament/) contains short confessions and summaries that are older than any creed. Several appear in the letters of Paul. In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
+The [New Testament](/biblical-studies/new-testament/) contains short confessions and summaries that are older than any creed. Several appear in the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/). In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
 
 > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 >
 > 1 Corinthians 15:3-4 (BSB)
 
-Most scholars regard the language of "received" and "passed on" as the language of tradition, which shows that a fixed summary of the gospel was already in use within a few decades of the death of Jesus. Other short confessions are also found in Paul:
+Most scholars regard the language of "received" and "passed on" as the language of tradition, which shows that a fixed summary of the gospel was already in use within a few decades of the death of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). Other short confessions are also found in Paul:
 
 > that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved.
 >

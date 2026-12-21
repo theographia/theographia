@@ -42,7 +42,7 @@ The Book of Genesis tells of God's call of Abraham and of the promises of land, 
 >
 > Genesis 17:7 (BSB)
 
-The covenant with Abraham is often described as a covenant of promise. In Judaism it is the origin of Israel's identity and of the practice of circumcision on the eighth day. In the New Testament, Paul argues in his letter to the Galatians that the promise to Abraham came before the law and that those who have faith are Abraham's descendants (Galatians 3). Christian readers hold that Paul's argument shows how the Abrahamic covenant reaches the nations in Christ, and Jewish readers observe that the Abrahamic covenant is set out in the Torah as an everlasting covenant with Abraham's descendants.[^levenson-sinai][^dunn-paul]
+The covenant with Abraham is often described as a covenant of promise. In Judaism it is the origin of Israel's identity and of the practice of circumcision on the eighth day. In the New Testament, [Paul](/historical-figures-and-councils/paul-the-apostle/) argues in his letter to the Galatians that the promise to Abraham came before the law and that those who have faith are Abraham's descendants (Galatians 3). Christian readers hold that Paul's argument shows how the Abrahamic covenant reaches the nations in Christ, and Jewish readers observe that the Abrahamic covenant is set out in the Torah as an everlasting covenant with Abraham's descendants.[^levenson-sinai][^dunn-paul]
 
 ### The covenant at Sinai
 

@@ -18,7 +18,7 @@ Textual critics of all traditions work with the same methods and often reach sha
 
 Scribes copied the text by hand, usually carefully, and sometimes made mistakes: they skipped or repeated words, confused similar-looking letters, misheard words read aloud, or altered a passage to remove a difficulty or to bring it into line with a parallel. Over centuries, these changes accumulated, and different lines of copying developed different readings. Textual criticism, also called lower criticism, tries to sort the readings. It is distinguished from higher criticism, which deals with authorship, date, and sources.[^tov-tc][^metzger-text]
 
-The Bible itself shows that the care of the text was a concern. Jesus speaks of its smallest details as lasting, and the book of Revelation closes with a warning against altering the book:
+The Bible itself shows that the care of the text was a concern. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) speaks of its smallest details as lasting, and the book of Revelation closes with a warning against altering the book:
 
 > Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them. For I tell you truly, until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished.
 >

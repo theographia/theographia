@@ -32,7 +32,7 @@ General revelation, also called natural revelation, is the disclosure of God tha
 >
 > Psalm 19:1-2 (BSB)
 
-In the letter to the Romans, Paul writes of what can be known of God from creation, and of conscience:
+In the letter to the Romans, [Paul](/historical-figures-and-councils/paul-the-apostle/) writes of what can be known of God from creation, and of conscience:
 
 > For what may be known about God is plain to them, because God has made it plain to them. For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.
 >
@@ -85,7 +85,7 @@ Christian traditions differ on how the doctrine of revelation applies to other r
 
 ## Historical Context
 
-**The Bible and the early church.** The Old and New Testaments present God as one who speaks and acts, and they describe prophets, apostles, and above all Jesus as the means of that speaking. In the second and third centuries, Christian writers such as Irenaeus appealed to the apostolic teaching handed on in the churches, and to the Scriptures, as the source of Christian knowledge of God, against rival teachers who claimed secret knowledge. Early Christian writers also drew on Greek philosophy, with some suggesting that philosophers had received a partial knowledge of God.[^pelikan-ct1]
+**The Bible and the early church.** The Old and New Testaments present God as one who speaks and acts, and they describe prophets, apostles, and above all [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) as the means of that speaking. In the second and third centuries, Christian writers such as Irenaeus appealed to the apostolic teaching handed on in the churches, and to the Scriptures, as the source of Christian knowledge of God, against rival teachers who claimed secret knowledge. Early Christian writers also drew on Greek philosophy, with some suggesting that philosophers had received a partial knowledge of God.[^pelikan-ct1]
 
 **The Middle Ages.** Medieval theologians in the West discussed the relation between knowledge gained by reason and knowledge given by revelation. Thomas Aquinas, in the opening of the *Summa Theologiae*, argued that sacred teaching based on revelation was needed in addition to the philosophical sciences, since some truths necessary for salvation exceed what human reason can find. In the East, writers such as Pseudo-Dionysius and Gregory Palamas developed accounts of the unknowability of God's essence and the knowledge of God's energies in experience.[^aquinas-summa]
 

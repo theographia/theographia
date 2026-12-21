@@ -50,7 +50,7 @@ Traditions use the words *infallible* and *inerrant* in different ways, and the 
 - Some evangelical and other scholars prefer to speak of Scripture's *truthfulness* or *trustworthiness* or to use the term *infallibility* instead of *inerrancy*, in part because of debates over how much precision the term demands.
 - Other theologians hold that Scripture is the church's authoritative witness but contains human limitations and errors on matters that are not central to its message.
 
-These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the Gospel of John, Jesus is reported to have said that Scripture cannot be broken:
+These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the Gospel of John, [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) is reported to have said that Scripture cannot be broken:
 
 > If he called them gods to whom the word of God came — and the Scripture cannot be broken —
 >

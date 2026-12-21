@@ -24,14 +24,14 @@ The terms *canonical* and *apocryphal* are also used differently. Protestants of
 
 The history of the Old Testament canon before the first century is uncertain. The following points are widely discussed.
 
-- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the Torah and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the Psalms, appear in Jewish and Christian sources. In the Gospel of Luke, Jesus refers to the Law, the Prophets, and the Psalms, which many take as a reference to a threefold collection:
+- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the Torah and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the Psalms, appear in Jewish and Christian sources. In the Gospel of Luke, [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) refers to the Law, the Prophets, and the Psalms, which many take as a reference to a threefold collection:
 
   > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
   >
   > Luke 24:44 (BSB)
 
 - **The Writings.** When and how the third division was fixed is disputed. Some scholars hold that the limits of the Hebrew canon were settled before the time of Jesus. Others hold that the process continued into the first and second centuries AD. An older view, that a council at Jamnia around AD 90 closed the canon, is now widely doubted by scholars.[^odcc]
-- **The Septuagint and the early church.** The early church used the Greek translation known as the Septuagint, which included books and additions that are not in the Hebrew Bible. Early Christian writers varied in how they treated these books, and some, such as Jerome, argued that the Hebrew list should be the standard for the Old Testament, while others, such as Augustine, accepted the broader list.[^odcc][^chadwick-early]
+- **The Septuagint and the early church.** The early church used the Greek translation known as the Septuagint, which included books and additions that are not in the Hebrew Bible. Early Christian writers varied in how they treated these books, and some, such as Jerome, argued that the Hebrew list should be the standard for the Old Testament, while others, such as [Augustine](/historical-figures-and-councils/augustine-of-hippo/), accepted the broader list.[^odcc][^chadwick-early]
 - **The later divisions.** In the Reformation, Protestant churches adopted the Hebrew canon as their Old Testament and set the additional books apart (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)), while the Council of Trent in 1546 listed the books it received, including the deuterocanonical books. Orthodox churches have a broader Old Testament, the extent of which varies somewhat among them, and the Ethiopian Orthodox Tewahedo Church has a still larger canon. The traditions differ, and none of them is described here as correct or incorrect.[^odcc]
 
 ### The New Testament canon
@@ -44,7 +44,7 @@ The New Testament canon took shape in the first four centuries.
   >
   > 1 Timothy 5:18 (BSB)
 
-  > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
+  > Consider also that our Lord’s patience brings salvation, just as our beloved brother [Paul](/historical-figures-and-councils/paul-the-apostle/) also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
   >
   > 2 Peter 3:15-16 (BSB)
 

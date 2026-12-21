@@ -22,7 +22,7 @@ The incarnation is stated in several [New Testament](/biblical-studies/new-testa
 >
 > John 1:14 (BSB)
 
-Paul writes of the Son who was sent into the world:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) writes of the Son who was sent into the world:
 
 > But when the time had fully come, God sent His Son, born of a woman, born under the law, to redeem those under the law, that we might receive our adoption as sons.
 >

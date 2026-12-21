@@ -22,7 +22,7 @@ The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of the
 >
 > Genesis 1:2 (BSB)
 
-The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of Jesus, in his ministry, and, after his resurrection, in the church. In the Gospel of John, Jesus promises the Spirit as one who will continue his teaching.
+The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), in his ministry, and, after his resurrection, in the church. In the Gospel of John, Jesus promises the Spirit as one who will continue his teaching.
 
 > But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all things and will remind you of everything I have told you.
 >
@@ -34,7 +34,7 @@ The coming of the Spirit on the first Christians is described in the book of Act
 >
 > Acts 2:1-4 (BSB)
 
-The letters of Paul describe the Spirit as the one who dwells in believers, who produces Christian character, and who gives varied gifts to the church.
+The letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) describe the Spirit as the one who dwells in believers, who produces Christian character, and who gives varied gifts to the church.
 
 > But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. Against such things there is no law.
 >

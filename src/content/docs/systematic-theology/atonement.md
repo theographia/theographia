@@ -18,7 +18,7 @@ This article describes the biblical language, the principal models and their his
 
 The New Testament speaks of the meaning of Christ's death in many ways and does not present a single theory. The main images and their sources include the following.
 
-- **Ransom.** Jesus describes his mission in these terms:
+- **Ransom.** [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) describes his mission in these terms:
 
   > For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”
   >
@@ -30,7 +30,7 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
   >
   > Isaiah 53:5-6 (BSB)
 
-- **Atoning sacrifice and justification.** Paul speaks of redemption and of God's presenting Christ as an atoning sacrifice, and the first letter of John uses similar terms:
+- **Atoning sacrifice and justification.** [Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of redemption and of God's presenting Christ as an atoning sacrifice, and the first letter of John uses similar terms:
 
   > for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus. God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand.
   >
@@ -89,7 +89,7 @@ Traditions disagree on several related questions.
 
 **The New Testament.** The earliest Christian writings already state that Christ died for sins "according to the Scriptures," and the New Testament uses many images from the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) sacrificial system, from the language of slavery and redemption, and from the courts and the battlefield.
 
-**The early church.** The Fathers, East and West, spoke of redemption, ransom, recapitulation, and victory. Athanasius, in his work on the incarnation, stressed that the Word became human to restore humanity and overcome death, and Augustine taught that Christ is both priest and sacrifice and the mediator who reconciles.[^kelly-ecd][^pelikan-ct1]
+**The early church.** The Fathers, East and West, spoke of redemption, ransom, recapitulation, and victory. Athanasius, in his work on the incarnation, stressed that the Word became human to restore humanity and overcome death, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) taught that Christ is both priest and sacrifice and the mediator who reconciles.[^kelly-ecd][^pelikan-ct1]
 
 **The Middle Ages.** Anselm's satisfaction theory is a landmark, and Abelard's emphasis on love was a response. Aquinas wove them into a fuller account.[^odcc][^aquinas-summa]
 
