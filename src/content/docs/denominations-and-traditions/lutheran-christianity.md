@@ -36,7 +36,7 @@ Lutherans hold that Scripture is the only rule and norm of faith and life, and t
 
 Lutherans teach that God gives faith and forgiveness through the "means of grace," the word proclaimed and the sacraments. The Augsburg Confession names baptism and the Lord's Supper as sacraments, and the *Apology of the Augsburg Confession* says that absolution, the announcement of forgiveness to the penitent, may also be called a sacrament, which some Lutherans have counted as a third.[^book-of-concord] See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
 
-- **Baptism.** Lutherans teach that baptism is God's work, in which he gives forgiveness, new birth, and the Holy Spirit. They baptize infants, as well as adults who come to faith, and they hold that the promise of baptism lasts through life. Paul's words are often cited:
+- **Baptism.** Lutherans teach that baptism is God's work, in which he gives forgiveness, new birth, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). They baptize infants, as well as adults who come to faith, and they hold that the promise of baptism lasts through life. Paul's words are often cited:
 
   > Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life.
   >

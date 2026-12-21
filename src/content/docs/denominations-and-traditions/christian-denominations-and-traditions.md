@@ -10,7 +10,7 @@ Christians are organized in many churches. The word *denomination* is used mainl
 
 The main families are the Catholic Church, the Eastern Orthodox churches, the Oriental Orthodox churches, the Church of the East and its descendants, and the churches of the [Protestant Reformation](/church-history/protestant-reformation/) and their offshoots, which include Lutheran, Reformed, Anglican, Anabaptist, Baptist, Methodist, Pentecostal, and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
 
-These families share a great deal. Nearly all confess one God as Father, Son, and Holy Spirit, hold that Jesus Christ is Lord, and honor the Bible. They differ on the nature of the church and its authority, on the sacraments, on how salvation is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
+These families share a great deal. Nearly all confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that Jesus Christ is Lord, and honor the Bible. They differ on the nature of the church and its authority, on the sacraments, on how salvation is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
 
 ## Core Concepts
 

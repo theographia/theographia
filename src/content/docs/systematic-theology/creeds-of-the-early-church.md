@@ -18,7 +18,7 @@ This article describes what the early creeds are, where they came from, how they
 
 Creeds have several uses, and the churches stress them differently.
 
-- **A confession of faith.** At baptism, candidates in the early church were asked questions about their faith in the Father, the Son, and the Holy Spirit and answered them, and over time these questions and answers took the form of a fixed statement.
+- **A confession of faith.** At baptism, candidates in the early church were asked questions about their faith in the Father, the Son, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and answered them, and over time these questions and answers took the form of a fixed statement.
 - **A summary of teaching.** A creed gathers the main points of the Christian message into a form that can be learned and remembered, and it was used in preparing candidates for baptism.
 - **A rule for reading Scripture.** The early writers spoke of a "rule of faith," the outline of the apostolic message that guided the reading of the Bible. The creeds fixed and extended it.
 - **A boundary.** When teachers disagreed, councils drew up statements that excluded some answers. The Creed of Nicaea is the best-known example.

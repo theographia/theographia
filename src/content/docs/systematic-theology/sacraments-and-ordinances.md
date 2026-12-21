@@ -55,7 +55,7 @@ The Gospels of Matthew, Mark, and Luke also report the last supper. The Gospel o
 
 ### Baptism
 
-The churches agree that baptism is the rite of entrance into the Christian life, and that it is administered with water in the name of the Father, the Son, and the Holy Spirit. They differ on several points.
+The churches agree that baptism is the rite of entrance into the Christian life, and that it is administered with water in the name of the Father, the Son, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). They differ on several points.
 
 - **Meaning.** Catholic, Orthodox, Lutheran, and Anglican churches teach that baptism confers grace, including the forgiveness of sins and new birth. Reformed churches teach that it is a sign and seal of the covenant of grace. Baptist and similar churches teach that it is a public testimony to faith and obedience.
 - **Subjects.** Most churches baptize infants as well as adults, and they understand it as an act of God's grace that does not depend on the child's decision. Baptist and Pentecostal churches, and the churches that descend from the Anabaptists, baptize only those who profess faith, and they regard infant baptism as not supported by Scripture. These traditions have been in conflict over this since the sixteenth century, as described in the planned article on Infant Baptism and Believer's Baptism.
