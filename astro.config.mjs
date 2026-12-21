@@ -39,6 +39,7 @@ export default defineConfig({
 						{ label: 'Main page', link: '/' },
 						{ label: 'All articles', link: '/all-articles/' },
 						{ label: 'Random article', link: '/random/' },
+						{ label: 'How we work', link: '/how-we-work/' },
 					],
 				},
 				{

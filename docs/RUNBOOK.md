@@ -64,6 +64,7 @@ Re-read each article as an adversary looking for errors. Do not skim. For each a
 Fix what you find, then re-run section 4. Check that every note id used has a definition and every note supports the sentence it follows. Make a list of claims you could not verify, including every `source needed` flag (for the PR).
 
 ## 6. Commit, pull request, merge
+0. Run `python3 scripts/update-recent.py` and commit `src/data/recent.json` with the batch (it feeds the home page's Recently added list; it needs the git history of the repo, so do not use a clone shallower than the last few days).
 1. One commit per article: `Add article: <Title> (THG-####)`. A separate commit for link updates in older articles (turn plain-text Related Articles and "article on" mentions of the new pages into links).
 2. `git -c push.negotiate=true push -u origin <branch>`.
 3. Open ONE pull request with `gh api repos/theographia/theographia/pulls --input pr.json` (`gh pr create` is blocked). Body: the 5 articles; `review_status` (gates A, B, C, D self-review done and NOT independent, E done, F preview not viewed); the self-audit results; the list of unverified claims; plain-text related titles; "Merged by Claude under Jonathan's standing authority (batches of 5, self-audited and reviewed)".

@@ -1,9 +1,11 @@
 ---
 // Home page extras: picture ribbon, division pictures, featured article, Did you know, dates.
 // Every picture comes from src/data/article-images.json (public domain, already checked).
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { DIVISIONS, getPublished, loadImages, loadIndex } from '../lib/encyclopedia';
 
-const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates';
+const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates' | 'top' | 'recent' | 'bottom';
 const images = loadImages();
 const index = loadIndex();
 const published = await getPublished();
@@ -49,6 +51,28 @@ const clip = (t: string, n = 150) => {
 	const cut = t.slice(0, n).replace(/\s+\S*$/, '').replace(/[,;:]$/, '');
 	return cut + '…';
 };
+// Verses are exact BSB text, fetched from the Bible connector on 2026-12-20.
+const verses = [
+	{ ref: 'Psalm 119:105', text: 'Your word is a lamp to my feet and a light to my path.' },
+	{ ref: 'John 1:1', text: 'In the beginning was the Word, and the Word was with God, and the Word was God.' },
+	{ ref: 'Hebrews 4:12', text: 'For the word of God is living and active. Sharper than any double-edged sword, it pierces even to dividing soul and spirit, joints and marrow. It judges the thoughts and intentions of the heart.' },
+	{ ref: 'Proverbs 2:6', text: 'For the LORD gives wisdom; from His mouth come knowledge and understanding.' },
+	{ ref: 'Micah 6:8', text: 'He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?' },
+	{ ref: 'Psalm 46:10', text: '“Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.”' },
+];
+const total = index.length;
+let recentList: { title: string; url: string; added: string }[] = [];
+try {
+	const rows: { file: string; added: string }[] = JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', 'recent.json'), 'utf-8'));
+	for (const r of rows) {
+		const url = '/' + r.file.replace('src/content/docs/', '').replace(/\.md$/, '') + '/';
+		const hit = published.find((p) => p.url === url);
+		if (hit) recentList.push({ title: hit.title, url, added: r.added.slice(0, 10) });
+		if (recentList.length === 6) break;
+	}
+} catch (e) {}
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+
 const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, description: clip(w.description), file: w.img.file, caption: w.img.caption }));
 ---
 
@@ -150,5 +174,58 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 				} catch (e) {}
 			})();
 		</script>
+	</div>
+)}
+
+{part === 'top' && (
+	<div class="theo-top">
+		<button type="button" class="theo-bigsearch" id="theo-bigsearch">
+			<span>Search Theographia</span><kbd>Ctrl K</kbd>
+		</button>
+		<p class="theo-quick">
+			<a href="/all-articles/">All articles</a> · <a href="/category/theology-and-doctrine/">By category</a> · <a href="/random/">Random article</a> · <a href="#theo-recent">Recently added</a>
+		</p>
+		<figure class="theo-verse" id="theo-verse">
+			<blockquote>{verses[0].text}</blockquote>
+			<figcaption>{verses[0].ref} (BSB)</figcaption>
+		</figure>
+		<script type="application/json" id="theo-verses" set:html={JSON.stringify(verses)} />
+		<script is:inline>
+			(function () {
+				try {
+					document.getElementById('theo-bigsearch').addEventListener('click', function (e) {
+						e.stopPropagation();
+						var b = document.querySelector('button[data-open-modal]');
+						if (b) b.click();
+					});
+					var v = JSON.parse(document.getElementById('theo-verses').textContent);
+					var x = v[Math.floor(Date.now() / 86400000) % v.length];
+					document.querySelector('#theo-verse blockquote').textContent = x.text;
+					document.querySelector('#theo-verse figcaption').textContent = x.ref + ' (BSB)';
+				} catch (e) {}
+			})();
+		</script>
+	</div>
+)}
+
+{part === 'recent' && recentList.length > 0 && (
+	<div class="theo-box theo-box-wide" id="theo-recent">
+		<h2>Recently added</h2>
+		<ul>
+			{recentList.map((r) => (
+				<li><a href={r.url}>{r.title}</a> <span class="theo-small">({fmt(r.added)})</span></li>
+			))}
+		</ul>
+	</div>
+)}
+
+{part === 'bottom' && (
+	<div class="theo-bottom">
+		<p class="theo-count"><strong>{published.length}</strong> of {total} planned articles are published, and more are added every day.</p>
+		<p class="theo-about">Every article is drafted with AI, reviewed under a set of checks, and cites its sources in numbered notes. None has yet had independent human review, and each says what has not been verified. <a href="/how-we-work/">How we work</a></p>
+		<p class="theo-counter">
+			
+			<img src="https://hits.sh/theographia.pages.dev.svg?style=flat-square&label=visitors&color=2d6a3a&labelColor=0f1b16&extraCount=0" alt="Visitor counter" height="20" onerror="this.parentElement.style.display='none'" />
+		</p>
 	</div>
 )}
