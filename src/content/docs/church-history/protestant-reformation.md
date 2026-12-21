@@ -44,7 +44,7 @@ A group of Zurich reformers broke with Zwingli in 1525, when they concluded that
 
 ### The English Reformation
 
-The break of the English church with Rome came about through politics. King Henry VIII, who had earlier written against Luther and been named Defender of the Faith by the pope, sought an annulment of his marriage to Catherine of Aragon. When the pope did not grant it, Parliament, in the Act of Supremacy of 1534, declared the king the supreme head of the Church of England. Historians debate how far English people wanted religious change before this and how much of the change was imposed from above. Under Edward VI (1547-1553) the church moved in a Protestant direction, and Thomas Cranmer's *Book of Common Prayer* appeared in 1549. Queen Mary I restored obedience to Rome and had a number of Protestants burned. Under Elizabeth I, a settlement in 1559 established a church that was Protestant in doctrine and that kept bishops and much of the traditional shape of worship. It is the origin of Anglicanism, which understands itself as both Catholic and Reformed. Puritans wanted the English church to be reformed further, and some separated from it, a movement that led to the Congregational and Baptist churches and to the settlement of New England.[^macculloch-reformation]
+The break of the English church with Rome came about through politics. King Henry VIII, who had earlier written against Luther and been named Defender of the Faith by the pope, sought an annulment of his marriage to Catherine of Aragon. When the pope did not grant it, Parliament, in the Act of Supremacy of 1534, declared the king the supreme head of the Church of England. Historians debate how far English people wanted religious change before this and how much of the change was imposed from above. Under Edward VI (1547-1553) the church moved in a Protestant direction, and Thomas Cranmer's *Book of Common Prayer* appeared in 1549. Queen Mary I restored obedience to Rome and had a number of Protestants burned. Under Elizabeth I, a settlement in 1559 established a church that was Protestant in doctrine and that kept bishops and much of the traditional shape of worship. It is the origin of Anglicanism, which understands itself as both Catholic and Reformed. Puritans wanted the English church to be reformed further, and some separated from it, a movement that led to the Congregational and Baptist churches and to the settlement of New England. A fuller account is given in [English Reformation](/church-history/english-reformation/).[^macculloch-reformation]
 
 ### What was at stake: the central teachings
 
@@ -111,7 +111,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - Lutheran Reformation
 - John Calvin
 - Martin Luther
-- Protestant Christianity
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 
 ## Selected Bibliography
 
