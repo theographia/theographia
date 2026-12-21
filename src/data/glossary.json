@@ -4217,5 +4217,1120 @@
 		"match": [
 			"Charles Taze Russell"
 		]
+	},
+	{
+		"term": "JEDP sources",
+		"definition": "The four main source documents proposed by the documentary hypothesis for the Pentateuch: J (Yahwist), E (Elohist), D (Deuteronomist) and P (Priestly), distinguished by vocabulary, style and theology and dated variously by scholars.",
+		"article": "Pentateuch (Torah)",
+		"varies": true,
+		"match": [
+			"JEDP",
+			"J/E/D/P",
+			"Yahwist source",
+			"Elohist source",
+			"Priestly source"
+		]
+	},
+	{
+		"term": "Jamnia",
+		"definition": "A town (Yavneh) where, in older scholarship, a Jewish council around AD 90 was said to have fixed the Hebrew canon. Most scholars now regard that picture as an oversimplification; no single council closed the canon.",
+		"article": "Biblical Canon",
+		"match": [
+			"Jamnia",
+			"Yavneh"
+		]
+	},
+	{
+		"term": "Anagignoskomena",
+		"definition": "A Greek word meaning 'things that are read', used in Orthodox tradition for the deuterocanonical books read in church, without always settling their exact canonical rank.",
+		"article": "Deuterocanonical Books and Apocrypha",
+		"varies": true,
+		"match": [
+			"anagignoskomena"
+		]
+	},
+	{
+		"term": "Festal Letter",
+		"definition": "A letter sent by the bishop of Alexandria announcing the date of Easter. Athanasius's thirty-ninth Festal Letter (367) contains the first surviving list of exactly the twenty-seven New Testament books.",
+		"article": "Biblical Canon",
+		"match": [
+			"Festal Letter",
+			"Festal Letters"
+		]
+	},
+	{
+		"term": "Closed canon",
+		"definition": "The view that the list of biblical books is complete and no further books can be added. Churches differ over which books the closed list contains.",
+		"article": "Biblical Canon",
+		"varies": true,
+		"match": [
+			"closed canon"
+		]
+	},
+	{
+		"term": "Holiness Code",
+		"definition": "The name scholars give to Leviticus 17-26, a collection of laws marked by the call to be holy, covering worship, ethics and community life.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Holiness Code"
+		]
+	},
+	{
+		"term": "Simchat Torah",
+		"definition": "A Jewish festival ('Rejoicing in the Torah') marking the end of the annual cycle of Torah readings and its immediate restart from Genesis.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Simchat Torah"
+		]
+	},
+	{
+		"term": "Patriarchs (Genesis)",
+		"definition": "Abraham, Isaac and Jacob, the ancestors of Israel in Genesis, together with their families. The word is also used, in a different sense, for senior bishops in some churches.",
+		"article": "Old Testament (Hebrew Bible)",
+		"match": [
+			"the patriarchs"
+		]
+	},
+	{
+		"term": "Doublets",
+		"definition": "Pairs of similar stories or laws appearing twice in a biblical book, such as the two accounts of Abraham and Sarah in Genesis. They are often cited as evidence of combined sources.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"doublets",
+			"doublet"
+		]
+	},
+	{
+		"term": "Supplementary hypothesis",
+		"definition": "A model of Pentateuchal composition in which a core document was expanded over time by later additions, rather than woven from parallel sources.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"supplementary hypothesis",
+			"supplementary model"
+		]
+	},
+	{
+		"term": "Fragmentary hypothesis",
+		"definition": "A model of Pentateuchal composition in which many originally independent fragments and traditions were gradually gathered into the present books.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"fragmentary hypothesis",
+			"fragmentary model"
+		]
+	},
+	{
+		"term": "Mount Gerizim",
+		"definition": "The mountain near Shechem where Samaritans built their temple and which they regard as the place God chose for worship, in rivalry with Jerusalem.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Mount Gerizim",
+			"Gerizim"
+		]
+	},
+	{
+		"term": "Alexandrian text",
+		"definition": "A family of New Testament manuscripts, associated with Egypt and represented by Codex Vaticanus and Codex Sinaiticus, generally regarded by textual critics as preserving an early form of the text.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Alexandrian text",
+			"Alexandrian text-type"
+		]
+	},
+	{
+		"term": "Western text",
+		"definition": "A family of early New Testament witnesses, notably Codex Bezae and the Old Latin versions, known for freer wording and, in Acts, a longer form of the text.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Western text",
+			"Western text-type"
+		]
+	},
+	{
+		"term": "Critical edition",
+		"definition": "A scholarly edition of an ancient text that reconstructs the earliest attainable wording from the surviving manuscripts and records the variants in an apparatus.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"critical edition"
+		]
+	},
+	{
+		"term": "Eclecticism",
+		"definition": "In textual criticism, choosing between variant readings case by case on the evidence, rather than following one manuscript or text-type throughout.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"eclecticism",
+			"eclectic method"
+		]
+	},
+	{
+		"term": "External evidence",
+		"definition": "In textual criticism, evidence from the manuscripts themselves: their age, distribution and relationships, as distinct from arguments about which reading an author most likely wrote.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"external evidence"
+		]
+	},
+	{
+		"term": "Internal evidence",
+		"definition": "In textual criticism, arguments from an author's style and from which reading best explains how the others arose, as distinct from the age and distribution of manuscripts.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"internal evidence"
+		]
+	},
+	{
+		"term": "Lower criticism",
+		"definition": "An older name for textual criticism: establishing the wording of a text from its manuscripts, as distinct from higher criticism's questions about authorship and sources.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"lower criticism"
+		]
+	},
+	{
+		"term": "Higher criticism",
+		"definition": "An older name for the historical study of a biblical book's authorship, date, sources and composition, as distinct from textual (lower) criticism.",
+		"article": "Biblical Studies: Scope and Methods",
+		"match": [
+			"higher criticism"
+		]
+	},
+	{
+		"term": "Proconsul",
+		"definition": "The Roman governor of a senatorial province. Acts presents Gallio as proconsul of Achaia, a detail anchored by the Delphi inscription of AD 52.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"proconsul",
+			"proconsuls"
+		]
+	},
+	{
+		"term": "Areopagus",
+		"definition": "A hill in Athens and the council that met there. In Acts 17 Paul addresses Athenian philosophers at the Areopagus, speaking of the 'unknown god'.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Areopagus"
+		]
+	},
+	{
+		"term": "Homily",
+		"definition": "A sermon that explains a Scripture passage read in worship and applies it to the hearers; in some traditions, a set sermon appointed to be read aloud.",
+		"article": "Christian Theology",
+		"match": [
+			"homily",
+			"homilies"
+		]
+	},
+	{
+		"term": "Epigraphy",
+		"definition": "The study of inscriptions carved or written on stone, metal and other durable materials, an important source for the world of the Bible and the early church.",
+		"article": "Biblical Studies: Scope and Methods",
+		"match": [
+			"epigraphy",
+			"inscriptions"
+		]
+	},
+	{
+		"term": "The Seven",
+		"definition": "The seven men chosen in Acts 6 to oversee the daily distribution to widows, among them Stephen and Philip. Later tradition often calls them the first deacons.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"the Seven"
+		]
+	},
+	{
+		"term": "Decree of Jerusalem",
+		"definition": "The decision reported in Acts 15 that Gentile believers need not be circumcised or keep the whole law of Moses, while being asked to abstain from certain practices.",
+		"article": "Acts of the Apostles",
+		"varies": true,
+		"match": [
+			"Jerusalem decree",
+			"decree of Acts 15"
+		]
+	},
+	{
+		"term": "Q source",
+		"definition": "A hypothetical collection of Jesus's sayings, from the German Quelle ('source'), proposed to explain material Matthew and Luke share that is not in Mark. No copy survives.",
+		"article": "The Four Gospels",
+		"match": [
+			"Q source"
+		]
+	},
+	{
+		"term": "Two-Source hypothesis",
+		"definition": "The widely held explanation of Synoptic relationships in which Matthew and Luke each used Mark and a sayings source, Q, independently of one another.",
+		"article": "The Four Gospels",
+		"match": [
+			"Two-Source hypothesis"
+		]
+	},
+	{
+		"term": "Markan priority",
+		"definition": "The view that Mark was the first Gospel written and was used as a source by Matthew and Luke. It is held by most critical scholars but not by all.",
+		"article": "The Four Gospels",
+		"match": [
+			"Markan priority",
+			"Marcan priority"
+		]
+	},
+	{
+		"term": "Undisputed letters",
+		"definition": "The seven letters almost all scholars accept as written by Paul himself: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon.",
+		"article": "Pauline Letters",
+		"match": [
+			"undisputed letters",
+			"undisputed Pauline letters"
+		]
+	},
+	{
+		"term": "Triple tradition",
+		"definition": "Material found in all three Synoptic Gospels, Matthew, Mark and Luke, whose close agreement is central evidence in discussions of their literary relationship.",
+		"article": "The Four Gospels",
+		"match": [
+			"triple tradition"
+		]
+	},
+	{
+		"term": "Double tradition",
+		"definition": "Material found in Matthew and Luke but not Mark, largely sayings of Jesus, which the Two-Source hypothesis attributes to the lost source Q.",
+		"article": "The Four Gospels",
+		"match": [
+			"double tradition"
+		]
+	},
+	{
+		"term": "Minor agreements",
+		"definition": "Places where Matthew and Luke agree with each other against Mark in shared material, a difficulty for the view that they used Mark independently.",
+		"article": "The Four Gospels",
+		"match": [
+			"minor agreements"
+		]
+	},
+	{
+		"term": "Messianic secret",
+		"definition": "The pattern in Mark's Gospel in which Jesus silences demons and disciples who recognize him, so that his identity is disclosed only gradually and fully at the cross.",
+		"article": "The Four Gospels",
+		"match": [
+			"messianic secret"
+		]
+	},
+	{
+		"term": "Social memory",
+		"definition": "An approach to the Gospels that studies how communities remember and retell the past, mediating between eyewitness testimony and community shaping of tradition.",
+		"article": "The Four Gospels",
+		"match": [
+			"social memory"
+		]
+	},
+	{
+		"term": "Heilsgeschichte",
+		"definition": "A German term meaning 'salvation history': the reading of Scripture as one unfolding story of God's saving acts, especially associated with Luke-Acts in some scholarship.",
+		"article": "Biblical Theology",
+		"match": [
+			"Heilsgeschichte",
+			"salvation history"
+		]
+	},
+	{
+		"term": "Parting of the ways",
+		"definition": "A scholarly phrase for the gradual separation of Christianity and Judaism in the first centuries, once pictured as a single split and now usually seen as a long, uneven process.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"parting of the ways"
+		]
+	},
+	{
+		"term": "Gospel harmony",
+		"definition": "A single narrative woven from the four Gospels, such as Tatian's Diatessaron. Harmonies were widely read, especially in the Syriac church, alongside the four separate Gospels.",
+		"article": "The Four Gospels",
+		"match": [
+			"gospel harmony",
+			"gospel harmonies",
+			"harmonization"
+		]
+	},
+	{
+		"term": "Apocryphal gospels",
+		"definition": "Early writings about Jesus outside the New Testament canon, such as the Gospels of Thomas and Peter, varying widely in date, genre and teaching.",
+		"article": "The Four Gospels",
+		"match": [
+			"apocryphal gospels"
+		]
+	},
+	{
+		"term": "New Testament apocrypha",
+		"definition": "Early Christian writings in New Testament genres, gospels, acts, letters and apocalypses, that were not received into the canon, such as the Gospel of Thomas and the Acts of Paul.",
+		"article": "Biblical Canon",
+		"match": [
+			"New Testament apocrypha"
+		]
+	},
+	{
+		"term": "Apostolikon",
+		"definition": "The name given to Marcion's collection of ten letters of Paul, arranged with Galatians first and excluding the Pastoral Letters.",
+		"article": "Pauline Letters",
+		"match": [
+			"Apostolikon"
+		]
+	},
+	{
+		"term": "Household codes",
+		"definition": "Passages in letters such as Ephesians, Colossians and 1 Peter giving instructions to members of a household, wives and husbands, children and parents, slaves and masters.",
+		"article": "Pauline Letters",
+		"varies": true,
+		"match": [
+			"household codes",
+			"household code"
+		]
+	},
+	{
+		"term": "Supersessionism",
+		"definition": "The teaching that the church has replaced Israel in God's purposes so that God's covenant with the Jewish people is finished. Many churches now reject or qualify it.",
+		"article": "Pauline Letters",
+		"varies": true,
+		"match": [
+			"supersessionism",
+			"supersessionist"
+		]
+	},
+	{
+		"term": "Apocalyptic Paul",
+		"definition": "Readings of Paul that stress his conviction that God has invaded the present age in Christ to defeat hostile powers, associated with scholars such as Ernst Käsemann and J. Louis Martyn.",
+		"article": "Pauline Letters",
+		"match": [
+			"apocalyptic Paul"
+		]
+	},
+	{
+		"term": "Paul within Judaism",
+		"definition": "A scholarly approach, associated especially with Paula Fredriksen, that reads Paul as a Jew addressing Gentiles rather than as a convert who left Judaism.",
+		"article": "Pauline Letters",
+		"match": [
+			"Paul within Judaism"
+		]
+	},
+	{
+		"term": "Sound teaching",
+		"definition": "A phrase characteristic of the Pastoral Letters for the apostolic teaching Timothy and Titus are to guard and pass on, set against false teaching.",
+		"article": "Pauline Letters",
+		"match": [
+			"sound teaching"
+		]
+	},
+	{
+		"term": "Co-worker",
+		"definition": "A colleague named by Paul as sharing his missionary work, such as Timothy, Titus, Prisca and Aquila. Paul also names co-senders in several letter openings.",
+		"article": "Paul the Apostle",
+		"match": [
+			"co-worker",
+			"co-workers",
+			"coworker"
+		]
+	},
+	{
+		"term": "Testament genre",
+		"definition": "A literary form in which a dying figure gives final instructions and predictions to successors, as in the Testaments of the Twelve Patriarchs and, in part, 2 Timothy.",
+		"article": "Pauline Letters",
+		"match": [
+			"testament genre"
+		]
+	},
+	{
+		"term": "Begotten",
+		"definition": "In Trinitarian language, the Son is 'begotten' of the Father, eternally and without beginning, while the Father is unbegotten. The terms distinguish the persons, not degrees of divinity.",
+		"article": "Trinity",
+		"match": [
+			"begotten",
+			"unbegotten"
+		]
+	},
+	{
+		"term": "Relations of origin",
+		"definition": "The eternal relations by which the Trinitarian persons are distinguished: the Father begets the Son, and the Holy Spirit proceeds. Western and Eastern accounts of procession differ.",
+		"article": "Trinity",
+		"varies": true,
+		"match": [
+			"relations of origin"
+		]
+	},
+	{
+		"term": "Christology from above",
+		"definition": "An approach to Christology that begins with the eternal Son of God and his incarnation, as in John's Gospel, rather than with the human Jesus of history.",
+		"article": "Christology",
+		"match": [
+			"Christology from above"
+		]
+	},
+	{
+		"term": "Christology from below",
+		"definition": "An approach to Christology that begins with the human Jesus known from the Gospels and history, and asks how his divinity is confessed from there.",
+		"article": "Christology",
+		"match": [
+			"Christology from below"
+		]
+	},
+	{
+		"term": "Reconciliation",
+		"definition": "The restoration of a broken relationship. In Christian teaching, God reconciles sinners to himself through Christ, and believers are given a ministry of reconciliation.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"reconciliation"
+		]
+	},
+	{
+		"term": "Substitution",
+		"definition": "In atonement teaching, the claim that Christ acted in the place of sinners, bearing what they deserved. Traditions differ over how this substitution works.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"substitution",
+			"substitutionary"
+		]
+	},
+	{
+		"term": "Particular atonement",
+		"definition": "Another name for limited atonement: the teaching, held in much Reformed theology, that Christ's death was intended to save the elect in particular.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"particular atonement"
+		]
+	},
+	{
+		"term": "Sufficiency and efficacy",
+		"definition": "A distinction in atonement teaching: Christ's death is sufficient for all, but effective, in the event, only for those who believe, or, in some accounts, for the elect.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"sufficiency and efficacy"
+		]
+	},
+	{
+		"term": "Joint Declaration",
+		"definition": "The Joint Declaration on the Doctrine of Justification (1999), in which the Catholic Church and the Lutheran World Federation stated a common understanding of justification, later affirmed by other churches.",
+		"article": "Justification",
+		"match": [
+			"Joint Declaration"
+		]
+	},
+	{
+		"term": "Conditional election",
+		"definition": "The view, associated with Arminian traditions, that God's election of individuals is conditioned on foreseen faith, rather than unconditional.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"conditional election"
+		]
+	},
+	{
+		"term": "Corporate election",
+		"definition": "The view that election is primarily of a people, Israel and then the church in Christ, and that individuals share in it by belonging to that people.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"corporate election"
+		]
+	},
+	{
+		"term": "Foreknowledge",
+		"definition": "God's knowledge of all things before they happen. In debates over election, it is disputed whether foreseen faith is the ground of God's choice or itself God's gift.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"foreknowledge"
+		]
+	},
+	{
+		"term": "Supralapsarianism",
+		"definition": "The Reformed view that God's decree to elect and reprobate logically preceded his decree to permit the fall, so election is considered before humanity as fallen.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"supralapsarianism",
+			"supralapsarian"
+		]
+	},
+	{
+		"term": "Infralapsarianism",
+		"definition": "The Reformed view that God's decree to elect logically followed his decree to permit the fall, so election is God's choice of some from fallen humanity.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"infralapsarianism",
+			"infralapsarian"
+		]
+	},
+	{
+		"term": "Single predestination",
+		"definition": "The teaching that God predestines the elect to salvation without a parallel decree predestining others to condemnation, which is left to human sin and judgment.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"single predestination"
+		]
+	},
+	{
+		"term": "Middle knowledge",
+		"definition": "In Molinist theology, God's knowledge, logically before his decrees, of what any free creature would do in any circumstance, by which he orders providence without determining choices.",
+		"article": "Providence",
+		"varies": true,
+		"match": [
+			"middle knowledge"
+		]
+	},
+	{
+		"term": "Particular judgment",
+		"definition": "In Catholic and some other teaching, the judgment of each person immediately after death, distinct from the general judgment at the end of the age.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"particular judgment"
+		]
+	},
+	{
+		"term": "General judgment",
+		"definition": "The final judgment of all people at Christ's return, when the dead are raised and God's verdict on human history is made public.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"general judgment"
+		]
+	},
+	{
+		"term": "Eternal conscious punishment",
+		"definition": "The traditional teaching that the finally impenitent undergo conscious punishment without end, as distinct from annihilation or universal reconciliation.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"eternal conscious punishment"
+		]
+	},
+	{
+		"term": "Universal reconciliation",
+		"definition": "The teaching that in the end all people, and perhaps all creation, will be reconciled to God through Christ. It has been held by some theologians and rejected by most historic churches.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"universal reconciliation"
+		]
+	},
+	{
+		"term": "Tribulation",
+		"definition": "A period of intense suffering and persecution before Christ's return, described in Daniel, the Gospels and Revelation. Traditions differ sharply over its timing and nature.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"tribulation",
+			"great tribulation"
+		]
+	},
+	{
+		"term": "Historicism",
+		"definition": "A way of reading biblical prophecy, especially Revelation, as a map of events across church history from the apostles to the end.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"historicism",
+			"historicist"
+		]
+	},
+	{
+		"term": "Futurism",
+		"definition": "A way of reading biblical prophecy, especially Revelation, as referring mainly to events still future, clustered around Christ's return.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"futurism",
+			"futurist"
+		]
+	},
+	{
+		"term": "Idealism",
+		"definition": "A way of reading Revelation as a symbolic picture of the timeless conflict between good and evil, rather than a timetable of particular events.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"idealism"
+		]
+	},
+	{
+		"term": "Historic premillennialism",
+		"definition": "The view that Christ will return before a literal thousand-year reign, held in much of the early church and by some later theologians, without the dispensational scheme of a separate rapture.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"historic premillennialism"
+		]
+	},
+	{
+		"term": "Dispensational premillennialism",
+		"definition": "The view, systematized in the nineteenth century, that Christ will rapture the church before a tribulation, then return to reign for a thousand years, within a scheme of distinct dispensations.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"dispensational premillennialism"
+		]
+	},
+	{
+		"term": "Open communion",
+		"definition": "The practice of inviting all baptized Christians, or all who profess faith, to receive the Lord's Supper, rather than restricting it to members of one's own church.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"open communion"
+		]
+	},
+	{
+		"term": "Closed communion",
+		"definition": "The practice of restricting the Lord's Supper to members of one's own church or communion, or to those who share its confession of faith.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"closed communion"
+		]
+	},
+	{
+		"term": "Re-presentation",
+		"definition": "Catholic teaching that the Mass makes present, without repeating, the one sacrifice of Christ on the cross, so that its fruits are applied to the worshippers.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"re-presentation"
+		]
+	},
+	{
+		"term": "Substance and accidents",
+		"definition": "Terms from Aristotelian philosophy used in eucharistic theology: the substance is what a thing is, the accidents its perceptible properties such as taste and appearance.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"substance and accidents"
+		]
+	},
+	{
+		"term": "Marburg Colloquy",
+		"definition": "The 1529 meeting of Luther, Zwingli and others at Marburg, which agreed on most articles of faith but divided over the presence of Christ in the Lord's Supper.",
+		"article": "Protestant Reformation",
+		"match": [
+			"Marburg Colloquy"
+		]
+	},
+	{
+		"term": "Doctor of the Church",
+		"definition": "A title given in the Catholic Church to saints recognized for outstanding and enduring theological teaching, such as Augustine, Aquinas and Teresa of Avila.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"Doctor of the Church",
+			"Doctors of the Church"
+		]
+	},
+	{
+		"term": "Privation",
+		"definition": "In theology influenced by Augustine, the account of evil not as a created substance but as a privation, a lack or corruption of a good that ought to be present.",
+		"article": "Sin",
+		"match": [
+			"privation"
+		]
+	},
+	{
+		"term": "Theology of glory",
+		"definition": "Luther's name for theology that seeks God in power, success and human achievement, in contrast to the theology of the cross, which finds God hidden in suffering.",
+		"article": "Martin Luther",
+		"match": [
+			"theology of glory"
+		]
+	},
+	{
+		"term": "Chinese Rites controversy",
+		"definition": "The seventeenth- and eighteenth-century dispute over whether Chinese converts could continue ancestral and Confucian rites, which Rome eventually forbade and later, in the twentieth century, permitted.",
+		"article": "Global Christianity",
+		"match": [
+			"Chinese rites controversy"
+		]
+	},
+	{
+		"term": "Capuchins",
+		"definition": "A Franciscan order founded in the sixteenth century, known for a return to poverty and for preaching and mission work, prominent in Catholic reform.",
+		"article": "Catholic Reformation and Council of Trent",
+		"match": [
+			"Capuchins",
+			"Capuchin"
+		]
+	},
+	{
+		"term": "Ursulines",
+		"definition": "A Catholic order of women founded by Angela Merici in 1535, devoted especially to the education of girls.",
+		"article": "Catholic Reformation and Council of Trent",
+		"match": [
+			"Ursulines",
+			"Ursuline"
+		]
+	},
+	{
+		"term": "Carmelites",
+		"definition": "A Catholic religious order tracing its origins to hermits on Mount Carmel, reformed in the sixteenth century by Teresa of Avila and John of the Cross.",
+		"article": "Medieval Christianity",
+		"match": [
+			"Carmelites",
+			"Carmelite"
+		]
+	},
+	{
+		"term": "Roman Missal",
+		"definition": "The book containing the prayers and readings for the Catholic Mass. The missal issued after the Council of Trent shaped Western worship for four centuries.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"Roman Missal"
+		]
+	},
+	{
+		"term": "Roman Catechism",
+		"definition": "The catechism commissioned by the Council of Trent and published in 1566, chiefly to guide parish priests in teaching the faith.",
+		"article": "Catholic Reformation and Council of Trent",
+		"match": [
+			"Roman Catechism"
+		]
+	},
+	{
+		"term": "Patriarchate",
+		"definition": "The office and jurisdiction of a patriarch, a senior bishop. The ancient patriarchates were Rome, Constantinople, Alexandria, Antioch and Jerusalem.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"patriarchate",
+			"patriarchates"
+		]
+	},
+	{
+		"term": "Primate",
+		"definition": "A bishop with a leading role among the bishops of a country or region, such as the Archbishop of Canterbury in England. The authority attached to the title varies.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"varies": true,
+		"match": [
+			"primate",
+			"primates"
+		]
+	},
+	{
+		"term": "Sign gifts",
+		"definition": "Charismatic gifts such as speaking in tongues, prophecy and healing, regarded by Pentecostals as signs of the Spirit's presence. Whether they continue today is disputed.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"sign gifts"
+		]
+	},
+	{
+		"term": "Second blessing",
+		"definition": "In Holiness and early Pentecostal teaching, a definite work of grace after conversion, identified with entire sanctification or with baptism in the Spirit.",
+		"article": "Wesleyan and Methodist Traditions",
+		"varies": true,
+		"match": [
+			"second blessing"
+		]
+	},
+	{
+		"term": "Finished Work",
+		"definition": "The Pentecostal teaching, from 1910, that sanctification is accomplished at conversion through Christ's finished work, rather than as a separate second blessing.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"Finished Work"
+		]
+	},
+	{
+		"term": "Neo-charismatic",
+		"definition": "A broad label for later charismatic movements outside classical Pentecostal denominations, including many independent and Word of Faith churches.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"neo-charismatic",
+			"neo-Pentecostal"
+		]
+	},
+	{
+		"term": "Renewalist",
+		"definition": "A scholarly umbrella term for Pentecostal, charismatic and neo-charismatic Christians taken together, often used in counting global Christianity.",
+		"article": "Global Christianity",
+		"match": [
+			"renewalist",
+			"renewalists"
+		]
+	},
+	{
+		"term": "Third Wave",
+		"definition": "A label, popularized by C. Peter Wagner, for charismatic renewal in evangelical churches from the 1980s, following Pentecostalism and the charismatic movement.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"Third Wave"
+		]
+	},
+	{
+		"term": "Word of Faith",
+		"definition": "A charismatic movement teaching that faith, confessed aloud, appropriates health and prosperity promised in Christ. It is criticized by many other Christians.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"Word of Faith"
+		]
+	},
+	{
+		"term": "A cappella",
+		"definition": "Singing without instrumental accompaniment. Some churches, notably many Churches of Christ, practice it as a matter of biblical conviction.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"a cappella"
+		]
+	},
+	{
+		"term": "Command, example and necessary inference",
+		"definition": "A hermeneutic used in Churches of Christ and related traditions: biblical authority is established by direct command, approved example, or necessary inference from the text.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"necessary inference"
+		]
+	},
+	{
+		"term": "Pearl of Great Price",
+		"definition": "One of the standard works of the Latter-day Saint movement, a collection including the Book of Moses, the Book of Abraham and Joseph Smith's history.",
+		"article": "Restorationist Christianity",
+		"match": [
+			"Pearl of Great Price"
+		]
+	},
+	{
+		"term": "Brethren movements",
+		"definition": "Churches arising from the Plymouth Brethren movement of the 1820s, emphasizing lay leadership, the Lord's Supper and separation from denominational structures.",
+		"article": "Protestant Christianity",
+		"match": [
+			"Brethren movements",
+			"Plymouth Brethren"
+		]
+	},
+	{
+		"term": "Apartheid",
+		"definition": "The system of racial segregation enforced by law in South Africa from 1948 to the early 1990s, defended by some churches and opposed by others, including the Confessing tradition there.",
+		"article": "Global Christianity",
+		"match": [
+			"apartheid"
+		]
+	},
+	{
+		"term": "Registered churches",
+		"definition": "In China, churches registered with the state and worshipping under official bodies, as distinct from unregistered house churches. The distinction is contested and fluid in practice.",
+		"article": "Global Christianity",
+		"varies": true,
+		"match": [
+			"registered churches",
+			"unregistered churches"
+		]
+	},
+	{
+		"term": "Seminary",
+		"definition": "An institution that trains people for ordained ministry and theological scholarship. Catholic seminaries were mandated by the Council of Trent; Protestant seminaries developed later.",
+		"article": "Christian Theology",
+		"match": [
+			"seminary",
+			"seminaries"
+		]
+	},
+	{
+		"term": "Ancient biography",
+		"definition": "The Greco-Roman literary genre of lives of notable figures, focused on character and deeds. Many scholars read the Gospels as a form of ancient biography.",
+		"article": "The Four Gospels",
+		"match": [
+			"ancient biography"
+		]
+	},
+	{
+		"term": "Genre",
+		"definition": "A kind of literature with recognizable conventions, such as gospel, letter, apocalypse or parable. Recognizing genre is basic to interpreting a biblical text.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"genre",
+			"genres"
+		]
+	},
+	{
+		"term": "Elder",
+		"definition": "A leader in a local church, from the Greek presbyteros. In the New Testament elder, overseer and pastor overlap; later traditions order the offices differently.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"varies": true,
+		"match": [
+			"elders"
+		]
+	},
+	{
+		"term": "Prologue",
+		"definition": "An opening that sets out a work's themes, such as the prologues of Luke's Gospel, which states his method, and of John's, which proclaims the Word made flesh.",
+		"article": "The Four Gospels",
+		"match": [
+			"prologue"
+		],
+		"hover": false
+	},
+	{
+		"term": "Herod Agrippa I",
+		"definition": "King of Judea (AD 41-44), grandson of Herod the Great. Acts 12 reports his execution of James and imprisonment of Peter, and his death at Caesarea.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Herod Agrippa I",
+			"Agrippa I"
+		]
+	},
+	{
+		"term": "Herod Agrippa II",
+		"definition": "Great-grandson of Herod the Great and ruler of territories in the north. In Acts 25-26 Paul makes his defence before him at Caesarea.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Herod Agrippa II",
+			"Agrippa II"
+		]
+	},
+	{
+		"term": "Ferdinand Christian Baur",
+		"definition": "German theologian (1792-1860) who founded the Tübingen School, reading early Christianity as a conflict and synthesis of Jewish and Gentile forms.",
+		"article": "Historical Theology",
+		"match": [
+			"Ferdinand Christian Baur",
+			"F. C. Baur"
+		]
+	},
+	{
+		"term": "William Ramsay",
+		"definition": "Scottish archaeologist and New Testament scholar (1851-1939) whose work in Asia Minor led him to defend the historical reliability of Acts in detail.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"William Ramsay",
+			"W. M. Ramsay"
+		]
+	},
+	{
+		"term": "Richard Pervo",
+		"definition": "American New Testament scholar (1942-2017) known for reading Acts as ancient historical narrative shaped by the conventions of Greek romance and historiography.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Richard Pervo",
+			"Pervo"
+		]
+	},
+	{
+		"term": "Colin Hemer",
+		"definition": "British classicist and New Testament scholar (1930-1987) whose studies of Acts' local detail argued for its early date and historical accuracy.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Colin Hemer",
+			"Hemer"
+		]
+	},
+	{
+		"term": "Jean Astruc",
+		"definition": "French physician (1684-1766) whose observation that Genesis uses different names for God began the source criticism of the Pentateuch.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Jean Astruc",
+			"Astruc"
+		]
+	},
+	{
+		"term": "Baruch Spinoza",
+		"definition": "Dutch philosopher (1632-1677) whose critical reading of the Bible, questioning Mosaic authorship of the Pentateuch, helped found modern biblical criticism.",
+		"article": "Biblical Studies: Scope and Methods",
+		"match": [
+			"Baruch Spinoza",
+			"Spinoza"
+		]
+	},
+	{
+		"term": "Caelestius",
+		"definition": "A follower of Pelagius in the early fifth century whose teachings on original sin and infant baptism were condemned at Carthage in 411 and 418.",
+		"article": "Augustine of Hippo",
+		"match": [
+			"Caelestius"
+		]
+	},
+	{
+		"term": "Julian of Eclanum",
+		"definition": "Italian bishop (c. 386-c. 455) and the most able defender of Pelagian teaching, who debated Augustine over grace, original sin and marriage.",
+		"article": "Augustine of Hippo",
+		"match": [
+			"Julian of Eclanum"
+		]
+	},
+	{
+		"term": "Possidius",
+		"definition": "Bishop of Calama and friend of Augustine (c. 370-after 437), whose Life of Augustine is the main contemporary biography of him.",
+		"article": "Augustine of Hippo",
+		"match": [
+			"Possidius"
+		]
+	},
+	{
+		"term": "Agnes Ozman",
+		"definition": "American Holiness believer (1870-1937) who spoke in tongues at Charles Parham's school in Topeka on 1 January 1901, an event Pentecostals mark as a beginning of their movement.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"Agnes Ozman",
+			"Ozman"
+		]
+	},
+	{
+		"term": "Dennis Bennett",
+		"definition": "American Episcopal priest (1917-1991) whose experience of the Spirit in 1960 helped launch the charismatic movement within mainline churches.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"Dennis Bennett"
+		]
+	},
+	{
+		"term": "David du Plessis",
+		"definition": "South African Pentecostal leader (1905-1987), known as 'Mr Pentecost', who built bridges between Pentecostals, the World Council of Churches and the Catholic Church.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"David du Plessis",
+			"du Plessis"
+		]
+	},
+	{
+		"term": "Thomas Campbell",
+		"definition": "Irish-American minister (1763-1854), father of Alexander Campbell, whose Declaration and Address (1809) helped launch the Stone-Campbell restoration movement.",
+		"article": "Restorationist Christianity",
+		"match": [
+			"Thomas Campbell"
+		]
+	},
+	{
+		"term": "Philip Jenkins",
+		"definition": "Historian of religion (born 1952) whose The Next Christendom drew wide attention to the growth of Christianity in Africa, Asia and Latin America.",
+		"article": "Global Christianity",
+		"match": [
+			"Philip Jenkins"
+		]
+	},
+	{
+		"term": "Lamin Sanneh",
+		"definition": "Gambian-American historian (1942-2019) known for arguing that translation into local languages was central to Christianity's spread in Africa and beyond.",
+		"article": "Global Christianity",
+		"match": [
+			"Lamin Sanneh",
+			"Sanneh"
+		]
+	},
+	{
+		"term": "Adrian Hastings",
+		"definition": "British historian (1929-2001) of Christianity in Africa and of the worldwide church in the twentieth century.",
+		"article": "Global Christianity",
+		"match": [
+			"Adrian Hastings",
+			"Hastings"
+		]
+	},
+	{
+		"term": "Andrew Walls",
+		"definition": "Scottish historian and missiologist (1928-2021) who pioneered the academic study of world Christianity and the history of missions.",
+		"article": "Global Christianity",
+		"match": [
+			"Andrew Walls"
+		]
 	}
 ]
