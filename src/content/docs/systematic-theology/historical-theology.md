@@ -80,7 +80,7 @@ Historical theology reads doctrine in its setting, tries to describe past debate
 
 ## Key Scripture References
 
-The New Testament itself shows an awareness of handing on a received teaching, which later writers used when they discussed tradition. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The New Testament itself shows an awareness of handing on a received teaching, which later writers used when they discussed tradition.
 
 > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 >
@@ -99,8 +99,6 @@ See also 2 Timothy 2:2 and Jude 1:3. Catholic and Orthodox writers cite 2 Thessa
 
 ## Related Articles
 
-Published articles are linked.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -108,8 +106,6 @@ Published articles are linked.
 - [Trinity](/systematic-theology/trinity/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Histories of doctrine**
 
@@ -134,6 +130,15 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+- Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.

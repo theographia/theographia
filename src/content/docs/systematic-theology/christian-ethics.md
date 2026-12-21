@@ -88,7 +88,7 @@ The major traditions agree that the moral life answers what God has done in Chri
 
 ## Key Scripture References
 
-The passages below are among those most often cited in Christian ethics. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in Christian ethics.
 
 - **Exodus 20:1-3.** The opening of the Ten Commandments.
 - **Micah 6:8.** To act justly, love mercy, and walk humbly.
@@ -97,8 +97,6 @@ The passages below are among those most often cited in Christian ethics. Verses 
 - **Romans 12:1-2.** A life offered to God and a renewed mind.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Grace](/systematic-theology/grace/)
@@ -109,8 +107,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Christian Social Teaching
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

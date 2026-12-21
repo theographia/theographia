@@ -99,8 +99,6 @@ Jews and Christians share the opening of the story, and Christians broadly agree
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Genesis 1 to 2.** The creation of the world and of human beings.
 - **Genesis 3.** The disobedience in the garden.
 - **Genesis 4 to 11.** The spread of sin, the flood, and Babel.
@@ -112,8 +110,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-All three articles are published and linked.
-
 - [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [New Testament](/biblical-studies/new-testament/)
@@ -121,8 +117,6 @@ All three articles are published and linked.
 - [Grace](/systematic-theology/grace/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Biblical and Jewish background**
 
@@ -146,6 +140,14 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- Sweeney, Marvin A. *The Prophetic Literature*. Nashville: Abingdon Press, 2005.
 
 [^dumbrell-covenant]: Dumbrell, William J. *Covenant and Creation: A Theology of the Old Testament Covenants*. Eugene, OR: Wipf & Stock, 2009.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.

@@ -70,8 +70,6 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Ephesians 4:4-6.** One body, one Spirit, one Lord, one faith, one baptism: a text often used for the unity Anglicans seek.
 - **Matthew 28:19-20.** The commission to make disciples and to baptize.
 - **Matthew 26:26-28.** The institution of the Lord's Supper.
@@ -85,8 +83,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [English Reformation](/church-history/english-reformation/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -96,8 +92,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Thirty-Nine Articles of Religion
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Anglican history and theology**
 
@@ -126,6 +120,15 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- *Unitatis Redintegratio* (Decree on Ecumenism), Second Vatican Council, 1964.
+- The Episcopal Church. [Philadelphia Eleven](https://www.episcopalchurch.org/glossary/philadelphia-eleven/).
+- Religion Media Centre. [25 years of women as priests in the Church of England](https://religionmediacentre.org.uk/factsheets/25-years-of-women-as-priests-in-the-church-of-england/).
+- Religion Media Centre. [Women bishops in the Anglican Communion](https://religionmediacentre.org.uk/factsheets/women-bishops-in-the-anglican-communion/).
+- Religion Media Centre. [Timeline: the Lambeth Conference and the same-sex story](https://religionmediacentre.org.uk/factsheets/timeline-lambeth-conference-and-the-same-sex-story/).
+- Anglican Journal. [Conservative Anglican primates recognize proposed North American entity](https://anglicanjournal.com/conservative-anglican-primates-recognize-proposed-north-american-entity-8454/).
 
 [^sykes-anglicanism]: Sykes, Stephen, John Booty, and Jonathan Knight, eds. *The Study of Anglicanism*. Rev. ed. London: SPCK/Fortress Press, 1998.
 [^avis-anglicanism]: Avis, Paul. *Anglicanism and the Christian Church: Theological Resources in Historical Perspective*. London: T&T Clark, 2002.

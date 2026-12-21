@@ -104,7 +104,7 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 
 ## Key Scripture References
 
-The passages below are among those most often cited in Christology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in Christology.
 
 - **John 1:1-3.** The Word with God and as God.
 - **John 20:28.** Thomas confesses Jesus as Lord and God.
@@ -115,8 +115,6 @@ The passages below are among those most often cited in Christology. Verses quote
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
@@ -126,8 +124,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - First Council of Nicaea (325)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Doctrine and history**
 
@@ -150,6 +146,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
 
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.

@@ -115,7 +115,7 @@ The traditions agree that systematic theology serves the church by gathering, or
 
 ## Key Scripture References
 
-The passages below are among those cited for the care of Christian teaching. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those cited for the care of Christian teaching.
 
 - **2 Timothy 1:13.** The pattern of sound teaching.
 - **Jude 3.** The faith entrusted once for all.
@@ -127,8 +127,6 @@ The passages below are among those cited for the care of Christian teaching. Ver
 
 ## Related Articles
 
-Published articles are linked.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -136,8 +134,6 @@ Published articles are linked.
 - [Atonement](/systematic-theology/atonement/)
 
 ## Selected Bibliography
-
-The works below are standard introductions, reference works, and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Introductions and reference**
 

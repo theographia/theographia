@@ -102,7 +102,7 @@ The period has been told in different ways by different traditions. Catholic wri
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the history of medieval Christianity. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the history of medieval Christianity.
 
 - **Matthew 19:21.** The call to sell possessions and follow Christ, a text important for the monks.
 - **Acts 4:32.** The shared life of the early believers, the model of the common life of monasteries.
@@ -110,8 +110,6 @@ The passages below are among those most often cited in the history of medieval C
 - **Matthew 28:19-20.** The command to make disciples of all nations, which lay behind the missions.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
@@ -122,8 +120,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Crusades
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **General histories**
 

@@ -10,7 +10,7 @@ The letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) are re
 
 Not every letter is accepted as Paul's own work by every reader. Seven are accepted by almost all scholars as written by Paul: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon. Three others, Ephesians, Colossians, and 2 Thessalonians, are debated. The three "pastoral letters," 1 and 2 Timothy and Titus, are doubted by most critical scholars and defended by others. The [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and [Protestant](/denominations-and-traditions/protestant-christianity/) churches have received all thirteen as [Scripture](/systematic-theology/scripture-and-its-authority/), and have taken from them much of their teaching about Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and Christian life.[^dunn-paul]
 
-This article gives an overview of the letters, their themes, and the ways they have been read. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament, and it presents each tradition's reading on its own terms while separating what traditions teach from what historians can show.
+This article gives an overview of the letters, their themes, and the ways they have been read. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
 
 ## Core Concepts
 
@@ -99,8 +99,6 @@ Modern scholarship has also changed the picture. E. P. Sanders, in *Paul and Pal
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Romans 1 to 8.** The gospel, sin, justification, and life in the Spirit.
 - **Romans 9 to 11.** Israel and the plan of God.
 - **Romans 16:22.** The secretary Tertius.
@@ -118,8 +116,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [New Testament](/biblical-studies/new-testament/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
@@ -127,8 +123,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **Paul and his letters**
 

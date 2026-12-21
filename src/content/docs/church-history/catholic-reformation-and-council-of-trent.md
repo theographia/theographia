@@ -70,7 +70,7 @@ Historians now stress several things. The reform of the church was in many place
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the debates with which the council dealt. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the debates with which the council dealt.
 
 - **2 Thessalonians 2:15.** Holding to the traditions taught by word and letter.
 - **James 2:14-26.** Faith and works, central to the Catholic account of justification.
@@ -81,8 +81,6 @@ The passages below are among those most often cited in the debates with which th
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Justification](/systematic-theology/justification/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
@@ -90,8 +88,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 
 ## Selected Bibliography
-
-The works below are standard histories and primary texts. The general outline in this article draws on these works; chapter and page references are not given.
 
 **General histories**
 
@@ -109,6 +105,13 @@ The works below are standard histories and primary texts. The general outline in
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Meehan, Andrew. [Tametsi](https://www.newadvent.org/cathen/14441b.htm). *The Catholic Encyclopedia*, vol. 14. New York: Robert Appleton, 1912.
+- *Schaff-Herzog Encyclopedia of Religious Knowledge*. [Trent, Council of](https://ccel.org/s/schaff/encyc/encyc12/htm/ii.iii.htm). Christian Classics Ethereal Library.
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. Allen Lane, 2003.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.

@@ -25,4 +25,4 @@ These are leads, not findings. The auditor read the pages as text only and the A
 
 ## Site-wide sweeps (do once, any run)
 - [x] Search all articles for "most scholars", "many scholars", "majority", "consensus", "nearly all", "fastest-growing", "largest", "most influential"; each needs a named source and year, or softer wording. Done 2026-12-21: bibliography "consensus" line reworded site-wide; about 50 body sentences softened; remaining uses are footnoted or doctrinal.
-- [ ] Every named theory, tradition or document should have a bibliography entry, and every bibliography entry should be cited in a note.
+- [x] Every named theory, tradition or document should have a bibliography entry, and every bibliography entry should be cited in a note. Done 2026-12-21 in part: every source cited in a note is now listed in its bibliography. Not done: named theories with no source at all; uncited bibliography entries stay as further reading (RUNBOOK 3a).

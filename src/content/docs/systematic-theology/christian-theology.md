@@ -108,7 +108,7 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 
 ## Key Scripture References
 
-The passages below are among those most often cited for the nature and purpose of theology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited for the nature and purpose of theology.
 
 - **1 Peter 3:15.** Readiness to give a reasoned account of Christian hope.
 - **2 Timothy 3:16-17.** Scripture's role in teaching and formation.
@@ -119,8 +119,6 @@ The passages below are among those most often cited for the nature and purpose o
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
@@ -128,8 +126,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. Specific claims in this article about the history of doctrine draw on these works; chapter and page references are not given.
 
 **Reference and surveys**
 

@@ -10,7 +10,7 @@ Christians agree that God made the world and that what God made is good, but the
 
 The doctrine of creation is the Christian teaching that the world and everything in it exist because God made them. It says that God alone is uncreated, that all else depends on God for its existence, that what God made is good, and that human beings, made in God's image, have a particular place and calling within creation. Christians also speak of a "new creation," in which God renews all things.
 
-Christians differ on how the Genesis accounts should be read, on how the doctrine relates to the findings of the natural sciences, and on some questions of philosophy and theology. The scientific consensus is that the universe is about 13.8 billion years old, that the earth is about 4.5 billion years old, and that life has developed through evolution over a long period. Christians who accept this consensus, and those who do not, hold different views of how it relates to [Scripture](/systematic-theology/scripture-and-its-authority/), and this article describes those views in their own terms.
+Christians differ on how the Genesis accounts should be read, on how the doctrine relates to the findings of the natural sciences, and on some questions of philosophy and theology. The scientific consensus is that the universe is about 13.8 billion years old, that the earth is about 4.5 billion years old, and that life has developed through evolution over a long period. Christians who accept this consensus, and those who do not, hold different views of how it relates to [Scripture](/systematic-theology/scripture-and-its-authority/).
 
 This article builds on [Doctrine of God](/systematic-theology/doctrine-of-god/) and [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -98,7 +98,7 @@ Christians agree that God is the creator, that creation is good, and that human 
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of creation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of creation.
 
 - **Genesis 1:1.** God created the heavens and the earth.
 - **Genesis 1:26-27.** Humanity made in the image of God.
@@ -110,8 +110,6 @@ The passages below are among those most often cited in the doctrine of creation.
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Doctrine of God](/systematic-theology/doctrine-of-god/)
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
@@ -121,8 +119,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Book of Genesis
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

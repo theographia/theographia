@@ -73,7 +73,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 ### Where things stand
 
-All the major traditions confess that God sustains the world and guides it toward the end that he intends, and the Catholic, Lutheran, and Reformed traditions agree that God is not the author of sin. They differ on how God's action relates to created causes and to human freedom, on whether God determines every event or sets bounds within which creatures act, and on how God can govern a world with great suffering and evil. The doctrine matters because it underlies Christian trust and prayer, and because disasters such as the Lisbon earthquake have raised its hardest question in an acute form.
+All the major traditions confess that God sustains the world and guides it toward the end that he intends, and the Catholic, Lutheran, and Reformed traditions agree that God is not the author of sin. They differ on how God's action relates to created causes and to human freedom, on whether God determines every event or sets bounds within which creatures act, and on how God can govern a world with great suffering and evil. The doctrine matters because it underlies Christian trust and prayer.
 
 ## Historical Context
 
@@ -89,7 +89,7 @@ All the major traditions confess that God sustains the world and guides it towar
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of providence. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of providence.
 
 - **Matthew 10:29-31.** The Father's care for sparrows and for the hairs of the head.
 - **Genesis 50:20.** God's purpose in the evil done to Joseph.
@@ -100,8 +100,6 @@ The passages below are among those most often cited in the doctrine of providenc
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Doctrine of God](/systematic-theology/doctrine-of-god/)
 - [Creation](/systematic-theology/creation/)
 - [Grace](/systematic-theology/grace/)
@@ -111,8 +109,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - God's Decree and Contingency
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

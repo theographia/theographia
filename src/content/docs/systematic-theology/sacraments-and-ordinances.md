@@ -104,7 +104,7 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the sacraments and ordinances. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the sacraments and ordinances.
 
 - **Matthew 28:19-20.** The command to baptize.
 - **Romans 6:3-4.** Baptism into the death and resurrection of Christ.
@@ -113,8 +113,6 @@ The passages below are among those most often cited in the doctrine of the sacra
 - **John 3:5; John 6; Matthew 26:26-28; 1 Corinthians 10:16-17.** Further texts on baptism and the Supper, read differently by the traditions.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
@@ -125,8 +123,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Baptism
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

@@ -82,15 +82,13 @@ The book of Revelation closes the New Testament with a vision that Christians ha
 
 ## Key Scripture References
 
-The passages below are among those often cited in accounts of the church's beginnings and spread. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those often cited in accounts of the church's beginnings and spread.
 
 - **Acts 1:8.** The commission to bear witness from Jerusalem to the ends of the earth.
 - **Acts 11:26.** The first use of the name "Christians" at Antioch.
 - **Revelation 7:9.** A multitude from every nation, tribe, people, and tongue.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
@@ -101,8 +99,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
-
-The works below are standard surveys and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **General histories**
 

@@ -97,8 +97,6 @@ The Orthodox churches agree on the faith of the seven councils, on the liturgy, 
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **John 15:26.** The Spirit of truth who proceeds from the Father.
 - **2 Peter 1:4.** Partakers of the divine nature.
 - **Acts 15:28.** The council of Jerusalem: "it seemed good to the Holy Spirit and to us."
@@ -108,8 +106,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
@@ -118,8 +114,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Great Schism of 1054
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The Orthodox Church**
 
@@ -142,6 +136,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Catholic World Report. [Ecumenical Patriarch recognizes independence of Orthodox Church of Ukraine](https://www.catholicworldreport.com/2019/01/07/ecumenical-patriarch-recognizes-independence-of-orthodox-church-of-ukraine/).
+- Assembly of Canonical Orthodox Bishops of the United States of America. [Decision of the Fourth Pre-Conciliar Pan-Orthodox Conference at Chambésy](https://www.assemblyofbishops.org/about/governance/chambesy/decision).
 
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.

@@ -88,8 +88,6 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Luke 1:43.** Elizabeth calls Mary the mother of her Lord.
 - **Galatians 4:4.** God sent his Son, born of a woman.
 - **John 1:14.** The Word became flesh.
@@ -98,8 +96,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Trinity](/systematic-theology/trinity/)
 - [Christology](/systematic-theology/christology/)
@@ -107,8 +103,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The council and its background**
 
@@ -129,6 +123,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
 
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.

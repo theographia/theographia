@@ -88,7 +88,7 @@ The period has been told in different ways. Older Protestant histories told of p
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the movements of the modern period. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the movements of the modern period.
 
 - **John 3:3-8.** The new birth, central to evangelical preaching.
 - **Matthew 28:19-20.** The Great Commission, the charter of the modern missionary movement.
@@ -98,8 +98,6 @@ The passages below are among those most often cited in the movements of the mode
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
@@ -108,8 +106,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Mission and Evangelism
 
 ## Selected Bibliography
-
-The works below are standard histories and primary texts. The general outline in this article draws on these works; chapter and page references are not given.
 
 **General histories**
 

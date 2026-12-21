@@ -108,7 +108,7 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 
 ## Key Scripture References
 
-The passages below are among those most cited in Calvin's teaching and in the Reformed tradition. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most cited in Calvin's teaching and in the Reformed tradition.
 
 - **Ephesians 1:3-14.** The blessings of God's people, including election in Christ before the foundation of the world.
 - **Romans 8:28-39.** God's purpose, calling, and the believer's security.
@@ -120,8 +120,6 @@ The passages below are among those most cited in Calvin's teaching and in the Re
 
 ## Related Articles
 
-Published articles are linked.
-
 - [Election and Predestination](/systematic-theology/election-and-predestination/)
 - [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -129,8 +127,6 @@ Published articles are linked.
 - [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
 
 ## Selected Bibliography
-
-The works below are standard biographies, studies, and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Biographies and studies**
 
@@ -155,6 +151,11 @@ The works below are standard biographies, studies, and primary texts for the top
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
 
 [^gordon-calvin]: Gordon, Bruce. *Calvin*. New Haven: Yale University Press, 2009.
 [^mcgrath-calvin-life]: McGrath, Alister E. *A Life of John Calvin: A Study in the Shaping of Western Culture*. Oxford: Blackwell, 1990.

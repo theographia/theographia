@@ -20,6 +20,14 @@ Each article goes through these steps before it is published:
 4. **Review.** A second pass looks for errors in claims, dates, attributions, quotations, cross-references, and fairness. This review is done by AI, not by an independent human scholar.
 5. **Build and automatic checks.** Links and the source register are checked by script.
 
+## How to read an article
+
+These points apply to every article, so the articles do not repeat them.
+
+- **Fairness.** Each tradition is described in its own terms, and what a tradition teaches is kept apart from what historians can show.
+- **Bibliography.** The works listed are those the article's general outline draws on. Chapter and page references are not given.
+- **Related articles.** A linked title is published. A title without a link is planned.
+
 ## Scripture
 
 Bible quotations come only from the Berean Standard Bible (BSB), a public-domain translation, copied exactly from a Bible text service and labeled "(BSB)". They are never quoted from memory.
@@ -28,6 +36,6 @@ Bible quotations come only from the Berean Standard Bible (BSB), a public-domain
 
 - **No article has had independent human review.** The review described above is done by AI.
 - **Notes cite whole works.** Numbered notes point to a work, not to a page. They have not been checked against the books page by page.
-- **Unverified claims are listed.** Each batch of articles is published with a list of claims or sources that could not be checked. Claims with no verified source are marked "source needed" in the text.
+- **Unverified claims are listed.** Each batch of articles is published with a list of claims or sources that could not be checked. Claims with no verified source are softened or removed.
 
 If you find a mistake, please [email jmcgill56@gmail.com](mailto:jmcgill56@gmail.com?subject=Theographia%20error%20report) with the article title and what is wrong. It will be corrected, and the article's note will say what changed.

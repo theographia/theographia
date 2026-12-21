@@ -6,7 +6,7 @@ id: "THG-0550"
 
 ## Quick Summary
 
-On 24 May 1738, at a meeting in Aldersgate Street in London where someone was reading Luther's preface to the Epistle to the Romans, John Wesley, who was already a devout priest of the Church of England, wrote in his journal, "I felt my heart strangely warmed," and the revival that followed, led by him and his brother Charles, gave rise to the Methodist and Wesleyan churches.[^wesley-journal] The Wesleyan and Methodist traditions are the churches that came from the evangelical revival led in eighteenth-century England by John Wesley, his brother Charles, and their helpers. They teach that God's [grace](/systematic-theology/grace/) is offered to all, that people are saved through faith in Christ and may know that they are forgiven, and that [salvation](/systematic-theology/salvation-soteriology/) is a life of growing holiness, whose goal is a heart made perfect in love for God and neighbor.[^heitzenrater-wesley][^collins-wesley] The family includes the United Methodist Church, the African Methodist Episcopal churches, and many other Methodist bodies, and also the holiness churches such as the Wesleyan Church and the Church of the Nazarene, which share much of the same heritage. This article presents the tradition in its own terms and notes where its members differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+On 24 May 1738, at a meeting in Aldersgate Street in London where someone was reading Luther's preface to the Epistle to the Romans, John Wesley, who was already a devout priest of the Church of England, wrote in his journal, "I felt my heart strangely warmed," and the revival that followed, led by him and his brother Charles, gave rise to the Methodist and Wesleyan churches.[^wesley-journal] The Wesleyan and Methodist traditions are the churches that came from the evangelical revival led in eighteenth-century England by John Wesley, his brother Charles, and their helpers. They teach that God's [grace](/systematic-theology/grace/) is offered to all, that people are saved through faith in Christ and may know that they are forgiven, and that [salvation](/systematic-theology/salvation-soteriology/) is a life of growing holiness, whose goal is a heart made perfect in love for God and neighbor.[^heitzenrater-wesley][^collins-wesley] The family includes the United Methodist Church, the African Methodist Episcopal churches, and many other Methodist bodies, and also the holiness churches such as the Wesleyan Church and the Church of the Nazarene, which share much of the same heritage. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
 ## Core Concepts
 
@@ -84,8 +84,6 @@ Wesleyan and Methodist churches agree that God's grace is offered to all, that b
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Ephesians 2:8-9.** Salvation by grace through faith.
 - **Galatians 5:6.** Faith working through love.
 - **Romans 8:16.** The testimony of the Spirit that believers are God's children.
@@ -96,8 +94,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
 - [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
@@ -107,8 +103,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - John Wesley
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History and theology**
 
@@ -127,6 +121,14 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Methodist Church of Great Britain. [Wesley, Wilberforce and the battle against slavery](https://www.methodist.org.uk/for-churches/resources/articles/wesley-wilberforce-and-the-battle-against-slavery/).
+- EBSCO Research Starters. [Founding of the African Methodist Episcopal Church](https://www.ebsco.com/research-starters/history/founding-african-methodist-episcopal-church).
+- Christian Methodist Episcopal Church. [CME Church history](https://thecmechurch.org/cme-church-history/).
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^heitzenrater-wesley]: Heitzenrater, Richard P. *Wesley and the People Called Methodists*. 2nd ed. Nashville: Abingdon Press, 2013.
 [^collins-wesley]: Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.

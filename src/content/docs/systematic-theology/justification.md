@@ -78,7 +78,7 @@ All the main Christian traditions hold that justification is God's gift and not 
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of justification. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of justification.
 
 - **Romans 3:23-24.** Justified freely by grace through redemption in Christ.
 - **Romans 5:1.** Justified through faith, with peace with God.
@@ -89,8 +89,6 @@ The passages below are among those most often cited in the doctrine of justifica
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Grace](/systematic-theology/grace/)
 - [Atonement](/systematic-theology/atonement/)
@@ -99,8 +97,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Letter to the Galatians
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 
@@ -125,6 +121,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

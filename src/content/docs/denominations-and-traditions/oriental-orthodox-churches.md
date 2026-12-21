@@ -81,8 +81,6 @@ The Oriental Orthodox churches agree with the Chalcedonian churches that Christ 
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **John 1:1-18.** The Word who was God and became flesh.
 - **Acts 8:26-40.** Philip and the Ethiopian official.
 - **Acts 11:19-26.** The church at Antioch, where the disciples were first called Christians.
@@ -90,8 +88,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Colossians 2:9.** The fullness of deity in Christ in bodily form.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
@@ -102,8 +98,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Great Schism of 1054
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The Oriental Orthodox churches**
 
@@ -126,6 +120,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Orthodox-Oriental Orthodox Joint Commission. [Second Agreed Statement (1990)](https://www.ecupatria.org/documents/second-agreed-statement-1990/).
+- Diocese of the Armenian Church of America. [Holy Martyrs of the Armenian Genocide](https://armenianchurch.us/the-saints/holy-martyrs-of-the-armenian-genocide/).
 
 [^binns-orthodox]: Binns, John. *An Introduction to the Christian Orthodox Churches*. Cambridge: Cambridge University Press, 2002.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.

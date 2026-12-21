@@ -10,7 +10,7 @@ Jews, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), O
 
 Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. Nearly all Christian traditions receive the same twenty-seven books of the New Testament, though some ancient Syriac churches long used a shorter list, and the Ethiopian Orthodox canon adds further texts.
 
-The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences, and presents these positions in their own terms. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), Old Testament (Hebrew Bible), and New Testament.
+The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), Old Testament (Hebrew Bible), and New Testament.
 
 ## Core Concepts
 
@@ -99,7 +99,7 @@ Historians and the churches agree that the canon took shape gradually, that writ
 
 ## Key Scripture References
 
-The passages below are among those most often cited in discussions of the canon. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in discussions of the canon.
 
 - **Luke 24:44.** The Law, the Prophets, and the Psalms.
 - **1 Timothy 5:18.** The citing of sayings as Scripture.
@@ -108,8 +108,6 @@ The passages below are among those most often cited in discussions of the canon.
 - **Revelation 22:18-19.** The warning against adding to or taking from the book.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
@@ -120,8 +118,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Old Testament Canon and Its Traditions
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Canon and text**
 

@@ -72,7 +72,7 @@ Classical theism, the main line of thought in early and [medieval Christianity](
 
 ### Contemporary discussions
 
-Twentieth-century and more recent theologians have debated whether the classical account of God is faithful to the Bible. Some argue that it was shaped too much by Greek philosophy and fails to do justice to a God who is involved in history and suffers with creatures. Defenders reply that the early church used philosophy critically and that the classical attributes protect the claims that God is the creator and is not dependent on the world. Other discussions concern *open theism*, which holds that God does not determine or foreknow all future free choices, *process theology*, which understands God as in a dynamic relation with the world, and the question of how God can be spoken of in feminist, liberation, and other contextual theologies. These positions are described here in their own terms, and traditions differ in how far they regard them as consistent with the faith.
+Twentieth-century and more recent theologians have debated whether the classical account of God is faithful to the Bible. Some argue that it was shaped too much by Greek philosophy and fails to do justice to a God who is involved in history and suffers with creatures. Defenders reply that the early church used philosophy critically and that the classical attributes protect the claims that God is the creator and is not dependent on the world. Other discussions concern *open theism*, which holds that God does not determine or foreknow all future free choices, *process theology*, which understands God as in a dynamic relation with the world, and the question of how God can be spoken of in feminist, liberation, and other contextual theologies. Traditions differ in how far they regard them as consistent with the faith.
 
 ### Disputed questions
 
@@ -100,7 +100,7 @@ Christians agree that there is one God, creator and sustainer, holy, loving, jus
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of God. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of God.
 
 - **Exodus 34:6-7.** The LORD declares his character to Moses.
 - **Psalm 90:2.** God from everlasting to everlasting.
@@ -111,8 +111,6 @@ The passages below are among those most often cited in the doctrine of God. Vers
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
@@ -120,8 +118,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Trinity](/systematic-theology/trinity/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

@@ -113,15 +113,13 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 
 ## Key Scripture References
 
-The passages below are among those most often cited in discussions of church unity and division. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in discussions of church unity and division.
 
 - **John 17:20-21.** The prayer of Jesus that his followers be one.
 - **Ephesians 4:4-6.** One body, one Spirit, one Lord, one faith, one baptism.
 - **1 Corinthians 1:10.** The appeal against divisions in the church.
 
 ## Related Articles
-
-The following articles are planned and are listed by title. They will become links as they are published.
 
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
@@ -131,8 +129,6 @@ The following articles are planned and are listed by title. They will become lin
 - The Great Schism of 1054
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Histories and reference**
 

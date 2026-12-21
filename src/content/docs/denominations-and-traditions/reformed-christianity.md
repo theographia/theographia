@@ -6,7 +6,7 @@ id: "THG-0527"
 
 ## Quick Summary
 
-The Westminster Shorter Catechism begins by asking the purpose of human life and answers that it is to glorify God and to enjoy him forever, and the Reformed tradition holds that all of life, and not only worship, is to be lived for God.[^schaff-creeds3] Reformed Christianity is the family of [Protestant](/denominations-and-traditions/protestant-christianity/) churches that came from the Swiss, French, German, Dutch, and Scottish reformations of the sixteenth century and look especially to [John Calvin](/historical-figures-and-councils/john-calvin/) and to Reformed confessions such as the Heidelberg Catechism and the Westminster Standards. Reformed churches called Presbyterian are governed by assemblies of elders, and the name "Reformed" is used more often of the churches of continental Europe and their offshoots.[^benedict-purely][^muller-after-calvin] Reformed Christians are known for their emphasis on the sovereignty and glory of God, the authority of [Scripture](/systematic-theology/scripture-and-its-authority/), God's [covenant](/biblical-studies/covenant-in-the-bible/) with his people, a worship centered on the preaching of the word, and the ordering of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) by elders. They are found on every inhabited continent, with historic strength in Switzerland, the Netherlands, Hungary, Scotland, and North America, and large churches today in Korea and parts of Africa and Latin America. This article presents the tradition in its own terms and notes the questions on which Reformed Christians differ. It builds on Protestant Christianity and on [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/).
+The Westminster Shorter Catechism begins by asking the purpose of human life and answers that it is to glorify God and to enjoy him forever, and the Reformed tradition holds that all of life, and not only worship, is to be lived for God.[^schaff-creeds3] Reformed Christianity is the family of [Protestant](/denominations-and-traditions/protestant-christianity/) churches that came from the Swiss, French, German, Dutch, and Scottish reformations of the sixteenth century and look especially to [John Calvin](/historical-figures-and-councils/john-calvin/) and to Reformed confessions such as the Heidelberg Catechism and the Westminster Standards. Reformed churches called Presbyterian are governed by assemblies of elders, and the name "Reformed" is used more often of the churches of continental Europe and their offshoots.[^benedict-purely][^muller-after-calvin] Reformed Christians are known for their emphasis on the sovereignty and glory of God, the authority of [Scripture](/systematic-theology/scripture-and-its-authority/), God's [covenant](/biblical-studies/covenant-in-the-bible/) with his people, a worship centered on the preaching of the word, and the ordering of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) by elders. They are found on every inhabited continent, with historic strength in Switzerland, the Netherlands, Hungary, Scotland, and North America, and large churches today in Korea and parts of Africa and Latin America. It builds on Protestant Christianity and on [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/).
 
 ## Core Concepts
 
@@ -88,8 +88,6 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **1 Corinthians 10:31.** Doing everything to the glory of God.
 - **Ephesians 1:4-5.** God's choice of believers before the foundation of the world.
 - **Romans 9:10-24.** God's mercy and choice, the center of the debate about election.
@@ -98,8 +96,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Romans 11:36.** All things are from God, through him, and to him.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -110,8 +106,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Presbyterian Churches
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History and theology**
 
@@ -134,6 +128,13 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- World Council of Churches. [Presbyterian Church of Korea](https://www.oikoumene.org/member-churches/presbyterian-church-of-korea).
+- Center for Christian History. [September 25, 1929: Westminster Seminary opens](https://www.centerforchristianhistory.com/cch-blog/september-25-1929-westminster-seminary-opens).
+- Presbyterian Historical Society. [Presbyterians and the Civil War: witnesses to a great moral earthquake](https://pcusa.org/historical-society/exhibits/presbyterians-and-civil-war-witnesses-great-moral-earthquake).
+- Community of Protestant Churches in Europe. [History of the Leuenberg Agreement](https://www.leuenberg.eu/about-us/history/).
 
 [^benedict-purely]: Benedict, Philip. *Christ's Churches Purely Reformed: A Social History of Calvinism*. New Haven: Yale University Press, 2002.
 [^muller-after-calvin]: Muller, Richard A. *After Calvin: Studies in the Development of a Theological Tradition*. Oxford: Oxford University Press, 2003.

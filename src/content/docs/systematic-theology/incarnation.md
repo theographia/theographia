@@ -90,7 +90,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Ch
 
 **The fourth century.** The Council of Nicaea (325) responded to the teaching of Arius that the Son was a creature, and affirmed that the Son is of one substance with the Father. The Council of Constantinople (381) rejected the view of Apollinaris that Christ had no human mind.[^kelly-ecd] The great theologians of the century, among them Athanasius and the Cappadocian Fathers, stressed that in the incarnation God took human nature in order to heal it.
 
-**The fifth century.** The [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) dealt with the teaching associated with Nestorius, who was understood to separate the divine and the human in Christ so far that the Virgin Mary could not be called *Theotokos*, "Mother of God" or "God-bearer." The council affirmed the title. In 451, the Council of Chalcedon, which will be described in the article on the Council of Chalcedon (451), defined the union of two natures in one person against both the separation of the natures and their confusion. Its decision was accepted by the Catholic and Eastern Orthodox churches and was not accepted by the Oriental Orthodox churches. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), which stood outside the Roman Empire, did not accept the decisions of Ephesus and did not take part in Chalcedon.
+**The fifth century.** The [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) dealt with the teaching associated with Nestorius, who was understood to separate the divine and the human in Christ so far that the Virgin Mary could not be called *Theotokos*, "Mother of God" or "God-bearer." The council affirmed the title. In 451, the Council of Chalcedon, which has its [own article](/church-history/council-of-chalcedon-451/), defined the union of two natures in one person against both the separation of the natures and their confusion. Its decision was accepted by the Catholic and Eastern Orthodox churches and was not accepted by the Oriental Orthodox churches. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), which stood outside the Roman Empire, did not accept the decisions of Ephesus and did not take part in Chalcedon.
 
 **The later councils.** The Second Council of Constantinople (553) and the Third Council of Constantinople (680-681) interpreted Chalcedon further, the latter teaching that Christ has two wills, divine and human, in harmony.
 
@@ -100,7 +100,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Ch
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the incarnation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the incarnation.
 
 - **John 1:14.** The Word became flesh.
 - **Galatians 4:4-5.** God sent his Son, born of a woman.
@@ -111,8 +111,6 @@ The passages below are among those most often cited in the doctrine of the incar
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christology](/systematic-theology/christology/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Trinity](/systematic-theology/trinity/)
@@ -121,8 +119,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Virgin Birth
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

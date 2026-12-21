@@ -99,7 +99,7 @@ The traditions agree that God has spoken in Christ, that knowledge of God depend
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of revelation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of revelation.
 
 - **Exodus 3:13-14.** God discloses his name to Moses.
 - **Psalm 19:1-2.** The heavens declare the glory of God.
@@ -111,8 +111,6 @@ The passages below are among those most often cited in the doctrine of revelatio
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -120,8 +118,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Creation](/systematic-theology/creation/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

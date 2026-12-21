@@ -113,8 +113,6 @@ The books themselves are not quoted, because the Berean Standard Bible covers on
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Canon](/biblical-studies/biblical-canon/)
 - [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/)
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -123,8 +121,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Second Temple Judaism
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **The books and their setting**
 

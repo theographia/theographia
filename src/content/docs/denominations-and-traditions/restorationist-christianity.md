@@ -124,7 +124,7 @@ Restorationist movements agree in treating the first Christian generation as a n
 
 ## Key Scripture References
 
-The passages below are those most often cited by restorationist movements. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are those most often cited by restorationist movements.
 
 - **Acts 2:42.** The life of the first church.
 - **John 17:20-21.** The prayer of Jesus for unity.
@@ -136,8 +136,6 @@ The passages below are those most often cited by restorationist movements. Verse
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Wesleyan and Methodist Traditions](/denominations-and-traditions/wesleyan-and-methodist-traditions/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
@@ -146,8 +144,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Work of the Holy Spirit in Salvation
 
 ## Selected Bibliography
-
-The works below are standard introductions and histories for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The Stone-Campbell movement**
 
@@ -176,6 +172,13 @@ The works below are standard introductions and histories for the topics above. T
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Encyclopedia.com. [Plymouth Brethren](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/plymouth-brethren).
+- EBSCO Research Starters. [Restorationism](https://www.ebsco.com/research-starters/religion-and-philosophy/restorationism/).
+- Biblical Research Institute, General Conference of Seventh-day Adventists. [The Trinity in Seventh-day Adventist history](https://adventistbiblicalresearch.org/articles/the-trinity-in-seventh-day-adventist-history).
+- Watch Tower Bible and Tract Society. [Who really is the faithful and discreet slave?](https://www.jw.org/en/library/magazines/w20130715/who-is-faithful-discreet-slave/) *The Watchtower*, 15 July 2013.
 
 [^hatch-democratization]: Hatch, Nathan O. *The Democratization of American Christianity*. New Haven: Yale University Press, 1989.
 [^hughes-reviving]: Hughes, Richard T. *Reviving the Ancient Faith: The Story of Churches of Christ in America*. Grand Rapids: Eerdmans, 1996.

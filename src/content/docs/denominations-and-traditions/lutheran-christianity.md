@@ -6,7 +6,7 @@ id: "THG-0526"
 
 ## Quick Summary
 
-Lutherans hold that sinners are made right with God by [grace](/systematic-theology/grace/) alone, through faith alone, for the sake of Christ, and later Lutheran writers called this teaching the article by which [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) stands or falls.[^book-of-concord] Lutheran Christianity is the family of churches that trace their teaching to [Martin Luther](/historical-figures-and-councils/martin-luther/) and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans hold that God gives this grace through the means of grace: the preaching of the gospel and the [sacraments](/systematic-theology/sacraments-and-ordinances/) of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. This article presents the tradition in its own terms and notes where Lutherans differ among themselves and with others. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
+Lutherans hold that sinners are made right with God by [grace](/systematic-theology/grace/) alone, through faith alone, for the sake of Christ, and later Lutheran writers called this teaching the article by which [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) stands or falls.[^book-of-concord] Lutheran Christianity is the family of churches that trace their teaching to [Martin Luther](/historical-figures-and-councils/martin-luther/) and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans hold that God gives this grace through the means of grace: the preaching of the gospel and the [sacraments](/systematic-theology/sacraments-and-ordinances/) of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
 
 ## Core Concepts
 
@@ -81,8 +81,6 @@ Lutherans agree that sinners are justified by grace through faith, that God give
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Ephesians 2:8-9.** Salvation by grace through faith.
 - **Romans 3:21-28.** Justification by faith apart from works of the law.
 - **Romans 6:3-4.** Baptism into Christ's death and new life.
@@ -91,8 +89,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **1 Peter 2:9.** A royal priesthood.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -103,8 +99,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Evangelical Lutheran Church in America
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History and theology**
 
@@ -125,6 +119,13 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Catholic Church. *Catechism of the Catholic Church*.
+- World Council of Churches. [German church commemorates 1945 declaration](https://www.oikoumene.org/news/german-church-commemorates-1945-declaration-that-opened-the-door-to-reconciliation-with-former-enemies).
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^lohse-luther]: Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.

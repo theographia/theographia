@@ -93,7 +93,7 @@ Traditions also differ on how salvation is received and how it is related to the
 
 ### The scope of salvation
 
-Christians differ on questions about the scope of salvation. The main traditions have taught that the final outcome includes both the salvation of the faithful and the judgment of those who persist in rejecting God, and they have differed on the fate of those who have not heard the gospel, on the nature of final judgment, and on the possibility that God will in the end save all. Some theologians, in the East and West, have hoped for or taught universal salvation, and the church has rejected certain forms of this teaching as heresy. Others have held that only those who consciously confess Christ are saved, others that God may save those who have not heard in ways known to him, as in the Second Vatican Council's teaching that those who through no fault of their own do not know Christ but seek God sincerely may attain salvation. Some, including annihilationists, hold that the finally lost will cease to exist. These positions are described here in their own terms, and no agreement exists among Christians on them.
+Christians differ on questions about the scope of salvation. The main traditions have taught that the final outcome includes both the salvation of the faithful and the judgment of those who persist in rejecting God, and they have differed on the fate of those who have not heard the gospel, on the nature of final judgment, and on the possibility that God will in the end save all. Some theologians, in the East and West, have hoped for or taught universal salvation, and the church has rejected certain forms of this teaching as heresy. Others have held that only those who consciously confess Christ are saved, others that God may save those who have not heard in ways known to him, as in the Second Vatican Council's teaching that those who through no fault of their own do not know Christ but seek God sincerely may attain salvation. Some, including annihilationists, hold that the finally lost will cease to exist. No agreement exists among Christians on them.
 
 ### Disputed questions
 
@@ -120,7 +120,7 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of salvation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of salvation.
 
 - **Acts 16:30-31.** The question and answer about being saved.
 - **Romans 10:9-10.** Confession and faith in the risen Lord.
@@ -132,8 +132,6 @@ The passages below are among those most often cited in the doctrine of salvation
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christology](/systematic-theology/christology/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Sin](/systematic-theology/sin/)
@@ -142,8 +140,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Letter to the Romans
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 
@@ -167,6 +163,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.

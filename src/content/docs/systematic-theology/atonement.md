@@ -95,7 +95,7 @@ Christians agree that the death of Christ, together with his resurrection, recon
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the atonement. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the atonement.
 
 - **Mark 10:45.** The Son of Man gives his life as a ransom for many.
 - **Isaiah 53:5-6.** The suffering servant pierced for our transgressions.
@@ -106,8 +106,6 @@ The passages below are among those most often cited in the doctrine of the atone
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christology](/systematic-theology/christology/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
@@ -117,8 +115,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Penal Substitutionary Atonement
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

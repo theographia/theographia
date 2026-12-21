@@ -78,8 +78,6 @@ Historians agree that the English Reformation began with a question of authority
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Romans 13:1.** Submission to the governing authorities.
 - **2 Timothy 3:16-17.** The inspiration and use of Scripture.
 - **Romans 3:28 and Ephesians 2:8-9.** Justification by faith, the teaching at the heart of the Reformation.
@@ -88,8 +86,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-All three articles are published and linked.
-
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Justification](/systematic-theology/justification/)
@@ -97,8 +93,6 @@ All three articles are published and linked.
 - [Anglican Communion](/denominations-and-traditions/anglican-communion/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The English Reformation**
 
