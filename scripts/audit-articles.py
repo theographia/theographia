@@ -50,6 +50,10 @@ for f in files:
         print('  SECTION ORDER PROBLEM:', heads); problems += 1
     if any(l.startswith('# ') for l in s.splitlines()):
         print('  H1 in body'); problems += 1
+    import os as _os
+    _imgs = json.load(open('src/data/article-images.json'))
+    if aid not in _imgs or not _os.path.exists('public/images/articles/' + _imgs[aid]['file']):
+        print('  NO PICTURE (required): add one with scripts/add-article-images.py'); problems += 1
     n = 0
     for block in re.findall(r'((?:^[ ]*>.*\n)+)', s, re.M):
         lines = [re.sub(r'^\s*>\s?', '', l) for l in block.strip('\n').split('\n')]
