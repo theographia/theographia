@@ -1214,5 +1214,581 @@
 		"year": "2009",
 		"isbn": "9780385512299",
 		"note": "Used to check glossary definitions."
+	},
+	{
+		"id": "jddj-pccu",
+		"kind": "online",
+		"who": "Lutheran World Federation and Catholic Church",
+		"title": "Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity",
+		"url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html",
+		"expect": "consensus in basic truths",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "lwf-jddj",
+		"kind": "online",
+		"who": "Lutheran World Federation",
+		"title": "Joint Declaration on the Doctrine of Justification (JDDJ)",
+		"url": "https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj",
+		"expect": "Joint Declaration",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "plymouth-brethren-enc",
+		"kind": "online",
+		"who": "Encyclopedia.com",
+		"title": "Plymouth Brethren",
+		"url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/plymouth-brethren",
+		"expect": "Plymouth Brethren",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "ebsco-restorationism",
+		"kind": "online",
+		"who": "EBSCO Research Starters",
+		"title": "Restorationism",
+		"url": "https://www.ebsco.com/research-starters/religion-and-philosophy/restorationism/",
+		"expect": "Restorationism",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mwc-statistics",
+		"kind": "online",
+		"who": "Mennonite World Conference",
+		"title": "Membership, map and statistics",
+		"url": "https://mwc-cmm.org/en/membership-map-and-statistics/",
+		"expect": "baptized",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "amnetwork-anabaptists",
+		"kind": "online",
+		"who": "Anabaptist Mennonite Network",
+		"title": "Anabaptists",
+		"url": "https://amnetwork.uk/anabaptists/",
+		"expect": "Anabaptist",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mennoniteusa-discipline",
+		"kind": "online",
+		"who": "Mennonite Church USA",
+		"title": "Confession of Faith in a Mennonite Perspective: Discipline in the Church",
+		"url": "https://www.mennoniteusa.org/who-are-mennonites/what-we-believe/confession-of-faith/discipline-in-the-church/",
+		"expect": "counsel",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mennoniteusa-footwashing",
+		"kind": "online",
+		"who": "Mennonite Church USA",
+		"title": "Confession of Faith in a Mennonite Perspective: Foot Washing",
+		"url": "https://www.mennoniteusa.org/who-are-mennonites/what-we-believe/confession-of-faith/foot-washing/",
+		"expect": "foot",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mcc-history",
+		"kind": "online",
+		"who": "Mennonite Central Committee",
+		"title": "History",
+		"url": "https://mcc.org/about/history",
+		"expect": "1920",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "etown-amish-diversity",
+		"kind": "online",
+		"who": "Young Center for Anabaptist and Pietist Studies, Elizabethtown College",
+		"title": "Amish diversity",
+		"url": "https://groups.etown.edu/amishstudies/social-organization/diversity/",
+		"expect": "Beachy",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "wisconsin-v-yoder",
+		"kind": "online",
+		"who": "Legal Information Institute, Cornell Law School",
+		"title": "Wisconsin v. Yoder, 406 U.S. 205 (1972)",
+		"url": "https://www.law.cornell.edu/supremecourt/text/406/205",
+		"expect": "Yoder",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "ushistory-germantown",
+		"kind": "online",
+		"who": "Independence Hall Association",
+		"title": "Germantown: the Mennonites",
+		"url": "https://www.ushistory.org/germantown/upper/mennonite.htm",
+		"expect": "Krefeld",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "goshen-anabaptist-vision",
+		"kind": "online",
+		"who": "Goshen College, Mennonite Historical Library",
+		"title": "The Anabaptist Vision",
+		"url": "https://www.goshen.edu/facilities/mennonite-historical-library/the-anabaptist-vision/",
+		"expect": "Anabaptist Vision",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mwc-interchurch",
+		"kind": "online",
+		"who": "Mennonite World Conference",
+		"title": "Interchurch Relations",
+		"url": "https://mwc-cmm.org/en/interchurch-dialogue/",
+		"expect": "dialogue",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "mennoniteusa-women",
+		"kind": "online",
+		"who": "Mennonite Church USA",
+		"title": "Mennonite Women's History Timeline",
+		"url": "https://www.mennoniteusa.org/mennonite-womens-history-timeline/",
+		"expect": "women",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "vatican-christological-1994",
+		"kind": "online",
+		"who": "John Paul II and Mar Dinkha IV",
+		"title": "Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)",
+		"url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html",
+		"expect": "Son of God",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "pccu-chaldean-assyrian-2001",
+		"kind": "online",
+		"who": "Pontifical Council for Promoting Christian Unity",
+		"title": "Guidelines for Admission to the Eucharist between the Chaldean Church and the Assyrian Church of the East",
+		"url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiesa-assira-dell-oriente/altri-documenti/testo-in-inglese.html",
+		"expect": "Addai",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "orthodox-oriental-1990",
+		"kind": "online",
+		"who": "Orthodox-Oriental Orthodox Joint Commission",
+		"title": "Second Agreed Statement (1990)",
+		"url": "https://www.ecupatria.org/documents/second-agreed-statement-1990/",
+		"expect": "Christological",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "paul-vi-shenouda-1973",
+		"kind": "online",
+		"who": "Paul VI and Shenouda III",
+		"title": "Common Declaration (1973)",
+		"url": "https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html",
+		"expect": "Shenouda",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "armenian-church-genocide",
+		"kind": "online",
+		"who": "Diocese of the Armenian Church of America",
+		"title": "Holy Martyrs of the Armenian Genocide",
+		"url": "https://armenianchurch.us/the-saints/holy-martyrs-of-the-armenian-genocide/",
+		"expect": "Genocide",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "cwr-ukraine-2019",
+		"kind": "online",
+		"who": "Catholic World Report",
+		"title": "Ecumenical Patriarch recognizes independence of Orthodox Church of Ukraine",
+		"url": "https://www.catholicworldreport.com/2019/01/07/ecumenical-patriarch-recognizes-independence-of-orthodox-church-of-ukraine/",
+		"expect": "autocephaly",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "assembly-chambesy",
+		"kind": "online",
+		"who": "Assembly of Canonical Orthodox Bishops of the United States of America",
+		"title": "Decision of the Fourth Pre-Conciliar Pan-Orthodox Conference at Chambésy",
+		"url": "https://www.assemblyofbishops.org/about/governance/chambesy/decision",
+		"expect": "bishop",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "methodist-uk-slavery",
+		"kind": "online",
+		"who": "Methodist Church of Great Britain",
+		"title": "Wesley, Wilberforce and the battle against slavery",
+		"url": "https://www.methodist.org.uk/for-churches/resources/articles/wesley-wilberforce-and-the-battle-against-slavery/",
+		"expect": "Thoughts",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "ebsco-ame",
+		"kind": "online",
+		"who": "EBSCO Research Starters",
+		"title": "Founding of the African Methodist Episcopal Church",
+		"url": "https://www.ebsco.com/research-starters/history/founding-african-methodist-episcopal-church",
+		"expect": "African Methodist",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "cme-history",
+		"kind": "online",
+		"who": "Christian Methodist Episcopal Church",
+		"title": "CME Church history",
+		"url": "https://thecmechurch.org/cme-church-history/",
+		"expect": "1870",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "topeka-1901",
+		"kind": "online",
+		"who": "Religion in Kansas Project",
+		"title": "The Topeka outpouring of 1901",
+		"url": "https://ksreligion.omeka.net/exhibits/show/the-roots-of-pentecostalism-ks/beginning-of-pentecostalism/topeka-outpouring",
+		"expect": "Ozman",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "pew-chile",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Historical overview of Pentecostalism in Chile",
+		"url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-chile/",
+		"expect": "Hoover",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "chi-sanctification",
+		"kind": "online",
+		"who": "Christian History Institute",
+		"title": "Sanctification scuffles",
+		"url": "https://christianhistoryinstitute.org/magazine/article/sanctification-scuffles",
+		"expect": "Durham",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "chi-charismatic-renewal",
+		"kind": "online",
+		"who": "Christian History Institute",
+		"title": "Worldwide renewal: the charismatic movement",
+		"url": "https://christianhistoryinstitute.org/magazine/article/worldwide-renewal-charismatic-movement",
+		"expect": "Duquesne",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "dacb-du-plessis",
+		"kind": "online",
+		"who": "Dictionary of African Christian Biography",
+		"title": "David du Plessis",
+		"url": "https://dacb.org/stories/southafrica/duplessis-david/",
+		"expect": "Plessis",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "pew-global-christianity",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Global Christianity: movements and denominations",
+		"url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/",
+		"expect": "pentecostal",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "chi-baptist-liberties",
+		"kind": "online",
+		"who": "Christian History Institute",
+		"title": "Baptist liberties and the wall of separation",
+		"url": "https://christianhistoryinstitute.org/magazine/article/baptist-liberties-and-the-wall-of-separation",
+		"expect": "Backus",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "ardA-sbc-timeline",
+		"kind": "online",
+		"who": "Association of Religion Data Archives",
+		"title": "Southern Baptist Convention timeline",
+		"url": "https://www.thearda.com/us-religion/history/timelines/entry?etype=1&eid=18",
+		"expect": "Southern Baptist",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "sbc-racial-reconciliation",
+		"kind": "online",
+		"who": "Southern Baptist Convention",
+		"title": "Resolution on racial reconciliation on the 150th anniversary of the Southern Baptist Convention",
+		"url": "https://www.sbc.net/resource-library/resolutions/resolution-on-racial-reconciliation-on-the-150th-anniversary-of-the-southern-baptist-convention/",
+		"expect": "forgiveness",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "bwa-history",
+		"kind": "online",
+		"who": "Baptist World Alliance",
+		"title": "History",
+		"url": "https://baptistworld.org/history/",
+		"expect": "1905",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "lifeway-sbc-2025",
+		"kind": "online",
+		"who": "Lifeway Research",
+		"title": "Southern Baptists' membership decline continues amid other areas of growth",
+		"url": "https://research.lifeway.com/2025/04/30/southern-baptists-membership-decline-continues-amid-other-areas-of-growth/",
+		"expect": "decline",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "bwa-members",
+		"kind": "online",
+		"who": "Baptist World Alliance",
+		"title": "Members",
+		"url": "https://baptistworld.org/members/",
+		"expect": "Nigeria",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "christian-ethics-today-baptist",
+		"kind": "online",
+		"who": "Christian Ethics Today",
+		"title": "A story every Baptist should know: a convention lost and a fellowship born",
+		"url": "https://christianethicstoday.com/wp/a-story-every-baptist-should-know-a-convention-lost-and-a-fellowship-born/",
+		"expect": "1979",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "bibleinterp-hittite",
+		"kind": "online",
+		"who": "The Bible and Interpretation",
+		"title": "Deuteronomy and Hittite treaties",
+		"url": "https://bibleinterp.arizona.edu/articles/2014/09/kol388003",
+		"expect": "treat",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "encyclopedia-covenant",
+		"kind": "online",
+		"who": "Encyclopedia.com",
+		"title": "Covenant",
+		"url": "https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant",
+		"expect": "Mendenhall",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "wcc-presbyterian-korea",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Presbyterian Church of Korea",
+		"url": "https://www.oikoumene.org/member-churches/presbyterian-church-of-korea",
+		"expect": "Presbyterian",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "cch-westminster-1929",
+		"kind": "online",
+		"who": "Center for Christian History",
+		"title": "September 25, 1929: Westminster Seminary opens",
+		"url": "https://www.centerforchristianhistory.com/cch-blog/september-25-1929-westminster-seminary-opens",
+		"expect": "1929",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "pcusa-hs-1861",
+		"kind": "online",
+		"who": "Presbyterian Historical Society",
+		"title": "Presbyterians and the Civil War: witnesses to a great moral earthquake",
+		"url": "https://pcusa.org/historical-society/exhibits/presbyterians-and-civil-war-witnesses-great-moral-earthquake",
+		"expect": "1861",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "cpce-leuenberg",
+		"kind": "online",
+		"who": "Community of Protestant Churches in Europe",
+		"title": "History of the Leuenberg Agreement",
+		"url": "https://www.leuenberg.eu/about-us/history/",
+		"expect": "Leuenberg",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "wcc-stuttgart-1945",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "German church commemorates 1945 declaration",
+		"url": "https://www.oikoumene.org/news/german-church-commemorates-1945-declaration-that-opened-the-door-to-reconciliation-with-former-enemies",
+		"expect": "Stuttgart",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "elca-history",
+		"kind": "online",
+		"who": "Evangelical Lutheran Church in America",
+		"title": "History",
+		"url": "https://www.elca.org/about-the-elca/who-we-are/history",
+		"expect": "1988",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "elca-1994-declaration",
+		"kind": "online",
+		"who": "Evangelical Lutheran Church in America",
+		"title": "Declaration of the ELCA to the Jewish Community (1994)",
+		"url": "https://www.ccjr.us/dialogika-resources/documents-and-statements/protestant-churches/na/lutheran/elca94apr18",
+		"expect": "invective",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "lwf-mennonite-dialogue",
+		"kind": "online",
+		"who": "Lutheran World Federation",
+		"title": "Lutheran-Mennonite dialogue",
+		"url": "https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue",
+		"expect": "Mennonite",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "anabaptistworld-swiss",
+		"kind": "online",
+		"who": "Anabaptist World",
+		"title": "Swiss forgive, don't forget",
+		"url": "https://anabaptistworld.org/swiss-forgive-dont-forget/",
+		"expect": "Zurich",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "books-culture-calvinism",
+		"kind": "online",
+		"who": "Books & Culture",
+		"title": "Calvinism and liberty",
+		"url": "https://www.booksandculture.com/articles/2009/janfeb/17.28.html",
+		"expect": "magistrates",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "aquinas-summa-war",
+		"kind": "online",
+		"who": "Aquinas, Thomas",
+		"title": "Summa Theologiae II-II, question 40, article 1 (on war), at New Advent",
+		"url": "https://www.newadvent.org/summa/3040.htm",
+		"expect": "Augustine",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "cathen-jansenius",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Jansenius and Jansenism",
+		"url": "https://www.newadvent.org/cathen/08285a.htm",
+		"expect": "Jansen",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "pentecostal-theology-pervo",
+		"kind": "online",
+		"who": "Mittelstadt, Martin",
+		"title": "Review essay: for profit or delight? Richard Pervo's contributions to Lukan studies",
+		"url": "https://www.pentecostaltheology.com/review-essay-for-profit-or-delight-richard-pervos-contributions-to-lukan-studies/",
+		"expect": "Pervo",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "catholic-resources-acts",
+		"kind": "online",
+		"who": "Just, Felix",
+		"title": "Lectionary readings from the Acts of the Apostles",
+		"url": "https://catholic-resources.org/Lectionary/Overview-Acts.htm",
+		"expect": "Acts",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "ccel-chrysostom-acts",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "Nicene and Post-Nicene Fathers, series 1, vol. 11: Chrysostom, Homilies on the Acts of the Apostles and the Epistle to the Romans (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/npnf111.html",
+		"expect": "Acts",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "inters-augustine-genesis",
+		"kind": "online",
+		"who": "Inters.org",
+		"title": "Augustine on interpreting sacred Scripture",
+		"url": "https://inters.org/index.php/augustine-interpretating-sacred-scripture",
+		"expect": "Genesis",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "stendahl-hts",
+		"kind": "online",
+		"who": "Stendahl, Krister",
+		"title": "The Apostle Paul and the Introspective Conscience of the West, Harvard Theological Review 56 (1963)",
+		"url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/apostle-paul-and-the-introspective-conscience-of-the-west/4172993A034F101DAD79981809A47F52",
+		"expect": "Introspective Conscience",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "baptist-history-providence",
+		"kind": "online",
+		"who": "Baptist History Homepage",
+		"title": "First Baptist Church, Providence, Rhode Island",
+		"url": "https://baptisthistoryhomepage.com/rhode.island.providence.fbc.html",
+		"expect": "1639",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "rhode-island-lively-experiment",
+		"kind": "online",
+		"who": "Rhode Island Colonial Charter site",
+		"title": "Roger Williams, champion of religious liberty",
+		"url": "https://livelyexperiment.wordpress.com/2013/01/02/roger-williams-champion-of-religious-liberty/",
+		"expect": "Williams",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "episcopal-philadelphia-eleven",
+		"kind": "online",
+		"who": "The Episcopal Church",
+		"title": "Philadelphia Eleven",
+		"url": "https://www.episcopalchurch.org/glossary/philadelphia-eleven/",
+		"expect": "1974",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "rmc-women-priests",
+		"kind": "online",
+		"who": "Religion Media Centre",
+		"title": "25 years of women as priests in the Church of England",
+		"url": "https://religionmediacentre.org.uk/factsheets/25-years-of-women-as-priests-in-the-church-of-england/",
+		"expect": "1994",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "rmc-women-bishops",
+		"kind": "online",
+		"who": "Religion Media Centre",
+		"title": "Women bishops in the Anglican Communion",
+		"url": "https://religionmediacentre.org.uk/factsheets/women-bishops-in-the-anglican-communion/",
+		"expect": "bishop",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "rmc-lambeth-timeline",
+		"kind": "online",
+		"who": "Religion Media Centre",
+		"title": "Timeline: the Lambeth Conference and the same-sex story",
+		"url": "https://religionmediacentre.org.uk/factsheets/timeline-lambeth-conference-and-the-same-sex-story/",
+		"expect": "Windsor",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "anglican-journal-gafcon-acna",
+		"kind": "online",
+		"who": "Anglican Journal",
+		"title": "Conservative Anglican primates recognize proposed North American entity",
+		"url": "https://anglicanjournal.com/conservative-anglican-primates-recognize-proposed-north-american-entity-8454/",
+		"expect": "recognize",
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
 	}
 ]

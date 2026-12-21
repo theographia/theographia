@@ -71,7 +71,7 @@ Protestant churches have three main patterns of government. **Episcopal** church
 3. **Salvation.** Protestants differ on predestination and free will (see [Election and Predestination](/systematic-theology/election-and-predestination/)), on the assurance of salvation, and on the place of the sacraments.
 4. **The Lord's Supper and baptism.** Lutherans, Reformed, Anglicans, and Baptists differ on how Christ is present in the Supper, and on who should be baptized and how.
 5. **Ethics and culture.** Protestant churches differ on questions of marriage and sexuality, on the relation of Christianity to politics and to science, and in recent decades some of them have divided over these questions. The article on [Christian Ethics](/systematic-theology/christian-ethics/) describes the general issues.
-6. **Catholic-Protestant relations.** Relations between the Protestant and Catholic churches were marked by conflict in the sixteenth and seventeenth centuries, and in the twentieth century by dialogue. In 1999, the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification, and some other Protestant bodies later associated themselves with it.<sup class="theo-needed">source needed</sup>
+6. **Catholic-Protestant relations.** Relations between the Protestant and Catholic churches were marked by conflict in the sixteenth and seventeenth centuries, and in the twentieth century by dialogue. In 1999, the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification, and some other Protestant bodies later associated themselves with it.[^lwf-jddj]
 
 ## Historical Context
 
@@ -138,3 +138,4 @@ The works below are standard introductions and primary texts for the topics abov
 [^bebbington-evangelicalism]: Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. London: Routledge, 1993.
 [^janz-reformation-reader]: Janz, Denis R., ed. *A Reformation Reader: Primary Texts with Introductions*. Minneapolis: Fortress Press, 2002.
 [^sanneh-disciples]: Sanneh, Lamin. *Disciples of All Nations: Pillars of World Christianity*. Oxford: Oxford University Press, 2007.
+[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).

@@ -54,7 +54,7 @@ At Mount Sinai, after the exodus from Egypt, God makes a covenant with the whole
 
 The Ten Commandments (Exodus 20), the laws of the "Book of the Covenant" (Exodus 20:22 to 23:33), and the ceremony in which the people agree to keep them (Exodus 24) belong to this covenant. The Sabbath is described as a sign of it (Exodus 31:16-17), and the chest that held the tablets of the law is called the ark of the covenant. The book of Deuteronomy presents itself as a renewal of the covenant on the plains of Moab, before Israel entered the land, and it sets out blessings and curses (Deuteronomy 27 to 30). Joshua leads a further renewal at Shechem (Joshua 24). These texts are treated in the article on the [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).[^ska-pentateuch]
 
-Scholars have compared the form of some of these texts, and Deuteronomy in particular, with ancient Near Eastern treaties between a great king and his vassals, which also contain a historical introduction, stipulations, blessings and curses, and a call to witnesses.<sup class="theo-needed">source needed</sup> They disagree about which treaties are the best comparison and about what the comparison shows about the date of the texts. The covenant at Sinai is understood in Judaism as the central event in the relationship between God and Israel, one in which, in the tradition, the people accepted the Torah, and it is the basis for the commandments in Jewish life.[^levenson-sinai][^jewish-study-bible]
+Scholars have compared the form of some of these texts, and Deuteronomy in particular, with ancient Near Eastern treaties between a great king and his vassals, which also contain a historical introduction, stipulations, blessings and curses, and a call to witnesses.[^bibleinterp-hittite][^encyclopedia-covenant] They disagree about which treaties are the best comparison and about what the comparison shows about the date of the texts. The covenant at Sinai is understood in Judaism as the central event in the relationship between God and Israel, one in which, in the tradition, the people accepted the Torah, and it is the basis for the commandments in Jewish life.[^levenson-sinai][^jewish-study-bible]
 
 ### The covenant with David
 
@@ -109,7 +109,7 @@ The churches have organized the biblical covenants in several ways.
 
 ## Historical Context
 
-**In ancient Israel.** Scholars disagree on when the covenant ideas of the Hebrew Bible took the shape they have in the text. Some hold that the idea of a covenant between God and Israel is early. Others argue that it was developed most fully in the seventh century BC and later, and that older traditions were edited in its light.<sup class="theo-needed">source needed</sup> The question is related to the larger debates about the composition of the Pentateuch described in the article on the [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).[^baden-composition]
+**In ancient Israel.** Scholars disagree on when the covenant ideas of the Hebrew Bible took the shape they have in the text. Some hold that the idea of a covenant between God and Israel is early. Others argue that it was developed most fully in the seventh century BC and later, and that older traditions were edited in its light.[^encyclopedia-covenant] The question is related to the larger debates about the composition of the Pentateuch described in the article on the [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).[^baden-composition]
 
 **The prophets and the exile.** The prophets of the eighth to sixth centuries BC call Israel back to the covenant, and they speak of its breaking. The images of marriage in Hosea and Jeremiah and the "lawsuit" speeches of some prophets use covenant language. The exile in Babylon was understood by many as the consequence of covenant unfaithfulness, and it prepared for the promise of renewal.[^blenkinsopp-prophecy] See [Old Testament Prophets](/biblical-studies/old-testament-prophets/).
 
@@ -187,3 +187,5 @@ The works below are standard introductions. The general outline in this article 
 [^sanders-ppj]: Sanders, E. P. *Paul and Palestinian Judaism*. Minneapolis: 1517 Media, 2017.
 [^baden-composition]: Baden, Joel S. *The Composition of the Pentateuch: Renewing the Documentary Hypothesis*. New Haven: Yale University Press, 2012.
 [^blenkinsopp-prophecy]: Blenkinsopp, Joseph. *A History of Prophecy in Israel*. Louisville: Westminster John Knox Press, 1996.
+[^bibleinterp-hittite]: The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
+[^encyclopedia-covenant]: Encyclopedia.com. [Covenant](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant).

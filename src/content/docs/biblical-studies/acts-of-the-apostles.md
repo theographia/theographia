@@ -80,7 +80,7 @@ The Paul of Acts and the Paul of the letters are the same figure to most readers
 
 ### Genre, sources, and the "we" passages
 
-Acts is generally regarded as a work in the tradition of ancient historical writing, in which authors composed speeches suited to the speakers and occasions and arranged material to make a point. Scholars differ on how much this implies. Some hold that the author used sources and checked them, as the prologue to the Gospel says, and that the book is reliable in its outline and in many details. Others hold that it is a theological narrative, shaped by the author's concerns, and some compare it with ancient popular narrative, among them Richard Pervo. <sup class="theo-needed">source needed</sup>
+Acts is generally regarded as a work in the tradition of ancient historical writing, in which authors composed speeches suited to the speakers and occasions and arranged material to make a point. Scholars differ on how much this implies. Some hold that the author used sources and checked them, as the prologue to the Gospel says, and that the book is reliable in its outline and in many details. Others hold that it is a theological narrative, shaped by the author's concerns, and some compare it with ancient popular narrative, among them Richard Pervo.[^pentecostal-theology-pervo]
 
 In four places the narrative shifts from "they" to "we" (Acts 16:10-17; 20:5-15; 21:1-18; 27:1 to 28:16). Many scholars take these passages to come from a traveling companion of Paul, either the author or a source. Others hold that the "we" is a literary convention, which some link to ancient sea-voyage narratives. The question is not settled.[^fitzmyer-acts][^johnson-acts]
 
@@ -106,7 +106,7 @@ Acts has sometimes been read in ways that have harmed Jews, especially in its ac
 
 **The early church.** Acts is little quoted before Irenaeus, who made it central. He argued from it against Gnostic teachers and named Luke as its author, and by the end of the century it was received in the churches that were forming the New Testament canon (see [Biblical Canon](/biblical-studies/biblical-canon/) and [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).[^metzger-canon]
 
-**Later periods.** The Fathers, among them John Chrysostom, wrote homilies on the book, and it was read in the churches in the season after Easter, as the Orthodox and Catholic traditions still do. <sup class="theo-needed">source needed</sup> In the nineteenth century critical scholars, beginning with the Tübingen school of F. C. Baur, argued that Acts smoothed over conflict between the parties of Peter and Paul, while others, such as the archaeologist William Ramsay, defended its accuracy. <sup class="theo-needed">source needed</sup> The twentieth century saw detailed work on the speeches, the sources, and the theology of the book, which continues in the commentaries named below.[^hemer-acts][^fitzmyer-acts]
+**Later periods.** The Fathers, among them John Chrysostom, wrote homilies on the book, and it was read in the churches in the season after Easter, as the Catholic lectionary still does.[^ccel-chrysostom-acts][^catholic-resources-acts] In the nineteenth century critical scholars, beginning with the Tübingen school of F. C. Baur, argued that Acts smoothed over conflict between the parties of Peter and Paul, while others, such as the archaeologist William Ramsay, defended its accuracy. The twentieth century saw detailed work on the speeches, the sources, and the theology of the book, which continues in the commentaries named below.[^hemer-acts][^fitzmyer-acts]
 
 ## Key Scripture References
 
@@ -170,3 +170,6 @@ The works below are standard commentaries and introductions for the topics above
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
 [^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
 [^anderson-pentecostalism]: Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
+[^pentecostal-theology-pervo]: Mittelstadt, Martin. [Review essay: for profit or delight? Richard Pervo's contributions to Lukan studies](https://www.pentecostaltheology.com/review-essay-for-profit-or-delight-richard-pervos-contributions-to-lukan-studies/).
+[^ccel-chrysostom-acts]: Schaff, Philip, ed.. [Nicene and Post-Nicene Fathers, series 1, vol. 11: Chrysostom, Homilies on the Acts of the Apostles and the Epistle to the Romans (Christian Classics Ethereal Library)](https://www.ccel.org/ccel/schaff/npnf111.html).
+[^catholic-resources-acts]: Just, Felix. [Lectionary readings from the Acts of the Apostles](https://catholic-resources.org/Lectionary/Overview-Acts.htm).
