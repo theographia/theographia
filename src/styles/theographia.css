@@ -791,7 +791,7 @@ h4,
 	margin-top: 0.4rem !important;
 }
 
-/* Home page top: search, quick links, daily verse; bottom: count, note, counter. */
+/* Home page top: search, quick links, daily verse; bottom: count and note. */
 .theo-welcome .theo-bigsearch {
 	display: flex;
 	align-items: center;
@@ -867,23 +867,7 @@ h4,
 	margin-inline: auto !important;
 }
 
-.theo-counter {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.5rem;
-	font-size: 0.85rem;
-	padding: 0.25rem 0.7rem;
-	border: 2px inset var(--sl-color-gray-5);
-	background: #000;
-	color: #7fe08a;
-	font-family: 'Courier New', monospace;
-}
 
-.theo-counter img {
-	margin: 0 !important;
-	height: 20px;
-	filter: hue-rotate(0deg);
-}
 
 /* Home page: the daily verse replaces the visible page title (the title stays for screen readers). */
 .theo-home-title h1 {
@@ -982,16 +966,7 @@ h4,
 	scroll-margin-top: 4rem;
 }
 
-.theo-counter {
-	color: var(--theo-gold);
-	background: var(--sl-color-black);
-	border: 1px solid var(--sl-color-gray-5);
-	font-family: var(--sl-font);
-}
 
-.theo-counter img {
-	filter: none;
-}
 
 @media (hover: none) {
 	.theo-bigsearch kbd {
@@ -1053,7 +1028,10 @@ h4,
 
 .theo-report{margin:.4rem 0 0;font-size:.85rem}
 
-.theo-glossary dt{font-weight:700;margin-top:.9rem;color:var(--sl-color-white)}
+.theo-glossary dt{font-weight:700;margin-top:.9rem;color:var(--sl-color-white);scroll-margin-top:5rem}
+.theo-glossary dt:target{background:var(--sl-color-accent-low);outline:2px solid var(--theo-gold);outline-offset:3px}
+.theo-anchor{margin-left:.4rem;font-weight:400;text-decoration:none;opacity:0}
+.theo-glossary dt:hover .theo-anchor,.theo-anchor:focus-visible{opacity:1}
 .theo-glossary dd{margin:.15rem 0 0}
 .theo-varies{color:var(--sl-color-gray-3)}
 

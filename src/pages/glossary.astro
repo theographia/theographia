@@ -31,7 +31,10 @@ for (const t of sorted) {
 					const url = urlOf(t.article);
 					return (
 						<>
-							<dt id={t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>{t.term}</dt>
+							<dt id={t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>
+								{t.term}
+								<a class="theo-anchor" href={`#${t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`} aria-label={`Link to the glossary entry for ${t.term}`}>#</a>
+							</dt>
 							<dd>
 								{t.definition} {t.varies && <em class="theo-varies">Traditions differ.</em>}
 								{url && <> <a href={url}>Read: {t.article}</a></>}

@@ -100,14 +100,33 @@ const { title } = Astro.props;
 			tip.style.left = `${left + window.scrollX}px`;
 			tip.style.top = `${(below ? r.bottom + 6 : r.top - tip.offsetHeight - 6) + window.scrollY}px`;
 		};
-		const hide = () => (tip.hidden = true);
-		const attach = (el: HTMLElement) => {
-			el.addEventListener('mouseenter', () => show(el));
-			el.addEventListener('mouseleave', hide);
-			el.addEventListener('focus', () => show(el));
-			el.addEventListener('blur', hide);
-			el.addEventListener('keydown', (ev) => ev.key === 'Escape' && hide());
+		// A definition opened by tap/click or Enter/Space stays ("pinned") until dismissed,
+		// so touch and keyboard readers are not dependent on hover.
+		let pinned: HTMLElement | null = null;
+		const hide = () => {
+			tip.hidden = true;
+			pinned = null;
 		};
+		const attach = (el: HTMLElement, toggle = false) => {
+			el.addEventListener('mouseenter', () => show(el));
+			el.addEventListener('mouseleave', () => pinned !== el && hide());
+			el.addEventListener('focus', () => show(el));
+			el.addEventListener('blur', () => pinned !== el && hide());
+			if (toggle) {
+				const flip = () => (pinned === el && !tip.hidden ? hide() : ((pinned = el), show(el)));
+				el.addEventListener('click', flip);
+				el.addEventListener('keydown', (ev) => {
+					if (ev.key === 'Enter' || ev.key === ' ') {
+						ev.preventDefault();
+						flip();
+					}
+				});
+			}
+		};
+		document.addEventListener('keydown', (ev) => ev.key === 'Escape' && hide());
+		document.addEventListener('click', (ev) => {
+			if (!(ev.target as HTMLElement).closest('.theo-term')) hide();
+		});
 
 		const spans = new Map<Entry, HTMLElement>();
 		const byNode = new Map<Text, typeof plan>();
@@ -125,7 +144,7 @@ const { title } = Astro.props;
 				span.setAttribute('aria-describedby', 'theo-tip');
 				span.textContent = mid.nodeValue;
 				mid.replaceWith(span);
-				attach(span);
+				attach(span, true);
 				spans.set(it.entry, span);
 				void text;
 			}
