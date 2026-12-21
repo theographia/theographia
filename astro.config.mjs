@@ -39,6 +39,7 @@ export default defineConfig({
 						{ label: 'Main page', link: '/' },
 						{ label: 'All articles', link: '/all-articles/' },
 						{ label: 'Random article', link: '/random/' },
+						{ label: 'How we work', link: '/how-we-work/' },
 					],
 				},
 				{
@@ -50,16 +51,6 @@ export default defineConfig({
 						{ label: 'Historical Figures & Councils', link: '/historical-figures-and-councils/' },
 						{ label: 'Apologetics & Philosophy', link: '/apologetics-and-philosophy/' },
 						{ label: 'Denominations & Traditions', link: '/denominations-and-traditions/' },
-					],
-				},
-				{
-					label: 'Categories',
-					items: [
-						{ label: 'Biblical Studies', link: '/category/biblical-studies/' },
-						{ label: 'Theology & Doctrine', link: '/category/theology-and-doctrine/' },
-						{ label: 'Church History', link: '/category/church-history/' },
-						{ label: 'Key Figures', link: '/category/key-figures/' },
-						{ label: 'Denominations & Traditions', link: '/category/denominations-and-traditions/' },
 					],
 				},
 			],
