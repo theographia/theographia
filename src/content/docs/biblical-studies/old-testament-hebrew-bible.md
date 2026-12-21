@@ -20,7 +20,7 @@ Jews and Christians share the same writings and read them differently. For Jews 
 - **Christian arrangement.** Christian Bibles usually arrange the books by type: the Pentateuch (the five books of the Torah), the historical books, the poetry and wisdom books, and the prophets. In this arrangement, the prophets come last, leading into the New Testament.
 - **Number of books.** The books in the Protestant Old Testament are the same writings as the Tanakh, counted and divided differently. Catholic and Orthodox Old Testaments include additional books and parts of books, discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^odcc]
 
-The New Testament refers to the divisions of the Hebrew Scriptures in words of Jesus after the resurrection:
+The New Testament refers to the divisions of the Hebrew Scriptures in words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) after the resurrection:
 
 > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
 >

@@ -30,15 +30,15 @@ It is universal:
 >
 > Romans 3:23 (BSB)
 
-It is a matter of the heart, as Jesus teaches in the Gospel of Mark when he says that evil comes from within a person, and a matter of the whole of life. It is, above all, an offense against God, as the penitent speaker in the Psalms confesses:
+It is a matter of the heart, as [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) teaches in the Gospel of Mark when he says that evil comes from within a person, and a matter of the whole of life. It is, above all, an offense against God, as the penitent speaker in the Psalms confesses:
 
 > For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge. Surely I was brought forth in iniquity; I was sinful when my mother conceived me.
 >
 > Psalm 51:3-5 (BSB)
 
-The last line of this passage has been read in several ways. Augustine and many later theologians took it as a reference to the sinfulness that every human being has from the beginning of life. Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. The passage is not a settled proof for either side.
+The last line of this passage has been read in several ways. [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and many later theologians took it as a reference to the sinfulness that every human being has from the beginning of life. Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. The passage is not a settled proof for either side.
 
-In the letters of Paul, sin is also described as a power that enters the world and rules over human beings:
+In the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), sin is also described as a power that enters the world and rules over human beings:
 
 > Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned.
 >
@@ -60,7 +60,7 @@ Christian theology distinguishes several senses of the word.
 Theologians have offered several accounts of what is basic in sin.
 
 - **Pride and the turning from God.** Augustine taught that sin begins with pride, the turning of the will from God, who is the highest good, to lesser goods. He and, after him, Thomas Aquinas described evil as a privation, a lack of the good that ought to be, and not a thing with its own being. This has been the main line of Western thought, and it makes sense of the claim that sin is real and harmful, while God is not its creator.
-- **Unbelief and distrust.** Luther described the root of sin as unbelief, the failure to trust God, from which the works of sin follow.
+- **Unbelief and distrust.** [Luther](/historical-figures-and-councils/martin-luther/) described the root of sin as unbelief, the failure to trust God, from which the works of sin follow.
 - **Pride and sensuality.** The American theologian Reinhold Niebuhr, in the twentieth century, described sin as arising from human anxiety, which leads either to pride, in which a person puts himself in the place of God, or to sensuality, which is flight from freedom into lesser things.
 - **Pride, sloth, and falsehood.** Karl Barth described sin as pride, sloth (a refusal of the call to act), and falsehood, in his doctrine of reconciliation.
 - **Self-denial.** Some feminist theologians, beginning with Valerie Saiving in 1960, have said that an account of sin as pride does not fit the experience of many women, for whom the temptation may be the loss of self, and they have urged that sin includes a refusal to be the person God has made.

@@ -22,7 +22,7 @@ Christians have held councils since the apostolic age. The [Acts of the Apostles
 >
 > Acts 15:28 (BSB)
 
-The councils of the church looked to this as a model. They also appealed to the promise of Jesus to be present among his people when they gather:
+The councils of the church looked to this as a model. They also appealed to the promise of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) to be present among his people when they gather:
 
 > For where two or three gather together in My name, there am I with them.”
 >

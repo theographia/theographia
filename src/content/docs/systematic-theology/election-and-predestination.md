@@ -22,13 +22,13 @@ In the Hebrew Bible, God chooses Abraham and his descendants, and Israel is call
 >
 > Ephesians 1:4-5 (BSB)
 
-Paul describes a sequence of God's acts in the lives of those whom he saves:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) describes a sequence of God's acts in the lives of those whom he saves:
 
 > For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers. And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified.
 >
 > Romans 8:29-30 (BSB)
 
-The Gospel of John records Jesus saying that no one can come to him unless the Father draws that person:
+The Gospel of John records [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) saying that no one can come to him unless the Father draws that person:
 
 > “No one can come to Me unless the Father who sent Me draws him, and I will raise him up at the last day.
 >
@@ -63,7 +63,7 @@ The traditions read these texts differently. The question of what "foreknew" mea
 ### Positions in the churches
 
 - **Catholic teaching.** The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that God predestines the saved to glory and that there is no predestination to evil. Salvation is the work of grace from beginning to end, and human beings are free to cooperate with grace or to refuse it. Catholic theologians have differed on how predestination and freedom are related. Dominicans in the Thomist tradition have stressed that God's grace is effective in itself, and Jesuits have developed the idea that God's election takes account of what free creatures would do. The Council of Trent taught that no one can know with the certainty of faith that he is among the elect without a special revelation.[^ccc]
-- **Eastern Orthodox teaching.** The Orthodox tradition speaks of God's foreknowledge and of his will that all be saved. It has not adopted the teaching of Augustine on unconditional predestination, and it stresses the cooperation of divine grace and human freedom. Orthodox writers speak of election to a share in the life of God, in a way that is closely linked to the teaching on deification.[^ware-orthodox]
+- **Eastern Orthodox teaching.** The Orthodox tradition speaks of God's foreknowledge and of his will that all be saved. It has not adopted the teaching of [Augustine](/historical-figures-and-councils/augustine-of-hippo/) on unconditional predestination, and it stresses the cooperation of divine grace and human freedom. Orthodox writers speak of election to a share in the life of God, in a way that is closely linked to the teaching on deification.[^ware-orthodox]
 - **Lutheran teaching.** Lutherans confess that God has chosen believers in Christ before the foundation of the world, and that this election is a comfort and a gift. The Lutheran confessions teach that election is only to salvation, and that those who are lost are lost through their own unbelief, and do not speak of a decree of reprobation. Lutherans say that the reason that some believe and others do not is a mystery that human reason cannot resolve.[^book-of-concord]
 - **Reformed teaching.** Following Calvin, the Reformed tradition teaches that God has from eternity chosen those whom he will save, not for anything he foresaw in them, and that he calls them effectually by the Spirit and preserves them to the end. Calvin also taught that God has passed over the others, and many Reformed theologians describe this as a double predestination, though they differ on whether God acts toward the non-elect in the same way as toward the elect. The Synod of Dort (1618-1619) stated the Reformed position in response to the Arminians, and its teaching is often summarized by five points, as described in the article on [Grace](/systematic-theology/grace/). Reformed theologians stress that election is a doctrine of comfort for believers.[^calvin-inst-wjk]
 - **Arminian and Wesleyan teaching.** Jacobus Arminius and the Remonstrants taught that God elects those whom he foresees will believe, that Christ died for all, that grace can be resisted, and that believers can fall away. John Wesley preached against unconditional predestination and held that grace is offered to all. Many Arminian scholars today favor a view in which election is corporate, so that persons are elect as members of the people that God has chosen in Christ.

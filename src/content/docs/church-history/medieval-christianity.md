@@ -26,7 +26,7 @@ Christianity in the period existed in three main regions.
 
 ### The early Middle Ages in the West
 
-The Western Roman Empire is conventionally said to have ended in 476. The new Germanic kingdoms that took its place became Christian over a period of centuries, in some cases first as Arians and then as Catholics. The Frankish king Clovis, who was baptized about the year 500, is one of the best-known examples. Missionaries such as Patrick in Ireland, Augustine of Canterbury, who was sent to England by Pope Gregory the Great in 597, and Boniface in Germany in the eighth century, carried the faith to new peoples.[^macculloch-history]
+The Western Roman Empire is conventionally said to have ended in 476. The new Germanic kingdoms that took its place became Christian over a period of centuries, in some cases first as Arians and then as Catholics. The Frankish king Clovis, who was baptized about the year 500, is one of the best-known examples. Missionaries such as Patrick in Ireland, [Augustine](/historical-figures-and-councils/augustine-of-hippo/) of Canterbury, who was sent to England by Pope Gregory the Great in 597, and Boniface in Germany in the eighth century, carried the faith to new peoples.[^macculloch-history]
 
 Gregory the Great, pope from 590 to 604, is a leading figure of the age. He was a monk who became a bishop, a writer on pastoral care and on Scripture, and an administrator who took responsibility for the city of Rome in a time of political weakness. His writings were widely read throughout the Middle Ages, and some historians see in his work the beginning of the medieval papacy.[^odcc][^macculloch-history]
 
@@ -34,7 +34,7 @@ In the late eighth and early ninth centuries, the Frankish king Charlemagne conq
 
 ### Monasticism
 
-Monastic life, which began in the deserts of Egypt and Syria in the third and fourth centuries, grew into a large movement in the medieval West. Its roots are in passages of the [New Testament](/biblical-studies/new-testament/) that monks took as a call. Jesus says to a rich man:
+Monastic life, which began in the deserts of Egypt and Syria in the third and fourth centuries, grew into a large movement in the medieval West. Its roots are in passages of the [New Testament](/biblical-studies/new-testament/) that monks took as a call. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) says to a rich man:
 
 > Jesus told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.”
 >
@@ -50,7 +50,7 @@ Benedict of Nursia wrote a Rule for monks in the sixth century, which became the
 
 ### The papacy and the reform of the church
 
-The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and Paul in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.[^macculloch-history][^odcc]
+The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.[^macculloch-history][^odcc]
 
 The church in the West developed a body of law, called canon law, and a large administration. It was a major landowner and its bishops and abbots were often also political rulers. Many in the church criticized its wealth and worldliness, and the demand for reform recurs throughout the period.[^odcc]
 

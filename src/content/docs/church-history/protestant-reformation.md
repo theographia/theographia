@@ -20,7 +20,7 @@ Historians still argue about whether the late medieval church was in decline or 
 
 ### Martin Luther and the beginning of the Lutheran movement
 
-Martin Luther (1483-1546) was an Augustinian friar and a professor of Scripture at the University of Wittenberg. His own search for assurance of God's favor led him, by his own later account, to a new understanding of Paul's teaching that the righteousness of God is given to the believer as a gift. He came to teach that a person is put right with God through faith in Christ, and not by works of merit. The article on [Justification](/systematic-theology/justification/) sets out the doctrine and the way different traditions put it. Paul writes:
+Martin Luther (1483-1546) was an Augustinian friar and a professor of Scripture at the University of Wittenberg. His own search for assurance of God's favor led him, by his own later account, to a new understanding of Paul's teaching that the righteousness of God is given to the believer as a gift. He came to teach that a person is put right with God through faith in Christ, and not by works of merit. The article on [Justification](/systematic-theology/justification/) sets out the doctrine and the way different traditions put it. [Paul](/historical-figures-and-councils/paul-the-apostle/) writes:
 
 > For we maintain that a man is justified by faith apart from works of the law.
 >

@@ -16,7 +16,7 @@ This article describes the biblical hope, the traditional topics, and the main i
 
 ### The biblical hope
 
-The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
 
 The New Testament sets out the hope for the renewal of creation in vivid images.
 
@@ -24,7 +24,7 @@ The New Testament sets out the hope for the renewal of creation in vivid images.
 >
 > Revelation 21:1-4 (BSB)
 
-Paul describes the destruction of death as the last stage of Christ's victory.
+[Paul](/historical-figures-and-councils/paul-the-apostle/) describes the destruction of death as the last stage of Christ's victory.
 
 > The last enemy to be destroyed is death.
 >
@@ -76,7 +76,7 @@ Each view is held by serious interpreters who appeal to the same texts. Christia
 
 **The Old Testament and the Second Temple period.** Jewish writings of the centuries before Jesus developed hopes of resurrection, judgment, and a coming kingdom, often in apocalyptic writings that use symbolic visions. Historians use this background to read the New Testament.
 
-**The early church.** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of Augustine, the amillennial reading became general in the West.[^kelly-ecd]
+**The early church.** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of [Augustine](/historical-figures-and-councils/augustine-of-hippo/), the amillennial reading became general in the West.[^kelly-ecd]
 
 **The Middle Ages.** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc]
 

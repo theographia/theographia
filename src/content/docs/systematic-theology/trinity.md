@@ -8,7 +8,7 @@ id: "THG-0046"
 
 The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and Holy Spirit. Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the Nicene Creed and is accepted by the Catholic, Eastern Orthodox, and Oriental Orthodox churches and by nearly all Protestant churches.
 
-The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of the church as Christians tried to explain what the Scriptures say about God, about Jesus, and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
+The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of the church as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
 
 This article describes the biblical basis of the doctrine, the key terms, the main stages in its development, the differences between Eastern and Western traditions, and the views of those who do not hold it. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
 
@@ -28,7 +28,7 @@ The [New Testament](/biblical-studies/new-testament/) affirms this faith in one 
 
 Christians point to several kinds of evidence in the New Testament.
 
-- **Passages that name the three together.** The commission at the end of the Gospel of Matthew speaks of one name in which Christians are baptized, and the letter of Paul to the Corinthians ends with a blessing that names the three:
+- **Passages that name the three together.** The commission at the end of the Gospel of Matthew speaks of one name in which Christians are baptized, and the letter of [Paul](/historical-figures-and-councils/paul-the-apostle/) to the Corinthians ends with a blessing that names the three:
 
   > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
   >

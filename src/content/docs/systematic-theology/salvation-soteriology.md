@@ -22,7 +22,7 @@ The Bible speaks of salvation in the past, present, and future, and in physical 
 >
 > Acts 16:30-31 (BSB)
 
-Paul states that salvation involves confessing Christ and believing in his resurrection:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) states that salvation involves confessing Christ and believing in his resurrection:
 
 > that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved. For with your heart you believe and are justified, and with your mouth you confess and are saved.
 >

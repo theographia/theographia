@@ -20,7 +20,7 @@ The restorationist impulse rests on two convictions. The first is that the New T
 >
 > Acts 2:42 (BSB)
 
-Restorationists also appeal to the prayer of Jesus for the unity of his followers, and many movements began as attempts to end Christian division by returning to what they took to be the common ground of the first church:
+Restorationists also appeal to the prayer of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) for the unity of his followers, and many movements began as attempts to end Christian division by returning to what they took to be the common ground of the first church:
 
 > I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message, that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me.
 >

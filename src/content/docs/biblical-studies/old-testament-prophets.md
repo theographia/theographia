@@ -84,7 +84,7 @@ The prophets of the books are placed by the books themselves in particular reign
 
 Because the books preserve the words of prophets over several centuries, and because they were edited and arranged by later hands, scholars study both the prophets as historical persons and the books as the shaped works that the communities of faith received. Joseph Blenkinsopp's *A History of Prophecy in Israel* and Marvin Sweeney's *The Prophetic Literature* are standard introductions to these questions, and Abraham Joshua Heschel's *The Prophets* is a classic Jewish study of the prophets' message and their sense of God's concern for human life.
 
-**Reception.** In Judaism, readings from the prophets, called the *haftarah*, are read in the synagogue after the weekly reading from the Torah. The New Testament quotes the prophets frequently and reads them in relation to Jesus, who is said to have taught that the Scriptures, including the Prophets, speak about him:
+**Reception.** In Judaism, readings from the prophets, called the *haftarah*, are read in the synagogue after the weekly reading from the Torah. The New Testament quotes the prophets frequently and reads them in relation to [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), who is said to have taught that the Scriptures, including the Prophets, speak about him:
 
 > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
 >

@@ -33,7 +33,7 @@ Most accounts of interpretation include several steps, though writers divide the
 5. **Relating the passage to the wider canon.** Traditions that treat the Bible as one book read each passage in relation to the rest of Scripture.
 6. **Applying the text.** Interpreters in the church, as a rule, ask what the text means for faith and life, though traditions differ about how application relates to interpretation.
 
-A well-known [New Testament](/biblical-studies/new-testament/) passage shows the difficulty of understanding the text and the risk of misreading it. The author of 2 Peter, speaking of the letters of Paul, writes:
+A well-known [New Testament](/biblical-studies/new-testament/) passage shows the difficulty of understanding the text and the risk of misreading it. The author of 2 Peter, speaking of the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), writes:
 
 > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
 >
@@ -53,7 +53,7 @@ The New Testament itself uses several of these. In the letter to the Galatians, 
 >
 > Galatians 4:24 (BSB)
 
-In the Gospel of Luke, the risen Jesus is said to have read the whole of the Old Testament as pointing to himself, a pattern that the church has followed in many of its readings:
+In the Gospel of Luke, the risen [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) is said to have read the whole of the Old Testament as pointing to himself, a pattern that the church has followed in many of its readings:
 
 > And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.
 >

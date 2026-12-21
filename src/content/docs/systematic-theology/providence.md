@@ -16,7 +16,7 @@ This article describes the biblical basis, the main terms, the history, and the 
 
 ### Providence in the Bible
 
-The word "providence" is not a common biblical term. The teaching rests on the many passages in which God is said to care for creatures, to rule over nations, and to bring about his purposes through human actions. Several are central. Jesus speaks of the Father's care for the least of creatures:
+The word "providence" is not a common biblical term. The teaching rests on the many passages in which God is said to care for creatures, to rule over nations, and to bring about his purposes through human actions. Several are central. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) speaks of the Father's care for the least of creatures:
 
 > Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father. And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows.
 >
@@ -34,7 +34,7 @@ Proverbs sets human planning alongside divine direction:
 >
 > Proverbs 16:9 (BSB)
 
-Paul speaks of God's purpose in the lives of believers and in the whole of history:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of God's purpose in the lives of believers and in the whole of history:
 
 > And we know that God works all things together for the good of those who love Him, who are called according to His purpose.
 >
@@ -91,7 +91,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 **The Middle Ages.** Thomas Aquinas treated providence in the first part of the *Summa Theologica*, discussing God's plan for all things and the government of the world through created causes. Medieval writers developed the distinction of primary and secondary causes and the account of how God can act in an event that is also the act of a creature.[^aquinas-summa]
 
-**The Reformation.** Luther and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk]
+**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk]
 
 **The modern period.** The Enlightenment brought a view, called deism, that God made the world and does not intervene in it. The earthquake of Lisbon in 1755 raised in an acute form the question of how a good God could govern a world with such disasters. The rise of modern science, and in particular the theory of evolution, prompted new discussion of how God acts in nature. In the twentieth century, the events of the two world wars and the Holocaust led many theologians to rethink the doctrine. Karl Barth treated providence within his doctrine of creation, as God's faithful accompaniment of creatures in the light of Christ. Process, open, and liberation theologies offered new accounts, which the traditions have criticized and discussed.[^odcc]
 

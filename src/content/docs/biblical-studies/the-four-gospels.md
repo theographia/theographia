@@ -63,7 +63,7 @@ The relation of John to the Synoptics is also discussed. Some scholars hold that
 
 ### Authorship, date, and setting
 
-The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of Paul, and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
+The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
 
 ### Oral tradition and sources
 

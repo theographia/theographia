@@ -30,7 +30,7 @@ He came to see "the righteousness of God" as the righteousness that God gives to
 
 ### The Ninety-Five Theses and the break with Rome
 
-In 1517 the Dominican preacher Johann Tetzel was selling a special indulgence in territories near Wittenberg. The money was to help to pay for the rebuilding of St. Peter's in Rome and to meet the debts of Archbishop Albrecht of Mainz. Luther, who thought that the sale led people to false confidence, wrote to Albrecht on 31 October 1517 and sent him a list of ninety-five theses for debate. Tradition holds that Luther posted them on the door of the castle church in Wittenberg, but historians are uncertain that this occurred as told. The first thesis takes its starting point from the words of Jesus:
+In 1517 the Dominican preacher Johann Tetzel was selling a special indulgence in territories near Wittenberg. The money was to help to pay for the rebuilding of St. Peter's in Rome and to meet the debts of Archbishop Albrecht of Mainz. Luther, who thought that the sale led people to false confidence, wrote to Albrecht on 31 October 1517 and sent him a list of ninety-five theses for debate. Tradition holds that Luther posted them on the door of the castle church in Wittenberg, but historians are uncertain that this occurred as told. The first thesis takes its starting point from the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”
 >
