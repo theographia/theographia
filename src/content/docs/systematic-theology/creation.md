@@ -50,7 +50,7 @@ The creation account in Genesis says repeatedly that what God made was good, and
 >
 > Genesis 1:31 (BSB)
 
-Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to sin and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the sacraments, and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
+Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to sin and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the [sacraments](/systematic-theology/sacraments-and-ordinances/), and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
 
 ### The distinction between Creator and creature
 
@@ -80,19 +80,19 @@ On this view, the final hope of Christians is the renewal of creation and not si
 
 Christians interpret the Genesis accounts in different ways. The following positions are described as their adherents would state them.
 
-- **Young-earth creationism** holds that the Genesis account is a historical record that the world was created in six ordinary days, a few thousand years ago, and that the findings of modern geology and biology that point to a much older earth and to common descent are mistaken. It is held by many conservative Protestants.
+- **Young-earth creationism** holds that the Genesis account is a historical record that the world was created in six ordinary days, a few thousand years ago, and that the findings of modern geology and biology that point to a much older earth and to common descent are mistaken. It is held by many conservative [Protestants](/denominations-and-traditions/protestant-christianity/).
 - **Old-earth creationism** accepts that the earth and universe are billions of years old but holds that God acted directly in creating the major kinds of living things. Its proponents read the "days" of Genesis as long periods or as a literary framework.
-- **Evolutionary creation** (also called theistic evolution) holds that God created through the processes that science describes, including evolution, and that the Genesis accounts convey theological truth about God, humanity, and the world without being a scientific account. It is held by many Catholic, Orthodox, and Protestant theologians and scientists, and is compatible with the teaching of several churches.
+- **Evolutionary creation** (also called theistic evolution) holds that God created through the processes that science describes, including evolution, and that the Genesis accounts convey theological truth about God, humanity, and the world without being a scientific account. It is held by many [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and Protestant theologians and scientists, and is compatible with the teaching of several churches.
 - **Intelligent design** holds that some features of the natural world are best explained by the action of an intelligent cause. It is controversial; most scientific bodies do not regard it as science, and some Christians also reject it on theological or scientific grounds.
 - **Literary and ancient Near Eastern readings** interpret Genesis in the light of the literature of the ancient world, as a theological account that responds to the creation stories of Israel's neighbors, and not as a report of events.
 
-Christians who hold these views are in dialogue within and among the churches. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) holds that the teaching of the faith about creation is not in conflict with the findings of science, and the Orthodox churches likewise do not hold a single position on how Genesis is to be read in relation to science. The scientific consensus on the age of the earth and on evolution is the settled position of the relevant sciences, and the question for the theological traditions is how to relate it to Scripture and doctrine.
+Christians who hold these views are in dialogue within and among the churches. The Catholic Church holds that the teaching of the faith about creation is not in conflict with the findings of science, and the Orthodox churches likewise do not hold a single position on how Genesis is to be read in relation to science. The scientific consensus on the age of the earth and on evolution is the settled position of the relevant sciences, and the question for the theological traditions is how to relate it to Scripture and doctrine.
 
 ### Disputed questions
 
 1. **How to read Genesis 1-3.** The positions above differ on genre, on historical claims, and on how to relate the text to science.
 2. **Creation from nothing.** Whether it is taught in Scripture directly or is a development, and how it is related to modern cosmology, is discussed.
-3. **Human origins.** How to understand the first human beings, the fall, and original sin in light of the evidence of human evolution is discussed in several traditions.
+3. **Human origins.** How to understand the first human beings, the fall, and [original sin](/systematic-theology/sin/) in light of the evidence of human evolution is discussed in several traditions.
 4. **Care for the earth.** Christians have differed on how the doctrine applies to the environment, and many hold that human beings are called to care for creation as stewards.
 5. **Animals and non-human creation.** Traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
 

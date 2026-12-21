@@ -8,9 +8,9 @@ id: "THG-0586"
 
 Jesus of Nazareth was a Jew of first-century Galilee who taught, gathered followers, and was crucified under the Roman governor Pontius Pilate. Christians confess him as the Messiah (the Christ), the Son of God, and the Lord, who rose from the dead and whose life, death, and resurrection are the center of the gospel. The Christian movement began with the proclamation of these claims, and its Scriptures, worship, and teaching all center on him.
 
-Jesus is also studied as a figure of history. Scholars of many convictions use the Gospels, other early Christian writings, and a few non-Christian references to ask what can be known about his life and teaching. There is broad agreement on some points, including that he lived, that he was baptized by John, that he taught and healed in Galilee and Judea, and that he was crucified under Pilate. There is wide disagreement about how much more can be known, about the reliability of the Gospels as sources, and about what the sources show regarding his identity and the resurrection.
+Jesus is also studied as a figure of history. Scholars of many convictions use the [Gospels](/biblical-studies/the-four-gospels/), other early Christian writings, and a few non-Christian references to ask what can be known about his life and teaching. There is broad agreement on some points, including that he lived, that he was baptized by John, that he taught and healed in Galilee and Judea, and that he was crucified under Pilate. There is wide disagreement about how much more can be known, about the reliability of the Gospels as sources, and about what the sources show regarding his identity and the resurrection.
 
-Jews and Muslims also have views of Jesus that differ from the Christian view. This article describes what Christians hold, what historians can say by their own methods, and where the main questions lie. It builds on [The Four Gospels](/biblical-studies/the-four-gospels/) and [New Testament](/biblical-studies/new-testament/).
+Jews and Muslims also have views of Jesus that differ from the Christian view. This article describes what Christians hold, what historians can say by their own methods, and where the main questions lie. It builds on The Four Gospels and [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -62,7 +62,7 @@ The Gospels and other sources report that Jesus was arrested in Jerusalem, tried
 >
 > Mark 10:45 (BSB)
 
-Christians hold that God raised Jesus from the dead on the third day and that he appeared to his followers. The resurrection is central to Christian faith, and the earliest Christian preaching proclaimed it. Historians can examine the evidence for the claims, such as the early tradition cited above and the accounts in the Gospels, and they can study the origin of the belief in the early church. They do not agree on how to explain it, and whether the resurrection occurred is a question that historical method alone does not settle. Christians hold that it did and treat it as an act of God. Others explain the belief in other ways, such as by visions or by the interpretation of the disciples' experiences, and Jews and Muslims do not accept the Christian claim that he was crucified and rose. This article states these positions and does not adjudicate between them.
+Christians hold that God raised Jesus from the dead on the third day and that he appeared to his followers. The resurrection is central to Christian faith, and the earliest Christian preaching proclaimed it. Historians can examine the evidence for the claims, such as the early tradition cited above and the accounts in the Gospels, and they can study the origin of the belief in the [early church](/church-history/early-christianity-first-third-centuries/). They do not agree on how to explain it, and whether the resurrection occurred is a question that historical method alone does not settle. Christians hold that it did and treat it as an act of God. Others explain the belief in other ways, such as by visions or by the interpretation of the disciples' experiences, and Jews and Muslims do not accept the Christian claim that he was crucified and rose. This article states these positions and does not adjudicate between them.
 
 ### How others understand Jesus
 
@@ -86,7 +86,7 @@ Since the eighteenth century, scholars have attempted to recover the "historical
 
 **Roman Judea and Galilee.** Jesus lived under the rule of Rome, in territories governed by local rulers and Roman officials. The time was one of political tension and of hope among many Jews for God's deliverance. The temple in Jerusalem was the center of worship.
 
-**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, creeds, and worship grew out of this proclamation, as described in the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).[^chadwick-early]
+**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, [creeds](/systematic-theology/creeds-of-the-early-church/), and worship grew out of this proclamation, as described in the article on Early Christianity (First–Third Centuries).[^chadwick-early]
 
 **Later reflection.** The church's reflection on the person of Jesus led to the confession that he is both God and human, as expressed in the councils of the fourth and fifth centuries and in the creeds. In art, music, and literature, Jesus has been represented in countless ways across cultures, and he has been understood and used in many different ways in history, sometimes for ends that his followers have since regretted.[^kelly-ecd][^chadwick-early]
 

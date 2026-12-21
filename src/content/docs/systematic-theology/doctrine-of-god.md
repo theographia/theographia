@@ -8,7 +8,7 @@ id: "THG-0045"
 
 The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and the church say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The last question has its own article, [Trinity](/systematic-theology/trinity/).
 
-Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in Jesus Christ. They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood: whether God is changeless, whether God can suffer, how God's knowledge of the future relates to human freedom, and how God's transcendence relates to God's presence in the world.
+Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood: whether God is changeless, whether God can suffer, how God's knowledge of the future relates to human freedom, and how God's transcendence relates to God's presence in the world.
 
 This article describes the main elements of the doctrine and the principal disagreements. It builds on [Christian Theology](/systematic-theology/christian-theology/) and, for how God is known at all, on [Revelation](/systematic-theology/revelation/).
 
@@ -16,7 +16,7 @@ This article describes the main elements of the doctrine and the principal disag
 
 ### Naming and speaking of God
 
-The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the early church and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures, and the traditions describe this in different terms.
+The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the [early church](/church-history/early-christianity-first-third-centuries/) and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures, and the traditions describe this in different terms.
 
 - **Analogy.** Western writers, especially Thomas Aquinas, taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
 - **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
@@ -71,13 +71,13 @@ Theologians describe God's character through attributes. Several schemes are use
 
 ### Divine simplicity and other classical themes
 
-Classical theism, the main line of thought in early and medieval Christianity, describes God as simple (not composed of parts), changeless, without passions as creatures have them (*impassible*), and independent of the world, while also free, personal, and loving.[^erickson-ct] The doctrine of divine simplicity holds that God's attributes are not separate parts of God but are all identical with God's being, and it has been central in Catholic, Orthodox, and many Protestant accounts, though it has also been criticized.
+Classical theism, the main line of thought in early and medieval Christianity, describes God as simple (not composed of parts), changeless, without passions as creatures have them (*impassible*), and independent of the world, while also free, personal, and loving.[^erickson-ct] The doctrine of divine simplicity holds that God's attributes are not separate parts of God but are all identical with God's being, and it has been central in [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and many [Protestant](/denominations-and-traditions/protestant-christianity/) accounts, though it has also been criticized.
 
 ### Eastern and Western emphases
 
 - **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The First Vatican Council taught that God is one, eternal, immense, and without change, creator of all.
 - **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with Gregory Palamas in the fourteenth century.
-- **Reformed and Lutheran theology** stress the sovereignty and majesty of God, and God's righteousness and grace. The Reformed tradition has developed detailed accounts of God's decrees and providence, and Lutheran theology has stressed the hidden and the revealed God and the cross as the place where God is known.
+- **Reformed and Lutheran theology** stress the sovereignty and majesty of God, and God's righteousness and grace. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition has developed detailed accounts of God's decrees and providence, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology has stressed the hidden and the revealed God and the cross as the place where God is known.
 - **Wesleyan and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.
 
 ### Contemporary discussions

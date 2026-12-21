@@ -16,7 +16,7 @@ APPLY = '--apply' in sys.argv
 ALIASES = json.load(open('src/data/link-aliases.json', encoding='utf-8'))  # {"Phrase": "/division/slug/"}
 GENERIC = {'Revelation','Creation','Providence','Sin','Grace','Salvation','Election','Covenant','Justification',
            'Atonement','Incarnation','Sacraments','Poetry','Prophets','Pentateuch','Acts'}
-BAD_AFTER = r'\s+(?:King|Jr|Sr\b|Wesley|Mack|VI|III|II|IV|the Great|Kuhn|Tillich|Bunyan|ben Sira|Barabbas|Justus|Christ|the Son of Sirach)'
+BAD_AFTER = r'\s+(?:King|Jr|Sr\b|Wesley|Mack|VI|III|II|IV|the Great|Kuhn|Tillich|Bunyan|ben Sira|Barabbas|Justus|the Son of Sirach)'
 BAD_BEFORE = r'(?:Saint|St\.?|Pope|Martin|John|Society of|Wisdom of|Christ|Lord|Church of|Father|Brother)\s+$'
 arts = {}
 for f in glob.glob('src/content/docs/*/*.md'):
@@ -25,13 +25,14 @@ for f in glob.glob('src/content/docs/*/*.md'):
     m = re.search(r'^title:\s*"?(.*?)"?\s*$', t, re.M)
     d, s = f.split('/')[-2], f.split('/')[-1][:-3]
     arts[f] = dict(title=m.group(1), url=f'/{d}/{s}/', text=t)
-targets = []  # (phrase, url, source_file)
+targets = {}  # url -> list of (phrase, skip_after_regex)
 for f, a in arts.items():
     t = a['title']; short = re.sub(r'\s*\(.*?\)', '', t).strip()
     for nm in dict.fromkeys([t, short]):
-        if len(nm) >= 6 and nm not in GENERIC: targets.append((nm, a['url']))
-for ph, url in ALIASES.items(): targets.append((ph, url))
-targets.sort(key=lambda x: -len(x[0]))
+        if len(nm) >= 6 and nm not in GENERIC: targets.setdefault(a['url'], []).append((nm, None, None))
+for ph, v in ALIASES.items():
+    url, skip, skipb = (v, None, None) if isinstance(v, str) else (v[0], v[1], v[2] if len(v) > 2 else None)
+    targets.setdefault(url, []).append((ph, skip, skipb))
 live = {a['url'] for a in arts.values()}
 total = 0; changed = 0
 for f, a in sorted(arts.items()):
@@ -40,21 +41,54 @@ for f, a in sorted(arts.items()):
     m = re.search(r'\n## (Key Scripture References|Related Articles|Selected Bibliography)', body_all)
     cut = m.start() if m else len(body_all)
     body, rest = body_all[:cut], body_all[cut:]
-    n = 0; done_urls = set()
-    for ph, url in targets:
-        if url == a['url'] or url not in live or url in done_urls or url in t or url in body: continue
-        new = []; done = False
+    n = 0
+    for url, phrases in targets.items():
+        if url == a['url'] or url not in live: continue
+        if url in t:
+            # Already linked somewhere. If the link sits at a later mention than the first plain mention of the same
+            # name, move it: unlink the later one and link the earlier one (first-mention rule).
+            lm = re.search(r'\[([^\]]+)\]\(' + re.escape(url) + r'\)', body)
+            if not lm or lm.group(1) not in [ph for ph, _, _ in phrases]: continue
+            head_part = body[:lm.start()]
+            best = None
+            for ph, skip, skipb in phrases:
+                for x in re.finditer(r'(?<![\w\[/\-*"“])' + re.escape(ph) + r'(?![\w\]\-*(\'’])', head_part):
+                    ls = head_part.rfind('\n', 0, x.start()) + 1
+                    ln = head_part[ls:head_part.find('\n', x.start()) if head_part.find('\n', x.start()) != -1 else len(head_part)]
+                    if ln.startswith(('#','>','|','[^','<')) or '(BSB)' in ln: continue
+                    off = x.start() - ls
+                    spans = [(y.start(), y.end()) for y in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|\*[^*]+\*', ln)]
+                    if any(s_ <= off < e for s_, e in spans): continue
+                    pre = ln[:off]
+                    if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue
+                    if re.match(BAD_AFTER, head_part[x.end():x.end()+40]) or re.search(BAD_BEFORE, pre): continue
+                    if skip and re.match(skip, body[x.end():x.end()+40]): continue
+                    if skipb and re.search(skipb, pre): continue
+                    if best is None or x.start() < best.start() or (x.start() == best.start() and len(x.group(0)) > len(best.group(0))): best = x
+                    break
+            if best:
+                body = body[:best.start()] + f'[{best.group(0)}]({url})' + body[best.end():lm.start()] + lm.group(1) + body[lm.end():]
+                n += 1
+            continue
+        done = False; new = []
         for ln in body.split('\n'):
             if done or ln.startswith(('#','>','|','[^','<')) or not ln.strip() or '(BSB)' in ln:
                 new.append(ln); continue
             spans = [(x.start(), x.end()) for x in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|\*[^*]+\*', ln)]
-            for x in re.finditer(r'(?<![\w\[/\-*"“])' + re.escape(ph) + r'(?![\w\]\-*(\'’])', ln):
-                if any(s <= x.start() < e for s, e in spans): continue
-                pre = ln[:x.start()]
-                if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue
-                if re.match(BAD_AFTER, ln[x.end():]) or re.search(BAD_BEFORE, pre): continue
-                ln = pre + f'[{x.group(0)}]({url})' + ln[x.end():]
-                done = True; n += 1; done_urls.add(url); break
+            best = None
+            for ph, skip, skipb in phrases:
+                for x in re.finditer(r'(?<![\w\[/\-*"“])' + re.escape(ph) + r'(?![\w\]\-*(\'’])', ln):
+                    if any(s_ <= x.start() < e for s_, e in spans): continue
+                    pre = ln[:x.start()]
+                    if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue
+                    if re.match(BAD_AFTER, ln[x.end():]) or re.search(BAD_BEFORE, pre): continue
+                    if skip and re.match(skip, ln[x.end():]): continue
+                    if skipb and re.search(skipb, pre): continue
+                    if best is None or x.start() < best.start() or (x.start() == best.start() and len(x.group(0)) > len(best.group(0))): best = x
+                    break
+            if best:
+                ln = ln[:best.start()] + f'[{best.group(0)}]({url})' + ln[best.end():]
+                done = True; n += 1
             new.append(ln)
         body = '\n'.join(new)
     if n:

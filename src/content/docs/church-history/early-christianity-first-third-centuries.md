@@ -16,7 +16,7 @@ This article gives an outline of the period and notes the main points of discuss
 
 ### Sources
 
-- **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the Gospels, and the book of Acts, which tells of the church's early spread.
+- **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the book of Acts, which tells of the church's early spread.
 - **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as Clement of Rome and Ignatius of Antioch, are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
 - **Outside sources.** A few Roman and Jewish writers refer to Christians, and inscriptions and archaeological remains give further evidence of Christian life.
 
@@ -58,7 +58,7 @@ Traditions differ about how the Lord's Supper was understood and celebrated in t
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. Catholic, Orthodox, and some Protestant churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.[^chadwick-early][^chc1]
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.[^chadwick-early][^chc1]
 
 ### Christians and the Roman Empire
 

@@ -6,7 +6,7 @@ id: "THG-0340"
 
 ## Quick Summary
 
-The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of Jesus in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/) and to the life and teaching of the first churches. It consists of four Gospels, the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), twenty-one letters, and the book of Revelation.
+The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of Jesus of Nazareth and to the life and teaching of the first churches. It consists of [four Gospels](/biblical-studies/the-four-gospels/), the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), twenty-one letters, and the book of Revelation.
 
 Christians receive the New Testament as Scripture alongside the [Old Testament](/biblical-studies/old-testament-hebrew-bible/). Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
 
@@ -30,7 +30,7 @@ The New Testament was written in Koine Greek, the common Greek of the eastern Me
   >
   > John 20:30-31 (BSB)
 
-- **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the early church from Jerusalem into the wider Roman world, with a focus on the apostles Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/).
+- **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the [early church](/church-history/early-christianity-first-third-centuries/) from Jerusalem into the wider Roman world, with a focus on the apostles Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/).
 - **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of the church. See [Pauline Letters](/biblical-studies/pauline-letters/).
 - **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in Asia Minor. It uses symbolic imagery and has been read in many ways.
 

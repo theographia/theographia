@@ -44,14 +44,14 @@ Proverbs sets human planning alongside divine direction:
 >
 > Ephesians 1:11 (BSB)
 
-Other passages, such as the Psalms that praise God for sustaining the creatures, the Book of Daniel with its account of God's rule over kingdoms, and the Book of Job with its questions about God's ways, bear on the same teaching. Christians read these texts differently. Romans 8:28 is translated and understood in more than one way, and the passages on predestination are interpreted differently by the Reformed, Lutheran, Catholic, Orthodox, and Arminian traditions.
+Other passages, such as the Psalms that praise God for sustaining the creatures, the Book of Daniel with its account of God's rule over kingdoms, and the Book of Job with its questions about God's ways, bear on the same teaching. Christians read these texts differently. Romans 8:28 is translated and understood in more than one way, and the passages on [predestination](/systematic-theology/election-and-predestination/) are interpreted differently by the [Reformed](/denominations-and-traditions/reformed-christianity/), [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and Arminian traditions.
 
 ### Terms and distinctions
 
 The tradition has developed a vocabulary that different churches use in different ways.
 
 - **Preservation (or conservation).** God keeps creatures in being at every moment. Most traditions hold that creation depends on God not only for its beginning but for its continuing existence.
-- **Concurrence (or cooperation).** God acts together with created causes in each event, so that the event is wholly the act of the creature and wholly the act of God, in different respects. Thomas Aquinas and many later Catholic and Protestant theologians taught this in different forms. It is rejected or qualified by some theologians who think it makes God too directly the cause of every act.
+- **Concurrence (or cooperation).** God acts together with created causes in each event, so that the event is wholly the act of the creature and wholly the act of God, in different respects. Thomas Aquinas and many later Catholic and [Protestant](/denominations-and-traditions/protestant-christianity/) theologians taught this in different forms. It is rejected or qualified by some theologians who think it makes God too directly the cause of every act.
 - **Governance.** God directs all things to the ends that he has chosen.
 - **General and special providence.** General providence is God's care of the world as a whole, and special providence is God's particular care for persons, for the church, and for his people.
 - **Primary and secondary causes.** A tradition going back to the medieval scholastics distinguishes God as the first cause from the created causes through which he acts. The terms are used to say that God's action does not replace the ordinary working of nature and of human choice.
@@ -87,7 +87,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 **The ancient world.** Greek philosophy spoke of *pronoia*, the forethought of the divine mind that orders the world. The Stoics taught that a rational providence governs all things, and the Epicureans denied that the gods are concerned with the world. Early Christian writers took over the language of providence and set it within the biblical account of a personal Creator. They defended it against views that the world is ruled by fate or by the stars, and against the view of some Gnostic teachers that the material world is the work of a lesser power.[^odcc]
 
-**The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and Augustine wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the Middle Ages.[^kelly-ecd]
+**The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and Augustine wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the [Middle Ages](/church-history/medieval-christianity/).[^kelly-ecd]
 
 **The Middle Ages.** Thomas Aquinas treated providence in the first part of the *Summa Theologica*, discussing God's plan for all things and the government of the world through created causes. Medieval writers developed the distinction of primary and secondary causes and the account of how God can act in an event that is also the act of a creature.[^aquinas-summa]
 

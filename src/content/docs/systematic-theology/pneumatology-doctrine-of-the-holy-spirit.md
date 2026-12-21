@@ -8,9 +8,9 @@ id: "THG-0101"
 
 Pneumatology is the part of Christian theology that treats the Holy Spirit: who the Spirit is, how the Spirit is related to the Father and the Son, and what the Spirit does in creation, in the church, and in the lives of believers. The name comes from the Greek *pneuma*, which means breath, wind, or spirit.
 
-The historic churches confess the Holy Spirit as the third person of the Trinity, worshiped and glorified together with the Father and the Son. The great majority of Christians hold this, and they differ on how the Spirit is related to the Son within the life of God, on how the Spirit works through the church and its sacraments, and on how far the Spirit's gifts are to be expected in ordinary church life today.
+The historic churches confess the Holy Spirit as the third person of the [Trinity](/systematic-theology/trinity/), worshiped and glorified together with the Father and the Son. The great majority of Christians hold this, and they differ on how the Spirit is related to the Son within the life of God, on how the Spirit works through the church and its [sacraments](/systematic-theology/sacraments-and-ordinances/), and on how far the Spirit's gifts are to be expected in ordinary church life today.
 
-This article describes the biblical witness, the main points of doctrine, the history of the debates, and the positions of the major traditions. It presupposes [Christian Theology](/systematic-theology/christian-theology/) and the article on the [Trinity](/systematic-theology/trinity/).
+This article describes the biblical witness, the main points of doctrine, the history of the debates, and the positions of the major traditions. It presupposes [Christian Theology](/systematic-theology/christian-theology/) and the article on the Trinity.
 
 ## Core Concepts
 
@@ -54,7 +54,7 @@ The Nicene Creed in its later form, associated with the Council of Constantinopl
 
 ### The Filioque
 
-The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the Catholic and most Protestant churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox][^odcc]
+The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and most [Protestant](/denominations-and-traditions/protestant-christianity/) churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox][^odcc]
 
 ### The work of the Spirit
 
@@ -79,7 +79,7 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.[^ware-orthodox]
 
-**The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical Reformation groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
+**The Reformation.** The Reformers stressed the Spirit's work through the word, with Calvin giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
 
 **Revival and Pentecostalism.** Wesleyan and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.[^odcc]
 
