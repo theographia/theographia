@@ -983,5 +983,206 @@
 		"url": "https://www.ccel.org/ccel/wesley/journal.html",
 		"expect": "Journal of John Wesley",
 		"note": "Public-domain edition of Wesley's journal. Quotations used in articles were checked word for word with the Christian Open Library. The page check only proves the CCEL work page loads."
+	},
+	{
+		"id": "hughes-reviving",
+		"kind": "book",
+		"who": "Hughes, Richard T.",
+		"title": "Reviving the Ancient Faith: The Story of Churches of Christ in America",
+		"publisher": "Eerdmans",
+		"year": "1996",
+		"isbn": "9780802840868",
+		"note": "A history of the Churches of Christ within the wider Stone-Campbell movement."
+	},
+	{
+		"id": "hatch-democratization",
+		"kind": "book",
+		"who": "Hatch, Nathan O.",
+		"title": "The Democratization of American Christianity",
+		"publisher": "Yale University Press",
+		"year": "1989",
+		"isbn": "9780300044706"
+	},
+	{
+		"id": "foster-encyclopedia-sc",
+		"kind": "book",
+		"who": "Foster, Douglas A., et al., eds.",
+		"title": "The Encyclopedia of the Stone-Campbell Movement",
+		"publisher": "Eerdmans",
+		"year": "2004",
+		"isbn": "9780802838988",
+		"note": "Covers the Christian Church (Disciples of Christ), the Christian Churches/Churches of Christ, and the Churches of Christ."
+	},
+	{
+		"id": "shipps-mormonism",
+		"kind": "book",
+		"who": "Shipps, Jan",
+		"title": "Mormonism: The Story of a New Religious Tradition",
+		"publisher": "University of Illinois Press",
+		"year": "1985",
+		"isbn": "9780252011597"
+	},
+	{
+		"id": "penton-apocalypse",
+		"kind": "book",
+		"who": "Penton, M. James",
+		"title": "Apocalypse Delayed: The Story of Jehovah's Witnesses",
+		"publisher": "University of Toronto Press",
+		"year": "1985",
+		"isbn": "9780802025401",
+		"note": "First edition; later editions exist. Confirm the edition from the title page before citing."
+	},
+	{
+		"id": "bushman-joseph-smith",
+		"kind": "book",
+		"who": "Bushman, Richard Lyman",
+		"title": "Joseph Smith: Rough Stone Rolling",
+		"publisher": "Alfred A. Knopf",
+		"year": "2006",
+		"isbn": "9781400042708",
+		"note": "The catalog date is a printing; the work first appeared in 2005."
+	},
+	{
+		"id": "fitzmyer-acts",
+		"kind": "book",
+		"who": "Fitzmyer, Joseph A.",
+		"title": "The Acts of the Apostles: A New Translation with Introduction and Commentary",
+		"publisher": "Doubleday",
+		"year": "1998",
+		"isbn": "9780385490207",
+		"note": "Anchor Bible, vol. 31."
+	},
+	{
+		"id": "johnson-acts",
+		"kind": "book",
+		"who": "Johnson, Luke Timothy",
+		"title": "The Acts of the Apostles",
+		"publisher": "Liturgical Press",
+		"year": "2006",
+		"isbn": "9780814659687",
+		"note": "Sacra Pagina series, vol. 5; first published in 1992. The catalog record is for a later printing."
+	},
+	{
+		"id": "keener-acts1",
+		"kind": "book",
+		"who": "Keener, Craig S.",
+		"title": "Acts: An Exegetical Commentary, vol. 1: Introduction and 1:1-2:47",
+		"publisher": "Baker Academic",
+		"year": "2012",
+		"isbn": "9780801048364",
+		"note": "First of four volumes (2012-2015). Other volumes not verified."
+	},
+	{
+		"id": "hemer-acts",
+		"kind": "book",
+		"who": "Hemer, Colin J.",
+		"title": "The Book of Acts in the Setting of Hellenistic History",
+		"publisher": "J. C. B. Mohr (Paul Siebeck)",
+		"year": "1989",
+		"isbn": "9783161454516",
+		"note": "Edited by Conrad H. Gempf."
+	},
+	{
+		"id": "wright-paul",
+		"kind": "book",
+		"who": "Wright, N. T.",
+		"title": "Paul: A Biography",
+		"publisher": "HarperCollins Publishers",
+		"year": "2018",
+		"isbn": "9780062198273",
+		"note": "The catalog record names HarperCollins Publishers; the book appeared under the HarperOne imprint."
+	},
+	{
+		"id": "stendahl-paul",
+		"kind": "book",
+		"who": "Stendahl, Krister",
+		"title": "Paul Among Jews and Gentiles, and Other Essays",
+		"publisher": "Fortress Press",
+		"year": "1976",
+		"isbn": "9780800612245"
+	},
+	{
+		"id": "barclay-gift",
+		"kind": "book",
+		"who": "Barclay, John M. G.",
+		"title": "Paul and the Gift",
+		"publisher": "Eerdmans",
+		"year": "2015",
+		"isbn": "9780802868893"
+	},
+	{
+		"id": "brown-augustine",
+		"kind": "book",
+		"who": "Brown, Peter",
+		"title": "Augustine of Hippo: A Biography",
+		"publisher": "Faber and Faber",
+		"year": "2000",
+		"isbn": "9780571204953",
+		"note": "New edition with an epilogue; first published in 1967. The University of California Press issued the same edition in the United States."
+	},
+	{
+		"id": "chadwick-augustine",
+		"kind": "book",
+		"who": "Chadwick, Henry",
+		"title": "Augustine: A Very Short Introduction",
+		"publisher": "Oxford University Press",
+		"year": "2001",
+		"isbn": "9780192854520"
+	},
+	{
+		"id": "fitzgerald-augustine",
+		"kind": "book",
+		"who": "Fitzgerald, Allan D., and John C. Cavadini, eds.",
+		"title": "Augustine through the Ages: An Encyclopedia",
+		"publisher": "Eerdmans",
+		"year": "1999",
+		"isbn": "9780802838438"
+	},
+	{
+		"id": "oberman-luther",
+		"kind": "book",
+		"who": "Oberman, Heiko A.",
+		"title": "Luther: Man between God and the Devil",
+		"publisher": "Yale University Press",
+		"year": "1989",
+		"isbn": "9780300037944",
+		"note": "Translated by Eileen Walliser-Schwarzbart."
+	},
+	{
+		"id": "brecht-luther1",
+		"kind": "book",
+		"who": "Brecht, Martin",
+		"title": "Martin Luther, vol. 1: His Road to Reformation, 1483-1521",
+		"publisher": "Fortress Press",
+		"year": "1985",
+		"isbn": "9780800624637",
+		"note": "First of three volumes (1985-1993), translated by James L. Schaaf. Other volumes not verified."
+	},
+	{
+		"id": "augustine-confessions-ccel",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "The Confessions and Letters of St. Augustine (Nicene and Post-Nicene Fathers, 1st series, vol. 1; Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/npnf101.html",
+		"expect": "Confessions and Letters of St. Augustine",
+		"note": "Public-domain English translation; use for what Augustine wrote, not for current scholarship."
+	},
+	{
+		"id": "augustine-cityofgod-ccel",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "St. Augustine's City of God and Christian Doctrine (Nicene and Post-Nicene Fathers, 1st series, vol. 2; Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/npnf102.html",
+		"expect": "City of God and Christian",
+		"note": "Public-domain English translation; use for what Augustine wrote, not for current scholarship."
+	},
+	{
+		"id": "augustine-antipelagian-ccel",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "St. Augustine: Anti-Pelagian Writings (Nicene and Post-Nicene Fathers, 1st series, vol. 5; Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/npnf105.html",
+		"expect": "Anti-Pelagian Writings",
+		"note": "Public-domain English translation; use for what Augustine wrote, not for current scholarship."
 	}
 ]

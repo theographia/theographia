@@ -1,0 +1,170 @@
+---
+title: Paul the Apostle
+description: An introduction to Paul the Apostle, the Jewish teacher from Tarsus who became the leading missionary to the gentiles and the author of the earliest Christian writings, covering his life, his letters and their themes, the debates over how to read him, and his place in the history of Christianity.
+id: "THG-0587"
+---
+
+## Quick Summary
+
+Paul, also called Saul, was a Jew from Tarsus in Asia Minor who was trained as a Pharisee and at first opposed the followers of Jesus. After an experience that he understood as the appearance of the risen Jesus, he became an apostle and carried the message about Jesus to non-Jewish peoples around the eastern Mediterranean. He founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are accepted by nearly all scholars as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, salvation, the church, and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the New Testament.[^dunn-paul][^fredriksen-paul][^wright-paul]
+
+This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and [New Testament](/biblical-studies/new-testament/), and it presents each tradition's reading on its own terms while separating what the churches teach from what historians can show.
+
+## Core Concepts
+
+### Sources
+
+There are two sources for the life of Paul. The first is his own letters, in which he speaks of his past, his work, and his convictions. The second is the book of Acts, which gives a narrative of his career from his first appearance at the stoning of Stephen to his arrival in Rome. Historians generally give the letters priority, since Paul wrote them himself, and they use Acts with care, as a later account by an author with his own purposes. The two sources agree on the main outline and differ in details, such as the number and the dates of his visits to Jerusalem. The article on the [Pauline Letters](/biblical-studies/pauline-letters/) describes the letters and the debate over which are by Paul himself, and the article on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) discusses the book.[^fredriksen-paul][^dunn-paul]
+
+### Life before his call
+
+Paul describes his background in one of his letters:
+
+> circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin; a Hebrew of Hebrews; as to the law, a Pharisee; as to zeal, persecuting the church; as to righteousness in the law, faultless.
+>
+> Philippians 3:5-6 (BSB)
+
+Acts adds that he was born in Tarsus, a city in what is now southern Turkey, that he was educated in Jerusalem, and that he held Roman citizenship (Acts 21:39; 22:3, 25-28). His letters do not mention Roman citizenship, and some scholars doubt it, while others accept it. He bore the Hebrew name Saul and the Latin name Paul, and in his letters he uses only the second. He worked at a trade, which Acts describes as tentmaking, and he supported himself by it during parts of his mission.[^fredriksen-paul][^wright-paul]
+
+### The call
+
+The experience that changed his life is described by Paul in his letters and, in three accounts, in Acts. Paul speaks of it briefly and as a revelation from God:
+
+> But when God, who set me apart from my mother’s womb and called me by His grace, was pleased to reveal His Son in me so that I might preach Him among the Gentiles, I did not rush to consult with flesh and blood,
+>
+> Galatians 1:15-16 (BSB)
+
+Acts tells of a journey to Damascus to arrest believers there:
+
+> As Saul drew near to Damascus on his journey, suddenly a light from heaven flashed around him. He fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute Me?” “Who are You, Lord?” Saul asked. “I am Jesus, whom you are persecuting,” He replied. “Now get up and go into the city, and you will be told what you must do.”
+>
+> Acts 9:3-6 (BSB)
+
+In the letters he lists the risen Jesus's appearance to himself with those to Peter and the others, and he counts himself an apostle on that ground (1 Corinthians 15:8-10; 9:1). Christian tradition has commonly spoken of this event as the conversion of Paul. Many modern scholars prefer to speak of a call or commission, since Paul did not leave the God of Israel and says that he was set apart to preach to the gentiles, as the prophets were called. How far the event should be called a conversion, and what it meant for his view of the law and of his earlier life, is among the most discussed questions about him.[^stendahl-paul][^dunn-paul]
+
+### His work
+
+After his call Paul went to Arabia and returned to Damascus, and then, after three years, visited Peter in Jerusalem (Galatians 1:17-18). He worked for a time in Syria and Cilicia and then, with Barnabas, from the church at Antioch. His main work, over about fifteen to twenty years, was the founding of congregations in cities of Galatia, Macedonia, Achaia, and the province of Asia, among them Philippi, Thessalonica, Corinth, and Ephesus. The narrative of Acts is conventionally divided into three journeys. He supported his churches by letters, by visits, and by messengers, and he organized a collection of money from the gentile churches for the poor among the believers in Jerusalem (Romans 15:25-27; 1 Corinthians 16:1-4; 2 Corinthians 8 and 9). He speaks of beatings, imprisonments, shipwreck, and danger (2 Corinthians 11:23-28). According to Acts he was arrested in Jerusalem, held in Caesarea, appealed to the emperor, and was sent to Rome, where the book leaves him preaching under guard. Church tradition, beginning with the late first-century *First Letter of Clement* and explicit by the second century, holds that he was put to death in Rome, in the time of Nero, in the 60s. <sup class="theo-needed">source needed</sup> The dates of events in his life are estimated from the letters and from fixed points in Acts, and they are approximate.[^wright-paul][^fredriksen-paul]
+
+### The gospel Paul preached
+
+Paul sums up the message in a passage in which he says that he received it and handed it on:
+
+> For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
+>
+> 1 Corinthians 15:3-5 (BSB)
+
+Many scholars regard this passage as a formula that Paul received from the earliest Christians, and so as a statement of what the movement believed within a few years of the death of Jesus.[^dunn-paul]
+
+### Main themes of his letters
+
+- **Christ crucified, risen, and Lord.** Paul's teaching centers on Jesus as the Messiah of Israel who died and rose and will return. He calls him Lord and Son of God, and he speaks of him in terms that the church later read as pointing to his divinity (see [Christology](/systematic-theology/christology/)).
+- **Adam and Christ.** In Romans 5 and in 1 Corinthians 15 he contrasts the first human, through whom sin and death came into the world, with Christ, through whom life comes. These passages have been basic to the doctrines of sin and of salvation (see [Sin](/systematic-theology/sin/)).
+- **Justification by faith.** In Romans and Galatians he argues that people are set right with God through faith in Christ and not through the works of the law:
+
+  > For we maintain that a man is justified by faith apart from works of the law.
+  >
+  > Romans 3:28 (BSB)
+
+  The meaning of this statement is the subject of one of the longest debates in Christian history (see [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/)).
+- **The Spirit.** Paul describes the Christian life as life in the Spirit, with the gifts of the Spirit given to the body of Christ (Romans 8; 1 Corinthians 12 to 14; Galatians 5).
+- **The church as one body.** Believers are united with Christ and with one another, across the divisions of the ancient world:
+
+  > There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.
+  >
+  > Galatians 3:28 (BSB)
+
+  Churches of all traditions cite this verse, and they differ on how it bears on the roles of women in the church and on other social questions (see [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)).
+- **Jews and gentiles.** Paul understood himself as the apostle to the gentiles, and he argued that gentile believers share in the blessings promised to Israel without becoming subject to the law of Moses. In Romans 9 to 11 he writes of the place of Israel in the purpose of God, and he affirms that God has not rejected his people.
+- **The end.** Paul expected the return of Christ and the resurrection of the dead, and in his earlier letters he seems to hope that it will come in his lifetime (1 Thessalonians 4; 1 Corinthians 15; see [Eschatology](/systematic-theology/eschatology/)).
+- **Conduct.** His letters give practical instruction on marriage, money, worship, relations with the authorities, and conflict, and they treat love as the greatest of the gifts (1 Corinthians 13).
+
+### Paul and Jesus
+
+Paul rarely quotes the teaching of Jesus, though he refers to it in a few places (for example, 1 Corinthians 7:10 and 11:23-26). Some scholars have thought that this means that he changed the message of Jesus and was in effect the founder of a new religion. Many scholars hold that Paul was a faithful interpreter of what the first believers taught about Jesus, as his own report that he received traditions from others suggests, while they recognize that he developed and applied it in new ways to the question of the gentiles. In the usual view the letters and the Gospels were written independently of each other, so each offers separate evidence (see [The Four Gospels](/biblical-studies/the-four-gospels/)).[^dunn-paul][^wright-paul]
+
+### Ways of reading Paul
+
+How Paul has been understood has changed over time, and the main readings are not all in agreement.
+
+- **The Catholic and Orthodox readings.** Catholic teaching reads Paul on faith and works as saying that faith is the beginning of a justification that makes a person righteous through grace and that is expressed in love. Orthodox writers, beginning with the Greek Fathers, have read Paul in terms of union with Christ and the healing and renewal of human nature, and they read Romans 5:12 as speaking of inherited death more than of inherited guilt. Catholic and Lutheran churches issued a Joint Declaration on the Doctrine of Justification in 1999, in which they stated a consensus on basic truths, so that the traditions are not presented only as opposed. <sup class="theo-needed">source needed</sup>
+- **The Reformation readings.** Martin Luther read Romans and Galatians as teaching that sinners are declared righteous by God through faith alone, apart from works, and that the law shows sin and drives a person to Christ. John Calvin and the Reformed tradition developed this teaching in their own way, and the later Protestant tradition has stressed Paul's doctrine of justification (see [Martin Luther](/historical-figures-and-councils/martin-luther/) and [Protestant Reformation](/church-history/protestant-reformation/)).
+- **The "introspective conscience."** The Swedish scholar Krister Stendahl argued in the 1960s and 1970s that the West, since Augustine and Luther, had read Paul as a man struggling with guilt, whereas Paul was a Jew who described himself as faultless under the law and whose main concern was the place of the gentiles. His view is widely discussed, and some scholars hold that he overstated the contrast. <sup class="theo-needed">source needed</sup>[^stendahl-paul]
+- **The "new perspective."** E. P. Sanders argued in 1977 that Judaism in Paul's time was a religion of grace in which people entered the covenant by God's election and kept the law to stay in it, and that Paul's objection to the law was not that Jews tried to earn salvation. James D. G. Dunn gave this approach its name, the "new perspective," and N. T. Wright has developed a form of it. They hold that Paul's talk of justification and of works of the law was chiefly, or in large part, about who belongs to the people of God, and that Jew and gentile are included together. Critics, many of them Lutheran and Reformed, reply that Paul's teaching also concerns the guilt of all people before God and the gift of righteousness, and that the new perspective underplays this. <sup class="theo-needed">source needed</sup>[^sanders-ppj][^dunn-paul][^wright-paul]
+- **Paul within Judaism.** Some scholars, among them Paula Fredriksen and a number of Jewish scholars, stress that Paul remained a Jew who thought of himself as called to bring the gentiles to the God of Israel, and that his arguments about the law apply to gentiles and not to Jews.[^fredriksen-paul]
+- **Paul and grace as gift.** John Barclay has argued that Paul's idea of grace is that of a gift given without regard to the worth of the receiver, though not a gift without expectations, and he compares the differing ways ancient Jewish and Greco-Roman sources understood gifts.[^barclay-gift]
+
+### Disputed questions
+
+1. **Which letters are by Paul?** Seven are accepted by almost all scholars, three are debated, and most critical scholars regard the pastoral letters as written after his death.
+2. **Conversion or call?** Whether Paul's experience should be called a conversion, and what changed in his understanding of the law, is debated.
+3. **What does justification mean?** Whether it is a declaration, a making righteous, or a statement about membership in God's people has divided the churches and scholars.
+4. **Paul and women.** Passages that speak of the roles of women, such as 1 Corinthians 14:34-35, are read differently by traditions and scholars, and some scholars regard some of them as later additions or as limited to their setting. Paul also names women as co-workers and leaders, as in Romans 16.
+5. **Paul and slavery.** Paul accepts the institution in places and in his letter to Philemon asks Philemon to receive Onesimus, traditionally understood as a runaway slave, as a brother. Readers disagree on what this shows, and the letters were used both to defend slavery and to oppose it.
+6. **Did Paul reach Spain?** He planned a mission to Spain (Romans 15:24), and some early writers suggest that he went, but the evidence is slight.
+
+## Historical Context
+
+**The first century.** Paul lived in the Judaism of the Second Temple period and in the Greek-speaking cities of the Roman Empire, which gave him a Jewish education and a Greek language and rhetoric. The movement he joined was Jewish in its beginnings, and the question of whether gentiles could join without keeping the law was one of the first major questions it faced (see [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).
+
+**The early church.** Paul's letters were collected within a generation or two of his death. A later letter in the New Testament speaks of them alongside other writings, and says that some things in them are hard to understand (2 Peter 3:15-16). In the second century Marcion made Paul the only apostle he accepted and rejected the Old Testament as Christian Scripture, and the church rejected both choices while keeping the letters of Paul within a wider canon (see [Biblical Canon](/biblical-studies/biblical-canon/)). Writers of the third and fourth centuries, such as Origen and John Chrysostom, wrote commentaries and homilies on the letters, and Chrysostom's admiration of Paul has been long remembered in the East. <sup class="theo-needed">source needed</sup>
+
+**Augustine and the Middle Ages.** In the West the reading of Romans by Augustine, in his dispute with Pelagius, set the terms of later discussion of sin, grace, and free will (see [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)). Medieval theologians wrote commentaries on the letters, and Thomas Aquinas's commentaries on Paul are among his works.
+
+**The Reformation and after.** A disputed reading of Paul, above all of Romans and Galatians, was central to the Reformation. The Reformers presented it as a recovery of Paul's meaning, and their Catholic opponents as an innovation. Luther's account of coming to understand "the righteousness of God," dated variously between about 1513 and 1519, is traditionally a turning point, and the Roman Catholic Church answered at the Council of Trent (see [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)). John Wesley's religious experience in 1738 is associated with hearing Luther's preface to Romans read at a meeting in London, as his journal tells.[^wesley-journal] In the twentieth century Karl Barth's commentary on Romans, the critical work of scholars such as Rudolf Bultmann, and then the new perspective changed the study of Paul. Recent years have seen new attention to his Jewish setting and to his relationship to the Roman Empire, and to the relations of Christians and Jews. <sup class="theo-needed">source needed</sup>
+
+## Key Scripture References
+
+The passages below are among the most important for the life and thought of Paul. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Philippians 3:5-6.** Paul's account of his Jewish background.
+- **Acts 9:3-6.** The encounter on the road to Damascus.
+- **Galatians 1:15-16.** Paul's own account of his call.
+- **1 Corinthians 15:3-5.** The gospel he received and passed on.
+- **Romans 3:28.** Justification by faith apart from works of the law.
+- **Galatians 3:28.** Unity in Christ.
+- **Acts 22:3-21 and 26:9-23.** Paul's other accounts of his call.
+- **Romans 9 to 11.** The place of Israel in God's purpose.
+- **2 Corinthians 11:21-33.** Paul's account of his sufferings.
+- **Philemon.** The letter to a slave owner about his slave Onesimus.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
+- [Pauline Letters](/biblical-studies/pauline-letters/)
+- [Justification](/systematic-theology/justification/)
+
+## Selected Bibliography
+
+The works below are standard introductions and studies for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Biography**
+
+- Fredriksen, Paula. *Paul: The Pagans' Apostle*. New Haven: Yale University Press, 2018.
+- Wright, N. T. *Paul: A Biography*. HarperOne, 2018.
+
+**Theology of Paul**
+
+- Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
+- Barclay, John M. G. *Paul and the Gift*. Grand Rapids: Eerdmans, 2015.
+
+**Debates on how to read Paul**
+
+- Sanders, E. P. *Paul and Palestinian Judaism*. Minneapolis: 1517 Media, 2017 (first published by Fortress Press in 1977).
+- Stendahl, Krister. *Paul Among Jews and Gentiles, and Other Essays*. Philadelphia: Fortress Press, 1976.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
+[^fredriksen-paul]: Fredriksen, Paula. *Paul: The Pagans' Apostle*. New Haven: Yale University Press, 2018.
+[^wright-paul]: Wright, N. T. *Paul: A Biography*. HarperOne, 2018.
+[^stendahl-paul]: Stendahl, Krister. *Paul Among Jews and Gentiles, and Other Essays*. Philadelphia: Fortress Press, 1976.
+[^sanders-ppj]: Sanders, E. P. *Paul and Palestinian Judaism*. Minneapolis: 1517 Media, 2017.
+[^barclay-gift]: Barclay, John M. G. *Paul and the Gift*. Grand Rapids: Eerdmans, 2015.
+[^wesley-journal]: Wesley, John. *The Journal of John Wesley*. Christian Classics Ethereal Library.

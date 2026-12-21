@@ -106,7 +106,7 @@ The passages below are among those most often cited in accounts of the early chu
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - The Apostolic Fathers
-- Acts of the Apostles
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [History of Christianity](/church-history/history-of-christianity/)
 
 ## Selected Bibliography

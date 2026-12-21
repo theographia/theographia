@@ -1,0 +1,186 @@
+---
+title: Restorationist Christianity
+description: An introduction to Restorationist Christianity, the family of movements that seek to restore the faith and practice of the New Testament church, covering the Stone-Campbell movement, the Latter-day Saints, Jehovah's Witnesses and related groups, their shared ideas and their differences, and how other Christians and historians describe them.
+id: "THG-0552"
+---
+
+## Quick Summary
+
+Restorationist Christianity is a name for movements that hold that the church lost something essential of its original faith and life, and that it should be restored to the pattern of the New Testament church. Such movements have appeared at many points in Christian history. The label is used most often for groups that arose in the United States in the early nineteenth century, among them the Stone-Campbell movement (the Churches of Christ, the Christian Churches, and the Disciples of Christ), the Latter-day Saints, and Jehovah's Witnesses. These groups share the desire to return to the primitive church but differ greatly in how they understand that church, where they find its authority, and how they relate to the rest of Christianity.[^hatch-democratization][^foster-encyclopedia-sc]
+
+This article describes the idea of restoration, the main movements called restorationist, their shared themes and differences, and the ways in which other Christians and historians assess them. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+
+## Core Concepts
+
+### The idea of restoration
+
+The restorationist impulse rests on two convictions. The first is that the New Testament church is a norm: its teaching, worship, and common life are a standard by which later Christianity should be judged. The second is that, in some respect, the church has departed from that norm and needs to be brought back to it. The New Testament itself describes the first Christian community in terms that later readers have treated as a pattern:
+
+> They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.
+>
+> Acts 2:42 (BSB)
+
+Restorationists also appeal to the prayer of Jesus for the unity of his followers, and many movements began as attempts to end Christian division by returning to what they took to be the common ground of the first church:
+
+> I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message, that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me.
+>
+> John 17:20-21 (BSB)
+
+A third text, Acts 3:21, speaks of "the restoration of all things." Several restorationist movements, including the Latter-day Saints, have connected the text with the restoration of the church, while most Christian interpreters read it as referring to the final renewal of all things at the return of Christ:
+
+> Heaven must take Him in until the time comes for the restoration of all things, which God announced long ago through His holy prophets.
+>
+> Acts 3:21 (BSB)
+
+### What is meant by "restoration"
+
+The word describes a family of ideas and not a single doctrine. Three questions help to distinguish the groups.
+
+- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of baptism, the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of the Spirit. Some speak of a complete "apostasy" in which the true church disappeared, and others of a gradual corruption in which faithful believers always remained.
+- **What is the standard?** Some groups hold that the standard is the New Testament, read as a pattern for the church. Others hold that the original church can be restored only by new revelation and new authority.
+- **How is it restored?** Some seek to reform existing churches, some to unite divided churches in a common return to Scripture, and some to establish a new church understood as the restored original.
+
+The label is not accepted by every group. Members of the Stone-Campbell churches often speak of the "Restoration Movement," Latter-day Saints speak of "the Restoration" of the gospel, and Jehovah's Witnesses describe their worship as a return to the practice of first-century Christians, but they do not necessarily use the word "restorationist" of themselves. Scholars use it as a convenient category, and they do not all draw its boundaries in the same place.[^hatch-democratization]
+
+### The Stone-Campbell movement
+
+The movement began in the early nineteenth century on the American frontier, in the period of religious revival and of suspicion of hierarchy that historians associate with the new republic. Its leaders were ministers from Presbyterian backgrounds who came to think that denominational divisions and the use of written creeds as tests of membership were obstacles to Christian unity.[^foster-encyclopedia-sc][^hatch-democratization]
+
+- **Barton W. Stone** was a Presbyterian minister in Kentucky who was involved in the large revival at Cane Ridge in 1801. Stone was the minister at Cane Ridge. In 1803 he and four others withdrew from the Synod of Kentucky, and in 1804 they dissolved their short-lived presbytery and took the name "Christians."[^foster-encyclopedia-sc]
+- **Thomas Campbell and Alexander Campbell** were a father and son from Ireland of Presbyterian background who settled in western Pennsylvania. Thomas Campbell's *Declaration and Address* of 1809 set out the principles of a reforming association, and the movement that grew around the Campbells, whose members were often called "Disciples," worked for a time alongside Baptist churches.[^foster-encyclopedia-sc]
+- **Walter Scott**, an evangelist, helped to give the movement a simple pattern of gospel preaching and of baptism.[^foster-encyclopedia-sc]
+- In Lexington, Kentucky, at the turn of 1831 to 1832, followers of Stone and of the Campbells united.[^foster-encyclopedia-sc]
+
+The movement stressed several themes: the Bible as the sole authority, with the New Testament as the pattern for congregations; the rejection of binding human creeds; the use of biblical names such as "Christian" and "Church of Christ"; the independence of local congregations; the weekly celebration of the Lord's Supper; and the baptism of believers by immersion. It also held that the unity of Christians was a goal to be pursued by returning to the New Testament pattern, and the Pauline text on the one body, one Lord, one faith, and one baptism was often cited:
+
+> There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all.
+>
+> Ephesians 4:4-6 (BSB)
+
+The movement sought the unity of Christians, but it divided. In the later nineteenth and the twentieth century, disputes over missionary societies, over the use of instruments in worship, and over the interpretation of Scripture and the church's organization, together with the strains of the Civil War era, led to three streams that are usually named separately today:[^hughes-reviving][^foster-encyclopedia-sc]
+
+- the **Churches of Christ**, which are a cappella in worship and generally hold that practices should be supported by a command, an approved example, or a necessary inference from the New Testament;
+- the **Christian Churches and Churches of Christ**, which are independent congregations that use instruments and are more open to cooperation in missions;
+- the **Christian Church (Disciples of Christ)**, which took a denominational form in the twentieth century and has been active in the ecumenical movement.
+
+The separation of the Churches of Christ was recorded in the 1906 United States religious census, and the Christian Churches separated from the Disciples in the later twentieth century. Together these groups have members in the United States and in many other countries. The numbers in each stream are disputed and are not given here.
+
+### The Latter-day Saints
+
+The church that is now called The Church of Jesus Christ of Latter-day Saints was organized in 1830 in New York by Joseph Smith, under the name Church of Christ. Smith reported visions and the translation, from ancient plates, of the Book of Mormon, which was published in 1830. Latter-day Saints teach that after the time of the apostles the church fell into a general apostasy, in which the original authority and teaching were lost, and that the church and its priesthood were restored through Joseph Smith. They hold, besides the Bible, the Book of Mormon, the Doctrine and Covenants, and the Pearl of Great Price as scripture, and they have living apostles and prophets. They describe themselves as Christian and as the restored church of Jesus Christ.[^shipps-mormonism][^bushman-joseph-smith]
+
+Other Christians have answered differently. Most Catholic, Orthodox, and Protestant churches do not accept the Latter-day Saints as part of the historic Christian tradition that confesses the Nicene Creed. They point to the additional scriptures, to teaching about God and about human destiny that differs from the creeds, and to the claim of a complete apostasy, which they hold is hard to reconcile with the promise of Christ to his church. Latter-day Saints respond that their faith centers on Jesus Christ and that the restoration corrects teachings that developed after the apostles, including some expressed in the creeds. The religious historian Jan Shipps argued that Mormonism is best understood as a new religious tradition that arose out of Christianity, in the way that Christianity arose out of Judaism, and this is one of several scholarly ways of classifying the group.[^shipps-mormonism] The article on the [Trinity](/systematic-theology/trinity/) and the article on [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/) state the teachings on which the disagreement turns.
+
+### Jehovah's Witnesses
+
+Jehovah's Witnesses trace their origins to the Bible Student movement that began in the 1870s around Charles Taze Russell in Pennsylvania, and they took their present name in 1931. They teach that the church fell away from first-century belief and practice, and that God has progressively made the true understanding of the Bible clear through their organization. Among their teachings are that the doctrine of the Trinity is not biblical, that Jesus is God's Son and first creation, subordinate to Jehovah and not God Almighty, and that the divine name Jehovah should be used. Their practice includes door-to-door preaching, the refusal of military service, and the refusal of blood transfusions. They use their own translation of the Bible. Other Christian churches do not generally regard their teaching about Christ as agreeing with the creeds, while Witnesses regard their beliefs as a return to the Bible.[^penton-apocalypse]
+
+### Other movements
+
+Several other groups are sometimes placed in this family, though writers differ about whether the term fits them well.
+
+- **Seventh-day Adventists**, who came out of the Millerite expectation of Christ's return in the 1840s, hold that the Sabbath is the seventh day, and many describe themselves as restoring neglected biblical truths. Early Adventist leaders were largely non-Trinitarian, but the church has been formally Trinitarian since the twentieth century, and many scholars place them with Protestants or evangelicals. <sup class="theo-needed">source needed</sup>
+- **Pentecostal and charismatic Christians.** Many Pentecostals, though not all charismatics, speak of the restoration of the gifts of the Spirit seen in the New Testament, as in the day of Pentecost, when the believers were "filled with the Holy Spirit" and spoke in other tongues. The article on [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) describes this tradition.
+
+  > And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
+  >
+  > Acts 2:4 (BSB)
+
+- **Brethren movements**, which began in the 1820s and 1830s in Britain and Ireland, sought a simple church order on the New Testament model. <sup class="theo-needed">source needed</sup>
+- **Earlier movements.** The Reformers appealed to the early church against what they saw as medieval additions, and some Anabaptists spoke of the "restitution" of the church to its original form. Historians therefore see the restorationist idea as older than the nineteenth century, while the movements named above gave it a new form.[^williams-radical]
+
+### Shared themes
+
+Despite their differences, restorationist groups often share several features.
+
+- **A distinction between the original and the later church.** They treat the first Christian generation as a norm and the history after it as a story of decline, interrupted by recovery.
+- **Distrust of human tradition.** They are wary of creeds, hierarchies, and customs that they do not find in their chosen standard.
+- **Emphasis on unity or on exclusive truth.** Some, like the Stone-Campbell founders, sought the unity of all Christians. Others hold that the restored church alone has the full truth.
+- **A pattern for church life.** Baptism, the Lord's Supper, the name and the organization of the church, and worship are often treated as matters on which the original pattern can be known.
+- **Lay participation and a popular spirit.** Historians such as Nathan Hatch have connected these movements with the democratic and anti-hierarchical mood of early America, in which ordinary people claimed the right to read the Bible for themselves.[^hatch-democratization]
+
+### Assessments by other traditions and by historians
+
+Other Christian traditions have often replied that the idea of a church that fell away completely does not fit the promise of Christ to his church, which Catholic, Orthodox, and many Protestant writers read as a promise of continuing guidance. They also hold that the development of doctrine and worship after the first century was in the main a faithful elaboration of the apostolic faith (Catholics speak of the development of doctrine, and the Orthodox of the continuity of Holy Tradition). Catholics and the Orthodox stress the continuity of the church through the apostolic succession and the councils, and many Protestants hold that the Reformation was a recovery of the gospel within an existing church. The articles on the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) describe these views.
+
+Historians add a different kind of observation. The New Testament shows considerable diversity in how the first communities organized their life and worship, so that it is not clear to all scholars that a single pattern exists to be restored. <sup class="theo-needed">source needed</sup> Historians also note that every restorationist movement has read the early church in the light of its own concerns, and that each has developed traditions of its own. Members of these movements usually reply that the aim is to obey the New Testament and not to reproduce an exact historical model.
+
+### Disputed questions
+
+1. **Was there a complete apostasy?** Groups that teach a total loss of the church say yes. Most other traditions say that the church has continued through all periods, though they differ on how far it has erred.
+2. **Is the New Testament a pattern?** Some groups hold that it gives a binding pattern for worship and organization. Others hold that it gives principles and allows variety.
+3. **Who is within the Christian family?** Other Christians generally accept the Stone-Campbell churches as Christian and usually group them with Protestants, though many members of the Churches of Christ decline the labels "denomination" and "Protestant." The Latter-day Saints and Jehovah's Witnesses are not accepted as such by most other churches, a judgment that they do not share.
+4. **How can the unity of Christians be pursued?** The founders of the Stone-Campbell movement sought unity by common return to Scripture, while later history saw new divisions.
+
+## Historical Context
+
+**Before the nineteenth century.** Appeals to the first Christian generation as a norm are very old, and historians find them in the monastic and reforming movements of the Middle Ages as well as in the calls for reform before the Reformation. <sup class="theo-needed">source needed</sup> The sixteenth-century Reformers argued that the church had drifted from Scripture and the early Fathers, and the Radical Reformers, among them the Anabaptists, went further in seeking a church modeled on the New Testament (see [Protestant Reformation](/church-history/protestant-reformation/), [Radical Reformation](/church-history/radical-reformation/), and [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)). [^williams-radical][^lindberg-european] The English Puritans and the early Baptists also appealed to the New Testament as the pattern for church order (see [Baptist Traditions](/denominations-and-traditions/baptist-traditions/)). <sup class="theo-needed">source needed</sup>
+
+**The early republic.** In the United States after independence there was no established national church, and religious life was shaped by voluntary organizations, revivals, and the movement of settlers westward. Historians describe a period in which new movements flourished among ordinary people: the Methodists and Baptists grew rapidly, and the Christian movement, the Disciples, and the Latter-day Saints arose. Many of the new groups combined a rejection of inherited authority with a strong confidence in the Bible, and several expected that the return of Christ was near.[^hatch-democratization]
+
+**The nineteenth century.** The Stone-Campbell movement spread through preaching, debates, and periodicals. The Latter-day Saints moved west from New York, through Ohio, Missouri, and Illinois, to Utah. The Bible Student movement formed in the 1870s, and the Adventist churches developed from the expectation of 1844. Each of these groups faced opposition and some suffered violence, and each adapted over time.[^foster-encyclopedia-sc][^shipps-mormonism][^penton-apocalypse]
+
+**The twentieth century and after.** The Stone-Campbell churches divided into the three streams, and the Disciples took part in the ecumenical movement. The Latter-day Saints and Jehovah's Witnesses grew into international churches. The twentieth century also saw the Pentecostal and charismatic movements, which stressed the restoration of spiritual gifts, and the spread of non-denominational churches that seek to follow the New Testament pattern, (see [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/)). <sup class="theo-needed">source needed</sup>[^hughes-reviving][^anderson-pentecostalism]
+
+## Key Scripture References
+
+The passages below are those most often cited by restorationist movements. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Acts 2:42.** The life of the first church.
+- **John 17:20-21.** The prayer of Jesus for unity.
+- **Acts 3:21.** "The restoration of all things."
+- **Ephesians 4:4-6.** One body, one Spirit, one Lord, one faith, one baptism.
+- **Acts 2:38.** The call to repent and be baptized, central to baptismal teaching in many Stone-Campbell churches, especially the Churches of Christ.
+- **Matthew 16:18.** The promise of Jesus about his church, cited in discussions of the apostasy.
+- **Acts 2:4.** The filling with the Holy Spirit at Pentecost, important for Pentecostal restorationism.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Wesleyan and Methodist Traditions](/denominations-and-traditions/wesleyan-and-methodist-traditions/)
+- [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
+- Work of the Holy Spirit in Salvation
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+
+## Selected Bibliography
+
+The works below are standard introductions and histories for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**The Stone-Campbell movement**
+
+- Foster, Douglas A., et al., eds. *The Encyclopedia of the Stone-Campbell Movement*. Grand Rapids: Eerdmans, 2004.
+- Hughes, Richard T. *Reviving the Ancient Faith: The Story of Churches of Christ in America*. Grand Rapids: Eerdmans, 1996.
+
+**American religious history**
+
+- Hatch, Nathan O. *The Democratization of American Christianity*. New Haven: Yale University Press, 1989.
+
+**Latter-day Saints**
+
+- Shipps, Jan. *Mormonism: The Story of a New Religious Tradition*. Urbana: University of Illinois Press, 1985.
+- Bushman, Richard Lyman. *Joseph Smith: Rough Stone Rolling*. New York: Alfred A. Knopf, 2005.
+
+**Jehovah's Witnesses**
+
+- Penton, M. James. *Apocalypse Delayed: The Story of Jehovah's Witnesses*. Toronto: University of Toronto Press, 1985.
+
+**Earlier and related movements**
+
+- Williams, George Huntston. *The Radical Reformation*. Kirksville, MO: Truman State University Press, 2000.
+- Lindberg, Carter. *The European Reformations*. Oxford: Wiley-Blackwell, 2010.
+- Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^hatch-democratization]: Hatch, Nathan O. *The Democratization of American Christianity*. New Haven: Yale University Press, 1989.
+[^hughes-reviving]: Hughes, Richard T. *Reviving the Ancient Faith: The Story of Churches of Christ in America*. Grand Rapids: Eerdmans, 1996.
+[^foster-encyclopedia-sc]: Foster, Douglas A., et al., eds. *The Encyclopedia of the Stone-Campbell Movement*. Grand Rapids: Eerdmans, 2004.
+[^shipps-mormonism]: Shipps, Jan. *Mormonism: The Story of a New Religious Tradition*. Urbana: University of Illinois Press, 1985.
+[^bushman-joseph-smith]: Bushman, Richard Lyman. *Joseph Smith: Rough Stone Rolling*. New York: Alfred A. Knopf, 2005.
+[^penton-apocalypse]: Penton, M. James. *Apocalypse Delayed: The Story of Jehovah's Witnesses*. Toronto: University of Toronto Press, 1985.
+[^williams-radical]: Williams, George Huntston. *The Radical Reformation*. Kirksville, MO: Truman State University Press, 2000.
+[^lindberg-european]: Lindberg, Carter. *The European Reformations*. Oxford: Wiley-Blackwell, 2010.
+[^anderson-pentecostalism]: Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.

@@ -95,7 +95,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Justification](/systematic-theology/justification/)
 - [Lutheran Christianity](/denominations-and-traditions/lutheran-christianity/)
 - [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
-- Martin Luther
+- [Martin Luther](/historical-figures-and-councils/martin-luther/)
 - Philip Melanchthon
 - Augsburg Confession
 - Book of Concord

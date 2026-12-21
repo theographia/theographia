@@ -1,0 +1,172 @@
+---
+title: Acts of the Apostles
+description: An introduction to the Acts of the Apostles, the New Testament book that tells how the message about Jesus spread from Jerusalem to Rome, covering its author and date, its structure and main episodes, its themes, the debate over its historical value, and how the churches have read it.
+id: "THG-0435"
+---
+
+## Quick Summary
+
+The Acts of the Apostles is the fifth book of the New Testament and the only extended narrative of the first generation of the Christian movement. It tells how the followers of Jesus, after his resurrection and ascension, received the Holy Spirit at Pentecost and carried their message from Jerusalem through Judea and Samaria to the gentile world and finally to Rome. The book is anonymous. Christian tradition from the second century has attributed it to Luke, the companion of Paul, and most scholars agree that the same author wrote it and the Gospel of Luke as a two-part work, though they differ about who he was, when he wrote, and how closely his account follows the events.[^fitzmyer-acts][^johnson-acts]
+
+This article describes the book's origin and form, its structure, its main themes, the questions about its history, and the ways in which Christian traditions have used it. It builds on [The Four Gospels](/biblical-studies/the-four-gospels/) and presents each tradition's reading on its own terms while separating what the churches teach from what historians can show.
+
+## Core Concepts
+
+### Authorship and purpose
+
+The book opens with a dedication to a person named Theophilus, and it refers to an earlier volume. The earlier volume is generally identified as the Gospel of Luke, which opens with a similar address:
+
+> Many have undertaken to compose an account of the things that have been fulfilled among us, just as they were handed down to us by the initial eyewitnesses and servants of the word. Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus, so that you may know the certainty of the things you have been taught.
+>
+> Luke 1:1-4 (BSB)
+
+The similarity of language, style, and theology between the two books is the main reason for treating them as one work in two volumes. Neither book names its author. The tradition of the church, known from writers of the late second century, identifies him as Luke, a physician and a companion of Paul mentioned in the Pauline letters. Many scholars accept this, and others hold that the author is unknown and may not have been a traveling companion of Paul.[^fitzmyer-acts][^keener-acts1][^metzger-canon]
+
+The stated aim is that Theophilus may "know the certainty" of what he has been taught. Scholars describe the purposes of Acts in several ways: to show the continuity between the story of Israel, the ministry of Jesus, and the mission of the church; to explain how a Jewish movement came to include many gentiles; to encourage Christians who faced opposition; and to show that the movement was not a threat to Roman order. These aims are not exclusive.[^johnson-acts][^fitzmyer-acts]
+
+### Structure
+
+A saying of the risen Jesus at the beginning of the book is often taken as its outline:
+
+> But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”
+>
+> Acts 1:8 (BSB)
+
+- **Jerusalem (chapters 1 to 7).** The ascension of Jesus, the choice of a replacement for Judas, the coming of the Spirit at Pentecost, the preaching of Peter and the other apostles, the common life of the believers, the arrest and trial of apostles before the Jewish council, and the death of Stephen, the first martyr.
+- **Judea, Samaria, and beyond (chapters 8 to 12).** The preaching of Philip in Samaria and to an Ethiopian official, the call of Saul, the visit of Peter to the Roman centurion Cornelius, and the first church of mixed Jewish and gentile believers at Antioch. The persecution under Herod Agrippa I, in which James the brother of John was killed, ends this part.
+- **To the ends of the earth (chapters 13 to 28).** The missionary journeys of Paul and his companions through Cyprus, Asia Minor, Macedonia, and Greece; the council at Jerusalem about gentile believers (chapter 15); Paul's arrest in Jerusalem, his hearings before Roman governors and King Agrippa II, and his voyage and shipwreck on the way to Rome. The book ends with Paul in Rome, preaching under guard.
+
+The narrative is carried by a number of speeches, among them those of Peter at Pentecost, of Stephen before the council, of Paul at Antioch in Pisidia, and of Paul in Athens. These give the book much of its teaching.
+
+### The coming of the Spirit
+
+The Holy Spirit is a leading presence throughout the book. The Spirit comes on the first believers at Pentecost, guides the mission, and directs decisions:
+
+> And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
+>
+> Acts 2:4 (BSB)
+
+Christians have read this event differently. Catholic, Orthodox, and many Protestant traditions see Pentecost as the founding of the church by the Spirit, a unique event, and they differ on whether miraculous gifts continue. Classical Pentecostals read the book also as a pattern for later experience, in which believers receive a "baptism in the Holy Spirit" distinct from conversion, often with speaking in tongues as its sign, though Pentecostal groups differ on this. The articles on [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) describe these views.[^anderson-pentecostalism]
+
+### The church and its life
+
+Acts gives pictures of the early community. They gathered for teaching, fellowship, the breaking of bread, and prayer, shared goods with those in need, and met in the temple and in homes (Acts 2:42-47; 4:32-35). The book names leaders and offices: the Twelve, the seven chosen to serve in Jerusalem, elders, and prophets and teachers at Antioch. Traditions differ on how much of this is a model for later church order. Catholic and Orthodox writers see in it the beginnings of the apostolic ministry, and many Protestants see the pattern of preaching, baptism, and the common meal. Restorationist movements treat the picture as a pattern to be recovered (see [Restorationist Christianity](/denominations-and-traditions/restorationist-christianity/)). Historians note that the picture is brief and that the book does not describe the organization of the church in detail.[^johnson-acts]
+
+### The inclusion of the gentiles
+
+The book's most prominent subject is the entry of non-Jews into the movement. Cornelius, a Roman centurion, is baptized after visions given to him and to Peter and after the Spirit comes on his household (chapters 10 and 11). At Antioch, a church of Jews and gentiles forms, and the disciples receive the name by which they are still known:
+
+> and when he found him, he brought him back to Antioch. So for a full year they met together with the church and taught large numbers of people. The disciples were first called Christians at Antioch.
+>
+> Acts 11:26 (BSB)
+
+The question of what gentile believers must do is settled at Jerusalem, where the apostles and elders decide not to require circumcision, and they ask for a short list of abstentions:
+
+> It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: You must abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality. You will do well to avoid these things. Farewell.
+>
+> Acts 15:28-29 (BSB)
+
+The meaning of this decree is discussed. Some scholars read it as ritual rules based on the commands for gentiles living among Israel, and others read it as moral rules, and the wording differs in some manuscripts.[^metzger-text][^keener-acts1] Many churches, including the Catholic and Orthodox, treat the meeting at Jerusalem as the model for the later councils of the church (see [Ecumenical Councils](/church-history/ecumenical-councils/)).
+
+### Paul in Acts
+
+Paul, first called Saul, is introduced at the stoning of Stephen and is then the central figure from chapter 13. The book tells of his encounter with the risen Jesus on the road to Damascus, of his missionary journeys, of the speech to the Athenians, and of his trials:
+
+> Then Paul stood up in the meeting of the Areopagus and said, “Men of Athens, I see that in every way you are very religious. For as I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you.
+>
+> Acts 17:22-23 (BSB)
+
+The Paul of Acts and the Paul of the letters are the same figure to most readers, but scholars have noted differences. Acts emphasizes his preaching and mission, and shows him as a Roman citizen of Tarsus who regularly begins in the synagogue, while the letters emphasize his pastoral and theological writing about justification, the law, and the Spirit. Acts rarely calls him an apostle, and it does not mention his letters. The accounts of his visits to Jerusalem in Acts and in Galatians are not easily matched. Some scholars take the differences to show that Acts is late or loose, others that the two writers had different aims, and others that the accounts can be reconciled. See [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/) and [Pauline Letters](/biblical-studies/pauline-letters/).[^dunn-paul][^fitzmyer-acts][^keener-acts1]
+
+### Genre, sources, and the "we" passages
+
+Acts is generally regarded as a work in the tradition of ancient historical writing, in which authors composed speeches suited to the speakers and occasions and arranged material to make a point. Scholars differ on how much this implies. Some hold that the author used sources and checked them, as the prologue to the Gospel says, and that the book is reliable in its outline and in many details. Others hold that it is a theological narrative, shaped by the author's concerns, and some compare it with ancient popular narrative, among them Richard Pervo. <sup class="theo-needed">source needed</sup>
+
+In four places the narrative shifts from "they" to "we" (Acts 16:10-17; 20:5-15; 21:1-18; 27:1 to 28:16). Many scholars take these passages to come from a traveling companion of Paul, either the author or a source. Others hold that the "we" is a literary convention, which some link to ancient sea-voyage narratives. The question is not settled.[^fitzmyer-acts][^johnson-acts]
+
+### Historical value
+
+Defenders of the book's accuracy point to its detailed references to the cities, officials, titles, and customs of the eastern Roman world, many of which have been confirmed by inscriptions and other evidence, and they argue that the author knew the places he described. Colin Hemer made a detailed case of this kind. Critics point to the speeches, to the differences from Paul's letters, and to the author's interest in presenting the church as united and harmonious, and they hold that these reflect the aims of a later writer. Most scholars take a middle path, treating Acts as a valuable source whose evidence should be weighed with the letters of Paul.[^hemer-acts][^keener-acts1]
+
+### The Jewish people in Acts
+
+Acts has sometimes been read in ways that have harmed Jews, especially in its accounts of opposition to the apostles by Jewish authorities. Many scholars stress that the first believers are themselves Jews, that the book speaks of many Jews who believed, and that it describes a conflict within Judaism, set in the first century, and not a teaching about Jews as a people, though some scholars read the book as more hostile. The accounts of opposition are therefore read by many scholars as part of a first-century dispute, and they are not a basis for blaming the Jewish people.[^johnson-acts]
+
+### Disputed questions
+
+1. **Who wrote Acts?** The tradition names Luke the companion of Paul. Some scholars accept this, and others hold the author is unknown.
+2. **When was it written?** Proposals run from the early 60s, soon after the last events it describes, to the 80s or 90s, with a few scholars proposing later. Many critical scholars favor a date between about 80 and 90.[^fitzmyer-acts]
+3. **Is it history?** Scholars differ on how far the book reflects the events and how far it reflects the author's purposes.
+4. **Is it a pattern?** Whether the practices of the first church, including the sharing of goods and the experience of the Spirit, are meant to be repeated is a matter on which churches differ.
+5. **Why does it end as it does?** The book closes with Paul alive in Rome and does not report the outcome of his trial. Explanations include that the author wrote at that time, that he wished to end on the progress of the gospel, or that he had no more to say.
+
+## Historical Context
+
+**The setting.** The events fall between about the year 30 and the early 60s, in the Roman Empire. Judea was under Roman rule, Jewish communities were spread through the empire, and Greek was the common language of cities. The movement spread along the roads and sea lanes of the eastern Mediterranean, often by way of synagogues and trading cities. Gallio, proconsul of Achaia, is mentioned at Corinth in Acts 18. He is known from an inscribed letter of the emperor Claudius at Delphi, which points to a term of office about 51 to 52 and is one of the fixed points used to date Paul's ministry, though the details are discussed.[^hemer-acts]
+
+**The early church.** Acts is little quoted before Irenaeus, who made it central. He argued from it against Gnostic teachers and named Luke as its author, and by the end of the century it was received in the churches that were forming the New Testament canon (see [Biblical Canon](/biblical-studies/biblical-canon/) and [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).[^metzger-canon]
+
+**Later periods.** The Fathers, among them John Chrysostom, wrote homilies on the book, and it was read in the churches in the season after Easter, as the Orthodox and Catholic traditions still do. <sup class="theo-needed">source needed</sup> In the nineteenth century critical scholars, beginning with the Tübingen school of F. C. Baur, argued that Acts smoothed over conflict between the parties of Peter and Paul, while others, such as the archaeologist William Ramsay, defended its accuracy. <sup class="theo-needed">source needed</sup> The twentieth century saw detailed work on the speeches, the sources, and the theology of the book, which continues in the commentaries named below.[^hemer-acts][^fitzmyer-acts]
+
+## Key Scripture References
+
+The passages below are among the most important in Acts. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Luke 1:1-4.** The prologue to the two-volume work, addressed to Theophilus.
+- **Acts 1:8.** The commission to be witnesses to the ends of the earth.
+- **Acts 2:1-47.** Pentecost, Peter's sermon, and the life of the first community.
+- **Acts 2:4.** The filling with the Holy Spirit and speaking in tongues.
+- **Acts 9:1-19.** The call of Saul on the road to Damascus.
+- **Acts 10:1 to 11:18.** Peter and Cornelius, and the acceptance of the gentiles.
+- **Acts 11:26.** The disciples first called Christians at Antioch.
+- **Acts 15:1-35.** The council at Jerusalem.
+- **Acts 15:28-29.** The decree to gentile believers.
+- **Acts 17:22-23.** Paul at the Areopagus in Athens.
+- **Acts 28:30-31.** Paul preaching in Rome.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [The Four Gospels](/biblical-studies/the-four-gospels/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
+- [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
+- [Pauline Letters](/biblical-studies/pauline-letters/)
+
+## Selected Bibliography
+
+The works below are standard commentaries and introductions for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Commentaries**
+
+- Fitzmyer, Joseph A. *The Acts of the Apostles: A New Translation with Introduction and Commentary*. Anchor Bible 31. New York: Doubleday, 1998.
+- Johnson, Luke Timothy. *The Acts of the Apostles*. Sacra Pagina 5. Collegeville, MN: Liturgical Press, 2006.
+- Keener, Craig S. *Acts: An Exegetical Commentary*, vol. 1: *Introduction and 1:1-2:47*. Grand Rapids: Baker Academic, 2012.
+
+**History and background**
+
+- Hemer, Colin J. *The Book of Acts in the Setting of Hellenistic History*. Tübingen: J. C. B. Mohr (Paul Siebeck), 1989.
+- Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
+
+**Text and canon**
+
+- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
+- Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997. (First published by Clarendon Press in 1987.)
+
+**Pentecostal reading**
+
+- Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^fitzmyer-acts]: Fitzmyer, Joseph A. *The Acts of the Apostles: A New Translation with Introduction and Commentary*. Anchor Bible 31. New York: Doubleday, 1998.
+[^johnson-acts]: Johnson, Luke Timothy. *The Acts of the Apostles*. Sacra Pagina 5. Collegeville, MN: Liturgical Press, 2006.
+[^keener-acts1]: Keener, Craig S. *Acts: An Exegetical Commentary*, vol. 1. Grand Rapids: Baker Academic, 2012.
+[^hemer-acts]: Hemer, Colin J. *The Book of Acts in the Setting of Hellenistic History*. Tübingen: J. C. B. Mohr (Paul Siebeck), 1989.
+[^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford: Oxford University Press, 2005.
+[^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+[^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
+[^anderson-pentecostalism]: Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.

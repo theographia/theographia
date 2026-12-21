@@ -88,7 +88,7 @@ The passages below are among those often cited in accounts of the church's begin
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Acts of the Apostles
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 
 ## Selected Bibliography

@@ -1,5 +1,25 @@
 [
 	{
+		"file": "src/content/docs/historical-figures-and-councils/martin-luther.md",
+		"added": "2026-12-21T04:09:34-06:00"
+	},
+	{
+		"file": "src/content/docs/historical-figures-and-councils/augustine-of-hippo.md",
+		"added": "2026-12-21T04:09:34-06:00"
+	},
+	{
+		"file": "src/content/docs/historical-figures-and-councils/paul-the-apostle.md",
+		"added": "2026-12-21T04:09:34-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/acts-of-the-apostles.md",
+		"added": "2026-12-21T04:09:34-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/restorationist-christianity.md",
+		"added": "2026-12-21T04:09:34-06:00"
+	},
+	{
 		"file": "src/content/docs/denominations-and-traditions/pentecostal-and-charismatic-christianity.md",
 		"added": "2026-12-20T23:50:43-06:00"
 	},
@@ -262,21 +282,5 @@
 	{
 		"file": "src/content/docs/systematic-theology/christian-theology.md",
 		"added": "2026-12-14T05:22:40-06:00"
-	},
-	{
-		"file": "src/content/docs/apologetics-and-philosophy/problem-of-evil.md",
-		"added": "2026-12-13T21:11:44-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/christian-denominations-and-traditions.md",
-		"added": "2026-12-13T21:11:44-06:00"
-	},
-	{
-		"file": "src/content/docs/historical-figures-and-councils/augustine-of-hippo.md",
-		"added": "2026-12-13T21:11:44-06:00"
-	},
-	{
-		"file": "src/content/docs/historical-figures-and-councils/council-of-nicaea.md",
-		"added": "2026-12-13T21:11:44-06:00"
 	}
 ]

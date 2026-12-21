@@ -120,7 +120,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [New Testament](/biblical-studies/new-testament/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Justification](/systematic-theology/justification/)
-- Paul the Apostle
+- [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
 
 ## Selected Bibliography
 
