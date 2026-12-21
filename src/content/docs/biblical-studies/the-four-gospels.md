@@ -6,11 +6,11 @@ id: "THG-0430"
 
 ## Quick Summary
 
-The four Gospels, Matthew, Mark, Luke, and John, open the New Testament. Each tells of the life, teaching, death, and resurrection of Jesus of Nazareth, and each was written to proclaim him as the Christ and to instruct and encourage believers. The word *gospel* translates the Greek *euangelion*, "good news." It names first the message that Jesus and his followers proclaimed, and then, from the second century, the written books that tell it.
+The four Gospels, Matthew, Mark, Luke, and John, open the [New Testament](/biblical-studies/new-testament/). Each tells of the life, teaching, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/), and each was written to proclaim him as the Christ and to instruct and encourage believers. The word *gospel* translates the Greek *euangelion*, "good news." It names first the message that Jesus and his followers proclaimed, and then, from the second century, the written books that tell it.
 
 The four Gospels are alike and unlike. Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
 
-Christians receive all four as Scripture, and they have never been combined into one in the church's canon. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [New Testament](/biblical-studies/new-testament/).
+Christians receive all four as Scripture, and they have never been combined into one in the church's canon. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
 
 ## Core Concepts
 
@@ -71,7 +71,7 @@ Most scholars hold that the stories and sayings of Jesus were told orally in the
 
 ### The Gospels as historical sources
 
-Historians use the Gospels, with other sources, to study Jesus. Scholars differ widely in how much confidence they place in them, from a high view of their historical reliability to a skeptical one, with many positions between. They also differ on what criteria should be used to assess the material, and on what kind of picture of Jesus results. The article on [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/) treats these questions. Christians receive the Gospels as the church's authoritative witness to Jesus whatever method is used by historians, and traditions differ about how the claims of faith and of historical study are related.
+Historians use the Gospels, with other sources, to study Jesus. Scholars differ widely in how much confidence they place in them, from a high view of their historical reliability to a skeptical one, with many positions between. They also differ on what criteria should be used to assess the material, and on what kind of picture of Jesus results. The article on Jesus of Nazareth treats these questions. Christians receive the Gospels as the church's authoritative witness to Jesus whatever method is used by historians, and traditions differ about how the claims of faith and of historical study are related.
 
 ### Differences among the Gospels
 

@@ -28,7 +28,7 @@ The prophets summarize what God asks in terms of justice and humility.
 >
 > Micah 6:8 (BSB)
 
-In the Gospels, [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) names two commandments as the heart of the law.
+In the [Gospels](/biblical-studies/the-four-gospels/), [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) names two commandments as the heart of the law.
 
 > Jesus declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’ This is the first and greatest commandment. And the second is like it: ‘Love your neighbor as yourself.’ All the Law and the Prophets hang on these two commandments.”
 >
@@ -51,14 +51,14 @@ The letters of the [New Testament](/biblical-studies/new-testament/) connect the
 Christian ethicists have used several approaches, often in combination.
 
 - **Command and law.** Ethics is obedience to God's revealed commands, found in Scripture and applied by the church. Divine command ethics stresses that the moral law rests on God's will.
-- **Natural law.** Thomas Aquinas and the Catholic tradition teach that God has made a moral order accessible to human reason, so that all people can know basic goods and duties, and that this natural law is completed by divine law and grace. The Catholic tradition has developed a doctrine of natural law.[^aquinas-summa][^ccc] Many Protestants accept a version of it, while Karl Barth and his followers rejected it.
+- **Natural law.** Thomas Aquinas and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) tradition teach that God has made a moral order accessible to human reason, so that all people can know basic goods and duties, and that this natural law is completed by divine law and grace. The Catholic tradition has developed a doctrine of natural law.[^aquinas-summa][^ccc] Many [Protestants](/denominations-and-traditions/protestant-christianity/) accept a version of it, while Karl Barth and his followers rejected it.
 - **Virtue.** Drawing on Greek philosophy, above all Aristotle, and the New Testament, many traditions describe the moral life as the formation of character. They speak of the cardinal virtues, prudence, justice, courage, and temperance, and of the theological virtues of faith, hope, and love. In recent decades, Protestant and Catholic ethicists have both returned to virtue, with some stressing that character is formed within the church's worship and practices.
 - **Love and consequences.** Some ethicists make love the one principle, and ask what action best serves the neighbor. Critics reply that love needs content from Scripture and tradition, and that the approach can neglect rules and the rights of individuals.
 - **Discipleship and witness.** Writers such as Dietrich Bonhoeffer and Stanley Hauerwas have stressed that Christian ethics is shaped by following Jesus and by the life of the church, and not mainly by general principles. These writers are in different traditions and are not always in agreement.
 
 ### Grace and the moral life
 
-The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The Lutheran tradition distinguishes law and gospel and holds that good works are the fruit of faith. The Reformed tradition speaks of the law as a guide to the grateful life of believers. The Wesleyan tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) tradition distinguishes law and gospel and holds that good works are the fruit of faith. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition speaks of the law as a guide to the grateful life of believers. The Wesleyan tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ### Sources of moral knowledge
 
@@ -88,7 +88,7 @@ The traditions have developed teaching on many areas of life. The most discussed
 
 **Augustine and the Middle Ages.** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
 
-**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Many [Anabaptists](/denominations-and-traditions/anabaptist-traditions/), for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
 
 **The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.[^odcc]
 

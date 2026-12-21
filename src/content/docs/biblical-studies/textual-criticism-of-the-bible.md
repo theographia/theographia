@@ -30,7 +30,7 @@ The Bible itself shows that the care of the text was a concern. [Jesus](/histori
 
 ### The evidence for the Old Testament
 
-- **The Masoretic Text.** The standard Hebrew text of the Jewish tradition, preserved and annotated by scribes known as the Masoretes in the early Middle Ages. Its oldest complete manuscripts date from around the end of the first millennium AD, though the text itself is older.[^tov-tc]
+- **The Masoretic Text.** The standard Hebrew text of the Jewish tradition, preserved and annotated by scribes known as the Masoretes in the early [Middle Ages](/church-history/medieval-christianity/). Its oldest complete manuscripts date from around the end of the first millennium AD, though the text itself is older.[^tov-tc]
 - **The Dead Sea Scrolls.** Hebrew and Aramaic manuscripts found near the Dead Sea in the middle of the twentieth century include portions of nearly every book of the Hebrew Bible, many centuries older than the Masoretic manuscripts. They show that more than one form of some books circulated in the Second Temple period, and they often agree with the Masoretic Text and sometimes with other witnesses.[^tov-tc]
 - **The Septuagint and other versions.** The Greek translation known as the Septuagint, and later translations into Aramaic (the Targums), Syriac, Latin, and other languages, preserve readings that sometimes differ from the Masoretic Text and are useful for reconstructing earlier forms.[^tov-tc]
 - **The Samaritan Pentateuch.** A form of the Torah preserved by the Samaritan community, differing in some readings from the Masoretic Text.[^tov-tc]
@@ -71,11 +71,11 @@ Translations differ in their choices. Most modern translations are based on crit
 
 ## Historical Context
 
-**The ancient world.** Jewish scribes copied the Scriptures with great care, and the community at Qumran, the early church, and others each had their own copies. Early Christian writers such as Origen noted differences among manuscripts and produced editions that compared them.[^tov-tc][^metzger-text]
+**The ancient world.** Jewish scribes copied the Scriptures with great care, and the community at Qumran, the [early church](/church-history/early-christianity-first-third-centuries/), and others each had their own copies. Early Christian writers such as Origen noted differences among manuscripts and produced editions that compared them.[^tov-tc][^metzger-text]
 
 **The Middle Ages.** In the West, the Latin Vulgate was copied for centuries, and its text was also altered by copying. Jewish scribes known as the Masoretes recorded the readings and pronunciation of the Hebrew text with extreme care. In the East, Greek copying continued in Byzantine centers.[^metzger-text]
 
-**Printing and the Renaissance.** Printed editions of the Hebrew Bible and the Greek New Testament appeared in the sixteenth century. These editions rested on a small number of manuscripts, and they became the basis of the major Reformation translations.[^metzger-text][^tov-tc]
+**Printing and the Renaissance.** Printed editions of the Hebrew Bible and the Greek New Testament appeared in the sixteenth century. These editions rested on a small number of manuscripts, and they became the basis of the major [Reformation](/church-history/protestant-reformation/) translations.[^metzger-text][^tov-tc]
 
 **Modern criticism.** From the seventeenth century on, scholars collected manuscripts and variants, and in the nineteenth and twentieth centuries, they developed methods for classifying them. The discovery of early manuscripts, including papyri in Egypt and the Dead Sea Scrolls, added a great deal of new evidence. Today, scholars work with digital tools and large collections of manuscripts, and critical editions continue to be revised.[^metzger-text][^tov-tc]
 

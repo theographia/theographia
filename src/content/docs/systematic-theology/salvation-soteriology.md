@@ -6,9 +6,9 @@ id: "THG-0130"
 
 ## Quick Summary
 
-Soteriology, from the Greek *sōtēria*, "salvation," is the part of Christian theology that treats how human beings are saved: what they are saved from and for, how Christ's work becomes theirs, and what the Christian life of faith and holiness involves. Christians hold that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death and brings them into communion with God, and that it will be completed at the end of time in the resurrection and the renewal of creation.
+Soteriology, from the Greek *sōtēria*, "salvation," is the part of Christian theology that treats how human beings are saved: what they are saved from and for, how Christ's work becomes theirs, and what the Christian life of faith and holiness involves. Christians hold that salvation is God's gift in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), that it frees human beings from sin and death and brings them into communion with God, and that it will be completed at the end of time in the resurrection and the renewal of creation.
 
-The [New Testament](/biblical-studies/new-testament/) uses many images for salvation, including rescue, healing, forgiveness, adoption, new birth, justification, and reconciliation. The churches have organized these in different ways, and they have disagreed about key questions: how a person is put right with God (justification), how faith and works are related, how the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) makes a person holy (sanctification), whether God chooses some for salvation (election), whether the saved can fall away, and what role the church and its sacraments have.
+The [New Testament](/biblical-studies/new-testament/) uses many images for salvation, including rescue, healing, forgiveness, adoption, new birth, [justification](/systematic-theology/justification/), and reconciliation. The churches have organized these in different ways, and they have disagreed about key questions: how a person is put right with God (justification), how faith and works are related, how the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) makes a person holy (sanctification), whether God chooses some for salvation (election), whether the saved can fall away, and what role the church and its [sacraments](/systematic-theology/sacraments-and-ordinances/) have.
 
 This article describes the biblical language, the main stages and terms, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/) and on [Atonement](/systematic-theology/atonement/), and it should be read with [Grace](/systematic-theology/grace/).
 
@@ -44,7 +44,7 @@ Theologians have described salvation as a process with several aspects. The orde
 
 - **Calling and conversion.** God's call to faith and repentance, and the human response.
 - **Regeneration.** New birth by the Spirit.
-- **Justification.** The act or process by which God puts a person right with himself. Protestants have generally understood it as a declaration that the sinner is righteous because of Christ, and Catholics as including an inner renewal. Paul writes:
+- **Justification.** The act or process by which God puts a person right with himself. [Protestants](/denominations-and-traditions/protestant-christianity/) have generally understood it as a declaration that the sinner is righteous because of Christ, and [Catholics](/denominations-and-traditions/catholic-church-catholicism/) as including an inner renewal. Paul writes:
 
   > For we maintain that a man is justified by faith apart from works of the law.
   >
@@ -68,7 +68,7 @@ The relation of faith and works is a central point of division. Paul teaches tha
 >
 > James 2:24 (BSB)
 
-Traditions interpret these texts in different ways, and the differences are often a matter of how the words *justify*, *faith*, and *works* are used. Protestants generally hold that James speaks of the evidence of faith and Paul of the ground of justification, and that genuine faith always produces good works. Catholic teaching holds that justification is by grace, through faith, and includes the renewal of the person, and that good works done in grace are meritorious by God's gift and contribute to growth in grace and to eternal life. The Orthodox tradition does not generally frame the matter in these terms, and speaks of salvation as a life of cooperation with God's grace. Many ecumenical dialogues have concluded that the churches' teachings on justification, as explained in each tradition's own terms, are closer than the historic polemics suggested. The 1999 Joint Declaration of the Lutheran World Federation and the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) is the best-known example.
+Traditions interpret these texts in different ways, and the differences are often a matter of how the words *justify*, *faith*, and *works* are used. Protestants generally hold that James speaks of the evidence of faith and Paul of the ground of justification, and that genuine faith always produces good works. Catholic teaching holds that justification is by grace, through faith, and includes the renewal of the person, and that good works done in grace are meritorious by God's gift and contribute to growth in grace and to eternal life. The Orthodox tradition does not generally frame the matter in these terms, and speaks of salvation as a life of cooperation with God's grace. Many ecumenical dialogues have concluded that the churches' teachings on justification, as explained in each tradition's own terms, are closer than the historic polemics suggested. The 1999 Joint Declaration of the Lutheran World Federation and the Catholic Church is the best-known example.
 
 ### Election and free will
 
@@ -80,18 +80,18 @@ Why some come to faith and others do not is one of the most discussed questions.
 
 The tradition has interpreted this and related texts in several ways.
 
-- **Augustinian and Reformed views.** God has from eternity chosen those who will be saved, unconditionally, and gives them faith and perseverance. Calvin and the Reformed confessions teach this, and some Reformed theologians also speak of a decree of reprobation, while others stress that God's decree to pass over the non-elect differs from his decree to save. Lutherans teach that God has elected believers in Christ but do not teach a decree of reprobation.[^calvin-inst-wjk]
+- **Augustinian and Reformed views.** God has from eternity chosen those who will be saved, unconditionally, and gives them faith and perseverance. Calvin and the [Reformed](/denominations-and-traditions/reformed-christianity/) confessions teach this, and some Reformed theologians also speak of a decree of reprobation, while others stress that God's decree to pass over the non-elect differs from his decree to save. [Lutherans](/denominations-and-traditions/lutheran-christianity/) teach that God has elected believers in Christ but do not teach a decree of reprobation.[^calvin-inst-wjk]
 - **Arminian and Wesleyan views.** God's election is conditioned on his foreknowledge of faith, or is corporate, referring to the people in Christ, and salvation is offered to all, with grace enabling but not compelling a response.
 - **Catholic teaching.** The church teaches that God predestines to glory but not to damnation, and that human freedom is real and not overridden, and it has allowed various explanations of how they are related.[^ccc]
-- **Eastern Orthodox teaching.** The Orthodox churches generally do not teach unconditional predestination and speak instead of God's foreknowledge and the cooperation of human freedom with grace.[^ware-orthodox][^louth-eo]
+- **Eastern Orthodox teaching.** The Orthodox churches generally do not teach unconditional [predestination](/systematic-theology/election-and-predestination/) and speak instead of God's foreknowledge and the cooperation of human freedom with grace.[^ware-orthodox][^louth-eo]
 
 ### Can the saved fall away?
 
-Reformed churches have generally taught the perseverance of the saints, that those whom God has truly saved will persevere in faith to the end. Lutherans, Catholics, Orthodox, and Wesleyans have generally held that believers can lose salvation through grave sin or unbelief, though Lutherans, like the Reformed, stress the security of those who trust in Christ's promises. Baptists and others hold a range of views.
+Reformed churches have generally taught the perseverance of the saints, that those whom God has truly saved will persevere in faith to the end. Lutherans, Catholics, Orthodox, and Wesleyans have generally held that believers can lose salvation through grave sin or unbelief, though Lutherans, like the Reformed, stress the security of those who trust in Christ's promises. [Baptists](/denominations-and-traditions/baptist-traditions/) and others hold a range of views.
 
 ### The means and the community
 
-Traditions also differ on how salvation is received and how it is related to the church. Catholic and Orthodox teaching holds that the sacraments, especially baptism and the Eucharist, are the ordinary means by which grace and salvation are given, and that the church is the community of salvation. Lutheran and Anglican teaching holds that the sacraments are means of grace connected with faith, and Reformed and Baptist traditions vary on the role of baptism and the Lord's Supper. Some Protestant movements stress personal conversion and an experience of new birth, and others stress the life of the covenant community.
+Traditions also differ on how salvation is received and how it is related to the church. Catholic and Orthodox teaching holds that the sacraments, especially baptism and the Eucharist, are the ordinary means by which grace and salvation are given, and that the church is the community of salvation. Lutheran and [Anglican](/denominations-and-traditions/anglican-communion/) teaching holds that the sacraments are means of grace connected with faith, and Reformed and Baptist traditions vary on the role of baptism and the Lord's Supper. Some Protestant movements stress personal conversion and an experience of new birth, and others stress the life of the covenant community.
 
 ### The scope of salvation
 
@@ -108,11 +108,11 @@ Christians differ on questions about the scope of salvation. The main traditions
 
 ## Historical Context
 
-**The New Testament and the early church.** The New Testament offers many images for salvation. The early church taught that Christ saves by his incarnation, death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
+**The New Testament and the early church.** The New Testament offers many images for salvation. The [early church](/church-history/early-christianity-first-third-centuries/) taught that Christ saves by his incarnation, death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
 
 **The Middle Ages.** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by Anselm, Thomas Aquinas, and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century Reformation, and Calvin and others developed Reformed teaching on election and perseverance. The Council of Trent set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.[^book-of-concord][^calvin-inst-wjk]
+**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century [Reformation](/church-history/protestant-reformation/), and Calvin and others developed Reformed teaching on election and perseverance. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.[^book-of-concord][^calvin-inst-wjk]
 
 **The modern period.** In the eighteenth century, Wesley and the revival movements emphasized conversion, assurance, and holiness. Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue has produced statements on justification and salvation that have brought some churches closer.[^odcc]
 

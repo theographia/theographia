@@ -6,7 +6,7 @@ id: "THG-0459"
 
 ## Quick Summary
 
-A covenant in the Bible is a solemn, binding relationship, usually sealed by an oath, a sign, or a ritual, in which God commits himself to a person or a people and, in most cases, calls for a response of loyalty. The Hebrew word is *berit*. The Bible speaks of several covenants: with Noah and all living creatures, with Abraham and his descendants, with Israel at Mount Sinai, with David and his house, and, in the prophets, of a promised "new covenant." The New Testament teaches that the new covenant is established through Jesus.[^jewish-study-bible][^dumbrell-covenant]
+A covenant in the Bible is a solemn, binding relationship, usually sealed by an oath, a sign, or a ritual, in which God commits himself to a person or a people and, in most cases, calls for a response of loyalty. The Hebrew word is *berit*. The Bible speaks of several covenants: with Noah and all living creatures, with Abraham and his descendants, with Israel at Mount Sinai, with David and his house, and, in the prophets, of a promised "new covenant." The [New Testament](/biblical-studies/new-testament/) teaches that the new covenant is established through [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^jewish-study-bible][^dumbrell-covenant]
 
 Jews and Christians read these covenants differently. For Judaism the covenant at Sinai is the foundation of Israel's life with God and has not been revoked. For Christians the covenants are the framework in which the story of Israel leads to Jesus Christ, and the churches differ on how the covenants relate to one another and to the Jewish people. This article describes the biblical covenants, the language used for them, the main ways of reading them, and the points under discussion. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
@@ -14,7 +14,7 @@ Jews and Christians read these covenants differently. For Judaism the covenant a
 
 ### The language of covenant
 
-The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people. The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the Hebrew Bible was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the Latin translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
+The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people. The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the Latin translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the New Testament describes the second.
 
 Several features recur in the biblical covenants, though not every covenant has all of them.
 
@@ -64,7 +64,7 @@ God's promise to David, through the prophet Nathan, is that his house will not f
 >
 > 2 Samuel 7:16 (BSB)
 
-The promise is not called a covenant in 2 Samuel 7 itself, but it is called one elsewhere, as in Psalm 89 and 2 Samuel 23:5. After the monarchy ended with the Babylonian conquest in the early sixth century BC, the promise to David became the basis for the hope of an anointed king, a messiah, from David's line. The New Testament presents Jesus as the son of David who fulfills this hope (see the article on [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)).[^jewish-study-bible][^dumbrell-covenant]
+The promise is not called a covenant in 2 Samuel 7 itself, but it is called one elsewhere, as in Psalm 89 and 2 Samuel 23:5. After the monarchy ended with the Babylonian conquest in the early sixth century BC, the promise to David became the basis for the hope of an anointed king, a messiah, from David's line. The New Testament presents Jesus as the son of David who fulfills this hope (see the article on Jesus of Nazareth).[^jewish-study-bible][^dumbrell-covenant]
 
 ### The promise of a new covenant
 
@@ -86,7 +86,7 @@ The New Testament speaks of a new covenant in several places.
   >
   > Luke 22:20 (BSB)
 
-  A similar saying appears in the Gospels of Matthew and Mark and in Paul's first letter to the Corinthians. Christians relate the saying to the Eucharist or Lord's Supper (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)) and to the death of Jesus (see [Atonement](/systematic-theology/atonement/)).
+  A similar saying appears in the [Gospels](/biblical-studies/the-four-gospels/) of Matthew and Mark and in Paul's first letter to the Corinthians. Christians relate the saying to the Eucharist or Lord's Supper (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)) and to the death of Jesus (see [Atonement](/systematic-theology/atonement/)).
 - **Paul.** Paul calls himself a servant of a new covenant (2 Corinthians 3:6), contrasts it with the reading of the old covenant (2 Corinthians 3:14), and in Romans 9:4 says that the covenants belong to the Israelites. In Romans 11:29 he writes that the gifts and call of God are irrevocable, a text that has been central to Christian thinking on the status of the Jewish people.[^dunn-paul]
 - **Hebrews.** The letter to the Hebrews quotes Jeremiah 31 at length (Hebrews 8) and argues that Jesus is the mediator of a better covenant, and that the first covenant is becoming obsolete (Hebrews 8:13). Some Christian readers take this as a statement about the sacrificial system and the priesthood, and others as a wider statement about the old covenant. How the letter should be read in relation to Judaism is a question of debate.
 
@@ -94,11 +94,11 @@ The New Testament speaks of a new covenant in several places.
 
 The churches have organized the biblical covenants in several ways.
 
-- **Salvation history.** Catholic teaching describes God's self-revelation in stages, with covenants made with Noah, Abraham, and Israel, and it sees the new covenant in Christ as their fulfillment.[^ccc]
-- **Covenant theology.** The Reformed tradition developed a "federal" or covenant theology in the sixteenth and seventeenth centuries. In its common form, as in the Westminster Confession of 1646, it speaks of a covenant of works made with Adam before the fall, and a covenant of grace made after the fall, administered in different ways under the Old and the New Testaments.[^pelikan-creeds] Some Reformed theologians find the covenant of works in Genesis 1 to 3 and in Hosea 6:7, a verse whose translation is disputed, because some read it as a reference to Adam and others as the name of a place.
+- **Salvation history.** [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching describes God's self-revelation in stages, with covenants made with Noah, Abraham, and Israel, and it sees the new covenant in Christ as their fulfillment.[^ccc]
+- **Covenant theology.** The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition developed a "federal" or covenant theology in the sixteenth and seventeenth centuries. In its common form, as in the Westminster Confession of 1646, it speaks of a covenant of works made with Adam before the fall, and a covenant of grace made after the fall, administered in different ways under the Old and the New Testaments.[^pelikan-creeds] Some Reformed theologians find the covenant of works in Genesis 1 to 3 and in Hosea 6:7, a verse whose translation is disputed, because some read it as a reference to Adam and others as the name of a place.
 - **Dispensationalism.** From the nineteenth century, a tradition associated with John Nelson Darby, and later with the Scofield Reference Bible (1909), spoke of distinct dispensations and kept a separate role for Israel and for the church. Many evangelicals hold some form of this view, and others reject it.
-- **Lutheran emphasis.** The Lutheran confessions emphasize the distinction of law and gospel more than a system of covenants, though Lutherans too read the Bible as one story of God's promise.[^book-of-concord]
-- **Baptist and other views.** Baptist and other Protestant writers differ on whether the covenant with Abraham, whose sign was given to the children, supports the baptism of infants, and the issue separates the Reformed and Presbyterian churches from the Baptists (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)).
+- **Lutheran emphasis.** The [Lutheran](/denominations-and-traditions/lutheran-christianity/) confessions emphasize the distinction of law and gospel more than a system of covenants, though Lutherans too read the Bible as one story of God's promise.[^book-of-concord]
+- **Baptist and other views.** [Baptist](/denominations-and-traditions/baptist-traditions/) and other [Protestant](/denominations-and-traditions/protestant-christianity/) writers differ on whether the covenant with Abraham, whose sign was given to the children, supports the baptism of infants, and the issue separates the Reformed and Presbyterian churches from the Baptists (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)).
 
 ### Disputed questions
 
@@ -117,7 +117,7 @@ The churches have organized the biblical covenants in several ways.
 
 **The early church.** The first Christians were Jews who believed that Jesus was the Messiah. They understood his death and resurrection in the light of the covenants. As Gentiles joined the church, the question of how they were related to the covenant with Abraham and the law of Moses became a pressing one, and Paul's letters are the main witness to it (see [Pauline Letters](/biblical-studies/pauline-letters/)).[^dunn-paul]
 
-**Later Judaism and Christianity.** Rabbinic Judaism, whose literature includes the Mishnah and the Talmud, understood the life of the Torah as the response to the covenant of Sinai, and circumcision and the Sabbath remain signs of the covenant.[^levenson-sinai] Christian writers of the second century and later, such as Justin Martyr and Irenaeus, wrote of the old and new covenants and of how they are related. In the Reformation and after, covenant became a central category in Reformed theology.
+**Later Judaism and Christianity.** Rabbinic Judaism, whose literature includes the Mishnah and the Talmud, understood the life of the Torah as the response to the covenant of Sinai, and circumcision and the Sabbath remain signs of the covenant.[^levenson-sinai] Christian writers of the second century and later, such as Justin Martyr and Irenaeus, wrote of the old and new covenants and of how they are related. In [the Reformation](/church-history/protestant-reformation/) and after, covenant became a central category in Reformed theology.
 
 ## Key Scripture References
 

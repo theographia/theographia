@@ -8,7 +8,7 @@ id: "THG-0191"
 
 Eschatology is the part of Christian theology that treats the last things: death, the final destiny of individuals, the return of Christ, the resurrection of the dead, the judgment, and the renewal of all creation. The name comes from the Greek *eschaton*, which means the end or the last.
 
-Christians hold, in all the major traditions, that history is moving toward a goal that God will bring about, that Jesus Christ will return, that the dead will be raised, and that God will judge the world and make all things new. They differ on the order and nature of these events, on the state of the dead before the resurrection, on the fate of those who do not believe, and on how to read the symbolic language of books such as Daniel and Revelation.
+Christians hold, in all the major traditions, that history is moving toward a goal that God will bring about, that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) will return, that the dead will be raised, and that God will judge the world and make all things new. They differ on the order and nature of these events, on the state of the dead before the resurrection, on the fate of those who do not believe, and on how to read the symbolic language of books such as Daniel and Revelation.
 
 This article describes the biblical hope, the traditional topics, and the main interpretations, and it presents the traditions on their own terms. It builds on [Christian Theology](/systematic-theology/christian-theology/) and the article on the [New Testament](/biblical-studies/new-testament/).
 
@@ -16,7 +16,7 @@ This article describes the biblical hope, the traditional topics, and the main i
 
 ### The biblical hope
 
-The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
 
 The New Testament sets out the hope for the renewal of creation in vivid images.
 
@@ -32,7 +32,7 @@ The New Testament sets out the hope for the renewal of creation in vivid images.
 
 ### Death and the intermediate state
 
-Christians have held different views on what happens between a person's death and the resurrection. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that the soul is judged at death, and that those who die in grace but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most Protestant churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
+Christians have held different views on what happens between a person's death and the resurrection. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that the soul is judged at death, and that those who die in grace but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most [Protestant](/denominations-and-traditions/protestant-christianity/) churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
 
 ### The return of Christ
 
@@ -52,7 +52,7 @@ Christians have drawn two lessons from this saying. The first is that the church
 
 ### Resurrection and judgment
 
-The Apostles' Creed and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
+The Apostles' Creed and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The [creeds](/systematic-theology/creeds-of-the-early-church/) also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
 
 ### Heaven, hell, and final destiny
 
@@ -66,7 +66,7 @@ The traditions agree that the final hope is life with God. Many understand it as
 
 The book of Revelation speaks of a reign of Christ for a thousand years. Christians have interpreted this in several ways, and the views are usually grouped as follows.
 
-- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. This is the view of the Catholic and Orthodox churches and of the main Lutheran and Reformed confessions.[^erickson-ct]
+- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. This is the view of the Catholic and Orthodox churches and of the main [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions.[^erickson-ct]
 - **Postmillennialism.** The gospel will bring a period of blessing on earth, and Christ will return after it.
 - **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.[^erickson-ct]
 

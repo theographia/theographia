@@ -8,7 +8,7 @@ id: "THG-0004"
 
 Biblical theology is the study of what the Bible teaches about God and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through Scripture, such as covenant, kingdom, promise and fulfillment, exile and return, and temple.
 
-The name covers more than one approach. In one sense, biblical theology is descriptive and historical: it sets out the theology of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), the [New Testament](/biblical-studies/new-testament/), or an individual author in its original setting, without necessarily asking how the parts agree. In another sense, it is a theological reading of the whole Christian Bible as one story that centers on Jesus Christ. Many scholars work with both, and others hold that the two aims are in tension.
+The name covers more than one approach. In one sense, biblical theology is descriptive and historical: it sets out the theology of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), the [New Testament](/biblical-studies/new-testament/), or an individual author in its original setting, without necessarily asking how the parts agree. In another sense, it is a theological reading of the whole Christian Bible as one story that centers on [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). Many scholars work with both, and others hold that the two aims are in tension.
 
 Biblical theology stands between the study of the biblical texts, described in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and systematic theology, which arranges Christian teaching by topic. This article describes the field, its history, its main themes, and its debates. It assumes the background in [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -45,7 +45,7 @@ Many whole-Bible approaches present the Bible as a story in several stages, such
   >
   > Jeremiah 31:31 (BSB)
 
-- **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the Gospels take up in the message of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).
+- **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the [Gospels](/biblical-studies/the-four-gospels/) take up in the message of Jesus.
 - **Temple and presence.** Tabernacle and temple represent God's dwelling among his people, and the New Testament speaks of that presence in Christ and in the church.
 - **Exile and return.** The loss of the land and the promise of restoration give shape to much of the prophets and are used in the New Testament to describe salvation.
 - **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the Ephesians:
@@ -76,7 +76,7 @@ Christians differ on what this fulfillment means for the law of Moses, for Israe
 
 ### Differences among traditions
 
-Traditions differ in how they relate biblical theology to church teaching. Catholic and Orthodox writers typically read the Bible as part of the church's tradition and in the light of the creeds and the Fathers, and they stress the unity of the Bible in the church's faith. Many Protestant writers, especially in the Reformed tradition, speak of the Bible's covenantal structure and of the progress of revelation through history, while Lutheran writers often stress the distinction of law and gospel as a key to Scripture. Dispensational and other traditions have also developed distinctive accounts of the structure of the Bible's story. Critical scholars outside confessional commitments often work with the historical-descriptive approach and are wary of claims about the unity of the Bible.
+Traditions differ in how they relate biblical theology to church teaching. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox writers typically read the Bible as part of the church's tradition and in the light of the [creeds](/systematic-theology/creeds-of-the-early-church/) and the Fathers, and they stress the unity of the Bible in the church's faith. Many [Protestant](/denominations-and-traditions/protestant-christianity/) writers, especially in the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition, speak of the Bible's covenantal structure and of the progress of revelation through history, while [Lutheran](/denominations-and-traditions/lutheran-christianity/) writers often stress the distinction of law and gospel as a key to Scripture. Dispensational and other traditions have also developed distinctive accounts of the structure of the Bible's story. Critical scholars outside confessional commitments often work with the historical-descriptive approach and are wary of claims about the unity of the Bible.
 
 ### Disputed questions
 
@@ -87,7 +87,7 @@ Traditions differ in how they relate biblical theology to church teaching. Catho
 
 ## Historical Context
 
-**The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
+**The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the [early church](/church-history/early-christianity-first-third-centuries/) read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
 
 **The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.[^odcc]
 

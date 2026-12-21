@@ -16,7 +16,7 @@ This article describes the biblical language, the main concepts, the history, an
 
 ### The language of sin in the Bible
 
-The Bible uses many words for sin, and they bring out different aspects of it. In the Hebrew Bible, the commonest root, *chata'*, is used for missing a mark or a way, and by extension for wrongdoing. Another word, *pesha'*, means a transgression or a rebellion, and *'avon* means iniquity or guilt and its consequences. Wrongdoing is also described as uncleanness, as idolatry, and as breaking the covenant. In the New Testament, the commonest Greek word is *hamartia*, which is often explained as "missing the mark," and others include *parabasis* (transgression), *anomia* (lawlessness), and *adikia* (unrighteousness). Scholars caution that the meaning of a word is set by how it is used and not only by its root, and so these meanings should be treated as aids to understanding and not as definitions.
+The Bible uses many words for sin, and they bring out different aspects of it. In the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), the commonest root, *chata'*, is used for missing a mark or a way, and by extension for wrongdoing. Another word, *pesha'*, means a transgression or a rebellion, and *'avon* means iniquity or guilt and its consequences. Wrongdoing is also described as uncleanness, as idolatry, and as breaking the covenant. In the New Testament, the commonest Greek word is *hamartia*, which is often explained as "missing the mark," and others include *parabasis* (transgression), *anomia* (lawlessness), and *adikia* (unrighteousness). Scholars caution that the meaning of a word is set by how it is used and not only by its root, and so these meanings should be treated as aids to understanding and not as definitions.
 
 The Bible presents sin in several ways. It is disobedience to a command, as in the account of the first human beings:
 
@@ -52,7 +52,7 @@ Christian theology distinguishes several senses of the word.
 
 - **Actual sins.** Particular thoughts, words, deeds, and omissions that are contrary to God's will. The tradition speaks of sins of commission and of omission.
 - **Sinfulness, or the sinful condition.** The disordered state of the human heart from which actual sins arise, which many traditions call original sin.
-- **Sin as a power.** In Paul, sin is almost a personified force that enslaves human beings and from which Christ sets them free. This sense is prominent in Lutheran and Reformed accounts and in many modern studies of Paul.
+- **Sin as a power.** In Paul, sin is almost a personified force that enslaves human beings and from which Christ sets them free. This sense is prominent in [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) accounts and in many modern studies of Paul.
 - **Sin as relational.** Sin damages four relations: to God, to other people, to oneself, and to the created world. Some theologians stress this more than the language of law and guilt.
 
 ### The nature of sin
@@ -70,9 +70,9 @@ These descriptions are not exclusive, and many theologians use several of them.
 
 ### Degrees and kinds of sin
 
-- **Mortal and venial sin.** Catholic teaching distinguishes mortal sin, which destroys the love of God in the heart and, if it is not repented, separates a person from God, from venial sin, which weakens but does not destroy that love. A sin is mortal when it concerns a grave matter and is committed with full knowledge and deliberate consent. The distinction rests in part on a reading of the First Letter of John, and it has a large role in the Catholic practice of penance.[^ccc][^aquinas-summa]
+- **Mortal and venial sin.** [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching distinguishes mortal sin, which destroys the love of God in the heart and, if it is not repented, separates a person from God, from venial sin, which weakens but does not destroy that love. A sin is mortal when it concerns a grave matter and is committed with full knowledge and deliberate consent. The distinction rests in part on a reading of the First Letter of John, and it has a large role in the Catholic practice of penance.[^ccc][^aquinas-summa]
 - **Orthodox teaching.** The Orthodox churches do not use the Catholic classification. They speak of sin as a sickness of the soul and a missing of the mark, and of repentance as a healing, and they have generally not taught that human beings inherit the guilt of Adam's sin, though they hold that human beings inherit the effects of the fall, including mortality and a tendency to sin.[^ware-orthodox][^louth-eo]
-- **Protestant teaching.** Many of the Reformers rejected the distinction of mortal and venial sin as it was used in the late medieval church, holding that every sin deserves God's judgment and that every sin is forgiven in Christ. Protestant traditions differ on other classifications. John Wesley distinguished "sin properly so called," a voluntary transgression of a known law of God, from involuntary shortcomings, in his teaching on Christian perfection.
+- **Protestant teaching.** Many of the Reformers rejected the distinction of mortal and venial sin as it was used in the late medieval church, holding that every sin deserves God's judgment and that every sin is forgiven in Christ. [Protestant](/denominations-and-traditions/protestant-christianity/) traditions differ on other classifications. John Wesley distinguished "sin properly so called," a voluntary transgression of a known law of God, from involuntary shortcomings, in his teaching on Christian perfection.
 - **The seven deadly sins.** A list of seven vices, pride, greed, lust, envy, gluttony, anger, and sloth, which developed from the teaching of Evagrius of Pontus on eight evil thoughts and was given its Western form by Gregory the Great around the end of the sixth century. It has been used in preaching and the examination of conscience.
 
 ### Social and structural sin
@@ -89,7 +89,7 @@ The Christian message is that sin is forgiven and its power broken through Chris
 >
 > 1 John 1:8-9 (BSB)
 
-The churches differ on the form of confession. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that sins committed after baptism are forgiven in the sacrament of penance, in which a priest pronounces absolution. The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, though it is less common in practice. Many other Protestant churches stress confession to God, common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
+The churches differ on the form of confession. The Catholic Church teaches that sins committed after baptism are forgiven in the sacrament of penance, in which a priest pronounces absolution. The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, though it is less common in practice. Many other Protestant churches stress confession to God, common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
 
 ### Sin and responsibility
 
@@ -110,7 +110,7 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 
 **The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther and Calvin taught that sin affects the whole person and that human beings cannot please God by their own efforts. The Council of Trent affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord]
+**The Reformation.** Luther and Calvin taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord]
 
 **The modern period.** Enlightenment optimism about human nature challenged the doctrine, and twentieth-century experience of war, genocide, and oppression led many theologians to take it up again. Niebuhr, Barth, Tillich, and others restated it, and Catholic and liberation theologians stressed its social dimension.[^odcc]
 

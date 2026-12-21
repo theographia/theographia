@@ -6,15 +6,15 @@ id: "THG-0250"
 
 ## Quick Summary
 
-The Council of Ephesus, held in the summer of 431 in the city of Ephesus on the coast of Asia Minor, is counted as the third ecumenical council by the Catholic Church, the Eastern Orthodox churches, and the Oriental Orthodox churches. It dealt with the teaching of Nestorius, the bishop of Constantinople, whom his opponents understood to separate the divine and the human in Christ so sharply that Mary could not be called *Theotokos*, the "God-bearer." Under the leadership of Cyril, the bishop of Alexandria, the council deposed Nestorius and approved Cyril's account of the unity of Christ.[^kelly-ecd][^davis-councils]
+The Council of Ephesus, held in the summer of 431 in the city of Ephesus on the coast of Asia Minor, is counted as the third ecumenical council by the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, and the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches. It dealt with the teaching of Nestorius, the bishop of Constantinople, whom his opponents understood to separate the divine and the human in Christ so sharply that Mary could not be called *Theotokos*, the "God-bearer." Under the leadership of Cyril, the bishop of Alexandria, the council deposed Nestorius and approved Cyril's account of the unity of Christ.[^kelly-ecd][^davis-councils]
 
-The council was marked by rivalry and disorder, with two rival assemblies meeting in the same city, and it was followed by a reconciliation in 433, the Formula of Union. The Church of the East, which lay outside the Roman Empire, did not accept the condemnation of Nestorius and has remained separate from the churches that did. This article describes the dispute, the events of the council, its decisions and their meaning, and how historians and the churches now assess it. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
+The council was marked by rivalry and disorder, with two rival assemblies meeting in the same city, and it was followed by a reconciliation in 433, the Formula of Union. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), which lay outside the Roman Empire, did not accept the condemnation of Nestorius and has remained separate from the churches that did. This article describes the dispute, the events of the council, its decisions and their meaning, and how historians and the churches now assess it. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
 
 ## Core Concepts
 
 ### The question
 
-The councils of Nicaea (325) and Constantinople (381) had confessed that the Son of God is fully God. The question that came next was how, in the one Jesus Christ, the Son of God who became human is related to the man [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). If Christ is one, then what is true of the man, such as being born and dying, is true of the Son of God, and the way of speaking of this became a matter of dispute. The Bible speaks of the Son as "born of a woman" and of Mary as "the mother of my Lord":
+The councils of Nicaea (325) and Constantinople (381) had confessed that the Son of God is fully God. The question that came next was how, in the one [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), the Son of God who became human is related to the man Jesus. If Christ is one, then what is true of the man, such as being born and dying, is true of the Son of God, and the way of speaking of this became a matter of dispute. The Bible speaks of the Son as "born of a woman" and of Mary as "the mother of my Lord":
 
 > But when the time had fully come, God sent His Son, born of a woman, born under the law,
 >
@@ -50,7 +50,7 @@ The proceedings at Ephesus were not those of a calm assembly, and the scholars w
 
 ### The Formula of Union
 
-The division between Antioch and Alexandria did not end with the council. In 433, John of Antioch and Cyril reached an agreement, called the Formula of Union, in which John accepted the deposition of Nestorius and the title *Theotokos* and Cyril accepted an Antiochene statement of faith that spoke of Christ as perfect God and perfect man, of one substance with the Father as to his divinity and of one substance with us as to his humanity, and of a union of two natures. The formula showed that the sides were closer than their language had suggested, but it left some supporters of each unhappy, and the question was reopened in the controversies that led to the Council of Chalcedon (451).[^kelly-ecd][^davis-councils] See [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/).
+The division between Antioch and Alexandria did not end with the council. In 433, John of Antioch and Cyril reached an agreement, called the Formula of Union, in which John accepted the deposition of Nestorius and the title *Theotokos* and Cyril accepted an Antiochene statement of faith that spoke of Christ as perfect God and perfect man, of one substance with the Father as to his divinity and of one substance with us as to his humanity, and of a union of two natures. The formula showed that the sides were closer than their language had suggested, but it left some supporters of each unhappy, and the question was reopened in the controversies that led to the [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/).[^kelly-ecd][^davis-councils] See Council of Chalcedon (451).
 
 ### Was Nestorius a "Nestorian"?
 
@@ -59,8 +59,8 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 ### Reception in the churches
 
 - **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox][^odcc]
-- **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)).
-- **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
+- **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see Oriental Orthodox Churches).
+- **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See Church of the East Tradition.
 - **Protestant churches.** The Lutheran, Anglican, and Reformed confessions in general accept the teaching of the early councils about the Trinity and Christ, while holding that councils may err and are subject to Scripture. Many Protestants use the title *Theotokos* as a way of safeguarding the doctrine of the incarnation, and some prefer to avoid it because of its associations with devotion to Mary.[^pelikan-creeds]
 
 ### Disputed questions
@@ -78,7 +78,7 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 
 **The controversy that followed.** The controversy over the person of Christ did not end at Ephesus. The teaching of the monk Eutyches, who opposed Nestorius, led to a second council at Ephesus in 449, and to the Council of Chalcedon in 451, and to the separation of the Oriental Orthodox churches. See [Ecumenical Councils](/church-history/ecumenical-councils/).[^davis-councils][^frend-monophysite]
 
-**In later history.** The title *Theotokos* became a mark of Christian devotion in both East and West. In the twentieth century, the Council of Ephesus was an object of ecumenical dialogue. See [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/) and [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/).[^ware-orthodox]
+**In later history.** The title *Theotokos* became a mark of Christian devotion in both East and West. In the twentieth century, the Council of Ephesus was an object of ecumenical dialogue. See Eastern Orthodox Church and Catholic Church (Catholicism).[^ware-orthodox]
 
 ## Key Scripture References
 
