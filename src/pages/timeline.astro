@@ -1,0 +1,26 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { getPublished } from '../lib/encyclopedia';
+
+// Each event is kept only if the linked article states the year (checked when the list was made).
+const events: { year: number; text: string; title: string }[] = JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', 'timeline.json'), 'utf-8'));
+const published = await getPublished();
+const rows = events
+	.map((e) => ({ ...e, url: published.find((p) => p.title === e.title)?.url }))
+	.filter((e) => e.url)
+	.sort((a, b) => a.year - b.year);
+---
+
+<StarlightPage frontmatter={{ title: 'Timeline', description: 'Key dates in Christian history, each linked to the article that discusses it.', tableOfContents: false }}>
+	<p>Key dates in the history of the church, from the fourth century to the twentieth. Each entry links to the article that tells the story. Only dates stated in published articles appear here, so the timeline grows as articles are added.</p>
+	<ol class="theo-timeline">
+		{rows.map((e) => (
+			<li>
+				<span class="theo-tl-year">{e.year}</span>
+				<span class="theo-tl-text">{e.text} <a href={e.url}>{e.title}</a></span>
+			</li>
+		))}
+	</ol>
+</StarlightPage>
