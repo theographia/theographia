@@ -82,7 +82,7 @@ Several other groups are sometimes placed in this family, though writers differ 
 - **Seventh-day Adventists**, who came out of the Millerite expectation of Christ's return in the 1840s, hold that the Sabbath is the seventh day, and many describe themselves as restoring neglected biblical truths. Early Adventist leaders were largely non-Trinitarian, but the church has been formally Trinitarian since the twentieth century, and many scholars place them with Protestants or evangelicals.
 - **Pentecostal and charismatic Christians.** Many Pentecostals, though not all charismatics, speak of the restoration of the gifts of the Spirit seen in the New Testament, as in the day of Pentecost, when the believers were "filled with the Holy Spirit" and spoke in other tongues. The article on [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) describes this tradition.
 
-  > And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
+  > And they were all filled with the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and began to speak in other tongues as the Spirit enabled them.
   >
   > Acts 2:4 (BSB)
 

@@ -30,7 +30,7 @@ See [Providence](/systematic-theology/providence/) and the article on [Doctrine 
 
 ### Scripture
 
-Reformed churches hold that Scripture is the supreme authority for faith and life, and that it is sufficient for the church's teaching and worship. The confessions teach that the Holy Spirit, speaking in and with the word, convinces the believer that Scripture is the word of God. Many Reformed churches hold that Scripture is without error, and others speak of it as the faithful witness to Christ, and Reformed scholars have taken full part in modern biblical scholarship. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^calvin-inst-wjk][^muller-after-calvin]
+Reformed churches hold that Scripture is the supreme authority for faith and life, and that it is sufficient for the church's teaching and worship. The confessions teach that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), speaking in and with the word, convinces the believer that Scripture is the word of God. Many Reformed churches hold that Scripture is without error, and others speak of it as the faithful witness to Christ, and Reformed scholars have taken full part in modern biblical scholarship. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^calvin-inst-wjk][^muller-after-calvin]
 
 ### Election and salvation
 

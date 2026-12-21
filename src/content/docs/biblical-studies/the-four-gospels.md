@@ -48,7 +48,7 @@ Each Gospel has its own emphases, and the summaries below describe commonly note
 
 - **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death. It presents Jesus as the Son of God whose identity is understood only gradually.
 - **Matthew** is arranged around five major discourses, including the Sermon on the Mount, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
-- **Luke** is the first of two volumes, the second being the book of Acts. It gives particular attention to the poor and outcasts, to prayer, and to the work of the Holy Spirit, and it presents the story of Jesus as the center of a wider history of salvation.
+- **Luke** is the first of two volumes, the second being the book of Acts. It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of salvation.
 - **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include the parables that are so prominent in the Synoptics.
 
 ### How the Gospels relate

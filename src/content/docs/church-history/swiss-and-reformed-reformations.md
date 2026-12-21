@@ -51,7 +51,7 @@ The Reformed churches share with the Lutherans the main Protestant convictions a
   > For from Him and through Him and to Him are all things. To Him be the glory forever! Amen.
   >
   > Romans 11:36 (BSB)
-- **Scripture.** The Reformed hold that Scripture is the supreme authority, and that its meaning is made clear to the believer by the inward witness of the Holy Spirit. Reformed worship has tended to be limited to what is commanded by Scripture, a principle later called "regulative."
+- **Scripture.** The Reformed hold that Scripture is the supreme authority, and that its meaning is made clear to the believer by the inward witness of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Reformed worship has tended to be limited to what is commanded by Scripture, a principle later called "regulative."
 - **Election.** Calvin taught that God has chosen those who are saved, before the foundation of the world, as an act of grace, and not on the ground of anything foreseen in them. He saw this as a source of comfort and humility. He also taught that God passes over the others, a teaching that critics have found hard. His teaching, and Reformed teaching after him, is described and compared with other views in [Election and Predestination](/systematic-theology/election-and-predestination/).
 
   > For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,

@@ -6,7 +6,7 @@ id: "THG-0001"
 
 ## Quick Summary
 
-Christian theology is the disciplined, reasoned study of Christian belief. It asks what the church teaches about God and about everything else in relation to God: creation, human beings and sin, Jesus Christ, salvation, the Holy Spirit, the church, and the end of all things. It also asks how those teachings are known, how they fit together, and how they bear on worship, ethics, and daily life.
+Christian theology is the disciplined, reasoned study of Christian belief. It asks what the church teaches about God and about everything else in relation to God: creation, human beings and sin, Jesus Christ, salvation, the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), the church, and the end of all things. It also asks how those teachings are known, how they fit together, and how they bear on worship, ethics, and daily life.
 
 Christians have practiced theology from the apostolic age to the present, and they have not always agreed on how it should be done. Almost all traditions treat the Bible as the primary witness to God's self-disclosure in Israel and in Jesus Christ. They differ on how Scripture relates to church tradition, to the creeds and councils, to human reason, and to present experience. Those differences account for much of the variety among Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and other Christian communities.
 
