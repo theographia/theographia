@@ -7,7 +7,7 @@ export default defineConfig({
 		starlight({
 			title: 'Theographia',
 			description: 'A Scholarly Christian Encyclopedia',
-			customCss: ['./src/styles/theographia.css'],
+			customCss: ['./src/styles/theographia.css', './src/styles/wikipedia-skin.css'],
 			components: {
 				MarkdownContent: './src/components/MarkdownContent.astro',
 				Sidebar: './src/components/Sidebar.astro',
@@ -16,20 +16,11 @@ export default defineConfig({
 				Footer: './src/components/Footer.astro',
 			},
 			head: [
-				{ tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
-				{ tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' } },
 				{
-					tag: 'link',
-					attrs: {
-						rel: 'stylesheet',
-						href: 'https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap',
-					},
-				},
-				{
-					// Open in the dark theme unless the reader has chosen one.
+					// Open in the light theme (Wikipedia look) unless the reader has chosen one since this skin.
 					tag: 'script',
 					content:
-						"try{if(localStorage.getItem('starlight-theme')===null)localStorage.setItem('starlight-theme','dark')}catch(e){}",
+						"try{if(localStorage.getItem('theo-skin')!=='wiki'){localStorage.setItem('theo-skin','wiki');localStorage.setItem('starlight-theme','light')}}catch(e){}",
 				},
 			],
 			sidebar: [

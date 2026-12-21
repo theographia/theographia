@@ -1,0 +1,258 @@
+/* Wikipedia skin: white page, blue links, serif headings, sans-serif text.
+   Loaded after theographia.css, so it overrides the candlelit colors and fonts. */
+
+:root {
+	--sl-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Lato, Helvetica, Arial, sans-serif;
+	--theo-heading-font: 'Linux Libertine', 'Georgia', 'Times', serif;
+	--theo-gold: #202122;
+	--theo-gold-bright: #202122;
+
+	/* Dark variant follows Wikipedia's night mode. */
+	--sl-color-white: #eaecf0;
+	--sl-color-gray-1: #dde0e6;
+	--sl-color-gray-2: #c8ccd1;
+	--sl-color-gray-3: #a2a9b1;
+	--sl-color-gray-4: #72777d;
+	--sl-color-gray-5: #3a3f47;
+	--sl-color-gray-6: #1b1f24;
+	--sl-color-black: #101418;
+	--sl-color-accent-low: #1d2a44;
+	--sl-color-accent: #6b9bff;
+	--sl-color-accent-high: #88b0ff;
+	--sl-color-text-accent: #88b0ff;
+}
+
+:root[data-theme='light'] {
+	--theo-gold: #202122;
+	--theo-gold-bright: #202122;
+	--sl-color-white: #202122;
+	--sl-color-gray-1: #202122;
+	--sl-color-gray-2: #202122;
+	--sl-color-gray-3: #54595d;
+	--sl-color-gray-4: #72777d;
+	--sl-color-gray-5: #a2a9b1;
+	--sl-color-gray-6: #eaecf0;
+	--sl-color-gray-7: #f8f9fa;
+	--sl-color-black: #ffffff;
+	--sl-color-accent-low: #eaf3ff;
+	--sl-color-accent: #36c;
+	--sl-color-accent-high: #36c;
+	--sl-color-text-accent: #36c;
+}
+
+:root {
+	--sl-text-h1: 1.8rem;
+	--sl-text-h2: 1.5rem;
+	--sl-text-h3: 1.2rem;
+	--sl-text-h4: 1rem;
+	--sl-text-body: 0.95rem;
+	--sl-text-sm: 0.85rem;
+}
+
+.sl-markdown-content {
+	font-size: 0.95rem;
+	line-height: 1.6;
+}
+
+/* Page title and section headings: serif with a thin rule, as on Wikipedia. */
+h1,
+h2,
+h3,
+h4,
+.site-title {
+	letter-spacing: 0;
+	text-transform: none;
+	font-variant: normal;
+}
+
+h1 {
+	font-weight: 400;
+}
+
+.sl-markdown-content h2 {
+	color: var(--sl-color-white);
+	font-weight: 400;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+}
+
+.sl-markdown-content h3,
+.sl-markdown-content h4 {
+	font-family: var(--sl-font);
+	font-weight: 700;
+	color: var(--sl-color-white);
+	text-transform: none;
+	letter-spacing: 0;
+}
+
+/* Site name: plain serif, like the Wikipedia wordmark. */
+.site-title {
+	color: var(--sl-color-white);
+	font-weight: 400;
+	font-size: 1.5rem;
+	text-transform: none;
+	letter-spacing: 0;
+}
+
+/* No illuminated first letter. */
+:root:not([data-has-hero]) .sl-markdown-content > .sl-heading-wrapper:first-of-type + p::first-letter {
+	float: none;
+	font: inherit;
+	padding: 0;
+	color: inherit;
+}
+
+/* Links: Wikipedia blue, no underline until hover; visited purple on light. */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	text-decoration: none;
+	color: var(--sl-color-text-accent);
+}
+
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+	text-decoration: underline;
+}
+
+:root[data-theme='light'] .sl-markdown-content a:not(:where(.not-content *)):visited {
+	color: #6a60b0;
+}
+
+/* Header and sidebars: light gray, thin borders. */
+:root[data-theme='light'] header.header,
+:root[data-theme='light'] .sidebar-pane,
+:root[data-theme='light'] .right-sidebar {
+	background: #f8f9fa;
+}
+
+/* Infobox and tools boxes: pale gray with a blue-gray title bar, as on Wikipedia. */
+:root[data-theme='light'] .theo-infobox,
+:root[data-theme='light'] .theo-tools {
+	background: #f8f9fa;
+	border: 1px solid #a2a9b1;
+}
+
+:root[data-theme='light'] .theo-infobox-title {
+	background: #cedff2;
+	color: #202122;
+}
+
+:root[data-theme='light'] .theo-infobox th {
+	background: #eaecf0;
+}
+
+.theo-infobox-title {
+	font-family: var(--sl-font);
+	font-weight: 700;
+	letter-spacing: 0;
+	text-transform: none;
+}
+
+/* Contents box headings in plain sans. */
+.theo-contents h2,
+.theo-tools h2,
+.theo-mainmenu > summary {
+	font-family: var(--sl-font);
+	font-weight: 700;
+	letter-spacing: 0;
+	text-transform: none;
+	font-size: 0.95rem;
+}
+
+/* Main Page home. */
+.theo-welcome {
+	border: 1px solid #a2a9b1;
+	background: #f8f9fa;
+	padding: 0.8rem 1.2rem;
+	margin: 0 0 1rem;
+	text-align: center;
+}
+
+:root:not([data-theme='light']) .theo-welcome {
+	background: var(--sl-color-gray-6);
+	border-color: var(--sl-color-gray-5);
+}
+
+.theo-welcome .theo-welcome-title {
+	font-family: var(--theo-heading-font);
+	font-size: 1.9rem;
+	margin: 0;
+	color: var(--sl-color-white);
+}
+
+.theo-welcome p {
+	margin: 0.3rem 0 0;
+	font-size: 1rem;
+}
+
+.theo-main-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+@media (max-width: 50rem) {
+	.theo-main-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.theo-box {
+	border: 1px solid #a2a9b1;
+	background: var(--sl-color-black);
+	padding: 0 0.8rem 0.6rem;
+}
+
+:root:not([data-theme='light']) .theo-box {
+	border-color: var(--sl-color-gray-5);
+}
+
+.theo-box > h2 {
+	margin: 0 -0.8rem 0.6rem !important;
+	padding: 0.25rem 0.8rem !important;
+	font-family: var(--sl-font) !important;
+	font-size: 1rem !important;
+	font-weight: 700 !important;
+	border: 0 !important;
+	border-bottom: 1px solid #a2a9b1 !important;
+	background: #cedff2;
+	color: #202122 !important;
+}
+
+:root:not([data-theme='light']) .theo-box > h2 {
+	background: #1d2a44;
+	color: var(--sl-color-white) !important;
+	border-bottom-color: var(--sl-color-gray-5) !important;
+}
+
+.theo-box ul {
+	margin: 0.3rem 0 0 !important;
+	padding-left: 1.2rem;
+}
+
+.theo-box li {
+	margin: 0.15rem 0 !important;
+}
+
+.theo-box-wide {
+	grid-column: 1 / -1;
+}
+
+/* Footnotes and caption sizes follow the smaller type. */
+.sl-markdown-content section.footnotes {
+	font-size: 0.85rem;
+}
+
+.theo-main-grid {
+	align-items: stretch;
+}
+
+.theo-main-grid > .theo-box {
+	margin: 0;
+}
+
+.theo-box > h2:first-child,
+.theo-box > .sl-heading-wrapper:first-child h2 {
+	margin-top: 0 !important;
+}
+
+.theo-box .sl-heading-wrapper {
+	margin: 0;
+}
