@@ -6,9 +6,9 @@ id: "THG-0391"
 
 ## Quick Summary
 
-The prophets of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) are people who spoke in the name of the LORD, the God of Israel, to the people and rulers of their own time. Their words are collected in the prophetic books, which make up a large part of the Hebrew Bible. In Jewish arrangement the section called the Prophets (*Nevi'im*) has two parts: the Former Prophets (Joshua, Judges, Samuel, and Kings), which are historical narratives in which prophets such as Samuel, Nathan, Elijah, and Elisha appear, and the Latter Prophets, which are the books of Isaiah, Jeremiah, Ezekiel, and the Twelve (Hosea through Malachi). Christian Bibles place the prophetic books last in the Old Testament, and they add Lamentations after Jeremiah and Daniel after Ezekiel.
+The prophets of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) were not mainly foretellers of the distant future, though prediction is part of what they do; they were messengers who confronted the crises of their own day, from the threat of Assyria to the destruction of Jerusalem in 586 BC. The prophets of the Old Testament are people who spoke in the name of the LORD, the God of Israel, to the people and rulers of their own time. Their words are collected in the prophetic books, which make up a large part of the Hebrew Bible. In Jewish arrangement the section called the Prophets (*Nevi'im*) has two parts: the Former Prophets (Joshua, Judges, Samuel, and Kings), which are historical narratives in which prophets such as Samuel, Nathan, Elijah, and Elisha appear, and the Latter Prophets, which are the books of Isaiah, Jeremiah, Ezekiel, and the Twelve (Hosea through Malachi). Christian Bibles place the prophetic books last in the Old Testament, and they add Lamentations after Jeremiah and Daniel after Ezekiel.
 
-The prophets spoke into political and religious crises: the threat of Assyria in the eighth century BC, the rise of Babylon and the destruction of Jerusalem in 586 BC, the exile, and the return under Persian rule. Their message was mainly about the [covenant](/biblical-studies/covenant-in-the-bible/) between God and Israel. They denounced idolatry and injustice, announced judgment, and also spoke of hope and restoration. They were not mainly foretellers of the distant future, although prediction is part of what they do, and later Jews and Christians have read their words in different ways.
+The prophets spoke into political and religious crises: the threat of Assyria in the eighth century BC, the rise of Babylon and the destruction of Jerusalem in 586 BC, the exile (the Babylonian exile of the sixth century BC), and the return under Persian rule. Their message was mainly about the [covenant](/biblical-studies/covenant-in-the-bible/), the binding agreement between God and Israel. They denounced idolatry and injustice, announced judgment, and also spoke of hope and restoration. Later Jews and Christians have read their words in different ways.
 
 This article gives an overview of prophecy, the books, and their interpretation. It builds on Old Testament (Hebrew Bible) and treats the Jewish and Christian readings each on its own terms, while separating what traditions teach from what historians can show.
 
@@ -72,6 +72,10 @@ In Christian reading, this promise is taken up in the [New Testament](/biblical-
 
 **The Twelve** (Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi) are counted in Jewish tradition as one book, the "Book of the Twelve," written on a single scroll. In Christian usage they are called the Minor Prophets, because of their length, and not because of their importance; Isaiah, Jeremiah, Ezekiel, and sometimes Daniel are called the Major Prophets. The Twelve range from the eighth century (Hosea, Amos, Micah) to the Persian period (Haggai, Zechariah, Malachi). Jonah is mainly a story about a prophet, and it is unusual among the prophetic books in this respect.[^sweeney-prophetic]
 
+### Where things stand
+
+Jews and Christians agree that the prophets spoke in the name of the LORD to the people and rulers of their own time, held Israel to the covenant, condemned idolatry and injustice, and also spoke of hope beyond judgment. They differ on how to read passages such as the Servant of Isaiah and Jeremiah's new covenant, and scholars disagree about how the books of Isaiah and Daniel took shape and when. These questions matter because the prophetic books are read by both traditions as living [Scripture](/systematic-theology/scripture-and-its-authority/), and each reads them in light of its own account of what God has done.
+
 ## Historical Context
 
 The prophets of the books are placed by the books themselves in particular reigns, and the order of the main crises is widely agreed.
@@ -105,7 +109,7 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Jeremiah 31:31-34.** The new covenant.
 - **Ezekiel 1 to 3.** The vision of the throne and the call of Ezekiel.
 - **Ezekiel 37.** The valley of dry bones.
-- **Daniel 7.** The vision of the four beasts and the one like a son of man.
+- **Daniel 7.** The vision of the four beasts and the one like a son of man, a human-like figure to whom God gives authority.
 - **Hosea 11.** God's love for Israel.
 - **Amos 5.** The call for justice.
 - **Jonah 3 to 4.** The repentance of Nineveh and Jonah's anger.
@@ -118,6 +122,9 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/)
+- [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)
 - Messianic Expectations in Second Temple Judaism
 - Biblical Literary Genres
 

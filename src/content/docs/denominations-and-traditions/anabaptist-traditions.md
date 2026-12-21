@@ -6,7 +6,7 @@ id: "THG-0528"
 
 ## Quick Summary
 
-The Anabaptist traditions are the churches that descend from the Anabaptist movement of the sixteenth century, chiefly the Mennonites, the Amish, and the Hutterites, together with groups of related origin such as the Church of the Brethren and the Brethren in Christ. They are known for baptizing believers who profess faith, for forming churches of committed disciples that stand apart from state power, for practicing mutual discipline and aid, and for a witness of nonviolence.[^snyder-anabaptist][^goertz-anabaptists] They number, by their own accounts, in the low millions across the world, and the larger part of the Mennonite family now lives outside Europe and North America.[^mwc-statistics] This article presents the tradition in its own terms. It rests on [Radical Reformation](/church-history/radical-reformation/) and on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
+In the sixteenth century, members of the Anabaptist movement were put to death in [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Lutheran](/denominations-and-traditions/lutheran-christianity/), and [Reformed](/denominations-and-traditions/reformed-christianity/) lands for the offense of rebaptizing, and the memory of those martyrs remains central to the identity of the churches that descend from it.[^goertz-anabaptists][^snyder-anabaptist] The Anabaptist traditions are the churches that descend from this movement, chiefly the Mennonites, the Amish, and the Hutterites, together with groups of related origin such as the Church of the Brethren and the Brethren in Christ. They are known for baptizing believers who profess faith, for forming churches of committed disciples that stand apart from state power, for practicing mutual discipline and aid, and for a witness of nonviolence.[^snyder-anabaptist][^goertz-anabaptists] They number, by their own accounts, in the low millions across the world, and the larger part of the Mennonite family now lives outside Europe and North America.[^mwc-statistics] This article presents the tradition in its own terms. It rests on [Radical Reformation](/church-history/radical-reformation/) and on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
 
 ## Core Concepts
 
@@ -27,7 +27,7 @@ The center of Anabaptist teaching is the call to follow [Jesus](/historical-figu
 >
 > 1 Peter 2:21 (BSB)
 
-Their [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) critics feared that this teaching made [salvation](/systematic-theology/salvation-soteriology/) depend on works. Anabaptists answered that they taught salvation by the [grace](/systematic-theology/grace/) of God, received through faith, and that a faith that did not show itself in obedience was no faith, and modern Anabaptist writers have made a point of that reply.[^snyder-anabaptist][^goertz-anabaptists] On the Protestant debate, see [Justification](/systematic-theology/justification/) and Grace.
+Their Lutheran and Reformed critics feared that this teaching made [salvation](/systematic-theology/salvation-soteriology/) depend on works. Anabaptists answered that they taught salvation by the [grace](/systematic-theology/grace/) of God, received through faith, and that a faith that did not show itself in obedience was no faith, and modern Anabaptist writers have made a point of that reply.[^snyder-anabaptist][^goertz-anabaptists] On the Protestant debate, see [Justification](/systematic-theology/justification/) and Grace.
 
 ### The believers' church and baptism
 
@@ -37,7 +37,7 @@ Anabaptists hold that [the church](/systematic-theology/ecclesiology-doctrine-of
 >
 > Acts 2:41 (BSB)
 
-[Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, Lutheran, Reformed, and [Anglican](/denominations-and-traditions/anglican-communion/) churches baptize infants, and they hold that infant baptism rests on the practice of the church from early times and on the [covenant](/biblical-studies/covenant-in-the-bible/) promise to the children of believers; see Sacraments and Ordinances and the planned article on Infant Baptism and Believer's Baptism. The question is one of the main points that distinguish the Anabaptist and [Baptist](/denominations-and-traditions/baptist-traditions/) traditions from the others.
+Catholic, Orthodox, Lutheran, Reformed, and [Anglican](/denominations-and-traditions/anglican-communion/) churches baptize infants, and they hold that infant baptism rests on the practice of the church from early times and on the [covenant](/biblical-studies/covenant-in-the-bible/) promise to the children of believers; see Sacraments and Ordinances and the planned article on Infant Baptism and Believer's Baptism. The question is one of the main points that distinguish the Anabaptist and [Baptist](/denominations-and-traditions/baptist-traditions/) traditions from the others.
 
 ### Church discipline and community
 
@@ -71,6 +71,10 @@ Anabaptist worship is generally simple, with congregational singing, often witho
 
 The Amish and Hutterites have kept the separation from the world in a visible form. Old Order Amish churches meet in members' homes, are led by ministers who are chosen from among the members by lot, speak a Pennsylvania German dialect at home, use German for Scripture and hymns, and follow a set of unwritten and written rules called the *Ordnung*, which differs from one community to another and which usually limits the use of some modern technologies, such as the connection of homes to the electric grid and the owning of automobiles. Other Amish groups differ in their use of technology: the Beachy Amish own automobiles and use electricity, and the New Order Amish permit somewhat more technology than the Old Order.[^etown-amish-diversity] In 1972 the Supreme Court of the United States, in *Wisconsin v. Yoder*, ruled that Amish parents could not be required, on grounds of religious freedom, to send their children to formal high school until age 16.[^wisconsin-v-yoder] The Hutterites, who hold goods in common, live and work in colonies whose members share a common table and a common budget. Both groups hold to nonresistance, adult baptism, and congregational discipline. They are a small part of the Anabaptist family, though they are the part most often seen by outsiders.
 
+### Where things stand
+
+Anabaptist churches agree on the call to follow Jesus in daily life, on the baptism of believers, and on a witness of nonviolence, and these convictions are what hold a varied family together. They differ among themselves on how far to separate from modern society, on the state, on the place of women in ministry, and on marriage and sexuality, and other Christians question whether their teaching on nonviolence and separation can be applied to a whole society. The matter is of weight because the Anabaptists have asked in turn whether churches joined to the state have been led away from the way of Jesus.
+
 ## Historical Context
 
 **Origins and persecution.** The Anabaptist movement began in Zurich in 1525 and spread through Switzerland, Germany, Austria, Moravia, and the Netherlands, as told in [Radical Reformation](/church-history/radical-reformation/).[^roth-stayer-companion] Its members were put to death in Catholic, Lutheran, and Reformed lands, under imperial law, renewed at the Diet of Speyer in 1529, that made rebaptism a capital offense; authorities defended the penalty as punishment for heresy and as protection of public order. The execution of Michael Sattler in 1527, the drowning of Felix Manz, and the burning of Jakob Hutter in 1536 are among the best-known cases, and the memory of the martyrs, preserved in the *Martyrs Mirror* (1660) and in hymns, has been a central part of the identity of these churches.[^goertz-anabaptists][^snyder-anabaptist] After the failed kingdom at Münster, the Dutch leader Menno Simons gathered and taught the people who became the Mennonites.
@@ -81,7 +85,7 @@ The Amish and Hutterites have kept the separation from the world in a visible fo
 
 **Global growth.** Missions from Europe and North America, and the work of local Christians, have built Mennonite and Brethren in Christ churches in Africa, Asia, and Latin America, and in many of these regions the churches are large and growing.[^mwc-statistics] The center of weight of the Mennonite family has thus moved away from the Europe and North America where it began. For the wider shift of Christianity toward the Global South, see [Global Christianity](/church-history/global-christianity/).[^jenkins-next-christendom]
 
-**Relations with other traditions.** Historians disagree about the link between the Anabaptists and the Baptists. Many Baptists, and many historians, trace the Baptists to English Separatists of the early seventeenth century, who were influenced by Dutch Mennonites during their exile in the Netherlands but who also had their own roots in English Puritanism; others have argued for a closer descent from the Anabaptists. See Baptist Traditions. Anabaptists have taken part in the ecumenical movement, and they have held dialogues with Catholic, Lutheran, and Reformed churches; the Lutheran dialogue, which concluded in 2010, took up the history of persecution.[^mwc-interchurch]
+**Relations with other traditions.** Historians disagree about the link between the Anabaptists and the Baptists. Many Baptists, and many historians, trace the Baptists to English Separatists of the early seventeenth century, who were influenced by Dutch Mennonites during their exile in the Netherlands but who also had their own roots in English Puritanism; others have argued for a closer descent from the Anabaptists. See Baptist Traditions. Anabaptists have taken part in the ecumenical movement (the effort to bring the churches closer together), and they have held dialogues with Catholic, Lutheran, and Reformed churches; the Lutheran dialogue, which concluded in 2010, took up the history of persecution.[^mwc-interchurch]
 
 **Disputed questions.** Anabaptist churches differ among themselves, and the differences are larger than outsiders expect. They differ in how far they separate from modern society, in how they relate to the state, in the place of women in ministry, which many Mennonite churches have opened to women and which many conservative groups have not, and in the interpretation of Scripture on marriage and sexuality, over which several Mennonite bodies in North America have divided in recent decades.[^mennoniteusa-women] Other Christians question whether the Anabaptist teaching on nonviolence and separation can be applied to the whole society, and Anabaptists have asked in turn whether the churches that have joined themselves to the state have not been led away from the way of Jesus.
 
@@ -105,11 +109,9 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Radical Reformation](/church-history/radical-reformation/)
 - [Baptist Traditions](/denominations-and-traditions/baptist-traditions/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - Creeds and Confessions
 - Mennonite Churches
-- Amish Traditions
-- Menno Simons
-- Nonviolence and Pacifism
 
 ## Selected Bibliography
 

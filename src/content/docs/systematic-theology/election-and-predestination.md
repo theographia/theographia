@@ -6,9 +6,11 @@ id: "THG-0132"
 
 ## Quick Summary
 
-Election is the Christian teaching that God chooses people for himself and for his purposes. Predestination is the closely related teaching that God has determined beforehand the destiny of those whom he saves. The Bible speaks of the election of Israel, of the election of Christ, and of the election of believers in Christ, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has asked what these statements mean for the way in which individual persons come to [salvation](/systematic-theology/salvation-soteriology/).
+Christians have found the doctrine of election both a comfort and a trouble: for many it assures them that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's work, and for others it raises the question whether God has chosen some and passed over others. All the major traditions hold that salvation begins with God and that no one is saved by his own merit, but they differ on the basis and scope of God's choice.
 
-All the major traditions hold that salvation begins with God and that no one is saved by his own merit. They differ on the basis and scope of God's choice. The main questions are whether God chooses individuals unconditionally or in view of foreseen faith, whether election is first of all of persons or of a people, whether God also determines that some will not be saved, whether Christ died only for the elect or for all, and how divine election is related to human freedom. These disagreements divided the [Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches, and were at the center of the dispute between Calvinists and Arminians in the early seventeenth century.
+Election is the Christian teaching that God chooses people for himself and for his purposes. Predestination is the closely related teaching that God has determined beforehand the destiny of those whom he saves. The Bible speaks of the election of Israel, of the election of Christ, and of the election of believers in Christ, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has asked what these statements mean for the way in which individual persons come to salvation.
+
+The main questions are whether God chooses individuals unconditionally or in view of foreseen faith, whether election is first of all of persons or of a people, whether God also determines that some will not be saved, whether Christ died only for the elect or for all, and how divine election is related to human freedom. These disagreements divided the [Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches, and were at the center of the dispute between Calvinists and Arminians in the early seventeenth century.
 
 This article describes the biblical texts, the terms, the history, and the positions of the traditions. It builds on Salvation (Soteriology), [Providence](/systematic-theology/providence/), and [Grace](/systematic-theology/grace/).
 
@@ -16,23 +18,7 @@ This article describes the biblical texts, the terms, the history, and the posit
 
 ### Election and predestination in the Bible
 
-In the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), God chooses Abraham and his descendants, and Israel is called a chosen people, not on account of its size or merit but because of God's love and promise. The [New Testament](/biblical-studies/new-testament/) extends this language to the church, which it describes as chosen in Christ. Several texts are central.
-
-> For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,
->
-> Ephesians 1:4-5 (BSB)
-
-[Paul](/historical-figures-and-councils/paul-the-apostle/) describes a sequence of God's acts in the lives of those whom he saves:
-
-> For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers. And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified.
->
-> Romans 8:29-30 (BSB)
-
-The Gospel of John records [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) saying that no one can come to him unless the Father draws that person:
-
-> “No one can come to Me unless the Father who sent Me draws him, and I will raise him up at the last day.
->
-> John 6:44 (BSB)
+In the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), God chooses Abraham and his descendants, and Israel is called a chosen people, not on account of its size or merit but because of God's love and promise. The [New Testament](/biblical-studies/new-testament/) extends this language to the church, which it describes as chosen in Christ. Several texts are central. The letter to the Ephesians says that God chose believers in Christ before the foundation of the world (Ephesians 1:4-5). [Paul](/historical-figures-and-councils/paul-the-apostle/) describes a sequence of God's acts in the lives of those whom he saves (Romans 8:29-30). The Gospel of John records [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) saying that no one can come to him unless the Father draws that person (John 6:44).
 
 In the ninth chapter of Romans, Paul discusses God's freedom in dealing with Israel and the nations, and concludes:
 
@@ -50,14 +36,13 @@ The traditions read these texts differently. The question of what "foreknew" mea
 
 ### Terms and distinctions
 
-- **Election.** God's choice. The term can refer to the choice of Israel, of Christ as the chosen one, of the church, or of individuals.
-- **Predestination.** God's determining of a person's destiny in advance. In the Latin tradition it is a part of the doctrine of providence, as described in the article on [Providence](/systematic-theology/providence/).
+Election is God's choice, which can refer to the choice of Israel, of Christ as the chosen one, of the church, or of individuals. Predestination is God's determining of a person's destiny in advance, and in the Latin tradition it is a part of the doctrine of providence, as described in the article on [Providence](/systematic-theology/providence/). Two Reformed terms, supralapsarian and infralapsarian, name the logical order of God's decrees: whether God decreed election and reprobation before the decree to permit the fall (supralapsarian) or after it (infralapsarian). The terms below recur in what follows.
+
 - **Foreknowledge.** God's knowledge of what will happen. The question is whether it is the basis of election or the result of it.
 - **Unconditional and conditional election.** Whether God's choice depends on nothing in the person, or on God's knowledge of the faith that the person will have.
 - **Reprobation.** God's rejection or passing over of those who are not elect. Traditions differ on whether God actively decrees it or only permits it.
 - **Single and double predestination.** Whether God predestines only the saved to life, or both the saved to life and the lost to condemnation.
 - **Corporate and individual election.** Whether God chooses a people, so that persons are elect by being in Christ, or chooses particular persons.
-- **Supralapsarian and infralapsarian.** Reformed terms for the logical order of God's decrees, whether God decreed election and reprobation before the decree to permit the fall (supralapsarian), or after it (infralapsarian).
 - **Perseverance.** Whether the elect cannot finally fall away, or whether believers can fall.
 
 ### Positions in the churches
@@ -81,6 +66,10 @@ The traditions that hold to unconditional election say that this teaching protec
 3. **Irresistible grace.** Whether grace can be refused.
 4. **Perseverance.** Whether the elect can lose their salvation.
 5. **The destiny of those who never hear the gospel.** Whether election bears on their case, a question discussed in the article on [Eschatology](/systematic-theology/eschatology/).
+
+### Where things stand
+
+The traditions agree that salvation begins with God, that no one is saved by his own merit, and that Scripture calls human beings to repent and believe, so that no one should presume or despair. They remain divided on whether God's choice rests on his will alone or on foreseen faith, on the scope of the atonement, on whether grace can be refused, and on whether the elect can lose their salvation. The division matters because the traditions that hold unconditional election find in it assurance that God will finish what he has begun, while the others see their view as protecting the justice and love of God and human responsibility.
 
 ## Historical Context
 
@@ -114,7 +103,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Providence](/systematic-theology/providence/)
 - [Grace](/systematic-theology/grace/)
-- John Calvin
+- [John Calvin](/historical-figures-and-councils/john-calvin/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - Jacob Arminius
 - Letter to the Romans
 

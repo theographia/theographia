@@ -6,7 +6,7 @@ id: "THG-0504"
 
 ## Quick Summary
 
-The Catholic Church is the largest Christian communion, with, by its own count, well over a billion baptized members. It understands itself as [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) founded on the apostles, governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc][^odcc]
+The Catholic Church, the largest Christian communion, understands itself as [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) founded on the apostles, yet since the Second Vatican Council it has also taught that many elements of sanctification and truth are found outside its visible structure, and it speaks of other Christians as brothers and sisters in a real though imperfect communion with it.[^lumen-gentium][^unitatis-redintegratio] By its own count it has well over a billion baptized members, and it is governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc][^odcc]
 
 Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-and-ordinances/), above all the Eucharist, which is celebrated at Mass. Its teaching is drawn from [Scripture](/systematic-theology/scripture-and-its-authority/) and from apostolic tradition, as interpreted by the teaching office of the church, called the Magisterium, and it is set out in the *Catechism of the Catholic Church*. This article describes how the Catholic Church understands itself, its main teachings and practices, its structure, and its history, and it notes the points on which other Christians differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -14,7 +14,7 @@ Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-
 
 ### Names
 
-The church usually calls itself the Catholic Church. The word *catholic* comes from a Greek word meaning "according to the whole," and it was used in the early church for the church spread through the world. "Roman Catholic" is the name often used by others, and especially in ecumenical settings and in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, such as many [Anglicans](/denominations-and-traditions/anglican-communion/) and Orthodox. Some Catholics prefer not to use it, because the church includes Eastern churches that are not Roman in rite.[^odcc]
+The church usually calls itself the Catholic Church. The word *catholic* comes from a Greek word meaning "according to the whole," and it was used in the early church for the church spread through the world. "Roman Catholic" is the name often used by others, and especially in ecumenical settings (meetings and dialogues between different churches) and in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, such as many [Anglicans](/denominations-and-traditions/anglican-communion/) and Orthodox. Some Catholics prefer not to use it, because the church includes Eastern churches that are not Roman in rite.[^odcc]
 
 ### How the church understands itself
 
@@ -83,13 +83,17 @@ The Eastern Catholic churches, which include the Maronite, Melkite, Ukrainian Gr
 3. **The abuse crisis.** In recent decades, the sexual abuse of minors by priests and others in the church, and its concealment by some bishops, has been documented in many countries. Popes and bishops have acknowledged it and have introduced measures for the protection of children and for the accountability of bishops, and Catholics and others continue to discuss how adequate they have been.
 4. **Disagreement within the church.** Catholics differ on the interpretation of the Second Vatican Council, on the liturgy, and on the role of women, on questions of sexual morality, and on the structure of governance.
 
+### Where things stand
+
+The Catholic Church teaches that there are seven sacraments, that the Eucharist is the center of worship, and that Christ gave Peter a special role that continues in the bishop of Rome. Other Christians differ most on the universal jurisdiction and infallibility of the pope and on the relation of tradition to Scripture, and Catholics themselves differ on the interpretation of the Second Vatican Council, on the liturgy, and on governance. The disputes matter because they mark the main points at which the Orthodox and Protestants stand apart from Rome, and the points that ecumenical dialogue takes up.
+
 ## Historical Context
 
 **The early church.** Christians in Rome were among the earliest, and Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) were remembered there as martyrs. By the second and third centuries, the church of Rome had a special standing, and writers such as Irenaeus gave weight to it as a church whose teaching could be traced to Peter and Paul. Catholic teaching holds that Christ gave this office to Peter, and it sees in these centuries its early exercise and development. Many historians stress that the structure of authority took shape only gradually, and that the bishop of Rome did not exercise in the first centuries the universal jurisdiction that later popes claimed. The early councils described in [Ecumenical Councils](/church-history/ecumenical-councils/) were called by emperors, and the bishops of Rome took part, in most cases, through delegates.[^chadwick-early][^pelikan-ct1]
 
 **The early Middle Ages.** After the end of the Western Roman Empire, the bishop of Rome became a leading figure in the West, and Gregory the Great (pope 590-604) was an important example. The church converted the peoples of northern and western Europe, and monasteries kept learning alive. The West and the East grew apart in language, practice, and the understanding of papal authority, and the separation that is dated to 1054 is described in the planned article on the Great Schism of 1054.[^gonzalez-sc1]
 
-**The high and late Middle Ages.** The papacy reached the height of its power in the twelfth and thirteenth centuries, the period of the Crusades, the great cathedrals, the universities, the mendicant orders, and the scholastic theology of Thomas Aquinas. The church also saw reform movements and conflict with rulers, the Inquisition, the exile of the popes at Avignon, and the Western Schism, during which rival claimants to the papacy divided Europe. See Medieval Christianity.[^macculloch-history]
+**The high and late Middle Ages.** The papacy reached the height of its power in the twelfth and thirteenth centuries, the period of the Crusades, the great cathedrals, the universities, the mendicant orders, and the scholastic theology of Thomas Aquinas (the method of reasoned, [systematic theology](/systematic-theology/systematic-theology/) taught in the medieval universities). The church also saw reform movements and conflict with rulers, the Inquisition, the exile of the popes at Avignon, and the Western Schism, during which rival claimants to the papacy divided Europe. See Medieval Christianity.[^macculloch-history]
 
 **The Reformation and Catholic Reformation.** In the sixteenth century, Protestant movements broke with Rome. The Catholic Church answered with internal reform, new religious orders such as the Jesuits, and the Council of Trent. It also carried out missions in the Americas, Asia, and Africa, in the context of European colonial expansion. See Protestant Reformation and Catholic Reformation and Council of Trent.[^trent-waterworth][^gonzalez-sc2]
 
@@ -112,8 +116,11 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
-- The Great Schism of 1054
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
+- The Great Schism of 1054
 
 ## Selected Bibliography
 

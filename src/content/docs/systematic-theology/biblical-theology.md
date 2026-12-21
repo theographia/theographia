@@ -6,6 +6,8 @@ id: "THG-0004"
 
 ## Quick Summary
 
+The Bible was written by many authors over a long span of time, and scholars disagree on whether it can be read as one story or only as a collection of different voices. Biblical theology is the field that takes up that question.
+
 Biblical theology is the study of what the Bible teaches about God and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through [Scripture](/systematic-theology/scripture-and-its-authority/), such as [covenant](/biblical-studies/covenant-in-the-bible/), kingdom, promise and fulfillment, exile and return, and temple.
 
 The name covers more than one approach. In one sense, biblical theology is descriptive and historical: it sets out the theology of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), the [New Testament](/biblical-studies/new-testament/), or an individual author in its original setting, without necessarily asking how the parts agree. In another sense, it is a theological reading of the whole Christian Bible as one story that centers on [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). Many scholars work with both, and others hold that the two aims are in tension.
@@ -39,20 +41,12 @@ Many whole-Bible approaches present the Bible as a story in several stages, such
   >
   > Galatians 3:8 (BSB)
 
-- **The new covenant.** The prophets speak of a renewal of God's relationship with his people, an expectation that Christians understand as fulfilled in Christ:
-
-  > Behold, the days are coming, declares the LORD, when I will make a new covenant with the house of Israel and with the house of Judah.
-  >
-  > Jeremiah 31:31 (BSB)
+- **The new covenant.** The prophets speak of a renewal of God's relationship with his people, an expectation that Christians understand as fulfilled in Christ. See Jeremiah 31:31.
 
 - **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the [Gospels](/biblical-studies/the-four-gospels/) take up in the message of Jesus.
 - **Temple and presence.** Tabernacle and temple represent God's dwelling among his people, and the New Testament speaks of that presence in Christ and in the church.
 - **Exile and return.** The loss of the land and the promise of restoration give shape to much of [the prophets](/biblical-studies/old-testament-prophets/) and are used in the New Testament to describe salvation.
-- **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the Ephesians:
-
-  > And He has made known to us the mystery of His will according to His good pleasure, which He purposed in Christ as a plan for the fullness of time, to bring all things in heaven and on earth together in Christ.
-  >
-  > Ephesians 1:9-10 (BSB)
+- **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the Ephesians. See Ephesians 1:9-10.
 
 ### Unity and diversity
 
@@ -85,6 +79,10 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 3. **Historical description or theological reading?** Whether biblical theology should be done as a historical discipline that sets aside the claims of faith, or as a theological discipline within the church, is a long-standing disagreement.
 4. **How far should the New Testament's reading of the Old Testament be followed?** Some argue that the New Testament writers' interpretations are a model for later readers, and others hold that they reflect first-century methods that cannot be repeated.
 
+### Where things stand
+
+Scholars agree that the Bible's writers are many and that themes such as covenant, kingdom, and temple run through it, and that the field must be distinguished from exegesis, systematic theology, and [historical theology](/systematic-theology/historical-theology/). They disagree on whether one theology of the whole Bible can be stated, on whether it has a center, and on whether the work is historical description or theological reading. The disagreement matters because the answer shapes how the Old Testament is read beside the New and how systematic theology draws on Scripture.
+
 ## Historical Context
 
 **The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
@@ -112,6 +110,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
 
 ## Selected Bibliography
 

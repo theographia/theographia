@@ -6,9 +6,9 @@ id: "THG-0341"
 
 ## Quick Summary
 
-The *canon* of [Scripture](/systematic-theology/scripture-and-its-authority/) is the list of books that a community receives as Scripture and as its authoritative rule of faith and life. The word comes from the Greek *kanōn*, meaning a rod, rule, or standard. Asking about the canon means asking which writings belong in the Bible, how that was decided, and what authority the decision has.
+Jews, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), Orthodox and [Protestants](/denominations-and-traditions/protestant-christianity/) do not hold exactly the same list of [Old Testament](/biblical-studies/old-testament-hebrew-bible/) books, and the earliest surviving list that names exactly the twenty-seven books of the [New Testament](/biblical-studies/new-testament/) comes only from an Easter letter of Athanasius in the year 367. The *canon* of [Scripture](/systematic-theology/scripture-and-its-authority/) is the list of books that a community receives as Scripture and as its authoritative rule of faith and life. The word comes from the Greek *kanōn*, meaning a rod, rule, or standard. Asking about the canon means asking which writings belong in the Bible, how that was decided, and what authority the decision has.
 
-Jews and Christians share most of the books of the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox Christians receive additional books and parts of books in their Old Testaments that [Protestants](/denominations-and-traditions/protestant-christianity/) do not, and some Eastern churches include more still. Nearly all Christian traditions receive the same twenty-seven books of the [New Testament](/biblical-studies/new-testament/), though some ancient Syriac churches long used a shorter list, and the Ethiopian Orthodox canon adds further texts.
+Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. Nearly all Christian traditions receive the same twenty-seven books of the New Testament, though some ancient Syriac churches long used a shorter list, and the Ethiopian Orthodox canon adds further texts.
 
 The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences, and presents these positions in their own terms. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), Old Testament (Hebrew Bible), and New Testament.
 
@@ -38,7 +38,7 @@ The history of the Old Testament canon before the first century is uncertain. Th
 
 The New Testament canon took shape in the first four centuries.
 
-- **Earliest use.** Christians read the Jewish Scriptures in worship and soon began to read and circulate the letters of the apostles and accounts of Jesus. One New Testament letter asks that it be read in another church, and another refers to [Paul's letters](/biblical-studies/pauline-letters/) alongside "the rest of the Scriptures." A letter also cites two sayings as Scripture, one from the Old Testament and one that agrees with a saying of Jesus recorded in a Gospel. The authorship and date of this letter, 1 Timothy, and of the second passage quoted below, 2 Peter, are both disputed: traditional readings assign them to [Paul](/historical-figures-and-councils/paul-the-apostle/) and Peter, while many critical scholars date them later, in some cases to the early second century. Either way, the passages show Christian writings being spoken of as Scripture, at a date that depends on how the letters are dated.[^metzger-canon]
+- **Earliest use.** Christians read the Jewish Scriptures in worship and soon began to read and circulate the letters of the apostles (the first leaders whom Jesus sent out) and accounts of Jesus. One New Testament letter asks that it be read in another church, and another refers to [Paul's letters](/biblical-studies/pauline-letters/) alongside "the rest of the Scriptures." A letter also cites two sayings as Scripture, one from the Old Testament and one that agrees with a saying of Jesus recorded in a Gospel. The authorship and date of this letter, 1 Timothy, and of the second passage quoted below, 2 Peter, are both disputed: traditional readings assign them to [Paul](/historical-figures-and-councils/paul-the-apostle/) and Peter, while many critical scholars date them later, in some cases to the early second century. Either way, the passages show Christian writings being spoken of as Scripture, at a date that depends on how the letters are dated.[^metzger-canon]
 
   > For the Scripture says, “Do not muzzle an ox while it is treading out the grain,” and, “The worker is worthy of his wages.”
   >
@@ -81,6 +81,10 @@ The last chapter of the Bible includes a warning against adding to or taking fro
 
 Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Scholars generally observe that similar warnings appear elsewhere in ancient literature, including in the Old Testament.
 
+### Where things stand
+
+Historians and the churches agree that the canon took shape gradually, that writings were used as Scripture before lists were drawn up, and that the Old Testament lists still differ among Jews, Catholics, Orthodox and Protestants. They disagree about what the process means: whether the church recognized books that already had divine authority, or whether its decision gave the list its authority. The question matters because the answer shapes how each tradition understands the authority of Scripture and of the church.
+
 ## Historical Context
 
 **Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. The Dead Sea Scrolls include copies of many books later in the Hebrew Bible and other works such as 1 Enoch, and scholars debate how far this shows that different groups held different sets of Scripture.[^tov-tc]
@@ -107,10 +111,13 @@ The passages below are among those most often cited in discussions of the canon.
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- New Testament Canon and Its Formation
-- Old Testament Canon and Its Traditions
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- New Testament Canon and Its Formation
+- Old Testament Canon and Its Traditions
 
 ## Selected Bibliography
 

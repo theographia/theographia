@@ -6,7 +6,7 @@ id: "THG-0587"
 
 ## Quick Summary
 
-Paul, also called Saul, was a Jew from Tarsus in Asia Minor who was trained as a Pharisee and at first opposed the followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). After an experience that he understood as the appearance of the risen Jesus, he became an apostle and carried the message about Jesus to non-Jewish peoples around the eastern Mediterranean. He founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are widely accepted as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the [New Testament](/biblical-studies/new-testament/).[^dunn-paul][^fredriksen-paul][^wright-paul]
+Paul, also called Saul, was a Jew from Tarsus in Asia Minor, trained as a Pharisee, who set out for Damascus to arrest followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) and, according to Acts, was stopped on the road by a light from heaven and the voice of the one he was persecuting. In his own letters he speaks of the event more briefly, as a [revelation](/systematic-theology/revelation/) of God's Son that sent him to preach among the gentiles, the non-Jewish peoples of the eastern Mediterranean. As an apostle he founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are widely accepted as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the [New Testament](/biblical-studies/new-testament/).[^dunn-paul][^fredriksen-paul][^wright-paul]
 
 This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and New Testament, and it presents each tradition's reading on its own terms while separating what the churches teach from what historians can show.
 
@@ -28,7 +28,7 @@ Acts adds that he was born in Tarsus, a city in what is now southern Turkey, tha
 
 ### The call
 
-The experience that changed his life is described by Paul in his letters and, in three accounts, in Acts. Paul speaks of it briefly and as a [revelation](/systematic-theology/revelation/) from God:
+The experience that changed his life is described by Paul in his letters and, in three accounts, in Acts. Paul speaks of it briefly and as a revelation from God:
 
 > But when God, who set me apart from my mother’s womb and called me by His grace, was pleased to reveal His Son in me so that I might preach Him among the Gentiles, I did not rush to consult with flesh and blood,
 >
@@ -102,6 +102,10 @@ How Paul has been understood has changed over time, and the main readings are no
 4. **Paul and women.** Passages that speak of the roles of women, such as 1 Corinthians 14:34-35, are read differently by traditions and scholars, and some scholars regard some of them as later additions or as limited to their setting. Paul also names women as co-workers and leaders, as in Romans 16.
 5. **Paul and slavery.** Paul accepts the institution in places and in his letter to Philemon asks Philemon to receive Onesimus, traditionally understood as a runaway slave, as a brother. Readers disagree on what this shows, and the letters were used both to defend slavery and to oppose it.
 6. **Did Paul reach Spain?** He planned a mission to Spain (Romans 15:24), and some early writers suggest that he went, but the evidence is slight.
+
+### Where things stand
+
+Scholars agree that Paul was a Jew who believed he was called to bring the gentiles to the God of Israel, that seven of the letters are his own, and that they are the earliest Christian writings that survive. They differ over whether his experience is best called a conversion or a call, what justification means, and what the letters on women and slavery show. These questions matter because the churches have read Paul in different ways, and each reading has shaped their teaching on salvation and on the place of Jews and gentiles.
 
 ## Historical Context
 

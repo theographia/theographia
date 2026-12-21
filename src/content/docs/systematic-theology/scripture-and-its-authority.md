@@ -6,9 +6,11 @@ id: "THG-0003"
 
 ## Quick Summary
 
+[Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and [Protestant](/denominations-and-traditions/protestant-christianity/) writers all appeal to Paul's words about “the traditions we taught you, whether by speech or by letter” (2 Thessalonians 2:15, BSB), and they reach different conclusions about whether Scripture stands alone as the church's final authority. That disagreement shows how much depends on what is meant by calling the Bible authoritative.
+
 Christians receive the Bible as Scripture: a collection of writings that has a unique place in the life, worship, and teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). The doctrine of Scripture asks what that means. It deals with how the books came to be written under God's guidance (inspiration), in what sense they are authoritative, whether and in what way they are free from error, how clearly they speak, and how they relate to church tradition and teaching authority.
 
-Most Christian traditions confess that the Bible is God's word in some real sense and that it is the church's primary witness to God's revelation in Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They disagree about the details. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching holds that Scripture and Sacred Tradition together form one deposit of the word of God, authoritatively interpreted by the church's teaching office. Orthodox churches read Scripture within the living tradition of the church. [Protestant](/denominations-and-traditions/protestant-christianity/) churches generally hold that Scripture is the final norm for faith and practice and that all other authorities are subordinate to it, though they apply this principle in different ways. Some modern theologians use other language, speaking of Scripture as a witness to revelation rather than as revelation itself.
+Most Christian traditions confess that the Bible is God's word in some real sense and that it is the church's primary witness to God's revelation in Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They disagree about the details. Catholic teaching holds that Scripture and Sacred Tradition together form one deposit of the word of God, authoritatively interpreted by the church's teaching office. Orthodox churches read Scripture within the living tradition of the church. Protestant churches generally hold that Scripture is the final norm for faith and practice and that all other authorities are subordinate to it, though they apply this principle in different ways. Some modern theologians use other language, speaking of Scripture as a witness to revelation rather than as revelation itself.
 
 This article sets out the main elements of the doctrine and the principal points of agreement and difference. The question of which books are in the Bible is treated in the article on [Biblical Canon](/biblical-studies/biblical-canon/), and the methods by which Scripture is read are treated in [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/).
 
@@ -92,6 +94,10 @@ Catholic and Orthodox writers cite this passage as evidence that the apostolic t
 
 The modern study of the Bible raised new questions about authority. Some scholars hold that historical criticism has shown that parts of the Bible are not accurate as history or science or that the books reflect conflicting views, and they draw conclusions about its authority accordingly. Others, including many Catholic and Protestant scholars, hold that critical study and a high view of Scripture can be combined, and they stress that the Bible's authority rests on its role as God's word to the church and not on its conformity to modern standards of precision. Liberation, feminist, and postcolonial theologians raise further questions about how texts that have been used to justify oppression can be authoritative, and they differ in whether they answer by reinterpreting the text or by limiting its authority. This encyclopedia describes these positions in their own terms and does not seek to settle them.
 
+### Where things stand
+
+Most Christian traditions confess that the Bible is God's word in some real sense and the church's primary witness to revelation, and Christians generally agree that it is the work of human authors through whom God worked. They disagree about the kinds of authority that Scripture has, about inerrancy and infallibility, about how Scripture relates to tradition and the church's teaching authority, and about what critical study of the Bible implies. The differences matter because many disagreements among the churches turn on which kind of authority is meant and on whether Scripture stands alone or is received together with tradition.
+
 ## Historical Context
 
 **The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the Jewish Scriptures, as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.[^metzger-canon]
@@ -119,6 +125,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [Biblical Canon](/biblical-studies/biblical-canon/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 
 ## Selected Bibliography
 

@@ -6,11 +6,11 @@ id: "THG-0046"
 
 ## Quick Summary
 
-The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches, by the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), and by most [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
+The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and to do so in a way that was faithful to Israel's confession that God is one.
 
-The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
+The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and Holy Spirit. Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches, by the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), and by most [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
 
-This article describes the biblical basis of the doctrine, the key terms, the main stages in its development, the differences between Eastern and Western traditions, and the views of those who do not hold it. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
+Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree. This article describes the biblical basis of the doctrine, the key terms, the main stages in its development, the differences between Eastern and Western traditions, and the views of those who do not hold it. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
 
 ## Core Concepts
 
@@ -38,17 +38,9 @@ Christians point to several kinds of evidence in the New Testament.
   >
   > 2 Corinthians 13:14 (BSB)
 
-- **The [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus.** At the baptism of Jesus, the [Gospels](/biblical-studies/the-four-gospels/) describe the Son, the Spirit, and the voice of the Father together:
+- **The [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus.** At the baptism of Jesus, the [Gospels](/biblical-studies/the-four-gospels/) describe the Son, the Spirit, and the voice of the Father together (Matthew 3:16-17).
 
-  > As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him. And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”
-  >
-  > Matthew 3:16-17 (BSB)
-
-- **The promise of the Spirit.** In the Gospel of John, Jesus speaks of the Spirit as another Advocate, distinct from himself and from the Father:
-
-  > And I will ask the Father, and He will give you another Advocate to be with you forever —the Spirit of truth. The world cannot receive Him, because it neither sees Him nor knows Him. But you do know Him, for He abides with you and will be in you.
-  >
-  > John 14:16-17 (BSB)
+- **The promise of the Spirit.** In the Gospel of John, Jesus speaks of the Spirit as another Advocate, distinct from himself and from the Father (John 14:16-17).
 
 - **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of [creation](/systematic-theology/creation/) and the forgiveness of [sins](/systematic-theology/sin/). The article on [Christology](/systematic-theology/christology/) describes these texts.
 - **The [Old Testament](/biblical-studies/old-testament-hebrew-bible/).** Some Christian writers see hints of plurality in God in the Old Testament, and others hold that the doctrine is based on the New Testament [revelation](/systematic-theology/revelation/).
@@ -86,6 +78,7 @@ The Eastern and Western churches have emphasized different aspects of the doctri
 - **Western emphasis.** Western theology, following [Augustine](/historical-figures-and-councils/augustine-of-hippo/), often gives more attention to the unity of the divine being and considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
 
 These are tendencies of emphasis, not a strict division. Both traditions confess one divine being in three persons, and the common picture that the East begins with the persons and the West with the unity has been criticized by recent historians of doctrine, who find the Cappadocians and Augustine closer to one another than that picture suggests.
+
 - **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The addition appeared in Spain in the later sixth century (the Third Council of Toledo, 589, is the usual reference point), spread through the Frankish lands, and was adopted in the liturgy at Rome only in the early eleventh century, in 1014. It was made by local and regional authority and not by an ecumenical council. The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and the issue has been one of the points of dispute between East and West.[^ware-orthodox][^odcc] It is treated in its own article.
 
 ### Modern discussions
@@ -102,6 +95,10 @@ The Trinity is a point of difference between historic Christianity and several o
 2. **Subordination.** Whether the Son is eternally subordinate to the Father in role, though not in being, is debated among contemporary evangelicals and others.
 3. **The Filioque.** East and West differ about whether and how the Spirit proceeds from the Son.
 4. **Persons and analogies.** How far human analogies, whether psychological or social, are helpful or misleading is debated.
+
+### Where things stand
+
+The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East traditions and most Protestant churches confess one God in three persons, each fully God, and the Trinity is described as the attempt to hold together Israel's confession of one God with what the New Testament says of the Father, the Son, and the Spirit. Still disputed are whether the doctrine is biblical or goes beyond the text, the Filioque, subordination, and the use of human analogies, and some groups that arose from Christian movements reject it altogether. Its roots lie in worship as well as argument: Christians are baptized in the one name of the Father, the Son, and the Holy Spirit, the earliest Christians gave Jesus a devotion that included hymns and prayer, and the creed of 381 confesses the Spirit as worshiped together with the Father and the Son.
 
 ## Historical Context
 
@@ -127,10 +124,13 @@ The passages below are among those most often cited in the doctrine of the Trini
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
+- [Doctrine of God](/systematic-theology/doctrine-of-god/)
+- [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
+- [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
 - The Filioque
 - First Council of Constantinople (381)
-- First Council of Nicaea (325)
-- [Doctrine of God](/systematic-theology/doctrine-of-god/)
 
 ## Selected Bibliography
 

@@ -6,7 +6,7 @@ id: "THG-0290"
 
 ## Quick Summary
 
-The English Reformation was the series of changes in the sixteenth century by which the English church ceased to obey the pope, came under the authority of the crown, and gradually took on a [Protestant](/denominations-and-traditions/protestant-christianity/) form of doctrine and worship. It began under Henry VIII, who in 1534 was declared supreme head of the Church of England, and it was carried further under his son Edward VI, reversed under his daughter Mary I, and settled in a distinct form under his other daughter Elizabeth I. The outcome was the Church of England, which saw itself as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and reformed, and which is the origin of the worldwide [Anglican Communion](/denominations-and-traditions/anglican-communion/).[^macculloch-reformation][^haigh-english]
+In the space of four reigns the religion of England was turned away from Rome, made [Protestant](/denominations-and-traditions/protestant-christianity/), restored to Rome, and settled again in a form of its own, and under Mary about 280 Protestants were burned at the stake. That succession of reversals is the setting of the English Reformation, the series of changes in the sixteenth century by which the English church ceased to obey the pope, came under the authority of the crown, and gradually took on a Protestant form of doctrine and worship. It began under Henry VIII, who in 1534 was declared supreme head of the Church of England, and it was carried further under his son Edward VI, reversed under his daughter Mary I, and settled in a distinct form under his other daughter Elizabeth I. The outcome was the Church of England, which saw itself as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and reformed, and which is the origin of the worldwide [Anglican Communion](/denominations-and-traditions/anglican-communion/).[^macculloch-reformation][^haigh-english]
 
 Historians now agree that [the Reformation](/church-history/protestant-reformation/) in England was a long and uneven process in which royal policy, theology, and popular religion all played a part, and they disagree on how far the English people welcomed or resisted it. This article describes the main events, the religious settlement, and the continuing debates, and it presents the views of Catholics, Anglicans, and Puritans as they would put them. It builds on the Protestant Reformation.
 
@@ -62,6 +62,10 @@ See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authori
 3. **What was Anglicanism?** Anglicans have understood their church as Catholic and reformed, and some have stressed its continuity with the [medieval church](/church-history/medieval-christianity/) and others its Protestant character. The question was a source of continuing conflict in the church.
 4. **Politics or religion?** The part played by the king's marriage, by the wish for the wealth of the church, and by sincere religious conviction is discussed, and historians generally hold that all of these were present.
 
+### Where things stand
+
+Historians agree that the English Reformation began with a question of authority, was carried out under royal direction, and was a long and uneven process, and that Elizabeth's settlement gave England a church that saw itself as both Catholic and reformed. They disagree about how far the English people welcomed it, whether to speak of one Reformation or several, and what Anglicanism essentially is. The questions matter because the answers decide whether the Church of England is understood as a continuation of the medieval church or as a Protestant body.
+
 ## Historical Context
 
 **Scotland, Wales, and Ireland.** In Wales, the Acts of Union of 1536 and 1543 joined the country to England, the English settlement was extended to it, and a Welsh Bible was published in 1588. The Reformation in Scotland took a different course, and in 1560 the Scottish Parliament abolished papal authority and adopted a Reformed confession, under the influence of John Knox, which led to a Presbyterian church. In Ireland, the Reformation was imposed by the crown but did not win the majority of the people, who largely remained Catholic, and this became a long-term source of political and religious conflict. See [Protestant Reformation](/church-history/protestant-reformation/).[^macculloch-reformation]
@@ -89,6 +93,8 @@ All three articles are published and linked.
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Justification](/systematic-theology/justification/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Anglican Communion](/denominations-and-traditions/anglican-communion/)
 
 ## Selected Bibliography
 

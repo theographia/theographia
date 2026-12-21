@@ -6,11 +6,11 @@ id: "THG-0338"
 
 ## Quick Summary
 
-Biblical studies is the organized study of the Bible: the texts themselves, the languages they were written in, the worlds that produced them, the history of how they were copied, collected, and translated, and the many ways readers have understood them. It is pursued in universities, seminaries, monasteries, synagogues, and congregations, and it is practiced by people who hold the Bible sacred and by people who do not.
+The same pages of the Bible are studied by people who hold them sacred and by people who do not. Biblical studies is the organized study of the Bible: the texts themselves, the languages they were written in, the worlds that produced them, the history of how they were copied, collected, and translated, and the many ways readers have understood them. It is pursued in universities, seminaries, monasteries, synagogues, and congregations.
 
 The field has no single method. Some approaches ask what an ancient author most likely meant and to whom. Others ask how a text came to its present form, how it works as literature, how a community has received it, or what it says to a reader today. These approaches answer different questions, and many scholars combine them. Traditions also differ about how far critical study should shape the church's reading of [Scripture](/systematic-theology/scripture-and-its-authority/), and about how the Bible relates to tradition and doctrine.
 
-This article maps the field. It describes the Bible's subject matter, the main areas of study, the methods in common use, and the disagreements a reader will meet. Questions of canon, authority, and theology each have their own articles.
+This article maps the field. It describes the Bible's subject matter, the main areas of study, the methods in common use, and the disagreements a reader will meet. Questions of canon (the list of books accepted as Scripture), authority, and theology each have their own articles.
 
 ## Core Concepts
 
@@ -22,16 +22,7 @@ The books counted as Scripture are not the same in every community. Protestant c
 
 ### Main areas of study
 
-Biblical studies is usually divided into several overlapping fields.
-
-- **Languages.** Hebrew, Aramaic, and Greek are basic tools for reading the text closely. Scholars also use related ancient languages, such as Akkadian, Ugaritic, Syriac, and Latin, to understand vocabulary, grammar, and the early versions of the text.
-- **Textual criticism.** Scholars compare surviving manuscripts and early translations to establish the most probable wording of the text and to trace how it changed in copying. The ancient Greek translation of the Old Testament known as the Septuagint, the Hebrew manuscripts found near the Dead Sea, and the thousands of Greek manuscripts of the New Testament are major bodies of evidence. Standard treatments are Emanuel Tov's *Textual Criticism of the Hebrew Bible* and Bruce Metzger's *The Text of the New Testament*.[^tov-tc][^metzger-text]
-- **Canon and formation.** This field asks when and why particular books were written, gathered, and recognized as Scripture. Metzger's *The Canon of the New Testament* is a standard account for the New Testament.[^metzger-canon]
-- **History and archaeology.** Scholars study the history of Israel, the Second Temple period, the Roman Empire, and the [early church](/church-history/early-christianity-first-third-centuries/), using the Bible together with inscriptions, documents, and excavations. Where the Bible and other sources disagree, or where the evidence is thin, scholars disagree about what can be known.
-- **Literary study.** This field looks at genre, structure, style, and the way a text creates meaning, treating books as designed wholes as well as collections of sources.
-- **Exegesis.** Exegesis is the detailed interpretation of a particular passage, drawing on all of the above.
-- **History of interpretation.** Also called reception history, this field follows how Jews and Christians have read particular texts across the centuries, in commentaries, sermons, liturgy, art, and law.
-- **Biblical theology.** This field describes the teaching of the biblical writers and the themes that connect the books. Its relation to [systematic theology](/systematic-theology/systematic-theology/) is treated in the article on [Biblical Theology](/systematic-theology/biblical-theology/).
+Biblical studies is usually divided into several overlapping fields. The basic tools are the languages, Hebrew, Aramaic, and Greek, with related ancient languages such as Akkadian, Ugaritic, Syriac, and Latin, and [textual criticism](/biblical-studies/textual-criticism-of-the-bible/), which compares surviving manuscripts and early translations to establish the most probable wording of the text and to trace how it changed in copying. The ancient Greek translation of the Old Testament known as the Septuagint, the Hebrew manuscripts found near the Dead Sea, and the thousands of Greek manuscripts of the New Testament are major bodies of evidence. Standard treatments are Emanuel Tov's *Textual Criticism of the Hebrew Bible* and Bruce Metzger's *The Text of the New Testament*.[^tov-tc][^metzger-text] Other fields ask when and why particular books were written, gathered, and recognized as Scripture, for which Metzger's *The Canon of the New Testament* is a standard account for the New Testament,[^metzger-canon] and study the history of Israel, the Second Temple period, the Roman Empire, and the [early church](/church-history/early-christianity-first-third-centuries/) alongside inscriptions, documents, and excavations, where scholars disagree about what can be known when the evidence is thin. The remaining fields are literary study of genre and structure, exegesis (the detailed interpretation of a particular passage), the history of interpretation (also called reception history), and biblical theology, which describes the teaching of the biblical writers and whose relation to [systematic theology](/systematic-theology/systematic-theology/) is treated in the article on [Biblical Theology](/systematic-theology/biblical-theology/).
 
 ### Methods of reading
 
@@ -51,21 +42,13 @@ The text itself shows that reading with guidance and with care is an old concern
 >
 > Nehemiah 8:8 (BSB)
 
-The New Testament also shows readers asking for help and examining the text for themselves:
+The New Testament also shows readers asking for help, as when Philip meets an official reading Isaiah, and examining the text for themselves, as the Bereans did (Acts 17:11):
 
 > So Philip ran up and heard the man reading Isaiah the prophet. “Do you understand what you are reading?” Philip asked. “How can I,” he said, “unless someone guides me?” And he invited Philip to come up and sit with him.
 >
 > Acts 8:30-31 (BSB)
 
-> Now the Bereans were more noble-minded than the Thessalonians, for they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true.
->
-> Acts 17:11 (BSB)
-
-The New Testament also records a way of reading the Old Testament that Christians have continued to use, in which earlier Scripture is understood in light of Jesus:
-
-> And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.
->
-> Luke 24:27 (BSB)
+The New Testament also records a way of reading the Old Testament that Christians have continued to use, in which earlier Scripture is understood in light of Jesus. See Luke 24:27.
 
 ### Where scholars and traditions differ
 
@@ -78,6 +61,10 @@ Disagreements in biblical studies fall into a few recurring kinds.
 5. **Single or multiple meanings.** Some interpreters seek one determinate meaning, usually that intended by the human author. Others, including many premodern and some modern readers, hold that a text may carry further senses within the church's reading of the whole Bible.
 
 An encyclopedia article cannot settle these disputes. Theographia aims to state each position in terms its own supporters would accept, to say who holds it, and to separate the claims of tradition from the conclusions of historical inquiry.
+
+### Where things stand
+
+Scholars and traditions agree that the Bible is a collection of writings in many forms that can be studied in many ways, and that the methods answer different questions and are often combined. They disagree about how far critical study should shape the church's reading, how much history can be recovered, and how Scripture relates to tradition. The disagreements matter because a reader who knows which question a method is asking can see why careful scholars reach different conclusions from the same text.
 
 ## Historical Context
 
@@ -106,6 +93,9 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
+- [Biblical Canon](/biblical-studies/biblical-canon/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
 

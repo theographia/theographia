@@ -6,9 +6,9 @@ id: "THG-0339"
 
 ## Quick Summary
 
-The Old Testament is the first part of the Christian Bible and, in the form of the Hebrew Bible, the [Scripture](/systematic-theology/scripture-and-its-authority/) of Judaism. It is a collection of writings in Hebrew, with some passages in Aramaic, that tells of [creation](/systematic-theology/creation/), of God's call of Abraham and his descendants, of the people of Israel and their law, kings, prophets, exile, and return, and that includes poetry, proverbs, and prayers. It was written over many centuries, and the scholarly study of how and when it took shape is an active field.
+The same writings are called the Tanakh by Jews and the Old Testament by Christians, and even the neutral-sounding name "Hebrew Bible" has been objected to by some Christians and some Jews. The Old Testament is the first part of the Christian Bible and, in the form of the Hebrew Bible, the [Scripture](/systematic-theology/scripture-and-its-authority/) of Judaism. It is a collection of writings in Hebrew, with some passages in Aramaic, that tells of [creation](/systematic-theology/creation/), of God's call of Abraham and his descendants, of the people of Israel and their law, kings, prophets, exile (the Babylonian exile of the sixth century BC), and return, and that includes poetry, proverbs, and prayers. It was written over many centuries, and the scholarly study of how and when it took shape is an active field.
 
-The names matter. Jews commonly call these writings the Tanakh, an acronym of the three divisions [Torah](/biblical-studies/pentateuch-torah/) (Law), Nevi'im (Prophets), and Ketuvim (Writings). Christians call them the Old Testament, in contrast to the [New Testament](/biblical-studies/new-testament/), and arrange the books in a different order. Scholars and writers often use "Hebrew Bible" as a neutral term that does not imply a Christian reading, though some Christians and some Jews have objected to this term, and other names, such as "First Testament," are also used. This encyclopedia uses "Old Testament (Hebrew Bible)" and tries to describe both Jewish and Christian understandings in their own terms.
+Jews commonly call these writings the Tanakh, an acronym of the three divisions [Torah](/biblical-studies/pentateuch-torah/) (Law), Nevi'im (Prophets), and Ketuvim (Writings). Christians call them the Old Testament, in contrast to the [New Testament](/biblical-studies/new-testament/), and arrange the books in a different order. Scholars and writers often use "Hebrew Bible" as a neutral term that does not imply a Christian reading, though some Christians and some Jews have objected to this term, and other names, such as "First Testament," are also used. This encyclopedia uses "Old Testament (Hebrew Bible)" and tries to describe both Jewish and Christian understandings in their own terms.
 
 Jews and Christians share the same writings and read them differently. For Jews the Tanakh is complete in itself and is read with the Talmud and later commentary. For Christians the Old Testament is read as the first part of one Bible whose center is [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). This article describes the collection, its contents and themes, and the points on which traditions and scholars differ. It builds on the overview in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
@@ -71,6 +71,10 @@ Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted i
 3. **Authority and violence.** Some passages describe warfare and laws that raise difficult moral questions, and Jews and Christians have interpreted them in various ways, including by historical context, by moral development within Scripture, and by reading them symbolically.
 4. **Relation to the New Testament.** Christians differ on how far the law of Moses applies to believers, and on the nature of the continuity between the Testaments.
 
+### Where things stand
+
+Jews and Christians share the same writings, and both traditions agree that the collection grew over many centuries and speaks of creation, covenant, law, prophecy, judgment, and hope. They differ on how the collection is read, whether as the Tanakh complete in itself or as the first part of a Bible centered on Jesus Christ, and scholars disagree about dating, composition, and history. The differences matter because each name for the collection carries a reading of it, and a reader who knows this can follow each tradition's account on its own terms.
+
 ## Historical Context
 
 **Before the exile.** The oldest parts of the Old Testament may reflect traditions from Israel's early history, and the books preserve laws, songs, and narratives that were told and written during the period of the monarchy. Dating them precisely is difficult.
@@ -99,6 +103,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
+- [Creation](/systematic-theology/creation/)
+- [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)
 
 ## Selected Bibliography
 

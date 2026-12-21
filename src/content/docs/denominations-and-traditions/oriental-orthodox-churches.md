@@ -6,7 +6,7 @@ id: "THG-0506"
 
 ## Quick Summary
 
-The Oriental Orthodox churches are a family of ancient churches in Egypt, Ethiopia, Eritrea, the Middle East, Armenia, and India that accept the first three [ecumenical councils](/church-history/ecumenical-councils/) (Nicaea, Constantinople, and Ephesus) and did not accept the Definition of the [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/). The family includes the Coptic [Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/), the Ethiopian Orthodox Tewahedo Church, the Eritrean Orthodox Tewahedo Church, the Syriac Orthodox Church, the Armenian Apostolic Church, and the Malankara churches of India. They are separate from the Eastern Orthodox churches, with which they share many features of worship, and from the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/). Together they number tens of millions of members, and the Ethiopian Orthodox Tewahedo Church is the largest.[^binns-orthodox][^odcc]
+Since the [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/), the Oriental Orthodox churches have stood apart from the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches over how to speak of the "nature" of Christ, a disagreement that many theologians in both families now describe as in large part one of language.[^davis-councils][^frend-monophysite] The Oriental Orthodox churches are a family of ancient churches in Egypt, Ethiopia, Eritrea, the Middle East, Armenia, and India that accept the first three [ecumenical councils](/church-history/ecumenical-councils/) (councils of bishops from the whole church: Nicaea, Constantinople, and Ephesus) and did not accept the Definition of Chalcedon. The family includes the Coptic Orthodox Church, the Ethiopian Orthodox Tewahedo Church, the Eritrean Orthodox Tewahedo Church, the Syriac Orthodox Church, the Armenian Apostolic Church, and the Malankara churches of India. They are separate from the Eastern Orthodox churches, with which they share many features of worship, and from the Catholic Church. Together they number tens of millions of members, and the Ethiopian Orthodox Tewahedo Church is the largest.[^binns-orthodox][^odcc]
 
 The Oriental Orthodox hold that Christ is fully God and fully human, and they express the unity of his person in the words of Cyril of Alexandria, who spoke of one nature of God the Word incarnate. They reject the teaching of Eutyches and have said that they are not "Monophysites" in the sense of holding that his humanity was absorbed. Recent dialogues with the Eastern Orthodox and Catholic churches have found a large measure of agreement. This article describes the family and its teaching, worship, history, and relations with other churches. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on the Council of Chalcedon (451).
 
@@ -65,6 +65,10 @@ Since the 1960s, there have been official dialogues between the Oriental Orthodo
 3. **The name.** Churches and scholars differ on whether to use "non-Chalcedonian," "pre-Chalcedonian," or "Oriental Orthodox." This article uses the last, which is the name the churches use for the family.
 4. **Church and community life.** The Oriental Orthodox have lived for centuries as minorities, and they have faced discrimination and violence in some places and periods. Their present situation differs from country to country, and the question of the protection of Christian minorities in the Middle East is a matter of concern for many of them.
 
+### Where things stand
+
+The Oriental Orthodox churches agree with the Chalcedonian churches that Christ is fully God and fully human, and dialogues since the 1960s have found a large measure of agreement. What remains disputed is whether the difference over "nature" is only one of language, how the later councils are to be treated, and what these churches should be called. The question matters because the churches are not in full communion, and because the way the earlier condemnations are handled shapes how far their communities, which have often lived as minorities, can be reconciled with the others.
+
 ## Historical Context
 
 **Before Chalcedon.** The churches of Egypt, Syria, Armenia, and Ethiopia took shape between the first and the fourth centuries. Alexandria and Antioch were two of the great centers of the early church,[^chc1] and the theology of Athanasius and Cyril of Alexandria is of central importance in the Coptic tradition. See [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).[^binns-orthodox]
@@ -89,9 +93,12 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Christological Controversies of Late Antiquity
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- Christological Controversies of Late Antiquity
 - The Great Schism of 1054
 
 ## Selected Bibliography

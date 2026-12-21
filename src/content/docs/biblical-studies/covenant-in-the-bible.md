@@ -6,7 +6,7 @@ id: "THG-0459"
 
 ## Quick Summary
 
-A covenant in the Bible is a solemn, binding relationship, usually sealed by an oath, a sign, or a ritual, in which God commits himself to a person or a people and, in most cases, calls for a response of loyalty. The Hebrew word is *berit*. The Bible speaks of several covenants: with Noah and all living creatures, with Abraham and his descendants, with Israel at Mount Sinai, with David and his house, and, in [the prophets](/biblical-studies/old-testament-prophets/), of a promised "new covenant." The [New Testament](/biblical-studies/new-testament/) teaches that the new covenant is established through [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^jewish-study-bible][^dumbrell-covenant]
+The names "Old Testament" and "New Testament" mean, in effect, the old and the new covenant, so the idea of covenant is built into the title of the Christian Bible, and Jews and Christians do not read the covenants in the same way. A covenant in the Bible is a solemn, binding relationship, usually sealed by an oath, a sign, or a ritual, in which God commits himself to a person or a people and, in most cases, calls for a response of loyalty. The Hebrew word is *berit*. The Bible speaks of several covenants: with Noah and all living creatures, with Abraham and his descendants, with Israel at Mount Sinai, with David and his house, and, in [the prophets](/biblical-studies/old-testament-prophets/), of a promised "new covenant." The [New Testament](/biblical-studies/new-testament/) teaches that the new covenant is established through [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^jewish-study-bible][^dumbrell-covenant]
 
 Jews and Christians read these covenants differently. For Judaism the covenant at Sinai is the foundation of Israel's life with God and has not been revoked. For Christians the covenants are the framework in which the story of Israel leads to Jesus Christ, and the churches differ on how the covenants relate to one another and to the Jewish people. This article describes the biblical covenants, the language used for them, the main ways of reading them, and the points under discussion. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
@@ -107,6 +107,10 @@ The churches have organized the biblical covenants in several ways.
 3. **Has the old covenant been replaced?** Some Christians have taught that the church has replaced Israel, a view often called supersessionism. Many churches in the twentieth century rejected it, appealing especially to Romans 9 to 11, and teach that God's covenant with the Jewish people has not been annulled. Jewish and Christian thinkers continue to discuss what this means.
 4. **The unity and diversity of the Bible.** Whether covenant is the central theme of the Bible, as some theologians hold, or one theme among others, is debated. See [Biblical Theology](/systematic-theology/biblical-theology/).
 
+### Where things stand
+
+Jews and Christians agree that the Bible tells of God binding himself to Noah, Abraham, Israel, and David, and that the prophets looked for a renewal of the covenant. They differ on how the covenants relate to one another, on whether the old covenant has been replaced, and on whether covenant is the central theme of the whole Bible. The questions matter because the answers shape how Christians understand their relation to the Jewish people and how the two parts of the Bible fit together.
+
 ## Historical Context
 
 **In ancient Israel.** Scholars disagree on when the covenant ideas of the Hebrew Bible took the shape they have in the text. Some hold that the idea of a covenant between God and Israel is early. Others argue that it was developed most fully in the seventh century BC and later, and that older traditions were edited in its light.[^encyclopedia-covenant] The question is related to the larger debates about the composition of the Pentateuch described in the article on the [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).[^baden-composition]
@@ -115,7 +119,7 @@ The churches have organized the biblical covenants in several ways.
 
 **Second Temple Judaism.** In the centuries before and after the time of Jesus, Jewish groups differed over how to live under the covenant. Some, like the Dead Sea community, saw themselves as the community of a renewed covenant. Others understood faithfulness to the covenant chiefly as careful observance of the law, a pattern that E. P. Sanders named "covenantal nomism" in his study of Judaism in this period.[^nickelsburg-jewish-lit][^sanders-ppj]
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christians were Jews who believed that Jesus was the Messiah. They understood his death and resurrection in the light of the covenants. As Gentiles joined the church, the question of how they were related to the covenant with Abraham and the law of Moses became a pressing one, and [Paul's letters](/biblical-studies/pauline-letters/) are the main witness to it (see Pauline Letters).[^dunn-paul]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christians were Jews who believed that Jesus was the Messiah. They understood his death and resurrection in the light of the covenants. As Gentiles (non-Jews) joined the church, the question of how they were related to the covenant with Abraham and the law of Moses became a pressing one, and [Paul's letters](/biblical-studies/pauline-letters/) are the main witness to it (see Pauline Letters).[^dunn-paul]
 
 **Later Judaism and Christianity.** Rabbinic Judaism, whose literature includes the Mishnah and the Talmud, understood the life of the Torah as the response to the covenant of Sinai, and circumcision and the Sabbath remain signs of the covenant.[^levenson-sinai] Christian writers of the second century and later, such as Justin Martyr and Irenaeus, wrote of the old and new covenants and of how they are related. In [the Reformation](/church-history/protestant-reformation/) and after, covenant became a central category in Reformed theology.
 
@@ -138,10 +142,13 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
+- [Old Testament Prophets](/biblical-studies/old-testament-prophets/)
+- [New Testament](/biblical-studies/new-testament/)
 - New Covenant in Jeremiah and the New Testament
 - Mosaic Covenant and Sinai
-- Abrahamic Covenant
-- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 
 ## Selected Bibliography
 

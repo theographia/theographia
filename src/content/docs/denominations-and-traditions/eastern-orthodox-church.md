@@ -6,9 +6,9 @@ id: "THG-0505"
 
 ## Quick Summary
 
-The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven [ecumenical councils](/church-history/ecumenical-councils/) and share the same doctrine, worship, and sacramental life. It is one of the largest Christian communions, with a membership that is estimated in the hundreds of millions and varies with how members are counted, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
+Orthodox worship is a sung liturgy, richly sensory and celebrated in the language of the people, and the Orthodox churches have no single head: each is led by its own bishops, and none holds the universal authority that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven [ecumenical councils](/church-history/ecumenical-councils/) (councils of bishops from the whole church) and share the same doctrine, worship, and sacramental life. It is one of the largest Christian communions, with a membership that is estimated in the hundreds of millions and varies with how members are counted, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
 
-The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which [Scripture](/systematic-theology/scripture-and-its-authority/), the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The churches are led by bishops and are not under a single head. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on Ecumenical Councils.
+The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which [Scripture](/systematic-theology/scripture-and-its-authority/), the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the Catholic Church attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on Ecumenical Councils.
 
 ## Core Concepts
 
@@ -24,7 +24,7 @@ The Orthodox understand the unity of [the church](/systematic-theology/ecclesiol
 
 ### Holy Tradition and the councils
 
-The Orthodox churches hold that the life of the church in the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) is the source and setting of the Scriptures, the creeds, and the decisions of the councils. They accept the Nicene-Constantinopolitan Creed without the *Filioque* clause that the Western churches added, and they confess that the Holy Spirit proceeds from the Father. The text most often cited for this is John 15:26:
+The Orthodox churches hold that the life of the church in the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) is the source and setting of the Scriptures, the creeds, and the decisions of the councils. They accept the Nicene-Constantinopolitan Creed without the *Filioque* clause (Latin for "and the Son") that the Western churches added, and they confess that the Holy Spirit proceeds from the Father. The text most often cited for this is John 15:26:
 
 > When the Advocate comes, whom I will send to you from the Father — the Spirit of truth who proceeds from the Father — He will testify about Me.
 >
@@ -56,7 +56,7 @@ The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/o
   > 2 Peter 1:4 (BSB)
 
   They teach that this is a participation by [grace](/systematic-theology/grace/), and not a becoming God in essence, and they have often said that the human being is transformed by God's grace and remains a creature. The fourteenth-century theologian Gregory Palamas, defending the monastic practice of prayer called hesychasm, taught that God is unknowable in his essence but is truly shared in his uncreated energies, a distinction that councils held in Constantinople in the fourteenth century affirmed, and that is of high standing in Orthodox theology.[^louth-eo]
-- **Apophatic theology.** The Orthodox stress that God is beyond all human concepts, and that the language of theology must be joined by prayer and silence.
+- **Apophatic theology.** The Orthodox stress that God is beyond all human concepts, and that the language of theology must be joined by prayer and silence. The distinction taught by Gregory Palamas, above, is an example: God is unknowable in his essence, yet truly shared in his uncreated energies.
 
 ### Worship and the sacraments
 
@@ -78,6 +78,10 @@ The Orthodox churches have bishops, priests, and deacons. Priests and deacons ma
 2. **Relations with Protestants and the ecumenical movement.** Some Orthodox churches take part in the World Council of Churches and other ecumenical organizations, and others and some groups of the Orthodox object to this participation.
 3. **Church and nation.** Orthodox churches have had close ties with national identities and governments, and the relation of the church to the state and to nationalism, and the disputes over jurisdiction in places like Ukraine and the diaspora, are matters of concern within the Orthodox world.[^assembly-chambesy][^cwr-ukraine-2019]
 4. **The calendar and church life in the modern world.** Churches differ on the calendar, on the use of modern languages, and on how to respond to modern questions.
+
+### Where things stand
+
+The Orthodox churches agree on the faith of the seven councils, on the liturgy, and on the sacramental life, and they are one in doctrine even where they are not at present in full communion. What is disputed is how the churches are to relate to one another, to Rome, to Protestants, and to the nations and states in which they live. The question matters because a church with no single head has no single authority to settle these disputes, and must rely on councils and the reception of their decisions by the whole church.
 
 ## Historical Context
 
@@ -107,8 +111,11 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
-- The Great Schism of 1054
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- The Great Schism of 1054
 
 ## Selected Bibliography
 

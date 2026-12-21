@@ -6,9 +6,11 @@ id: "THG-0008"
 
 ## Quick Summary
 
+The Bible says both that God has not left himself without testimony among any people and that those who see that testimony are without excuse for ignoring it. Many Christians hold that this witness is real and clear in itself while human understanding of it is damaged by [sin](/systematic-theology/sin/), and the traditions differ on how far it can lead.
+
 Christians have long distinguished two ways in which God makes himself known. *General revelation* is his self-disclosure to all people, at all times and places, through the created world, the human conscience, and the course of history. *Special revelation* is his self-disclosure to particular people at particular times, in the events and words of the history of Israel and, for Christians, above all in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and in the Scriptures that bear witness to it.[^allison-baker-dict][^holman-concise-dict]
 
-Most Christians accept some form of the distinction, and they differ about how the two are related: whether general revelation gives knowledge that human reason can use on its own, how far [sin](/systematic-theology/sin/) damages it, whether it can lead to [salvation](/systematic-theology/salvation-soteriology/), and whether it has any independent standing apart from Christ. This article describes the distinction and its biblical basis, the views of the main traditions, and the disputed questions. It builds on [Revelation](/systematic-theology/revelation/), which treats the whole doctrine, and on [Christian Theology](/systematic-theology/christian-theology/), and it is closely related to [Natural Theology](/apologetics-and-philosophy/natural-theology/).
+Most Christians accept some form of the distinction, and they differ about how the two are related: whether general revelation gives knowledge that human reason can use on its own, how far sin damages it, whether it can lead to [salvation](/systematic-theology/salvation-soteriology/), and whether it has any independent standing apart from Christ. This article describes the distinction and its biblical basis, the views of the main traditions, and the disputed questions. It builds on [Revelation](/systematic-theology/revelation/), which treats the whole doctrine, and on [Christian Theology](/systematic-theology/christian-theology/), and it is closely related to [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 
 ## Core Concepts
 
@@ -82,6 +84,10 @@ The Catholic, Lutheran, and Reformed traditions mostly agree on a few points, th
 - **Is revelation closed?** The Catholic Church teaches that public revelation was completed with Christ and the apostles, so that no further new public revelation is to be expected before the return of Christ, while private revelations may occur but do not add to the faith. Most Protestants hold that Scripture is complete. Pentecostal and charismatic Christians hold that the Spirit continues to speak, as a guide and not as a source of new doctrine. Some groups that most historic Christian churches do not regard as part of historic Christianity, among them the Latter-day Saints (who regard themselves as Christian), hold that additional scripture and continuing revelation have been given, and historic Christian churches do not accept this.[^dei-verbum]
 - **Science and the arts.** Many Christians hold that the sciences, philosophy, and the arts can uncover truth about the world that is part of God's gifts to all people, and the idea of common grace is one way in which this has been expressed. Others warn that human learning needs to be tested by Scripture.[^allison-baker-dict]
 
+### Where things stand
+
+Most Christians accept the distinction between general and special revelation, and the Catholic, Lutheran, and Reformed traditions mostly agree that general revelation shows that God exists and leaves human beings responsible, while the gospel is known only in special revelation. They disagree on whether general revelation can save, on how far sin damages human knowledge of God, on other religions, and on whether revelation is closed. The disagreements matter because they bear on how Christians speak with others about God and on the need to preach the gospel to all.
+
 ## Historical Context
 
 **The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God's witness in creation and of his word to Israel, and the [New Testament](/biblical-studies/new-testament/) holds that God's word has come in his Son. In the second century, Justin Martyr spoke of the Word, or Logos, as active in the minds of all people, and Irenaeus spoke of the Word as making the Father known through creation, the law and the prophets, and above all in Jesus Christ. For both, the Word is fully present in Christ, which gave them a way to speak of both general and special revelation together.[^kelly-ecd][^pelikan-ct1]
@@ -112,6 +118,8 @@ Published articles are linked.
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Revelation](/systematic-theology/revelation/)
 
 ## Selected Bibliography
 

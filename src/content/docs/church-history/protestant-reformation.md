@@ -6,7 +6,7 @@ id: "THG-0285"
 
 ## Quick Summary
 
-The Protestant Reformation was the movement of the sixteenth century in which large parts of Western Europe broke away from the authority of the pope and the Roman [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and formed new churches. It is usually dated from 1517, when the German monk and professor [Martin Luther](/historical-figures-and-councils/martin-luther/) issued a challenge to the church's practice of selling indulgences. Within a generation the movement had spread through Germany, Switzerland, Scandinavia, the Low Countries, France, Scotland, England, and Eastern Europe, and had produced several distinct families of churches: [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and [Anglican](/denominations-and-traditions/anglican-communion/).
+A dispute over the sale of indulgences, church grants of remission of the penalties due for [sins](/systematic-theology/sin/) already forgiven, grew within a generation into a division of Western Christianity and into wars in which religion and political power were bound together. The Protestant Reformation was the movement of the sixteenth century in which large parts of Western Europe broke away from the authority of the pope and the Roman [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and formed new churches. It is usually dated from 1517, when the German monk and professor [Martin Luther](/historical-figures-and-councils/martin-luther/) issued a challenge to the church's practice of selling indulgences. Within a generation the movement had spread through Germany, Switzerland, Scandinavia, the Low Countries, France, Scotland, England, and Eastern Europe, and had produced several distinct families of churches: [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and [Anglican](/denominations-and-traditions/anglican-communion/).
 
 The reformers disagreed with one another on many points, but most shared a concern with how a sinner is put right with God, with the authority of [Scripture](/systematic-theology/scripture-and-its-authority/) over later church tradition, and with the worship and organization of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Those who remained loyal to Rome responded with a program of reform and clarification, described in the article on [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/). The Reformation also became tangled with politics. Princes, city councils, and kings chose sides, and the century that followed saw long wars in which religion and political power were bound together.
 
@@ -26,7 +26,7 @@ Martin Luther (1483-1546) was an Augustinian friar and a professor of Scripture 
 >
 > Romans 3:28 (BSB)
 
-The immediate occasion of the break was the preaching of an indulgence in 1517, to raise money for the building of St. Peter's in Rome and to help the archbishop of Mainz repay a debt. An indulgence, in Catholic teaching, is the remission before God of the temporal punishment due to [sins](/systematic-theology/sin/) that are already forgiven. Luther wrote ninety-five propositions for academic debate, traditionally dated 31 October 1517, which criticized the preaching of indulgences and questioned the pope's power over purgatory. Many historians doubt the familiar story that he nailed them to the church door at Wittenberg, and it is certain that he also sent them to the archbishop. They were printed and spread widely, and Luther became famous.[^macculloch-reformation][^janz-reformation-reader]
+The immediate occasion of the break was the preaching of an indulgence in 1517, to raise money for the building of St. Peter's in Rome and to help the archbishop of Mainz repay a debt. An indulgence, in Catholic teaching, is the remission before God of the temporal punishment due to sins that are already forgiven. Luther wrote ninety-five propositions for academic debate, traditionally dated 31 October 1517, which criticized the preaching of indulgences and questioned the pope's power over purgatory. Many historians doubt the familiar story that he nailed them to the church door at Wittenberg, and it is certain that he also sent them to the archbishop. They were printed and spread widely, and Luther became famous.[^macculloch-reformation][^janz-reformation-reader]
 
 The conflict escalated quickly. In 1519 Luther debated Johann Eck at Leipzig and was led to say that church councils as well as popes could err. In 1520 he published three major works: *To the Christian Nobility of the German Nation*, *The Babylonian Captivity of the Church*, and *The Freedom of a Christian*. The pope condemned his teaching and Luther was excommunicated in 1521. Summoned by the young emperor Charles V to the Diet of Worms in the same year, Luther refused to withdraw his writings unless he was shown his errors from Scripture and reason. The emperor declared him an outlaw. He was sheltered by his ruler, Frederick the Wise of Saxony, at the Wartburg castle, where he translated the New Testament into German. The complete German Bible followed in 1534.[^macculloch-reformation][^janz-reformation-reader]
 
@@ -50,11 +50,7 @@ The break of the English church with Rome came about through politics. King Henr
 
 The reformers did not agree on everything, but several concerns were shared. Later Protestants summarized them in short Latin phrases, called the "solas," though the formulas as a set belong to a later time.[^macculloch-reformation]
 
-- **Scripture.** The reformers held that Scripture is the supreme authority for faith and life and that the teaching of popes, councils, and tradition must be judged by it. They translated the Bible into the languages of the people. They appealed to passages such as this one:
-
-> All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
->
-> 2 Timothy 3:16-17 (BSB)
+- **Scripture.** The reformers held that Scripture is the supreme authority for faith and life and that the teaching of popes, councils, and tradition must be judged by it. They translated the Bible into the languages of the people. They appealed to passages such as 2 Timothy 3:16-17.
 
 The Catholic response was that Scripture and apostolic tradition together are the source of the faith and that the church has the right to interpret both. See Scripture and Its Authority.
 
@@ -70,7 +66,7 @@ Catholic theologians agreed that grace is the beginning and root of justificatio
 >
 > James 2:24 (BSB)
 
-Lutheran and Reformed theologians replied that James speaks of the works that show a living faith. The difference was the main matter of the controversy, and it has been discussed carefully in recent ecumenical dialogues. See the articles on [Justification](/systematic-theology/justification/) and Grace.
+Lutheran and Reformed theologians replied that James speaks of the works that show a living faith. The difference was the main matter of the controversy, and it has been discussed carefully in recent ecumenical dialogues (talks between the churches that seek agreement). See the articles on [Justification](/systematic-theology/justification/) and Grace.
 
 - **The church and the ministry.** Most reformers taught that all believers share in the priesthood of Christ, and denied that ordination gives the clergy a spiritual status above the laity, though Lutherans and Anglicans kept an ordained ministry with a distinct office. They rejected the authority of the pope over the whole church, in different degrees of sharpness, and they reduced or reshaped the ministry. Their views of the church differed: Lutherans and Anglicans kept more of the medieval structure, while Reformed churches and Anabaptists reordered the church more thoroughly.[^macculloch-reformation]
 
@@ -79,6 +75,10 @@ Lutheran and Reformed theologians replied that James speaks of the works that sh
 ### The spread, the wars, and the settlements
 
 In the Holy Roman Empire, the Lutheran princes formed an alliance for self-defense, the Schmalkaldic League, in 1531, and the emperor fought them in a war in 1546 and 1547. The Peace of Augsburg of 1555 allowed each ruler of the empire to choose between the Catholic and the Lutheran faith for his territory, and his subjects were to follow or move away. Calvinism was not included until 1648. Denmark-Norway and Sweden became Lutheran in the 1520s and 1530s. France had a long series of civil wars between Catholics and Huguenots, as French Reformed Protestants were called, beginning in 1562, with the massacre of St. Bartholomew's Day in 1572, and a limited toleration was given by the Edict of Nantes in 1598. The Dutch revolt against Spain was fought in part over religion and led to a Reformed church in the northern Netherlands. The Thirty Years' War (1618-1648), which began as a religious conflict in the empire and became a European struggle, was ended by the Peace of Westphalia. Poland and Hungary became places of unusually wide religious variety. Southern Europe, Ireland, and large parts of Poland and southern Germany remained Catholic.[^macculloch-reformation]
+
+### Where things stand
+
+Historians and the churches agree on the main events, from the challenge of 1517 to the settlements that left Western Europe divided among Catholic, Lutheran, Reformed, and other churches. They differ on whether the late medieval church was in decline, on how far the Reformation was welcomed or imposed from above, and on the central question of how a sinner is put right with God, where recent dialogues have narrowed a difference that was once the main matter of controversy. The questions matter because the same events are told as the recovery of the gospel, as a break with the church, and as a tangle of religion and politics.
 
 ## Historical Context
 
@@ -109,9 +109,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
-- John Calvin
-- [Martin Luther](/historical-figures-and-councils/martin-luther/)
-- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 
 ## Selected Bibliography
 

@@ -6,13 +6,13 @@ id: "THG-0289"
 
 ## Quick Summary
 
-The Radical Reformation is the name historians give to the sixteenth-century movements that sought a more thorough reform of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) than the main [Protestant](/denominations-and-traditions/protestant-christianity/) reformers were willing to carry out, and that were opposed by [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Protestant authorities alike. The best known are the [Anabaptists](/denominations-and-traditions/anabaptist-traditions/), who baptized adults who professed faith and who formed churches separate from the state, but the label also covers spiritualists, who looked to the inner work of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) more than to outward church forms, and anti-Trinitarian thinkers who rejected the [creeds](/systematic-theology/creeds-of-the-early-church/) of the [early church](/church-history/early-christianity-first-third-centuries/).[^williams-radical][^goertz-anabaptists] The movements differed greatly from one another, and scholars debate whether "Radical Reformation" is a single thing at all. This article builds on [Protestant Reformation](/church-history/protestant-reformation/); its main living heirs are described in Anabaptist Traditions and the planned articles on Mennonite Churches and Amish Traditions, and [Baptist Traditions](/denominations-and-traditions/baptist-traditions/) treats the disputed question of how Baptists are related to the Anabaptists.
+In 1527 the authorities of Zurich, a city that had itself broken with Rome, drowned the [Anabaptist](/denominations-and-traditions/anabaptist-traditions/) Felix Manz in the Limmat River, and over the following decades Anabaptists were put to death by [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Lutheran](/denominations-and-traditions/lutheran-christianity/), and [Reformed](/denominations-and-traditions/reformed-christianity/) authorities alike. The Radical Reformation is the name historians give to the sixteenth-century movements that sought a more thorough reform of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) than the main [Protestant](/denominations-and-traditions/protestant-christianity/) reformers were willing to carry out, and that were opposed by Catholic and Protestant authorities alike. The best known are the Anabaptists, who baptized adults who professed faith and who formed churches separate from the state, but the label also covers spiritualists, who looked to the inner work of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) more than to outward church forms, and anti-Trinitarian thinkers who rejected the [creeds](/systematic-theology/creeds-of-the-early-church/) of the [early church](/church-history/early-christianity-first-third-centuries/).[^williams-radical][^goertz-anabaptists] The movements differed greatly from one another, and scholars debate whether "Radical Reformation" is a single thing at all. This article builds on [Protestant Reformation](/church-history/protestant-reformation/); its main living heirs are described in Anabaptist Traditions and the planned articles on Mennonite Churches and Amish Traditions, and [Baptist Traditions](/denominations-and-traditions/baptist-traditions/) treats the disputed question of how Baptists are related to the Anabaptists.
 
 ## Core Concepts
 
 ### The name and its limits
 
-The phrase was made standard by the American church historian George Huntston Williams, whose large book *The Radical Reformation* (1962) gave it to English-language scholarship. "Radical" means "of the root" (Latin *radix*), and Williams used it for movements that wished to go to the root of church life, and not only to correct doctrine as [Luther](/historical-figures-and-councils/martin-luther/) did. He set them against the "magisterial" Reformation, so called because the [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), and [Anglican](/denominations-and-traditions/anglican-communion/) reformers worked with the magistrates, that is, the city councils and princes, and expected the whole community to belong to one reformed church.[^williams-radical] Many historians still use these terms, though some object that "magisterial" and "radical" suggest a sharper division than the evidence shows, and that the radicals were no more alike than the magisterial reformers were.[^roth-stayer-companion]
+The phrase was made standard by the American church historian George Huntston Williams, whose large book *The Radical Reformation* (1962) gave it to English-language scholarship. "Radical" means "of the root" (Latin *radix*), and Williams used it for movements that wished to go to the root of church life, and not only to correct doctrine as [Luther](/historical-figures-and-councils/martin-luther/) did. He set them against the "magisterial" Reformation, so called because the Lutheran, Reformed, and [Anglican](/denominations-and-traditions/anglican-communion/) reformers worked with the magistrates, that is, the city councils and princes, and expected the whole community to belong to one reformed church.[^williams-radical] Many historians still use these terms, though some object that "magisterial" and "radical" suggest a sharper division than the evidence shows, and that the radicals were no more alike than the magisterial reformers were.[^roth-stayer-companion]
 
 ### Three streams
 
@@ -37,11 +37,7 @@ Taken together, the movements are distinguished by a few themes, though not ever
 
 - **Restitution of the early church.** Many radicals believed that the church had fallen from its apostolic purity, not at some point in the [Middle Ages](/church-history/medieval-christianity/) only, but long before, and that the task was to restore the church of the [New Testament](/biblical-studies/new-testament/). They read the Sermon on the Mount, and the practice of the first Christians, as a pattern for the present.[^williams-radical]
 - **Discipleship.** Faith had to show itself in a changed life, and communities practiced mutual discipline, which usually followed the steps that [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) gave for settling a quarrel between believers (see the article on [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)).
-- **Separation from the state.** Radicals denied that civil authorities should rule over faith, and many of them refused to hold office, to swear oaths, or to bear the sword. They took Jesus' words on oaths literally:
-
-> Again, you have heard that it was said to the ancients, ‘Do not break your oath, but fulfill your vows to the Lord.’ But I tell you not to swear at all: either by heaven, for it is God’s throne; or by the earth, for it is His footstool; or by Jerusalem, for it is the city of the great King. Nor should you swear by your head, for you cannot make a single hair white or black. Simply let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ Anything more comes from the evil one.
->
-> Matthew 5:33-37 (BSB)
+- **Separation from the state.** Radicals denied that civil authorities should rule over faith, and many of them refused to hold office, to swear oaths, or to bear the sword. They took Jesus' words on oaths literally. See Matthew 5:33-37.
 
 - **Sharing of goods.** Some groups, notably the Hutterites, made the sharing of property a rule of life, appealing to the early church at Jerusalem:
 
@@ -58,6 +54,10 @@ Catholic, Lutheran, Reformed, and Anglican authorities all opposed the radicals,
 > Romans 13:1 (BSB)
 
 They also feared that radical preaching could lead to revolt, a fear sharpened by the events of 1525 and 1534, though most radicals were not revolutionaries. And they held that the radicals' doctrine of the Spirit, and in some cases their rejection of the creeds, was dangerous to the truth of the gospel.[^lindberg-european][^macculloch-reformation] Many Anabaptists answered that no authority outside the Bible could bind the conscience, and that it was the state church, not they, that had departed from the New Testament. See [Christian Ethics](/systematic-theology/christian-ethics/) for the wider discussion, and the planned articles on Church and State and on Religious Liberty and Conscience.
+
+### Where things stand
+
+Historians agree that these movements wanted a more thorough reform than the main reformers and that they were opposed by Catholic and Protestant authorities alike, and the churches that took part in the persecution have since expressed regret. They disagree about whether "Radical Reformation" names a single thing, and about whether Anabaptism had one origin or several. The questions matter because for centuries the radicals were known mostly through their enemies, and the peaceful majority were judged by the deeds of a few.
 
 ## Historical Context
 
@@ -99,9 +99,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Baptist Traditions](/denominations-and-traditions/baptist-traditions/)
 - Infant Baptism and Believer's Baptism
 - Church and State
-- Religious Liberty and Conscience
-- Nonviolence and Pacifism
-- Menno Simons
 
 ## Selected Bibliography
 

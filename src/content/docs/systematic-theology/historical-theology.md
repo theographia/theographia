@@ -6,9 +6,11 @@ id: "THG-0006"
 
 ## Quick Summary
 
+Christians who study how their own teaching took shape do not agree on what the history shows: some see a faithful growth of understanding, some a faithful preservation of an unchanging faith, some a decline from an earlier purity, and some a human story to be studied like any other. The discipline has practical stakes, since the 1999 Joint Declaration on the Doctrine of Justification followed decades in which theologians and historians re-examined what each side had meant in the sixteenth century.
+
 Historical theology is the study of how Christian teaching has taken shape over time. It asks how the beliefs of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) were stated, why they were stated as they were, who disputed them, and how they were received and changed in each period, from the apostles to the present. It differs from general [church history](/church-history/history-of-christianity/), which treats the whole life of the church, including its institutions, politics, and daily life, by concentrating on doctrine and on the thinkers and controversies that shaped it.[^mcgrath-historical-theology][^pelikan-ct1]
 
-Christians do not agree about what the history of doctrine shows. Some see a faithful growth of understanding, some a faithful preservation of an unchanging faith, some a decline from an earlier purity, and some a human story to be studied like any other. This article describes the discipline, its usual periods and methods, and the main ways in which the traditions understand tradition and change. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [Systematic Theology](/systematic-theology/systematic-theology/).
+This article describes the discipline, its usual periods and methods, and the main ways in which the traditions understand tradition and change. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [Systematic Theology](/systematic-theology/systematic-theology/).
 
 ## Core Concepts
 
@@ -27,7 +29,7 @@ The subject matter is doctrine, the beliefs that the church teaches and confesse
 Teachers divide the history in different ways, and the boundaries are matters of convenience. A common scheme has four periods, and the periods are treated in the articles on [early Christianity](/church-history/early-christianity-first-third-centuries/), [medieval Christianity](/church-history/medieval-christianity/), the Reformation, and modern Christianity listed below.
 
 - **The patristic period (to about the fifth century).** The recognition of the [New Testament](/biblical-studies/new-testament/) canon, the creeds, and the doctrines of the Trinity and of the person of [Christ](/systematic-theology/christology/), through the work of the fathers and the first councils. See Early Christianity and [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/).
-- **The medieval period.** The development of scholastic theology in the Latin West, of Byzantine theology, including its monastic and liturgical strands, in the Greek East, and the growing division between East and West. See Medieval Christianity.
+- **The medieval period.** The development of scholastic theology, the carefully argued method of the medieval Western schools and universities, in the Latin West, of Byzantine theology, including its monastic and liturgical strands, in the Greek East, and the growing division between East and West. See Medieval Christianity.
 - **The Reformation and post-Reformation period.** The sixteenth-century debates over [justification](/systematic-theology/justification/), the church, and the sacraments, the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) response at [Trent](/church-history/catholic-reformation-and-council-of-trent/), and the confessional orthodoxy of the next century. See Protestant Reformation.
 - **The modern period.** The questions raised by the Enlightenment, historical criticism, and science, and the theologies that responded to them. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/).
 
@@ -64,6 +66,10 @@ Historical theology serves several purposes. It shows how the church's central t
 - **Augustine and the Pelagian controversy.** The dispute over grace and free will in the early fifth century shaped later Western discussion of [sin](/systematic-theology/sin/) and grace. See Augustine of Hippo and [Grace](/systematic-theology/grace/).
 - **The Reformation debates.** Historians now study the many forms of the Reformation and the teaching on justification before Luther as well as after, so that the sixteenth-century positions are described more accurately than the older polemics allowed. See [Justification](/systematic-theology/justification/).
 
+### Where things stand
+
+Historical theology reads doctrine in its setting, tries to describe past debates as the participants saw them, and distinguishes what a tradition teaches from what historians can show. What remains disputed is what the history shows, whether growth, preservation, decline, or a human story, and how much weight tradition should carry beside Scripture. The question matters because each answer shapes how a church understands its own teaching, and because a re-examined shared history has helped churches to understand one another, as in the dialogue behind the 1999 Joint Declaration.
+
 ## Historical Context
 
 **The discipline itself has a history.** Christian writers have looked back at their predecessors. In the second to fourth centuries, writers such as Irenaeus and Eusebius collected the teachings and the records of earlier generations, and the fathers regularly appealed to the faith received from the apostles. After the Reformation, the churches wrote histories to show that their teaching was the faith of the early church, and Protestant and Catholic historians wrote competing accounts of the origins of the doctrines in dispute.[^chadwick-early][^odcc]
@@ -80,19 +86,11 @@ The New Testament itself shows an awareness of handing on a received teaching, w
 >
 > 1 Corinthians 15:3-4 (BSB)
 
-> And the things that you have heard me say among many witnesses, entrust these to faithful men who will be qualified to teach others as well.
->
-> 2 Timothy 2:2 (BSB)
-
 > Therefore, brothers, stand firm and cling to the traditions we taught you, whether by speech or by letter.
 >
 > 2 Thessalonians 2:15 (BSB)
 
-> Beloved, although I made every effort to write to you about the salvation we share, I felt it necessary to write and urge you to contend earnestly for the faith entrusted once for all to the saints.
->
-> Jude 1:3 (BSB)
-
-Catholic and Orthodox writers cite 2 Thessalonians 2:15 as evidence that the apostles passed on teaching by word as well as by letter and that the church holds both. Protestant writers observe that the verse speaks of what the apostles taught, and they hold that the apostolic teaching is now found in the New Testament. Other passages bearing on the subject include:
+See also 2 Timothy 2:2 and Jude 1:3. Catholic and Orthodox writers cite 2 Thessalonians 2:15 as evidence that the apostles passed on teaching by word as well as by letter and that the church holds both. Protestant writers observe that the verse speaks of what the apostles taught, and they hold that the apostolic teaching is now found in the New Testament. Other passages bearing on the subject include:
 
 - **Luke 1:1-4.** The Gospel writer's account of the tradition handed down from eyewitnesses.
 - **Acts 2:42.** The first believers devoted to the apostles' teaching.
@@ -106,6 +104,8 @@ Published articles are linked.
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
+- [Trinity](/systematic-theology/trinity/)
 
 ## Selected Bibliography
 

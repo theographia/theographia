@@ -6,7 +6,9 @@ id: "THG-0002"
 
 ## Quick Summary
 
-In Christian theology, *revelation* names God's act of making himself known. The word translates the Latin *revelatio*, "an unveiling," and the Greek *apokalypsis*. It is the starting point of most Christian teaching, since Christians hold that God can be known only because God has chosen to be known.
+When Moses asks God's name at the burning bush, the answer is “I AM WHO I AM” (Exodus 3:14, BSB), a text often cited in discussions of how God makes himself known. Christians hold that God can be known only because God has chosen to be known, and in Christian theology *revelation* names that act of making himself known.
+
+The word translates the Latin *revelatio*, "an unveiling," and the Greek *apokalypsis*. It is the starting point of most Christian teaching.
 
 This article is about the doctrine of revelation. It is not about the biblical book called Revelation, or the Apocalypse, which has its own place among the [New Testament](/biblical-studies/new-testament/) articles.
 
@@ -32,15 +34,13 @@ General revelation, also called natural revelation, is the disclosure of God tha
 >
 > Psalm 19:1-2 (BSB)
 
-In the letter to the Romans, [Paul](/historical-figures-and-councils/paul-the-apostle/) writes of what can be known of God from creation, and of conscience:
+In the letter to the Romans, [Paul](/historical-figures-and-councils/paul-the-apostle/) writes of what can be known of God from creation:
 
 > For what may be known about God is plain to them, because God has made it plain to them. For since the creation of the world God’s invisible qualities, His eternal power and divine nature, have been clearly seen, being understood from His workmanship, so that men are without excuse.
 >
 > Romans 1:19-20 (BSB)
 
-> Indeed, when Gentiles, who do not have the law, do by nature what the law requires, they are a law to themselves, even though they do not have the law. So they show that the work of the law is written on their hearts, their consciences also bearing witness, and their thoughts either accusing or defending them
->
-> Romans 2:14-15 (BSB)
+Paul also writes of conscience in Romans 2:14-15.
 
 Traditions interpret these passages differently. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching, following Thomas Aquinas and affirmed at the First Vatican Council, holds that God can be known with certainty by the natural light of human reason from created things. This is the basis for what is called *natural theology*, which tries to argue from the world to the existence and [attributes of God](/systematic-theology/doctrine-of-god/). The Orthodox tradition speaks of God's presence in creation and of the human capacity to perceive it, but is generally more cautious about proofs and stresses that God in his essence is beyond human knowledge. Many [Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) writers affirm that creation and conscience testify to God but hold that, because of [sin](/systematic-theology/sin/), human beings misread or suppress that witness, so that saving knowledge of God comes only through special revelation. In the twentieth century, Karl Barth rejected [natural theology](/apologetics-and-philosophy/natural-theology/) as a basis for Christian doctrine, and Emil Brunner argued for a limited place for it, a dispute that is still discussed.
 
@@ -83,6 +83,10 @@ Christian writers also stress that revelation does not give exhaustive knowledge
 
 Christian traditions differ on how the doctrine of revelation applies to other religions. Some hold that Christ is the only saving revelation of God and that other religions contain at most partial or distorted knowledge. Others, including the Catholic Church in the declaration *Nostra aetate* of the Second Vatican Council, say that the church rejects nothing that is true and holy in other religions while continuing to proclaim Christ. Still others argue that God is revealed more widely than Christians have usually allowed. These questions are large enough to need their own treatment.
 
+### Where things stand
+
+The traditions agree that God has spoken in Christ, that knowledge of God depends on God's initiative, and that revelation is genuine and sufficient for knowing and worshiping God while God remains greater than what has been disclosed. They differ on how far general revelation can lead to a true knowledge of God, on how special revelation is handed on through Scripture, tradition, and the church's teaching authority, and on how the doctrine applies to other religions. The answers matter because they fix what Christians take to be the starting point and the limits of their teaching about God.
+
 ## Historical Context
 
 **The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Old and New Testaments present God as one who speaks and acts, and they describe prophets, apostles, and above all Jesus as the means of that speaking. In the second and third centuries, Christian writers such as Irenaeus appealed to the apostolic teaching handed on in the churches, and to the Scriptures, as the source of Christian knowledge of God, against rival teachers who claimed secret knowledge. Early Christian writers also drew on Greek philosophy, with some suggesting that philosophers had received a partial knowledge of God.[^pelikan-ct1]
@@ -112,6 +116,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Creation](/systematic-theology/creation/)
 
 ## Selected Bibliography
 

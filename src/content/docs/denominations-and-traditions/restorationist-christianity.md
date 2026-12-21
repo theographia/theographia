@@ -6,7 +6,7 @@ id: "THG-0552"
 
 ## Quick Summary
 
-Restorationist Christianity is a name for movements that hold that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) lost something essential of its original faith and life, and that it should be restored to the pattern of the [New Testament](/biblical-studies/new-testament/) church. Such movements have appeared at many points in Christian history. The label is used most often for groups that arose in the United States in the early nineteenth century, among them the Stone-Campbell movement (the Churches of Christ, the Christian Churches, and the Disciples of Christ), the Latter-day Saints, and Jehovah's Witnesses. These groups share the desire to return to the primitive church but differ greatly in how they understand that church, where they find its authority, and how they relate to the rest of Christianity.[^hatch-democratization][^foster-encyclopedia-sc]
+In the early nineteenth century, several movements in the United States set out to end Christian division by returning to the pattern of the [New Testament](/biblical-studies/new-testament/) church, and the Stone-Campbell movement, which sought the unity of all Christians, itself divided into three streams.[^hughes-reviving][^foster-encyclopedia-sc] Restorationist Christianity is a name for movements that hold that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) lost something essential of its original faith and life, and that it should be restored to the pattern of the New Testament church. Such movements have appeared at many points in Christian history. The label is used most often for groups that arose in the United States in the early nineteenth century, among them the Stone-Campbell movement (the Churches of Christ, the Christian Churches, and the Disciples of Christ), the Latter-day Saints, and Jehovah's Witnesses. These groups share the desire to return to the primitive church but differ greatly in how they understand that church, where they find its authority, and how they relate to the rest of Christianity.[^hatch-democratization][^foster-encyclopedia-sc]
 
 This article describes the idea of restoration, the main movements called restorationist, their shared themes and differences, and the ways in which other Christians and historians assess them. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
@@ -26,11 +26,7 @@ Restorationists also appeal to the prayer of [Jesus](/historical-figures-and-cou
 >
 > John 17:20-21 (BSB)
 
-A third text, Acts 3:21, speaks of "the restoration of all things." Several restorationist movements, including the Latter-day Saints, have connected the text with the restoration of the church, while most Christian interpreters read it as referring to the final renewal of all things at the return of Christ:
-
-> Heaven must take Him in until the time comes for the restoration of all things, which God announced long ago through His holy prophets.
->
-> Acts 3:21 (BSB)
+A third text, Acts 3:21, speaks of "the restoration of all things." Several restorationist movements, including the Latter-day Saints, have connected the text with the restoration of the church, while most Christian interpreters read it as referring to the final renewal of all things at the return of Christ.
 
 ### What is meant by "restoration"
 
@@ -61,7 +57,7 @@ The movement sought the unity of Christians, but it divided. In the later ninete
 
 - the **Churches of Christ**, which are a cappella in worship and generally hold that practices should be supported by a command, an approved example, or a necessary inference from the New Testament;
 - the **Christian Churches and Churches of Christ**, which are independent congregations that use instruments and are more open to cooperation in missions;
-- the **Christian Church (Disciples of Christ)**, which took a denominational form in the twentieth century and has been active in the ecumenical movement.
+- the **Christian Church (Disciples of Christ)**, which took a denominational form in the twentieth century and has been active in the ecumenical movement (the effort to bring the churches closer together).
 
 The separation of the Churches of Christ was recorded in the 1906 United States religious census, and the Christian Churches separated from the Disciples in the later twentieth century. Together these groups have members in the United States and in many other countries. The numbers in each stream are disputed and are not given here.
 
@@ -112,6 +108,10 @@ Historians add a different kind of observation. The New Testament shows consider
 3. **Who is within the Christian family?** Other Christians generally accept the Stone-Campbell churches as Christian and usually group them with Protestants, though many members of the Churches of Christ decline the labels "denomination" and "Protestant." The Latter-day Saints and Jehovah's Witnesses are not accepted as such by most other churches, a judgment that they do not share.
 4. **How can the unity of Christians be pursued?** The founders of the Stone-Campbell movement sought unity by common return to Scripture, while later history saw new divisions.
 
+### Where things stand
+
+Restorationist movements agree in treating the first Christian generation as a norm and in distrusting human tradition, but they differ in what they think was lost, in what the standard is, and in how it is to be restored. They disagree with other traditions most sharply over a complete apostasy, and over whether the Latter-day Saints and Jehovah's Witnesses belong within the Christian family. The question matters because the same impulse that aimed at the unity of Christians has produced new divisions, and because other Christians and historians doubt that a single New Testament pattern exists to be restored.
+
 ## Historical Context
 
 **Before the nineteenth century.** Appeals to the first Christian generation as a norm are very old, and historians find them in reforming movements of the [Middle Ages](/church-history/medieval-christianity/) and in the calls for reform before the Reformation.[^ebsco-restorationism] The sixteenth-century Reformers argued that the church had drifted from Scripture and the early Fathers, and the Radical Reformers, among them the Anabaptists, went further in seeking a church modeled on the New Testament (see Protestant Reformation, [Radical Reformation](/church-history/radical-reformation/), and Anabaptist Traditions). [^williams-radical][^lindberg-european] The English Puritans and the early Baptists also appealed to the New Testament as the pattern for church order (see Baptist Traditions).
@@ -140,8 +140,10 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Wesleyan and Methodist Traditions](/denominations-and-traditions/wesleyan-and-methodist-traditions/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
-- Work of the Holy Spirit in Salvation
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [New Testament](/biblical-studies/new-testament/)
+- Work of the Holy Spirit in Salvation
 
 ## Selected Bibliography
 

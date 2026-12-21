@@ -6,9 +6,11 @@ id: "THG-0131"
 
 ## Quick Summary
 
-In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) and the new life that he gives. The word translates the Greek *charis*, which has the sense of a gift freely given. Christians hold that [salvation](/systematic-theology/salvation-soteriology/), and everything good in the Christian life, comes from God's initiative and not from human merit.
+The major Christian traditions hold that [salvation](/systematic-theology/salvation-soteriology/) is God's free gift and not a human achievement, and since the early fifth century, when [Augustine](/historical-figures-and-councils/augustine-of-hippo/) answered the monk Pelagius, they have argued about what that leaves for human freedom and effort to do. The question divided the churches again in the sixteenth-century [Reformation](/church-history/protestant-reformation/).
 
-All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the [sacraments](/systematic-theology/sacraments-and-ordinances/). These differences go back to the disputes in the [early church](/church-history/early-christianity-first-third-centuries/) over Pelagius and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and to the divisions of the sixteenth-century [Reformation](/church-history/protestant-reformation/).
+In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) and the new life that he gives. The word translates the Greek *charis*, which has the sense of a gift freely given. Christians hold that salvation, and everything good in the Christian life, comes from God's initiative and not from human merit.
+
+All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the [sacraments](/systematic-theology/sacraments-and-ordinances/). These differences go back to the disputes in the [early church](/church-history/early-christianity-first-third-centuries/) over Pelagius and Augustine and to the divisions of the sixteenth-century Reformation.
 
 This article describes the biblical language, the main terms and distinctions, the history of the debates, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), and it is followed by the article on Salvation (Soteriology).
 
@@ -26,17 +28,7 @@ The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God
 >
 > Romans 11:6 (BSB)
 
-The New Testament also says that grace is not only forgiveness but also power for life and a teacher of conduct:
-
-> For the grace of God has appeared, bringing salvation to everyone. It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age,
->
-> Titus 2:11-12 (BSB)
-
-Paul tells of his own experience of grace as strength in weakness:
-
-> But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me.
->
-> 2 Corinthians 12:9 (BSB)
+The New Testament also says that grace is not only forgiveness but also power for life and a teacher of conduct (Titus 2:11-12). Paul tells of his own experience of grace as strength in weakness (2 Corinthians 12:9).
 
 ### Terms and distinctions
 
@@ -77,9 +69,13 @@ Most traditions teach that grace is given through the life of the church, in the
 3. **Grace and nature.** Whether grace builds on nature or contradicts it, and how far human beings can know God without grace, is discussed.
 4. **Cheap grace.** Dietrich Bonhoeffer's criticism of the use of grace as an excuse for a lack of discipleship has been widely taken up, and Christians of all traditions have said that grace and obedience belong together.
 
+### Where things stand
+
+All the major traditions agree that salvation and everything good in the Christian life come from God's initiative and not from human merit, and Christians of all traditions say that grace and obedience belong together. They remain divided on whether God alone works in conversion or God and the human being cooperate, on whether grace can be resisted, and on how grace is conveyed through the church and the sacraments. The divisions go back to the dispute between Augustine and Pelagius and to the Reformation, and they shape how each tradition speaks of freedom, works, and the means of grace.
+
 ## Historical Context
 
-**The Bible and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles. The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
+**The Bible and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles (non-Jews). The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
 
 **The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd][^odcc]
 
@@ -104,6 +100,9 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Christology](/systematic-theology/christology/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - Letter to the Romans
 
 ## Selected Bibliography

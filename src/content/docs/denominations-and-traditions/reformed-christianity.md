@@ -6,7 +6,7 @@ id: "THG-0527"
 
 ## Quick Summary
 
-Reformed Christianity is the family of [Protestant](/denominations-and-traditions/protestant-christianity/) churches that came from the Swiss, French, German, Dutch, and Scottish reformations of the sixteenth century and look especially to [John Calvin](/historical-figures-and-councils/john-calvin/) and to Reformed confessions such as the Heidelberg Catechism and the Westminster Standards. Reformed churches called Presbyterian are governed by assemblies of elders, and the name "Reformed" is used more often of the churches of continental Europe and their offshoots.[^benedict-purely][^muller-after-calvin] Reformed Christians are known for their emphasis on the sovereignty and glory of God, the authority of [Scripture](/systematic-theology/scripture-and-its-authority/), God's [covenant](/biblical-studies/covenant-in-the-bible/) with his people, a worship centered on the preaching of the word, and the ordering of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) by elders. They are found on every inhabited continent, with historic strength in Switzerland, the Netherlands, Hungary, Scotland, and North America, and large churches today in Korea and parts of Africa and Latin America. This article presents the tradition in its own terms and notes the questions on which Reformed Christians differ. It builds on Protestant Christianity and on [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/).
+The Westminster Shorter Catechism begins by asking the purpose of human life and answers that it is to glorify God and to enjoy him forever, and the Reformed tradition holds that all of life, and not only worship, is to be lived for God.[^schaff-creeds3] Reformed Christianity is the family of [Protestant](/denominations-and-traditions/protestant-christianity/) churches that came from the Swiss, French, German, Dutch, and Scottish reformations of the sixteenth century and look especially to [John Calvin](/historical-figures-and-councils/john-calvin/) and to Reformed confessions such as the Heidelberg Catechism and the Westminster Standards. Reformed churches called Presbyterian are governed by assemblies of elders, and the name "Reformed" is used more often of the churches of continental Europe and their offshoots.[^benedict-purely][^muller-after-calvin] Reformed Christians are known for their emphasis on the sovereignty and glory of God, the authority of [Scripture](/systematic-theology/scripture-and-its-authority/), God's [covenant](/biblical-studies/covenant-in-the-bible/) with his people, a worship centered on the preaching of the word, and the ordering of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) by elders. They are found on every inhabited continent, with historic strength in Switzerland, the Netherlands, Hungary, Scotland, and North America, and large churches today in Korea and parts of Africa and Latin America. This article presents the tradition in its own terms and notes the questions on which Reformed Christians differ. It builds on Protestant Christianity and on [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/).
 
 ## Core Concepts
 
@@ -20,7 +20,7 @@ Reformed churches have not had a single collected body of confessions like the [
 
 ### The sovereignty and glory of God
 
-The Reformed tradition gives great weight to God's majesty and rule over all things. Its teaching on [providence](/systematic-theology/providence/) says that God governs all that happens, and its teaching on election says that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's gift. The Westminster Shorter Catechism begins with the question of the purpose of human life, which it answers by saying that it is to glorify God and to enjoy him forever.[^schaff-creeds3] The Reformed also teach that all of life, and not only worship, is to be lived for God, a view that they find in Paul's words:
+The Reformed tradition gives great weight to God's majesty and rule over all things. Its teaching on [providence](/systematic-theology/providence/) says that God governs all that happens, and its teaching on election says that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's gift. The Westminster Shorter Catechism begins with the question of the purpose of human life, which it answers by saying that it is to glorify God and to enjoy him forever.[^schaff-creeds3] The Reformed teach that all of life, and not only worship, is to be lived for God, a view that they find in Paul's words:
 
 > So whether you eat or drink or whatever you do, do it all to the glory of God.
 >
@@ -68,6 +68,10 @@ Reformed worship has centered on the reading and preaching of the Scriptures, wi
 
 The Reformed churches teach that Christ has appointed the offices in the church. Calvin spoke of four: pastors, teachers (or doctors), elders, and deacons. In Presbyterian government, the local congregation is led by a session or consistory of the pastor and elders, and elders also sit in a higher body, the presbytery or classis, and in a synod or general assembly, which has authority over a region or a whole church. Reformed churches have held that there is no ranking among ministers of the word, that pastors and ruling elders share the government of the church, each with his own duties, and that bishops do not form a separate order. Some Reformed churches, such as that of Hungary, have bishops by name, and others have congregational forms. Many Reformed churches have ordained women as elders and pastors since the twentieth century, while others, among them the Presbyterian Church in America and many conservative churches, hold that the offices of pastor and elder are for men. See Ecclesiology (Doctrine of the Church).[^benedict-purely][^odcc]
 
+### Where things stand
+
+Reformed Christians agree on the sovereignty and glory of God, the authority of Scripture, the covenant, two sacraments, and the ordering of the church by elders. They differ on how the five points of Dort are to be stated, on whether Christ died for all or only for the elect, on the regulative principle of worship, and on the ordination of women. The matter is of weight because election and the covenant are the points on which Arminians, Lutherans, Baptists, and others differ most from them, and on which Reformed churches have most often divided among themselves.
+
 ## Historical Context
 
 **Sixteenth and seventeenth centuries.** The Reformed faith was shaped in Zurich and Geneva, as told in [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/), and it spread to France, the Netherlands, the German lands, Hungary, and Scotland. Reformed churches suffered persecution, among them the French Huguenots, whose liberties were reduced by Louis XIV, who revoked the Edict of Nantes in 1685, and many fled abroad. In England, the Puritans sought to complete [the Reformation](/church-history/protestant-reformation/) of the church on Reformed lines, and the Westminster Assembly produced its standards; see the planned articles on Puritanism and the Westminster Assembly (1643-1653). The Church of Scotland became a Presbyterian church, a settlement that was disputed through the seventeenth century.[^macculloch-reformation][^benedict-purely]
@@ -101,10 +105,9 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
 - [Election and Predestination](/systematic-theology/election-and-predestination/)
+- [John Calvin](/historical-figures-and-councils/john-calvin/)
 - Creeds and Confessions
 - Presbyterian Churches
-- Continental Reformed Churches
-- John Calvin
 
 ## Selected Bibliography
 

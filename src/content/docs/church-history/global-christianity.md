@@ -6,17 +6,13 @@ id: "THG-0304"
 
 ## Quick Summary
 
+Churches in Africa, Asia, and Latin America now send missionaries to the West, a reversal of the pattern in which Christianity went out from Europe. Behind it lies a change in the numbers: Pew Research Center estimated that in 1910 about two-thirds of the world's Christians lived in Europe, and that by 2010 Europe's share was 26 percent.[^pew-exec-2011]
+
 Christianity is the largest religion in the world by number of adherents, and a Pew Research Center study estimated that in 2010 there were about 2.2 billion Christians, nearly a third of the world's people.[^pew-exec-2011] It is also a worldwide religion in a new sense. Over the twentieth century, Christian numbers grew fastest in sub-Saharan Africa and in parts of Asia and Latin America, and the share of the world's Christians living in Europe and North America declined, a development sometimes called the shift of Christianity's center of gravity to the Global South. The historian Philip Jenkins brought wide attention to this change in his book *The Next Christendom*.
 
 The idea of a global Christianity is not only about numbers. The faith did not begin in Europe, and it has had a presence in Africa and Asia since the first centuries. What is new is that churches founded by missionaries from Europe and North America are now led by local people and have developed their own forms of worship, theology, and organization, and that missionaries are sent from churches in the Global South to the West. This article gives an overview of the regions and movements and of the questions they raise. It builds on [History of Christianity](/church-history/history-of-christianity/) and on [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/). Separate planned articles treat Sub-Saharan Africa, Latin America, and East and South Asia in more detail.
 
 ## Core Concepts
-
-### Counting and defining
-
-Statements about the number of Christians depend on how Christians are counted. Surveys and censuses sometimes ask people to identify their religion, which includes many who rarely attend a church, and sometimes count only members or attenders recorded by the churches. In some countries, such as China, the government's restrictions on religion and the existence of unregistered churches make any number uncertain, and estimates vary widely. Scholars who study world Christianity use many sources, including national censuses, surveys, and church records, and the figures in popular reports are estimates and should be read as such. For that reason this article gives only a few figures, each attributed to its source and year, and otherwise the broad outline that these sources support.
-
-World Christianity is also very varied. The main families are the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the largest single body; the Orthodox churches, which include the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/); the [Protestant](/denominations-and-traditions/protestant-christianity/) and [Anglican](/denominations-and-traditions/anglican-communion/) churches; and a large and very diverse group of [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), charismatic, and independent churches. The article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) describes these. Scholars often count the independent churches, which are not part of an older denomination and were founded locally, as a separate category, since they have grown rapidly in many places.
 
 ### An old global faith
 
@@ -28,7 +24,7 @@ From its beginning, the [New Testament](/biblical-studies/new-testament/) presen
 
 Within a few centuries, Christians lived in North Africa, Egypt, Ethiopia, Syria, Armenia, Persia, and India. The Ethiopian kingdom of Aksum accepted Christianity in the fourth century, and the Ethiopian church has continued since then. Christian communities in India trace their origin to the apostle Thomas, a tradition that cannot be confirmed from early sources, and Christians have lived on the coast of southwest India since at least the early centuries. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) spread across Central Asia, and there is evidence of a Christian presence in China in the seventh and eighth centuries. See [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/) and [Medieval Christianity](/church-history/medieval-christianity/). Many of these communities declined under Muslim rule or the pressures of later history, but some, such as the Coptic, Ethiopian, Armenian, and Syriac churches, have survived.[^hastings-africa][^gonzalez-sc1]
 
-The expansion of Europe after about 1500 spread Christianity to the Americas, to parts of Africa and Asia, and to the Pacific. The Catholic missionaries who came with the Spanish and Portuguese empires, and the Protestant missionaries of the eighteenth and nineteenth centuries, are described in the articles on the [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) and on [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).[^gonzalez-sc2]
+The expansion of Europe after about 1500 spread Christianity to the Americas, to parts of Africa and Asia, and to the Pacific. The [Catholic](/denominations-and-traditions/catholic-church-catholicism/) missionaries who came with the Spanish and Portuguese empires, and the [Protestant](/denominations-and-traditions/protestant-christianity/) missionaries of the eighteenth and nineteenth centuries, are described in the articles on the [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) and on [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).[^gonzalez-sc2]
 
 ### The shift to the Global South
 
@@ -38,11 +34,17 @@ Pew Research Center estimated that in 1910 about two-thirds of the world's Chris
 >
 > Revelation 7:9 (BSB)
 
-Africa has seen very large growth. Pew estimated that Christians were about 9 percent of the population of sub-Saharan Africa in 1910 and about 63 percent in 2010, and they are a majority in many of its countries.[^pew-exec-2011] [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) historian Adrian Hastings, in his study of the Church in Africa, argues that growth came through the work of African catechists, evangelists, and church founders at least as much as through foreign missionaries. Many African Christians belong to Catholic and mainline Protestant churches, to Pentecostal churches, and to the African Initiated Churches, which were founded by Africans, often as a response to the experience of colonial rule, and which have their own forms of worship and prophecy.[^hastings-africa][^jenkins-next-christendom]
+Africa has seen very large growth. Pew estimated that Christians were about 9 percent of the population of sub-Saharan Africa in 1910 and about 63 percent in 2010, and they are a majority in many of its countries.[^pew-exec-2011] [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) historian Adrian Hastings, in his study of the Church in Africa, argues that growth came through the work of African catechists, evangelists, and church founders at least as much as through foreign missionaries. Many African Christians belong to Catholic and mainline Protestant churches, to [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) churches, and to the African Initiated Churches, which were founded by Africans, often as a response to the experience of colonial rule, and which have their own forms of worship and prophecy.[^hastings-africa][^jenkins-next-christendom]
 
 Latin America has been predominantly Catholic since the Spanish and Portuguese conquest and colonization of the sixteenth century. In the second half of the twentieth century, Protestant and especially Pentecostal churches grew rapidly in many countries, and the Catholic Church responded with its own forms of renewal, including lay movements and the base communities associated with liberation theology. Brazil, Mexico, Colombia, and Argentina have very large Christian populations.[^macculloch-history]
 
 In Asia, Christians are a large majority in the Philippines, where Catholicism has been established since the sixteenth century, and in East Timor, a large minority in South Korea, where the Protestant, mostly [Presbyterian](/denominations-and-traditions/reformed-christianity/), churches and the Catholic Church grew greatly in the twentieth century, and a small minority in most other countries. India has a large population of Christians in absolute numbers, but they are a small share of its population. In China, Christianity grew greatly after 1949 despite periods of severe repression, and the Protestant and Catholic communities include both churches registered with the government and unregistered churches, and estimates of their size differ widely. In the Middle East and North Africa, Christian communities are old but have been reduced by emigration and conflict, and Pew estimated that in 2010 they were about 4 percent of the region's people.[^pew-exec-2011] See the planned article on Christianity in East and South Asia.[^sanneh-disciples][^jenkins-next-christendom]
+
+### Counting and defining
+
+Statements about the number of Christians depend on how Christians are counted. Surveys and censuses sometimes ask people to identify their religion, which includes many who rarely attend a church, and sometimes count only members or attenders recorded by the churches. In some countries, such as China, the government's restrictions on religion and the existence of unregistered churches make any number uncertain, and estimates vary widely. Scholars who study world Christianity use many sources, including national censuses, surveys, and church records, and the figures in popular reports are estimates and should be read as such. For that reason this article gives only a few figures, each attributed to its source and year, and otherwise the broad outline that these sources support.
+
+World Christianity is also very varied. The main families are the Catholic Church, the largest single body; the Orthodox churches, which include the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/); the Protestant and [Anglican](/denominations-and-traditions/anglican-communion/) churches; and a large and very diverse group of Pentecostal, charismatic, and independent churches. The article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) describes these. Scholars often count the independent churches, which are not part of an older denomination and were founded locally, as a separate category, since they have grown rapidly in many places.
 
 ### Translation and local ownership
 
@@ -54,10 +56,6 @@ Related to translation is the idea of inculturation, the effort to express the f
 
 A large part of the recent growth is in Pentecostal and charismatic churches, which stress the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) in healing, prophecy, and speaking in tongues. They have spread widely in Latin America, Africa, and Asia, and they include very large congregations as well as small local churches. Observers explain the growth in several ways: that the churches offer a sense of spiritual power in conditions of poverty and sickness, that they have local leaders and use local music and languages, and that they offer strong communities for people moving to the cities. Some of these churches teach what is called the prosperity gospel, which holds that faith brings material wealth and health. It has been strongly criticized by many other Christians, including many Pentecostals, as a distortion of the gospel, and it has defenders who say that it speaks to the real needs of poor people. See Pneumatology (Doctrine of the Holy Spirit).[^jenkins-next-christendom]
 
-### Migration, mission in reverse, and the West
-
-Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and they found congregations that are among the most vibrant in the cities of the West. Churches in the Global South send missionaries to the West and to other parts of the world, so that the older picture of mission from the West to the rest has been replaced by mission from everywhere to everywhere. In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the Anglican Communion.
-
 ### Colonialism, politics, and persecution
 
 The relation of Christianity to colonialism is a central question in the study of world Christianity. Christianity came to many places with colonial power, and some missionaries supported colonial rule, while others criticized it and protected local peoples. Many of the leaders of independence movements in Africa and Asia were educated in mission schools. Churches have been both allies of governments and critics of them, in situations such as the opposition to apartheid in South Africa, in which churches took opposing sides, and in the protest movements in Latin America and in Eastern Europe.[^sanneh-disciples][^macculloch-history]
@@ -66,7 +64,15 @@ Christians are a minority in many countries and face restrictions or violence in
 
 ### Unity and difference
 
-The worldwide church is held together by shared [creeds](/systematic-theology/creeds-of-the-early-church/), by the Bible, and by shared [sacraments](/systematic-theology/sacraments-and-ordinances/), and divided by differences in doctrine, practice, and authority. The ecumenical movement has aimed to bring the churches together, and the World Council of Churches, founded in 1948, now includes many churches from the Global South. The Lausanne Congress on World Evangelization of 1974 gathered evangelicals from around the world and gave a greater voice to leaders from Africa, Asia, and Latin America. The question of how churches from different cultures can live together and take decisions is among the questions that Christianity faces in the twenty-first century.
+The worldwide church is held together by shared [creeds](/systematic-theology/creeds-of-the-early-church/), by the Bible, and by shared [sacraments](/systematic-theology/sacraments-and-ordinances/), and divided by differences in doctrine, practice, and authority. The ecumenical movement, which works for closer relations among separated churches, has aimed at unity, and the World Council of Churches, founded in 1948, now includes many churches from the Global South. The Lausanne Congress on World Evangelization of 1974 gathered evangelicals from around the world and gave a greater voice to leaders from Africa, Asia, and Latin America. The question of how churches from different cultures can live together and take decisions is among the questions that Christianity faces in the twenty-first century.
+
+### Migration, mission in reverse, and the West
+
+Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and they found congregations that are among the most vibrant in the cities of the West. Churches in the Global South send missionaries to the West and to other parts of the world, so that the older picture of mission from the West to the rest has been replaced by mission from everywhere to everywhere. In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the Anglican Communion.
+
+### Where things stand
+
+Scholars agree that Christianity is now a worldwide religion whose largest populations are outside Europe and North America, and that it was never only a European faith. They differ on how the numbers should be counted, on how much the spread owed to translation and local leadership as against missionary and colonial structures, and on how far churches of different cultures can hold together. The question matters because the churches of the Global South are now sending missionaries and members to the West, so that mission runs in every direction.
 
 ## Historical Context
 
@@ -88,9 +94,11 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
 - Christianity in East and South Asia
 - Christianity in Latin America
-- Christianity in Sub-Saharan Africa
 
 ## Selected Bibliography
 

@@ -6,9 +6,11 @@ id: "THG-0078"
 
 ## Quick Summary
 
+The claim that one person is truly God and truly human took the first five centuries of Christian history to state, through controversy and a series of councils. After [Chalcedon](/church-history/council-of-chalcedon-451/) in 451 the churches of the East divided over how to express it, and recent dialogues have asked how far that division is a matter of words and how far of substance.
+
 Christology is the part of Christian theology that treats the person of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/): who he is and how he is both God and human. Its central claim, expressed in the [creeds](/systematic-theology/creeds-of-the-early-church/) and the decisions of the early councils, is that Jesus Christ is the eternal Son of God who became human, so that he is truly God and truly human in one person. A related subject, the work of Christ in saving humanity, is treated in the article on [Atonement](/systematic-theology/atonement/).
 
-The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of [Chalcedon](/church-history/council-of-chalcedon-451/) (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
+The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
 
 This article describes the biblical basis, the terms and councils, the positions of the main traditions, and the questions that modern theologians discuss. It builds on [Christian Theology](/systematic-theology/christian-theology/) and [Trinity](/systematic-theology/trinity/), and it draws on the historical account in Jesus of Nazareth.
 
@@ -24,31 +26,17 @@ The New Testament presents Jesus as human and as having a unique relationship wi
   >
   > John 1:1-3 (BSB)
 
-  The Gospel also records the confession of Thomas, and The letter to the Colossians calls Christ the [image of God](/systematic-theology/theological-anthropology/):
+  The Gospel also records the confession of Thomas (John 20:28), and the letter to the Colossians calls Christ the [image of God](/systematic-theology/theological-anthropology/) and the firstborn over all [creation](/systematic-theology/creation/) (Colossians 1:15).
 
-  > Thomas replied, “My Lord and my God!”
-  >
-  > John 20:28 (BSB)
+- **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died. The letter to the Hebrews stresses that he shares human weakness, though he was without [sin](/systematic-theology/sin/). See Hebrews 4:15.
 
-  > The Son is the image of the invisible God, the firstborn over all [creation](/systematic-theology/creation/).
-  >
-  > Colossians 1:15 (BSB)
-
-- **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died. The letter to the Hebrews stresses that he shares human weakness:
-
-  > For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without [sin](/systematic-theology/sin/).
-  >
-  > Hebrews 4:15 (BSB)
-
-- **Both together.** Several texts speak of the Son's descent and humiliation, and of his lineage and resurrection, as in the letter to the Philippians and the letter to the Romans:
+- **Both together.** Several texts speak of the Son's descent and humiliation, and of his lineage and resurrection, as in the letter to the Philippians and the letter to the Romans. The Philippians passage reads:
 
   > Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death — even death on a cross.
   >
   > Philippians 2:5-8 (BSB)
 
-  > regarding His Son, who was a descendant of David according to the flesh, and who through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness was declared with power to be the Son of God by His resurrection from the dead: Jesus Christ our Lord.
-  >
-  > Romans 1:3-4 (BSB)
+  The Romans passage speaks of the Son as a descendant of David according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead. See Romans 1:3-4.
 
 Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. Christians commonly hold that the later doctrine expresses what the earlier witness implied.
 
@@ -100,6 +88,10 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 3. **The nature of the incarnation.** Whether the Son in becoming human gave up or limited some divine attributes is discussed.
 4. **The scope of Christ's saving work and its relation to other religions.** This is treated in other articles.
 
+### Where things stand
+
+Most Christians confess that Jesus Christ is one person who is truly God and truly human, as defined at Nicaea and Chalcedon. The Oriental Orthodox churches and the Church of the East express the faith differently, and scholars and churches still disagree on how early the doctrine took shape, on what Chalcedon means, and on whether the Son gave up or limited divine attributes. The question matters because the churches' dialogues turn on whether differences of wording hide one faith or two.
+
 ## Historical Context
 
 **The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
@@ -125,9 +117,12 @@ The passages below are among those most often cited in Christology. Verses quote
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Hypostatic Union
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
+- [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
+- [Atonement](/systematic-theology/atonement/)
+- [New Testament](/biblical-studies/new-testament/)
+- Hypostatic Union
 - First Council of Nicaea (325)
 
 ## Selected Bibliography

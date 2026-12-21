@@ -6,7 +6,9 @@ id: "THG-0130"
 
 ## Quick Summary
 
-Soteriology, from the Greek *sōtēria*, "salvation," is the part of Christian theology that treats how human beings are saved: what they are saved from and for, how Christ's work becomes theirs, and what the Christian life of faith and holiness involves. Christians hold that salvation is God's gift in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), that it frees human beings from [sin](/systematic-theology/sin/) and death and brings them into communion with God, and that it will be completed at the end of time in the resurrection and the renewal of [creation](/systematic-theology/creation/).
+In the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), a man asks, “Sirs, what must I do to be saved?” and is told, “Believe in the Lord Jesus and you will be saved” (Acts 16:30-31, BSB). Christians agree that salvation is God's gift in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and the churches have disagreed about how it reaches a person, from how faith and works are related to whether the saved can fall away.
+
+Soteriology, from the Greek *sōtēria*, "salvation," is the part of Christian theology that treats how human beings are saved: what they are saved from and for, how Christ's work becomes theirs, and what the Christian life of faith and holiness involves. Christians hold that salvation is God's gift in Jesus Christ, that it frees human beings from [sin](/systematic-theology/sin/) and death and brings them into communion with God, and that it will be completed at the end of time in the resurrection and the renewal of [creation](/systematic-theology/creation/).
 
 The [New Testament](/biblical-studies/new-testament/) uses many images for salvation, including rescue, healing, forgiveness, adoption, new birth, [justification](/systematic-theology/justification/), and reconciliation. The churches have organized these in different ways, and they have disagreed about key questions: how a person is put right with God (justification), how faith and works are related, how the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) makes a person holy (sanctification), whether God chooses some for salvation (election), whether the saved can fall away, and what role [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and its [sacraments](/systematic-theology/sacraments-and-ordinances/) have.
 
@@ -28,11 +30,7 @@ The Bible speaks of salvation in the past, present, and future, and in physical 
 >
 > Romans 10:9-10 (BSB)
 
-And he says that salvation is not the result of human righteousness but of God's mercy through the Spirit:
-
-> He saved us, not by the righteous deeds we had done, but according to His mercy, through the washing of new birth and renewal by the Holy Spirit.
->
-> Titus 3:5 (BSB)
+And he says that salvation is not the result of human righteousness but of God's mercy through the Spirit (Titus 3:5).
 
 ### What humans are saved from and for
 
@@ -106,6 +104,10 @@ Christians differ on questions about the scope of salvation. The main traditions
 5. **Salvation outside the visible church or without explicit faith.** Traditions differ widely.
 6. **Final destiny.** Eternal punishment, annihilation, and universal salvation are held in different traditions.
 
+### Where things stand
+
+The churches agree that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death, and that it will be completed in the resurrection and the renewal of creation. They disagree on how a person is put right with God, on the part that works play, on election, on whether the saved can fall away, and on the scope of salvation, though many ecumenical dialogues have found the teachings on justification closer than the historic polemics suggested. These questions matter because the relation of faith and works is a central point of division among the churches, and because on the final destiny of the lost and of those who have not heard the gospel no agreement exists among Christians.
+
 ## Historical Context
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The New Testament offers many images for salvation. The early church taught that Christ saves by his [incarnation](/systematic-theology/incarnation/), death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
@@ -133,6 +135,10 @@ The passages below are among those most often cited in the doctrine of salvation
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christology](/systematic-theology/christology/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Sin](/systematic-theology/sin/)
+- [Creation](/systematic-theology/creation/)
+- [New Testament](/biblical-studies/new-testament/)
 - Letter to the Romans
 
 ## Selected Bibliography

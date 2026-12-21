@@ -6,9 +6,9 @@ id: "THG-0430"
 
 ## Quick Summary
 
-The four Gospels, Matthew, Mark, Luke, and John, open the [New Testament](/biblical-studies/new-testament/). Each tells of the life, teaching, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/), and each was written to proclaim him as the Christ and to instruct and encourage believers. The word *gospel* translates the Greek *euangelion*, "good news." It names first the message that Jesus and his followers proclaimed, and then, from the second century, the written books that tell it.
+The [New Testament](/biblical-studies/new-testament/) opens with four accounts of one life, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has kept all four, though they agree closely in places and differ in others. The four Gospels, Matthew, Mark, Luke, and John, each tell of the life, teaching, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/), and each was written to proclaim him as the Christ and to instruct and encourage believers. They open the New Testament. The word *gospel* translates the Greek *euangelion*, "good news." It names first the message that Jesus and his followers proclaimed, and then, from the second century, the written books that tell it.
 
-The four Gospels are alike and unlike. Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
+Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
 
 Christians receive all four as [Scripture](/systematic-theology/scripture-and-its-authority/), and the church's canon keeps them as four separate books. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
 
@@ -36,20 +36,16 @@ Luke states a purpose of careful and orderly narration, and John states a purpos
 >
 > John 20:30-31 (BSB)
 
-The last verse of John acknowledges that no Gospel records everything:
-
-> There are many more things that Jesus did. If all of them were written down, I suppose that not even the world itself would have space for the books that would be written.
->
-> John 21:25 (BSB)
+The last verse of John acknowledges that no Gospel records everything. See John 21:25.
 
 ### The four portraits
 
 Each Gospel has its own emphases, and the summaries below describe commonly noted features, not complete accounts.
 
-- **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death. It presents Jesus as the Son of God whose identity is understood only gradually.
-- **Matthew** is often seen as arranged around five major discourses, including the Sermon on the Mount, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
-- **Luke** is the first of two volumes, the second being the [book of Acts](/biblical-studies/acts-of-the-apostles/). It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of [salvation](/systematic-theology/salvation-soteriology/).
-- **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include the parables that are so prominent in the Synoptics.
+- **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death. It presents Jesus as the Son of God whose identity is understood only gradually. Its ending is abrupt: in Mark 16:8 the women flee from the empty tomb trembling and bewildered, and in their fear they say nothing to anyone. Many scholars take this to be where the Gospel originally ended, and some manuscripts add further verses.
+- **Matthew** is often seen as arranged around five major discourses, including the Sermon on the Mount (chapters 5 to 7), which gathers Jesus's teaching on subjects such as the Beatitudes, prayer, and love of enemies, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
+- **Luke** is the first of two volumes, the second being the [book of Acts](/biblical-studies/acts-of-the-apostles/). It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of [salvation](/systematic-theology/salvation-soteriology/). Parables found only in Luke show these concerns, among them the Good Samaritan (Luke 10:25-37), in which a Samaritan, a member of a people regarded with hostility by many Jews, proves a neighbor to a wounded man whom a priest and a Levite passed by, and the Prodigal Son (Luke 15:11-32).
+- **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include the parables that are so prominent in the Synoptics. Among its signs is the raising of Lazarus (John 11), in which Jesus calls a man four days dead out of his tomb, and its "I am" sayings name Jesus as the bread of life (John 6:35), the light of the world (John 8:12), and the resurrection and the life (John 11:25).
 
 ### How the Gospels relate
 
@@ -63,7 +59,7 @@ The relation of John to the Synoptics is also discussed. Some scholars hold that
 
 ### Authorship, date, and setting
 
-The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Scholars differ on these attributions. Many regard those to Mark and Luke as possible, many critical scholars doubt that Matthew and John were written by apostles, and others, especially in traditional and conservative scholarship, defend the traditional authors; some propose different authors and settings. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though some argue for earlier or later dates and there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
+The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Scholars differ on these attributions. Many regard those to Mark and Luke as possible, many critical scholars doubt that Matthew and John were written by apostles, and others, especially in traditional and conservative scholarship, defend the traditional authors; some propose different authors and settings. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though some argue for earlier or later dates and there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
 
 ### Oral tradition and sources
 
@@ -89,6 +85,10 @@ Other writings called gospels circulated in early Christianity, such as the Gosp
 4. **How to read the differences.** Harmonization and critical study give different accounts of the same passages.
 5. **The Gospels and Judaism.** Some passages, especially in Matthew and John, have been misused to justify hostility toward Jews, and scholars and churches now stress reading them in their first-century setting, as arguments within a Jewish context.
 
+### Where things stand
+
+All four Gospels are received as Scripture, and the church chose to keep four and not one harmonized account. How Matthew, Mark, and Luke are related, who wrote each book, and how far the Gospels can serve as historical sources remain disputed, and traditions and scholars give different answers. The way these questions are answered shapes how the differences among the Gospels are read, whether as problems to be harmonized or as the distinct witness of four evangelists.
+
 ## Historical Context
 
 **The first generation.** The first Christians proclaimed Jesus orally and in letters, and the Gospels, as written narratives, appeared a generation or more after his death. They arose in a Jewish and Greco-Roman world in which accounts of notable people and sacred stories were familiar forms.[^chadwick-early]
@@ -113,6 +113,9 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 
 ## Selected Bibliography
 

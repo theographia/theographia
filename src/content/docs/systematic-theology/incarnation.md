@@ -6,7 +6,9 @@ id: "THG-0079"
 
 ## Quick Summary
 
-The incarnation is the Christian teaching that the eternal Son, or Word, of God became a human being in [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/). The word comes from the Latin *in carne*, "in the flesh." In the language that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) adopted in the fourth and fifth centuries, the one person of Jesus Christ is truly God and truly human, so that he is not a human being who was given a divine role, nor God in the mere appearance of a man.
+The First Letter of John makes confessing that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) has come in the flesh the test of whether a spirit is from God, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) later spent centuries deciding what that confession requires. The question was how Jesus could be truly God and truly human, so that he is neither a human being who was given a divine role nor God in the mere appearance of a man.
+
+The incarnation is the Christian teaching that the eternal Son, or Word, of God became a human being in Jesus of Nazareth. The word comes from the Latin *in carne*, "in the flesh." In the language that the church adopted in the fourth and fifth centuries, the one person of Jesus Christ is truly God and truly human.
 
 This teaching is the center of the Christian understanding of Jesus. The [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), [Protestant](/denominations-and-traditions/protestant-christianity/), and most other Christian churches confess it. They explain what it means in different ways: how the divine and the human are related in Christ, whether the Son gave up or set aside anything in becoming human, why God became human, and what the incarnation says about the value of the human and the material. Jews and Muslims, who hold firmly to the unity of God, do not accept the doctrine. Some groups that call themselves Christian, such as Unitarians, understand Jesus as a human being who is the supreme revealer of God and do not hold that he is God incarnate.
 
@@ -22,23 +24,11 @@ The incarnation is stated in several [New Testament](/biblical-studies/new-testa
 >
 > John 1:14 (BSB)
 
-[Paul](/historical-figures-and-councils/paul-the-apostle/) writes of the Son who was sent into the world:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) writes of the Son who was sent into the world (Galatians 4:4-5).
 
-> But when the time had fully come, God sent His Son, born of a woman, born under the law, to redeem those under the law, that we might receive our adoption as sons.
->
-> Galatians 4:4-5 (BSB)
+The Letter to the Hebrews connects the incarnation with the death of Christ (Hebrews 2:14).
 
-The Letter to the Hebrews connects the incarnation with the death of Christ:
-
-> Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,
->
-> Hebrews 2:14 (BSB)
-
-The First Letter of John treats the confession that Jesus Christ has come in the flesh as a test of the true faith:
-
-> By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God, and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you have heard is coming and which is already in the world at this time.
->
-> 1 John 4:2-3 (BSB)
+The First Letter of John treats the confession that Jesus Christ has come in the flesh as a test of the true faith (1 John 4:2-3).
 
 The passage in the Letter to the Philippians has been central to the discussion of what the incarnation involved:
 
@@ -90,6 +80,10 @@ The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippi
 3. **Whether the incarnation was conditional on sin.** The question between Thomist and Scotist views.
 4. **The relation of the incarnation to other religions and to the cosmos.** Some theologians ask whether the incarnation has meaning for the whole of creation, and what it implies for relations with other faiths.
 
+### Where things stand
+
+The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Christian churches confess that the one person of Jesus Christ is truly God and truly human, and twentieth-century joint declarations have said that the disagreement with the Oriental Orthodox over Chalcedon was largely one of language. What remains disputed is how the divine and the human are related in Christ, what, if anything, the Son set aside in becoming human, and whether the incarnation was conditional on sin. The doctrine matters because it bears on how Christians understand who Jesus is, how human beings are redeemed, and what the incarnation says about the value of the human and the material.
+
 ## Historical Context
 
 **The New Testament and the second century.** The earliest Christians confessed Jesus as Lord, and the New Testament shows the growth of language that speaks of his pre-existence and of his being sent. In the second century, some teachers held that Christ's body was a mere appearance, a view known as Docetism, and Ignatius of Antioch wrote against those who said that Christ only seemed to suffer. Irenaeus argued against the Gnostics that the Son of God truly became human in order to sum up and renew humanity, a theme often called recapitulation.
@@ -123,8 +117,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Trinity](/systematic-theology/trinity/)
 - [Atonement](/systematic-theology/atonement/)
-- Virgin Birth
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
+- Virgin Birth
 
 ## Selected Bibliography
 

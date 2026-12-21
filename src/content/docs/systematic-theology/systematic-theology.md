@@ -6,7 +6,9 @@ id: "THG-0005"
 
 ## Quick Summary
 
-Systematic theology is the branch of [Christian theology](/systematic-theology/christian-theology/) that sets out what Christians believe as a connected whole. It takes the topics of Christian teaching one by one, such as God, [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the [last things](/systematic-theology/eschatology/), and asks what the church teaches about each, on what grounds, and how the topics fit together without contradiction. It is sometimes called dogmatic theology, especially in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and continental European usage.[^erickson-ct][^odcc]
+Some biblical scholars and theologians hold that the Bible is largely story, poetry, law, and letters, and that arranging it under topical headings distorts it, while defenders reply that every reader organizes what he reads and that the [creeds](/systematic-theology/creeds-of-the-early-church/) themselves are a kind of summary that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has found necessary.
+
+Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that sets out what Christians believe as a connected whole. It takes the topics of Christian teaching one by one, such as God, [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and the [last things](/systematic-theology/eschatology/), and asks what the church teaches about each, on what grounds, and how the topics fit together without contradiction. It is sometimes called dogmatic theology, especially in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and continental European usage.[^erickson-ct][^odcc]
 
 The work it names is much older than the label. Christian teachers from the second century on have written summaries and larger treatments of the faith, and the form took shape in the medieval universities and in the confessional writing of [the Reformation](/church-history/protestant-reformation/). Traditions differ on its sources and norms, on whether the word "system" is apt, and on how far it should be shaped by present-day questions. This article describes the discipline, its method, its history, and its critics. It builds on [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -53,7 +55,7 @@ In practice, the branches cannot be fully separated, and many writers work in mo
 Systematic theologians draw on several sources, and traditions give them different weights.
 
 - **Scripture** is for most Christians the primary source and, for [Protestants](/denominations-and-traditions/protestant-christianity/), the final norm of doctrine. For Catholic and Orthodox theology, Scripture and the church's living tradition are received together.
-- **Tradition** includes the [creeds](/systematic-theology/creeds-of-the-early-church/), the decisions of councils, the liturgy, and the writings of the fathers and later teachers. See Creeds of the Early Church.
+- **Tradition** includes the creeds, the decisions of councils, the liturgy, and the writings of the fathers and later teachers. See Creeds of the Early Church.
 - **Reason** is used to clarify concepts, to test arguments, and, in some traditions, to show what can be known of God apart from revelation.
 - **Experience** is given a larger role in some Protestant, [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and modern liberal theology, and in the contextual theologies that begin from a particular community's situation.
 
@@ -61,7 +63,7 @@ The traditions differ on how these sources relate. They also differ on who has t
 
 ### Approaches in the traditions
 
-- **Catholic.** Catholic theologians distinguish theology from the teaching office of the church, the magisterium, which states doctrine authoritatively. The *Catechism of the Catholic Church*, promulgated in 1992, is a systematic summary of the faith in four parts: the profession of faith, the celebration of the Christian mystery (liturgy and the sacraments), life in Christ, and prayer. Medieval scholastic theology, above all that of Thomas Aquinas, is a major source of Catholic method, and Catholic theology was renewed in the twentieth century through study of the Bible and the fathers and through the Second Vatican Council.[^ccc][^odcc]
+- **Catholic.** Catholic theologians distinguish theology from the teaching office of the church, the magisterium, which states doctrine authoritatively. The *Catechism of the Catholic Church*, promulgated in 1992, is a systematic summary of the faith in four parts: the profession of faith, the celebration of the Christian mystery (liturgy and the sacraments), life in Christ, and prayer. Medieval scholastic theology, the carefully argued method of the Western schools and universities, above all that of Thomas Aquinas, is a major source of Catholic method, and Catholic theology was renewed in the twentieth century through study of the Bible and the fathers and through the Second Vatican Council.[^ccc][^odcc]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theologians have commonly stressed that theology is rooted in worship, prayer, and the experience of God in the life of the church, and that it is guided by the Scriptures, the fathers, and the councils. Many are wary of treating theology as a closed system, and they place weight on what cannot be fully put into words. There are Orthodox summaries of the faith, but the typical Orthodox presentation is less often a single comprehensive work than a study of the fathers and the liturgy.[^ware-orthodox][^louth-eo]
 - **Protestant.** The Reformation churches wrote confessions and catechisms and produced large works of theology in which Scripture is the supreme authority ([Anglicans](/denominations-and-traditions/anglican-communion/) and [Methodists](/denominations-and-traditions/wesleyan-and-methodist-traditions/) also give tradition and reason a secondary place). [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), Anglican, [Baptist](/denominations-and-traditions/baptist-traditions/), Wesleyan, and Pentecostal writers have each produced their own systematic works, and evangelical theology has stressed the authority and sufficiency of Scripture.[^erickson-ct]
 - **Modern and contextual.** From the nineteenth century some theologians have rebuilt systematic theology around religious experience, history, or the questions of modern culture. In the twentieth century, liberation, Black, feminist, and other contextual theologians argued that all theology is shaped by the situation of those who write it, and they wrote systematic theology from the standpoint of the poor, the oppressed, and the churches of Africa, Asia, and Latin America.[^odcc]
@@ -91,11 +93,13 @@ Christians who value the discipline point to several features of the [New Testam
 >
 > Jude 1:3 (BSB)
 
-> But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect,
->
-> 1 Peter 3:15 (BSB)
+On being ready to give an account of the faith, see 1 Peter 3:15.
 
 These texts do not describe a discipline of systematic theology, and the New Testament has no such discipline. They show a concern for faithful teaching that later theologians took up in this form.
+
+### Where things stand
+
+The traditions agree that systematic theology serves the church by gathering, ordering, and testing what it teaches, and most Christians treat Scripture as the primary source. They differ on how Scripture, tradition, reason, and experience are weighed, on who has the authority to state doctrine, and on whether the word "system" fits a Bible of story, poetry, law, and letters and a God beyond human understanding. The questions matter because the answers decide how each church states its faith and how much room it leaves for mystery.
 
 ## Historical Context
 
@@ -128,6 +132,8 @@ Published articles are linked.
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [Sin](/systematic-theology/sin/)
+- [Atonement](/systematic-theology/atonement/)
 
 ## Selected Bibliography
 

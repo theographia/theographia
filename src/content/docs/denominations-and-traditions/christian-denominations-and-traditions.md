@@ -6,11 +6,11 @@ id: "THG-0503"
 
 ## Quick Summary
 
-Christians are organized in many churches. The word *denomination* is used mainly in [Protestant](/denominations-and-traditions/protestant-christianity/) and English-speaking settings for a distinct church body within a wider Christian community. Churches that see themselves as the one church, such as the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and the Orthodox churches, do not usually describe themselves as denominations. The word *tradition* is broader: it names a family of churches that share a history, teaching, worship, and structure.
+Most Christians confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is Lord, and honor the Bible, yet they are divided into many churches, and the first lasting divisions date from the fifth century.[^macculloch-history][^gonzalez-sc1] The word *denomination* is used mainly in [Protestant](/denominations-and-traditions/protestant-christianity/) and English-speaking settings for a distinct church body within a wider Christian community. Churches that see themselves as the one church, such as the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and the Orthodox churches, do not usually describe themselves as denominations. The word *tradition* is broader: it names a family of churches that share a history, teaching, worship, and structure.
 
 The main families are the Catholic Church, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches, the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) and its descendants, and the churches of the [Protestant Reformation](/church-history/protestant-reformation/) and their offshoots, which include [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), [Baptist](/denominations-and-traditions/baptist-traditions/), [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/), [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
 
-These families share a great deal. Most confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is Lord, and honor the Bible. They differ on the nature of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and its authority, on the [sacraments](/systematic-theology/sacraments-and-ordinances/), on how [salvation](/systematic-theology/salvation-soteriology/) is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
+These families share a great deal, as noted above. They differ on the nature of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and its authority, on the [sacraments](/systematic-theology/sacraments-and-ordinances/), on how [salvation](/systematic-theology/salvation-soteriology/) is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
 
 ## Core Concepts
 
@@ -26,7 +26,7 @@ These families share a great deal. Most confess one God as Father, Son, and [Hol
 
 Despite deep divisions, most traditions hold some convictions in common.
 
-- Belief in one God, who is Father, Son, and Holy Spirit. The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form associated with the councils of Nicaea (325) and Constantinople (381), is accepted by Catholic, Orthodox, and most Protestant churches, though traditions differ on a clause about the Spirit that the Western churches added later.
+- Belief in one God, who is Father, Son, and Holy Spirit. The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form associated with the councils of Nicaea (325) and Constantinople (381), is accepted by Catholic, Orthodox, and most Protestant churches, though traditions differ on a clause about the Spirit (the *Filioque*, Latin for "and the Son") that the Western churches added later.
 - Belief that Jesus Christ is fully God and fully human, and that he died and rose again for the salvation of the world. The Definition of [Chalcedon](/church-history/council-of-chalcedon-451/) (451) is accepted by Catholic, Eastern Orthodox, and most Protestant churches, and not by the Oriental Orthodox.
 - The authority of the Bible as the church's [Scripture](/systematic-theology/scripture-and-its-authority/), though traditions differ on which books it includes and on how it is interpreted and related to tradition.
 - Baptism, and in most traditions the Lord's Supper or Eucharist, as central acts of Christian life.
@@ -35,7 +35,7 @@ Despite deep divisions, most traditions hold some convictions in common.
 
 Four sets of questions explain most of the differences.
 
-1. **Authority.** Catholic teaching holds that Christ gave the church a teaching authority, the Magisterium, in which the bishop of Rome has a particular role. Eastern Orthodox churches locate authority in the whole church, expressed above all in the [ecumenical councils](/church-history/ecumenical-councils/) and the tradition of the Fathers, and do not accept universal papal jurisdiction. Many Protestants hold that Scripture is the final norm for doctrine and that church teaching is subject to it, a position called *sola scriptura*, which different Protestant groups understand differently.
+1. **Authority.** Catholic teaching holds that Christ gave the church a teaching authority, the Magisterium, in which the bishop of Rome has a particular role. Eastern Orthodox churches locate authority in the whole church, expressed above all in the [ecumenical councils](/church-history/ecumenical-councils/) (councils of bishops from the whole church) and the tradition of the Fathers, and do not accept universal papal jurisdiction. Many Protestants hold that Scripture is the final norm for doctrine and that church teaching is subject to it, a position called *sola scriptura*, which different Protestant groups understand differently.
 2. **The church and ministry.** Catholic, Orthodox, Oriental Orthodox, Anglican, and some Lutheran churches have bishops and hold that the church's ministry continues in succession from the apostles. Presbyterian and Reformed churches are governed by elders and assemblies. Congregational and Baptist churches stress the self-governing local congregation. Pentecostal and many non-denominational churches vary widely.
 3. **The sacraments.** The Catholic Church counts seven sacraments, and the Orthodox churches also speak of seven mysteries, though they generally do not give the number the same formal definition. Most Protestants recognize two, baptism and the Lord's Supper, and they differ about how Christ is present in the Supper and whether infants should be baptized. Some groups, such as the Quakers and the Salvation Army, do not practice outward sacraments.
 4. **Salvation.** The major traditions all speak of salvation as God's gift in Christ, but they describe how it is received differently. Catholic teaching describes [grace](/systematic-theology/grace/) as healing and sanctifying the person and speaks of [justification](/systematic-theology/justification/) and growth together. Orthodox teaching often speaks of *theosis*, participation in the life of God. Lutheran and Reformed teaching, stressing justification by faith alone, differ among themselves on [predestination](/systematic-theology/election-and-predestination/) and on the means of grace. Wesleyan and Arminian traditions emphasize human response and holiness. Each is described in its own terms in the articles on Salvation (Soteriology) and Grace.
@@ -54,9 +54,7 @@ The [New Testament](/biblical-studies/new-testament/) records Jesus's prayer for
 >
 > Ephesians 4:4-6 (BSB)
 
-> I appeal to you, brothers, in the name of our Lord Jesus Christ, that all of you agree together, so that there may be no divisions among you and that you may be united in mind and conviction.
->
-> 1 Corinthians 1:10 (BSB)
+See also 1 Corinthians 1:10.
 
 ### The main families
 
@@ -97,6 +95,10 @@ Later movements added further families: **Baptist** churches, **Methodist** and 
 
 Some groups, such as the Church of Jesus Christ of Latter-day Saints, Jehovah's Witnesses, and Christian Science, arose in the Christian world but differ from the historic churches on matters such as the [Trinity](/systematic-theology/trinity/) or the sources of authority, and most other Christian bodies do not count them as part of the historic Christian family. They are described in their own terms in separate articles. Alongside them stand many independent churches in Africa, Asia, and Latin America that arose from local initiative and do not belong to any older denomination.
 
+### Where things stand
+
+The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ as fully God and fully human, on the authority of the Bible, and on baptism, though not all of them accept every council. They differ on authority, on the church and ministry, on the sacraments, and on how salvation is received, and they also differ on the very words used to describe one another. The differences matter because they are the reason for the divisions described below, and each family is best understood in its own terms.
+
 ## Historical Context
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christian communities were in contact with each other and held common teaching, but they also differed in language, custom, and emphasis. The councils of the fourth and fifth centuries defined the faith about the Trinity and the person of Christ. Disputes over these definitions produced the first lasting divisions: the Church of the East after Ephesus (431) and the Oriental Orthodox churches after Chalcedon (451).[^macculloch-history][^gonzalez-sc1]
@@ -121,10 +123,12 @@ The passages below are among those most often cited in discussions of church uni
 
 The following articles are planned and are listed by title. They will become links as they are published.
 
-- The Great Schism of 1054
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
-
-This article assumes the background given in [History of Christianity](/church-history/history-of-christianity/).
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
+- The Great Schism of 1054
 
 ## Selected Bibliography
 

@@ -6,9 +6,11 @@ id: "THG-0001"
 
 ## Quick Summary
 
+Every Christian theology rests on some answer to a question of authority: how [Scripture](/systematic-theology/scripture-and-its-authority/), church tradition, human reason, and present experience weigh against one another. The answers differ, and they account for much of the variety among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), [Protestant](/denominations-and-traditions/protestant-christianity/), and other Christian communities.
+
 Christian theology is the disciplined, reasoned study of Christian belief. It asks what [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) teaches about God and about everything else in relation to God: [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), [salvation](/systematic-theology/salvation-soteriology/), the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), the church, and the end of all things. It also asks how those teachings are known, how they fit together, and how they bear on worship, ethics, and daily life.
 
-Christians have practiced theology from the apostolic age to the present, and they have not always agreed on how it should be done. Most traditions treat the Bible as the primary witness to God's self-disclosure in Israel and in Jesus Christ. They differ on how [Scripture](/systematic-theology/scripture-and-its-authority/) relates to church tradition, to the [creeds](/systematic-theology/creeds-of-the-early-church/) and councils, to human reason, and to present experience. Those differences account for much of the variety among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), [Protestant](/denominations-and-traditions/protestant-christianity/), and other Christian communities.
+Christians have practiced theology from the apostolic age to the present, and they have not always agreed on how it should be done. Most traditions treat the Bible as the primary witness to God's self-disclosure in Israel and in Jesus Christ. They differ on how Scripture relates to church tradition, to the [creeds](/systematic-theology/creeds-of-the-early-church/) and councils, to human reason, and to present experience.
 
 This article describes the subject as a whole. It gives the main sources and methods of theology, its branches, a short history, and the questions on which traditions differ. Each topic named here has, or will have, its own article.
 
@@ -22,11 +24,7 @@ The English word *theology* comes from two Greek words, *theos* ("God") and *log
 
 A phrase long associated with theological method is "faith seeking understanding." In the preface to his *Proslogium*, Anselm of Canterbury (eleventh century) records that he first gave the work the title *Faith Seeking Understanding* and wrote it, in the translator's rendering, "in the person of one who strives to lift his mind to the contemplation of God, and seeks to understand what he believes." The idea is that theology begins from trust in what God has revealed and then tries to grasp it more fully, rather than first requiring proof from neutral ground. Other thinkers have approached the task differently, starting from questions that believers and non-believers share, but the pattern Anselm describes shaped much of the Western tradition.[^anselm-proslogium]
 
-Theology is also pursued for the sake of the life it serves. The [New Testament](/biblical-studies/new-testament/) speaks of readiness to explain Christian hope to others:
-
-> But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect,
->
-> 1 Peter 3:15 (BSB)
+Theology is also pursued for the sake of the life it serves. The [New Testament](/biblical-studies/new-testament/) speaks of readiness to explain Christian hope to others. See 1 Peter 3:15.
 
 ### Sources and norms
 
@@ -57,29 +55,17 @@ Theology presupposes that God can be known, and most of the tradition holds that
 
 Theology is usually arranged around a set of topics, sometimes called loci. The order varies by author and tradition, but the following areas appear in many treatments.
 
-- **God.** The existence, nature, and [attributes of God](/systematic-theology/doctrine-of-god/), and the doctrine of the [Trinity](/systematic-theology/trinity/): one God in three persons, Father, Son, and Holy Spirit. The Gospel of John opens with a statement that later Trinitarian and Christological doctrine takes as a starting point:
-
-  > In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through Him all things were made, and without Him nothing was made that has been made.
-  >
-  > John 1:1-3 (BSB)
+- **God.** The existence, nature, and [attributes of God](/systematic-theology/doctrine-of-god/), and the doctrine of the [Trinity](/systematic-theology/trinity/): one God in three persons, Father, Son, and Holy Spirit. The Gospel of John opens with a statement that later Trinitarian and Christological doctrine takes as a starting point. See John 1:1-3.
 - **Creation and [providence](/systematic-theology/providence/).** The world as made by God, God's continuing care for it, and the problem of evil.
 - **Humanity and sin.** Human beings as made in God's image, the reality and effects of sin, and differing accounts of how sin is passed on and how far it binds the will.
-- **Jesus Christ.** The [incarnation](/systematic-theology/incarnation/), the person of Christ as both God and man, and the meaning of his life, death, and resurrection (the doctrine of the [atonement](/systematic-theology/atonement/)). The earliest summary of the gospel preserved in the New Testament centers on these events:
-
-  > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
-  >
-  > 1 Corinthians 15:3-5 (BSB)
+- **Jesus Christ.** The [incarnation](/systematic-theology/incarnation/), the person of Christ as both God and man, and the meaning of his life, death, and resurrection (the doctrine of the [atonement](/systematic-theology/atonement/)). The earliest summary of the gospel preserved in the New Testament centers on these events. See 1 Corinthians 15:3-5.
 - **The Holy Spirit.** The person and work of the Spirit in creation, in Scripture, in the church, and in the believer.
 - **Salvation.** How God saves: [grace](/systematic-theology/grace/), faith, [justification](/systematic-theology/justification/), sanctification, and the question of how divine action and human response relate. Catholic, Orthodox, [Lutheran](/denominations-and-traditions/lutheran-christianity/), Reformed, [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/), and other traditions give distinct accounts.
 - **The church and the [sacraments](/systematic-theology/sacraments-and-ordinances/).** What the church is, how it is ordered, and the meaning of baptism, the Lord's Supper or Eucharist, and other rites.
 - **The [last things](/systematic-theology/eschatology/).** Death, resurrection, judgment, and the final state of creation, a subject called eschatology.
 - **Christian life and ethics.** How belief shapes conduct, vocation, and public life.
 
-The commission that ends the Gospel of Matthew joins several of these topics and shows why doctrine has been tied to teaching and practice:
-
-> Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.
->
-> Matthew 28:19-20 (BSB)
+The commission that ends the Gospel of Matthew joins several of these topics and shows why doctrine has been tied to teaching and practice. See Matthew 28:19-20.
 
 ### Branches of theology
 
@@ -103,6 +89,10 @@ Disagreements in theology are often about authority and method before they are a
 4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that the social location of the theologian shapes the questions asked and the answers heard, and that this should be acknowledged openly. Other theologians worry that this risks letting a particular context control the message, and they stress the continuity of the church's teaching across contexts.
 
 A reader should keep these disagreements in view when using this encyclopedia. The article on each doctrine sets out the main positions in the terms their own adherents use.
+
+### Where things stand
+
+Christians agree that theology begins from God's self-disclosure, with the Bible as the primary witness, and that it serves worship, ethics, and daily life. They disagree on how Scripture, tradition, reason, and experience are weighed, on which councils and creeds bind, and on whose experience counts. The disagreements matter because they come before any single doctrine, and they account for much of the variety among the churches.
 
 ## Historical Context
 
@@ -135,6 +125,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 
 ## Selected Bibliography
 

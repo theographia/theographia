@@ -6,9 +6,11 @@ id: "THG-0080"
 
 ## Quick Summary
 
+The [creeds](/systematic-theology/creeds-of-the-early-church/) confess that Christ died for human beings, yet no ecumenical council has ever defined how that death saves. The question has been answered with images, such as a ransom, a victory, a debt repaid, and a sacrifice, and Christians still disagree about which image comes first.
+
 The atonement is the Christian teaching about how the death of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), with his life and resurrection, accomplishes the reconciliation of human beings to God and the forgiveness of [sins](/systematic-theology/sin/). The English word comes from "at-one-ment," meaning to bring into unity. Christians hold that Christ's death was the means by which God overcame the separation caused by sin, and they have used several images and models to explain it.
 
-No ecumenical council has defined a single theory of how the atonement works in the way that the early councils defined the doctrines of the [Trinity](/systematic-theology/trinity/) and the person of Christ. The [creeds](/systematic-theology/creeds-of-the-early-church/) confess that Christ was crucified and died for us and for our [salvation](/systematic-theology/salvation-soteriology/), and traditions have explained this in different ways, often drawing on different biblical images: sacrifice, ransom, victory over evil powers, satisfaction of justice, substitution, reconciliation, and moral and spiritual example. Many scholars and theologians hold that these models are complementary and each captures part of what the [New Testament](/biblical-studies/new-testament/) says. Others contend that one image is central, or that some models are not compatible with others, and this is itself one of the disputed questions below.
+Unlike the doctrines of the [Trinity](/systematic-theology/trinity/) and the person of Christ, which the early councils defined, the manner of the atonement was left open. The creeds confess that Christ was crucified and died for us and for our [salvation](/systematic-theology/salvation-soteriology/), and traditions have explained this in different ways, often drawing on different biblical images: sacrifice, ransom, victory over evil powers, satisfaction of justice, substitution, reconciliation, and moral and spiritual example. Many scholars and theologians hold that these models are complementary and each captures part of what the [New Testament](/biblical-studies/new-testament/) says. Others contend that one image is central, or that some models are not compatible with others, and this is itself one of the disputed questions below.
 
 This article describes the biblical language, the principal models and their history, the differences among traditions, and the main questions in contemporary discussion. It builds on [Christology](/systematic-theology/christology/), and it prepares for the articles on [Grace](/systematic-theology/grace/) and Salvation (Soteriology).
 
@@ -32,27 +34,17 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
 
 - **Atoning sacrifice and [justification](/systematic-theology/justification/).** [Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of redemption and of God's presenting Christ as an atoning sacrifice, and the first letter of John uses similar terms:
 
-  > for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus. God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand.
-  >
-  > Romans 3:23-25 (BSB)
-
-  > He Himself is the atoning sacrifice for our sins, and not only for ours but also for the sins of the whole world.
-  >
-  > 1 John 2:2 (BSB)
+  See Romans 3:23-25 and 1 John 2:2.
 
   The Greek word translated "atoning sacrifice" in these verses, *hilastērion* or a related term, is also translated "propitiation" or "expiation" in other versions, and scholars and traditions differ on whether it means the turning away of God's wrath, the removal of sin, or both.
 
 - **Reconciliation.** Paul speaks of God's action to restore a broken relationship:
 
-  > that God was reconciling the world to Himself in Christ, not counting men’s trespasses against them. And He has committed to us the message of reconciliation.
-  >
-  > 2 Corinthians 5:19 (BSB)
+  See 2 Corinthians 5:19.
 
 - **Victory over the powers.** The letter to the Colossians describes the cross as a triumph:
 
-  > And having disarmed the powers and authorities, He made a public spectacle of them, triumphing over them by the cross.
-  >
-  > Colossians 2:15 (BSB)
+  See Colossians 2:15.
 
 ### The main models
 
@@ -85,6 +77,10 @@ Traditions disagree on several related questions.
 3. **The violence of the cross.** Some contemporary theologians, including feminist and womanist writers, have asked whether theories of the atonement can encourage the acceptance of suffering or violence, and others have defended traditional models against this charge.
 4. **Is the death of Christ necessary?** Anselm argued that it was, and others, such as Aquinas, held that God could have saved in other ways, though the cross was fitting.
 
+### Where things stand
+
+Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and no council has fixed a single theory of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether the cross can be read as violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
+
 ## Historical Context
 
 **The New Testament.** The earliest Christian writings already state that Christ died for sins "according to the Scriptures," and the New Testament uses many images from the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) sacrificial system, from the language of slavery and redemption, and from the courts and the battlefield.
@@ -112,10 +108,13 @@ The passages below are among those most often cited in the doctrine of the atone
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
+- [Christology](/systematic-theology/christology/)
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Sin](/systematic-theology/sin/)
+- [Trinity](/systematic-theology/trinity/)
 - Satisfaction Theory of Atonement
 - Penal Substitutionary Atonement
-- Christus Victor
-- [Christology](/systematic-theology/christology/)
 
 ## Selected Bibliography
 

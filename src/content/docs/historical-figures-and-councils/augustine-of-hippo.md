@@ -6,7 +6,7 @@ id: "THG-0608"
 
 ## Quick Summary
 
-Augustine (354-430) was a teacher of rhetoric who became a Christian in his thirties and then, for nearly forty years, a priest and bishop in the North African city of Hippo. He is widely counted among the major theologians of the Latin-speaking church. His *Confessions* tell the story of his search for truth and his conversion, and his *City of God* is a long defense and interpretation of Christian history written after the sack of Rome in 410. His work *On the Trinity* shaped Western teaching on God, and his writings against the Pelagians set the terms of later Western discussion of [sin](/systematic-theology/sin/), [grace](/systematic-theology/grace/), and free will. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) honors him as a saint and doctor of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches commemorate him while holding some of his teaching to be mistaken or not binding,[^ware-orthodox] and the [Reformers](/church-history/protestant-reformation/) of the sixteenth century appealed to him constantly.[^brown-augustine][^chadwick-augustine][^fitzgerald-augustine]
+Augustine (354-430), a teacher of rhetoric, ended a long inner struggle in a garden in 386, when he heard a child's voice say "take up and read," opened the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), and read the passage that settled it. Five years later a congregation in Hippo seized him to be ordained a priest, and he stayed on as priest and bishop of that North African city for nearly forty years. Baptized in 387, he is widely counted among the major theologians of the Latin-speaking church. His *Confessions* tell the story of his search for truth and his conversion, and his *City of God* is a long defense and interpretation of Christian history written after the sack of Rome in 410. His work *On the Trinity* shaped Western teaching on God, and his writings against the Pelagians set the terms of later Western discussion of [sin](/systematic-theology/sin/), [grace](/systematic-theology/grace/), and free will. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) honors him as a saint and doctor of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches commemorate him while holding some of his teaching to be mistaken or not binding,[^ware-orthodox] and the [Reformers](/church-history/protestant-reformation/) of the sixteenth century appealed to him constantly.[^brown-augustine][^chadwick-augustine][^fitzgerald-augustine]
 
 This article describes his life, his main works and teaching, the controversies in which he was involved, and the ways in which later traditions have read him. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -47,7 +47,7 @@ Augustine held that God is the highest good, unchanging, and the source of all t
 
 ### The Trinity
 
-In *On the Trinity* Augustine defended the doctrine of Nicaea and developed it in a way that became characteristic of the West. He gave priority to the unity of the divine being and spoke of the three persons as relations within it. He looked for traces of the Trinity in the human mind, in the triads of memory, understanding, and will, and of the mind's knowing and loving of itself. He taught that [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father principally and from the Son also, and this was one of the sources of the Western addition of the *filioque* to the creed, which the Eastern churches have not accepted (see Trinity).[^kelly-ecd][^pelikan-ct1]
+In *On the Trinity* Augustine defended the doctrine of Nicaea and developed it in a way that became characteristic of the West. He gave priority to the unity of the divine being and spoke of the three persons as relations within it. He looked for traces of the Trinity in the human mind, in the triads of memory, understanding, and will, and of the mind's knowing and loving of itself. In the first of these, the mind remembers itself, understands itself, and wills itself, and these are not three minds but one mind, each activity containing the other two, which for him was a dim likeness of three persons who are one God. He taught that [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father principally and from the Son also, and this was one of the sources of the Western addition of the *filioque* to the creed, which the Eastern churches have not accepted (see Trinity).[^kelly-ecd][^pelikan-ct1]
 
 ### Sin, grace, and the Pelagian controversy
 
@@ -108,6 +108,10 @@ The work does not simply equate the city of God with the visible church or the e
 4. **Coercion.** Whether his acceptance of force against the Donatists was a failure of his own principles or a consequence of them is discussed.
 5. **Sexuality.** His view of desire and marriage has been criticized and defended.
 
+### Where things stand
+
+Scholars agree that Augustine shaped Western teaching on God, sin, grace, and the church more than any other writer of his age, and that his own life, told in the *Confessions*, is the source of much of his thought. They differ over how Platonic he was, whether his doctrine of original sin faithfully develops Paul, how far he taught predestination to condemnation, and whether his acceptance of force against the Donatists followed from his principles or betrayed them. These questions matter because Catholics, Orthodox, Lutherans, Reformed, and Wesleyans each claim, correct, or set aside some part of him.
+
 ## Historical Context
 
 **Roman North Africa.** North Africa was one of the most Christian regions of the Roman Empire, the home of Tertullian and Cyprian in earlier centuries. The church was divided by the Donatist schism, and the empire was under pressure from invasion. Augustine lived at the end of Roman rule in the West, and his later years saw the Goths in Italy and the Vandals in Africa. His own city of Hippo was under siege when he died (see [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).[^brown-augustine]
@@ -134,12 +138,13 @@ The passages below are among those that were most important to Augustine's life 
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Pelagian Controversy
-- Original Sin
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Sin](/systematic-theology/sin/)
 - [Grace](/systematic-theology/grace/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- Pelagian Controversy
+- Original Sin
 
 ## Selected Bibliography
 
