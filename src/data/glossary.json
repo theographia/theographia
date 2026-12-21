@@ -25,7 +25,8 @@
 	},
 	{
 		"term": "Catechism",
-		"definition": "A summary of Christian teaching, often in question-and-answer form, used to instruct the young and new believers."
+		"definition": "A summary of Christian teaching, often in question-and-answer form, used to instruct the young and new believers.",
+		"article": "Christian Theology"
 	},
 	{
 		"term": "Chalcedonian Definition",
@@ -118,7 +119,8 @@
 	},
 	{
 		"term": "Liturgy",
-		"definition": "The ordered form of a church's public worship."
+		"definition": "The ordered form of a church's public worship.",
+		"article": "Sacraments and Ordinances"
 	},
 	{
 		"term": "Messiah",
@@ -195,7 +197,8 @@
 	},
 	{
 		"term": "Theodicy",
-		"definition": "An attempt to explain how God's justice can be maintained given the evil and suffering that exist in the world."
+		"definition": "An attempt to explain how God's justice can be maintained given the evil and suffering that exist in the world.",
+		"article": "Providence"
 	},
 	{
 		"term": "Tradition",
@@ -227,7 +230,8 @@
 	},
 	{
 		"term": "Apologetics",
-		"definition": "The reasoned defense and explanation of the Christian faith to those who question or doubt it."
+		"definition": "The reasoned defense and explanation of the Christian faith to those who question or doubt it.",
+		"article": "Natural Theology"
 	},
 	{
 		"term": "Apostasy",
@@ -351,11 +355,6 @@
 		"article": "Catholic Reformation and Council of Trent"
 	},
 	{
-		"term": "Creation from nothing",
-		"definition": "The teaching (Latin creatio ex nihilo) that God made all that exists without pre-existing matter.",
-		"article": "Creation"
-	},
-	{
 		"term": "Crucifixion",
 		"definition": "The Roman form of execution by which Jesus was put to death, central to Christian teaching on the atonement.",
 		"article": "Atonement",
@@ -428,13 +427,11 @@
 	},
 	{
 		"term": "Evangelical",
-		"definition": "Describing a movement, strong since the eighteenth-century revivals, that stresses the Bible, the cross of Christ, conversion, and active mission. The word also has older and wider senses.",
+		"definition": "Describing a movement, strong since the eighteenth-century revivals, that stresses the Bible, the cross of Christ, conversion, and active mission. The word also has older and wider senses. For the movement as a whole, see Evangelicalism.",
 		"article": "Modern Christianity (1700–Present)",
 		"varies": true,
 		"match": [
-			"evangelical",
-			"evangelicalism",
-			"evangelicals"
+			"evangelical"
 		]
 	},
 	{
@@ -746,7 +743,7 @@
 	},
 	{
 		"term": "Real presence",
-		"definition": "The teaching that Christ is truly present in the Eucharist. Catholic and Orthodox churches and Lutherans teach a presence in the elements themselves, Reformed and Anglican churches a spiritual presence, and many Baptist and other churches a memorial only.",
+		"definition": "The teaching that Christ is truly present in the Eucharist. Catholic and Orthodox churches and Lutherans teach a presence in the elements themselves; Reformed churches teach a spiritual presence received by faith; Anglican teaching ranges across these views; and many Baptist and other churches teach a memorial only.",
 		"article": "Sacraments and Ordinances",
 		"varies": true
 	},
@@ -1860,7 +1857,7 @@
 	},
 	{
 		"term": "Pseudepigrapha",
-		"definition": "Ancient writings that name a famous figure such as Enoch or Moses as author although they were written later.",
+		"definition": "Ancient writings that name a famous figure such as Enoch or Moses as author although they were written later. The related word pseudepigraphy means writing under a false or assumed name, which is also discussed for some biblical books.",
 		"article": "Deuterocanonical Books and Apocrypha",
 		"match": [
 			"Pseudepigrapha",
@@ -2375,6 +2372,7 @@
 		"article": "Creation",
 		"match": [
 			"creation out of nothing",
+			"creation from nothing",
 			"creatio ex nihilo",
 			"ex nihilo"
 		],
