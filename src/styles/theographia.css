@@ -884,3 +884,26 @@ h4,
 	height: 20px;
 	filter: hue-rotate(0deg);
 }
+
+/* Home page: the daily verse replaces the visible page title (the title stays for screen readers). */
+.theo-home-title h1 {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.theo-home-title .theo-verse {
+	margin: 0.2rem 0 0;
+	padding: 0.4rem 0 0.2rem;
+	border-top: 0;
+	max-width: none;
+}
+
+.theo-home-title .theo-verse blockquote {
+	font-size: 1.35rem;
+	line-height: 1.4;
+	color: var(--theo-gold-bright);
+}

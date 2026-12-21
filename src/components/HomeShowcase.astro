@@ -3,6 +3,7 @@
 // Every picture comes from src/data/article-images.json (public domain, already checked).
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { verses } from '../lib/verses';
 import { DIVISIONS, getPublished, loadImages, loadIndex } from '../lib/encyclopedia';
 
 const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates' | 'top' | 'recent' | 'bottom';
@@ -51,15 +52,6 @@ const clip = (t: string, n = 150) => {
 	const cut = t.slice(0, n).replace(/\s+\S*$/, '').replace(/[,;:]$/, '');
 	return cut + '…';
 };
-// Verses are exact BSB text, fetched from the Bible connector on 2026-12-20.
-const verses = [
-	{ ref: 'Psalm 119:105', text: 'Your word is a lamp to my feet and a light to my path.' },
-	{ ref: 'John 1:1', text: 'In the beginning was the Word, and the Word was with God, and the Word was God.' },
-	{ ref: 'Hebrews 4:12', text: 'For the word of God is living and active. Sharper than any double-edged sword, it pierces even to dividing soul and spirit, joints and marrow. It judges the thoughts and intentions of the heart.' },
-	{ ref: 'Proverbs 2:6', text: 'For the LORD gives wisdom; from His mouth come knowledge and understanding.' },
-	{ ref: 'Micah 6:8', text: 'He has shown you, O man, what is good. And what does the LORD require of you but to act justly, to love mercy, and to walk humbly with your God?' },
-	{ ref: 'Psalm 46:10', text: '“Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.”' },
-];
 const total = index.length;
 let recentList: { title: string; url: string; added: string }[] = [];
 try {
@@ -185,11 +177,6 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 		<p class="theo-quick">
 			<a href="/all-articles/">All articles</a> · <a href="/category/theology-and-doctrine/">By category</a> · <a href="/random/">Random article</a> · <a href="#theo-recent">Recently added</a>
 		</p>
-		<figure class="theo-verse" id="theo-verse">
-			<blockquote>{verses[0].text}</blockquote>
-			<figcaption>{verses[0].ref} (BSB)</figcaption>
-		</figure>
-		<script type="application/json" id="theo-verses" set:html={JSON.stringify(verses)} />
 		<script is:inline>
 			(function () {
 				try {
@@ -198,10 +185,6 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 						var b = document.querySelector('button[data-open-modal]');
 						if (b) b.click();
 					});
-					var v = JSON.parse(document.getElementById('theo-verses').textContent);
-					var x = v[Math.floor(Date.now() / 86400000) % v.length];
-					document.querySelector('#theo-verse blockquote').textContent = x.text;
-					document.querySelector('#theo-verse figcaption').textContent = x.ref + ' (BSB)';
 				} catch (e) {}
 			})();
 		</script>
