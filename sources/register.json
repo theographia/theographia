@@ -558,5 +558,73 @@
 		"url": "https://ccel.org/ccel/schaff/npnf206.vii.html",
 		"expect": "The Principal Works of St. Jerome",
 		"note": "Public-domain English translation (1892). The Preface to Samuel and Kings (the 'helmeted' preface) and the Preface to the books of Solomon were read through the Christian Open Library. The page check proves only that the volume page loads."
+	},
+	{
+		"id": "meyendorff-imperial",
+		"kind": "book",
+		"who": "Meyendorff, John",
+		"title": "Imperial Unity and Christian Divisions: The Church 450-680 A.D.",
+		"publisher": "St. Vladimir's Seminary Press",
+		"year": "1989",
+		"isbn": "9780881410563",
+		"note": "Volume 2 of The Church in History, an Orthodox survey of the church from Chalcedon to the seventh century. Catalog may list 1988; confirm the year from the title page before citing a year."
+	},
+	{
+		"id": "davis-councils",
+		"kind": "book",
+		"who": "Davis, Leo Donald",
+		"title": "The First Seven Ecumenical Councils (325-787): Their History and Theology",
+		"publisher": "Liturgical Press",
+		"year": "1990",
+		"isbn": "9780814656167",
+		"note": "A Catholic survey of each council's history and theology."
+	},
+	{
+		"id": "frend-monophysite",
+		"kind": "book",
+		"who": "Frend, W. H. C.",
+		"title": "The Rise of the Monophysite Movement",
+		"publisher": "Cambridge University Press",
+		"year": "1979",
+		"isbn": "9780521081306",
+		"note": "The catalog record gives 1979 (a reissue); the book first appeared from Cambridge University Press in 1972. Chapters trace the movement from Chalcedon to the sixth century."
+	},
+	{
+		"id": "omalley-vatican2",
+		"kind": "book",
+		"who": "O'Malley, John W.",
+		"title": "What Happened at Vatican II",
+		"publisher": "Belknap Press of Harvard University Press",
+		"year": "2008",
+		"isbn": "9780674031692",
+		"note": "A history of the Second Vatican Council by a Catholic historian."
+	},
+	{
+		"id": "levenson-sinai",
+		"kind": "book",
+		"who": "Levenson, Jon D.",
+		"title": "Sinai and Zion: An Entry into the Jewish Bible",
+		"publisher": "Harper & Row",
+		"year": "1987",
+		"isbn": "9780062548283",
+		"note": "A Jewish scholar's study of the covenant themes of Sinai and Zion; first published in 1985, so confirm the edition from the title page."
+	},
+	{
+		"id": "dumbrell-covenant",
+		"kind": "book",
+		"who": "Dumbrell, William J.",
+		"title": "Covenant and Creation: A Theology of the Old Testament Covenants",
+		"publisher": "Wipf & Stock",
+		"year": "2009",
+		"isbn": "9781608992386",
+		"note": "A reprint of a work first published in 1984; an evangelical treatment of the Old Testament covenants."
+	},
+	{
+		"id": "lumen-gentium",
+		"kind": "online",
+		"who": "Second Vatican Council",
+		"title": "Lumen Gentium (Dogmatic Constitution on the Church, 1964)",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
+		"expect": "Lumen Gentium"
 	}
 ]
