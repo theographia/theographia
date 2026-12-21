@@ -404,5 +404,54 @@
 		"credit": "Cretan school; Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/82511"
+	},
+	"THG-0288": {
+		"file": "thg-0288.jpg",
+		"caption": "Ulrich Zwingli, portrait by Hans Asper (16th century).",
+		"credit": "Hans Asper",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Ulrich-Zwingli-1.jpg"
+	},
+	"THG-0527": {
+		"file": "thg-0527.jpg",
+		"caption": "John Calvin, anonymous French portrait (c. 1550).",
+		"credit": "Anonymous (France); Museum Catharijneconvent",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png"
+	},
+	"THG-0550": {
+		"file": "thg-0550.jpg",
+		"caption": "John Wesley, portrait after George Romney.",
+		"credit": "After George Romney",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:John_Wesley_by_George_Romney.jpg"
+	},
+	"THG-0552": {
+		"file": "thg-0552.jpg",
+		"caption": "Alexander Campbell (1788-1866), head-and-shoulders portrait.",
+		"credit": "Colton, Zahm & Roberts, New York",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Alexander_Campbell,_founder_of_the_Disciples_of_Christ,_head-and-shoulders_portrait.jpg"
+	},
+	"THG-0528": {
+		"file": "thg-0528.jpg",
+		"caption": "Menno Simons, engraving by Christoffel van Sichem (1610).",
+		"credit": "Christoffel van Sichem",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:MennoSimons.gif"
+	},
+	"THG-0525": {
+		"file": "thg-0525.jpg",
+		"caption": "Thomas Cranmer, Archbishop of Canterbury, portrait by Gerlach Flicke (1545).",
+		"credit": "Gerlach Flicke",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Thomas_Cranmer_by_Gerlach_Flicke.jpg"
+	},
+	"THG-0507": {
+		"file": "thg-0507.jpg",
+		"caption": "The top of the Xi'an stele, erected in 781, Beilin Museum, Xi'an, China.",
+		"credit": "David Castor",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Nestorian_stele_1.jpg"
 	}
 }
