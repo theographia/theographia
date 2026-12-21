@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { verses } from '../lib/verses';
 import { DIVISIONS, getPublished, loadImages, loadIndex } from '../lib/encyclopedia';
 
-const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates' | 'top' | 'recent' | 'bottom';
+const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates' | 'top' | 'recent' | 'start' | 'bottom';
 const images = loadImages();
 const index = loadIndex();
 const published = await getPublished();
@@ -50,16 +50,26 @@ const dates = [
 ].map((x) => ({ ...x, url: published.find((p) => p.title === x.title)?.url }));
 
 const total = index.length;
-let recentList: { title: string; url: string; added: string }[] = [];
+let recentList: { title: string; url: string; added: string; id?: string }[] = [];
 try {
 	const rows: { file: string; added: string }[] = JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', 'recent.json'), 'utf-8'));
 	for (const r of rows) {
 		const url = '/' + r.file.replace('src/content/docs/', '').replace(/\.md$/, '') + '/';
 		const hit = published.find((p) => p.url === url);
-		if (hit) recentList.push({ title: hit.title, url, added: r.added.slice(0, 10) });
+		if (hit) recentList.push({ title: hit.title, url, added: r.added.slice(0, 10), id: idOf(hit.title) });
 		if (recentList.length === 6) break;
 	}
 } catch (e) {}
+const thumbFor = (title: string) => {
+	const id = idOf(title);
+	return id ? images[id] : undefined;
+};
+const startLinks = [
+	{ title: 'Christian Theology', url: '/systematic-theology/christian-theology/', text: 'a first overview of the whole field' },
+	{ title: 'History of Christianity', url: '/church-history/history-of-christianity/', text: 'the story in outline' },
+	{ title: 'Biblical Studies: Scope and Methods', url: '/biblical-studies/biblical-studies-scope-and-methods/', text: 'how the Bible is studied' },
+	{ title: 'Christian Denominations and Traditions', url: '/denominations-and-traditions/christian-denominations-and-traditions/', text: 'the major churches' },
+];
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, description: w.description, file: w.img.file, caption: w.img.caption }));
@@ -199,12 +209,32 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 {part === 'recent' && recentList.length > 0 && (
 	<div class="theo-box" id="theo-recent">
 		<h2>Recently added</h2>
-		<ul>
-			{recentList.map((r) => (
-				<li><a href={r.url}>{r.title}</a> <span class="theo-small">({fmt(r.added)})</span></li>
-			))}
+		<ul class="theo-thumblist">
+			{recentList.map((r) => {
+				const im = r.id ? images[r.id] : undefined;
+				return (
+					<li>
+						{im ? <img src={src(im.file)} alt="" loading="lazy" /> : <span class="theo-thumb-empty" aria-hidden="true"></span>}
+						<span><a href={r.url}>{r.title}</a> <span class="theo-small">({fmt(r.added)})</span></span>
+					</li>
+				);
+			})}
 		</ul>
 	</div>
+)}
+
+{part === 'start' && (
+	<ul class="theo-thumblist">
+		{startLinks.map((l) => {
+			const im = thumbFor(l.title);
+			return (
+				<li>
+					{im ? <img src={src(im.file)} alt="" loading="lazy" /> : <span class="theo-thumb-empty" aria-hidden="true"></span>}
+					<span><a href={l.url}>{l.title}</a>: {l.text}</span>
+				</li>
+			);
+		})}
+	</ul>
 )}
 
 {part === 'bottom' && (
