@@ -90,10 +90,6 @@ Disagreements in theology are often about authority and method before they are a
 
 A reader should keep these disagreements in view when using this encyclopedia. The article on each doctrine sets out the main positions in the terms their own adherents use.
 
-### Where things stand
-
-Christians agree that theology begins from God's self-disclosure, with the Bible as the primary witness, and that it serves worship, ethics, and daily life. They disagree on how Scripture, tradition, reason, and experience are weighed, on which councils and creeds bind, and on whose experience counts. The disagreements matter because they come before any single doctrine, and they account for much of the variety among the churches.
-
 ## Historical Context
 
 **The apostolic age and the [early church](/church-history/early-christianity-first-third-centuries/).** Christian teaching began with the preaching of the apostles about Jesus, preserved in the writings later collected as the New Testament. In the second and third centuries, writers such as Irenaeus and Origen worked to state the faith against rival interpretations and to answer objections from outside the church. The concern with defining the rule of faith, the core of what the church received from the apostles, shaped later creeds.[^kelly-ecd][^pelikan-ct1]
@@ -117,6 +113,10 @@ The passages below are among those most often cited for the nature and purpose o
 - **1 Corinthians 15:3-5.** The gospel summary received and handed on.
 - **Matthew 28:19-20.** The commission to teach and baptize in the name of the Father, Son, and Holy Spirit.
 
+## Where Things Stand
+
+Christians agree that theology begins from God's self-disclosure, with the Bible as the primary witness, and that it serves worship, ethics, and daily life. They disagree on how Scripture, tradition, reason, and experience are weighed, on which councils and creeds bind, and on whose experience counts. The disagreements matter because they come before any single doctrine, and they account for much of the variety among the churches.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -124,6 +124,8 @@ The passages below are among those most often cited for the nature and purpose o
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Doctrine of God](/systematic-theology/doctrine-of-god/)
 
 ## Selected Bibliography
 

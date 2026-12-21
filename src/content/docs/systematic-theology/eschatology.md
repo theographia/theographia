@@ -54,7 +54,7 @@ Christians have drawn two lessons from this saying. The first is that [the churc
 
 ### Resurrection and judgment
 
-The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on Grace and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
+The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
 
 ### Heaven, hell, and final destiny
 
@@ -80,10 +80,6 @@ Each view is held by serious interpreters who appeal to the same texts. Christia
 
 Beyond the millennium, Christians disagree about how Daniel and Revelation relate to history. Preterist readings take most of their visions to refer to events of the first century, such as the fall of Jerusalem in AD 70 or the conflict with Rome. Historicist readings see them as a sequence running through church history, a view common among the [Reformers](/church-history/protestant-reformation/). Futurist readings place most of them at the end of the age. Idealist readings treat them as symbols of recurring struggles between God and evil, not tied to particular events. Many interpreters combine elements of these approaches. Christians also differ on the state of the dead, on the nature of hell, and on whether the "tribulation" is future or past, and the traditions generally treat these as matters on which the central confession of Christ's return leaves room for disagreement.
 
-### Where things stand
-
-All the major traditions confess that Christ will return, that the dead will be raised, that God will judge the world, and that he will make all things new, with the final hope being life with God in a renewed creation. They differ on the state of the dead before the resurrection, on the destiny of those who reject God, on the millennium and the rapture, and on how to read Daniel and Revelation. The difference matters less than the agreement at the center, and Christians have often held that they can disagree on these matters without dividing.
-
 ## Historical Context
 
 **The Old Testament and the Second Temple period.** Jewish writings of the centuries before Jesus developed hopes of resurrection, judgment, and a coming kingdom, often in apocalyptic writings that use symbolic visions. Historians use this background to read the New Testament.
@@ -105,15 +101,19 @@ The passages below are among those most often cited in the doctrine of the last 
 - **1 Thessalonians 4:16-17.** The Lord's descent and the resurrection of the dead in Christ.
 - **Matthew 24:36.** The day and hour are known only to the Father.
 
+## Where Things Stand
+
+All the major traditions confess that Christ will return, that the dead will be raised, that God will judge the world, and that he will make all things new, with the final hope being life with God in a renewed creation. They differ on the state of the dead before the resurrection, on the destiny of those who reject God, on the millennium and the rapture, and on how to read Daniel and Revelation. The difference matters less than the agreement at the center, and Christians have often held that they can disagree on these matters without dividing.
+
 ## Related Articles
 
 - [Creation](/systematic-theology/creation/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Sin](/systematic-theology/sin/)
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [New Testament](/biblical-studies/new-testament/)
-- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - Book of Revelation
-- Second Coming of Christ
 
 ## Selected Bibliography
 

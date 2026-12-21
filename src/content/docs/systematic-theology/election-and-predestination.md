@@ -12,7 +12,7 @@ Election is the Christian teaching that God chooses people for himself and for h
 
 The main questions are whether God chooses individuals unconditionally or in view of foreseen faith, whether election is first of all of persons or of a people, whether God also determines that some will not be saved, whether Christ died only for the elect or for all, and how divine election is related to human freedom. These disagreements divided the [Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches, and were at the center of the dispute between Calvinists and Arminians in the early seventeenth century.
 
-This article describes the biblical texts, the terms, the history, and the positions of the traditions. It builds on Salvation (Soteriology), [Providence](/systematic-theology/providence/), and [Grace](/systematic-theology/grace/).
+This article describes the biblical texts, the terms, the history, and the positions of the traditions. It builds on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/), [Providence](/systematic-theology/providence/), and [Grace](/systematic-theology/grace/).
 
 ## Core Concepts
 
@@ -67,10 +67,6 @@ The traditions that hold to unconditional election say that this teaching protec
 4. **Perseverance.** Whether the elect can lose their salvation.
 5. **The destiny of those who never hear the gospel.** Whether election bears on their case, a question discussed in the article on [Eschatology](/systematic-theology/eschatology/).
 
-### Where things stand
-
-The traditions agree that salvation begins with God, that no one is saved by his own merit, and that Scripture calls human beings to repent and believe, so that no one should presume or despair. They remain divided on whether God's choice rests on his will alone or on foreseen faith, on the scope of the atonement, on whether grace can be refused, and on whether the elect can lose their salvation. The division matters because the traditions that hold unconditional election find in it assurance that God will finish what he has begun, while the others see their view as protecting the justice and love of God and human responsibility.
-
 ## Historical Context
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The Fathers before Augustine generally stressed human freedom and responsibility, against Gnostic teachers who said that people were saved or lost by nature, and they spoke of God's election in terms of his foreknowledge of faith. The Eastern Fathers continued in this line.[^kelly-ecd][^pelikan-ct1]
@@ -95,6 +91,10 @@ The passages below are among those most often cited in the doctrine of election.
 - **Romans 9:18.** God's mercy and God's hardening.
 - **1 Timothy 2:3-4.** God wants everyone to be saved.
 - **Deuteronomy 7:6-8; Romans 9 to 11; 2 Peter 3:9.** The election of Israel, Paul's discussion of Israel and the nations, and God's patience toward all.
+
+## Where Things Stand
+
+The traditions agree that salvation begins with God, that no one is saved by his own merit, and that Scripture calls human beings to repent and believe, so that no one should presume or despair. They remain divided on whether God's choice rests on his will alone or on foreseen faith, on the scope of the atonement, on whether grace can be refused, and on whether the elect can lose their salvation. The division matters because the traditions that hold unconditional election find in it assurance that God will finish what he has begun, while the others see their view as protecting the justice and love of God and human responsibility.
 
 ## Related Articles
 

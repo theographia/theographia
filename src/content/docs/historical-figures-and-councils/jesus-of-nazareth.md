@@ -12,7 +12,7 @@ Jesus was a Jew of first-century Galilee who taught and gathered followers. Chri
 
 Jesus is also studied as a figure of history. Scholars use the [Gospels](/biblical-studies/the-four-gospels/), other early Christian writings, and a few non-Christian references to ask what can be known about his life and teaching, and they differ about the reliability of the Gospels as sources.
 
-Jews and Muslims also have views of Jesus that differ from the Christian view. This article describes what Christians hold, what historians can say by their own methods, and where the main questions lie. It builds on The Four Gospels and [New Testament](/biblical-studies/new-testament/).
+Jews and Muslims also have views of Jesus that differ from the Christian view. This article describes what Christians hold, what historians can say by their own methods, and where the main questions lie. It builds on [The Four Gospels](/biblical-studies/the-four-gospels/) and [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -88,10 +88,6 @@ Since the eighteenth century, scholars have attempted to recover the "historical
 4. **Miracles and the resurrection.** Whether these can be treated as historical events depends partly on one's view of the possibility of divine action, and scholars of different convictions disagree.
 5. **Relation to Judaism.** The degree to which Jesus's teaching was in continuity with or critical of the Judaism of his time is discussed.
 
-### Where things stand
-
-Historians of many convictions agree that Jesus lived, was baptized by John, taught and healed, and was crucified under Pilate, and that his Jewish setting is essential for reading him. They remain divided over the reliability of the Gospels, over what Jesus said about himself, and over miracles and the resurrection, questions that depend partly on one's view of divine action. These questions matter because Christian faith rests on claims about him that historical method alone cannot settle.
-
 ## Historical Context
 
 **Roman Judea and Galilee.** Jesus lived under the rule of Rome, in territories governed by local rulers and Roman officials. The time was one of political tension and of hope among many Jews for God's deliverance. The temple in Jerusalem was the center of worship.
@@ -114,6 +110,10 @@ The passages below are among those most often cited in accounts of Jesus.
 - **Mark 10:45.** The Son of Man gives his life as a ransom.
 - **Mark 14:32-15:47.** The arrest, trial, crucifixion, and burial.
 - **1 Corinthians 15:3-5.** The early summary of the gospel.
+
+## Where Things Stand
+
+Historians of many convictions agree that Jesus lived, was baptized by John, taught and healed, and was crucified under Pilate, and that his Jewish setting is essential for reading him. They remain divided over the reliability of the Gospels, over what Jesus said about himself, and over miracles and the resurrection, questions that depend partly on one's view of divine action. These questions matter because Christian faith rests on claims about him that historical method alone cannot settle.
 
 ## Related Articles
 

@@ -10,7 +10,7 @@ The [New Testament](/biblical-studies/new-testament/) opens with four accounts o
 
 Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
 
-Christians receive all four as [Scripture](/systematic-theology/scripture-and-its-authority/), and the church's canon keeps them as four separate books. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
+Christians receive all four as [Scripture](/systematic-theology/scripture-and-its-authority/), and the church's canon keeps them as four separate books. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -96,10 +96,6 @@ Other writings called gospels circulated in early Christianity, among them the G
 4. **How to read the differences.** Harmonization and critical study give different accounts of the same passages.
 5. **The Gospels and Judaism.** Some passages have been misused to justify hostility toward Jews, among them Matthew 27:25 and John's repeated references to "the Jews," a phrase whose referent in context is debated and which later readers often took as a charge against all Jews. Scholars and churches now stress reading such passages in their first-century setting, as arguments that began within a Jewish context, and reckoning with their later reception.
 
-### Where things stand
-
-All four Gospels are received as Scripture in the canon, even though a harmonized Gospel was read for generations in parts of the Syriac church. How Matthew, Mark, and Luke are related, who wrote each book, and how far the Gospels can serve as historical sources remain disputed, and traditions and scholars give different answers. The way these questions are answered shapes how the differences among the Gospels are read, whether as problems to be harmonized or as the distinct witness of four evangelists.
-
 ## Historical Context
 
 **The first generation.** The first Christians proclaimed Jesus orally and in letters, and the Gospels, as written narratives, appeared a generation or more after his death. They arose in a Jewish and Greco-Roman world in which accounts of notable people and sacred stories were familiar forms.[^chadwick-early]
@@ -117,6 +113,10 @@ The passages below are among those most often cited about the purpose and charac
 - **Luke 1:1-4.** The purpose of Luke's orderly account.
 - **John 20:30-31.** The purpose of John's Gospel.
 - **John 21:25.** The many other things that Jesus did.
+
+## Where Things Stand
+
+All four Gospels are received as Scripture in the canon, even though a harmonized Gospel was read for generations in parts of the Syriac church. How Matthew, Mark, and Luke are related, who wrote each book, and how far the Gospels can serve as historical sources remain disputed, and traditions and scholars give different answers. The way these questions are answered shapes how the differences among the Gospels are read, whether as problems to be harmonized or as the distinct witness of four evangelists.
 
 ## Related Articles
 

@@ -92,10 +92,6 @@ Modern historians do not agree with the older picture of Geneva as a "theocracy"
 - **His responsibility for the Servetus case.** Historians weigh Calvin's role against that of the council and of the legal practice of the time.
 - **Geneva's government.** Whether it was a theocracy, a city that disciplined itself, or something in between is still debated.
 
-### Where things stand
-
-Historians agree that Calvin was a pastor, preacher, and commentator of great influence, and that Geneva's council kept control of its courts and government while he held no civil office until his death. They still differ over the date and nature of his conversion, the center of his theology, how far he was responsible for the Servetus case, and whether Geneva was a theocracy. The questions matter because Calvin is judged both as a teacher and as the author of the discipline of Geneva, and because the later movement called Calvinism should not simply be read back into him.
-
 ## Historical Context
 
 **Humanism and reform in France.** Calvin belonged to the generation of the French humanists, who read the Bible and the church fathers in the original languages and wrote in elegant Latin and French. French reformers such as Jacques Lefèvre d'Étaples had already urged reform before him, and by the 1530s the French crown was persecuting those it called heretics.[^gordon-calvin][^macculloch-reformation]
@@ -118,6 +114,10 @@ The passages below are among those most cited in Calvin's teaching and in the Re
 - **Romans 13:1-7.** The authority of civil government.
 - **Psalms.** The book on which Calvin wrote and which the Genevan church sang.
 
+## Where Things Stand
+
+Historians agree that Calvin was a pastor, preacher, and commentator of great influence, and that Geneva's council kept control of its courts and government while he held no civil office until his death. They still differ over the date and nature of his conversion, the center of his theology, how far he was responsible for the Servetus case, and whether Geneva was a theocracy. The questions matter because Calvin is judged both as a teacher and as the author of the discipline of Geneva, and because the later movement called Calvinism should not simply be read back into him.
+
 ## Related Articles
 
 - [Election and Predestination](/systematic-theology/election-and-predestination/)
@@ -125,6 +125,8 @@ The passages below are among those most cited in Calvin's teaching and in the Re
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
 - [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
+- [Martin Luther](/historical-figures-and-councils/martin-luther/)
+- [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)
 
 ## Selected Bibliography
 
