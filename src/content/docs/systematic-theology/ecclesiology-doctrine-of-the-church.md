@@ -6,9 +6,11 @@ id: "THG-0163"
 
 ## Quick Summary
 
-Ecclesiology is the part of Christian theology that treats the church: what it is, how it is related to Christ and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), how it is ordered, and what it is for. The word comes from the Greek *ekklesia*, which means an assembly or gathering and which the [New Testament](/biblical-studies/new-testament/) uses for the community of those who follow [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/).
+Christians of every major tradition agree that the church belongs to Christ, yet they have divided over what makes a church a true church. The [New Testament](/biblical-studies/new-testament/) itself offers no single definition but many images: the body of Christ, the people of God, the temple of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), the bride of Christ, and the flock of the shepherd.
 
-All the major Christian traditions agree that the church belongs to Christ, that it is called together by the Spirit, and that it is sent into the world to worship God and to bear witness to the gospel. They differ on what makes a church a true church, on who has authority in it, on the nature and number of the [sacraments](/systematic-theology/sacraments-and-ordinances/), and on the relation of the visible church to the company of all believers. These differences lie behind the divisions among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, [Protestant](/denominations-and-traditions/protestant-christianity/), and other churches, which are surveyed in the article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+Ecclesiology is the part of Christian theology that treats the church: what it is, how it is related to Christ and the Holy Spirit, how it is ordered, and what it is for. The word comes from the Greek *ekklesia*, which means an assembly or gathering and which the New Testament uses for the community of those who follow [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/).
+
+All the major Christian traditions agree that it is called together by the Spirit, and that it is sent into the world to worship God and to bear witness to the gospel. They differ on what makes a church a true church, on who has authority in it, on the nature and number of the [sacraments](/systematic-theology/sacraments-and-ordinances/), and on the relation of the visible church to the company of all believers. These differences lie behind the divisions among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, [Protestant](/denominations-and-traditions/protestant-christianity/), and other churches, which are surveyed in the article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
 This article describes the biblical images of the church, the classical marks of the church, the main questions of ministry and authority, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), [Christology](/systematic-theology/christology/), and Pneumatology (Doctrine of the Holy Spirit).
 
@@ -30,30 +32,14 @@ Christians understand this saying in different ways. Catholic teaching sees in i
 >
 > 1 Corinthians 12:27 (BSB)
 
-The first letter of Peter applies to the church the language used of Israel.
-
-> But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of Him who called you out of darkness into His marvelous light.
->
-> 1 Peter 2:9 (BSB)
-
-The letter to the Ephesians describes the ministries given to the church.
-
-> And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to equip the saints for works of ministry and to build up the body of Christ, until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ.
->
-> Ephesians 4:11-13 (BSB)
-
-The [book of Acts](/biblical-studies/acts-of-the-apostles/) describes the common life of the first community.
-
-> They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.
->
-> Acts 2:42 (BSB)
+The first letter of Peter applies to the church the language used of Israel (1 Peter 2:9). The letter to the Ephesians describes the ministries given to the church (Ephesians 4:11-13). The [book of Acts](/biblical-studies/acts-of-the-apostles/) describes the common life of the first community (Acts 2:42).
 
 ### The marks of the church
 
 The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.[^odcc]
 
 - **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.[^ccc]
-- **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the [early church](/church-history/early-christianity-first-third-centuries/), and later movements, held that the church must be a community of the pure. A major tradition, especially after Augustine's controversy with the Donatists, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.
+- **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the [early church](/church-history/early-christianity-first-third-centuries/), and later movements, held that the church must be a community of the pure. A major tradition, especially after Augustine's controversy with the Donatists, a North African group that tied the validity of the sacraments to the holiness of the minister, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.
 - **Catholic.** The word means universal or whole. It points to the church's extension through all places and times, and to its fullness of faith. The word is also the name of the Roman Catholic Church, and the Orthodox, [Anglican](/denominations-and-traditions/anglican-communion/), and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches also use it of themselves in the creedal sense.
 - **Apostolic.** The church is founded on the apostles and keeps their teaching and mission. Churches differ on whether apostolicity is preserved chiefly by the faithful keeping of apostolic teaching or also by the historic succession of bishops, a question that a planned article on apostolic succession will treat.
 
@@ -83,9 +69,13 @@ Many Protestant churches in [the Reformation](/church-history/protestant-reforma
 
 All traditions hold that the church exists to worship God, to teach and nurture its members, to bear witness to the gospel, and to serve others. Debates have concerned the relation of evangelism to works of justice and mercy, the relation of church and state, and the place of the church in public life, which are treated in the article on [Christian Ethics](/systematic-theology/christian-ethics/).
 
+### Where things stand
+
+The traditions agree that the church belongs to Christ, is called together by the Spirit, and is sent to worship God and bear witness to the gospel. They differ on what makes a church a true church, on how it is ordered and who holds authority, on the number of the sacraments, and on how the visible church relates to the company of all believers. These differences lie behind the divisions among the churches, and they set the terms on which Christians discuss unity.
+
 ## Historical Context
 
-**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on Early Christianity (First–Third Centuries) describes.[^chadwick-early]
+**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles (non-Jews) made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on Early Christianity (First–Third Centuries) describes.[^chadwick-early]
 
 **The age of the councils.** After the conversion of Constantine, the church was publicly recognized, and the [ecumenical councils](/church-history/ecumenical-councils/) defined the faith and the order of the church. The patriarchates of Rome, Constantinople, Alexandria, Antioch, and Jerusalem became centers of authority, and the question of the primacy of Rome became more acute.[^chadwick-early][^gonzalez-sc1]
 
@@ -111,9 +101,12 @@ The passages below are among those most often cited in the doctrine of the churc
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - Church Authority and Governance
 - Apostolic Succession
-- Early Christian Worship and Community
 
 ## Selected Bibliography
 

@@ -6,9 +6,11 @@ id: "THG-0045"
 
 ## Quick Summary
 
+Christians agree on the basic claims about God, yet they still dispute whether God is changeless, whether God can suffer, and how God's knowledge of the future relates to human freedom.
+
 The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The last question has its own article, [Trinity](/systematic-theology/trinity/).
 
-Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood: whether God is changeless, whether God can suffer, how God's knowledge of the future relates to human freedom, and how God's transcendence relates to God's presence in the world.
+Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood, including how God's transcendence relates to God's presence in the world.
 
 This article describes the main elements of the doctrine and the principal disagreements. It builds on [Christian Theology](/systematic-theology/christian-theology/) and, for how God is known at all, on [Revelation](/systematic-theology/revelation/).
 
@@ -32,28 +34,16 @@ The prophet Isaiah gives an expression of the difference between God and human b
 
 Theologians describe God's character through attributes. Several schemes are used, and the scheme itself is part of what is debated. A common arrangement distinguishes attributes that are said to belong to God alone, such as eternity and unlimited power, from attributes that are shared in a limited way with human beings, such as love and justice. Other writers do not draw this line.
 
-- **Eternity.** God has no beginning or end. The psalmist addresses God in these terms:
-
-  > Before the mountains were born or You brought forth the earth and the world, from everlasting to everlasting You are God.
-  >
-  > Psalm 90:2 (BSB)
+- **Eternity.** God has no beginning or end. The psalmist addresses God as God "from everlasting to everlasting" (Psalm 90:2).
 
   How God's eternity relates to time is debated. One view holds that God is outside time altogether, and another holds that God is everlasting, existing through endless time.
 
-- **Immutability.** The letter of James speaks of the unchanging character of God:
-
-  > Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow.
-  >
-  > James 1:17 (BSB)
+- **Immutability.** The letter of James speaks of the unchanging character of God. See James 1:17.
 
   Traditionally this has been taken to mean that God does not change in his being, knowledge, or purposes. Some contemporary theologians argue that God changes in relationship, in that God responds to creatures, and they distinguish between God's unchanging character and God's responsive action.
 
 - **Power, knowledge, and presence.** God is described as all-powerful (omnipotent), all-knowing (omniscient), and present everywhere (omnipresent). Theologians discuss what these mean precisely, for example whether omnipotence includes the ability to do what is logically contradictory, and how God's knowledge of the future is related to human freedom.
-- **Holiness.** God's holiness is central in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and is the theme of the vision of Isaiah in the temple:
-
-  > And they were calling out to one another: “Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory.”
-  >
-  > Isaiah 6:3 (BSB)
+- **Holiness.** God's holiness is central in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and is the theme of the vision of Isaiah in the temple. See Isaiah 6:3.
 
 - **Mercy, justice, and love.** The Old Testament gives a classic statement of God's character when God declares his name to Moses:
 
@@ -92,6 +82,10 @@ Twentieth-century and more recent theologians have debated whether the classical
 4. **God and evil.** The question of why a good and powerful God permits evil is planned as a separate article on the problem of evil.
 5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.
 
+### Where things stand
+
+Christians agree that there is one God, creator and sustainer, holy, loving, just, and merciful, made known to Israel and in Jesus Christ. They disagree on how the attributes are to be arranged and understood, on whether God changes or suffers, on God and time, and on how divine foreknowledge relates to human freedom. The differences matter because they reflect different traditions' accounts of God's transcendence and of God's presence in the world.
+
 ## Historical Context
 
 **The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and it denies that other gods are equal to him. The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.
@@ -121,6 +115,9 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
+- [Trinity](/systematic-theology/trinity/)
 
 ## Selected Bibliography
 

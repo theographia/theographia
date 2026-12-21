@@ -6,7 +6,7 @@ id: "THG-0659"
 
 ## Quick Summary
 
-Martin Luther (1483-1546) was a German friar and professor of the Bible at the University of Wittenberg. His protest against the sale of indulgences in 1517 and his teaching that sinners are put right with God by faith in Christ, as a gift and apart from their own works, became the start of the [Protestant Reformation](/church-history/protestant-reformation/). Excommunicated by the pope and placed under the ban of the empire, he lived under the protection of the elector of Saxony, translated the Bible into German, wrote catechisms and hymns, and the [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches take their name from him, a label first used by his opponents. He was a powerful and often harsh writer, and his legacy includes teachings that many Christians value and also writings, above all against Jews, that Lutheran churches and historians now judge with great severity.[^brecht-luther1][^oberman-luther][^kolb-luther]
+Martin Luther (1483-1546), a German friar and professor of the Bible at the University of Wittenberg, stood before the emperor in 1521 and refused to take back his books unless he were convinced by [Scripture](/systematic-theology/scripture-and-its-authority/) or clear reasoning. Four years earlier, his protest against the sale of indulgences, joined to his teaching that sinners are put right with God by faith in Christ, as a gift and apart from their own works, had become the start of the [Protestant Reformation](/church-history/protestant-reformation/). An indulgence is the remission, granted by [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), of the temporal punishment due to [sins](/systematic-theology/sin/) that are already forgiven, and the practices linked to its sale are what Luther attacked. Excommunicated by the pope and placed under the ban of the empire, he lived under the protection of the elector of Saxony, translated the Bible into German, wrote catechisms and hymns, and the [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches take their name from him, a label first used by his opponents. He was a powerful and often harsh writer, and his legacy includes teachings that many Christians value and also writings, above all against Jews, that Lutheran churches and historians now judge with great severity.[^brecht-luther1][^oberman-luther][^kolb-luther]
 
 This article describes his life, his main teachings, the controversies, and his reception. It builds on Protestant Reformation and presents each tradition's view on its own terms while separating what the traditions teach from what historians can show. The movement that followed him is treated in [Lutheran Reformation](/church-history/lutheran-reformation/).
 
@@ -42,13 +42,13 @@ A series of confrontations followed. In 1518 Luther was questioned by the papal 
 
 ### Worms, the Wartburg, and Wittenberg
 
-In April 1521, Luther was summoned to the imperial diet at Worms, before Emperor Charles V. He acknowledged his books and refused to recant unless he were convinced by [Scripture](/systematic-theology/scripture-and-its-authority/) or clear reasoning. A famous phrase, "Here I stand," is attached to the occasion, but historians are uncertain whether he spoke these words, which are missing from the earliest reports. The Edict of Worms placed him under the ban of the empire. On his way home he was taken, by arrangement of the elector Frederick the Wise, to the Wartburg castle, where he lived in hiding for about ten months and translated the [New Testament](/biblical-studies/new-testament/) into German. It was published in September 1522, and he completed the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) with colleagues, and the whole Bible appeared in 1534.[^kolb-luther][^oberman-luther]
+In April 1521, Luther was summoned to the imperial diet at Worms, before Emperor Charles V. He acknowledged his books and refused to recant unless he were convinced by Scripture or clear reasoning. A famous phrase, "Here I stand," is attached to the occasion, but historians are uncertain whether he spoke these words, which are missing from the earliest reports. The Edict of Worms placed him under the ban of the empire. On his way home he was taken, by arrangement of the elector Frederick the Wise, to the Wartburg castle, where he lived in hiding for about ten months and translated the [New Testament](/biblical-studies/new-testament/) into German. It was published in September 1522, and he completed the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) with colleagues, and the whole Bible appeared in 1534.[^kolb-luther][^oberman-luther]
 
 When he returned to Wittenberg in 1522 to stop radical changes that others had begun there, he preached for a gradual and non-violent reform. In 1525 he married Katharina von Bora, a former nun, and they had six children. His household became a model for the [Protestant](/denominations-and-traditions/protestant-christianity/) pastor's family.[^oberman-luther]
 
 ### Main teachings
 
-- **Justification by faith alone.** For Luther, God declares the sinner righteous for Christ's sake, and this righteousness is received by faith alone and not earned by works. He saw this as the center of the gospel and the teaching on which, in a phrase later attached to his view, [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) stands or falls.
+- **Justification by faith alone.** For Luther, God declares the sinner righteous for Christ's sake, and this righteousness is received by faith alone and not earned by works. He saw this as the center of the gospel and the teaching on which, in a phrase later attached to his view, the church stands or falls.
 
   > For it is by [grace](/systematic-theology/grace/) you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
   >
@@ -56,7 +56,7 @@ When he returned to Wittenberg in 1522 to stop radical changes that others had b
 
   Faith, for Luther, is trust in Christ, and it brings forth good works freely, as a good tree bears good fruit. See [Justification](/systematic-theology/justification/) and Grace.[^lohse-luther]
 - **Scripture alone.** He held that Scripture is the final authority in the church, above the pope and councils, and that Scripture is clear enough to be read by ordinary believers. He also valued the [creeds](/systematic-theology/creeds-of-the-early-church/) and the Fathers, especially [Augustine](/historical-figures-and-councils/augustine-of-hippo/) (see Scripture and Its Authority).[^lohse-luther]
-- **Law and gospel.** Luther distinguished God's commands, which show people their [sin](/systematic-theology/sin/), from the gospel, which promises forgiveness in Christ, and he regarded the right distinction between them as the key to Christian teaching and preaching.[^lohse-luther]
+- **Law and gospel.** Luther distinguished God's commands, which show people their sin, from the gospel, which promises forgiveness in Christ, and he regarded the right distinction between them as the key to Christian teaching and preaching.[^lohse-luther]
 - **The theology of the cross.** In a disputation at Heidelberg in 1518 he contrasted a "theology of glory," which tries to know God through power and success, with a theology of the cross, in which God is known where he is hidden, in the suffering and weakness of Christ.[^lohse-luther]
 - **The priesthood of all believers.** All the baptized share in the priesthood of Christ, and Luther used this against the sharp division between clergy and laity. He did not abolish the ordained ministry, which he held to be needed for preaching and the [sacraments](/systematic-theology/sacraments-and-ordinances/), but he taught that all Christians have a calling, in the household, in work, and in government, in which they serve God and their neighbors.
 
@@ -94,6 +94,10 @@ When he returned to Wittenberg in 1522 to stop radical changes that others had b
 4. **Was the break with Rome avoidable?** Historians differ on whether a different response from the papacy and the empire could have kept him in the church.
 5. **What is his legacy for the modern world?** Historians differ on his influence on politics, education, and the family.
 
+### Where things stand
+
+Historians and the churches agree that Luther's teaching on justification by faith and his translation of the Bible began the Reformation, and that his writings against the Jews were a grave wrong that Lutheran churches have repudiated. They still differ over when he reached his new understanding of justification, whether he posted the theses on the church door, whether the break with Rome could have been avoided, and what he means for the modern world. These questions matter because he is honored by Lutherans as a teacher, judged by Catholics and others on his teachings, and remembered by many for both his gifts and his harshness.
+
 ## Historical Context
 
 **The late medieval church.** At the end of the fifteenth century, the church in Europe was marked by widespread piety, by concern for the dead and for the fate of the soul, by calls for reform of the clergy, and by a trade in indulgences that many found troubling. The invention of printing made it possible for ideas to spread quickly, and humanist scholars were turning to the original texts of Scripture and the Fathers (see Medieval Christianity).[^macculloch-reformation][^lindberg-european]
@@ -118,13 +122,13 @@ The passages below are among those most important to Luther's teaching. Verses q
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- The Ninety-Five Theses (1517)
 - [Justification](/systematic-theology/justification/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
 - [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)
 - [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
+- The Ninety-Five Theses (1517)
 
 ## Selected Bibliography
 

@@ -6,7 +6,7 @@ id: "THG-0529"
 
 ## Quick Summary
 
-Most Baptists identify as [Protestant](/denominations-and-traditions/protestant-christianity/) Christians and hold that [baptism](/systematic-theology/sacraments-and-ordinances/) belongs to those who profess faith in Christ, that the local church is a company of such believers who govern themselves under Christ, and that conscience in matters of religion must be free. The tradition began among English Separatists in the early seventeenth century and has grown into one of the largest families of Protestant churches, with very large bodies in the United States and many in Africa, Asia, and Latin America.[^mcbeth-baptist][^leonard-baptist-ways] Baptists are not one church, and they are divided into many conventions, associations, and independent congregations that differ in theology and practice. This article presents the tradition in its own terms and notes the questions on which Baptists differ. It builds on Protestant Christianity.
+In Amsterdam in 1609, John Smyth, a former Church of England minister, and his congregation of English Separatists came to hold that infant [baptism](/systematic-theology/sacraments-and-ordinances/) was not true baptism and baptized themselves as believers, and the Baptists who followed them were fined and imprisoned in England and the American colonies for insisting that faith must be free.[^mcbeth-baptist][^leonard-baptist-ways] Most Baptists identify as [Protestant](/denominations-and-traditions/protestant-christianity/) Christians and hold that baptism belongs to those who profess faith in Christ, that the local church is a company of such believers who govern themselves under Christ, and that conscience in matters of religion must be free. The tradition has since grown into one of the largest families of Protestant churches, with very large bodies in the United States and many in Africa, Asia, and Latin America.[^mcbeth-baptist][^leonard-baptist-ways] Baptists are not one church, and they are divided into many conventions, associations, and independent congregations that differ in theology and practice. This article presents the tradition in its own terms and notes the questions on which Baptists differ. It builds on Protestant Christianity.
 
 ## Core Concepts
 
@@ -52,6 +52,10 @@ Baptists generally teach [salvation](/systematic-theology/salvation-soteriology/
 
 Baptists have been among the strongest defenders of freedom of conscience in religion. Because they held that faith must be a free response of the individual, they opposed compulsion in religion, whether by a state church or by a government that favored one church over others, and they suffered persecution in England and in the American colonies.[^mcbeth-baptist][^leonard-baptist-ways] Baptists have argued for the separation of church and state, though they have not always agreed on what that requires, and in some times and places Baptists have themselves been a majority with power. See the planned articles on Religious Liberty and Conscience and Church and State.
 
+### Where things stand
+
+Baptists agree that baptism belongs to those who profess faith, that the local congregation governs itself under Christ, that the Bible is the supreme authority, and that conscience in religion must be free. They are divided on election and the [atonement](/systematic-theology/atonement/), on the role of women in ministry, on who may come to the Lord's Supper, and on how far churches should cooperate with one another. These differences matter because Baptists are not one church but many conventions, associations, and independent congregations, bound by shared conviction more than by any governing body.
+
 ## Historical Context
 
 **Origins among the English Separatists.** The Baptists arose in the early seventeenth century among English Separatists, Puritans who had despaired of reforming the Church of England and who gathered separate churches of committed believers. Some of these Separatists went into exile in the Dutch Republic. There, in Amsterdam in 1609, John Smyth, a former Church of England minister, and his congregation came to hold that infant baptism was not true baptism, and they baptized themselves as believers. Smyth later sought union with the [Mennonites](/denominations-and-traditions/anabaptist-traditions/), but his colleague Thomas Helwys led a part of the group back to England and founded a church at Spitalfields in London about 1612. This is commonly regarded as the first Baptist church on English soil.[^mcbeth-baptist][^williams-radical] Helwys also wrote a book that argued for freedom of religion for all people, including those whom he considered to be in error.[^leonard-baptist-ways] These early Baptists were Arminian in belief and are called General Baptists, because they held that Christ died for all. A second family, the Particular Baptists, arose in the 1630s and 1640s from Calvinist Separatist churches in London, and in the 1640s they came to practice baptism by immersion.[^mcbeth-baptist][^lumpkin-baptist-confessions]
@@ -66,7 +70,7 @@ Baptists have been among the strongest defenders of freedom of conscience in rel
 
 **The twentieth century and today.** The Baptist World Alliance, formed in 1905 in London, now unites a large number of Baptist conventions and unions worldwide.[^bwa-history] The Southern Baptist Convention is the largest Protestant denomination in the United States, though its membership has declined in recent years.[^lifeway-sbc-2025] Baptist churches are also very large in Nigeria, Brazil, the Democratic Republic of the Congo, Myanmar, northeast India, and other places.[^bwa-members] For the wider shift of Christianity toward the Global South, see [Global Christianity](/church-history/global-christianity/).[^jenkins-next-christendom] Baptists in North America were drawn into the controversy between modernists and fundamentalists in the 1920s, in which many Northern Baptists took part, and in the Southern Baptist Convention a dispute over the authority and the inerrancy of Scripture, which began in 1979 and which conservative leaders won, led moderates to leave the convention and to form new bodies, among them the Cooperative Baptist Fellowship in 1991.[^christian-ethics-today-baptist]
 
-**Disputed questions.** Baptists differ on many things. They differ about how far their churches should cooperate with one another and with other churches, and Independent Baptist churches stand outside conventions altogether, while American Baptist Churches USA belongs to the ecumenical movement. They differ on election and the [atonement](/systematic-theology/atonement/), as noted above, on the role of women in ministry, which some Baptist churches and conventions have opened to women and which the Southern Baptist Convention and many other Baptists hold to be reserved for men, and on how to read Scripture. Some Baptist groups hold that only those baptized in Baptist churches should be admitted to the Supper, and others welcome all believers. Other Christians have criticized Baptists for what they take to be a weak doctrine of the church and of the sacraments, and Baptists have replied that their way is the one found in the New Testament.[^leonard-baptist-ways] See the planned articles on Southern Baptist Convention, American Baptist Churches USA, and Independent Baptist Churches.
+**Disputed questions.** Baptists differ on many things. They differ about how far their churches should cooperate with one another and with other churches, and Independent Baptist churches stand outside conventions altogether, while American Baptist Churches USA belongs to the ecumenical movement (the effort to bring the churches closer together). They differ on election and the atonement, as noted above, on the role of women in ministry, which some Baptist churches and conventions have opened to women and which the Southern Baptist Convention and many other Baptists hold to be reserved for men, and on how to read Scripture. Some Baptist groups hold that only those baptized in Baptist churches should be admitted to the Supper, and others welcome all believers. Other Christians have criticized Baptists for what they take to be a weak doctrine of the church and of the sacraments, and Baptists have replied that their way is the one found in the New Testament.[^leonard-baptist-ways] See the planned articles on Southern Baptist Convention, American Baptist Churches USA, and Independent Baptist Churches.
 
 ## Key Scripture References
 
@@ -86,16 +90,9 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)
 - [Radical Reformation](/church-history/radical-reformation/)
+- [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - Creeds and Confessions
 - Second London Baptist Confession (1689)
-- Baptist Faith and Message
-- Southern Baptist Convention
-- American Baptist Churches USA
-- Independent Baptist Churches
-- Reformed Baptist Traditions
-- Infant Baptism and Believer's Baptism
-- Priesthood of All Believers
-- Religious Liberty and Conscience
 
 ## Selected Bibliography
 

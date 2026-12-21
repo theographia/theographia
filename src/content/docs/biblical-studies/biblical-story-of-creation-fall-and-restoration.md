@@ -6,15 +6,15 @@ id: "THG-0460"
 
 ## Quick Summary
 
-Many Christians read the Bible as one story with a beginning, a crisis, and an end that answers the beginning. God creates a good world and makes human beings to live in relationship with him. Human beings turn from God, and the harm of that turning spreads through human life and the world. God then acts, through Israel and finally through [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), to rescue people and to renew [creation](/systematic-theology/creation/), and the Bible ends with a vision of a new heaven and a new earth. These stages are often named creation, fall, and restoration, and some writers add a fourth, consummation. The words are a modern summary and do not appear in the Bible as a formula.
+The Bible opens with a world that God calls very good and closes with a vision in which God again dwells with human beings and every tear is wiped away, and between the two something has gone wrong. Many Christians read the Bible as one story with a beginning, a crisis, and an end that answers the beginning. God creates a good world and makes human beings to live in relationship with him. Human beings turn from God, and the harm of that turning spreads through human life and the world. God then acts, through Israel and finally through [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), to rescue people and to renew [creation](/systematic-theology/creation/), and the Bible ends with a vision of a new heaven and a new earth. These stages are often named creation, fall, and restoration, and some writers add a fourth, consummation. The words are a modern summary and do not appear in the Bible as a formula.
 
-Jews and Christians share the first part of the story, and they read it differently. The traditions also differ on what the fall was, how far it reaches, how God restores, and how the story ends. This article describes the three stages and the ways they are read. It builds on [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/), because the covenants are one of the ways the Bible tells how God deals with a world that has gone wrong.[^dumbrell-covenant]
+Jews and Christians share the first part of the story, and they read it differently. The traditions also differ on what the fall was, how far it reaches, how God restores, and how the story ends. This article describes the three stages and the ways they are read. It builds on [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/), because the covenants (binding agreements between God and a people) are one of the ways the Bible tells how God deals with a world that has gone wrong.[^dumbrell-covenant]
 
 ## Core Concepts
 
 ### The shape of the story
 
-The Bible is a collection of writings of many kinds, and it is not a single narrative in every part. It contains law, poetry, wisdom, letters, and prophecy as well as stories. Even so, many readers, from the [early church](/church-history/early-christianity-first-third-centuries/) to the present, have found that it has a plot. The sequence of creation, fall, and restoration is one common way of describing it, and it is used especially in Christian preaching and in the field of biblical theology (see [Biblical Theology](/systematic-theology/biblical-theology/)).[^kelly-ecd] Other summaries are also used, and Jewish readers often tell the story as one of creation, covenant, exodus, [Torah](/biblical-studies/pentateuch-torah/), exile, and return, with its own conclusion in the hope for a restored Israel and a world at peace.
+The Bible is a collection of writings of many kinds, and it is not a single narrative in every part. It contains law, poetry, wisdom, letters, and prophecy as well as stories. Even so, many readers, from the [early church](/church-history/early-christianity-first-third-centuries/) to the present, have found that it has a plot. The sequence of creation, fall, and restoration is one common way of describing it, and it is used especially in Christian preaching and in the field of biblical theology (see [Biblical Theology](/systematic-theology/biblical-theology/)).[^kelly-ecd] Other summaries are also used, and Jewish readers often tell the story as one of creation, covenant, exodus, [Torah](/biblical-studies/pentateuch-torah/), exile (the Babylonian exile of the sixth century BC), and return, with its own conclusion in the hope for a restored Israel and a world at peace.
 
 ### Creation
 
@@ -83,6 +83,10 @@ The vision echoes the beginning, for it speaks again of God dwelling with human 
 4. **Who is restored?** Most Christians teach that the gospel is to be proclaimed to all, and traditions differ on whether salvation is intended for all or for the elect, and on the place of faith and of the church in receiving it. A minority has taught that in the end all will be reconciled to God, and most churches have not accepted this view.
 5. **The relationship of Jews and Christians to the story.** Jewish readers do not accept that the story needs Jesus for its conclusion, and Christian readers hold that he is its center. Many Jewish and Christian scholars now take care to read the Hebrew Bible on its own terms before reading it in the light of the New Testament.[^levenson-sinai]
 
+### Where things stand
+
+Jews and Christians share the opening of the story, and Christians broadly agree that it moves from a good creation through a fall to a renewal centered on Jesus Christ. They differ on what the fall was, how far its damage reaches, who is restored, and how the story ends, and Jewish readers do not accept that the story needs Jesus for its conclusion. The differences matter because the shape a reader gives the story decides how the whole Bible is read, from the covenants to the vision of a new heaven and a new earth.
+
 ## Historical Context
 
 **Ancient Israel and the Second Temple period.** The stories of creation and the first human beings were told and retold in ancient Israel and in the Judaism of the centuries before Jesus. Writers of the Second Temple period retold and interpreted the stories, sometimes with greater emphasis on the origin of evil and death.[^nickelsburg-jewish-lit]
@@ -113,6 +117,8 @@ All three articles are published and linked.
 - [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [New Testament](/biblical-studies/new-testament/)
+- [Creation](/systematic-theology/creation/)
+- [Grace](/systematic-theology/grace/)
 
 ## Selected Bibliography
 

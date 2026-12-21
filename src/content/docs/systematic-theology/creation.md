@@ -6,9 +6,11 @@ id: "THG-0047"
 
 ## Quick Summary
 
+Christians agree that God made the world and that what God made is good, but they read the Genesis accounts, and relate them to modern science, in quite different ways. The doctrine is about who God is and how the world depends on God, and it is not a scientific theory about how or when the universe came to be.
+
 The doctrine of creation is the Christian teaching that the world and everything in it exist because God made them. It says that God alone is uncreated, that all else depends on God for its existence, that what God made is good, and that human beings, made in God's image, have a particular place and calling within creation. Christians also speak of a "new creation," in which God renews all things.
 
-The doctrine is about the relation of God to the world, and it is not a scientific theory about how or when the universe came to be. Christians agree on the central claim that God is the creator. They differ on how the Genesis accounts should be read, on how the doctrine relates to the findings of the natural sciences, and on some questions of philosophy and theology. The scientific consensus is that the universe is about 13.8 billion years old, that the earth is about 4.5 billion years old, and that life has developed through evolution over a long period. Christians who accept this consensus, and those who do not, hold different views of how it relates to [Scripture](/systematic-theology/scripture-and-its-authority/), and this article describes those views in their own terms.
+Christians differ on how the Genesis accounts should be read, on how the doctrine relates to the findings of the natural sciences, and on some questions of philosophy and theology. The scientific consensus is that the universe is about 13.8 billion years old, that the earth is about 4.5 billion years old, and that life has developed through evolution over a long period. Christians who accept this consensus, and those who do not, hold different views of how it relates to [Scripture](/systematic-theology/scripture-and-its-authority/), and this article describes those views in their own terms.
 
 This article builds on [Doctrine of God](/systematic-theology/doctrine-of-god/) and [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -22,33 +24,17 @@ The first sentence of the Bible states the doctrine in brief:
 >
 > Genesis 1:1 (BSB)
 
-Other biblical writers speak of creation by God's word and as the work of the Son:
-
-> By the word of the LORD the heavens were made, and all the stars by the breath of His mouth.
->
-> Psalm 33:6 (BSB)
-
-> For in Him all things were created, things in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities. All things were created through Him and for Him. He is before all things, and in Him all things hold together.
->
-> Colossians 1:16-17 (BSB)
+Other biblical writers speak of creation by God's word (Psalm 33:6) and as the work of the Son (Colossians 1:16-17).
 
 Christians therefore speak of creation as the work of the whole [Trinity](/systematic-theology/trinity/): the Father creates through the Son, in the power of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
 
 ### Creation from nothing
 
-Christian theology has taught since the second century that God created the world *ex nihilo*, out of nothing, meaning that God did not make the world out of pre-existing matter and that nothing exists that is not made by God. The doctrine excludes the view that matter is eternal and independent, which was held by some philosophers, and the view that the material world is evil or the work of a lesser power, which was held by some Gnostic groups. The [New Testament](/biblical-studies/new-testament/) letter to the Hebrews is often cited, though scholars and traditions differ on whether the Bible itself states the doctrine directly or whether it is a development of what the Bible teaches:
-
-> By faith we understand that the universe was formed at God’s command, so that what is seen was not made out of what was visible.
->
-> Hebrews 11:3 (BSB)
+Christian theology has taught since the second century that God created the world *ex nihilo*, out of nothing, meaning that God did not make the world out of pre-existing matter and that nothing exists that is not made by God. The doctrine excludes the view that matter is eternal and independent, which was held by some philosophers, and the view that the material world is evil or the work of a lesser power, which was held by some Gnostic groups. The [New Testament](/biblical-studies/new-testament/) letter to the Hebrews is often cited (Hebrews 11:3), though scholars and traditions differ on whether the Bible itself states the doctrine directly or whether it is a development of what the Bible teaches.
 
 ### The goodness of creation
 
-The creation account in Genesis says repeatedly that what God made was good, and concludes:
-
-> And God looked upon all that He had made, and indeed, it was very good. And there was evening, and there was morning — the sixth day.
->
-> Genesis 1:31 (BSB)
+The creation account in Genesis says repeatedly that what God made was good, and concludes that it was "very good" (Genesis 1:31).
 
 Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to [sin](/systematic-theology/sin/) and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the [sacraments](/systematic-theology/sacraments-and-ordinances/), and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
 
@@ -93,8 +79,10 @@ Christians who hold these views are in dialogue within and among the churches. T
 1. **How to read Genesis 1-3.** The positions above differ on genre, on historical claims, and on how to relate the text to science.
 2. **Creation from nothing.** Whether it is taught in Scripture directly or is a development, and how it is related to modern cosmology, is discussed.
 3. **Human origins.** How to understand the first human beings, the fall, and original sin in light of the evidence of human evolution is discussed in several traditions.
-4. **Care for the earth.** Christians have differed on how the doctrine applies to the environment, and many hold that human beings are called to care for creation as stewards.
-5. **Animals and non-human creation.** Traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
+
+### Where things stand
+
+Christians agree that God is the creator, that creation is good, and that human beings, made in God's image, have a calling within it. They remain divided on how to read Genesis and how to relate it to the scientific consensus, and the question of human origins is still discussed in several traditions. Two practical questions follow from the doctrine. Christians have differed on how it applies to the environment, though many hold that human beings are called to care for creation as stewards, and traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
 
 ## Historical Context
 
@@ -124,10 +112,13 @@ The passages below are among those most often cited in the doctrine of creation.
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- Creation Narratives in Genesis
-- Book of Genesis
 - [Doctrine of God](/systematic-theology/doctrine-of-god/)
 - [Christian Theology](/systematic-theology/christian-theology/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Trinity](/systematic-theology/trinity/)
+- [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
+- Creation Narratives in Genesis
+- Book of Genesis
 
 ## Selected Bibliography
 

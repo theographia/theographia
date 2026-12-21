@@ -6,6 +6,8 @@ id: "THG-0191"
 
 ## Quick Summary
 
+The hope at the center of Christian eschatology is that God will dwell with his people, wipe away every tear, and destroy death, the last enemy. Christians in the major traditions also agree that no one knows the day of Christ's return, and predictions of the date have a long record of failure.
+
 Eschatology is the part of Christian theology that treats the last things: death, the final destiny of individuals, the return of Christ, the resurrection of the dead, the judgment, and the renewal of all [creation](/systematic-theology/creation/). The name comes from the Greek *eschaton*, which means the end or the last.
 
 Christians hold, in all the major traditions, that history is moving toward a goal that God will bring about, that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) will return, that the dead will be raised, and that God will judge the world and make all things new. They differ on the order and nature of these events, on the state of the dead before the resurrection, on the fate of those who do not believe, and on how to read the symbolic language of books such as Daniel and Revelation.
@@ -78,6 +80,10 @@ Each view is held by serious interpreters who appeal to the same texts. Christia
 
 Beyond the millennium, Christians disagree about how Daniel and Revelation relate to history. Preterist readings take most of their visions to refer to events of the first century, such as the fall of Jerusalem in AD 70 or the conflict with Rome. Historicist readings see them as a sequence running through church history, a view common among the [Reformers](/church-history/protestant-reformation/). Futurist readings place most of them at the end of the age. Idealist readings treat them as symbols of recurring struggles between God and evil, not tied to particular events. Many interpreters combine elements of these approaches. Christians also differ on the state of the dead, on the nature of hell, and on whether the "tribulation" is future or past, and the traditions generally treat these as matters on which the central confession of Christ's return leaves room for disagreement.
 
+### Where things stand
+
+All the major traditions confess that Christ will return, that the dead will be raised, that God will judge the world, and that he will make all things new, with the final hope being life with God in a renewed creation. They differ on the state of the dead before the resurrection, on the destiny of those who reject God, on the millennium and the rapture, and on how to read Daniel and Revelation. The difference matters less than the agreement at the center, and Christians have often held that they can disagree on these matters without dividing.
+
 ## Historical Context
 
 **The Old Testament and the Second Temple period.** Jewish writings of the centuries before Jesus developed hopes of resurrection, judgment, and a coming kingdom, often in apocalyptic writings that use symbolic visions. Historians use this background to read the New Testament.
@@ -103,6 +109,11 @@ The passages below are among those most often cited in the doctrine of the last 
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
+- [Creation](/systematic-theology/creation/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - Book of Revelation
 - Second Coming of Christ
 

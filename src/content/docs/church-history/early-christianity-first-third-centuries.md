@@ -6,7 +6,9 @@ id: "THG-0229"
 
 ## Quick Summary
 
-In its first three centuries, Christianity grew from a small Jewish movement around [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/) into a network of churches across the Roman Empire and beyond. The period begins with the first followers of Jesus in Jerusalem, includes the mission to non-Jews and the writing of the [New Testament](/biblical-studies/new-testament/), and continues through two centuries in which Christians organized their communities, worshiped, argued over the true teaching, and lived as a minority religion that was sometimes tolerated and sometimes persecuted.
+The first Christians were Jews who believed that God had raised [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) from the dead, and they soon welcomed non-Jews into a movement that was regarded with suspicion because its members would not take part in the worship of the gods and the emperor. Some were killed for it and were honored as martyrs.
+
+In its first three centuries, Christianity grew from a small Jewish movement around Jesus of Nazareth into a network of churches across the Roman Empire and beyond. The period begins with the first followers of Jesus in Jerusalem, includes the mission to non-Jews and the writing of the [New Testament](/biblical-studies/new-testament/), and continues through two centuries in which Christians organized their communities, worshiped, argued over the true teaching, and lived as a minority religion that was sometimes tolerated and sometimes persecuted.
 
 Our knowledge of this period rests on the New Testament, on the writings of early Christian authors, on the reports of non-Christian writers, and on inscriptions, buildings, and other physical remains. The evidence is uneven, and many questions about the earliest decades are debated. Historians also differ about how much diversity there was in the early church and how the church's later teaching relates to it.
 
@@ -84,6 +86,10 @@ During these centuries, Christians read the Jewish Scriptures in Greek and gathe
 4. **Extent of persecution.** Historians disagree about how systematic and widespread persecution was.
 5. **Numbers.** The size of the early Christian population and the rate of its growth are estimated in various ways, and the estimates are uncertain.
 
+### Where things stand
+
+Historians agree that Christianity began as a Jewish movement, welcomed non-Jews, and lived as a minority religion under real risk of hostility, and that by the end of the period the main outlines of its teaching, its offices, and its New Testament were in place. They disagree about how diverse the early church was, how quickly the office of bishop developed, and how widespread persecution was. The answers matter because they shape how the church's later teaching is understood to relate to its beginnings.
+
 ## Historical Context
 
 **The first generation (about AD 30-70).** The movement began in Jerusalem and spread to Judea, Samaria, Syria, Asia Minor, Greece, and Rome. Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^gonzalez-sc1][^chc1]
@@ -105,9 +111,12 @@ The passages below are among those most often cited in accounts of the early chu
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
-- The Apostolic Fathers
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [History of Christianity](/church-history/history-of-christianity/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
+- The Apostolic Fathers
 
 ## Selected Bibliography
 

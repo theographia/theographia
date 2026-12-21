@@ -6,9 +6,11 @@ id: "THG-0250"
 
 ## Quick Summary
 
-The Council of Ephesus, held in the summer of 431 in the city of Ephesus on the coast of Asia Minor, is counted as the third ecumenical council by the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, and the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches. It dealt with the teaching of Nestorius, the bishop of Constantinople, whom his opponents understood to separate the divine and the human in Christ so sharply that Mary could not be called *Theotokos*, the "God-bearer." Under the leadership of Cyril, the bishop of Alexandria, the council deposed Nestorius and approved Cyril's account of the unity of Christ.[^kelly-ecd][^davis-councils]
+In the summer of 431 two rival councils met in Ephesus at the same time, one deposing Nestorius, the bishop of Constantinople, and the other deposing his chief opponent, Cyril of Alexandria. Nestorius wrote late in life that he had never taught what he was condemned for, and historians still discuss what he did teach.
 
-The council was marked by rivalry and disorder, with two rival assemblies meeting in the same city, and it was followed by a reconciliation in 433, the Formula of Union. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), which lay outside the Roman Empire, did not accept the condemnation of Nestorius and has remained separate from the churches that did. This article describes the dispute, the events of the council, its decisions and their meaning, and how historians and the churches now assess it. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
+The Council of Ephesus, held in the city of Ephesus on the coast of Asia Minor, is counted as the third ecumenical council (a council of bishops meant to speak for the whole church) by the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, and the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches. It dealt with the teaching of Nestorius, the bishop of Constantinople, whom his opponents understood to separate the divine and the human in Christ so sharply that Mary could not be called *Theotokos*, the "God-bearer." Under the leadership of Cyril, the bishop of Alexandria, the council deposed Nestorius and approved Cyril's account of the unity of Christ.[^kelly-ecd][^davis-councils]
+
+The council was marked by rivalry and disorder, and it was followed by a reconciliation in 433, the Formula of Union. The [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), which lay outside the Roman Empire, did not accept the condemnation of Nestorius and has remained separate from the churches that did. This article describes the dispute, the events of the council, its decisions and their meaning, and how historians and the churches now assess it. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
 
 ## Core Concepts
 
@@ -44,7 +46,7 @@ The proceedings at Ephesus were not those of a calm assembly, and the scholars w
 
 - **Approval of Cyril's letter.** The council approved Cyril's second letter to Nestorius, which affirms that the Word united human nature to himself in his person, and that the Virgin may be called *Theotokos* because she bore the Word made flesh. The council did not issue a separate definition of the title, and the churches that count it as ecumenical understand it as affirming the title.[^percival-councils][^davis-councils]
 - **The condemnation of Nestorius.** The council deposed him and condemned the teaching attributed to him.
-- **The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) as the norm.** One canon forbade the composition of another creed, and it has later been cited in the debates between East and West about the *Filioque*, for which see Creeds of the Early Church and [Trinity](/systematic-theology/trinity/).
+- **The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) as the norm.** One canon forbade the composition of another creed, and it has later been cited in the debates between East and West about the *Filioque* (the phrase "and from the Son," which the Western church added to the Creed's statement that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father), for which see Creeds of the Early Church and [Trinity](/systematic-theology/trinity/).
 - **Pelagianism.** The council also dealt with the followers of Pelagius, and it condemned the teaching of Caelestius, a follower of Pelagius who had come to the East. The question of [grace](/systematic-theology/grace/) and free will is treated in Grace.
 - **Other canons.** It confirmed the independence of the church of Cyprus from the see of Antioch.[^percival-councils]
 
@@ -69,6 +71,10 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 2. **Politics and doctrine.** How far the council was shaped by the rivalry of Alexandria and Constantinople and by the emperor's wishes, and how far by the theological questions, is disputed.
 3. **The meaning of the title.** Churches that accept *Theotokos* explain it in different ways, as a safeguard for the doctrine of Christ, as an expression of devotion, or both.
 4. **Was the division necessary?** Modern dialogues between the Church of the East and the Catholic and Orthodox churches have raised the question of how far the separation arose from differences of language and politics, and how far from differences of faith.
+
+### Where things stand
+
+The churches that count Ephesus as ecumenical agree that Christ is one person and that Mary may be called *Theotokos* as a way of confessing who her son is. They still discuss what Nestorius himself taught, how far politics shaped the council, and whether the division with the Church of the East was necessary. The question matters because the 1994 declaration between the Catholic Church and the Assyrian Church of the East suggests that a separation lasting centuries may have rested partly on language and politics.
 
 ## Historical Context
 
@@ -97,6 +103,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Trinity](/systematic-theology/trinity/)
 - [Christology](/systematic-theology/christology/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
 
 ## Selected Bibliography
 

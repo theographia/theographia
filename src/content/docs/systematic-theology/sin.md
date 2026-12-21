@@ -6,9 +6,11 @@ id: "THG-0114"
 
 ## Quick Summary
 
+Christians agree that all human beings sin and that God forgives sin in Christ, but the churches differ on whether human beings inherit the guilt of Adam's sin or only its effects. The discussion has long turned on the last words of Romans 5:12, which the Latin Bible that [Augustine](/historical-figures-and-councils/augustine-of-hippo/) read rendered in a way that he understood as saying that all sinned "in" Adam, while the Greek is now generally translated as "because all sinned" (Romans 5:12, BSB).
+
 In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some [New Testament](/biblical-studies/new-testament/) writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people, against oneself, and against [creation](/systematic-theology/creation/).
 
-The major traditions agree that all human beings sin, that sin has damaged human life and is the root of death and alienation, and that God forgives sin in Christ. They differ on how sin is passed on from Adam, on how far it damages the human will, on how to classify the gravity of sins, and on how forgiveness is received. Jewish and Muslim teaching also treats sin as a serious matter, and Jewish tradition does not teach that sin is inherited in the way that most Christian churches have taught.
+The major traditions also agree that sin has damaged human life and is the root of death and alienation. They differ on how sin is passed on from Adam, on how far it damages the human will, on how to classify the gravity of sins, and on how forgiveness is received. Jewish and Muslim teaching also treats sin as a serious matter, and Jewish tradition does not teach that sin is inherited in the way that most Christian churches have taught.
 
 This article describes the biblical language, the main concepts, the history, and the positions of the traditions. It builds on [Theological Anthropology](/systematic-theology/theological-anthropology/). The inheritance of sin is treated in the planned articles on The Fall of Humanity and Original Sin, and the remedy for sin in the articles on the [Atonement](/systematic-theology/atonement/), [Grace](/systematic-theology/grace/), and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
@@ -18,25 +20,13 @@ This article describes the biblical language, the main concepts, the history, an
 
 The Bible uses many words for sin, and they bring out different aspects of it. In the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), the commonest root, *chata'*, is used for missing a mark or a way, and by extension for wrongdoing. Another word, *pesha'*, means a transgression or a rebellion, and *'avon* means iniquity or guilt and its consequences. Wrongdoing is also described as uncleanness, as idolatry, and as breaking the [covenant](/biblical-studies/covenant-in-the-bible/). In the New Testament, the commonest Greek word is *hamartia*, which is often explained as "missing the mark," and others include *parabasis* (transgression), *anomia* (lawlessness), and *adikia* (unrighteousness). Scholars caution that the meaning of a word is set by how it is used and not only by its root, and so these meanings should be treated as aids to understanding and not as definitions.
 
-The Bible presents sin in several ways. It is disobedience to a command, as in the account of the first human beings:
-
-> When the woman saw that the tree was good for food and pleasing to the eyes, and that it was desirable for obtaining wisdom, she took the fruit and ate it. She also gave some to her husband who was with her, and he ate it.
->
-> Genesis 3:6 (BSB)
-
-It is universal:
-
-> for all have sinned and fall short of the glory of God,
->
-> Romans 3:23 (BSB)
-
-It is a matter of the heart, as [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) teaches in the Gospel of Mark when he says that evil comes from within a person, and a matter of the whole of life. It is, above all, an offense against God, as the penitent speaker in the Psalms confesses:
+The Bible presents sin in several ways. It is disobedience to a command, as in the account of the first human beings (Genesis 3:6). It is universal (Romans 3:23). It is a matter of the heart, as [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) teaches in the Gospel of Mark when he says that evil comes from within a person, and a matter of the whole of life. It is, above all, an offense against God, as the penitent speaker in the Psalms confesses:
 
 > For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge. Surely I was brought forth in iniquity; I was sinful when my mother conceived me.
 >
 > Psalm 51:3-5 (BSB)
 
-The last line of this passage has been read in several ways. [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and many later theologians took it as a reference to the sinfulness that every human being has from the beginning of life. Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. The passage is not a settled proof for either side.
+The last line of this passage has been read in several ways. Augustine and many later theologians took it as a reference to the sinfulness that every human being has from the beginning of life. Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. The passage is not a settled proof for either side.
 
 In the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), sin is also described as a power that enters the world and rules over human beings:
 
@@ -102,6 +92,10 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 3. **Whether sin can be overcome in this life.** [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Holiness traditions teach that Christians can be made perfect in love in this life, and other traditions hold that sin remains in believers until death.
 4. **The reality of sin in modern thought.** Some modern writers treat the idea of sin as outdated, and others interpret it in psychological or social terms. Christian theologians reply that the concept names a reality that is obvious in human experience and that it is more than a feeling of guilt.
 
+### Where things stand
+
+The major traditions agree that all human beings sin, that sin has damaged human life, and that forgiveness is given by God on account of Christ and not earned by the penitent. They disagree on how sin is passed on from Adam, on how far it damages the human will, on how to classify sins, and on whether sin can be overcome in this life. The questions matter because they shape how each tradition understands grace and freedom, repentance and confession, and the Christian life.
+
 ## Historical Context
 
 **The Bible and Judaism.** The Hebrew Bible knows the seriousness of sin and the possibility of forgiveness through repentance and sacrifice, and it uses the account of Genesis 3 in a limited way. Jewish thought developed the idea of two impulses in the human heart, the inclination to good and the inclination to evil, which a person must master, and it does not teach that guilt is inherited from Adam. The New Testament proclaims that in Christ God has dealt with sin, and [Paul's letters](/biblical-studies/pauline-letters/) connect sin with Adam and Christ with the new humanity.[^odcc]
@@ -133,9 +127,9 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Atonement](/systematic-theology/atonement/)
 - [Grace](/systematic-theology/grace/)
+- [New Testament](/biblical-studies/new-testament/)
 - Book of Genesis
 - The Fall of Humanity
-- Original Sin
 
 ## Selected Bibliography
 

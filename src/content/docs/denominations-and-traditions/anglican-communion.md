@@ -6,7 +6,7 @@ id: "THG-0525"
 
 ## Quick Summary
 
-The Anglican Communion is a worldwide family of national and regional churches that descend from the Church of England or are in fellowship with it, and that look to the Archbishop of Canterbury as a focus of unity. Anglicans understand their tradition as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Reformed](/denominations-and-traditions/reformed-christianity/): it keeps the ancient [creeds](/systematic-theology/creeds-of-the-early-church/), the threefold ministry of bishops, priests, and deacons, and a liturgical form of worship, and it accepts the main teachings of the sixteenth-century [Reformation](/church-history/protestant-reformation/).[^sykes-anglicanism][^avis-anglicanism] The churches are bound by shared history, shared worship, and agreed ideals more than by a central authority, and in recent decades they have disagreed sharply about the ordination of women, about sexuality, and about how far the communion can hold together. This article builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [English Reformation](/church-history/english-reformation/).
+The Anglican Communion holds [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Evangelical, and liberal Anglicans together in one family of churches with no central authority to command them, and in recent decades disputes over the ordination of women and over sexuality have tested how far that unity can last. It is a worldwide family of national and regional churches that descend from the Church of England or are in fellowship with it, and that look to the Archbishop of Canterbury as a focus of unity. Anglicans understand their tradition as both Catholic and [Reformed](/denominations-and-traditions/reformed-christianity/): it keeps the ancient [creeds](/systematic-theology/creeds-of-the-early-church/), the threefold ministry of bishops, priests, and deacons, and a liturgical form of worship, and it accepts the main teachings of the sixteenth-century [Reformation](/church-history/protestant-reformation/).[^sykes-anglicanism][^avis-anglicanism] The churches are bound by shared history, shared worship, and agreed ideals more than by a central authority. This article builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [English Reformation](/church-history/english-reformation/).
 
 ## Core Concepts
 
@@ -52,6 +52,10 @@ Anglican churches are governed by bishops, with priests (also called presbyters)
 
 The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it. The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^odcc][^unitatis-redintegratio]
 
+### Where things stand
+
+Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the Supper of the Lord, and a common pattern of worship, and many of them regard the holding together of Catholic, Evangelical, and broad-church strands as characteristic of their tradition. They disagree on the weight of the Thirty-Nine Articles, on the nature of the bishop's office, and, more sharply, on the ordination of women and on sexuality. The communion matters as a test case of whether churches can be bound by shared worship and agreed ideals when they have no body that can make laws for them.
+
 ## Historical Context
 
 **The English church and the Reformation.** The Church of England broke with Rome under Henry VIII in the 1530s, moved in a Protestant direction under Edward VI, returned to obedience to Rome under Mary I, and was established in a settlement under Elizabeth I in 1559 that kept bishops and the Prayer Book. The story is told in [English Reformation](/church-history/english-reformation/), where historians' debates over its pace and character are described.[^haigh-english][^duffy-altars] The seventeenth century brought the Civil War, the abolition of the bishops and the Prayer Book in the 1640s, and their restoration with the monarchy in 1660 and the Prayer Book of 1662. The Puritans and others who could not accept the settlement left the established church or were forced out, and they are discussed in the planned articles on Puritanism and Puritan and Separatist Traditions.[^macculloch-reformation]
@@ -86,12 +90,10 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [English Reformation](/church-history/english-reformation/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
 - Creeds and Confessions
 - Thirty-Nine Articles of Religion
-- Thomas Cranmer
-- Richard Hooker
-- Episcopal Church (United States)
-- Anglican Continuing Churches
 
 ## Selected Bibliography
 

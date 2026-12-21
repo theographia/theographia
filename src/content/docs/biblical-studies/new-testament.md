@@ -6,7 +6,7 @@ id: "THG-0340"
 
 ## Quick Summary
 
-The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of Jesus of Nazareth and to the life and teaching of the first churches. It consists of [four Gospels](/biblical-studies/the-four-gospels/), the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), twenty-one letters, and the book of Revelation.
+The earliest writings in the New Testament are letters, and the [Gospels](/biblical-studies/the-four-gospels/) that open the collection were written some decades after the events they describe. The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of Jesus of Nazareth and to the life and teaching of the first churches. It consists of four Gospels, the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), twenty-one letters, and the book of Revelation.
 
 Christians receive the New Testament as [Scripture](/systematic-theology/scripture-and-its-authority/) alongside the [Old Testament](/biblical-studies/old-testament-hebrew-bible/). Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
 
@@ -42,7 +42,7 @@ The letters were written to be read aloud in congregations and passed from churc
 
 ### Authorship, dating, and sources
 
-The writers of the New Testament books did not always identify themselves, and the ancient titles of the Gospels, for example, do not appear in the text. Traditions have held that the books come from apostles or their associates. Many modern scholars hold that this is true of some books and doubtful or disputed for others. The following are widely discussed.
+The writers of the New Testament books did not always identify themselves, and the ancient titles of the Gospels, for example, do not appear in the text. Traditions have held that the books come from apostles (the first leaders Jesus sent out) or their associates. Many modern scholars hold that this is true of some books and doubtful or disputed for others. The following are widely discussed.
 
 - **Paul's letters.** Many scholars consider Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon to be certainly by Paul. Ephesians, Colossians, and 2 Thessalonians are debated, and the pastoral letters (1 and 2 Timothy and Titus) are disputed by many critical scholars and defended by others. Paul's letters are generally regarded as the earliest writings in the New Testament.
 - **The Synoptic problem.** Why Matthew, Mark, and Luke agree and differ as they do is a long-debated question. A widely held view is that Mark was written first and that Matthew and Luke used it, along with other material. Other solutions have defenders.[^odcc]
@@ -62,7 +62,7 @@ Christian traditions hold that the books were written under the Spirit's inspira
 
 ### Relation to the Old Testament
 
-The New Testament writers continually refer to the Scriptures of Israel, quoting and interpreting them, and their message is told as the fulfillment of Israel's story. The New Testament cannot be understood apart from the Old. Jews do not accept the Christian reading, and the New Testament also reflects disputes between early Christians and other Jews that have been misused, in later centuries, to support hostility toward Jews. Many Many Christian scholars and churches now stress the need to read these texts in their first-century setting.
+The New Testament writers continually refer to the Scriptures of Israel, quoting and interpreting them, and their message is told as the fulfillment of Israel's story. The New Testament cannot be understood apart from the Old. Jews do not accept the Christian reading, and the New Testament also reflects disputes between early Christians and other Jews that have been misused, in later centuries, to support hostility toward Jews. Many Christian scholars and churches now stress the need to read these texts in their first-century setting.
 
 ### Disputed questions
 
@@ -71,9 +71,13 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 3. **Diversity and unity.** Some scholars stress the differences among the New Testament writers, and others stress their common witness.
 4. **Interpretation of difficult texts.** Passages on matters such as divorce, the role of women in the church, wealth and poverty, and the end of the age have been understood in different ways in different traditions.
 
+### Where things stand
+
+Christians and scholars agree that the New Testament is a collection of twenty-seven Greek writings from the first century and perhaps the early second, that its writers refer constantly to the Scriptures of Israel, and that the churches received the collection over several centuries. They differ about the authorship of some books, the reliability of the Gospels as sources for Jesus, and how to read difficult texts. These questions matter because the same writings are received as Scripture by Christians and studied as ancient literature by historians, and each approach asks something different of them.
+
 ## Historical Context
 
-**The world of the New Testament.** The writings arose in the Roman Empire, in the Jewish communities of Judea and Galilee and in cities of the Mediterranean world where Jews and gentiles lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.[^chadwick-early]
+**The world of the New Testament.** The writings arose in the Roman Empire, in the Jewish communities of Judea and Galilee and in cities of the Mediterranean world where Jews and gentiles (non-Jews) lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.[^chadwick-early]
 
 **Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were circulated widely early, as the letter of Paul to the Colossians shows.[^chadwick-early][^metzger-canon]
 
@@ -101,6 +105,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [The Four Gospels](/biblical-studies/the-four-gospels/)
 
 ## Selected Bibliography
 

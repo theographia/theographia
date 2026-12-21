@@ -2619,5 +2619,71 @@
 			"Huguenots",
 			"Huguenot"
 		]
+	},
+	{
+		"term": "Secularization",
+		"definition": "The process by which religion loses influence over public life, institutions and individual belief, especially in modern Europe and North America. Scholars debate how far, how fast and why it has happened, and whether it is a general rule or a regional pattern.",
+		"article": "Modern Christianity (1700–Present)",
+		"varies": true,
+		"match": [
+			"secularization",
+			"secularisation"
+		]
+	},
+	{
+		"term": "Sign and seal",
+		"definition": "A phrase, used especially in Reformed theology, for a sacrament understood as a visible sign of God's promise and a pledge confirming it, rather than a rite that itself produces grace. It draws on Paul's description of circumcision as a seal in Romans 4:11.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"sign and seal",
+			"sign and a seal"
+		]
+	},
+	{
+		"term": "Alien righteousness",
+		"definition": "A phrase associated with Martin Luther for the righteousness of Christ, which is not the believer's own but is credited to the believer by God through faith. Lutheran and Reformed churches teach it as the basis of justification; Catholic teaching holds that God also makes the believer inwardly righteous by grace.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"alien righteousness"
+		]
+	},
+	{
+		"term": "Covenantal nomism",
+		"definition": "A term coined by E. P. Sanders for the pattern he found in Second Temple Judaism: a person enters God's covenant by God's grace, and obeying the law is the way to remain in it. It is central to the New Perspective on Paul, and scholars debate how well it describes Jewish sources.",
+		"article": "Covenant in the Bible",
+		"varies": true,
+		"match": [
+			"covenantal nomism"
+		]
+	},
+	{
+		"term": "Keswick",
+		"definition": "A movement named for an annual convention begun in Keswick, England, in 1875, that teaches a Spirit-filled life of victory over known sin, received by surrender and faith. It shaped evangelical piety and influenced early Pentecostalism, though Wesleyan holiness churches teach sanctification differently.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"Keswick"
+		]
+	},
+	{
+		"term": "Jansenism",
+		"definition": "A seventeenth-century Catholic movement, inspired by the bishop Cornelius Jansen and his book on Augustine, that stressed human sinfulness, the necessity of grace and strict moral discipline. The popes condemned propositions drawn from his work, and the movement was strongest in France.",
+		"article": "Augustine of Hippo",
+		"match": [
+			"Jansenism",
+			"Jansenist",
+			"Jansenists"
+		]
+	},
+	{
+		"term": "Three Chapters",
+		"definition": "Three items condemned by the Second Council of Constantinople (553): the person and writings of Theodore of Mopsuestia, certain writings of Theodoret of Cyrus, and a letter of Ibas of Edessa. The emperor Justinian sought to reconcile opponents of Chalcedon, and many Western churchmen resisted the condemnation.",
+		"article": "Ecumenical Councils",
+		"match": [
+			"Three Chapters",
+			"three chapters"
+		]
 	}
 ]

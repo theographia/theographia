@@ -6,6 +6,8 @@ id: "THG-0048"
 
 ## Quick Summary
 
+[Jesus](/historical-figures-and-councils/jesus-of-nazareth/) tells his hearers that not one sparrow falls to the ground apart from the will of the Father, and Joseph says of those who intended him harm that God intended it for good. Such texts lie behind the doctrine of providence, which has been tested by events such as the earthquake of Lisbon in 1755, when the question of how a good God could govern a world with such disasters was raised in an acute form.
+
 In Christian teaching, providence is God's continuing care for and rule over the world that he has made. The English word comes from the Latin *providentia*, "foresight," and it translates the Greek *pronoia*, which was a word of Greek philosophy before Christians used it. Christians hold that God does not create the world and then leave it, but sustains every creature, acts in the course of events, and guides all things toward the end that he intends.
 
 All the major traditions confess the doctrine, and they describe it differently. The main questions are how God's action in the world relates to the ordinary causes that operate in it, how God's rule relates to human freedom, whether God foreknows and wills every event or leaves some events open, and how God can be said to govern a world in which there is great suffering and evil. The last of these questions is treated in the planned article on The Problem of Evil and Theodicy.
@@ -16,7 +18,7 @@ This article describes the biblical basis, the main terms, the history, and the 
 
 ### Providence in the Bible
 
-The word "providence" is not a common biblical term. The teaching rests on the many passages in which God is said to care for creatures, to rule over nations, and to bring about his purposes through human actions. Several are central. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) speaks of the Father's care for the least of creatures:
+The word "providence" is not a common biblical term. The teaching rests on the many passages in which God is said to care for creatures, to rule over nations, and to bring about his purposes through human actions. Several are central. Jesus speaks of the Father's care for the least of creatures:
 
 > Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father. And even the very hairs of your head are all numbered. So do not be afraid; you are worth more than many sparrows.
 >
@@ -28,35 +30,21 @@ The story of Joseph is often taken as an example of God's work through human act
 >
 > Genesis 50:20 (BSB)
 
-Proverbs sets human planning alongside divine direction:
+Proverbs sets human planning alongside divine direction (Proverbs 16:9).
 
-> A man’s heart plans his course, but the LORD determines his steps.
->
-> Proverbs 16:9 (BSB)
-
-[Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of God's purpose in the lives of believers and in the whole of history:
-
-> And we know that God works all things together for the good of those who love Him, who are called according to His purpose.
->
-> Romans 8:28 (BSB)
-
-> In Him we were also chosen as God’s own, having been predestined according to the plan of Him who works out everything by the counsel of His will,
->
-> Ephesians 1:11 (BSB)
+[Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of God's purpose in the lives of believers and in the whole of history (Romans 8:28; Ephesians 1:11).
 
 Other passages, such as the Psalms that praise God for sustaining the creatures, the Book of Daniel with its account of God's rule over kingdoms, and the Book of Job with its questions about God's ways, bear on the same teaching. Christians read these texts differently. Romans 8:28 is translated and understood in more than one way, and the passages on [predestination](/systematic-theology/election-and-predestination/) are interpreted differently by the [Reformed](/denominations-and-traditions/reformed-christianity/), [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and Arminian traditions.
 
 ### Terms and distinctions
 
-The tradition has developed a vocabulary that different churches use in different ways.
+The tradition has developed a vocabulary that different churches use in different ways. The terms below are the ones that recur later in the article.
 
 - **Preservation (or conservation).** God keeps creatures in being at every moment. Most traditions hold that creation depends on God not only for its beginning but for its continuing existence.
 - **Concurrence (or cooperation).** God acts together with created causes in each event, so that the event is wholly the act of the creature and wholly the act of God, in different respects. Thomas Aquinas and many later Catholic and [Protestant](/denominations-and-traditions/protestant-christianity/) theologians taught this in different forms. It is rejected or qualified by some theologians who think it makes God too directly the cause of every act.
-- **Governance.** God directs all things to the ends that he has chosen.
 - **General and special providence.** General providence is God's care of the world as a whole, and special providence is God's particular care for persons, for [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and for his people.
 - **Primary and secondary causes.** A tradition going back to the medieval scholastics distinguishes God as the first cause from the created causes through which he acts. The terms are used to say that God's action does not replace the ordinary working of nature and of human choice.
 - **Permission.** Many theologians say that God permits some things that he does not will in the same way that he wills the good. The meaning of permission is disputed.
-- **Miracle.** An act of God that goes beyond or against the usual course of nature, which most traditions distinguish from God's ordinary providence, though some say that all events are equally God's work.
 
 ### Positions in the churches
 
@@ -82,6 +70,10 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 2. **Foreknowledge.** Whether God knows what free creatures will do and how that knowledge is related to his will is discussed in the planned article on God's Decree and Contingency.
 3. **Providence and divine sovereignty.** The relation is discussed in the planned article on Divine Sovereignty.
 4. **God's action in nature.** Whether God acts in particular events or only sustains the whole is debated, as is the relation of providence to the sciences.
+
+### Where things stand
+
+All the major traditions confess that God sustains the world and guides it toward the end that he intends, and the Catholic, Lutheran, and Reformed traditions agree that God is not the author of sin. They differ on how God's action relates to created causes and to human freedom, on whether God determines every event or sets bounds within which creatures act, and on how God can govern a world with great suffering and evil. The doctrine matters because it underlies Christian trust and prayer, and because disasters such as the Lisbon earthquake have raised its hardest question in an acute form.
 
 ## Historical Context
 
@@ -113,9 +105,10 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Doctrine of God](/systematic-theology/doctrine-of-god/)
 - [Creation](/systematic-theology/creation/)
 - [Grace](/systematic-theology/grace/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
 - The Problem of Evil and Theodicy
 - God's Decree and Contingency
-- Divine Sovereignty
 
 ## Selected Bibliography
 

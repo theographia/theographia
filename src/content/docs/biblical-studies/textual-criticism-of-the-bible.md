@@ -55,7 +55,7 @@ Most variants are unintentional, such as errors of sight or hearing, and some ar
 - **Acts 8:37.** The eunuch's profession of faith appears in some later Greek manuscripts and in Latin witnesses but not in the earliest Greek ones, and most modern translations omit it or place it in a note.
 - **The "Western" text of Acts.** Codex Bezae and some versions give a form of Acts that is noticeably longer and differs in many details; scholars disagree about whether it is a later expansion or has some claim to an earlier form of the text.
 
-The article does not quote these passages, and readers can see how a particular translation treats them in its notes.[^metzger-text]
+The two endings of Mark show what is at stake when the manuscripts differ. In the shorter form, which stops at 16:8, three women go to the tomb, find the stone rolled away, and are told by a young man in a white robe that Jesus has risen and that the disciples are to go to Galilee, where they will see him. The women run away trembling and bewildered, and in their fear they say nothing to anyone. The longer form continues with scenes of the risen Jesus appearing to Mary Magdalene, to two disciples on a country road, and to the Eleven, whom he rebukes for their unbelief. It then gives a commission to preach the gospel to every creature, with signs said to accompany believers, including the handling of snakes and the drinking of poison without harm, and ends with Jesus taken up into heaven and the disciples preaching everywhere. The first ending leaves the story open on fear and silence, and the second closes it with appearances, a mission, and an ascension. Readers can see how a particular translation treats the other passages in its notes, and this article does not quote them.[^metzger-text]
 
 ### Principles of evaluation
 
@@ -76,6 +76,10 @@ Translations differ in their choices. Most modern translations are based on crit
 2. **What the goal of the discipline is.** Some critics hold that the aim is the earliest recoverable text, which may be a later form than the original composition, and others hold that the aim should be the "original" text. Some also study the text as it was read and used in particular communities.
 3. **The Old Testament.** The fact that different forms of some books existed, as the Dead Sea Scrolls show, has raised questions about what "the original text" means for the Hebrew Bible and which form is to be translated.
 4. **The effect on doctrine.** Scholars generally agree that most variants do not affect any central doctrine, though they differ on the significance of some. Traditions that hold that Scripture is without error, and those that do not, give different accounts of the relation between the doctrine and the variants. These positions are discussed in the article on Scripture and Its Authority.
+
+### Where things stand
+
+Textual critics of all traditions agree that the manuscripts differ in many details, that most differences are small and affect no teaching, and that a few, such as the ending of Mark, concern whether a passage belongs in the text. They disagree about which manuscript tradition to prefer, about what counts as the original text, and about how the variants bear on doctrines of Scripture. The work matters because it shows how the Bible reached the present, and why many translations carry notes where the evidence is divided.
 
 ## Historical Context
 
@@ -102,6 +106,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 
 ## Selected Bibliography
 

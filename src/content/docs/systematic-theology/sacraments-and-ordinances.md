@@ -6,7 +6,9 @@ id: "THG-0164"
 
 ## Quick Summary
 
-Sacraments and ordinances are the rites that Christian churches practice in obedience to Christ and as a way of living in the gospel. Baptism and the Lord's Supper, also called the Eucharist or Holy Communion, are practiced by most churches. The word "sacrament" comes from the Latin *sacramentum*, which the early Latin church used to translate the Greek *mysterion*, "mystery." Many [Protestant](/denominations-and-traditions/protestant-christianity/) churches prefer the word "ordinance," to stress that these rites were ordained or commanded by Christ and are acts of obedience.
+Most Christians baptize and share bread and wine in obedience to Christ, yet churches have divided over what happens in these rites, and the question of what is present in the Lord's Supper has been one of the main points of division. Even the name is contested: many [Protestant](/denominations-and-traditions/protestant-christianity/) churches prefer the word "ordinance" to "sacrament," to stress that Christ ordained or commanded the rites and that they are acts of obedience.
+
+Sacraments and ordinances are the rites that Christian churches practice in obedience to Christ and as a way of living in the gospel. Baptism and the Lord's Supper, also called the Eucharist or Holy Communion, are practiced by most churches. The word "sacrament" comes from the Latin *sacramentum*, which the early Latin church used to translate the Greek *mysterion*, "mystery."
 
 Most churches hold that baptism and the Lord's Supper were given by Christ and are important for Christian life. The exceptions are a few groups, such as the Quakers and the [Salvation](/systematic-theology/salvation-soteriology/) Army, which do not practice the outward rites of baptism and communion and understand the baptism and the supper of the [New Testament](/biblical-studies/new-testament/) as spiritual realities. The churches that do practice them differ on how many such rites there are, on how God acts in them, on who may receive them and who may administer them, and on what is present in the Lord's Supper.
 
@@ -22,17 +24,9 @@ The New Testament speaks of baptism and the Lord's Supper as rites that go back 
 >
 > Matthew 28:19-20 (BSB)
 
-[Paul](/historical-figures-and-councils/paul-the-apostle/) interprets baptism as sharing in the death and resurrection of Christ:
+[Paul](/historical-figures-and-councils/paul-the-apostle/) interprets baptism as sharing in the death and resurrection of Christ (Romans 6:3-4).
 
-> Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life.
->
-> Romans 6:3-4 (BSB)
-
-In the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), Peter links baptism with repentance, forgiveness, and the gift of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/):
-
-> Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.
->
-> Acts 2:38 (BSB)
+In the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), Peter links baptism with repentance, forgiveness, and the gift of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) (Acts 2:38).
 
 Paul also records the words of Jesus at the last supper as a tradition that he received and passed on:
 
@@ -65,8 +59,18 @@ The churches agree that baptism is the rite of entrance into the Christian life,
 
 The churches agree that Christ is present in the Lord's Supper in some way and that the Supper is a means of fellowship with him and with one another. Their accounts of how differ, and this has been one of the main points of division.
 
+The five positions described below can be compared as follows.
+
+| Tradition | How Christ is present | What the rite does |
+| --- | --- | --- |
+| Catholic | The whole substance of the bread and wine is changed into the substance of the body and blood of Christ, while the appearances remain (transubstantiation). | Gives communion with Christ; the Mass is also understood as the re-presentation of Christ's sacrifice. |
+| Eastern Orthodox | The bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy; how is not defined and is held to be a mystery. | Gives communion with Christ in the liturgy, in a manner left undefined. |
+| Lutheran | The body and blood of Christ are truly present "in, with, and under" the bread and wine (the sacramental union), and transubstantiation is rejected. | Gives the body and blood to all who communicate; those without faith receive them to their judgment. |
+| Reformed | Christ is truly present to the believer by the power of the Holy Spirit, who lifts the believer to Christ, but not bodily in the bread and wine (the spiritual presence). | The believer who receives in faith receives Christ; those without faith do not. |
+| Memorial | The Supper is chiefly a remembrance; many hold that Christ is spiritually present among those who gather. | Remembers Christ's death and pledges the believer's faith. |
+
 - **Catholic teaching.** The bread and wine become the body and blood of Christ in the Eucharist. The Fourth Lateran Council (1215) used the term transubstantiation, and the Council of Trent taught that the whole substance of the bread and wine is changed into the substance of the body and blood of Christ while the appearances remain. The Mass is also understood as the re-presentation of the sacrifice of Christ.[^ccc]
-- **Eastern Orthodox teaching.** The Orthodox hold that the bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy, and they have generally declined to define how, describing it as a mystery. Some Orthodox writers and confessions, such as the Confession of Dositheus (1672), use the Greek word *metousiosis* ("change of substance"), which is often translated as transubstantiation, while many Orthodox theologians avoid the scholastic philosophy behind the Western term. The Oriental Orthodox churches and the Church of the East likewise confess that the bread and wine become the body and blood of Christ.[^ware-orthodox]
+- **Eastern Orthodox teaching.** The Orthodox hold that the bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy, and they have generally declined to define how, describing it as a mystery. Some Orthodox writers and confessions, such as the Confession of Dositheus (1672), use the Greek word *metousiosis* ("change of substance"), which is often translated as transubstantiation, while many Orthodox theologians avoid the scholastic philosophy, the method of the medieval Western schools, behind the Western term. The Oriental Orthodox churches and the Church of the East likewise confess that the bread and wine become the body and blood of Christ.[^ware-orthodox]
 - **Lutheran teaching.** Lutherans hold that Christ's body and blood are truly present "in, with, and under" the bread and wine, and are received by all who communicate, including those who come without faith, who receive them to their judgment; this is a point on which Lutherans differ from Reformed teaching. The teaching is often called the sacramental union. They reject transubstantiation.[^book-of-concord]
 - **Reformed teaching.** Reformed churches teach that Christ is truly present to the believer who receives the Supper in faith, by the power of the Holy Spirit, who lifts the believer to Christ, but not bodily in the bread and wine, and that those without faith do not receive him. This is often described as the spiritual presence. [Calvin](/historical-figures-and-councils/john-calvin/) held this view, and it differs from the view of Zwingli.[^calvin-inst-wjk]
 - **Memorial views.** Zwingli and the churches that follow him, including many Baptist and evangelical churches, teach that the Supper is chiefly a remembrance of Christ's death and a pledge of the believer's faith, though many hold that Christ is spiritually present among those who gather.
@@ -83,6 +87,10 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 3. **The place of the sacraments in salvation.** The relation of the sacraments to grace and to faith, as in the articles on Grace and Salvation (Soteriology).
 4. **Open and closed communion.** Who may take part in the Supper, which relates to the unity of the churches.
 5. **Ministry.** Who may preside, and the role of women and the laity.
+
+### Where things stand
+
+Most churches agree that Christ gave baptism and the Lord's Supper, that baptism is the rite of entrance into the Christian life, and that Christ is present in the Supper in some way. They differ on how many such rites there are, on how God acts in them, on who may be baptized, receive communion, and administer the rites, and on what is present in the Supper. The differences matter because the presence of Christ in the Supper has been one of the main points of division among the churches, and because the question of who may share the Supper bears on the unity of the churches.
 
 ## Historical Context
 
@@ -110,10 +118,11 @@ Published articles are linked. The others are planned and are listed by title; t
 
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [New Testament](/biblical-studies/new-testament/)
 - Early Christian Worship and Community
 - Baptism
-- Eucharist (Lord's Supper)
-- Infant Baptism and Believer's Baptism
 
 ## Selected Bibliography
 

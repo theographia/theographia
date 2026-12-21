@@ -6,13 +6,13 @@ id: "THG-0526"
 
 ## Quick Summary
 
-Lutheran Christianity is the family of churches that trace their teaching to [Martin Luther](/historical-figures-and-councils/martin-luther/) and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans teach that sinners are made right with God by [grace](/systematic-theology/grace/) alone, through faith alone, for the sake of Christ, and they hold that God gives this grace through the means of grace: the preaching of the gospel and the [sacraments](/systematic-theology/sacraments-and-ordinances/) of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. This article presents the tradition in its own terms and notes where Lutherans differ among themselves and with others. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
+Lutherans hold that sinners are made right with God by [grace](/systematic-theology/grace/) alone, through faith alone, for the sake of Christ, and later Lutheran writers called this teaching the article by which [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) stands or falls.[^book-of-concord] Lutheran Christianity is the family of churches that trace their teaching to [Martin Luther](/historical-figures-and-councils/martin-luther/) and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans hold that God gives this grace through the means of grace: the preaching of the gospel and the [sacraments](/systematic-theology/sacraments-and-ordinances/) of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. This article presents the tradition in its own terms and notes where Lutherans differ among themselves and with others. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
 
 ## Core Concepts
 
 ### The confessions
 
-Lutherans define their teaching by the documents of the *Book of Concord*. It contains the three ecumenical [creeds](/systematic-theology/creeds-of-the-early-church/) (the Apostles', Nicene, and Athanasian), the Augsburg Confession of 1530 and Melanchthon's *Apology* of it, the Smalcald Articles, the Treatise on the Power and Primacy of the Pope, Luther's Small and Large Catechisms, and the Formula of Concord of 1577.[^book-of-concord] Many Lutheran churches also call the Augsburg Confession, the Small Catechism, or the whole of the *Book of Concord* a "rule" or "norm" for their teaching. Lutherans differ in how they bind their clergy to the confessions. Some churches, such as the Lutheran Church—Missouri Synod, require subscription to all of them because they accurately set out [Scripture](/systematic-theology/scripture-and-its-authority/) (Latin *quia*), while others subscribe only insofar as (*quatenus*) the confessions agree with Scripture. Others, in Europe and in some other churches, have held a looser relation to them.[^gritsch-lutheranism][^kolb-luther] See the planned articles on the Augsburg Confession, the Book of Concord, and Creeds and Confessions.
+Lutherans define their teaching by the documents of the *Book of Concord*. It contains the three ecumenical (held in common by the wider church) [creeds](/systematic-theology/creeds-of-the-early-church/) (the Apostles', Nicene, and Athanasian), the Augsburg Confession of 1530 and Melanchthon's *Apology* of it, the Smalcald Articles, the Treatise on the Power and Primacy of the Pope, Luther's Small and Large Catechisms, and the Formula of Concord of 1577.[^book-of-concord] Many Lutheran churches also call the Augsburg Confession, the Small Catechism, or the whole of the *Book of Concord* a "rule" or "norm" for their teaching. Lutherans differ in how they bind their clergy to the confessions. Some churches, such as the Lutheran Church—Missouri Synod, require subscription to all of them because they accurately set out [Scripture](/systematic-theology/scripture-and-its-authority/) (Latin *quia*), while others subscribe only insofar as (*quatenus*) the confessions agree with Scripture. Others, in Europe and in some other churches, have held a looser relation to them.[^gritsch-lutheranism][^kolb-luther] See the planned articles on the Augsburg Confession, the Book of Concord, and Creeds and Confessions.
 
 ### Justification by faith
 
@@ -22,7 +22,7 @@ The central teaching of the Lutheran tradition is justification by faith. Luther
 >
 > Ephesians 2:8-9 (BSB)
 
-The Smalcald Articles say that nothing in this article may be given up, later Lutheran writers called it the article by which [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) stands or falls, and the confessions teach that good works are the fruit and not the cause of [salvation](/systematic-theology/salvation-soteriology/). The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that justification involves both the forgiveness of [sins](/systematic-theology/sin/) and the renewal of the person by grace.[^ccc] The two traditions argued about this in the sixteenth century, and from the 1960s they held long dialogues; see [Justification](/systematic-theology/justification/) and Grace.[^lohse-luther][^book-of-concord]
+The Smalcald Articles say that nothing in this article may be given up, later Lutheran writers called it the article by which the church stands or falls, and the confessions teach that good works are the fruit and not the cause of [salvation](/systematic-theology/salvation-soteriology/). The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that justification involves both the forgiveness of [sins](/systematic-theology/sin/) and the renewal of the person by grace.[^ccc] The two traditions argued about this in the sixteenth century, and from the 1960s they held long dialogues; see [Justification](/systematic-theology/justification/) and Grace.[^lohse-luther][^book-of-concord]
 
 ### Law and gospel
 
@@ -61,6 +61,10 @@ Lutheran worship has kept much of the shape of the medieval Mass, increasingly i
 
 Lutheran churches have ordained pastors who are called to preach and administer the sacraments. They have different forms of government. In Sweden, Finland, and other Nordic and Baltic countries, the churches kept the office of bishop, and some Lutheran churches elsewhere have bishops, among them the Evangelical Lutheran Church in America, and others are led by presidents and councils, as is the Missouri Synod. Lutherans have held that the ministry of the word is the essential office and that the form of church government is a matter of order that the church may arrange. They have not generally required a succession of bishops going back to the apostles as a mark of the true church, though some Nordic Lutherans value the continuity of their episcopate. The ordination of women has been practiced in many Lutheran churches since the twentieth century and is not accepted in others, among them the Missouri Synod. See Ecclesiology (Doctrine of the Church).[^gritsch-lutheranism][^odcc]
 
+### Where things stand
+
+Lutherans agree that sinners are justified by grace through faith, that God gives faith and forgiveness through the word and the sacraments, and that the confessions are a faithful exposition of Scripture. They differ on how strictly the confessions bind their clergy, on how Scripture is to be understood, on the ordination of women, and on relations with other Christians. The matter is of weight because the doctrine of justification is, for Lutherans, the center of the faith, and it is the point on which dialogue with the Catholic Church has concentrated.
+
 ## Historical Context
 
 **Orthodoxy and Pietism.** In the century after Luther's death, Lutheran theologians such as Martin Chemnitz and Johann Gerhard built the doctrine of the confessions into a careful [systematic theology](/systematic-theology/systematic-theology/), a period often called Lutheran orthodoxy. From the later seventeenth century the movement of Pietism, associated with Philipp Jakob Spener and August Hermann Francke, stressed personal faith, Bible study in small groups, and holy living, and it shaped Lutheran life and missions. The Enlightenment brought rationalism and biblical criticism, and in the nineteenth century a confessional revival returned many Lutherans to the *Book of Concord*.[^gritsch-lutheranism][^macculloch-reformation]
@@ -93,10 +97,10 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
+- [Christian Ethics](/systematic-theology/christian-ethics/)
+- [Martin Luther](/historical-figures-and-councils/martin-luther/)
 - Creeds and Confessions
 - Evangelical Lutheran Church in America
-- Lutheran Church—Missouri Synod
-- Confessional Lutheran Traditions
 
 ## Selected Bibliography
 

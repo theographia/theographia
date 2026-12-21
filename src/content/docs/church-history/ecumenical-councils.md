@@ -6,9 +6,11 @@ id: "THG-0246"
 
 ## Quick Summary
 
+Christians still disagree about how many ecumenical councils there have been: the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) counts twenty-one, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches seven, the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches three, and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) two. The difference turns on who has authority to speak for the whole church, a question the councils raised from the start.
+
 An ecumenical council is an assembly of bishops from the whole church that meets to decide matters of doctrine and discipline. The word "ecumenical" comes from the Greek *oikoumene*, "the inhabited world," which at the time of the early councils meant chiefly the Roman Empire. The first such council met at Nicaea in 325, and the councils of the following centuries produced the statements of faith, notably the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), that underlie the later creeds, as described in the article on Creeds of the Early Church.
 
-The churches do not agree on which councils are ecumenical. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) counts twenty-one, from Nicaea (325) to the Second Vatican Council (1962-1965). The [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches accept seven, the councils of the first eight centuries. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches accept three, and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) two.[^odcc][^ware-orthodox] [Protestant](/denominations-and-traditions/protestant-christianity/) churches vary, and many give a high place to the first four councils or to the first seven as statements of what [Scripture](/systematic-theology/scripture-and-its-authority/) teaches, while denying that councils have authority in themselves.
+The counts differ by church. The Catholic Church counts twenty-one, from Nicaea (325) to the Second Vatican Council (1962-1965). The Eastern Orthodox churches accept seven, the councils of the first eight centuries. The Oriental Orthodox churches accept three, and the Church of the East two.[^odcc][^ware-orthodox] [Protestant](/denominations-and-traditions/protestant-christianity/) churches vary, and many give a high place to the first four councils or to the first seven as statements of what [Scripture](/systematic-theology/scripture-and-its-authority/) teaches, while denying that councils have authority in themselves.
 
 This article describes the early councils, the later councils, the question of authority, and how historians understand the councils. It builds on [History of Christianity](/church-history/history-of-christianity/) and [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/). The individual councils will have their own articles.
 
@@ -65,6 +67,10 @@ Historians study the councils as events as well as statements of doctrine, and t
 - **Reception over time.** A council was called ecumenical in the end because the churches received it, and some of the early councils were received only after decades of disputes. Some councils that claimed to speak for the whole church were not accepted.
 - **Language and translation.** The disputes were partly over words. Greek and Latin terms such as *ousia*, *hypostasis*, *physis*, and *persona* did not correspond exactly, and some disagreements, notably over Chalcedon, may have turned partly on the meaning of terms. Twentieth-century agreements between the Oriental Orthodox churches and the Catholic and Eastern Orthodox churches have declared that both sides hold the same Christological faith and that the differences lie largely in terminology, while the churches have not all drawn the same conclusion.
 
+### Where things stand
+
+The churches agree that the early councils produced the statements of faith on which the later creeds rest, and that the seven early councils are shared by the Catholic and Eastern Orthodox churches. They differ on the number of ecumenical councils and on what gives a council its authority, whether approval by the pope, reception by the whole church, or agreement with Scripture. The difference matters because it decides which doctrinal statements each church treats as binding.
+
 ## Historical Context
 
 **Before Nicaea.** The earliest Christian councils were local gatherings of bishops. The Council of Jerusalem in Acts 15 was the model, and by the third century, regular synods of bishops were common in the Greek East and in North Africa.
@@ -93,8 +99,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Trinity](/systematic-theology/trinity/)
 - [Christology](/systematic-theology/christology/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
-- First Council of Nicaea (325)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
+- First Council of Nicaea (325)
 - The Great Schism of 1054
 
 ## Selected Bibliography

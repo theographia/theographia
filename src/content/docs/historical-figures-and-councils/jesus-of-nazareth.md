@@ -6,9 +6,11 @@ id: "THG-0586"
 
 ## Quick Summary
 
-Jesus of Nazareth was a Jew of first-century Galilee who taught, gathered followers, and was crucified under the Roman governor Pontius Pilate. Christians confess him as the Messiah (the Christ), the Son of God, and the Lord, who rose from the dead and whose life, death, and resurrection are the center of the gospel. The Christian movement began with the proclamation of these claims, and its Scriptures, worship, and teaching all center on him.
+Historians of many convictions agree that Jesus of Nazareth was baptized by John, taught and healed in Galilee and Judea, and was crucified under the Roman governor Pontius Pilate. They disagree, sometimes sharply, about how much more can be known, about who he was, and about whether he rose from the dead.
 
-Jesus is also studied as a figure of history. Scholars of many convictions use the [Gospels](/biblical-studies/the-four-gospels/), other early Christian writings, and a few non-Christian references to ask what can be known about his life and teaching. There is broad agreement on some points, including that he lived, that he was baptized by John, that he taught and healed in Galilee and Judea, and that he was crucified under Pilate. There is wide disagreement about how much more can be known, about the reliability of the Gospels as sources, and about what the sources show regarding his identity and the resurrection.
+Jesus was a Jew of first-century Galilee who taught and gathered followers. Christians confess him as the Messiah (the Christ), the Son of God, and the Lord, who rose from the dead and whose life, death, and resurrection are the center of the gospel. The Christian movement began with the proclamation of these claims, and its Scriptures, worship, and teaching all center on him.
+
+Jesus is also studied as a figure of history. Scholars use the [Gospels](/biblical-studies/the-four-gospels/), other early Christian writings, and a few non-Christian references to ask what can be known about his life and teaching, and they differ about the reliability of the Gospels as sources.
 
 Jews and Muslims also have views of Jesus that differ from the Christian view. This article describes what Christians hold, what historians can say by their own methods, and where the main questions lie. It builds on The Four Gospels and [New Testament](/biblical-studies/new-testament/).
 
@@ -23,12 +25,12 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
   >
   > 1 Corinthians 15:3-5 (BSB)
 
-- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers. Most historians take these to confirm that he lived and was crucified under Pilate, while holding that they add little else.[^odcc]
+- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers. The Roman historian Tacitus, writing about AD 116, says that "Christus" was executed under Tiberius by Pontius Pilate. The Jewish historian Josephus mentions Jesus in two passages of his *Antiquities*, one of which most scholars think contains later Christian additions. Most historians take these writers to confirm that Jesus lived and was crucified under Pilate, while holding that they add little else.[^odcc]
 - **Other early Christian writings.** Writings outside the New Testament, such as the Gospel of Thomas, contain sayings and stories attributed to Jesus. Scholars differ on their historical value.
 
 ### His Jewish setting
 
-Jesus lived in Galilee, in a Jewish world under Roman rule. He taught in synagogues and in the open air, in Aramaic, the common language of the region, and he is presented in the Gospels as appealing to the Law and the Prophets and as engaging in debate with other Jewish teachers. Understanding the Judaism of his time, with its varied groups, hopes for God's rule, and practices of [Torah](/biblical-studies/pentateuch-torah/) and temple, is regarded by scholars of all traditions as essential for reading him. The Gospels give no precise dates, and scholars estimate that he was born a few years before the turn of the era and that his ministry began when he was about thirty:
+Jesus lived in Galilee, in a Jewish world under Roman rule. He taught in synagogues and in the open air, in Aramaic, the common language of the region, and he is presented in the Gospels as appealing to the Law and the Prophets and as engaging in debate with other Jewish teachers. The Gospels show him among several Jewish groups. The Pharisees, who emphasized careful observance of the Law and its traditions, appear often as his debating partners. The Sadducees, linked with the priestly leadership and the temple, are reported to have denied the resurrection of the dead (Mark 12:18-27). Scribes were trained interpreters of the Law. The Essenes, who are not named in the Gospels but are described by Josephus and other ancient writers, were a separate movement often connected with the community behind the Dead Sea Scrolls. Understanding the Judaism of his time, with its varied groups, hopes for God's rule, and practices of [Torah](/biblical-studies/pentateuch-torah/) and temple, is regarded by scholars of all traditions as essential for reading him. The Gospels give no precise dates, and scholars estimate that he was born a few years before the turn of the era and that his ministry began when he was about thirty:
 
 > Jesus Himself was about thirty years old when He began His ministry. He was regarded as the son of Joseph, the son of Heli,
 >
@@ -42,7 +44,11 @@ The Gospels present the heart of his message as the announcement that God's king
 >
 > Mark 1:14-15 (BSB)
 
-His teaching is recorded in sayings, parables, and longer discourses, and it includes themes of the kingdom of God, love of God and neighbor, forgiveness, the care of the poor and outcast, and the call to follow him. The Gospels also report healings and exorcisms, which Jesus's followers took as signs of God's reign. Historians generally agree that Jesus was known as a healer and exorcist, and they differ on how to explain these accounts. He gathered a group of disciples, including twelve who are named in the Gospels.
+His teaching is recorded in sayings, parables, and longer discourses, such as the Sermon on the Mount (Matthew 5-7). It includes themes of the kingdom of God, love of God and neighbor, forgiveness, the care of the poor and outcast, and the call to follow him. Much of it is given in parables, short stories drawn from farming, family, and village life. In the Parable of the Sower (Mark 4:1-20) the same seed meets very different soils. In the Good Samaritan (Luke 10:25-37), told in answer to the question "Who is my neighbor?", a Samaritan, a member of a people many Jews regarded with hostility, shows mercy to a wounded traveler after a priest and a Levite have passed by. In the Prodigal Son (Luke 15:11-32), a father welcomes home a younger son who has squandered his inheritance and then goes out to plead with his resentful older son.
+
+The Gospels also report healings and exorcisms, which Jesus's followers took as signs of God's reign. Historians generally agree that Jesus was known as a healer and exorcist, and they differ on how to explain these accounts. He gathered a group of disciples, including twelve who are named in the Gospels, and he ate with tax collectors and others regarded as sinners, which drew criticism (Mark 2:13-17). Conflict over the Sabbath is one example of the disputes the Gospels record. In a synagogue he healed a man with a withered hand on the Sabbath while some Pharisees watched to see whether he would, and the account says that opponents then began to plan how to destroy him (Mark 3:1-6).
+
+The Gospels describe a turn toward Jerusalem. Luke says that Jesus "set his face" to go there (Luke 9:51), and Mark reports that he told the Twelve on the road that he would be handed over and put to death (Mark 10:32-34). The first three Gospels present one journey to the city, at the time of Passover, while John reports several visits. On arriving he entered the temple and drove out those who bought and sold there and overturned the tables of the money changers, an act that the chief priests and scribes are said to have taken as reason to seek his death (Mark 11:15-19). Scholars debate what the action meant, whether a protest against abuses, a prophetic sign of the temple's judgment, or both.
 
 ### Identity
 
@@ -56,7 +62,7 @@ Christians confess that Jesus is the Messiah of Israel and is also the Son of Go
 
 ### Death and resurrection
 
-The Gospels and other sources report that Jesus was arrested in Jerusalem, tried, and crucified under Pilate. Historians widely regard the crucifixion as one of the most certain facts about him. The New Testament presents his death as having saving significance, in his own words about his mission:
+The Gospels report that after a final meal with his disciples, Jesus was betrayed by Judas Iscariot, one of the Twelve, and arrested at night in a garden outside the city (Mark 14:32-50). He was questioned by the high priest and the council (Mark 14:53-65) and then brought before Pilate, who, though the Gospels differ in detail, is said to have sentenced him to crucifixion (Mark 15:1-15; John 18:28-19:16). He was crucified at a place called Golgotha with a notice reading "The King of the Jews," died within hours, and was buried by Joseph of Arimathea (Mark 15:22-47). Historians widely regard the crucifixion as one of the most certain facts about him, and they debate the roles of the Jewish authorities and of Pilate in the trial. The New Testament presents his death as having saving significance, in his own words about his mission:
 
 > For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”
 >
@@ -72,7 +78,7 @@ Christians hold that God raised Jesus from the dead on the third day and that he
 
 ### The quest for the historical Jesus
 
-Since the eighteenth century, scholars have attempted to recover the "historical Jesus" by critical study of the Gospels. This work is often described in "quests." The first quest, in the nineteenth century, produced many portraits and was criticized by Albert Schweitzer for reflecting the writers' own ideals. A second quest began in the middle of the twentieth century, and a "third quest" in recent decades has put more weight on Jesus's Jewish context. Scholars use criteria such as multiple attestation and dissimilarity or embarrassment to judge which sayings and events are likely to go back to Jesus, and these criteria are themselves debated. The resulting portraits differ: some describe an apocalyptic prophet, some a teacher of wisdom, some a social reformer, and others combine features.[^odcc]
+Since the eighteenth century, scholars have attempted to recover the "historical Jesus" by critical study of the Gospels, a work often described in "quests." The first quest, in the nineteenth century, produced many portraits and was criticized by Albert Schweitzer for reflecting the writers' own ideals. A second quest began in the middle of the twentieth century, and a "third quest" has put more weight on Jesus's Jewish context. Scholars use criteria such as multiple attestation and embarrassment to judge which sayings and events likely go back to Jesus, and the criteria are themselves debated. The resulting portraits differ: an apocalyptic prophet, a teacher of wisdom, a social reformer, or a combination.[^odcc]
 
 ### Disputed questions
 
@@ -81,6 +87,10 @@ Since the eighteenth century, scholars have attempted to recover the "historical
 3. **Date and details.** The year of his birth and the year of his death are estimated by scholars, and the estimates vary by a few years.
 4. **Miracles and the resurrection.** Whether these can be treated as historical events depends partly on one's view of the possibility of divine action, and scholars of different convictions disagree.
 5. **Relation to Judaism.** The degree to which Jesus's teaching was in continuity with or critical of the Judaism of his time is discussed.
+
+### Where things stand
+
+Historians of many convictions agree that Jesus lived, was baptized by John, taught and healed, and was crucified under Pilate, and that his Jewish setting is essential for reading him. They remain divided over the reliability of the Gospels, over what Jesus said about himself, and over miracles and the resurrection, questions that depend partly on one's view of divine action. These questions matter because Christian faith rests on claims about him that historical method alone cannot settle.
 
 ## Historical Context
 
@@ -96,14 +106,24 @@ The passages below are among those most often cited in accounts of Jesus. Verses
 
 - **Luke 3:23.** The beginning of his ministry at about the age of thirty.
 - **Mark 1:14-15.** The proclamation of the kingdom of God.
+- **Mark 3:1-6.** Healing on the Sabbath and the plot against him.
+- **Luke 10:25-37.** The Parable of the Good Samaritan.
+- **Luke 15:11-32.** The Parable of the Prodigal Son.
+- **Mark 11:15-19.** The action in the temple.
 - **Matthew 16:15-16.** Peter's confession of Jesus as the Christ.
 - **Mark 10:45.** The Son of Man gives his life as a ransom.
+- **Mark 14:32-15:47.** The arrest, trial, crucifixion, and burial.
 - **1 Corinthians 15:3-5.** The early summary of the gospel.
 
 ## Related Articles
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
+- [The Four Gospels](/biblical-studies/the-four-gospels/)
+- [Christology](/systematic-theology/christology/)
+- [Incarnation](/systematic-theology/incarnation/)
+- [Atonement](/systematic-theology/atonement/)
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [New Testament](/biblical-studies/new-testament/)
 

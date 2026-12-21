@@ -6,6 +6,8 @@ id: "THG-0208"
 
 ## Quick Summary
 
+Christians across the major traditions agree that love of God and neighbor is the center of the moral life, yet they have long divided over what that love requires in war, wealth, sexuality, and the taking of life. The study of how they reason about such questions is Christian ethics.
+
 Christian ethics is the study of how Christians understand the good life and right action in the light of faith in God. It asks what God requires, how [Scripture](/systematic-theology/scripture-and-its-authority/) and the church's tradition guide conduct, how reason and conscience are used, and how the moral life is related to [grace](/systematic-theology/grace/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the world.
 
 The major Christian traditions teach that the moral life is a response to what God has done in Christ, and that love of God and neighbor is its center. They differ on the sources of moral knowledge, on the place of natural law and reason alongside Scripture, on how rules, virtues, and consequences are to be weighed, and on particular questions that divide Christians, such as war, wealth, sexuality, and the taking of life. This article describes the sources and approaches and does not argue for a position on the contested questions.
@@ -16,11 +18,7 @@ It builds on [Christian Theology](/systematic-theology/christian-theology/).
 
 ### Biblical sources
 
-The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) gives the law, including the Ten Commandments, which begin with a statement of who God is and what he has done.
-
-> And God spoke all these words: “I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. You shall have no other gods before Me.
->
-> Exodus 20:1-3 (BSB)
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) gives the law, including the Ten Commandments, which begin with a statement of who God is and what he has done. See Exodus 20:1-3.
 
 The prophets summarize what God asks in terms of justice and humility.
 
@@ -34,17 +32,9 @@ In the [Gospels](/biblical-studies/the-four-gospels/), [Jesus](/historical-figur
 >
 > Matthew 22:37-40 (BSB)
 
-The Sermon on the Mount, in Matthew 5 to 7, gathers much of Jesus's moral teaching, including his teaching on love of enemies.
+The Sermon on the Mount, in Matthew 5 to 7, gathers much of Jesus's moral teaching, including his teaching on love of enemies. See Matthew 5:43-44.
 
-> You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’ But I tell you, love your enemies and pray for those who persecute you,
->
-> Matthew 5:43-44 (BSB)
-
-The letters of the [New Testament](/biblical-studies/new-testament/) connect the moral life with the gospel. [Paul](/historical-figures-and-councils/paul-the-apostle/), for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person.
-
-> Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship. Do not be conformed to this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what is the good, pleasing, and perfect will of God.
->
-> Romans 12:1-2 (BSB)
+The letters of the [New Testament](/biblical-studies/new-testament/) connect the moral life with the gospel. [Paul](/historical-figures-and-councils/paul-the-apostle/), for example, speaks of conduct as a response to God's mercy and as a transformation of the whole person. See Romans 12:1-2.
 
 ### Approaches to moral reasoning
 
@@ -82,13 +72,17 @@ The traditions have developed teaching on many areas of life. The most discussed
 3. **The place of the church's teaching authority** against the individual conscience.
 4. **How far Christians should seek to shape public life** and by what means.
 
+### Where things stand
+
+The major traditions agree that the moral life answers what God has done in Christ and that love of God and neighbor stands at its center. They differ on the sources of moral knowledge, on natural law beside Scripture, on how rules, virtues, and consequences are weighed, and on questions such as war, wealth, sexuality, and the taking of life. The differences matter because they shape how each tradition understands the relation of grace to conduct and how the church relates to public life.
+
 ## Historical Context
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.[^chadwick-early]
 
 **Augustine and the [Middle Ages](/church-history/medieval-christianity/).** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
 
-**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
 
 **The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.[^odcc]
 
@@ -106,6 +100,11 @@ The passages below are among those most often cited in Christian ethics. Verses 
 
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Grace](/systematic-theology/grace/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - Sermon on the Mount
 - Christian Social Teaching
 

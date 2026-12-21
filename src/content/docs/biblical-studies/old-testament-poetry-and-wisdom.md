@@ -6,7 +6,7 @@ id: "THG-0390"
 
 ## Quick Summary
 
-The poetry and wisdom books are the part of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) that speaks most directly in the language of prayer, reflection, and instruction. In the usual Christian arrangement they are Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs, with Lamentations often placed beside [the prophets](/biblical-studies/old-testament-prophets/). In the Hebrew Bible all of them belong to the third division, the Writings (*Ketuvim*). Poetry is not confined to these books: much of the prophetic literature, and many short songs inside the narratives, are also poetry.
+In these books a good man loses everything and demands an answer from God, a teacher finds that nothing can secure what a person hopes for, and the mourners of a ruined city lament in verse. The poetry and wisdom books are the part of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) that speaks most directly in the language of prayer, reflection, and instruction. In the usual Christian arrangement they are Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs, with Lamentations often placed beside [the prophets](/biblical-studies/old-testament-prophets/). In the Hebrew Bible all of them belong to the third division, the Writings (*Ketuvim*). Poetry is not confined to these books: much of the prophetic literature, and many short songs inside the narratives, are also poetry.
 
 Two things set these books apart. First, they are written in a poetic style whose main feature is not rhyme or fixed meter but the pairing of lines, so that a second line repeats, sharpens, or contrasts with the first. Second, they hold a share of the Old Testament that is less about the story of Israel's history than about human experience before God: praise, grief, doubt, the ordering of daily life, the problem of suffering, and love. The wisdom books in particular reflect a tradition of teaching found across the ancient Near East, which Israel's writers used and reshaped around the belief that wisdom begins with reverence for the LORD.
 
@@ -78,7 +78,7 @@ Readers have taken Job in different ways: as a challenge to the doctrine that su
 
 ### Ecclesiastes
 
-Ecclesiastes presents the words of "the Teacher" (in Hebrew, *Qohelet*), who is identified in the opening verse as a son of David, king in Jerusalem, and who has traditionally been taken to be Solomon. Many modern scholars consider the book to be later and anonymous, written in a form of Hebrew that they date after the exile, and treat the royal identity as a literary device. The book's repeated word is *hebel*, which means breath or vapor, and which the BSB translates as "futility":
+Ecclesiastes presents the words of "the Teacher" (in Hebrew, *Qohelet*), who is identified in the opening verse as a son of David, king in Jerusalem, and who has traditionally been taken to be Solomon. Many modern scholars consider the book to be later and anonymous, written in a form of Hebrew that they date after the exile (the Babylonian exile of the sixth century BC), and treat the royal identity as a literary device. The book's repeated word is *hebel*, which means breath or vapor, and which the BSB translates as "futility":
 
 > “Futility of futilities,” says the Teacher, “futility of futilities! Everything is futile!”
 >
@@ -86,11 +86,17 @@ Ecclesiastes presents the words of "the Teacher" (in Hebrew, *Qohelet*), who is 
 
 The Teacher examines wealth, pleasure, work, and wisdom itself, and finds that none of them can secure what a person hopes for, since death comes to the wise and to the foolish alike. He also recommends enjoying food, work, and companionship as gifts of God. Readers have disagreed about how the book fits together. Some take the Teacher's questioning as the book's own message, others take the closing verses, which urge the fear of God and the keeping of his commandments, as the editor's conclusion that frames the rest, and others read the whole book as one voice that holds doubt and faith together.
 
-### The Song of Songs and Lamentations
+### The Song of Songs
 
 The Song of Songs is a collection of love poems, spoken by a woman and a man and by a chorus, and it celebrates desire and union in the language of gardens, spices, and the countryside. Its references to God, if there are any, are open to doubt. Readers of both faiths have long held that it is about more than human love. Jewish interpretation, from the early centuries, read the poem as a picture of the love between God and Israel, and it is read in synagogues at Passover. Christian interpreters from Origen onward read it as a picture of Christ and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) or of Christ and the soul, and Bernard of Clairvaux in the twelfth century preached a series of sermons on it. Many modern readers take the poems first as love poetry about human lovers and hold that this is compatible with a further, theological reading. Different traditions put these two kinds of reading in different relations.[^jewish-study-bible]
 
+### Lamentations
+
 Lamentations is a set of five poems, four of them acrostics, that mourn the destruction of Jerusalem by the Babylonians in 586 BC. It is Jewish custom to read it on the ninth of Av, the day of mourning for the destruction of both temples. It joins the lament psalms in showing that grief and protest have a place in the faith of Israel.
+
+### Where things stand
+
+Readers agree that these books are written largely in poetry built on paired lines, and that they speak of human experience before God in praise, grief, doubt, instruction, and love. They differ on how the books fit together, as with Ecclesiastes and Job, and on whether the Song of Songs is first about human love or about God and his people. The books matter because they show that grief and protest, as well as praise and trust, have a place in the faith of Israel.
 
 ## Historical Context
 
@@ -134,9 +140,9 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Old Testament Prophets](/biblical-studies/old-testament-prophets/)
 - [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)
+- [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)
 - Messianic Expectations in Second Temple Judaism
 - Biblical Literary Genres
-- The Problem of Evil and Theodicy
 
 ## Selected Bibliography
 

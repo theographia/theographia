@@ -6,17 +6,27 @@ id: "THG-0251"
 
 ## Quick Summary
 
-The Council of Chalcedon, held in 451 in the city of Chalcedon across the Bosporus from Constantinople, is counted as the fourth ecumenical council by the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, and the churches of [the Reformation](/church-history/protestant-reformation/). It issued a Definition of the faith that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is one person, fully God and fully human, "in two natures," which are joined without confusion, change, division, or separation. The Definition drew on the letters of Cyril of Alexandria and on the *Tome* of Pope Leo I.[^kelly-ecd][^davis-councils]
+In 449 a council at Ephesus restored a condemned monastic leader and deposed the patriarch of Constantinople, and two years later the Council of Chalcedon met to settle the matter. Its Definition of who Christ is is still accepted by most Christians, yet the churches that did not accept it have stayed apart from the others for some fifteen centuries.
 
-The council also deposed Dioscorus, the bishop of Alexandria, and it passed canons on church order, among them the canon that raised the standing of the see of Constantinople and that Rome did not accept. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches did not accept the council, and the division between them and the churches that did has lasted for some fifteen centuries, although recent dialogue has narrowed the differences. This article describes what led to the council, what it decided, how it was received, and how its meaning is discussed. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
+The Council of Chalcedon, held in 451 in the city of Chalcedon across the Bosporus from Constantinople, is counted as the fourth ecumenical council (a council of bishops meant to speak for the whole church) by the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, and the churches of [the Reformation](/church-history/protestant-reformation/). It issued a Definition of the faith that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is one person, fully God and fully human, "in two natures," which are joined without confusion, change, division, or separation. The Definition drew on the letters of Cyril of Alexandria and on the *Tome* of Pope Leo I.[^kelly-ecd][^davis-councils]
+
+The council also deposed Dioscorus, the bishop of Alexandria, and it passed canons on church order, among them the canon that raised the standing of the see of Constantinople and that Rome did not accept. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches did not accept the council, although recent dialogue has narrowed the differences. This article describes what led to the council, what it decided, how it was received, and how its meaning is discussed. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
 
 ## Core Concepts
 
 ### The background
 
+The path to the council ran through five dates:
+
+- 431: the [Council of Ephesus](/church-history/council-of-ephesus-431/) condemns the teaching associated with Nestorius.
+- 433: Cyril and John of Antioch agree on the Formula of Union.
+- 448: Flavian condemns Eutyches at a local synod in Constantinople.
+- 449: a second council at Ephesus restores Eutyches and deposes Flavian.
+- 451: the Council of Chalcedon meets, deposes Dioscorus, and issues the Definition.
+
 The councils of Nicaea (325) and Constantinople (381) had confessed that the Son is fully God and of one substance with the Father. The next question was how, in the one Jesus Christ, divinity and humanity are related. The two main schools of theological thought in the East, centered in Alexandria and Antioch, tended to answer in different ways. Alexandrian writers emphasized the unity of Christ, the one Word of God who became flesh. Antiochene writers emphasized that his humanity is real and complete and was not absorbed by his divinity. Historians caution that these are broad tendencies and not fixed parties.[^kelly-ecd][^pelikan-ct1]
 
-At the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/), the teaching associated with Nestorius, the bishop of Constantinople, who was understood to separate the divine and the human in Christ, was condemned under the leadership of Cyril of Alexandria, and the council affirmed that Mary may be called the *Theotokos*, the God-bearer. In 433, Cyril and John of Antioch reached an agreement, called the Formula of Union, which spoke of two natures united in one Christ. Many in both camps were not satisfied.[^kelly-ecd]
+At the Council of Ephesus (431), the teaching associated with Nestorius, the bishop of Constantinople, who was understood to separate the divine and the human in Christ, was condemned under the leadership of Cyril of Alexandria, and the council affirmed that Mary may be called the *Theotokos*, the God-bearer. In 433, Cyril and John of Antioch reached an agreement, called the Formula of Union, which spoke of two natures united in one Christ. Many in both camps were not satisfied.[^kelly-ecd]
 
 The new dispute arose in Constantinople. Eutyches, an elderly monastic leader, who opposed Nestorius, was understood by his opponents to teach that after the union the humanity of Christ was absorbed into the divinity, so that Christ was of one nature, and not of the same nature as other human beings. Flavian, the patriarch of Constantinople, condemned Eutyches at a local synod in 448. The Emperor Theodosius II, who was supported by Dioscorus of Alexandria, called a second council at Ephesus in 449, which restored Eutyches and deposed Flavian, who died soon afterward. Pope Leo I, who had sent a letter to Flavian setting out his view of the matter, known as the *Tome*, did not have it read at the council, and later described the council as a "brigandage" (*latrocinium*), from which the name "Robber Council" comes. The council of 449 is not counted as ecumenical by any church.[^kelly-ecd][^davis-councils][^frend-monophysite]
 
@@ -49,9 +59,7 @@ and the letters that speak of Christ's full divinity and his full humanity toget
 >
 > Colossians 2:9 (BSB)
 
-> For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
->
-> Hebrews 4:15 (BSB)
+See also Hebrews 4:15.
 
 ### The canons
 
@@ -70,11 +78,15 @@ Official dialogues in the twentieth and twenty-first centuries between the Orien
 3. **Was the dispute mostly about words?** Many modern scholars and church dialogues say that the language of "nature" had different senses for different parties. Others hold that real questions about the unity of Christ were at stake.
 4. **Who was at fault for the division?** Church historians of different traditions differ, and the older polemical accounts are now often corrected by shared historical research.
 
+### Where things stand
+
+The churches that accept the Definition agree on its core: Christ is one person, fully God and fully human, and the council did not explain how the two natures are united. The Oriental Orthodox hold that Christ is fully God and fully human as well, and official dialogues have in many cases found the same faith behind different words, but the churches have not been reunited. Whether the Definition was a faithful balance or a product of imperial pressure, and how much of the quarrel was about words, remains open, and the answer shapes how the fifteen-century division is judged.
+
 ## Historical Context
 
 **Before Chalcedon.** The path from Nicaea to Chalcedon is set out above. It cannot be understood without the struggle between the sees of Alexandria and Constantinople for influence, and without the role of the emperors in calling the councils. Cyril of Alexandria had defeated Nestorius, and Dioscorus tried to continue his policy.[^davis-councils][^meyendorff-imperial]
 
-**The aftermath in the East.** The reaction to the council was strong in Palestine, Egypt, and Syria. Monks in Jerusalem rose against the bishop who accepted the Definition, and much of the Egyptian church, which had supported Dioscorus, did not accept his successor, Proterius, who was murdered in Alexandria in 457. For much of the following century the emperors tried to find a formula that would bring back the opponents of Chalcedon. The Emperor Zeno's *Henotikon* (482) avoided the Definition and led to a break between Rome and Constantinople that lasted from 484 to 519. The Emperor Justinian called the Second Council of Constantinople (553) and condemned the "Three Chapters," in an attempt to win over those who rejected Chalcedon, and in the sixth century the opponents of Chalcedon formed their own churches, with separate lines of bishops, which became the Oriental Orthodox churches.[^frend-monophysite][^meyendorff-imperial]
+**The aftermath in the East.** The reaction to the council was strong in Palestine, Egypt, and Syria. Monks in Jerusalem rose against the bishop who accepted the Definition, and much of the Egyptian church, which had supported Dioscorus, did not accept his successor, Proterius, who was murdered in Alexandria in 457. For much of the following century the emperors tried to find a formula that would bring back the opponents of Chalcedon. The Emperor Zeno's *Henotikon* (482) avoided the Definition and led to a break between Rome and Constantinople that lasted from 484 to 519. The Emperor Justinian called the Second Council of Constantinople (553) and condemned the "Three Chapters" (certain writings associated with the school of Antioch), in an attempt to win over those who rejected Chalcedon, and in the sixth century the opponents of Chalcedon formed their own churches, with separate lines of bishops, which became the Oriental Orthodox churches.[^frend-monophysite][^meyendorff-imperial]
 
 **Later councils.** The Third Council of Constantinople (680-681) condemned monothelitism, the teaching that Christ has only one will, and affirmed two wills, in harmony, and it is understood by the Catholic and Eastern Orthodox churches as drawing out the consequences of Chalcedon. See [Ecumenical Councils](/church-history/ecumenical-councils/).[^davis-councils]
 
@@ -95,9 +107,11 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
-- Hypostatic Union
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Trinity](/systematic-theology/trinity/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- Hypostatic Union
 
 ## Selected Bibliography
 

@@ -6,6 +6,8 @@ id: "THG-0113"
 
 ## Quick Summary
 
+Christian theology grounds the dignity of every human life in the teaching that human beings are made in the image of God, a value that does not depend on ability, usefulness, or age. What the image is has been discussed from the [early church](/church-history/early-christianity-first-third-centuries/) to the present, and Christians who agree on the doctrine disagree about its implications.
+
 Theological anthropology is the part of Christian theology that asks what human beings are. It does not use the methods of the human sciences, which study people by observation and experiment, and it takes its starting point from what Christians believe God has said and done. The main claims are that human beings are creatures made by God, that they are made in the image of God, that they are a unity of body and soul, that they are made for relationship with God and with one another, that they have turned away from God in [sin](/systematic-theology/sin/), and that they are renewed in Christ.
 
 All the major traditions share these claims in outline. They differ on how to understand the image of God, on how far the image was damaged by sin, on whether the human person is best described as a composite of body and soul or as a single whole, on how men and women are related to each other, and on how freedom and [grace](/systematic-theology/grace/) are related. Modern science, philosophy, and technology have raised further questions, about evolution, the mind and the brain, and the possibility of artificial persons.
@@ -28,15 +30,11 @@ In the second, the human being is formed from the earth and given life by God:
 >
 > Genesis 2:7 (BSB)
 
-Together, these texts say that human beings belong to the creation, since they are made of the earth and share in its life, and that they are also set apart by their relation to God. The Psalms reflect on this, with wonder at the small place of human beings in the cosmos and at their high calling:
-
-> When I behold Your heavens, the work of Your fingers, the moon and the stars, which You have set in place — what is man that You are mindful of him, or the son of man that You care for him? You made him a little lower than the angels; You crowned him with glory and honor.
->
-> Psalm 8:3-5 (BSB)
+Together, these texts say that human beings belong to the creation, since they are made of the earth and share in its life, and that they are also set apart by their relation to God. The Psalms reflect on this, with wonder at the small place of human beings in the cosmos and at their high calling (Psalm 8:3-5).
 
 ### The image of God
 
-The meaning of the "image of God" has been discussed from the [early church](/church-history/early-christianity-first-third-centuries/) to the present. The [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) says little about it directly, and the interpretations have developed in several directions, which are not mutually exclusive.
+The meaning of the "image of God" has been discussed from the early church to the present. The [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) says little about it directly, and the interpretations have developed in several directions, which are not mutually exclusive.
 
 - **Structural or substantive views.** The image is a quality or capacity in human beings, such as reason, will, or the ability to love. Many of the Fathers and medieval theologians, including [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and Aquinas, held a view of this kind, and located the image chiefly in the human mind, which can know and love God.
 - **Functional views.** The image is the role of ruling and caring for creation on God's behalf, as the context of Genesis 1:26 suggests. Many modern Old Testament scholars favor this, drawing on the ancient Near Eastern background in which a king was called the image of a god.
@@ -91,6 +89,10 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 3. **Technology and enhancement.** Genetic engineering, human enhancement, and artificial intelligence have led theologians to ask what is essential to being human and what limits there should be.
 4. **Gender, sexuality, and identity.** Contemporary debates on these topics are a subject on which Christian traditions have different teaching, and the article on [Christian Ethics](/systematic-theology/christian-ethics/) describes the main positions.
 
+### Where things stand
+
+All the major traditions share the claims that human beings are creatures made by God in his image, made for relationship with God and with one another, turned away from God in sin, and renewed in Christ, and they agree that men and women alike bear the image of God. They differ on what the image is and how far sin damaged it, on whether the person is best described as a composite of body and soul or as a single whole, on the roles of men and women, and on how freedom and grace are related, and modern science, philosophy, and technology have raised further questions. The doctrine matters because it grounds the value of every human life and shapes how Christians understand what is essential to being human.
+
 ## Historical Context
 
 **The Bible and the early church.** The biblical accounts of creation, the Psalms, the [wisdom literature](/biblical-studies/old-testament-poetry-and-wisdom/), and the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), with his contrast of Adam and Christ, are the main sources. The Fathers gave an account of the human being in dialogue with Greek philosophy. Irenaeus saw human beings as created to grow toward God, Gregory of Nyssa wrote a treatise *On the Making of Man*, and Augustine saw in the human mind an image of the Trinity, in memory, understanding, and will.[^kelly-ecd][^pelikan-ct1]
@@ -119,11 +121,10 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Creation](/systematic-theology/creation/)
 - [Christology](/systematic-theology/christology/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
+- [Christian Ethics](/systematic-theology/christian-ethics/)
+- [Sin](/systematic-theology/sin/)
 - Book of Genesis
 - Image of God (Imago Dei)
-- Soul, Spirit, and Body
-- The Fall of Humanity
-- Original Sin
 
 ## Selected Bibliography
 

@@ -6,7 +6,7 @@ id: "THG-0660"
 
 ## Quick Summary
 
-John Calvin (1509-1564) was a French lawyer-trained humanist who became the leading theologian of the [Reformed](/denominations-and-traditions/reformed-christianity/) churches. Driven from France by the persecution of [Protestants](/denominations-and-traditions/protestant-christianity/), he settled in Geneva, where, apart from three years in Strasbourg, he was a pastor, preacher, and writer from 1536 until his death. His *Institutes of the Christian Religion*, which he first published in 1536 and enlarged over some twenty-three years, is one of the major works of Protestant theology, and his commentaries on most of the books of the Bible shaped how generations of Reformed Christians read [Scripture](/systematic-theology/scripture-and-its-authority/).[^gordon-calvin][^mcgrath-calvin-life]
+John Calvin (1509-1564) was urged to stay in Geneva in 1536, ordered out of the city in 1538, and asked to return in 1541, and he held no citizenship there until 1559. In between and afterward, this French lawyer-trained humanist became the leading theologian of the [Reformed](/denominations-and-traditions/reformed-christianity/) churches. Driven from France by the persecution of [Protestants](/denominations-and-traditions/protestant-christianity/), he was a pastor, preacher, and writer in Geneva from 1536 until his death, apart from the three years of exile in Strasbourg. His *Institutes of the Christian Religion*, which he first published in 1536 and enlarged over some twenty-three years, is one of the major works of Protestant theology, and his commentaries on most of the books of the Bible shaped how generations of Reformed Christians read [Scripture](/systematic-theology/scripture-and-its-authority/).[^gordon-calvin][^mcgrath-calvin-life]
 
 Calvin taught the sovereignty of God over all things, the authority of Scripture confirmed by the inner witness of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), [salvation](/systematic-theology/salvation-soteriology/) by [grace](/systematic-theology/grace/) through faith in Christ and union with him, a spiritual presence of Christ in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/), and a church ordered by Scripture. His name is also tied to the teaching of [predestination](/systematic-theology/election-and-predestination/), and to the harsh discipline of Geneva and the execution of Michael Servetus, which are judged very differently by his admirers and critics.
 
@@ -46,7 +46,7 @@ In 1559 Calvin helped to found the Genevan Academy, which trained pastors and te
 
 ### The *Institutes*
 
-Calvin revised the *Institutes* again and again. The Latin editions of 1539, 1543, and 1550 enlarged the text, and the final Latin edition of 1559 organized it in four books, which many readers have seen as following the order of the [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/): God the Creator, God the Redeemer in Christ, the way in which believers receive Christ's grace through the Holy Spirit, and the church and the means by which God draws and keeps believers. A French edition appeared in 1541, and the final French edition in 1560.[^gordon-calvin][^calvin-inst-wjk]
+Calvin kept revising the *Institutes* for the rest of his life, until the short book of 1536 had grown into the four-book edition of 1559 (French, 1560). Many readers have seen its plan as following the order of the [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/): God the Creator, God the Redeemer in Christ, the way in which believers receive Christ's grace through the Holy Spirit, and the church and the means by which God draws and keeps believers.[^gordon-calvin][^calvin-inst-wjk]
 
 ### Main teachings
 
@@ -62,23 +62,13 @@ Scholars describe the main features of Calvin's thought as follows. They also st
 - **Worship.** Calvin wanted worship centered on the preached word, the sacraments, prayer, and the singing of the Psalms by the congregation, and he held that worship should be limited to what Scripture commands or warrants. The Genevan Psalter, to which Calvin contributed, was completed in 1562 and used widely.
 - **Church and state.** Calvin taught that civil government is ordained by God, that Christians should obey it, and that the church and the civil authority have different tasks, though he expected the magistrate to protect true religion. He allowed resistance to a ruler by lesser magistrates acting in their office, while later Reformed writers went further.[^gordon-calvin][^books-culture-calvinism]
 
-Four passages that the Reformed tradition has often used on election, the Supper, and the authority of Scripture:
+One passage that the Reformed tradition has often used on election:
 
 > For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,
 >
 > Ephesians 1:4-5 (BSB)
 
-> For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers. And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified.
->
-> Romans 8:29-30 (BSB)
-
-> Is not the cup of blessing that we bless a participation in the blood of Christ? And is not the bread that we break a participation in the body of Christ?
->
-> 1 Corinthians 10:16 (BSB)
-
-> All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
->
-> 2 Timothy 3:16-17 (BSB)
+Reformed writers have also turned to Romans 8:29-30 on election, 1 Corinthians 10:16 on the Lord's Supper, and 2 Timothy 3:16-17 on the authority of Scripture.
 
 ### Controversies and judgments
 
@@ -101,6 +91,10 @@ Modern historians do not agree with the older picture of Geneva as a "theocracy"
 - **The center of his theology.** Older writers saw predestination as the core of Calvin's thought, while more recent scholars see union with Christ, the knowledge of God, or no single center.
 - **His responsibility for the Servetus case.** Historians weigh Calvin's role against that of the council and of the legal practice of the time.
 - **Geneva's government.** Whether it was a theocracy, a city that disciplined itself, or something in between is still debated.
+
+### Where things stand
+
+Historians agree that Calvin was a pastor, preacher, and commentator of great influence, and that Geneva's council kept control of its courts and government while he held no civil office until his death. They still differ over the date and nature of his conversion, the center of his theology, how far he was responsible for the Servetus case, and whether Geneva was a theocracy. The questions matter because Calvin is judged both as a teacher and as the author of the discipline of Geneva, and because the later movement called Calvinism should not simply be read back into him.
 
 ## Historical Context
 
@@ -132,6 +126,7 @@ Published articles are linked.
 - [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
+- [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
 
 ## Selected Bibliography
 

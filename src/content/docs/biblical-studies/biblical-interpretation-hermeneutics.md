@@ -6,7 +6,7 @@ id: "THG-0342"
 
 ## Quick Summary
 
-Hermeneutics is the theory and practice of interpretation: the study of how a text is to be understood. Biblical hermeneutics asks what the Bible means, how a reader can know, and what difference the reader's own situation makes. Its everyday work is exegesis, the interpretation of particular passages. Its wider questions include how a document written long ago in other languages can speak to a present community, and how the church's reading relates to the work of historians and linguists.
+A letter in the [New Testament](/biblical-studies/new-testament/) itself warns that some parts of [Paul's letters](/biblical-studies/pauline-letters/) are hard to understand and that careless readers twist them, so the question of how to read the Bible well is as old as the Bible. Hermeneutics is the theory and practice of interpretation: the study of how a text is to be understood. Biblical hermeneutics asks what the Bible means, how a reader can know, and what difference the reader's own situation makes. Its everyday work is exegesis, the interpretation of particular passages. Its wider questions include how a document written long ago in other languages can speak to a present community, and how the church's reading relates to the work of historians and linguists.
 
 Jews and Christians have interpreted their Scriptures from very early in the history of the texts, and they have not interpreted them in the same way. Ancient and medieval readers often distinguished several senses of a text, such as a literal sense and various spiritual senses. The Reformers emphasized the plain or literal sense and the clarity of [Scripture](/systematic-theology/scripture-and-its-authority/) on central matters. Modern scholars added the historical, literary, and social study of the text. In the last half-century there has been a lively discussion over the roles of the author, the text, and the reader.
 
@@ -30,10 +30,10 @@ Most accounts of interpretation include several steps, though writers divide the
 2. **Understanding the language.** Interpreters study the vocabulary, grammar, and idiom of the original Hebrew, Aramaic, and Greek, or rely on translations made by those who have. Translations differ in their aims, from close adherence to the form of the original to a freer rendering of its sense, and no translation can reproduce every feature of the original.
 3. **Placing the passage in context.** This means reading it within its paragraph, its book, and its historical and cultural setting.
 4. **Recognizing the genre.** A parable is read differently from a law code, and a psalm differently from a historical narrative.[^fee-stuart]
-5. **Relating the passage to the wider canon.** Traditions that treat the Bible as one book read each passage in relation to the rest of Scripture.
+5. **Relating the passage to the wider canon.** (The canon is the list of books a tradition accepts as Scripture.) Traditions that treat the Bible as one book read each passage in relation to the rest of Scripture.
 6. **Applying the text.** Interpreters in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), as a rule, ask what the text means for faith and life, though traditions differ about how application relates to interpretation.
 
-A well-known [New Testament](/biblical-studies/new-testament/) passage shows the difficulty of understanding the text and the risk of misreading it. The author of 2 Peter, speaking of the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), writes:
+A well-known New Testament passage shows the difficulty of understanding the text and the risk of misreading it. The author of 2 Peter, speaking of the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), writes:
 
 > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
 >
@@ -47,7 +47,7 @@ Jewish and Christian interpreters have often spoken of more than one sense in a 
 - **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the [Middle Ages](/church-history/medieval-christianity/) names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).[^odcc]
 - **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.[^odcc]
 
-The New Testament itself uses several of these. In the letter to the Galatians, Paul describes the stories of Hagar and Sarah in a way that many scholars call an allegory:
+The New Testament itself uses several of these. In the letter to the Galatians, Paul describes the stories of Hagar and Sarah in a way that many scholars call an allegory. A [covenant](/biblical-studies/covenant-in-the-bible/), in the Bible, is a binding agreement between God and a people:
 
 > These things serve as illustrations, for the women represent two covenants. One covenant is from Mount Sinai and bears children into slavery: This is Hagar.
 >
@@ -89,6 +89,10 @@ The letter to Timothy urges care in the teaching of Scripture:
 5. **Contextual readings.** Liberation, feminist, womanist, postcolonial, and other approaches argue that readers' social location affects interpretation and that the Bible should be read with attention to the poor and the marginalized. Their critics ask how such readings are tested against the text. The debate continues and is not settled by this article.
 6. **Applying ancient texts.** Traditions differ about how commands given to Israel or to the [early church](/church-history/early-christianity-first-third-centuries/) apply to later believers, and about which instructions are bound to their time and which are lasting. The discussion of the law of Moses, of the role of women in ministry, and of war and violence are well-known examples, and each has its own article.
 
+### Where things stand
+
+Traditions agree that interpretation needs attention to the words, the genre, and the setting of a passage, and that Scripture has been read in more than one sense from early times. They disagree about who has the authority to interpret, whether a text has one meaning or several, and how far historical criticism and the reader's own situation should shape the reading. These differences matter because they explain why churches that honor the same book can reach different conclusions from it.
+
 ## Historical Context
 
 **Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^odcc]
@@ -119,6 +123,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
 

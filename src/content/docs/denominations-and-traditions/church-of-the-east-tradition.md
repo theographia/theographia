@@ -6,7 +6,7 @@ id: "THG-0507"
 
 ## Quick Summary
 
-The Church of the East is the ancient Christian tradition that grew up in Mesopotamia and Persia, east of the Roman Empire, and carried the faith across Asia as far as India and China. Its language was Syriac, a form of Aramaic, and its theology was formed in the school of Antioch. It did not accept the condemnation of Nestorius at the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/), and so it has stood apart from the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches. At its greatest extent, in the [Middle Ages](/church-history/medieval-christianity/), it was one of the largest Christian bodies in the world, and it was reduced afterwards by war, persecution, and the collapse of its communities, to small groups in the Middle East and in the diaspora.[^moffett-asia1][^macculloch-history]
+A monument erected in the Chinese capital in 781 and inscribed in Chinese and Syriac records the arrival of a Christian missionary named Alopen in 635, and it is a witness to a church that in the [Middle Ages](/church-history/medieval-christianity/) was one of the largest Christian bodies in the world, and that war, persecution, and the collapse of its communities later reduced to small groups in the Middle East and in the diaspora.[^moffett-asia1][^macculloch-history] That church is the Church of the East, the ancient Christian tradition that grew up in Mesopotamia and Persia, east of the Roman Empire, and carried the faith across Asia as far as India and China. Its language was Syriac, a form of Aramaic, and its theology was formed in the school of Antioch. It did not accept the condemnation of Nestorius at the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/), and so it has stood apart from the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches.
 
 The tradition is often called "Nestorian," a name that its members reject, because it ties them to a teacher whom they honor but whose teaching, they say, they do not hold in the form attributed to him. The present descendants of the church are the Assyrian Church of the East, the Ancient Church of the East, and, in communion with Rome, the Chaldean Catholic Church and the Syro-Malabar Catholic Church in India. This article describes the tradition's origins, teaching, worship, history, and present forms. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on the Council of Ephesus (431).
 
@@ -55,6 +55,10 @@ Under the Muslim caliphates, from the seventh century, the church lived as a pro
 3. **Does the doctrinal difference still divide?** Dialogues have found agreement on the faith in Christ, and the relation to the Catholic and other churches, including the question of the Chaldean Catholic Church, remains a matter of concern.
 4. **Survival.** The question of how the small communities in the Middle East can survive, and what the church's relation to the Assyrian people and their identity is, is a matter of continuing concern.
 
+### Where things stand
+
+The Church of the East and the Catholic Church have stated that they confess the same faith in the incarnation of the Son of God, while expressing it in different words, and the church and many scholars hold that it should not be called Nestorian. What remains disputed is how far its doctrine is to be defined by Nestorius, how large its medieval communities were, and how the small communities of the Middle East can survive. The question matters because the church's name, its place among the churches, and its future as a people all depend on how its teaching about Christ is understood.
+
 ## Historical Context
 
 **The early centuries.** The church took shape in the Persian Empire in the third and fourth centuries and was organized in synods at the beginning of the fifth. Its separation from the church of the Roman Empire was both political and doctrinal, and it was completed by the controversies about Nestorius.[^moffett-asia1][^davis-councils]
@@ -82,8 +86,11 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
-- The Great Schism of 1054
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
+- [Council of Ephesus (431)](/church-history/council-of-ephesus-431/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- The Great Schism of 1054
 
 ## Selected Bibliography
 

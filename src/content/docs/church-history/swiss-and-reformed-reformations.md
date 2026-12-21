@@ -6,7 +6,9 @@ id: "THG-0288"
 
 ## Quick Summary
 
-The Swiss and [Reformed](/denominations-and-traditions/reformed-christianity/) Reformations were the movements of church reform that began in the Swiss city of Zurich in 1519 under Ulrich Zwingli and that were carried further in Basel, Bern, Strasbourg, and above all Geneva, where [John Calvin](/historical-figures-and-councils/john-calvin/) worked, apart from three years in Strasbourg, from 1536 until his death in 1564. They arose in the cities of the Swiss Confederation and the Rhine valley, partly independent of [Martin Luther](/historical-figures-and-councils/martin-luther/)'s movement in Saxony, and they produced a second main family of [Protestant](/denominations-and-traditions/protestant-christianity/) churches, called Reformed, which spread to France, the Netherlands, Scotland, Hungary, and the German lands.[^gordon-swiss][^macculloch-reformation] This article describes the people and events, the teaching that distinguished the movement, and the different ways it has been understood. It builds on the [Protestant Reformation](/church-history/protestant-reformation/), and it should be read with the article on the [Lutheran Reformation](/church-history/lutheran-reformation/).
+In 1531 Ulrich Zwingli, who had led the reform of Zurich, was killed at the battle of Kappel, where he had gone to the field as chaplain, and the reform of Geneva was later led by [John Calvin](/historical-figures-and-councils/john-calvin/), who was expelled from that city in 1538 and recalled by its council in 1541. Between them these two men gave [Protestantism](/denominations-and-traditions/protestant-christianity/) its second main family of churches.
+
+The Swiss and [Reformed](/denominations-and-traditions/reformed-christianity/) Reformations were the movements of church reform that began in the Swiss city of Zurich in 1519 under Ulrich Zwingli and that were carried further in Basel, Bern, Strasbourg, and above all Geneva, where John Calvin worked, apart from three years in Strasbourg, from 1536 until his death in 1564. They arose in the cities of the Swiss Confederation and the Rhine valley, partly independent of [Martin Luther](/historical-figures-and-councils/martin-luther/)'s movement in Saxony, and they produced a second main family of Protestant churches, called Reformed, which spread to France, the Netherlands, Scotland, Hungary, and the German lands.[^gordon-swiss][^macculloch-reformation] This article describes the people and events, the teaching that distinguished the movement, and the different ways it has been understood. It builds on the [Protestant Reformation](/church-history/protestant-reformation/), and it should be read with the article on the [Lutheran Reformation](/church-history/lutheran-reformation/).
 
 ## Core Concepts
 
@@ -60,6 +62,10 @@ The Reformed churches share with the [Lutherans](/denominations-and-traditions/l
 - **Union with Christ and the Supper.** Calvin taught that believers are united with Christ by the Spirit and faith, and that in the Lord's Supper they truly receive Christ's body and blood by the Spirit though Christ's body is in heaven. This differs from Zwingli's view that the bread and wine signify Christ's body and that Christ is present through faith and not in the elements, and from the Lutheran teaching that Christ's body and blood are present in, with, and under the bread and wine and received by all who communicate. In the Consensus Tigurinus (1549), Calvin and Bullinger agreed on a common statement of the Reformed doctrine.[^gordon-calvin]
 - **The church and its order.** The Reformed churches value the preaching of the word and the right administration of the sacraments as the marks of the church, and they have emphasized discipline and the ministry of elders and deacons as well as pastors. They did not keep bishops as a necessary part of the church, though some Reformed churches, as in Hungary, kept bishops. See Ecclesiology (Doctrine of the Church).
 
+### Where things stand
+
+The Reformed churches share with the Lutherans the main Protestant convictions about Scripture, justification by faith, and the priesthood of all believers, and they differ most clearly from them on how Christ is present in the Lord's Supper. Historians differ about how far Zwingli's reform owed to Luther, and the death of Servetus at Geneva has been criticized from the sixteenth century to the present. The differences matter because they explain why the two movements met at Marburg in 1529 and still remained apart.
+
 ## Historical Context
 
 **The spread of the Reformed churches.** Geneva became a center of training and publishing and a refuge for Protestants driven from France, England, Scotland, and Italy. Pastors trained there carried the Reformed faith to France, where its adherents were called Huguenots and were persecuted and, from 1562, engaged in a series of civil wars, to the Netherlands, where Calvinists were a leading force in the revolt against Spain and the Reformed Church became the public church of the northern provinces, and to Scotland, where John Knox helped to establish a Reformed church in 1560. Reformed churches were also established in the Palatinate, where the Heidelberg Catechism (1563) was written, and in Hungary, Transylvania, and Poland.[^macculloch-reformation][^benedict-purely]
@@ -92,10 +98,10 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Justification](/systematic-theology/justification/)
 - [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
-- Huldrych Zwingli
-- John Calvin
-- Heinrich Bullinger
+- [John Calvin](/historical-figures-and-councils/john-calvin/)
 - [Radical Reformation](/church-history/radical-reformation/)
+- Huldrych Zwingli
+- Heinrich Bullinger
 
 ## Selected Bibliography
 
