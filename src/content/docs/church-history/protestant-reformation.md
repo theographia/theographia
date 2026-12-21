@@ -108,7 +108,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Justification](/systematic-theology/justification/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
-- Lutheran Reformation
+- [Lutheran Reformation](/church-history/lutheran-reformation/)
 - John Calvin
 - Martin Luther
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
