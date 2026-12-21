@@ -461,6 +461,20 @@
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Resurrection_of_Jesus_(coptic_icon).jpg"
 	},
+	"THG-0250": {
+		"file": "thg-0250.jpg",
+		"caption": "The Council of Ephesus, fresco by Dionisius (1502), Ferapontov Monastery, Russia.",
+		"credit": "Dionisius",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:EcumenicalCouncil_3rd_09-07.jpg"
+	},
+	"THG-0289": {
+		"file": "thg-0289.jpg",
+		"caption": "Thomas Müntzer, engraving by Christoffel van Sichem (17th century).",
+		"credit": "Christoffel van Sichem",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Thomas_Muentzer.jpg"
+	},
 	"THG-0529": {
 		"file": "thg-0529.jpg",
 		"caption": "The Baptism of the Eunuch, etching by Rembrandt van Rijn (1641).",
