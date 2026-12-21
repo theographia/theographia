@@ -1212,9 +1212,7 @@
 		"article": "Sacraments and Ordinances",
 		"varies": true,
 		"match": [
-			"confirmation",
-			"chrismation",
-			"Chrismation"
+			"confirmation"
 		]
 	},
 	{
@@ -1308,8 +1306,7 @@
 		"article": "Catholic Church (Catholicism)",
 		"varies": true,
 		"match": [
-			"Assumption",
-			"Dormition"
+			"Assumption"
 		],
 		"cs": true
 	},
@@ -1932,8 +1929,7 @@
 		"article": "Paul the Apostle",
 		"varies": true,
 		"match": [
-			"new perspective",
-			"works of the law"
+			"new perspective"
 		]
 	},
 	{
@@ -2167,8 +2163,7 @@
 		"match": [
 			"revival",
 			"revivals",
-			"revivalism",
-			"great awakening"
+			"revivalism"
 		]
 	},
 	{
@@ -2236,13 +2231,7 @@
 		"definition": "Belief in a thousand-year reign of Christ, based on Revelation 20. Premillennialists expect Christ to return before it, postmillennialists after it, and amillennialists understand the thousand years as symbolic of the present age.",
 		"article": "Eschatology",
 		"match": [
-			"millennialism",
-			"premillennialism",
-			"postmillennialism",
-			"amillennialism",
-			"premillennial",
-			"postmillennial",
-			"amillennial"
+			"millennialism"
 		],
 		"varies": true
 	},
@@ -2330,8 +2319,7 @@
 		"definition": "The Trinity as known in God's works of creation, salvation and sanctification, where the three persons act in distinct roles within one work. It is distinguished from the immanent or ontological Trinity, the eternal relations among the persons in God's own life, though most traditions say these are one and the same God.",
 		"article": "Trinity",
 		"match": [
-			"economic trinity",
-			"immanent trinity"
+			"economic trinity"
 		],
 		"varies": true
 	},
@@ -3309,6 +3297,925 @@
 		"varies": true,
 		"match": [
 			"Joseph Smith"
+		]
+	},
+	{
+		"term": "Written Torah",
+		"definition": "In rabbinic Judaism, the Torah as written in the five books of Moses, distinguished from the Oral Torah handed down by tradition. The pair is a rabbinic way of describing how Scripture and interpretation belong together.",
+		"article": "Pentateuch (Torah)",
+		"varies": true,
+		"match": [
+			"Written Torah"
+		]
+	},
+	{
+		"term": "Qumran",
+		"definition": "The site near the Dead Sea beside the caves where the Dead Sea Scrolls were found. The settlement is widely linked with a Jewish community of the Second Temple period, often identified as Essenes.",
+		"article": "Old Testament (Hebrew Bible)",
+		"varies": true,
+		"match": [
+			"Qumran"
+		]
+	},
+	{
+		"term": "Nag Hammadi",
+		"definition": "The Egyptian town near which a jar of Coptic manuscripts was found in 1945, containing works such as the Gospel of Thomas. The collection is a major source for early Christian and Gnostic writings outside the canon.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Nag Hammadi"
+		]
+	},
+	{
+		"term": "Samaritan Pentateuch",
+		"definition": "The Samaritan community's text of the five books of Moses, preserved in Hebrew in the Samaritan script. It differs from the Masoretic Text in many places, most famously in readings that support Mount Gerizim as the chosen place of worship.",
+		"article": "Pentateuch (Torah)",
+		"varies": true,
+		"match": [
+			"Samaritan Pentateuch"
+		]
+	},
+	{
+		"term": "Ancient Near East",
+		"definition": "The lands around ancient Israel, including Egypt, Mesopotamia, Syria and Anatolia, whose cultures, languages and literature form part of the setting of the Old Testament.",
+		"article": "Old Testament (Hebrew Bible)",
+		"match": [
+			"ancient Near East"
+		]
+	},
+	{
+		"term": "Day of Atonement",
+		"definition": "The annual day in Leviticus 16 (Yom Kippur) when the high priest entered the sanctuary to make atonement for Israel. It remains the holiest day of the Jewish year, kept with fasting and prayer.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Day of Atonement",
+			"Yom Kippur"
+		]
+	},
+	{
+		"term": "Ritual purity",
+		"definition": "In ancient Judaism, the state of being fit to approach the sanctuary and handle holy things, lost through contact with sources of impurity such as corpses or certain bodily discharges and restored by washing, waiting or sacrifice. Impurity in this sense was not the same as moral sin.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"ritual purity",
+			"ritual impurity"
+		]
+	},
+	{
+		"term": "Yahweh",
+		"definition": "The personal name of God in the Hebrew Bible, written with the four consonants YHWH. Jewish practice came to avoid pronouncing it, reading 'the LORD' instead; 'Yahweh' is the usual scholarly reconstruction of its pronunciation.",
+		"article": "Old Testament (Hebrew Bible)",
+		"varies": true,
+		"match": [
+			"Yahweh",
+			"YHWH"
+		]
+	},
+	{
+		"term": "Elohim",
+		"definition": "A Hebrew word for God used throughout the Old Testament, grammatically plural in form but normally taking singular verbs when it refers to Israel's God. It can also refer to other gods or divine beings, depending on context.",
+		"article": "Old Testament (Hebrew Bible)",
+		"match": [
+			"Elohim"
+		]
+	},
+	{
+		"term": "Papyrus",
+		"definition": "A writing material made from the papyrus plant, widely used in the ancient Mediterranean world. The earliest surviving New Testament manuscripts are papyrus fragments and codices.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"papyrus",
+			"papyri"
+		]
+	},
+	{
+		"term": "Parchment",
+		"definition": "Prepared animal skin used as a writing material, more durable than papyrus. Most medieval biblical manuscripts are written on parchment (vellum is a fine form of it).",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"parchment"
+		]
+	},
+	{
+		"term": "Majority Text",
+		"definition": "The form of the Greek New Testament found in the majority of surviving manuscripts, closely related to the Byzantine text. Printed editions based on it differ in places from both the Textus Receptus and modern critical editions.",
+		"article": "Textual Criticism of the Bible",
+		"varies": true,
+		"match": [
+			"Majority Text"
+		]
+	},
+	{
+		"term": "Critical apparatus",
+		"definition": "The notes at the foot of a critical edition of a biblical book that list the variant readings found in manuscripts and versions, so readers can see the evidence behind the printed text.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"critical apparatus",
+			"apparatus"
+		]
+	},
+	{
+		"term": "Masoretes",
+		"definition": "The Jewish scribes, chiefly of the early medieval period, who preserved the Hebrew biblical text by adding vowel points, accents and careful notes (the Masorah) to the consonantal text.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Masoretes",
+			"Masoretic scribes"
+		]
+	},
+	{
+		"term": "Hexapla",
+		"definition": "Origen's six-column edition of the Old Testament (third century AD), setting the Hebrew text and several Greek translations side by side. It survives only in fragments and quotations.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Hexapla"
+		]
+	},
+	{
+		"term": "Form criticism",
+		"definition": "A method of biblical study that classifies small units of text by their literary form or genre, such as parable, hymn or pronouncement story, and asks how each form was used in the life of the early community.",
+		"article": "Biblical Studies: Scope and Methods",
+		"varies": true,
+		"match": [
+			"form criticism"
+		]
+	},
+	{
+		"term": "Source criticism",
+		"definition": "The study of the written sources an author may have used, such as the proposed sources behind the Pentateuch or Mark and Q behind Matthew and Luke.",
+		"article": "Biblical Studies: Scope and Methods",
+		"varies": true,
+		"match": [
+			"source criticism"
+		]
+	},
+	{
+		"term": "Narrative criticism",
+		"definition": "An approach that reads a biblical book as a finished story, attending to plot, character, point of view and the effect on the reader, rather than first reconstructing its sources.",
+		"article": "Biblical Studies: Scope and Methods",
+		"match": [
+			"narrative criticism"
+		]
+	},
+	{
+		"term": "Canonical criticism",
+		"definition": "An approach that interprets a biblical book in its final form and in its place within the whole canon, asking what it means as part of Scripture rather than only what it meant at its earliest stage.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"varies": true,
+		"match": [
+			"canonical criticism"
+		]
+	},
+	{
+		"term": "Reader-response criticism",
+		"definition": "An approach that focuses on how readers make meaning from a text, including the expectations a text creates and how different communities of readers receive it.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"reader-response criticism",
+			"reader-response"
+		]
+	},
+	{
+		"term": "Evangelist",
+		"definition": "In New Testament study, one of the four Gospel writers: Matthew, Mark, Luke and John. The word can also mean someone who preaches the gospel, especially a travelling preacher.",
+		"article": "The Four Gospels",
+		"match": [
+			"evangelist",
+			"evangelists"
+		]
+	},
+	{
+		"term": "Criteria of authenticity",
+		"definition": "Tests once widely used to judge whether a saying or deed of Jesus goes back to Jesus himself, such as multiple attestation and embarrassment. Their value and limits are now much debated, and many scholars have moved toward other approaches.",
+		"article": "Jesus of Nazareth",
+		"varies": true,
+		"match": [
+			"criteria of authenticity"
+		]
+	},
+	{
+		"term": "Johannine signs",
+		"definition": "In John's Gospel, the miracles of Jesus are called signs: acts that point beyond themselves to who Jesus is and call for belief. John selects and arranges them for that purpose, culminating in the raising of Lazarus.",
+		"article": "The Four Gospels",
+		"match": [
+			"Johannine signs"
+		]
+	},
+	{
+		"term": "Pseudepigraphy",
+		"definition": "Writing under the name of another person, usually a revered figure of the past. It is distinct from the Pseudepigrapha, the collection of ancient Jewish writings outside the canon. Scholars debate how far pseudepigraphy was accepted in early Christianity and which New Testament letters, if any, are pseudepigraphical.",
+		"article": "Biblical Canon",
+		"varies": true,
+		"match": [
+			"pseudepigraphy",
+			"pseudepigraphical"
+		]
+	},
+	{
+		"term": "Deutero-Pauline letters",
+		"definition": "Letters in the New Testament that bear Paul's name but that many scholars judge were written by followers of Paul after his death. Which letters belong in this group is disputed; the Pastorals are the most commonly included.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"deutero-Pauline",
+			"Deutero-Pauline letters"
+		]
+	},
+	{
+		"term": "Pastoral Letters",
+		"definition": "The three New Testament letters addressed to church leaders: 1 and 2 Timothy and Titus. They give guidance on teaching, leadership and conduct in the churches.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"Pastoral Letters",
+			"Pastorals",
+			"pastoral letters"
+		]
+	},
+	{
+		"term": "Amanuensis",
+		"definition": "A secretary who wrote down a letter as its author dictated, sometimes with a degree of freedom in wording. Paul names Tertius as the writer of Romans, and several letters end with a note in Paul's own hand.",
+		"article": "Paul the Apostle",
+		"match": [
+			"amanuensis"
+		]
+	},
+	{
+		"term": "Co-sender",
+		"definition": "A person named alongside Paul at the opening of a letter, such as Timothy or Silvanus, indicating shared responsibility for the letter and its message, though Paul usually speaks in the first person in the body.",
+		"article": "Paul the Apostle",
+		"match": [
+			"co-sender",
+			"co-senders"
+		]
+	},
+	{
+		"term": "Collection for Jerusalem",
+		"definition": "Paul's organised collection of money from his largely Gentile churches for the poor among the believers in Jerusalem, described in Romans 15 and 1 and 2 Corinthians. Paul saw it as a sign of fellowship between Jewish and Gentile Christians.",
+		"article": "Paul the Apostle",
+		"match": [
+			"collection for Jerusalem"
+		]
+	},
+	{
+		"term": "Partition hypothesis",
+		"definition": "The proposal that a biblical book was formed by joining originally separate documents. It is most often applied to 2 Corinthians, where chapters 10-13 differ sharply in tone from chapters 1-9.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"partition hypothesis"
+		]
+	},
+	{
+		"term": "Christ hymn",
+		"definition": "A passage about Christ that many scholars judge to be an early Christian hymn quoted or adapted by the writer, most famously Philippians 2:6-11. Whether it was a pre-existing hymn is debated.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"Christ hymn",
+			"Philippians hymn"
+		]
+	},
+	{
+		"term": "Circular letter",
+		"definition": "A letter intended to be read by several churches in turn rather than one congregation. Ephesians, which lacks personal greetings and whose earliest manuscripts omit 'in Ephesus', is often thought to have circulated in this way.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"circular letter"
+		]
+	},
+	{
+		"term": "Laodicean letter",
+		"definition": "A letter Paul mentions in Colossians 4:16 that the Colossians were to read and exchange with their own. It does not survive under that name; proposals identify it with Ephesians or with a lost letter.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"Laodicean letter",
+			"letter to the Laodiceans"
+		]
+	},
+	{
+		"term": "Works of the law",
+		"definition": "Paul's phrase (Greek erga nomou) for deeds required by the law of Moses. Interpreters debate whether it means human effort to earn God's favour in general, or specifically the practices, such as circumcision and food laws, that marked Jews out from Gentiles.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"works of the law"
+		]
+	},
+	{
+		"term": "Immanent Trinity",
+		"definition": "The Trinity as God is eternally in himself: the relations of Father, Son and Holy Spirit apart from creation. It is distinguished from the economic Trinity, God as known in his works, without dividing God into two.",
+		"article": "Trinity",
+		"varies": true,
+		"match": [
+			"immanent Trinity",
+			"immanent trinity",
+			"ontological Trinity"
+		]
+	},
+	{
+		"term": "Social Trinity",
+		"definition": "A modern way of speaking about the Trinity that stresses the three persons as a community of love and mutual relation. Supporters see it as a model for human community; critics warn it can sound like three separate gods.",
+		"article": "Trinity",
+		"varies": true,
+		"match": [
+			"social Trinity",
+			"social trinitarianism"
+		]
+	},
+	{
+		"term": "Eutychianism",
+		"definition": "The teaching associated with Eutyches (fifth century) that Christ's humanity was absorbed into his divinity, so that he had only one nature after the union. The Council of Chalcedon rejected it, and it should not be confused with the miaphysite teaching of the Oriental Orthodox churches.",
+		"article": "Council of Chalcedon (451)",
+		"varies": true,
+		"match": [
+			"Eutychianism",
+			"Eutyches"
+		]
+	},
+	{
+		"term": "Dyothelitism",
+		"definition": "The teaching, affirmed at the Third Council of Constantinople (680-681), that Christ has two wills, divine and human, corresponding to his two natures, with the human will freely following the divine. It rejected monothelitism, the view that he has only one will.",
+		"article": "Christology",
+		"varies": true,
+		"match": [
+			"dyothelitism",
+			"two wills"
+		]
+	},
+	{
+		"term": "Moral influence theory",
+		"definition": "A view of the atonement, associated with Abelard, that Christ's death chiefly works by displaying God's love in a way that moves people to repentance and love in return. Abelard's own teaching was broader than this label suggests.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"moral influence"
+		]
+	},
+	{
+		"term": "Governmental theory",
+		"definition": "A view of the atonement associated with Hugo Grotius, in which Christ's death upholds God's moral government of the world by showing the seriousness of sin, so that God can forgive without setting his law aside. It is influential in some Arminian and Wesleyan traditions.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"governmental theory"
+		]
+	},
+	{
+		"term": "Hilasterion",
+		"definition": "The Greek word used in Romans 3:25 and Hebrews 9:5, and in the Septuagint for the mercy seat. Translators render it variously as propitiation, expiation or mercy seat, reflecting debate about how Christ's death deals with sin.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"hilasterion",
+			"hilastērion"
+		]
+	},
+	{
+		"term": "Amyraldianism",
+		"definition": "A form of Reformed theology associated with Moise Amyraut (1596-1664) that teaches Christ died for all people, while the benefits of his death are applied only to the elect. It is also called hypothetical universalism.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"Amyraldianism",
+			"hypothetical universalism"
+		]
+	},
+	{
+		"term": "Infused righteousness",
+		"definition": "In Catholic teaching, the righteousness God pours into the believer in justification, making the person inwardly righteous and able to grow in holiness. It contrasts with the Protestant emphasis on righteousness imputed, or credited, to the believer.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"infused righteousness",
+			"infused grace"
+		]
+	},
+	{
+		"term": "Mortal sin",
+		"definition": "In Catholic teaching, a grave sin committed with full knowledge and deliberate consent, which destroys the life of grace in the soul and, if unrepented, leads to hell. It is distinguished from venial sin.",
+		"article": "Sin",
+		"varies": true,
+		"match": [
+			"mortal sin"
+		]
+	},
+	{
+		"term": "Venial sin",
+		"definition": "In Catholic teaching, a lesser sin that wounds but does not destroy the life of grace, as distinct from mortal sin.",
+		"article": "Sin",
+		"varies": true,
+		"match": [
+			"venial sin"
+		]
+	},
+	{
+		"term": "Remonstrants",
+		"definition": "The Dutch followers of Jacobus Arminius who in 1610 presented a Remonstrance setting out their views on election and grace. The Synod of Dort condemned their teaching, and they formed a separate church.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"Remonstrants",
+			"Remonstrance"
+		]
+	},
+	{
+		"term": "Synod of Dort",
+		"definition": "The Dutch national synod of 1618-1619, attended by delegates from other Reformed churches, which rejected the Remonstrant teaching and set out the Reformed doctrine of election and grace in the Canons of Dort.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"Synod of Dort",
+			"Canons of Dort"
+		]
+	},
+	{
+		"term": "Effectual calling",
+		"definition": "In Reformed theology, God's call to salvation as it actually brings the elect to faith through the work of the Holy Spirit, distinguished from the outward call of preaching, which many hear and refuse.",
+		"article": "Salvation (Soteriology)",
+		"varies": true,
+		"match": [
+			"effectual calling"
+		]
+	},
+	{
+		"term": "Amillennialism",
+		"definition": "The view that the thousand years of Revelation 20 symbolise Christ's present reign during the church age, so that his return, the resurrection and the final judgment come together at the end. It has been held in various forms by many Catholic, Orthodox, Lutheran and Reformed Christians.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"amillennialism",
+			"amillennial"
+		]
+	},
+	{
+		"term": "Premillennialism",
+		"definition": "The view that Christ will return before a thousand-year reign on earth described in Revelation 20. Historic premillennialism and the later dispensational form differ over Israel, the church and the timing of the rapture.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"premillennialism",
+			"premillennial"
+		]
+	},
+	{
+		"term": "Postmillennialism",
+		"definition": "The view that Christ will return after a long period in which the gospel spreads and society is increasingly shaped by Christian influence, identified with the thousand years of Revelation 20.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"postmillennialism",
+			"postmillennial"
+		]
+	},
+	{
+		"term": "Already and not yet",
+		"definition": "A phrase for the tension in New Testament eschatology: God's kingdom has already begun in Jesus' ministry, death and resurrection, but has not yet come in fullness, which awaits his return.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"already and not yet",
+			"already/not yet"
+		]
+	},
+	{
+		"term": "Realized eschatology",
+		"definition": "The view, associated with C. H. Dodd, that in Jesus' ministry the kingdom of God has fully arrived, so that passages about a future coming are to be read in that light.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"realized eschatology"
+		]
+	},
+	{
+		"term": "Inaugurated eschatology",
+		"definition": "The view that the end times were inaugurated, or begun, in Jesus' first coming and will be completed at his return, holding together the 'already' and the 'not yet' of the kingdom.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"inaugurated eschatology"
+		]
+	},
+	{
+		"term": "Holy orders",
+		"definition": "The sacrament or rite of ordination to ministry as bishop, priest or deacon. Catholic, Orthodox and some Anglican churches count it among the sacraments; most Protestant churches ordain ministers without calling ordination a sacrament.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"holy orders"
+		]
+	},
+	{
+		"term": "Matrimony",
+		"definition": "Marriage considered as a sacrament, as taught by the Catholic and Orthodox churches. Most Protestant churches honour marriage as instituted by God but do not count it among the sacraments.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"matrimony"
+		]
+	},
+	{
+		"term": "Sacramental union",
+		"definition": "In Lutheran teaching on the Lord's Supper, the union of Christ's body and blood with the bread and wine in the sacrament, so that communicants receive both. Lutherans distinguish this from transubstantiation.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"sacramental union"
+		]
+	},
+	{
+		"term": "Law and gospel",
+		"definition": "A distinction central to Lutheran theology: the law commands and exposes sin, while the gospel promises and gives forgiveness in Christ. Preaching is to keep the two distinct and in the right order.",
+		"article": "Lutheran Christianity",
+		"varies": true,
+		"match": [
+			"law and gospel"
+		]
+	},
+	{
+		"term": "Theology of the cross",
+		"definition": "Luther's insistence that God is known truly not in human ideas of glory and success but in the suffering and shame of Christ's cross. He contrasted it with a theology of glory.",
+		"article": "Martin Luther",
+		"varies": true,
+		"match": [
+			"theology of the cross"
+		]
+	},
+	{
+		"term": "Bondage of the will",
+		"definition": "Luther's teaching, set out against Erasmus in 1525, that the fallen human will cannot turn itself toward God or choose salvation, but is bound by sin until freed by grace.",
+		"article": "Martin Luther",
+		"varies": true,
+		"match": [
+			"bondage of the will"
+		]
+	},
+	{
+		"term": "Neoplatonism",
+		"definition": "The later form of Platonist philosophy associated with Plotinus (third century AD), teaching that reality flows from the One through levels of being. It influenced early Christian thinkers such as Augustine, as well as later mysticism.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"varies": true,
+		"match": [
+			"Neoplatonism",
+			"Neoplatonic"
+		]
+	},
+	{
+		"term": "Papal legate",
+		"definition": "A representative sent by the pope with authority to act in his name, for example at a council or in negotiations with a ruler.",
+		"article": "Medieval Christianity",
+		"match": [
+			"papal legate",
+			"papal legates"
+		]
+	},
+	{
+		"term": "Edict of Worms",
+		"definition": "The imperial edict of 1521, following the Diet of Worms, that declared Martin Luther an outlaw and banned his writings within the Holy Roman Empire.",
+		"article": "Lutheran Reformation",
+		"match": [
+			"Edict of Worms"
+		]
+	},
+	{
+		"term": "Smalcald Articles",
+		"definition": "A confession of faith written by Luther in 1537 for a proposed council, stating points on which he held no compromise was possible. It is included in the Lutheran Book of Concord.",
+		"article": "Lutheran Christianity",
+		"varies": true,
+		"match": [
+			"Smalcald Articles"
+		]
+	},
+	{
+		"term": "Anathema",
+		"definition": "A formal curse or condemnation, used by councils and churches to mark a teaching or person as cut off from the church. Paul uses the word in Galatians 1 for a contrary gospel.",
+		"article": "Ecumenical Councils",
+		"varies": true,
+		"match": [
+			"anathema",
+			"anathemas"
+		]
+	},
+	{
+		"term": "Breviary",
+		"definition": "The book containing the daily office of prayers, psalms and readings said by Catholic clergy and religious. Its modern form is the Liturgy of the Hours.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"Breviary"
+		]
+	},
+	{
+		"term": "Roman Inquisition",
+		"definition": "The tribunal established by the papacy in 1542 to investigate heresy, distinct from the earlier medieval and Spanish inquisitions. It later became the Holy Office and then the Dicastery for the Doctrine of the Faith.",
+		"article": "Catholic Reformation and Council of Trent",
+		"varies": true,
+		"match": [
+			"Roman Inquisition"
+		]
+	},
+	{
+		"term": "Spiritual Exercises",
+		"definition": "The programme of prayer, meditation and self-examination written by Ignatius of Loyola, founder of the Jesuits, usually made over about thirty days under a director.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"Spiritual Exercises"
+		]
+	},
+	{
+		"term": "Ecumenical Patriarch",
+		"definition": "The Patriarch of Constantinople, who holds a primacy of honour among Eastern Orthodox bishops. The title reflects Constantinople's historic place, though his authority over other Orthodox churches is limited and its extent is debated.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"Ecumenical Patriarch"
+		]
+	},
+	{
+		"term": "Holy Tradition",
+		"definition": "In Orthodox and Catholic teaching, the faith handed down in the church through Scripture, worship, the fathers and the councils, as distinct from Scripture alone. The two traditions describe its relation to Scripture in different ways.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"Holy Tradition"
+		]
+	},
+	{
+		"term": "Monarchy of the Father",
+		"definition": "In Eastern Orthodox theology, the teaching that the Father is the single source or origin within the Trinity, from whom the Son is begotten and the Spirit proceeds. It is one reason the Orthodox object to the Filioque.",
+		"article": "Trinity",
+		"varies": true,
+		"match": [
+			"monarchy of the Father"
+		]
+	},
+	{
+		"term": "Pascha",
+		"definition": "The Greek and Orthodox name for Easter, from the Hebrew word for Passover. In Orthodox usage it is the feast of feasts, celebrating Christ's resurrection.",
+		"article": "Eastern Orthodox Church",
+		"match": [
+			"Pascha"
+		]
+	},
+	{
+		"term": "Dormition",
+		"definition": "The Orthodox feast of the falling asleep of Mary, celebrating her death and being taken into heaven. It corresponds to the Catholic feast of the Assumption, though the Orthodox have not defined it as dogma in the same way.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"Dormition"
+		]
+	},
+	{
+		"term": "Pentarchy",
+		"definition": "The early medieval idea that the church was governed by five patriarchates: Rome, Constantinople, Alexandria, Antioch and Jerusalem. It was never fully realised in practice and did not include churches beyond the Roman Empire.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"pentarchy"
+		]
+	},
+	{
+		"term": "Revised Julian calendar",
+		"definition": "A calendar adopted by some Orthodox churches in the twentieth century, which keeps the date of Easter by the Julian reckoning but aligns fixed feasts such as Christmas with the Gregorian calendar. Other Orthodox churches still use the Julian calendar throughout.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"Revised Julian calendar"
+		]
+	},
+	{
+		"term": "Initial physical evidence",
+		"definition": "In classical Pentecostal teaching, the doctrine that speaking in tongues is the first outward sign that a person has received the baptism in the Holy Spirit. Not all Pentecostal and charismatic Christians hold it in this form.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"initial physical evidence"
+		]
+	},
+	{
+		"term": "Entire sanctification",
+		"definition": "In Wesleyan and holiness teaching, a work of grace in which the believer is cleansed from inbred sin and filled with perfect love for God and neighbour. Traditions differ on whether it is received in a moment, by growth, or both.",
+		"article": "Wesleyan and Methodist Traditions",
+		"varies": true,
+		"match": [
+			"entire sanctification"
+		]
+	},
+	{
+		"term": "Azusa Street",
+		"definition": "The Los Angeles street where the Azusa Street Revival (1906-1909), led by William J. Seymour, became a centre from which modern Pentecostalism spread. Pentecostalism also had other early centres in several countries.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"Azusa Street"
+		]
+	},
+	{
+		"term": "Doctrine and Covenants",
+		"definition": "A book of scripture of the Latter-day Saint movement, containing revelations and instructions given chiefly through Joseph Smith, alongside the Bible and the Book of Mormon.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Doctrine and Covenants"
+		]
+	},
+	{
+		"term": "Millerites",
+		"definition": "Followers of William Miller, who predicted Christ's return in 1843-1844. After the failure known as the Great Disappointment, some of his followers formed the Seventh-day Adventist movement.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Millerites",
+			"Great Disappointment"
+		]
+	},
+	{
+		"term": "Seventh-day Adventists",
+		"definition": "A Protestant movement that emerged from the Millerite disappointment of 1844, teaching the seventh-day Sabbath, the soon return of Christ and, in its early decades, an investigative judgment. It became a worldwide church with a strong emphasis on health and education.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Seventh-day Adventists",
+			"Seventh-day Adventist"
+		]
+	},
+	{
+		"term": "Base communities",
+		"definition": "Small local Christian communities, especially in Latin America, that meet for Bible study, prayer and action on local needs. They are associated with liberation theology and with Catholic pastoral practice since the 1960s.",
+		"article": "Global Christianity",
+		"varies": true,
+		"match": [
+			"base communities",
+			"base ecclesial communities"
+		]
+	},
+	{
+		"term": "Ancestor veneration",
+		"definition": "Honouring deceased ancestors through rites, offerings or remembrance, practised in many cultures. Christian churches have differed over which such practices are compatible with Christian faith, a question raised sharply in the Chinese rites controversy.",
+		"article": "Global Christianity",
+		"varies": true,
+		"match": [
+			"ancestor veneration"
+		]
+	},
+	{
+		"term": "Lausanne Congress",
+		"definition": "The 1974 International Congress on World Evangelization at Lausanne, Switzerland, which produced the Lausanne Covenant and helped shape modern evangelical mission.",
+		"article": "Global Christianity",
+		"varies": true,
+		"match": [
+			"Lausanne Congress",
+			"Lausanne Covenant"
+		]
+	},
+	{
+		"term": "Theophilus",
+		"definition": "The person to whom Luke's Gospel and Acts are addressed ('most excellent Theophilus'). His identity is unknown; he may have been Luke's patron or a representative reader.",
+		"article": "The Four Gospels",
+		"varies": true,
+		"match": [
+			"Theophilus"
+		]
+	},
+	{
+		"term": "Gallio",
+		"definition": "Roman proconsul of Achaia in the early AD 50s, before whom Paul was brought at Corinth in Acts 18. An inscription from Delphi mentioning Gallio helps date Paul's time in Corinth.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Gallio"
+		]
+	},
+	{
+		"term": "John Chrysostom",
+		"definition": "Archbishop of Constantinople (about AD 347-407), famed as a preacher; 'Chrysostom' means golden-mouthed. His sermons and biblical commentaries were widely read in both East and West, and he was exiled after conflict with the imperial court.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"John Chrysostom",
+			"Chrysostom"
+		]
+	},
+	{
+		"term": "Karl Barth",
+		"definition": "Swiss Reformed theologian (1886-1968) whose commentary on Romans and vast Church Dogmatics reshaped Protestant theology in the twentieth century, stressing God's self-revelation in Christ.",
+		"article": "Modern Christianity (1700–Present)",
+		"varies": true,
+		"match": [
+			"Karl Barth"
+		]
+	},
+	{
+		"term": "E. P. Sanders",
+		"definition": "American New Testament scholar (1937-2022) whose Paul and Palestinian Judaism (1977) argued that first-century Judaism was a religion of covenant and grace, not of earning salvation, launching the new perspective on Paul.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"E. P. Sanders"
+		]
+	},
+	{
+		"term": "James D. G. Dunn",
+		"definition": "British New Testament scholar (1939-2020) who coined the phrase 'the new perspective on Paul' and argued that 'works of the law' functioned as boundary markers of Jewish identity.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"James D. G. Dunn"
+		]
+	},
+	{
+		"term": "N. T. Wright",
+		"definition": "British New Testament scholar and former Bishop of Durham (born 1948), known for work on Paul, the historical Jesus and the resurrection, and for a narrative, covenantal reading of Paul.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"N. T. Wright"
+		]
+	},
+	{
+		"term": "Paula Fredriksen",
+		"definition": "American historian of early Christianity (born 1951) known for work on Jesus, Paul and the relations between early Christians and Jews, including the Paul-within-Judaism reading.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"Paula Fredriksen"
+		]
+	},
+	{
+		"term": "Tertius",
+		"definition": "The secretary who wrote down Paul's letter to the Romans and adds his own greeting in Romans 16:22.",
+		"article": "Paul the Apostle",
+		"match": [
+			"Tertius"
+		]
+	},
+	{
+		"term": "Onesimus",
+		"definition": "The enslaved man about whom Paul wrote to Philemon, asking that he be received back 'no longer as a slave but as a beloved brother'. The exact circumstances behind the letter are debated.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"Onesimus"
+		]
+	},
+	{
+		"term": "William J. Seymour",
+		"definition": "African American preacher (1870-1922) who led the Azusa Street Revival in Los Angeles, a formative centre of modern Pentecostalism.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"William J. Seymour"
+		]
+	},
+	{
+		"term": "Charles Parham",
+		"definition": "American preacher (1873-1929) whose school at Topeka, Kansas, in 1901 linked speaking in tongues with baptism in the Holy Spirit, an early centre of Pentecostalism.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"Charles Parham"
+		]
+	},
+	{
+		"term": "Ambrose",
+		"definition": "Bishop of Milan (about AD 340-397), a leading Western church father who baptised Augustine and shaped Latin hymnody and church-state relations.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Ambrose of Milan"
+		]
+	},
+	{
+		"term": "Rashi",
+		"definition": "Rabbi Solomon ben Isaac (1040-1105), the great medieval Jewish commentator on the Bible and Talmud, whose commentaries remain standard in Jewish study and influenced Christian interpreters.",
+		"article": "Old Testament (Hebrew Bible)",
+		"match": [
+			"Rashi"
+		]
+	},
+	{
+		"term": "Barton W. Stone",
+		"definition": "American preacher (1772-1844) whose movement, arising from the Cane Ridge revival, joined with Alexander Campbell's to form the Stone-Campbell movement.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Barton W. Stone"
+		]
+	},
+	{
+		"term": "Alexander Campbell",
+		"definition": "Irish-born American preacher and writer (1788-1866), a leader with his father Thomas of the movement that joined Barton Stone's to form the Stone-Campbell movement.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Alexander Campbell"
+		]
+	},
+	{
+		"term": "Charles Taze Russell",
+		"definition": "American founder (1852-1916) of the Bible Student movement from which Jehovah's Witnesses developed.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Charles Taze Russell"
 		]
 	}
 ]
