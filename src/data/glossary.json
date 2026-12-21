@@ -2037,7 +2037,7 @@
 	},
 	{
 		"term": "Dei Verbum",
-		"definition": "The Second Vatican Council's Dogmatic Constitution on Divine Revelation (1965). It teaches that revelation comes through Scripture and Tradition together, guarded by the church's teaching office, and encourages Catholics to read the Bible.",
+		"definition": "The Second Vatican Council's Dogmatic Constitution on Divine Revelation (1965). It teaches that Scripture and Tradition flow from one source and together hand on revelation, that the church's teaching office interprets them with authority, and it urges Catholics to read the Bible.",
 		"article": "Scripture and Its Authority",
 		"match": [
 			"dei verbum"
@@ -2046,7 +2046,7 @@
 	},
 	{
 		"term": "Nostra aetate",
-		"definition": "The Second Vatican Council's Declaration on the Relation of the Church to Non-Christian Religions (1965). It speaks of the bond between the church and the Jewish people and rejects hatred and persecution of Jews.",
+		"definition": "The Second Vatican Council's Declaration on the Relation of the Church to Non-Christian Religions (1965). It speaks respectfully of Islam, Hinduism, Buddhism and other faiths, stresses the church's bond with the Jewish people, and rejects hatred, persecution and antisemitism directed against Jews.",
 		"article": "Modern Christianity (1700–Present)",
 		"match": [
 			"nostra aetate"
@@ -2055,7 +2055,7 @@
 	},
 	{
 		"term": "Unitatis redintegratio",
-		"definition": "The Second Vatican Council's Decree on Ecumenism (1964). It commits the Catholic Church to the search for Christian unity and speaks of other Christians as brothers and sisters in Christ.",
+		"definition": "The Second Vatican Council's Decree on Ecumenism (1964). It calls Catholics to take part in the search for Christian unity and speaks of baptized Christians of other churches as brothers and sisters in Christ, in a real though imperfect communion with the Catholic Church.",
 		"article": "Modern Christianity (1700–Present)",
 		"match": [
 			"unitatis redintegratio"
@@ -2064,7 +2064,7 @@
 	},
 	{
 		"term": "Rerum novarum",
-		"definition": "An encyclical of Pope Leo XIII (1891) on the condition of workers. It defended workers' rights and fair wages and criticized both unrestrained capitalism and socialism, and it is often seen as the start of modern Catholic social teaching.",
+		"definition": "An encyclical of Pope Leo XIII (1891) on the condition of workers. It defended a just wage, safe working conditions and workers' right to form associations, upheld private property, and criticized both socialism and the exploitation of workers by employers. It is often seen as the start of modern Catholic social teaching.",
 		"article": "Modern Christianity (1700–Present)",
 		"match": [
 			"rerum novarum"
@@ -2082,7 +2082,7 @@
 	},
 	{
 		"term": "Colonialism",
-		"definition": "The rule of one people over distant lands and their peoples, as in the European empires from the sixteenth century. Missions and colonial governments were often joined, and historians and churches continue to assess that record.",
+		"definition": "The rule of one people over distant lands and their peoples, as in the European empires from the sixteenth century. Missions and colonial governments were often entangled, though missionaries sometimes also criticized colonial abuses, and historians and churches continue to assess that record.",
 		"article": "Global Christianity",
 		"match": [
 			"colonialism",
@@ -2102,7 +2102,7 @@
 	},
 	{
 		"term": "Cessationism",
-		"definition": "The view that certain miraculous gifts of the Spirit, such as prophecy, tongues and healing, were given for the age of the apostles and ceased when it ended. It is held by many Reformed and dispensationalist Protestants; Pentecostal, charismatic and many other Christians hold the opposite view (continuationism).",
+		"definition": "The view that certain miraculous gifts of the Spirit, such as prophecy, tongues and healing, served to confirm the gospel at the church's founding and ceased with the apostolic age. Cessationists do not deny that God still heals and works miracles. It is held by many Reformed and dispensationalist Protestants; Pentecostal, charismatic and many other Christians hold the opposite view (continuationism).",
 		"article": "Pneumatology (Doctrine of the Holy Spirit)",
 		"match": [
 			"cessationism",
@@ -2144,7 +2144,7 @@
 	},
 	{
 		"term": "Procession",
-		"definition": "In Trinitarian teaching, the Holy Spirit's way of originating from the Father, from John 15:26. Eastern churches teach that the Spirit proceeds from the Father alone; the Western church added the Filioque, saying the Spirit proceeds from the Father and the Son.",
+		"definition": "In Trinitarian teaching, the Holy Spirit's way of originating from the Father, from John 15:26. Eastern churches teach that the Spirit proceeds from the Father alone; Western churches, Catholic and Protestant, say he proceeds from the Father and the Son, a wording (the Filioque) added to the creed in Spain in the sixth century.",
 		"article": "Pneumatology (Doctrine of the Holy Spirit)",
 		"match": [
 			"procession of the spirit",
@@ -2207,7 +2207,7 @@
 	},
 	{
 		"term": "Epiclesis",
-		"definition": "A prayer in the liturgy that asks God to send the Holy Spirit. In the Eastern churches and in many Western rites it is part of the Eucharistic prayer, and the traditions differ over the moment at which the bread and wine are changed.",
+		"definition": "A prayer in the liturgy that asks God to send the Holy Spirit. In the Eastern churches it is traditionally central to the Eucharistic prayer, and Catholic Eucharistic prayers also contain one. Traditions have differed over whether the change of bread and wine is tied to the words of Christ at the Last Supper, to the epiclesis, or to the prayer as a whole.",
 		"article": "Sacraments and Ordinances",
 		"match": [
 			"epiclesis"
@@ -2225,7 +2225,7 @@
 	},
 	{
 		"term": "Mysticism",
-		"definition": "The side of Christian life and teaching that centers on the direct experience of God in prayer and contemplation. It has been prominent in the Eastern churches, in medieval Catholicism and in some Protestant movements.",
+		"definition": "The side of Christian life and teaching that centers on the direct experience of God in prayer and contemplation. It has been present since the early church and has been prominent in the Eastern churches, in medieval Catholicism and in some Protestant movements. Traditions differ on how it relates to Scripture, the sacraments and the church's ordinary worship.",
 		"article": "Medieval Christianity",
 		"match": [
 			"mysticism",
@@ -2251,7 +2251,7 @@
 	},
 	{
 		"term": "Evangelicalism",
-		"definition": "A movement within Protestantism that stresses the authority of the Bible, the need for personal conversion, the cross of Christ and active sharing of the faith. Historians trace it to the revivals of the eighteenth century, and its boundaries are debated.",
+		"definition": "A movement within Protestantism that stresses the authority of the Bible, the need for personal conversion, the cross of Christ and active sharing of the faith. Its roots are traced to the Reformation, Pietism, Puritanism and the eighteenth-century revivals, and its boundaries are debated.",
 		"article": "Protestant Christianity",
 		"match": [
 			"evangelicalism",
@@ -2261,7 +2261,7 @@
 	},
 	{
 		"term": "Propitiation",
-		"definition": "A word used in some translations of passages such as Romans 3:25 and 1 John 2:2 for the removal of God's wrath through Christ's death. Some traditions stress this and others prefer words like expiation or atoning sacrifice.",
+		"definition": "A word used in some translations of passages such as Romans 3:25 and 1 John 2:2 for turning aside God's just wrath through Christ's death, which God himself provided. Some traditions hold this alongside expiation, the removal of guilt; others prefer expiation or atoning sacrifice and are uneasy with the thought of appeasing God.",
 		"article": "Atonement",
 		"match": [
 			"propitiation",
@@ -2271,7 +2271,7 @@
 	},
 	{
 		"term": "Glorification",
-		"definition": "In teaching about salvation, the final stage in which believers are raised and fully conformed to Christ. Reformed and other Protestant teaching often lists it as the last step in the order of salvation.",
+		"definition": "In teaching about salvation, the final stage, at Christ's return, in which believers are raised, or changed if still living, and given imperishable bodies and full likeness to Christ. Protestant theologies commonly list it as the last step in the order of salvation.",
 		"article": "Salvation (Soteriology)",
 		"match": [
 			"glorification",
@@ -2280,7 +2280,7 @@
 	},
 	{
 		"term": "Ordo salutis",
-		"definition": "Latin for the order of salvation. It names the logical order of the steps of salvation, such as calling, faith, justification, sanctification and glorification, as set out especially in Reformed and Lutheran theology.",
+		"definition": "Latin for the order of salvation. It names the sequence of the steps of salvation, such as calling, regeneration, faith, justification, sanctification and glorification, some of which are held to happen together. Traditions differ on the order, for example Reformed and Arminian theologians on whether new birth comes before or after faith.",
 		"article": "Salvation (Soteriology)",
 		"match": [
 			"ordo salutis",
@@ -2290,7 +2290,7 @@
 	},
 	{
 		"term": "Semi-Pelagianism",
-		"definition": "A name given to views, mainly in fifth-century Gaul, that the first movement toward God comes from the human will and grace then helps it. The Council of Orange (529) rejected this and affirmed that the beginning of faith is itself a gift of grace.",
+		"definition": "A label, coined later by critics, for views such as those of John Cassian in fifth-century Gaul, that the human will can make the first move toward God and that grace then helps it. The Council of Orange (529) rejected this and affirmed that even the beginning of faith is a gift of grace.",
 		"article": "Grace",
 		"match": [
 			"semi-pelagianism",
@@ -2311,7 +2311,7 @@
 	},
 	{
 		"term": "Subordinationism",
-		"definition": "The teaching that the Son and the Spirit are lesser than the Father in divine nature or rank. Some early writers spoke in ways later seen as subordinationist, and the Nicene teaching rejected the view in its strong form.",
+		"definition": "The teaching that the Son and the Spirit are dependent on or lesser than the Father. In its strong form (lesser in divine nature) it was rejected as heresy at Nicaea. Some early writers spoke in ways later seen as subordinationist, and a weaker form, that the Son and Spirit are subordinate in role but equal in nature, is debated among modern theologians.",
 		"article": "Trinity",
 		"match": [
 			"subordinationism",
@@ -2330,7 +2330,7 @@
 	},
 	{
 		"term": "Economic Trinity",
-		"definition": "The Trinity as shown in God's saving work in history, in which the Father sends the Son and the Son and the Father send the Spirit. It is distinguished from the immanent Trinity, God's life in himself, though most traditions say these are one and the same God.",
+		"definition": "The Trinity as known in God's works of creation, salvation and sanctification, where the three persons act in distinct roles within one work. It is distinguished from the immanent or ontological Trinity, the eternal relations among the persons in God's own life, though most traditions say these are one and the same God.",
 		"article": "Trinity",
 		"match": [
 			"economic trinity",
@@ -2340,7 +2340,7 @@
 	},
 	{
 		"term": "Communicatio idiomatum",
-		"definition": "Latin for the communication of properties. It names the teaching that because the divine and human natures belong to one person, what is true of either nature can be said of the person, as when it is said that God was born or died.",
+		"definition": "Latin for the communication of properties. It names the teaching that because the divine and human natures belong to one person, what is true of either nature can be said of the person, as when it is said that the Lord of glory was crucified. Lutherans go further and teach that divine attributes are shared with Christ's human nature, which Reformed theologians do not accept.",
 		"article": "Christology",
 		"match": [
 			"communicatio idiomatum",
@@ -2371,7 +2371,7 @@
 	},
 	{
 		"term": "Creation out of nothing",
-		"definition": "Teaching that God made the world from nothing and not from pre-existing matter, in Latin creatio ex nihilo. The church held it from the second century onward, and its main support comes from reflection on Scripture and not from a single verse.",
+		"definition": "Teaching that God made the world from nothing and not from pre-existing matter, in Latin creatio ex nihilo. Christians find support in passages such as Genesis 1:1, Romans 4:17 and Hebrews 11:3, and the church stated the doctrine explicitly from the second century onward.",
 		"article": "Creation",
 		"match": [
 			"creation out of nothing",
@@ -2403,7 +2403,7 @@
 	},
 	{
 		"term": "Epistle",
-		"definition": "A letter, especially one of the twenty-one letters in the New Testament. The letters of Paul make up thirteen of them, and the others are credited to James, Peter, John, Jude and an unknown author of Hebrews.",
+		"definition": "A letter, especially one of the twenty-one letters in the New Testament. Thirteen are attributed to Paul (scholars dispute whether he wrote some of them), and the others to James, Peter, John and Jude; the letter to the Hebrews does not name its author.",
 		"article": "New Testament",
 		"match": [
 			"epistle",
@@ -2423,7 +2423,7 @@
 	},
 	{
 		"term": "Impassibility",
-		"definition": "The teaching that God is not subject to change or to suffering caused from outside. Many theologians affirm it in some form, while others, especially in the twentieth century, have argued that God shares the suffering of his creatures.",
+		"definition": "The teaching that God is not acted on or overcome by outside forces, and so does not suffer as creatures do. Many theologians affirm it in some form, often linking it to God's self-sufficiency, while others, especially in the twentieth century, argue that God shares the suffering of his creatures or has real emotions.",
 		"article": "Doctrine of God",
 		"match": [
 			"impassibility",
@@ -2442,7 +2442,7 @@
 	},
 	{
 		"term": "Synergism",
-		"definition": "The view that God and the human will cooperate in salvation, though God's grace comes first. Eastern Orthodox and Catholic teaching are often described this way, and Reformed and Lutheran teaching describe salvation as God's work alone (monergism).",
+		"definition": "The view that God and the human will cooperate in salvation, though God's grace comes first. Catholic and Eastern Orthodox teaching, and Arminian and Wesleyan teaching, are often described this way, while Reformed and Lutheran teaching describe salvation as God's work alone (monergism).",
 		"article": "Salvation (Soteriology)",
 		"match": [
 			"synergism",
@@ -2480,7 +2480,7 @@
 	},
 	{
 		"term": "Verbal plenary inspiration",
-		"definition": "The teaching that every word of Scripture, and not only its ideas, is inspired by God. It is held by many evangelical Protestants, while others describe inspiration in other ways.",
+		"definition": "The teaching that all of Scripture (plenary) and its very words (verbal), and not only its ideas, are inspired by God, while the human authors wrote in their own styles. It is held by many evangelical Protestants and argued by some Catholic scholars to fit Catholic teaching, while others describe inspiration in other ways.",
 		"article": "Scripture and Its Authority",
 		"match": [
 			"verbal plenary inspiration",
@@ -2506,7 +2506,7 @@
 	},
 	{
 		"term": "Nephesh",
-		"definition": "A Hebrew word for a living being, often translated soul or life. It refers to the whole living person and not to a separate part, and scholars differ on how far later ideas of the soul rest on it.",
+		"definition": "A Hebrew word for a living being, often translated soul or life. It can mean the whole living person, and also the inner life or appetite, and it is used of animals as well as people. It is not clearly a separate part of a person, and traditions and scholars differ on what it shows about body and soul.",
 		"article": "Theological Anthropology",
 		"match": [
 			"nephesh"
@@ -2552,7 +2552,7 @@
 	},
 	{
 		"term": "Development of doctrine",
-		"definition": "The question of how the church's teaching today relates to that of the apostles. Catholic theology speaks of a living growth in understanding, the Orthodox of fuller statement of one faith, and Protestants test later teaching against Scripture.",
+		"definition": "The question of how the church's teaching today relates to that of the apostles. Catholic theology speaks of a living growth in understanding, the Orthodox of fuller statement of one unchanging faith, and many Protestants test later teaching against Scripture.",
 		"article": "Historical Theology",
 		"varies": true,
 		"match": [
@@ -2613,7 +2613,7 @@
 	},
 	{
 		"term": "Huguenots",
-		"definition": "French Protestants of the Reformed tradition, who were persecuted in the sixteenth and seventeenth centuries and fought a series of religious wars with the Catholic crown from 1562.",
+		"definition": "French Protestants of the Reformed tradition, who were persecuted in the sixteenth and seventeenth centuries and took part in the French Wars of Religion (1562-1598) against Catholic forces, with the crown at times on one side and at times on the other.",
 		"article": "Swiss and Reformed Reformations",
 		"match": [
 			"Huguenots",
