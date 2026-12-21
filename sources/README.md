@@ -103,6 +103,24 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | wacker-heaven-below | Wacker, Grant | *Heaven Below: Early Pentecostals and American Culture* | Harvard University Press | 2001 | 9780674004993 |  |
 | cox-fire | Cox, Harvey | *Fire from Heaven: The Rise of Pentecostal Spirituality and the Reshaping of Religion in the Twenty-first Century* | Addison-Wesley | 1995 | 9780201626568 |  |
 | hollenweger-pentecostalism | Hollenweger, Walter J. | *Pentecostalism: Origins and Developments Worldwide* | Hendrickson | 1997 | 9780943575360 |  |
+| hughes-reviving | Hughes, Richard T. | *Reviving the Ancient Faith: The Story of Churches of Christ in America* | Eerdmans | 1996 | 9780802840868 | A history of the Churches of Christ within the wider Stone-Campbell movement. |
+| hatch-democratization | Hatch, Nathan O. | *The Democratization of American Christianity* | Yale University Press | 1989 | 9780300044706 |  |
+| foster-encyclopedia-sc | Foster, Douglas A., et al., eds. | *The Encyclopedia of the Stone-Campbell Movement* | Eerdmans | 2004 | 9780802838988 | Covers the Christian Church (Disciples of Christ), the Christian Churches/Churches of Christ, and the Churches of Christ. |
+| shipps-mormonism | Shipps, Jan | *Mormonism: The Story of a New Religious Tradition* | University of Illinois Press | 1985 | 9780252011597 |  |
+| penton-apocalypse | Penton, M. James | *Apocalypse Delayed: The Story of Jehovah's Witnesses* | University of Toronto Press | 1985 | 9780802025401 | First edition; later editions exist. Confirm the edition from the title page before citing. |
+| bushman-joseph-smith | Bushman, Richard Lyman | *Joseph Smith: Rough Stone Rolling* | Alfred A. Knopf | 2006 | 9781400042708 | The catalog date is a printing; the work first appeared in 2005. |
+| fitzmyer-acts | Fitzmyer, Joseph A. | *The Acts of the Apostles: A New Translation with Introduction and Commentary* | Doubleday | 1998 | 9780385490207 | Anchor Bible, vol. 31. |
+| johnson-acts | Johnson, Luke Timothy | *The Acts of the Apostles* | Liturgical Press | 2006 | 9780814659687 | Sacra Pagina series, vol. 5; first published in 1992. The catalog record is for a later printing. |
+| keener-acts1 | Keener, Craig S. | *Acts: An Exegetical Commentary, vol. 1: Introduction and 1:1-2:47* | Baker Academic | 2012 | 9780801048364 | First of four volumes (2012-2015). Other volumes not verified. |
+| hemer-acts | Hemer, Colin J. | *The Book of Acts in the Setting of Hellenistic History* | J. C. B. Mohr (Paul Siebeck) | 1989 | 9783161454516 | Edited by Conrad H. Gempf. |
+| wright-paul | Wright, N. T. | *Paul: A Biography* | HarperCollins Publishers | 2018 | 9780062198273 | The catalog record names HarperCollins Publishers; the book appeared under the HarperOne imprint. |
+| stendahl-paul | Stendahl, Krister | *Paul Among Jews and Gentiles, and Other Essays* | Fortress Press | 1976 | 9780800612245 |  |
+| barclay-gift | Barclay, John M. G. | *Paul and the Gift* | Eerdmans | 2015 | 9780802868893 |  |
+| brown-augustine | Brown, Peter | *Augustine of Hippo: A Biography* | Faber and Faber | 2000 | 9780571204953 | New edition with an epilogue; first published in 1967. The University of California Press issued the same edition in the United States. |
+| chadwick-augustine | Chadwick, Henry | *Augustine: A Very Short Introduction* | Oxford University Press | 2001 | 9780192854520 |  |
+| fitzgerald-augustine | Fitzgerald, Allan D., and John C. Cavadini, eds. | *Augustine through the Ages: An Encyclopedia* | Eerdmans | 1999 | 9780802838438 |  |
+| oberman-luther | Oberman, Heiko A. | *Luther: Man between God and the Devil* | Yale University Press | 1989 | 9780300037944 | Translated by Eileen Walliser-Schwarzbart. |
+| brecht-luther1 | Brecht, Martin | *Martin Luther, vol. 1: His Road to Reformation, 1483-1521* | Fortress Press | 1985 | 9780800624637 | First of three volumes (1985-1993), translated by James L. Schaaf. Other volumes not verified. |
 
 ## Online texts and documents
 
@@ -129,3 +147,6 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | schaff-creeds3 | Schaff, Philip | The Creeds of Christendom, vol. 3 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/creeds3.html | Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship. |
 | wesley-sermons | Wesley, John | Sermons on Several Occasions (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/wesley/sermons.html | Public-domain edition of Wesley's published sermons; use it for Wesley's own words, not for current scholarship. The page check only proves the CCEL work page loads. |
 | wesley-journal | Wesley, John | The Journal of John Wesley (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/wesley/journal.html | Public-domain edition of Wesley's journal. Quotations used in articles were checked word for word with the Christian Open Library. The page check only proves the CCEL work page loads. |
+| augustine-confessions-ccel | Schaff, Philip, ed. | The Confessions and Letters of St. Augustine (Nicene and Post-Nicene Fathers, 1st series, vol. 1; Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/npnf101.html | Public-domain English translation; use for what Augustine wrote, not for current scholarship. |
+| augustine-cityofgod-ccel | Schaff, Philip, ed. | St. Augustine's City of God and Christian Doctrine (Nicene and Post-Nicene Fathers, 1st series, vol. 2; Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/npnf102.html | Public-domain English translation; use for what Augustine wrote, not for current scholarship. |
+| augustine-antipelagian-ccel | Schaff, Philip, ed. | St. Augustine: Anti-Pelagian Writings (Nicene and Post-Nicene Fathers, 1st series, vol. 5; Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/npnf105.html | Public-domain English translation; use for what Augustine wrote, not for current scholarship. |
