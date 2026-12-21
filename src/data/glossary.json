@@ -2683,5 +2683,632 @@
 			"Three Chapters",
 			"three chapters"
 		]
+	},
+	{
+		"term": "Documentary hypothesis",
+		"definition": "The proposal that the Pentateuch was formed from several written sources, conventionally labelled J, E, D and P, combined by later editors. Scholars debate the sources, their dates and how the combining happened.",
+		"article": "Pentateuch (Torah)",
+		"varies": true,
+		"match": [
+			"documentary hypothesis"
+		]
+	},
+	{
+		"term": "Shema",
+		"definition": "The confession from Deuteronomy 6:4, 'Hear, O Israel: the LORD our God, the LORD is one,' central to Jewish prayer and cited by Jesus as the greatest commandment.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Shema"
+		]
+	},
+	{
+		"term": "Mishnah",
+		"definition": "The collection of Jewish oral law compiled around AD 200, arranged in six orders. It became a foundation for later rabbinic Judaism.",
+		"article": "Old Testament (Hebrew Bible)",
+		"match": [
+			"Mishnah"
+		]
+	},
+	{
+		"term": "Talmud",
+		"definition": "The rabbinic commentaries on the Mishnah, in a Palestinian and a longer Babylonian form. The Babylonian Talmud became the central text of rabbinic study.",
+		"article": "Old Testament (Hebrew Bible)",
+		"match": [
+			"Talmud"
+		]
+	},
+	{
+		"term": "Oral Torah",
+		"definition": "In rabbinic Judaism, the teaching believed to have been given to Moses alongside the written Torah and handed down by tradition, later written in the Mishnah and Talmud.",
+		"article": "Pentateuch (Torah)",
+		"varies": true,
+		"match": [
+			"Oral Torah"
+		]
+	},
+	{
+		"term": "Second Temple Judaism",
+		"definition": "Judaism in the period of the rebuilt temple in Jerusalem, from the return from exile until the temple's destruction in AD 70. It was diverse, with groups such as Pharisees, Sadducees and Essenes.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Second Temple Judaism",
+			"Second Temple period"
+		]
+	},
+	{
+		"term": "Synagogue",
+		"definition": "A Jewish place of assembly for prayer, Scripture reading and teaching. Synagogues were widespread in the first century, in both the land of Israel and the Diaspora.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"synagogue",
+			"synagogues"
+		]
+	},
+	{
+		"term": "Rule of faith",
+		"definition": "The summary of apostolic teaching appealed to by early Christian writers such as Irenaeus and Tertullian as the standard for interpreting Scripture, related to what later became the creeds.",
+		"article": "Creeds of the Early Church",
+		"varies": true,
+		"match": [
+			"rule of faith"
+		]
+	},
+	{
+		"term": "Textual variant",
+		"definition": "A place where surviving manuscripts of a biblical book differ in wording. Most variants are small, such as spelling or word order; a few affect whole passages.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"textual variant",
+			"textual variants"
+		]
+	},
+	{
+		"term": "Targum",
+		"definition": "An Aramaic translation or paraphrase of the Hebrew Bible, used when Aramaic was widely spoken. Targums sometimes interpret as they translate.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Targum",
+			"Targums",
+			"Targumim"
+		]
+	},
+	{
+		"term": "Minuscule",
+		"definition": "A Greek manuscript written in a cursive lowercase hand, common from the ninth century onward, as distinct from earlier uncial manuscripts in capital letters.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"minuscule",
+			"minuscules"
+		]
+	},
+	{
+		"term": "Text-type",
+		"definition": "A grouping of manuscripts that share a pattern of readings, such as the Byzantine or Alexandrian text-types. Scholars debate how sharply these groupings should be drawn.",
+		"article": "Textual Criticism of the Bible",
+		"varies": true,
+		"match": [
+			"text-type",
+			"text-types",
+			"text type"
+		]
+	},
+	{
+		"term": "Byzantine text",
+		"definition": "The form of the Greek New Testament text found in most later manuscripts, associated with the Byzantine Empire. Its relationship to the earliest text is debated.",
+		"article": "Textual Criticism of the Bible",
+		"varies": true,
+		"match": [
+			"Byzantine text"
+		]
+	},
+	{
+		"term": "Textus Receptus",
+		"definition": "The printed Greek New Testament tradition beginning with Erasmus in 1516, underlying the King James Version and other early translations. It is not identical with the Byzantine or Majority Text.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Textus Receptus"
+		]
+	},
+	{
+		"term": "Martyr",
+		"definition": "A witness who is killed for the faith. Christians honour martyrs from Stephen onward; traditions differ on venerating them and asking their intercession.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"varies": true,
+		"match": [
+			"martyr",
+			"martyrs",
+			"martyrdom"
+		]
+	},
+	{
+		"term": "Centurion",
+		"definition": "A Roman army officer in command of about eighty to a hundred soldiers. Several centurions appear in the Gospels and Acts.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"centurion",
+			"centurions"
+		]
+	},
+	{
+		"term": "Lectionary",
+		"definition": "A book or schedule of Scripture readings appointed for public worship through the year. Traditions differ in which readings are appointed and how closely they are followed.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"lectionary",
+			"lectionaries"
+		]
+	},
+	{
+		"term": "Ebionism",
+		"definition": "A label for early Jewish-Christian groups reported by church fathers to have held Jesus to be a human Messiah and kept Jewish law. It is not the same as adoptionism, and the reports are hard to verify.",
+		"article": "Christology",
+		"varies": true,
+		"match": [
+			"Ebionism",
+			"Ebionite",
+			"Ebionites"
+		]
+	},
+	{
+		"term": "Adoptionism",
+		"definition": "The teaching that Jesus was a human being adopted as God's Son, often at his baptism. The church rejected it as denying that Jesus is God the Son by nature.",
+		"article": "Christology",
+		"varies": true,
+		"match": [
+			"adoptionism",
+			"adoptionist"
+		]
+	},
+	{
+		"term": "Apollinarianism",
+		"definition": "The teaching of Apollinaris of Laodicea that Christ had a human body but the divine Word took the place of a human mind. It was condemned in the fourth century.",
+		"article": "Christology",
+		"match": [
+			"Apollinarianism",
+			"Apollinarian"
+		]
+	},
+	{
+		"term": "Penal substitution",
+		"definition": "An account of the atonement in which Christ bears the punishment due to sinners in their place. It is central in many Reformed and evangelical churches and is contested by others.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"penal substitution"
+		]
+	},
+	{
+		"term": "Expiation",
+		"definition": "The removal or cleansing of sin and its defilement. It is distinguished from propitiation, which stresses turning away God's wrath; translators debate which idea particular passages express.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"expiation"
+		]
+	},
+	{
+		"term": "Forensic justification",
+		"definition": "Justification understood as God's legal declaration that a sinner is righteous for Christ's sake, received by faith. Lutheran and Reformed churches teach it; Catholic teaching also stresses inward renewal by grace.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"forensic justification"
+		]
+	},
+	{
+		"term": "Reprobation",
+		"definition": "In Reformed theology, God's passing over or appointing some persons to judgment. Traditions differ sharply on whether and how to teach it.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"reprobation"
+		]
+	},
+	{
+		"term": "Double predestination",
+		"definition": "The teaching that God predestines some to life and others to condemnation. It is associated with some Reformed teaching and rejected by Catholic, Orthodox, Lutheran and Arminian traditions in different ways.",
+		"article": "Election and Predestination",
+		"varies": true,
+		"match": [
+			"double predestination"
+		]
+	},
+	{
+		"term": "Molinism",
+		"definition": "The view, from Luis de Molina, that God knows what free creatures would do in any circumstances (middle knowledge) and so orders providence without determining their choices.",
+		"article": "Providence",
+		"varies": true,
+		"match": [
+			"Molinism",
+			"Molinist"
+		]
+	},
+	{
+		"term": "Intermediate state",
+		"definition": "The condition of the dead between death and the final resurrection and judgment. Traditions differ on consciousness, purification and the prayers of the living in this period.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"intermediate state"
+		]
+	},
+	{
+		"term": "Soul sleep",
+		"definition": "The teaching that the dead are unconscious until the resurrection. It is held by some churches, including Seventh-day Adventists, and rejected by most historic traditions.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"soul sleep"
+		]
+	},
+	{
+		"term": "Conditional immortality",
+		"definition": "The teaching that human beings are not naturally immortal and that eternal life is God's gift to the redeemed, while the finally impenitent cease to exist. It is related to, but not identical with, annihilationism.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"conditional immortality"
+		]
+	},
+	{
+		"term": "Preterism",
+		"definition": "An approach to biblical prophecy, especially Revelation and Matthew 24, that sees much of it fulfilled in the first century, for example in the fall of Jerusalem in AD 70. Full and partial preterists differ on the second coming and resurrection.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"preterism",
+			"preterist",
+			"preterists"
+		]
+	},
+	{
+		"term": "Baptismal regeneration",
+		"definition": "The teaching that baptism itself effects new birth and forgiveness. Catholic, Orthodox and some Anglican and Lutheran teaching affirm forms of it; most Baptist and many evangelical churches deny it.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"baptismal regeneration"
+		]
+	},
+	{
+		"term": "Spiritual presence",
+		"definition": "A view of the Lord's Supper in which Christ is truly present and received by faith through the Holy Spirit, without a change in the bread and wine. It is associated with Calvin and Reformed teaching.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"spiritual presence"
+		]
+	},
+	{
+		"term": "Memorialism",
+		"definition": "A view of the Lord's Supper in which the bread and cup chiefly commemorate Christ's death and stir faith, without a special presence of Christ in the elements. It is associated with Zwingli and many Baptist churches.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"memorialism",
+			"memorialist"
+		]
+	},
+	{
+		"term": "Elector",
+		"definition": "One of the German princes entitled to elect the Holy Roman Emperor. Several electors, such as the Elector of Saxony, protected early Reformers.",
+		"article": "Protestant Reformation",
+		"match": [
+			"elector",
+			"electors"
+		]
+	},
+	{
+		"term": "Imperial Diet",
+		"definition": "An assembly of the estates of the Holy Roman Empire, such as the Diet of Worms in 1521, where Luther was summoned, and the Diet of Augsburg in 1530.",
+		"article": "Protestant Reformation",
+		"match": [
+			"Diet of Worms",
+			"Diet of Augsburg",
+			"imperial diet"
+		]
+	},
+	{
+		"term": "Papal bull",
+		"definition": "A formal decree issued by a pope, named for the lead seal (bulla) attached to it. Bulls have defined doctrine, condemned teachings and ordered church affairs.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"papal bull",
+			"papal bulls"
+		]
+	},
+	{
+		"term": "Index of Forbidden Books",
+		"definition": "A list of books Catholics were forbidden to read, maintained by the Roman church from the sixteenth century until it was abolished in 1966.",
+		"article": "Catholic Reformation and Council of Trent",
+		"match": [
+			"Index of Forbidden Books"
+		]
+	},
+	{
+		"term": "Iconostasis",
+		"definition": "The screen bearing icons that separates the sanctuary from the nave in many Eastern Orthodox churches.",
+		"article": "Eastern Orthodox Church",
+		"match": [
+			"iconostasis"
+		]
+	},
+	{
+		"term": "Essence-energies distinction",
+		"definition": "In Eastern Orthodox theology, especially Gregory Palamas, the distinction between God's unknowable essence and his uncreated energies, in which believers truly share. Western traditions have often questioned or restated it.",
+		"article": "Eastern Orthodox Church",
+		"varies": true,
+		"match": [
+			"essence-energies",
+			"essence–energies",
+			"energies of God"
+		]
+	},
+	{
+		"term": "Stone-Campbell movement",
+		"definition": "The nineteenth-century American movement associated with Barton Stone and Alexander Campbell that sought Christian unity by restoring New Testament patterns; it gave rise to Churches of Christ and Christian Churches.",
+		"article": "Restorationist Christianity",
+		"match": [
+			"Stone-Campbell"
+		]
+	},
+	{
+		"term": "Book of Mormon",
+		"definition": "A book regarded by Latter-day Saints as Scripture alongside the Bible, which they believe Joseph Smith translated from ancient plates. Other churches do not receive it as Scripture.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Book of Mormon"
+		]
+	},
+	{
+		"term": "African Initiated Churches",
+		"definition": "Churches founded in Africa by African Christians, often combining Christian faith with African forms of worship, healing and community life. They are a major part of global Christianity.",
+		"article": "Global Christianity",
+		"match": [
+			"African Initiated Churches",
+			"African initiated churches"
+		]
+	},
+	{
+		"term": "Inculturation",
+		"definition": "The expression of the Christian faith within a local culture's language, art and customs. Traditions differ on where adaptation ends and compromise begins.",
+		"article": "Global Christianity",
+		"varies": true,
+		"match": [
+			"inculturation"
+		]
+	},
+	{
+		"term": "Missiology",
+		"definition": "The study of Christian mission: its biblical basis, history and practice across cultures.",
+		"article": "Global Christianity",
+		"match": [
+			"missiology"
+		]
+	},
+	{
+		"term": "Euangelion",
+		"definition": "The Greek word for good news, from which 'gospel' and 'evangelist' come. In the New Testament it announces God's saving act in Jesus.",
+		"article": "The Four Gospels",
+		"match": [
+			"euangelion"
+		]
+	},
+	{
+		"term": "Bios",
+		"definition": "The Greek word for life, used for ancient biographies. Scholars debate how far the Gospels follow the conventions of Greco-Roman bios.",
+		"article": "The Four Gospels",
+		"varies": true,
+		"match": [
+			"bios genre"
+		]
+	},
+	{
+		"term": "Synoptic problem",
+		"definition": "The question of how Matthew, Mark and Luke are related, given their extensive agreements in wording and order. Proposed solutions include the Two-Source, Two-Gospel and Farrer hypotheses.",
+		"article": "The Four Gospels",
+		"varies": true,
+		"match": [
+			"Synoptic problem"
+		]
+	},
+	{
+		"term": "Oral tradition",
+		"definition": "Teaching and stories handed on by word of mouth before or alongside writing. Scholars debate how reliably the Jesus tradition was preserved orally.",
+		"article": "The Four Gospels",
+		"varies": true,
+		"match": [
+			"oral tradition"
+		]
+	},
+	{
+		"term": "Diatessaron",
+		"definition": "Tatian's harmony of the four Gospels into one continuous narrative, made around AD 170. It was the standard Gospel text in much of the Syriac church for about two centuries.",
+		"article": "The Four Gospels",
+		"match": [
+			"Diatessaron"
+		]
+	},
+	{
+		"term": "Sermon on the Mount",
+		"definition": "Jesus' teaching in Matthew 5-7, including the Beatitudes and the Lord's Prayer. Luke has a shorter parallel, often called the Sermon on the Plain.",
+		"article": "Jesus of Nazareth",
+		"match": [
+			"Sermon on the Mount"
+		]
+	},
+	{
+		"term": "Gospel of Thomas",
+		"definition": "An early collection of sayings attributed to Jesus, preserved in Coptic and Greek fragments. Scholars debate its date and whether it is independent of the canonical Gospels.",
+		"article": "The Four Gospels",
+		"varies": true,
+		"match": [
+			"Gospel of Thomas"
+		]
+	},
+	{
+		"term": "Farrer hypothesis",
+		"definition": "The proposal that Mark was written first, Matthew used Mark, and Luke used both Mark and Matthew, so no Q source is needed. It is named for Austin Farrer.",
+		"article": "The Four Gospels",
+		"varies": true,
+		"match": [
+			"Farrer hypothesis",
+			"Farrer–Goulder",
+			"Farrer-Goulder"
+		]
+	},
+	{
+		"term": "Occasional letter",
+		"definition": "A letter written for a particular occasion and audience, as Paul's letters were, rather than as a general treatise. Its arguments must be read with that situation in mind.",
+		"article": "Paul the Apostle",
+		"match": [
+			"occasional letter",
+			"occasional letters"
+		]
+	},
+	{
+		"term": "Paraenesis",
+		"definition": "Moral exhortation or practical instruction, common in the later chapters of Paul's letters.",
+		"article": "Paul the Apostle",
+		"match": [
+			"paraenesis",
+			"paraenetic"
+		]
+	},
+	{
+		"term": "Mirror reading",
+		"definition": "Reconstructing the situation behind a letter from the author's responses. It is useful but risky, since the other side of the conversation is not preserved.",
+		"article": "Paul the Apostle",
+		"varies": true,
+		"match": [
+			"mirror reading"
+		]
+	},
+	{
+		"term": "Pistis Christou",
+		"definition": "A Greek phrase in Paul, for example Galatians 2:16, debated as 'faith in Christ' or 'the faithfulness of Christ.' The choice affects readings of justification.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"pistis Christou"
+		]
+	},
+	{
+		"term": "Boundary markers",
+		"definition": "Practices such as circumcision, food laws and Sabbath that marked Jewish identity. In New Perspective readings, Paul's argument about works of the law concerns these markers as conditions of belonging.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"boundary markers"
+		]
+	},
+	{
+		"term": "Union with Christ",
+		"definition": "Paul's teaching that believers are joined to Christ by the Spirit, sharing his death and resurrection and his life. Traditions develop it in different doctrinal directions.",
+		"article": "Salvation (Soteriology)",
+		"varies": true,
+		"match": [
+			"union with Christ"
+		]
+	},
+	{
+		"term": "Body of Christ",
+		"definition": "A New Testament image for the church as Christ's body, with members depending on one another (1 Corinthians 12), and also a name for the eucharistic bread in some traditions.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"varies": true,
+		"match": [
+			"body of Christ"
+		]
+	},
+	{
+		"term": "Day of the Lord",
+		"definition": "In the prophets and New Testament, the coming day of God's judgment and deliverance, associated in Christian teaching with Christ's return.",
+		"article": "Eschatology",
+		"match": [
+			"day of the Lord"
+		]
+	},
+	{
+		"term": "Tatian",
+		"definition": "A second-century Christian writer (about AD 120-180), pupil of Justin Martyr, who compiled the Diatessaron, a harmony of the four Gospels.",
+		"article": "The Four Gospels",
+		"match": [
+			"Tatian"
+		]
+	},
+	{
+		"term": "Irenaeus",
+		"definition": "Bishop of Lyons in the late second century, author of Against Heresies, an early defender of the fourfold Gospel and the rule of faith.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Irenaeus"
+		]
+	},
+	{
+		"term": "Marcion",
+		"definition": "A second-century teacher who rejected the Old Testament and accepted only an edited Luke and ten letters of Paul. The church condemned his teaching, and his canon sharpened debate about Scripture.",
+		"article": "Biblical Canon",
+		"match": [
+			"Marcion"
+		]
+	},
+	{
+		"term": "Athanasius",
+		"definition": "Bishop of Alexandria (about AD 296-373) who defended Nicene teaching against Arianism. His Easter letter of 367 gives the first surviving list of exactly the twenty-seven New Testament books.",
+		"article": "Biblical Canon",
+		"match": [
+			"Athanasius"
+		]
+	},
+	{
+		"term": "Jerome",
+		"definition": "A scholar (about AD 347-420) who translated the Bible into Latin, the Vulgate, working from Hebrew and Greek texts.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Jerome"
+		]
+	},
+	{
+		"term": "Philo",
+		"definition": "A Jewish philosopher of Alexandria (about 20 BC-AD 50) who interpreted Scripture allegorically and is an important witness to Hellenistic Judaism.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Philo"
+		]
+	},
+	{
+		"term": "Josephus",
+		"definition": "A Jewish historian (about AD 37-100) whose works describe the Jewish war against Rome and Jewish antiquities, and are a major source for the first century.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Josephus"
+		]
+	},
+	{
+		"term": "Wellhausen",
+		"definition": "Julius Wellhausen (1844-1918), a German scholar whose work shaped the documentary hypothesis on the sources of the Pentateuch.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"Wellhausen"
+		]
+	},
+	{
+		"term": "Pelagius",
+		"definition": "A British monk (about AD 360-420) whose teaching on human ability and grace was opposed by Augustine and condemned by the church.",
+		"article": "Augustine of Hippo",
+		"match": [
+			"Pelagius"
+		]
+	},
+	{
+		"term": "Joseph Smith",
+		"definition": "Founder of the Latter-day Saint movement (1805-1844), who published the Book of Mormon in 1830 and was killed by a mob in Illinois.",
+		"article": "Restorationist Christianity",
+		"varies": true,
+		"match": [
+			"Joseph Smith"
+		]
 	}
 ]
