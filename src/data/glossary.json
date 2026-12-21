@@ -208,5 +208,638 @@
   "term": "Typology",
   "definition": "Reading people, events or institutions in the Old Testament as pointing ahead to Christ and the church.",
   "article": "Biblical Interpretation (Hermeneutics)"
+ },
+ {
+  "term": "Adoption",
+  "definition": "The New Testament picture of believers being made children of God through Christ and the Spirit.",
+  "article": "Salvation (Soteriology)"
+ },
+ {
+  "term": "Antichrist",
+  "definition": "A figure or power set against Christ, named in the letters of John and often linked with the end of the age. Christians differ on whether it means one person, a succession of opponents, or a spirit of opposition.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Apologetics",
+  "definition": "The reasoned defense and explanation of the Christian faith to those who question or doubt it."
+ },
+ {
+  "term": "Apostasy",
+  "definition": "The abandonment of the faith. Some movements also use the word for a supposed general falling away of the church from its original teaching.",
+  "article": "Restorationist Christianity",
+  "varies": true
+ },
+ {
+  "term": "Apostle",
+  "definition": "Literally 'one sent'. A person sent by Christ to proclaim the gospel, used above all of the Twelve and of Paul, and in a wider sense of other early missionaries.",
+  "article": "Acts of the Apostles"
+ },
+ {
+  "term": "Apostles' Creed",
+  "definition": "A short statement of faith in three parts (Father, Son, Holy Spirit) used in baptism and worship, especially in the West. Its present form is later than the apostles, though it rests on early baptismal confessions.",
+  "article": "Creeds of the Early Church"
+ },
+ {
+  "term": "Apostolic succession",
+  "definition": "The teaching that bishops stand in an unbroken line of ordination from the apostles. Catholic, Orthodox, and many Anglican churches hold it in some form, and most Protestant churches do not.",
+  "article": "Ecclesiology (Doctrine of the Church)",
+  "varies": true
+ },
+ {
+  "term": "Arianism",
+  "definition": "The view associated with Arius of Alexandria that the Son is a created being and not eternally God. The Council of Nicaea (325) rejected it.",
+  "article": "Trinity"
+ },
+ {
+  "term": "Arminianism",
+  "definition": "The tradition that follows Jacobus Arminius (1560-1609) in teaching that God's election is conditioned on foreseen faith and that grace can be resisted. Wesleyan and many other Protestant churches hold views of this kind.",
+  "article": "Election and Predestination",
+  "varies": true
+ },
+ {
+  "term": "Ascension",
+  "definition": "The departure of the risen Jesus into heaven, described at the beginning of the book of Acts.",
+  "article": "Acts of the Apostles"
+ },
+ {
+  "term": "Biblical theology",
+  "definition": "The study of the Bible's own themes and of how its parts fit together as a developing story.",
+  "article": "Biblical Theology"
+ },
+ {
+  "term": "Calvinism",
+  "definition": "The teaching of John Calvin and the Reformed tradition that follows him, marked by stress on God's sovereignty and on election. 'Five points of Calvinism' summarize the positions of the Synod of Dort (1618-1619).",
+  "article": "Reformed Christianity",
+  "varies": true
+ },
+ {
+  "term": "Cappadocian Fathers",
+  "definition": "Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, fourth-century bishops whose writings helped to state the doctrine of the Trinity.",
+  "article": "Trinity"
+ },
+ {
+  "term": "Charismatic",
+  "definition": "Describing Christians, beginning in the 1960s within many existing churches, who stress the present gifts of the Spirit such as healing, prophecy, and speaking in tongues.",
+  "article": "Pentecostal and Charismatic Christianity"
+ },
+ {
+  "term": "Christ",
+  "definition": "A title, from the Greek for 'anointed', that translates the Hebrew 'Messiah'. Christians confess Jesus as the Christ.",
+  "article": "Jesus of Nazareth"
+ },
+ {
+  "term": "Church Fathers",
+  "definition": "Early Christian writers whose teaching the churches hold in special esteem. The period is usually taken to run from the first generation after the apostles to about the eighth century.",
+  "article": "Early Christianity (First–Third Centuries)"
+ },
+ {
+  "term": "Clergy",
+  "definition": "Those set apart by ordination for ministry in the church, such as bishops, priests or presbyters, and deacons. Churches differ on the number of offices and on how they are conferred.",
+  "article": "Ecclesiology (Doctrine of the Church)",
+  "varies": true
+ },
+ {
+  "term": "Concupiscence",
+  "definition": "The inclination toward disordered desire that remains in people after the Fall. Catholic teaching holds that it is not itself sin in the baptized, and the Reformers held that it is sin.",
+  "article": "Sin",
+  "varies": true
+ },
+ {
+  "term": "Confession of faith",
+  "definition": "A formal statement of a church's teaching, such as the Augsburg Confession or the Westminster Confession. The word also means the admission of sins.",
+  "article": "Protestant Reformation"
+ },
+ {
+  "term": "Congregationalism",
+  "definition": "A way of governing the church in which authority rests chiefly in the local congregation. Baptist and many other Protestant churches follow it.",
+  "article": "Baptist Traditions",
+  "varies": true
+ },
+ {
+  "term": "Consubstantial",
+  "definition": "Of one substance or being. The Nicene Creed says that the Son is of one substance (Greek homoousios) with the Father.",
+  "article": "Trinity"
+ },
+ {
+  "term": "Conversion",
+  "definition": "A turning to God and to faith in Christ. Churches differ on whether it is chiefly a single moment or a lifelong process.",
+  "article": "Salvation (Soteriology)",
+  "varies": true
+ },
+ {
+  "term": "Counter-Reformation",
+  "definition": "An older name for the Catholic response to the Protestant Reformation. Many historians now prefer 'Catholic Reformation', since much of the renewal was not only a reaction.",
+  "article": "Catholic Reformation and Council of Trent"
+ },
+ {
+  "term": "Creation from nothing",
+  "definition": "The teaching (Latin creatio ex nihilo) that God made all that exists without pre-existing matter.",
+  "article": "Creation"
+ },
+ {
+  "term": "Crucifixion",
+  "definition": "The Roman form of execution by which Jesus was put to death, central to Christian teaching on the atonement.",
+  "article": "Atonement"
+ },
+ {
+  "term": "Deification",
+  "definition": "See theosis.",
+  "article": "Salvation (Soteriology)",
+  "varies": true
+ },
+ {
+  "term": "Denomination",
+  "definition": "A distinct family or body of churches with its own organization and teaching, such as Lutheran, Baptist, or Methodist churches.",
+  "article": "Christian Denominations and Traditions"
+ },
+ {
+  "term": "Dispensationalism",
+  "definition": "A way of reading the Bible that divides history into ages, or dispensations, and distinguishes Israel from the church. It developed in the nineteenth century, with John Nelson Darby as a leading figure, and is common in some evangelical circles.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Divine Liturgy",
+  "definition": "The name of the Eucharistic service in the Orthodox and some Eastern Catholic churches.",
+  "article": "Eastern Orthodox Church"
+ },
+ {
+  "term": "Docetism",
+  "definition": "An early view that Christ only seemed to have a human body. The church rejected it as denying the incarnation.",
+  "article": "Incarnation"
+ },
+ {
+  "term": "Donatism",
+  "definition": "A North African movement of the fourth and fifth centuries that held that the church must be a community of the pure and that sacraments depended on the minister's holiness. Augustine opposed it.",
+  "article": "Augustine of Hippo"
+ },
+ {
+  "term": "Ecumenical movement",
+  "definition": "The modern effort to bring Christian churches closer together, in which the World Council of Churches, founded in 1948, has been prominent.",
+  "article": "Modern Christianity (1700–Present)"
+ },
+ {
+  "term": "Election",
+  "definition": "God's choice of a people, or of persons, for his purposes and for salvation. Traditions differ on whether it rests on God's will alone or on his foreknowledge of faith.",
+  "article": "Election and Predestination",
+  "varies": true
+ },
+ {
+  "term": "Episcopal",
+  "definition": "Describing church government by bishops, as in the Catholic, Orthodox, and Anglican churches. 'The Episcopal Church' is also the name of the Anglican body in the United States.",
+  "article": "Anglican Communion",
+  "varies": true
+ },
+ {
+  "term": "Eternal life",
+  "definition": "Life in the age to come, which the New Testament says is given in Christ and begins now through faith.",
+  "article": "Eschatology"
+ },
+ {
+  "term": "Evangelical",
+  "definition": "Describing a movement, strong since the eighteenth-century revivals, that stresses the Bible, the cross of Christ, conversion, and active mission. The word also has older and wider senses.",
+  "article": "Modern Christianity (1700–Present)",
+  "varies": true
+ },
+ {
+  "term": "Exile",
+  "definition": "The deportation of Judeans to Babylon in the sixth century BC, which shaped much of the Old Testament. It followed the earlier Assyrian deportation of the northern tribes.",
+  "article": "Old Testament Prophets"
+ },
+ {
+  "term": "Exodus",
+  "definition": "The deliverance of Israel from slavery in Egypt, the founding event of Israel's faith, and the name of the second book of the Bible.",
+  "article": "Pentateuch (Torah)"
+ },
+ {
+  "term": "Fall, the",
+  "definition": "The Christian teaching, based on Genesis 3, that humanity turned away from God and so came under sin and death. Traditions differ on its effects.",
+  "article": "Biblical Story of Creation, Fall, and Restoration",
+  "varies": true
+ },
+ {
+  "term": "Filioque",
+  "definition": "Latin for 'and from the Son'. A phrase added in the West to the Nicene Creed, saying that the Spirit proceeds from the Father and the Son. The Eastern churches do not accept the addition.",
+  "article": "Trinity",
+  "varies": true
+ },
+ {
+  "term": "Free will",
+  "definition": "The question of how far human beings can choose to turn to God and do good. Augustine and the Reformers stressed the bondage of the will in sin, and others stress human freedom and cooperation with grace.",
+  "article": "Theological Anthropology",
+  "varies": true
+ },
+ {
+  "term": "Fundamentalism",
+  "definition": "A movement among American Protestants in the early twentieth century that defended traditional doctrines against modernism, named for a series of tracts, 'The Fundamentals'. The word is now also used more loosely.",
+  "article": "Modern Christianity (1700–Present)",
+  "varies": true
+ },
+ {
+  "term": "Gentiles",
+  "definition": "In the Bible, people who are not Jews. The mission to the Gentiles is a main theme of Acts and of Paul's letters.",
+  "article": "Acts of the Apostles"
+ },
+ {
+  "term": "Gnosticism",
+  "definition": "A group of ancient movements that taught that salvation comes through secret knowledge and that the material world is flawed. Writers such as Irenaeus opposed them.",
+  "article": "Early Christianity (First–Third Centuries)"
+ },
+ {
+  "term": "Heaven",
+  "definition": "In Christian teaching, the dwelling of God and the hope of the faithful. Traditions differ on how it is related to the new creation.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Hell",
+  "definition": "In Christian teaching, the state of final separation from God. Churches differ on its nature and duration, and some teach that it is not eternal.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Heresy",
+  "definition": "A teaching that a church judges to contradict an essential doctrine. What counts as essential differs among churches.",
+  "article": "Early Christianity (First–Third Centuries)",
+  "varies": true
+ },
+ {
+  "term": "Holy Spirit",
+  "definition": "The third person of the Trinity, who gives life, inspires the Scriptures, and works in the church and in believers.",
+  "article": "Pneumatology (Doctrine of the Holy Spirit)"
+ },
+ {
+  "term": "Homoousios",
+  "definition": "Greek for 'of the same substance'. The word used at Nicaea to say that the Son is fully God, of one being with the Father.",
+  "article": "Trinity"
+ },
+ {
+  "term": "Hypostasis",
+  "definition": "A Greek term for a distinct, concrete individual. In the doctrine of the Trinity it came to mean 'person', and in Christology it names the one person of Christ.",
+  "article": "Trinity"
+ },
+ {
+  "term": "Hypostatic union",
+  "definition": "The teaching that the divine and human natures are united in the one person of Christ, as defined at Chalcedon.",
+  "article": "Christology"
+ },
+ {
+  "term": "Icon",
+  "definition": "A sacred image of Christ, Mary, or a saint used in worship and prayer, especially in the Orthodox churches.",
+  "article": "Eastern Orthodox Church",
+  "varies": true
+ },
+ {
+  "term": "Iconoclasm",
+  "definition": "The movement in the eighth and ninth centuries to remove or forbid religious images. The Second Council of Nicaea (787) upheld their veneration.",
+  "article": "Ecumenical Councils"
+ },
+ {
+  "term": "Image of God",
+  "definition": "The teaching, from Genesis 1:26-27, that human beings are made in God's image. Traditions differ on what it consists of.",
+  "article": "Theological Anthropology",
+  "varies": true
+ },
+ {
+  "term": "Immaculate Conception",
+  "definition": "The Catholic dogma, defined in 1854, that Mary was preserved from original sin from the first moment of her conception. The Orthodox and Protestant churches do not accept it.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Imputation",
+  "definition": "The crediting of one person's righteousness or guilt to another. Protestant teaching speaks of Christ's righteousness being counted as the believer's.",
+  "article": "Justification",
+  "varies": true
+ },
+ {
+  "term": "Indulgence",
+  "definition": "In Catholic teaching, a remission by the church of the temporal punishment due to sins that are already forgiven. The preaching and sale of indulgences became the occasion of Luther's protest in 1517.",
+  "article": "Lutheran Reformation",
+  "varies": true
+ },
+ {
+  "term": "Inerrancy",
+  "definition": "The teaching that Scripture is without error. Those who hold it differ on what it covers, and some churches prefer other words.",
+  "article": "Scripture and Its Authority",
+  "varies": true
+ },
+ {
+  "term": "Infallibility",
+  "definition": "The teaching that a source of teaching cannot lead the church into error. Catholics apply it to the church, to councils, and to the pope when he defines doctrine in certain formal ways (Vatican I, 1870). Some Protestants apply the term to Scripture.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Inspiration",
+  "definition": "The teaching that God, by his Spirit, is the source of the Scriptures. Churches differ on how God and the human writers worked together.",
+  "article": "Scripture and Its Authority",
+  "varies": true
+ },
+ {
+  "term": "Kingdom of God",
+  "definition": "The rule of God, whose coming Jesus proclaimed. Christians differ on how far it is present now and how far it lies in the future.",
+  "article": "Jesus of Nazareth",
+  "varies": true
+ },
+ {
+  "term": "Lord's Supper",
+  "definition": "A common Protestant name, with 'Communion', for the rite of bread and wine given in memory of Christ at his Last Supper. See Eucharist.",
+  "article": "Sacraments and Ordinances",
+  "varies": true
+ },
+ {
+  "term": "Logos",
+  "definition": "Greek for 'word' or 'reason'. The title given to Christ in the opening of the Gospel of John.",
+  "article": "Christology"
+ },
+ {
+  "term": "Manichaeism",
+  "definition": "A dualist religion of the third century that taught a struggle between light and darkness. Augustine belonged to it for about nine years.",
+  "article": "Augustine of Hippo"
+ },
+ {
+  "term": "Marcionism",
+  "definition": "The teaching of Marcion in the second century that rejected the Old Testament and its God. The church rejected it and helped to prompt a clearer definition of the canon.",
+  "article": "Biblical Canon"
+ },
+ {
+  "term": "Mary",
+  "definition": "The mother of Jesus. Catholic and Orthodox churches give her a place of special honor, and Protestant churches generally honor her but give her no devotion of her own.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Mass",
+  "definition": "The name for the Eucharist and its service, used chiefly in the Catholic Church and also by some Anglicans and Lutherans.",
+  "article": "Catholic Church (Catholicism)"
+ },
+ {
+  "term": "Millennium",
+  "definition": "The thousand-year reign of Christ in Revelation 20. Amillennial, premillennial, and postmillennial readings differ on its timing and nature.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Miaphysitism",
+  "definition": "The teaching of the Oriental Orthodox churches that the incarnate Christ has one united nature, God and human. They reject the label 'monophysite' and the Council of Chalcedon's wording.",
+  "article": "Oriental Orthodox Churches",
+  "varies": true
+ },
+ {
+  "term": "Monasticism",
+  "definition": "A way of life, begun in the third and fourth centuries, in which men and women withdraw for prayer and discipline, usually in community.",
+  "article": "Medieval Christianity"
+ },
+ {
+  "term": "Nestorianism",
+  "definition": "A label for the view, attributed to Nestorius, that Christ is two persons. The Church of the East rejects the label and the Council of Ephesus (431) condemned Nestorius.",
+  "article": "Council of Ephesus (431)",
+  "varies": true
+ },
+ {
+  "term": "Nicene Creed",
+  "definition": "The creed that grew from the Council of Nicaea (325) and was revised at Constantinople (381). Catholic, Orthodox, Anglican, Lutheran, and Reformed churches use it in worship, and many others honor it. See Filioque.",
+  "article": "Creeds of the Early Church"
+ },
+ {
+  "term": "Original sin",
+  "definition": "The teaching that all human beings share in the effects of Adam's sin. Traditions differ on whether this includes inherited guilt.",
+  "article": "Sin",
+  "varies": true
+ },
+ {
+  "term": "Papacy",
+  "definition": "The office of the pope, the bishop of Rome. Catholics hold that he is Peter's successor with supreme authority over the whole church. Orthodox churches grant him a primacy of honor, and Protestants reject his authority.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Parousia",
+  "definition": "Greek for 'coming' or 'presence'. The New Testament word for the return of Christ.",
+  "article": "Eschatology"
+ },
+ {
+  "term": "Pelagianism",
+  "definition": "The teaching, attributed by Augustine to Pelagius, that people can choose the good without grace. The church condemned it. Scholars debate what Pelagius himself taught.",
+  "article": "Augustine of Hippo",
+  "varies": true
+ },
+ {
+  "term": "Pentecost",
+  "definition": "The Jewish festival fifty days after Passover on which, according to Acts 2, the Spirit came on the first believers. Christians count it as the birth of the church.",
+  "article": "Acts of the Apostles"
+ },
+ {
+  "term": "Perichoresis",
+  "definition": "A term used by Eastern writers for the mutual indwelling of the three persons of the Trinity.",
+  "article": "Trinity"
+ },
+ {
+  "term": "Pietism",
+  "definition": "A movement of the seventeenth and eighteenth centuries, mainly in Lutheran and Reformed churches, that stressed personal faith and holy living.",
+  "article": "Modern Christianity (1700–Present)"
+ },
+ {
+  "term": "Prevenient grace",
+  "definition": "Grace that comes before a person's response to God. Wesleyan and other traditions teach that it is given to all.",
+  "article": "Grace",
+  "varies": true
+ },
+ {
+  "term": "Presbyterian",
+  "definition": "Describing church government by elders (presbyters). It is the usual form in Reformed churches.",
+  "article": "Reformed Christianity",
+  "varies": true
+ },
+ {
+  "term": "Priesthood of all believers",
+  "definition": "The Reformation teaching that all the baptized share in Christ's priesthood and have access to God. Luther used it to argue against a sharp division of clergy and laity.",
+  "article": "Martin Luther",
+  "varies": true
+ },
+ {
+  "term": "Prophet",
+  "definition": "In the Bible, a person who speaks for God. The Old Testament prophets called Israel to faithfulness and spoke of God's future.",
+  "article": "Old Testament Prophets"
+ },
+ {
+  "term": "Protestant",
+  "definition": "Describing churches that descend from the sixteenth-century Reformation and its principles, including justification by faith and the authority of Scripture.",
+  "article": "Protestant Christianity"
+ },
+ {
+  "term": "Purgatory",
+  "definition": "In Catholic teaching, a state of purification after death for those who die in grace. Orthodox churches have other teachings about the dead, and most Protestant churches reject it.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Rapture",
+  "definition": "The belief of some premillennial Christians that believers will be taken up to meet Christ at or before his return. Many Christians do not hold it.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Real presence",
+  "definition": "The teaching that Christ is truly present in the Eucharist. Catholic and Orthodox churches and Lutherans teach a presence in the elements themselves, Reformed and Anglican churches a spiritual presence, and many Baptist and other churches a memorial only.",
+  "article": "Sacraments and Ordinances",
+  "varies": true
+ },
+ {
+  "term": "Redemption",
+  "definition": "Literally 'buying back'. A New Testament picture of Christ freeing people from sin and death at a cost.",
+  "article": "Atonement"
+ },
+ {
+  "term": "Regeneration",
+  "definition": "The new birth by the Spirit. Traditions differ on its relation to baptism and to faith.",
+  "article": "Salvation (Soteriology)",
+  "varies": true
+ },
+ {
+  "term": "Repentance",
+  "definition": "A turning from sin to God, which the Gospels place at the start of Jesus's preaching.",
+  "article": "Salvation (Soteriology)"
+ },
+ {
+  "term": "Restorationism",
+  "definition": "The idea that the church should return to the faith and practice of the New Testament. The word names a family of movements that differ widely in what they restore.",
+  "article": "Restorationist Christianity",
+  "varies": true
+ },
+ {
+  "term": "Resurrection",
+  "definition": "The rising of Jesus from the dead, which Christians hold as the basis of their faith, and the hope of the resurrection of the dead at the end.",
+  "article": "Jesus of Nazareth"
+ },
+ {
+  "term": "Righteousness of God",
+  "definition": "A phrase in Paul's letters, central to Luther's reading of Romans, that has been read as God's own justice, a gift from God, or God's faithfulness to his covenant.",
+  "article": "Paul the Apostle",
+  "varies": true
+ },
+ {
+  "term": "Sabbath",
+  "definition": "The seventh day of the week, set apart in the Old Testament for rest. Most Christians keep Sunday as the Lord's Day and a few groups keep the seventh day.",
+  "article": "Pentateuch (Torah)",
+  "varies": true
+ },
+ {
+  "term": "Saint",
+  "definition": "In the New Testament, the word for all believers. In Catholic and Orthodox churches it is also used of people recognized for holiness, and some Protestant churches use it in the wider sense only.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Sanctification",
+  "definition": "The process by which believers are made holy. Traditions differ on whether it is distinct from justification and on how far it is completed in this life.",
+  "article": "Salvation (Soteriology)",
+  "varies": true
+ },
+ {
+  "term": "Schism",
+  "definition": "A division within the church over matters of authority or practice, as distinct from a difference of doctrine.",
+  "article": "Eastern Orthodox Church"
+ },
+ {
+  "term": "Scholasticism",
+  "definition": "The method of theology and philosophy developed in medieval schools, using careful definitions and debate. Thomas Aquinas is its most famous teacher.",
+  "article": "Medieval Christianity"
+ },
+ {
+  "term": "Second Coming",
+  "definition": "The return of Christ in glory at the end of the age. See Parousia.",
+  "article": "Eschatology"
+ },
+ {
+  "term": "Septuagint",
+  "definition": "The Greek translation of the Hebrew Scriptures, begun in Alexandria in the third century BC and widely used by early Christians.",
+  "article": "Biblical Canon"
+ },
+ {
+  "term": "Sola fide",
+  "definition": "Latin for 'by faith alone'. The Reformation teaching that sinners are justified by faith and not by works.",
+  "article": "Justification",
+  "varies": true
+ },
+ {
+  "term": "Sola scriptura",
+  "definition": "Latin for 'by Scripture alone'. The Reformation teaching that Scripture is the final authority for the church. Catholic and Orthodox churches hold that Scripture is read within tradition.",
+  "article": "Scripture and Its Authority",
+  "varies": true
+ },
+ {
+  "term": "Soul",
+  "definition": "The inner life or spirit of a human being. Christians differ on whether the soul is a separate part of the person.",
+  "article": "Theological Anthropology",
+  "varies": true
+ },
+ {
+  "term": "Speaking in tongues",
+  "definition": "Utterance in unlearned languages or sounds, described in Acts and 1 Corinthians. Pentecostal and charismatic Christians practice it, and many other churches do not.",
+  "article": "Pentecostal and Charismatic Christianity",
+  "varies": true
+ },
+ {
+  "term": "Synod",
+  "definition": "An assembly of a church's bishops or representatives, to decide matters of teaching and order.",
+  "article": "Ecumenical Councils"
+ },
+ {
+  "term": "Synoptic Gospels",
+  "definition": "Matthew, Mark, and Luke, which share much material and can be read side by side.",
+  "article": "The Four Gospels"
+ },
+ {
+  "term": "Tanakh",
+  "definition": "The Jewish name for the Hebrew Bible, from the first letters of its three parts: Torah, Prophets (Nevi'im), and Writings (Ketuvim).",
+  "article": "Old Testament (Hebrew Bible)"
+ },
+ {
+  "term": "Theosis",
+  "definition": "The Eastern teaching that human beings are called to share in the life of God by grace. It is also called deification.",
+  "article": "Eastern Orthodox Church",
+  "varies": true
+ },
+ {
+  "term": "Torah",
+  "definition": "The first five books of the Bible, also called the Pentateuch, and more widely the teaching and law given to Israel.",
+  "article": "Pentateuch (Torah)"
+ },
+ {
+  "term": "Total depravity",
+  "definition": "The teaching, found in Reformed theology, that sin affects every part of the human person, so that no one can come to God without grace. It does not mean that people are as bad as they could be.",
+  "article": "Reformed Christianity",
+  "varies": true
+ },
+ {
+  "term": "Transubstantiation",
+  "definition": "The Catholic teaching that the substance of the bread and wine becomes the body and blood of Christ while their appearances remain.",
+  "article": "Catholic Church (Catholicism)",
+  "varies": true
+ },
+ {
+  "term": "Universalism",
+  "definition": "The teaching that all people will finally be saved. Most churches have rejected it, though some Christians have held it as a hope.",
+  "article": "Eschatology",
+  "varies": true
+ },
+ {
+  "term": "Vulgate",
+  "definition": "The Latin Bible, largely the work of Jerome in the late fourth century, which was the standard Bible of the medieval West.",
+  "article": "Biblical Canon"
+ },
+ {
+  "term": "Wisdom literature",
+  "definition": "Old Testament books such as Proverbs, Job, and Ecclesiastes (with the Song of Songs and some psalms) that reflect on how to live well and on suffering. Catholic and Orthodox Bibles add the Wisdom of Solomon and Sirach.",
+  "article": "Old Testament Poetry and Wisdom"
+ },
+ {
+  "term": "Worship",
+  "definition": "The adoration of God, expressed in prayer, praise, the reading of Scripture, and the sacraments. Traditions differ widely in form.",
+  "article": "Christian Theology",
+  "varies": true
  }
 ]

@@ -121,6 +121,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | fitzgerald-augustine | Fitzgerald, Allan D., and John C. Cavadini, eds. | *Augustine through the Ages: An Encyclopedia* | Eerdmans | 1999 | 9780802838438 |  |
 | oberman-luther | Oberman, Heiko A. | *Luther: Man between God and the Devil* | Yale University Press | 1989 | 9780300037944 | Translated by Eileen Walliser-Schwarzbart. |
 | brecht-luther1 | Brecht, Martin | *Martin Luther, vol. 1: His Road to Reformation, 1483-1521* | Fortress Press | 1985 | 9780800624637 | First of three volumes (1985-1993), translated by James L. Schaaf. Other volumes not verified. |
+| allison-baker-dict | Allison, Gregg R. | *The Baker Compact Dictionary of Theological Terms* | Baker Books | 2016 | 9781493404858 | Used to check glossary definitions. |
+| holman-concise-dict | Holman Bible Staff | *Holman Concise Bible Dictionary* | Holman Reference | 2011 | 9780805495485 | Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference. |
+| hahn-catholic-dict | Hahn, Scott | *Catholic Bible Dictionary* | Doubleday | 2009 | 9780385512299 | Used to check glossary definitions. |
 
 ## Online texts and documents
 
