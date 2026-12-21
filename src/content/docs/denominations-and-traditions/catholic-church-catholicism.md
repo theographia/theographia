@@ -1,0 +1,161 @@
+---
+title: Catholic Church (Catholicism)
+description: An introduction to the Catholic Church, covering its self-understanding, its teaching on Scripture, tradition, and the papacy, its sacraments, worship, and structure, its history, and how other Christians view it.
+id: "THG-0504"
+---
+
+## Quick Summary
+
+The Catholic Church is the largest Christian communion, with well over a billion baptized members. It understands itself as the church that Jesus Christ founded on the apostles, governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc][^odcc]
+
+Catholic life centers on the seven sacraments, above all the Eucharist, which is celebrated at Mass. Its teaching is drawn from Scripture and from apostolic tradition, as interpreted by the teaching office of the church, called the Magisterium, and it is set out in the *Catechism of the Catholic Church*. This article describes how the Catholic Church understands itself, its main teachings and practices, its structure, and its history, and it notes the points on which other Christians differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
+
+## Core Concepts
+
+### Names
+
+The church usually calls itself the Catholic Church. The word *catholic* comes from a Greek word meaning "according to the whole," and it was used in the early church for the church spread through the world. "Roman Catholic" is the name often used by others, and especially in ecumenical settings and in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, such as many Anglicans and Orthodox. Some Catholics prefer not to use it, because the church includes Eastern churches that are not Roman in rite.[^odcc]
+
+### How the church understands itself
+
+The Catholic Church professes the creed's description of the church as one, holy, catholic, and apostolic. The Second Vatican Council, in its Dogmatic Constitution on the Church, *Lumen gentium* (1964), taught that the Church of Christ subsists in the Catholic Church, which is governed by the successor of Peter and the bishops in communion with him, and it added that many elements of sanctification and truth are found outside its visible structure.[^lumen-gentium] The council spoke of other Christians as brothers and sisters who are in a real though imperfect communion with the Catholic Church, and it called for the restoration of unity.[^unitatis-redintegratio] The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) describes the doctrine of the church in general.
+
+### Scripture and tradition
+
+The Catholic Church teaches that God's revelation is handed on through Scripture and sacred tradition, which together form one deposit of the word of God, and that the task of interpreting it authentically belongs to the Magisterium, meaning the bishops in communion with the pope.[^dei-verbum] A key text is Paul's instruction to the Thessalonians:
+
+> Therefore, brothers, stand firm and cling to the traditions we taught you, whether by speech or by letter.
+>
+> 2 Thessalonians 2:15 (BSB)
+
+The Catholic canon of the Old Testament includes the deuterocanonical books (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. Protestants generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the Orthodox share the Catholic respect for tradition but not for the authority of the pope (see [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)).
+
+### The pope and the bishops
+
+Catholic teaching is that Christ gave a special role to Peter. The text that is most often cited is this:
+
+> And I tell you that you are Peter, and on this rock I will build My church, and the gates of Hades will not prevail against it. I will give you the keys of the kingdom of heaven. Whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”
+>
+> Matthew 16:18-19 (BSB)
+
+The Catholic Church holds that this role continues in the bishop of Rome, who has full, supreme, and universal authority over the church, and that the college of bishops, together with the pope as its head, also has supreme authority.[^lumen-gentium] The First Vatican Council (1869-1870) defined that the pope has a primacy of jurisdiction over the whole church and that, when he speaks *ex cathedra*, meaning in the exercise of his office as teacher of all Christians, defining a doctrine of faith or morals to be held by the whole church, he is preserved from error. The Second Vatican Council taught that the bishops, as a college, share in the governance of the whole church and that individual bishops govern their own dioceses in their own right.[^omalley-vatican2]
+
+Other Christians differ. The Orthodox churches accept the early primacy of honor of the bishop of Rome but not his universal jurisdiction or his infallibility. Protestants generally hold that the New Testament does not give a permanent office to Peter's successors, and in ecumenical dialogue Catholics and other Christians have discussed how a ministry of unity might be exercised. See the planned article on the Great Schism of 1054.[^ware-orthodox]
+
+### The sacraments and worship
+
+The Catholic Church teaches that there are seven sacraments, which Christ instituted: baptism, confirmation, the Eucharist, penance (reconciliation or confession), anointing of the sick, holy orders, and matrimony. They are signs that give the grace they signify, when they are celebrated rightly, and the church speaks of this as working *ex opere operato*, meaning that they are effective by Christ's action and not by the worthiness of the minister.[^ccc][^trent-waterworth] The general question is treated in [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
+
+The Eucharist is the center of Catholic worship. At the Last Supper Jesus said:
+
+> And He took the bread, gave thanks and broke it, and gave it to them, saying, “This is My body, given for you; do this in remembrance of Me.”
+>
+> Luke 22:19 (BSB)
+
+The Catholic Church teaches that in the Mass the bread and wine become the body and blood of Christ, a change that the church calls transubstantiation, and that the Mass makes present the sacrifice of Christ on the cross. Catholics are obliged to attend Mass on Sundays and holy days. The Latin Church uses chiefly the Roman Rite, and since the Second Vatican Council the Mass has been celebrated in the languages of the people. Eastern Catholic churches use the liturgies of their own traditions, such as the Byzantine, Syriac, and Armenian.[^ccc][^trent-waterworth][^omalley-vatican2]
+
+### Mary and the saints
+
+Catholics honor the Virgin Mary as the Mother of God (*Theotokos*), a title affirmed at the Council of Ephesus (431), and they hold that she remained a virgin. The church has defined two further teachings about her, that she was conceived without original sin (the Immaculate Conception, defined by Pope Pius IX in 1854) and that at the end of her life she was taken up body and soul into heaven (the Assumption, defined by Pope Pius XII in 1950). Catholics ask Mary and the saints to pray for them, as members of the one communion of saints. The church distinguishes the veneration given to Mary and the saints from the worship given to God alone.[^ccc] Protestants, in general, reject the invocation of the saints and the Marian dogmas that are not found in Scripture, and the Orthodox share much of the Catholic devotion to Mary but reject the Immaculate Conception, and they hold the Dormition and Mary's being taken to heaven as a feast and a belief and not as a dogma defined by the pope.[^ware-orthodox]
+
+### Salvation, grace, and the moral life
+
+The Catholic Church teaches that salvation is a gift of God's grace, received through faith, baptism, and a life of charity, and that human beings cooperate with grace, a doctrine described in [Grace](/systematic-theology/grace/) and [Justification](/systematic-theology/justification/). The Council of Trent (1545-1563) set out the Catholic teaching on justification in response to the Reformation, and rejected the view that faith alone justifies, in the sense in which it understood that view.[^trent-waterworth] The Catholic Church also teaches that those who die in God's grace but need further purification undergo a purification called purgatory. In 1999 the Catholic Church and the Lutheran World Federation signed a *Joint Declaration on the Doctrine of Justification*, which states a consensus on basic truths of the doctrine and leaves some differences of emphasis in place.<sup class="theo-needed">source needed</sup>
+
+The church's moral teaching is set out in the Catechism and in its body of social teaching, which began with the encyclical *Rerum novarum* (1891) and treats work, property, the dignity of the human person, and care for the poor. The church holds that human life is to be protected from conception to natural death, that marriage is a lifelong union of a man and a woman, and that only baptized men may be ordained as priests, a teaching that Pope John Paul II restated in 1994. These teachings are discussed and in some cases opposed by Catholics, by other Christians, and by those outside the church, and the article on [Christian Ethics](/systematic-theology/christian-ethics/) describes the issues in general.[^ccc]
+
+### Structure and life
+
+- **The pope** is the bishop of Rome and head of the college of bishops. He is assisted by the Roman Curia, and the Holy See is based in Vatican City, an independent state established by the Lateran Treaty of 1929.[^odcc]
+- **Bishops** lead dioceses, and groups of dioceses are joined in provinces and in national and regional conferences of bishops. Priests serve in parishes, and deacons assist in the church's ministry.
+- **Celibacy.** In the Latin Church, priests are usually celibate, and this is a discipline of the church that is not a doctrine. In the Eastern Catholic churches, married men may be ordained, though bishops are chosen from celibate clergy.
+- **Religious life.** Monks, nuns, and members of religious orders and congregations, such as the Benedictines, Franciscans, Dominicans, and Jesuits, have had a large role in worship, education, mission, and charity.
+- **Law.** The Latin Church is governed by the Code of Canon Law (revised in 1983), and the Eastern Catholic churches by the Code of Canons of the Eastern Churches (1990).
+
+### Eastern Catholic churches
+
+The Eastern Catholic churches, which include the Maronite, Melkite, Ukrainian Greek Catholic, Syro-Malabar, and Chaldean churches, among others, keep the liturgy, spirituality, and church law of the Eastern Christian traditions. They recognize the pope. Some arose from groups of Eastern Christians that entered into communion with Rome in the Middle Ages or from the sixteenth century onward, while the Maronite Church understands itself as having kept communion with Rome throughout its history. Some of these unions are viewed by the Orthodox as a source of pain, and the term "uniatism" is used by them in a critical sense. The Second Vatican Council taught that the Eastern churches have the right to govern themselves according to their own traditions.[^unitatis-redintegratio][^ware-orthodox]
+
+### Disputed questions
+
+1. **Authority.** Whether the pope has universal jurisdiction and whether his definitions are infallible are the main points of difference with the Orthodox and Protestants. Within the Catholic Church, the proper balance of the authority of the pope and the bishops, called collegiality, is also discussed.
+2. **Tradition and Scripture.** Protestants hold that the church's doctrines must be shown in Scripture, and Catholics hold that some doctrines, such as the Marian dogmas, are contained in Scripture as read in the apostolic tradition and developed over time.
+3. **The abuse crisis.** In recent decades, the sexual abuse of minors by priests and others in the church, and its concealment by some bishops, has been documented in many countries. Popes and bishops have acknowledged it and have introduced measures for the protection of children and for the accountability of bishops, and Catholics and others continue to discuss how adequate they have been.
+4. **Disagreement within the church.** Catholics differ on the interpretation of the Second Vatican Council, on the liturgy, and on the role of women, on questions of sexual morality, and on the structure of governance.
+
+## Historical Context
+
+**The early church.** Christians in Rome were among the earliest, and Peter and Paul were remembered there as martyrs. By the second and third centuries, the church of Rome had a special standing, and writers such as Irenaeus gave weight to it as a church whose teaching could be traced to Peter and Paul. Catholic teaching holds that Christ gave this office to Peter, and it sees in these centuries its early exercise and development. Many historians stress that the structure of authority took shape only gradually, and that the bishop of Rome did not exercise in the first centuries the universal jurisdiction that later popes claimed. The early councils described in [Ecumenical Councils](/church-history/ecumenical-councils/) were called by emperors, and the bishops of Rome took part, in most cases, through delegates.[^chadwick-early][^pelikan-ct1]
+
+**The early Middle Ages.** After the end of the Western Roman Empire, the bishop of Rome became a leading figure in the West, and Gregory the Great (pope 590-604) was an important example. The church converted the peoples of northern and western Europe, and monasteries kept learning alive. The West and the East grew apart in language, practice, and the understanding of papal authority, and the separation that is dated to 1054 is described in the planned article on the Great Schism of 1054.[^gonzalez-sc1]
+
+**The high and late Middle Ages.** The papacy reached the height of its power in the twelfth and thirteenth centuries, the period of the Crusades, the great cathedrals, the universities, the mendicant orders, and the scholastic theology of Thomas Aquinas. The church also saw reform movements and conflict with rulers, the Inquisition, the exile of the popes at Avignon, and the Western Schism, during which rival claimants to the papacy divided Europe. See [Medieval Christianity](/church-history/medieval-christianity/).[^macculloch-history]
+
+**The Reformation and Catholic Reformation.** In the sixteenth century, Protestant movements broke with Rome. The Catholic Church answered with internal reform, new religious orders such as the Jesuits, and the Council of Trent. It also carried out missions in the Americas, Asia, and Africa, in the context of European colonial expansion. See [Protestant Reformation](/church-history/protestant-reformation/) and [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^trent-waterworth][^gonzalez-sc2]
+
+**The modern period.** The French Revolution and the later movements for national unity in Italy weakened the temporal power of the popes, who lost the Papal States in 1870. The First Vatican Council was interrupted that year when Rome was taken. In the twentieth century, the Second Vatican Council (1962-1965), called by Pope John XXIII, renewed the liturgy, taught about the church and about the Bible, encouraged the work of ecumenism and dialogue with other religions, and affirmed religious freedom. Its interpretation is still debated within the church. Catholicism today is a global church, with the largest numbers in Latin America, Africa, Asia, and Europe. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/).[^omalley-vatican2][^jenkins-next-christendom]
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Matthew 16:18-19.** Peter, the rock, and the keys.
+- **Matthew 28:19-20.** The commission to make disciples and baptize.
+- **Luke 22:19.** The institution of the Eucharist.
+- **John 6:51-58.** The bread of life discourse.
+- **John 20:21-23.** The commission to forgive sins.
+- **Acts 2:42.** The apostles' teaching, fellowship, the breaking of bread, and the prayers.
+- **2 Thessalonians 2:15.** The traditions received by word and by letter.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- The Great Schism of 1054
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Catholic teaching and documents**
+
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Second Vatican Council. *Lumen gentium* (Dogmatic Constitution on the Church, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html).
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+- Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
+- Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
+
+**History**
+
+- O'Malley, John W. *What Happened at Vatican II*. Cambridge, MA: Belknap Press of Harvard University Press, 2008.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- González, Justo L. *The Story of Christianity*, vols. 1 and 2. New York: HarperOne, 2010.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+
+**Reference and other traditions**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^lumen-gentium]: Second Vatican Council. *Lumen gentium* (Dogmatic Constitution on the Church, 1964). Online at the Vatican website.
+[^unitatis-redintegratio]: Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). Online at the Vatican website.
+[^dei-verbum]: Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). Online at the Vatican website.
+[^omalley-vatican2]: O'Malley, John W. *What Happened at Vatican II*. Cambridge, MA: Belknap Press of Harvard University Press, 2008.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^trent-waterworth]: Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+[^gonzalez-sc1]: González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+[^gonzalez-sc2]: González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+[^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
