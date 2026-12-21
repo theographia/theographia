@@ -6,7 +6,7 @@ id: "THG-0208"
 
 ## Quick Summary
 
-Christian ethics is the study of how Christians understand the good life and right action in the light of faith in God. It asks what God requires, how Scripture and the church's tradition guide conduct, how reason and conscience are used, and how the moral life is related to grace, the church, and the world.
+Christian ethics is the study of how Christians understand the good life and right action in the light of faith in God. It asks what God requires, how [Scripture](/systematic-theology/scripture-and-its-authority/) and the church's tradition guide conduct, how reason and conscience are used, and how the moral life is related to grace, the church, and the world.
 
 The major Christian traditions teach that the moral life is a response to what God has done in Christ, and that love of God and neighbor is its center. They differ on the sources of moral knowledge, on the place of natural law and reason alongside Scripture, on how rules, virtues, and consequences are to be weighed, and on particular questions that divide Christians, such as war, wealth, sexuality, and the taking of life. This article describes the sources and approaches and does not argue for a position on the contested questions.
 
@@ -62,7 +62,7 @@ The traditions teach that the moral life is a response to grace and not a way of
 
 ### Sources of moral knowledge
 
-Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law. Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the Fathers, and the life of the church. The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law. Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the Fathers, and the life of the church. The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on Scripture and Its Authority.
 
 ### Areas of moral concern
 

@@ -6,7 +6,7 @@ id: "THG-0361"
 
 ## Quick Summary
 
-Several ancient Jewish writings are accepted as Scripture by some Christian churches and not by others. They are in the Greek [Old Testament](/biblical-studies/old-testament-hebrew-bible/) that the [early church](/church-history/early-christianity-first-third-centuries/) used and in the Latin Vulgate, but they are not in the Hebrew Bible. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) calls them the **deuterocanonical** books, a term meaning "of the second canon," and receives them as fully inspired Scripture. Most Protestant churches call them the **Apocrypha**, a Greek word meaning "hidden" or "set apart," and do not count them as Scripture, though many have valued them for reading. The Orthodox churches receive them in their Old Testaments, with some differences of list, and use them in worship.
+Several ancient Jewish writings are accepted as [Scripture](/systematic-theology/scripture-and-its-authority/) by some Christian churches and not by others. They are in the Greek [Old Testament](/biblical-studies/old-testament-hebrew-bible/) that the [early church](/church-history/early-christianity-first-third-centuries/) used and in the Latin Vulgate, but they are not in the Hebrew Bible. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) calls them the **deuterocanonical** books, a term meaning "of the second canon," and receives them as fully inspired Scripture. Most Protestant churches call them the **Apocrypha**, a Greek word meaning "hidden" or "set apart," and do not count them as Scripture, though many have valued them for reading. The Orthodox churches receive them in their Old Testaments, with some differences of list, and use them in worship.
 
 The differences are old. In the fourth century Athanasius and Jerome, both widely respected, treated some of these books (for example Wisdom, Sirach, Judith, and Tobit) as outside the canon but useful for reading, while [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and regional councils in North Africa counted them in. The question became a dividing line in the sixteenth century, when the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) defined its list and the Protestant Reformers set the books apart. Today the question is mostly a matter of which tradition one stands in, though the books are read with interest by scholars of every tradition because they are an important record of Jewish thought between the Old and New Testaments.
 
@@ -96,7 +96,7 @@ Each tradition appeals to the same verses in this debate. The statement that "Al
 >
 > 2 Timothy 3:16 (BSB)
 
-The article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/) describes how the traditions understand the relation between Scripture, tradition, and the church.
+The article on Scripture and Its Authority describes how the traditions understand the relation between Scripture, tradition, and the church.
 
 ## Key Scripture References
 

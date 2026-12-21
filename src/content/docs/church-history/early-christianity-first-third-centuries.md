@@ -48,7 +48,7 @@ Christians differ in how they interpret these texts for questions of church life
 
 ### Worship and community
 
-Early Christians met in homes and later in buildings set aside for worship. Their gatherings included the reading of Scripture, teaching, prayer, singing, baptism, and the Lord's Supper. Paul recalls the tradition that he received about the meal:
+Early Christians met in homes and later in buildings set aside for worship. Their gatherings included the reading of [Scripture](/systematic-theology/scripture-and-its-authority/), teaching, prayer, singing, [baptism](/systematic-theology/sacraments-and-ordinances/), and the Lord's Supper. Paul recalls the tradition that he received about the meal:
 
 > For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.” For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.
 >

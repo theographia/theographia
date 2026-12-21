@@ -59,7 +59,7 @@ See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authori
 
 1. **Top-down or popular?** The older view, that the Reformation was welcomed by an anticlerical and Bible-reading people, has been challenged by the revisionist account, which emphasizes the strength of traditional religion and the force of the state. More recent work tends to say that both elements were present, that Protestantism spread unevenly, and that England became a largely Protestant country only in the later sixteenth century and after.[^duffy-altars][^haigh-english]
 2. **One Reformation or several?** Haigh has spoken of "English Reformations" in the plural, to emphasize that there were different phases and different experiences in different parts of the country.[^haigh-english]
-3. **What was Anglicanism?** Anglicans have understood their church as Catholic and reformed, and some have stressed its continuity with the medieval church and others its Protestant character. The question was a source of continuing conflict in the church.
+3. **What was Anglicanism?** Anglicans have understood their church as Catholic and reformed, and some have stressed its continuity with the [medieval church](/church-history/medieval-christianity/) and others its Protestant character. The question was a source of continuing conflict in the church.
 4. **Politics or religion?** The part played by the king's marriage, by the wish for the wealth of the church, and by sincere religious conviction is discussed, and historians generally hold that all of these were present.
 
 ## Historical Context

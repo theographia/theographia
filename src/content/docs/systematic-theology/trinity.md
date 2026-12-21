@@ -6,7 +6,7 @@ id: "THG-0046"
 
 ## Quick Summary
 
-The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the Nicene Creed and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and by nearly all [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
+The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and by nearly all [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
 
 The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of the church as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
 
@@ -38,7 +38,7 @@ Christians point to several kinds of evidence in the New Testament.
   >
   > 2 Corinthians 13:14 (BSB)
 
-- **The baptism of Jesus.** At the baptism of Jesus, the [Gospels](/biblical-studies/the-four-gospels/) describe the Son, the Spirit, and the voice of the Father together:
+- **The baptism of Jesus.** At the [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus, the [Gospels](/biblical-studies/the-four-gospels/) describe the Son, the Spirit, and the voice of the Father together:
 
   > As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him. And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”
   >
@@ -76,7 +76,7 @@ In defining the doctrine, the church rejected several positions as inadequate. T
 
 ### The councils and creeds
 
-The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and confessed the Holy Spirit as Lord and giver of life, worshiped together with the Father and the Son, which the church read as affirming his divinity, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils.[^kelly-ecd][^pelikan-ct1] The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*.[^kelly-ecd] The [Ecumenical Councils](/church-history/ecumenical-councils/) article treats the councils in general, and the [creeds](/systematic-theology/creeds-of-the-early-church/) are treated in Creeds of the Early Church; individual councils are planned as separate articles; the Spirit's place in the doctrine is also treated in Pneumatology (Doctrine of the Holy Spirit).
+The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and confessed the Holy Spirit as Lord and giver of life, worshiped together with the Father and the Son, which the church read as affirming his divinity, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils.[^kelly-ecd][^pelikan-ct1] The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*.[^kelly-ecd] The [Ecumenical Councils](/church-history/ecumenical-councils/) article treats the councils in general, and the creeds are treated in Creeds of the Early Church; individual councils are planned as separate articles; the Spirit's place in the doctrine is also treated in Pneumatology (Doctrine of the Holy Spirit).
 
 ### Eastern and Western approaches
 

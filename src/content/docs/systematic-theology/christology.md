@@ -85,7 +85,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.
 - **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with Cyril of Alexandria, and they reject the teaching of Eutyches. Dialogues with the Catholic and Eastern Orthodox churches in recent decades have concluded in many cases that the churches hold the same faith in different terms, though official reunions have not followed.
 - **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms, and modern dialogues have made declarations with the Catholic Church that recognize a shared faith.
-- **Protestant churches.** The Reformers accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the Lord's Supper. Some groups that arose from the Protestant era, such as historic Unitarians, reject the incarnation, and the historic churches do not count them as holding the same teaching, and the historic churches do not generally count them as holding the same teaching on this point.
+- **Protestant churches.** The Reformers accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). Some groups that arose from the Protestant era, such as historic Unitarians, reject the incarnation, and the historic churches do not count them as holding the same teaching, and the historic churches do not generally count them as holding the same teaching on this point.
 
 ### Modern discussions
 
@@ -106,7 +106,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 **The Middle Ages.** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human salvation, and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
-**The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the [sacraments](/systematic-theology/sacraments-and-ordinances/). In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
+**The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
 
 ## Key Scripture References
 

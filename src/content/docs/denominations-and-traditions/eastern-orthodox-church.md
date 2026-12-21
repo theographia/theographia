@@ -8,7 +8,7 @@ id: "THG-0505"
 
 The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven [ecumenical councils](/church-history/ecumenical-councils/) and share the same doctrine, worship, and sacramental life. It is the second-largest Christian communion, with a membership that estimates place at some two hundred million or more, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
 
-The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which Scripture, the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The churches are led by bishops and are not under a single head. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on Ecumenical Councils.
+The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which [Scripture](/systematic-theology/scripture-and-its-authority/), the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The churches are led by bishops and are not under a single head. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on Ecumenical Councils.
 
 ## Core Concepts
 
@@ -42,7 +42,7 @@ They recognize seven ecumenical councils, from Nicaea (325) to the Second Counci
 >
 > Acts 15:28 (BSB)
 
-The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) text in much of their worship, and their canon includes books that [Protestants](/denominations-and-traditions/protestant-christianity/) do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^ware-orthodox]
+The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) text in much of their worship, and their canon includes books that [Protestants](/denominations-and-traditions/protestant-christianity/) do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and Scripture and Its Authority.[^ware-orthodox]
 
 ### God, Christ, and human beings
 

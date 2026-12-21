@@ -22,11 +22,11 @@ The Reformers and the churches that followed them are often described as holding
 
 - **The authority of Scripture.** Protestants hold that the Bible is the supreme authority in the church and that doctrines and practices are to be tested by it. The principle is usually called *sola scriptura*. Protestants generally accept the tradition of the church and the [creeds](/systematic-theology/creeds-of-the-early-church/) as a help to interpretation, though not as an equal authority. They translated the Bible into the languages of the people and encouraged its reading by all. The apostle Paul's words are often cited:
 
-  > All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
+  > All [Scripture](/systematic-theology/scripture-and-its-authority/) is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
   >
   > 2 Timothy 3:16-17 (BSB)
 
-  See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+  See Scripture and Its Authority.
 - **Justification by faith.** The central teaching of the Reformation, associated with Martin Luther, was that a person is made right with God by God's grace, received through faith, and not by works. The historic Protestant confessions affirm this teaching, though Protestants differ on how to state it and on its relation to the Christian life:
 
   > For we maintain that a man is justified by faith apart from works of the law.

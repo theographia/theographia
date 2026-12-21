@@ -38,7 +38,7 @@ Several questions run through the whole history.
 
 - **Unity and division.** How are Christians to be one, and what counts as legitimate diversity? The creeds, the councils, and the great schisms are all answers to this question and its failures.
 - **Church and political power.** The relation of the church to emperors, kings, and states has ranged from persecution to establishment to separation.
-- **Authority.** The roles of Scripture, tradition, bishops, councils, and individual conscience have been argued over in every age.
+- **Authority.** The roles of [Scripture](/systematic-theology/scripture-and-its-authority/), tradition, bishops, councils, and individual conscience have been argued over in every age.
 - **Mission and culture.** Christianity has moved across languages and cultures, and each movement has led to translation, adaptation, and sometimes conflict.
 - **Faith and reason.** Christians have sought to relate their beliefs to philosophy, science, and the arts, with varied results.
 

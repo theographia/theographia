@@ -72,7 +72,7 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 
 ## Historical Context
 
-**The background.** After the Council of Constantinople (381), the churches of Antioch, Alexandria, and Constantinople struggled for influence. The theologians of Antioch, such as Diodore of Tarsus and Theodore of Mopsuestia, and those of Alexandria, such as Athanasius and Cyril, had different habits of interpreting Scripture and speaking of Christ. Historians caution that the two schools were not rigid camps.[^kelly-ecd][^pelikan-ct1]
+**The background.** After the Council of Constantinople (381), the churches of Antioch, Alexandria, and Constantinople struggled for influence. The theologians of Antioch, such as Diodore of Tarsus and Theodore of Mopsuestia, and those of Alexandria, such as Athanasius and Cyril, had different habits of interpreting [Scripture](/systematic-theology/scripture-and-its-authority/) and speaking of Christ. Historians caution that the two schools were not rigid camps.[^kelly-ecd][^pelikan-ct1]
 
 **The immediate effects.** In the Roman Empire, the council's decision stood, and Antiochene theologians were forced to choose between acceptance and exile. Some Antiochene Christians moved east of the Roman border, and the school of Edessa, where the writings of Theodore were taught, was later closed and its teachers moved to Nisibis in the Persian Empire. The church there, which was already independent of the church of the Roman Empire, came to be identified with the Antiochene tradition, and in time it became the Church of the East.[^moffett-asia1]
 
