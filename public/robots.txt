@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theographia.pages.dev/sitemap-index.xml

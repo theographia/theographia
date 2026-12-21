@@ -363,10 +363,14 @@
 	},
 	{
 		"term": "Deification",
-		"definition": "See theosis.",
+		"definition": "The teaching that believers are brought to share in the life of God through Christ and the Spirit, so that they become by grace what God is by nature. It is central in Eastern Orthodox theology, where it is also called theosis, and it has been described in various ways in Catholic and some Protestant writing.",
 		"article": "Salvation (Soteriology)",
 		"varies": true,
-		"hover": false
+		"match": [
+			"deification",
+			"deify",
+			"deified"
+		]
 	},
 	{
 		"term": "Denomination",
@@ -1875,7 +1879,7 @@
 	},
 	{
 		"term": "Diaspora",
-		"definition": "The Jews living outside the land of Israel, whose scattered communities formed the first setting for the spread of the gospel.",
+		"definition": "Originally the Jews living outside the land of Israel, whose scattered communities formed the first setting for the spread of the gospel. The word is also used more widely for any people scattered from their homeland, and for Christian communities living outside their historic lands, such as the Orthodox and Eastern churches abroad.",
 		"article": "Early Christianity (First–Third Centuries)",
 		"match": [
 			"diaspora",
