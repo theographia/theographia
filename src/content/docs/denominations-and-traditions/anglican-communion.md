@@ -1,0 +1,140 @@
+---
+title: Anglican Communion
+description: An introduction to the Anglican Communion, the worldwide family of churches that descend from or are in fellowship with the Church of England, covering its self-understanding as both Catholic and Reformed, its sources of authority, worship and ministry, its structure, its history, and the disputes that now strain its unity.
+id: "THG-0525"
+---
+
+## Quick Summary
+
+The Anglican Communion is a worldwide family of national and regional churches that descend from the Church of England or are in fellowship with it, and that look to the Archbishop of Canterbury as a focus of unity. Anglicans understand their tradition as both Catholic and Reformed: it keeps the ancient creeds, the threefold ministry of bishops, priests, and deacons, and a liturgical form of worship, and it accepts the main teachings of the sixteenth-century Reformation.[^sykes-anglicanism][^avis-anglicanism] The churches are bound by shared history, shared worship, and agreed ideals more than by a central authority, and in recent decades they have disagreed sharply about the ordination of women, about sexuality, and about how far the communion can hold together. This article builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [English Reformation](/church-history/english-reformation/).
+
+## Core Concepts
+
+### What the communion is
+
+The Anglican Communion is not one church under one governing body. It is a fellowship of autonomous churches, called provinces, each governing itself, which are in "communion" with one another and with the see of Canterbury, which has traditionally meant that they recognize one another's baptisms, ordained ministers, and members, though in recent decades that recognition has been strained or withdrawn in some cases. The provinces include the Church of England, the Episcopal Church in the United States, the Anglican Church of Canada, and large churches in Africa, Asia, Latin America, and the Pacific. The word "Anglican" comes from the medieval Latin name for the English church, and the Anglican churches outside England use other names, among them "Episcopal" in the United States and Scotland.[^odcc][^sykes-anglicanism]
+
+The Archbishop of Canterbury is the senior bishop of the Church of England and, by custom, the first among the bishops of the communion. The office carries no jurisdiction in the other provinces. The communion has been held together by what Anglicans call the "instruments of communion": the Archbishop of Canterbury, the Lambeth Conference of bishops, which has met roughly every ten years since 1867, the Anglican Consultative Council, which includes bishops, clergy, and lay members, and the Primates' Meeting of the senior bishop of each province. These bodies advise and persuade, and they cannot make laws for the provinces.[^sykes-anglicanism]
+
+### Catholic and Reformed
+
+Anglicans have long described their church as standing in the historic Catholic tradition and as reformed by Scripture. The Church of England in the sixteenth century rejected the authority of the pope and a number of medieval teachings and practices, while keeping the creeds, the bishops, and much of the shape of the church year and its worship. This position has been read in different ways. Some Anglicans stress the continuity with the church of the early centuries and of the Middle Ages and prefer to be called Catholic. Others stress the Reformation and the authority of Scripture and are called Evangelical or Protestant. A third strand has stressed the use of reason and an openness to learning, and is often called "broad church" or liberal. All three are found within the communion as a whole, and often within a single province, and many Anglicans regard the holding of them together as characteristic of their tradition, while others regard it as a source of weakness.[^avis-anglicanism][^sykes-anglicanism]
+
+The teaching of the Church of England was set out in the Thirty-Nine Articles of Religion, which took their final form in 1571, and in the *Book of Common Prayer*. The Articles affirm the Trinity and the person of Christ in the language of the early councils, teach justification by faith, and say that Scripture contains all things necessary for salvation, and they reject certain Roman Catholic teachings, among them the doctrine of purgatory and the sacrifice of the Mass as then practiced. The weight given to the Articles differs among Anglican provinces, and some no longer require clergy to affirm them.[^schaff-creeds3][^pelikan-creeds]
+
+### Authority: Scripture, tradition, and reason
+
+Anglican formularies teach that Scripture is the primary authority in matters of faith, and that it is read within the tradition of the church and with the use of reason. The three are often named together and are associated with the theologian Richard Hooker (died 1600), whose *Of the Laws of Ecclesiastical Polity* defended the English church against Puritan critics who argued that Scripture prescribed a pattern for church government and worship. The image of a "three-legged stool" of Scripture, tradition, and reason is a later summary, and Anglicans differ on how the three are to be balanced.[^avis-anglicanism][^sykes-anglicanism] See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/) and the planned article on Sola Scriptura and the Authority of Tradition.
+
+### The Lambeth Quadrilateral
+
+A statement of what Anglicans hold in common was made by the House of Bishops of the Episcopal Church at Chicago in 1886, and it was adopted in a revised form by the Lambeth Conference of 1888. It is called the Chicago-Lambeth Quadrilateral and names four things as the basis of any reunion of the churches: the Holy Scriptures as containing all things necessary to salvation; the Apostles' and Nicene creeds; the sacraments of baptism and the Supper of the Lord; and the historic episcopate, adapted to local needs. Anglicans have often used it since as a summary of their essentials, and as a basis for talks with other churches.[^sykes-anglicanism][^avis-anglicanism]
+
+### Worship and the Prayer Book
+
+Anglican worship has been shaped by the *Book of Common Prayer*, first issued in English in 1549 under Edward VI, revised in 1552 and 1559, and issued again in 1662, a form that remained the legal standard in the Church of England until the later twentieth century. Its services of morning and evening prayer, of Holy Communion, and of baptism, marriage, and burial gave the English church a common form of worship in the language of the people, drawing on the Bible, the psalms, and the older liturgies.[^cummings-bcp] Later Anglican churches have made their own prayer books and service books in many languages, and today many provinces use modern-language liturgies. Their shared pattern of worship, much more than a common confession, is what many Anglicans have in mind when they speak of what holds the communion together.[^sykes-anglicanism]
+
+The Eucharist (Holy Communion) is the central act of worship in most Anglican churches. Most Anglican formularies and writers affirm that Christ is truly given to and received by the faithful in communion, and the church has not required one explanation of how. Some, especially in the Catholic tradition, speak of a real presence in the sacrament, and others, especially in the Evangelical tradition, stress that Christ is received by faith. The accounts of the Last Supper in the Gospels are the basis of the rite, and the Prayer Book services recite words of institution drawn from the New Testament accounts. Matthew's account reads:
+
+> While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take and eat; this is My body.” Then He took the cup, gave thanks, and gave it to them, saying, “Drink from it, all of you. This is My blood of the covenant, which is poured out for many for the forgiveness of sins.
+>
+> Matthew 26:26-28 (BSB)
+
+See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
+
+### Ministry and the historic episcopate
+
+Anglican churches are governed by bishops, with priests (also called presbyters) and deacons, and they have ordinarily been governed also by synods in which clergy and lay people take part. The bishop is understood as the minister who ordains and who has oversight of the church in a diocese. Anglicans differ on the nature of the bishop's office. Some hold that the episcopate, in a succession from the apostles, belongs to the full being of the church. Others hold that it is an ancient and good form of order, but not essential to a true church. Scripture itself uses the terms "elder" (Titus 1:5) and "overseer" (Titus 1:7) in ways that have been read in both directions:
+
+> The reason I left you in Crete was that you would set in order what was unfinished and appoint elders in every town, as I directed you.
+>
+> Titus 1:5 (BSB)
+
+The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it. The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^odcc][^unitatis-redintegratio]
+
+## Historical Context
+
+**The English church and the Reformation.** The Church of England broke with Rome under Henry VIII in the 1530s, moved in a Protestant direction under Edward VI, returned to obedience to Rome under Mary I, and was established in a settlement under Elizabeth I in 1559 that kept bishops and the Prayer Book. The story is told in [English Reformation](/church-history/english-reformation/), where historians' debates over its pace and character are described.[^haigh-english][^duffy-altars] The seventeenth century brought the Civil War, the abolition of the bishops and the Prayer Book in the 1640s, and their restoration with the monarchy in 1660 and the Prayer Book of 1662. The Puritans and others who could not accept the settlement left the established church or were forced out, and they are discussed in the planned articles on Puritanism and Puritan and Separatist Traditions.[^macculloch-reformation]
+
+**Spread overseas.** English settlement and trade carried the Church of England to North America, the Caribbean, India, Africa, and the Pacific. After the American Revolution, the Anglicans in the new United States organized themselves as the Episcopal Church; its first bishop, Samuel Seabury, was consecrated in Aberdeen in 1784 by bishops of the Scottish Episcopal Church, since the English bishops could not consecrate a bishop who would not swear loyalty to the crown. The Church of England's missionary societies founded churches that grew into independent provinces during the nineteenth and twentieth centuries.[^sachs-anglicanism][^sykes-anglicanism] The Lambeth Conference of 1867 was called at the request of Canadian bishops amid disputes such as the Colenso affair,[^sykes-anglicanism] and the idea of a "communion" of autonomous provinces developed in this period.
+
+**Movements within the church.** The Oxford Movement, which began in 1833, called Anglicans to recover the Catholic inheritance of the church, its sacraments, and its ministry; it led to a revival of ritual and religious communities, and it is described in a planned article on The Oxford Movement. The Evangelical revival of the eighteenth century, in which John and Charles Wesley and others took part, led to the Methodist movement and also shaped the Evangelical party in the Church of England. Liberal and critical approaches to the Bible and to the church's teaching had a growing place in the nineteenth and twentieth centuries.[^sykes-anglicanism]
+
+**The shift of the communion's center.** Through the twentieth century the Anglican churches in Africa, Asia, and Latin America grew, and today a large share of Anglicans, probably now the majority, live in Africa, Asia, and Latin America. The historian Philip Jenkins has described this shift in the weight of Christianity as a whole.[^jenkins-next-christendom] The history of Anglican missions in Africa is part of the wider history told by Adrian Hastings.[^hastings-africa] See [Global Christianity](/church-history/global-christianity/).
+
+**Recent disputes.** The communion has been tested over the ordination of women and over questions of sexuality. Women were ordained priests in the Episcopal Church from 1976 (after irregular ordinations in 1974), and in the Church of England from 1994, and as bishops later (in the Episcopal Church in 1989, in the Church of England in 2015); some provinces and groups do not accept the ordination of women, and the Church of England has made provision for them. In 1998 a resolution of the Lambeth Conference (I.10) rejected homosexual practice as incompatible with Scripture while calling for pastoral care of all, and the consecration of an openly gay bishop in the Episcopal Church in 2003 led to a long conflict. The Windsor Report of 2004 tried to find a way forward. Several provinces and some groups of churches have since declared themselves in impaired or broken communion with the Episcopal Church and others who bless same-sex unions or ordain those in same-sex relationships, and in 2008 the Global Anglican Future Conference (GAFCON) was formed as a movement of bishops and churches that hold the traditional teaching. The Anglican Church in North America was founded in 2009 by Anglicans who left the Episcopal Church and the Anglican Church of Canada, and the instruments of communion have not recognized it as a province, though the GAFCON-aligned provinces do. See the planned articles on Anglican Continuing Churches and Episcopal Church (United States). Other Anglicans, in the Church of England and elsewhere, have argued for a change in the church's teaching, and they hold that the church has changed its practice before, as with the remarriage of the divorced and the ordination of women. The communion's structure and its leadership have been under discussion in the years since, and readers should consult current sources for the present position.<sup class="theo-needed">source needed</sup>
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Ephesians 4:4-6.** One body, one Spirit, one Lord, one faith, one baptism: a text often used for the unity Anglicans seek.
+- **Matthew 28:19-20.** The commission to make disciples and to baptize.
+- **Matthew 26:26-28.** The institution of the Lord's Supper.
+- **Titus 1:5.** The appointment of elders, read in the discussion of the ministry of bishops and presbyters.
+- **Acts 15:1-29.** The council at Jerusalem, a model of how the church decides disputed questions.
+- **John 17:20-23.** Jesus' prayer that his followers may be one.
+
+> There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all.
+>
+> Ephesians 4:4-6 (BSB)
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- [English Reformation](/church-history/english-reformation/)
+- [Protestant Reformation](/church-history/protestant-reformation/)
+- Creeds and Confessions
+- Thirty-Nine Articles of Religion
+- Thomas Cranmer
+- Richard Hooker
+- Episcopal Church (United States)
+- Anglican Continuing Churches
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**Anglican history and theology**
+
+- Sykes, Stephen, John Booty, and Jonathan Knight, eds. *The Study of Anglicanism*. Rev. ed. London: SPCK; Minneapolis: Fortress Press, 1998.
+- Avis, Paul. *Anglicanism and the Christian Church: Theological Resources in Historical Perspective*. London: T&T Clark, 2002.
+- Sachs, William L. *The Transformation of Anglicanism: From State Church to Global Communion*. Cambridge: Cambridge University Press, 2002.
+
+**Primary texts**
+
+- Cummings, Brian, ed. *The Book of Common Prayer: The Texts of 1549, 1559, and 1662*. Oxford: Oxford University Press, 2011.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library. [ccel.org](https://www.ccel.org/ccel/schaff/creeds3.html).
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+
+**Related history**
+
+- Haigh, Christopher. *English Reformations: Religion, Politics, and Society under the Tudors*. Oxford: Clarendon Press, 1993.
+- Duffy, Eamon. *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580*. New Haven: Yale University Press, 1992.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+- Hastings, Adrian. *The Church in Africa, 1450-1950*. Oxford: Clarendon Press, 1996.
+
+**Reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^sykes-anglicanism]: Sykes, Stephen, John Booty, and Jonathan Knight, eds. *The Study of Anglicanism*. Rev. ed. London: SPCK/Fortress Press, 1998.
+[^avis-anglicanism]: Avis, Paul. *Anglicanism and the Christian Church: Theological Resources in Historical Perspective*. London: T&T Clark, 2002.
+[^sachs-anglicanism]: Sachs, William L. *The Transformation of Anglicanism: From State Church to Global Communion*. Cambridge: Cambridge University Press, 2002.
+[^cummings-bcp]: Cummings, Brian, ed. *The Book of Common Prayer: The Texts of 1549, 1559, and 1662*. Oxford: Oxford University Press, 2011.
+[^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
+[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^unitatis-redintegratio]: *Unitatis Redintegratio* (Decree on Ecumenism), Second Vatican Council, 1964.
+[^haigh-english]: Haigh, Christopher. *English Reformations: Religion, Politics, and Society under the Tudors*. Oxford: Clarendon Press, 1993.
+[^duffy-altars]: Duffy, Eamon. *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580*. New Haven: Yale University Press, 1992.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+[^hastings-africa]: Hastings, Adrian. *The Church in Africa, 1450-1950*. Oxford: Clarendon Press, 1996.

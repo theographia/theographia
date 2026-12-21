@@ -74,6 +74,19 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | binns-orthodox | Binns, John | *An Introduction to the Christian Orthodox Churches* | Cambridge University Press | 2002 | 9780521667388 | Covers the Eastern and Oriental Orthodox churches. |
 | duffy-altars | Duffy, Eamon | *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580* | Yale University Press | 1992 | 9780300060768 | Argues that late medieval English religion was vigorous and that the Reformation was imposed against considerable resistance; a revisionist work. |
 | haigh-english | Haigh, Christopher | *English Reformations: Religion, Politics, and Society under the Tudors* | Clarendon Press | 1993 | 9780198221623 | A revisionist account that stresses the slow and uneven pace of the English Reformation. |
+| sykes-anglicanism | Sykes, Stephen, John Booty, and Jonathan Knight, eds. | *The Study of Anglicanism, rev. ed.* | SPCK/Fortress Press | 1998 | 9780281051755 | A standard multi-author introduction to Anglican history, theology and worship. |
+| avis-anglicanism | Avis, Paul | *Anglicanism and the Christian Church: Theological Resources in Historical Perspective* | Bloomsbury Publishing Plc | 2002 | 9780567020345 | The catalog lists Bloomsbury Publishing Plc (the successor of the T&T Clark imprint) and the 2002 printing; the work first appeared in 1989. Confirm the edition from the title page before citing it. |
+| cummings-bcp | Cummings, Brian, ed. | *The Book of Common Prayer: The Texts of 1549, 1559, and 1662* | Oxford University Press | 2011 | 9780199207176 | Catalog lists the Church of England as author; the editor is from the title page. |
+| lohse-luther | Lohse, Bernhard | *Martin Luther's Theology: Its Historical and Systematic Development* | Fortress Press | 1999 | 9780800630911 | Translated by Roy A. Harrisville; first published in German in 1995. |
+| kolb-luther | Kolb, Robert | *Martin Luther: Confessor of the Faith* | Oxford University Press | 2009 | 9780199208937 |  |
+| gritsch-lutheranism | Gritsch, Eric W. | *A History of Lutheranism* | Augsburg Fortress | 2002 | 9780800634728 |  |
+| lindberg-european | Lindberg, Carter | *The European Reformations* | Wiley-Blackwell | 2010 | 9781405180672 | Catalog record gives 2010; it is a later edition of a work first published in 1996. |
+| gordon-calvin | Gordon, Bruce | *Calvin* | Yale University Press | 2009 | 9780300120769 |  |
+| gordon-swiss | Gordon, Bruce | *The Swiss Reformation* | Manchester University Press | 2002 | 9780719051180 |  |
+| benedict-purely | Benedict, Philip | *Christ's Churches Purely Reformed: A Social History of Calvinism* | Yale University Press | 2002 | 9780300088120 |  |
+| potter-zwingli | Potter, G. R. | *Zwingli* | Cambridge University Press | 1976 | 9780521209397 |  |
+| muller-after-calvin | Muller, Richard A. | *After Calvin: Studies in the Development of a Theological Tradition* | Oxford University Press | 2003 | 9780195157017 |  |
+| sachs-anglicanism | Sachs, William L. | *The Transformation of Anglicanism: From State Church to Global Communion* | Cambridge University Press | 2002 | 9780521526616 | Catalog record gives the 2002 paperback printing; the work first appeared in 1993. |
 
 ## Online texts and documents
 
@@ -97,3 +110,4 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | athanasius-letter39 | Athanasius of Alexandria | Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf204.xxv.html | Public-domain English translation (1892). Section 7 lists books outside the canon that the Fathers appointed to be read by those newly joining the church. The page check proves only that the volume page loads; the wording of section 7 was checked with the Christian Open Library. |
 | jerome-prefaces | Jerome | Prefaces to the books of the Vulgate (Nicene and Post-Nicene Fathers, 2nd series, vol. 6; Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf206.vii.html | Public-domain English translation (1892). The Preface to Samuel and Kings (the 'helmeted' preface) and the Preface to the books of Solomon were read through the Christian Open Library. The page check proves only that the volume page loads. |
 | lumen-gentium | Second Vatican Council | Lumen Gentium (Dogmatic Constitution on the Church, 1964) | https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html |  |
+| schaff-creeds3 | Schaff, Philip | The Creeds of Christendom, vol. 3 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/creeds3.html | Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship. |

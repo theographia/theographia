@@ -1,0 +1,132 @@
+---
+title: Lutheran Christianity
+description: An introduction to Lutheran Christianity, the family of churches that follow the teaching of Martin Luther and the confessions gathered in the Book of Concord, covering its central teaching on justification, its understanding of Scripture, the sacraments and worship, church order, the main church bodies, and the questions on which Lutherans differ among themselves and with other Christians.
+id: "THG-0526"
+---
+
+## Quick Summary
+
+Lutheran Christianity is the family of churches that trace their teaching to Martin Luther and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans teach that sinners are made right with God by grace alone, through faith alone, for the sake of Christ, and they hold that God gives this grace through the means of grace: the preaching of the gospel and the sacraments of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. This article presents the tradition in its own terms and notes where Lutherans differ among themselves and with others. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
+
+## Core Concepts
+
+### The confessions
+
+Lutherans define their teaching by the documents of the *Book of Concord*. It contains the three ecumenical creeds (the Apostles', Nicene, and Athanasian), the Augsburg Confession of 1530 and Melanchthon's *Apology* of it, the Smalcald Articles, the Treatise on the Power and Primacy of the Pope, Luther's Small and Large Catechisms, and the Formula of Concord of 1577.[^book-of-concord] Many Lutheran churches also call the Augsburg Confession, the Small Catechism, or the whole of the *Book of Concord* a "rule" or "norm" for their teaching. Lutherans differ in how they bind their clergy to the confessions. Some churches, such as the Lutheran Church—Missouri Synod, require subscription to all of them because they accurately set out Scripture (Latin *quia*), while others subscribe only insofar as (*quatenus*) the confessions agree with Scripture. Others, in Europe and in some other churches, have held a looser relation to them.[^gritsch-lutheranism][^kolb-luther] See the planned articles on the Augsburg Confession, the Book of Concord, and Creeds and Confessions.
+
+### Justification by faith
+
+The central teaching of the Lutheran tradition is justification by faith. Lutherans teach that God, for the sake of Christ's death and resurrection, forgives sinners and counts them righteous, and that this is received by faith and not earned by works:
+
+> For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
+>
+> Ephesians 2:8-9 (BSB)
+
+The Smalcald Articles say that nothing in this article may be given up, later Lutheran writers called it the article by which the church stands or falls, and the confessions teach that good works are the fruit and not the cause of salvation. The Catholic Church teaches that justification involves both the forgiveness of sins and the renewal of the person by grace.[^ccc] The two traditions argued about this in the sixteenth century, and from the 1960s they held long dialogues; see [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/).[^lohse-luther][^book-of-concord]
+
+### Law and gospel
+
+Lutherans distinguish between law and gospel as the two words of God to humanity. The law shows God's will and the sinner's guilt, and it keeps order in the world; the gospel gives the promise of forgiveness and life in Christ. Lutheran preaching aims to distinguish the two rightly so that the sinner is neither comforted falsely nor left in despair. Lutherans, following Luther, teach that Christians remain at once righteous and sinful, and that they continue to need both words. The planned article on Law and Gospel will treat the topic. Lutherans also speak of the "third use" of the law, as a guide for the Christian life, which the Formula of Concord affirms, and some Lutheran theologians have questioned.[^book-of-concord][^kolb-luther]
+
+### Scripture
+
+Lutherans hold that Scripture is the only rule and norm of faith and life, and that the confessions are a faithful exposition of what Scripture teaches. Luther said that the center of Scripture is Christ and the gospel of him. Lutheran churches differ on how Scripture is to be understood: more conservative bodies, such as the Missouri Synod, hold to the inerrancy of the Bible, and other Lutheran churches accept the methods of modern biblical criticism and speak of the Bible as the inspired witness to Christ. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/) and the planned article on Sola Scriptura and the Authority of Tradition.[^gritsch-lutheranism]
+
+### The means of grace and the sacraments
+
+Lutherans teach that God gives faith and forgiveness through the "means of grace," the word proclaimed and the sacraments. The Augsburg Confession names baptism and the Lord's Supper as sacraments, and the *Apology of the Augsburg Confession* says that absolution, the announcement of forgiveness to the penitent, may also be called a sacrament, which some Lutherans have counted as a third.[^book-of-concord] See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
+
+- **Baptism.** Lutherans teach that baptism is God's work, in which he gives forgiveness, new birth, and the Holy Spirit. They baptize infants, as well as adults who come to faith, and they hold that the promise of baptism lasts through life. Paul's words are often cited:
+
+  > Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life.
+  >
+  > Romans 6:3-4 (BSB)
+- **The Lord's Supper.** Lutherans teach that in the Supper the true body and blood of Christ are present with the bread and wine and are received by all who communicate, and that it is the word of Christ that makes this so. The tradition has rejected the Catholic doctrine of transubstantiation, as it was explained in the Middle Ages, and the Reformed teaching, which Lutherans have understood to place Christ's body in heaven, and in which Christ is received through faith by the Holy Spirit. The Lutheran position is often summarized as the "real presence" of Christ's body and blood "in, with, and under" the bread and wine, a phrase that became common in later Lutheran writing. Luther and Zwingli disagreed on this question at the Marburg meeting of 1529, and the division between Lutheran and Reformed churches continued, as described in [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/).
+
+  > While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take and eat; this is My body.” Then He took the cup, gave thanks, and gave it to them, saying, “Drink from it, all of you. This is My blood of the covenant, which is poured out for many for the forgiveness of sins.
+  >
+  > Matthew 26:26-28 (BSB)
+
+The planned articles on Real Presence in the Eucharist and Infant Baptism and Believer's Baptism will describe the positions in more detail.[^book-of-concord][^lohse-luther]
+
+### Vocation and the two kingdoms
+
+Luther taught that Christians serve God in the ordinary callings of life, as parents, workers, rulers, and neighbors, and not only in a religious state. They also hold, with Luther, that all the baptized share in the priesthood of believers (1 Peter 2:9). This teaching of vocation has shaped Lutheran ethics and has been admired and criticized. Lutherans also speak of two ways in which God rules: through the church by the gospel, and through the civil order by law and the sword. The doctrine has been used to defend the independence of the church and, by its critics, to justify passivity before the state, a question that arose in the Nazi period.[^kolb-luther][^gritsch-lutheranism] See [Christian Ethics](/systematic-theology/christian-ethics/).
+
+### Worship and church life
+
+Lutheran worship has kept much of the shape of the medieval Mass, increasingly in the vernacular, with readings, a sermon, and the Lord's Supper at the center. Hymns have had a large place, among them the chorales of Luther and the music of composers such as Johann Sebastian Bach, who was a Lutheran. Many Lutheran churches follow the church year and use a lectionary, and more recent churches use varied styles of worship. Lutherans have also been known for their schools, their universities, and their care of the poor, the sick, and refugees.[^gritsch-lutheranism]
+
+### Ministry and church order
+
+Lutheran churches have ordained pastors who are called to preach and administer the sacraments. They have different forms of government. In Sweden, Finland, and other Nordic and Baltic countries, the churches kept the office of bishop, and some Lutheran churches elsewhere have bishops, among them the Evangelical Lutheran Church in America, and others are led by presidents and councils, as is the Missouri Synod. Lutherans have held that the ministry of the word is the essential office and that the form of church government is a matter of order that the church may arrange. They have not generally required a succession of bishops going back to the apostles as a mark of the true church, though some Nordic Lutherans value the continuity of their episcopate. The ordination of women has been practiced in many Lutheran churches since the twentieth century and is not accepted in others, among them the Missouri Synod. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^gritsch-lutheranism][^odcc]
+
+## Historical Context
+
+**Orthodoxy and Pietism.** In the century after Luther's death, Lutheran theologians such as Martin Chemnitz and Johann Gerhard built the doctrine of the confessions into a careful systematic theology, a period often called Lutheran orthodoxy. From the later seventeenth century the movement of Pietism, associated with Philipp Jakob Spener and August Hermann Francke, stressed personal faith, Bible study in small groups, and holy living, and it shaped Lutheran life and missions. The Enlightenment brought rationalism and biblical criticism, and in the nineteenth century a confessional revival returned many Lutherans to the *Book of Concord*.[^gritsch-lutheranism][^macculloch-reformation]
+
+**Germany and the union of churches.** In Prussia the king in 1817 pressed Lutheran and Reformed congregations to unite, and some Lutherans, known as Old Lutherans, resisted and emigrated or formed separate churches. In the twentieth century, many German Protestants, including many Lutherans, welcomed or accepted the Nazi regime or stayed silent; a minority, among them the Lutheran Dietrich Bonhoeffer, joined the Confessing Church and opposed the regime. In 1945 the Evangelical Church in Germany issued the Stuttgart Declaration of Guilt.<sup class="theo-needed">source needed</sup>[^gritsch-lutheranism]
+
+**North America.** Lutherans came to North America from the seventeenth century on. Henry Melchior Muhlenberg, who arrived in Pennsylvania in 1742, organized congregations and a synod, and the great immigration of Germans and Scandinavians in the nineteenth century made Lutheranism a major church in the American Midwest. The Missouri Synod was founded in 1847 by German immigrants under C. F. W. Walther, and held strictly to the confessions, and other bodies were more open to the English language and to the culture around them. In 1988, three Lutheran bodies (the American Lutheran Church, the Lutheran Church in America, and the Association of Evangelical Lutheran Churches) joined to form the Evangelical Lutheran Church in America (ELCA).<sup class="theo-needed">source needed</sup> See the planned articles on the Evangelical Lutheran Church in America, Lutheran Church—Missouri Synod, and Confessional Lutheran Traditions.[^gritsch-lutheranism]
+
+**Worldwide Lutheranism.** Lutheran missionaries from Germany and the Nordic countries founded churches in Africa, India, and Asia during the eighteenth, nineteenth, and twentieth centuries, and several of these are now among the largest Lutheran churches. The Lutheran World Federation, a communion of churches, was founded in 1947. A large and growing share of Lutherans now live in Africa and Asia.<sup class="theo-needed">source needed</sup> See [Global Christianity](/church-history/global-christianity/).[^jenkins-next-christendom]
+
+**Dialogue with other churches.** Lutherans have taken part in many ecumenical dialogues. Lutheran and Reformed churches in Europe came into fellowship in the Leuenberg Agreement (1973), and many Lutheran churches are in communion with Anglican churches. The Joint Declaration on the Doctrine of Justification of 1999, signed by the Lutheran World Federation and the Catholic Church, declares that the mutual condemnations of the sixteenth century do not apply to the teaching set out in the Declaration, and that the churches hold a consensus on basic truths of justification. Some Lutheran theologians have criticized it, as have some Catholic theologians.<sup class="theo-needed">source needed</sup>
+
+**Disputed questions.** Lutherans differ among themselves about the ordination of women, about how the Bible is to be read, about relations with other Christians and the practice of open communion, and in recent decades about sexuality and marriage. Some Lutheran churches, such as the ELCA, have changed their practice on the ordination of those in same-sex relationships and have permitted pastors to bless or officiate at same-sex marriages where state law allows, and others, such as the Missouri Synod, have held to the traditional teaching. Some groups have left the ELCA over these matters.<sup class="theo-needed">source needed</sup> The articles on [Christian Ethics](/systematic-theology/christian-ethics/) and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) describe wider debates.
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **Ephesians 2:8-9.** Salvation by grace through faith.
+- **Romans 3:21-28.** Justification by faith apart from works of the law.
+- **Romans 6:3-4.** Baptism into Christ's death and new life.
+- **Matthew 26:26-28.** The institution of the Lord's Supper.
+- **1 Corinthians 11:23-26.** Paul's account of the Supper.
+- **1 Peter 2:9.** A royal priesthood.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- [Protestant Reformation](/church-history/protestant-reformation/)
+- [Lutheran Reformation](/church-history/lutheran-reformation/)
+- Creeds and Confessions
+- Evangelical Lutheran Church in America
+- Lutheran Church—Missouri Synod
+- Confessional Lutheran Traditions
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**History and theology**
+
+- Gritsch, Eric W. *A History of Lutheranism*. Minneapolis: Fortress Press, 2002.
+- Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
+- Kolb, Robert. *Martin Luther: Confessor of the Faith*. Oxford: Oxford University Press, 2009.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+
+**Primary texts**
+
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+
+**Reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^lohse-luther]: Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+[^gritsch-lutheranism]: Gritsch, Eric W. *A History of Lutheranism*. Minneapolis: Fortress Press, 2002.
+[^kolb-luther]: Kolb, Robert. *Martin Luther: Confessor of the Faith*. Oxford: Oxford University Press, 2009.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
+[^ccc]: Catholic Church. *Catechism of the Catholic Church*.

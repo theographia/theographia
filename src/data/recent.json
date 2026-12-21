@@ -1,5 +1,65 @@
 [
 	{
+		"file": "src/content/docs/denominations-and-traditions/reformed-christianity.md",
+		"added": "2026-12-20T23:05:27-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/swiss-and-reformed-reformations.md",
+		"added": "2026-12-20T23:05:27-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/lutheran-christianity.md",
+		"added": "2026-12-20T23:05:27-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/lutheran-reformation.md",
+		"added": "2026-12-20T23:05:27-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/anglican-communion.md",
+		"added": "2026-12-20T23:05:27-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/english-reformation.md",
+		"added": "2026-12-20T21:53:46-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/protestant-christianity.md",
+		"added": "2026-12-20T21:53:46-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/church-of-the-east-tradition.md",
+		"added": "2026-12-20T21:53:46-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/oriental-orthodox-churches.md",
+		"added": "2026-12-20T21:53:46-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/council-of-ephesus-431.md",
+		"added": "2026-12-20T21:53:45-06:00"
+	},
+	{
+		"file": "src/content/docs/church-history/council-of-chalcedon-451.md",
+		"added": "2026-12-20T21:39:39-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/eastern-orthodox-church.md",
+		"added": "2026-12-20T21:39:39-06:00"
+	},
+	{
+		"file": "src/content/docs/denominations-and-traditions/catholic-church-catholicism.md",
+		"added": "2026-12-20T21:39:39-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/biblical-story-of-creation-fall-and-restoration.md",
+		"added": "2026-12-20T21:39:38-06:00"
+	},
+	{
+		"file": "src/content/docs/biblical-studies/covenant-in-the-bible.md",
+		"added": "2026-12-20T21:39:38-06:00"
+	},
+	{
 		"file": "src/content/docs/biblical-studies/pauline-letters.md",
 		"added": "2026-12-17T13:34:20-06:00"
 	},
@@ -202,13 +262,5 @@
 	{
 		"file": "src/content/docs/church-history/christian-denominations-and-traditions.md",
 		"added": "2026-12-12T10:57:24-06:00"
-	},
-	{
-		"file": "src/content/docs/systematic-theology/THG-0001_christian-theology.md",
-		"added": "2026-12-11T22:37:27-06:00"
-	},
-	{
-		"file": "src/content/docs/church-history/council-of-nicaea.md",
-		"added": "2026-12-11T19:29:50-06:00"
 	}
 ]

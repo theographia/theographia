@@ -666,5 +666,144 @@
 		"year": "1993",
 		"isbn": "9780198221623",
 		"note": "A revisionist account that stresses the slow and uneven pace of the English Reformation."
+	},
+	{
+		"id": "sykes-anglicanism",
+		"kind": "book",
+		"who": "Sykes, Stephen, John Booty, and Jonathan Knight, eds.",
+		"title": "The Study of Anglicanism, rev. ed.",
+		"publisher": "SPCK/Fortress Press",
+		"year": "1998",
+		"isbn": "9780281051755",
+		"note": "A standard multi-author introduction to Anglican history, theology and worship."
+	},
+	{
+		"id": "avis-anglicanism",
+		"kind": "book",
+		"who": "Avis, Paul",
+		"title": "Anglicanism and the Christian Church: Theological Resources in Historical Perspective",
+		"publisher": "Bloomsbury Publishing Plc",
+		"year": "2002",
+		"isbn": "9780567020345",
+		"note": "The catalog lists Bloomsbury Publishing Plc (the successor of the T&T Clark imprint) and the 2002 printing; the work first appeared in 1989. Confirm the edition from the title page before citing it."
+	},
+	{
+		"id": "cummings-bcp",
+		"kind": "book",
+		"who": "Cummings, Brian, ed.",
+		"title": "The Book of Common Prayer: The Texts of 1549, 1559, and 1662",
+		"publisher": "Oxford University Press",
+		"year": "2011",
+		"isbn": "9780199207176",
+		"note": "Catalog lists the Church of England as author; the editor is from the title page."
+	},
+	{
+		"id": "lohse-luther",
+		"kind": "book",
+		"who": "Lohse, Bernhard",
+		"title": "Martin Luther's Theology: Its Historical and Systematic Development",
+		"publisher": "Fortress Press",
+		"year": "1999",
+		"isbn": "9780800630911",
+		"note": "Translated by Roy A. Harrisville; first published in German in 1995."
+	},
+	{
+		"id": "kolb-luther",
+		"kind": "book",
+		"who": "Kolb, Robert",
+		"title": "Martin Luther: Confessor of the Faith",
+		"publisher": "Oxford University Press",
+		"year": "2009",
+		"isbn": "9780199208937",
+		"note": ""
+	},
+	{
+		"id": "gritsch-lutheranism",
+		"kind": "book",
+		"who": "Gritsch, Eric W.",
+		"title": "A History of Lutheranism",
+		"publisher": "Augsburg Fortress",
+		"year": "2002",
+		"isbn": "9780800634728",
+		"note": ""
+	},
+	{
+		"id": "lindberg-european",
+		"kind": "book",
+		"who": "Lindberg, Carter",
+		"title": "The European Reformations",
+		"publisher": "Wiley-Blackwell",
+		"year": "2010",
+		"isbn": "9781405180672",
+		"note": "Catalog record gives 2010; it is a later edition of a work first published in 1996."
+	},
+	{
+		"id": "gordon-calvin",
+		"kind": "book",
+		"who": "Gordon, Bruce",
+		"title": "Calvin",
+		"publisher": "Yale University Press",
+		"year": "2009",
+		"isbn": "9780300120769",
+		"note": ""
+	},
+	{
+		"id": "gordon-swiss",
+		"kind": "book",
+		"who": "Gordon, Bruce",
+		"title": "The Swiss Reformation",
+		"publisher": "Manchester University Press",
+		"year": "2002",
+		"isbn": "9780719051180",
+		"note": ""
+	},
+	{
+		"id": "benedict-purely",
+		"kind": "book",
+		"who": "Benedict, Philip",
+		"title": "Christ's Churches Purely Reformed: A Social History of Calvinism",
+		"publisher": "Yale University Press",
+		"year": "2002",
+		"isbn": "9780300088120",
+		"note": ""
+	},
+	{
+		"id": "potter-zwingli",
+		"kind": "book",
+		"who": "Potter, G. R.",
+		"title": "Zwingli",
+		"publisher": "Cambridge University Press",
+		"year": "1976",
+		"isbn": "9780521209397",
+		"note": ""
+	},
+	{
+		"id": "muller-after-calvin",
+		"kind": "book",
+		"who": "Muller, Richard A.",
+		"title": "After Calvin: Studies in the Development of a Theological Tradition",
+		"publisher": "Oxford University Press",
+		"year": "2003",
+		"isbn": "9780195157017",
+		"note": ""
+	},
+	{
+		"id": "sachs-anglicanism",
+		"kind": "book",
+		"who": "Sachs, William L.",
+		"title": "The Transformation of Anglicanism: From State Church to Global Communion",
+		"publisher": "Cambridge University Press",
+		"year": "2002",
+		"isbn": "9780521526616",
+		"note": "Catalog record gives the 2002 paperback printing; the work first appeared in 1993."
+	},
+	{
+		"id": "schaff-creeds3",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 3 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/creeds3.html",
+		"expect": "Creeds of Christendom",
+		"note": "Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship."
 	}
 ]
