@@ -38,6 +38,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Main page', link: '/' },
 						{ label: 'All articles', link: '/all-articles/' },
+						{ label: 'Glossary', link: '/glossary/' },
 						{ label: 'Random article', link: '/random/' },
 						{ label: 'How we work', link: '/how-we-work/' },
 					],

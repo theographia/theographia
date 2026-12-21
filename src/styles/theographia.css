@@ -1052,3 +1052,7 @@ h4,
 .theo-thumb-empty{display:inline-block;background:var(--sl-color-gray-6)}
 
 .theo-report{margin:.4rem 0 0;font-size:.85rem}
+
+.theo-glossary dt{font-weight:700;margin-top:.9rem;color:var(--sl-color-white)}
+.theo-glossary dd{margin:.15rem 0 0}
+.theo-varies{color:var(--sl-color-gray-3)}

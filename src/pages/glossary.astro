@@ -1,0 +1,44 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { getPublished } from '../lib/encyclopedia';
+
+const terms: { term: string; definition: string; article?: string; varies?: boolean }[] = JSON.parse(
+	readFileSync(join(process.cwd(), 'src', 'data', 'glossary.json'), 'utf-8'),
+);
+const published = await getPublished();
+const urlOf = (title?: string) => (title ? published.find((p) => p.title === title)?.url : undefined);
+const sorted = [...terms].sort((a, b) => a.term.localeCompare(b.term));
+const groups = new Map<string, typeof sorted>();
+for (const t of sorted) {
+	const l = t.term.charAt(0).toUpperCase();
+	groups.set(l, [...(groups.get(l) ?? []), t]);
+}
+---
+
+<StarlightPage frontmatter={{ title: 'Glossary', description: 'Short definitions of common theological terms, with links to the articles that treat them.', tableOfContents: false }}>
+	<p>Short definitions of common terms. Each is a brief summary only; the linked article gives the full account and its sources. Where churches define a term differently, the entry says so.</p>
+	<p class="theo-alpha-nav">
+		{[...groups.keys()].map((l) => <a href={`#letter-${l}`}>{l}</a>)}
+	</p>
+	{[...groups.entries()].map(([l, items]) => (
+		<>
+			<h2 id={`letter-${l}`}>{l}</h2>
+			<dl class="theo-glossary">
+				{items.map((t) => {
+					const url = urlOf(t.article);
+					return (
+						<>
+							<dt id={t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>{t.term}</dt>
+							<dd>
+								{t.definition} {t.varies && <em class="theo-varies">Traditions differ.</em>}
+								{url && <> <a href={url}>Read: {t.article}</a></>}
+							</dd>
+						</>
+					);
+				})}
+			</dl>
+		</>
+	))}
+</StarlightPage>
