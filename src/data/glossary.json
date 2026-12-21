@@ -41,7 +41,8 @@
   "term": "Church",
   "definition": "The community of those who follow Christ. All the major traditions hold that it belongs to Christ and is called together by the Spirit; they differ on what makes a church a true church, who has authority in it, and how the visible church relates to the company of all believers.",
   "article": "Ecclesiology (Doctrine of the Church)",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Covenant",
@@ -90,7 +91,8 @@
  {
   "term": "Gospel",
   "definition": "The good news about Jesus Christ. Also the name of each of the four books about his life, Matthew, Mark, Luke and John.",
-  "article": "The Four Gospels"
+  "article": "The Four Gospels",
+  "hover": false
  },
  {
   "term": "Grace",
@@ -154,7 +156,8 @@
  {
   "term": "Revelation",
   "definition": "God's making himself known. Christians speak of general revelation, through creation and conscience, and special revelation, through Scripture and above all through Christ. Also the name of the last book of the New Testament.",
-  "article": "Revelation"
+  "article": "Revelation",
+  "hover": false
  },
  {
   "term": "Sacrament",
@@ -171,7 +174,8 @@
   "term": "Scripture",
   "definition": "The sacred writings of the Christian church, the Old and New Testaments. Traditions differ on its extent and on how it relates to church tradition.",
   "article": "Scripture and Its Authority",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Sin",
@@ -197,7 +201,8 @@
   "term": "Tradition",
   "definition": "In theology, the teaching handed down in the church. Traditions differ on its authority compared with Scripture. Also used for a family of churches, as in the Reformed tradition.",
   "article": "Scripture and Its Authority",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Trinity",
@@ -286,18 +291,21 @@
  {
   "term": "Christ",
   "definition": "A title, from the Greek for 'anointed', that translates the Hebrew 'Messiah'. Christians confess Jesus as the Christ.",
-  "article": "Jesus of Nazareth"
+  "article": "Jesus of Nazareth",
+  "hover": false
  },
  {
   "term": "Church Fathers",
   "definition": "Early Christian writers whose teaching the churches hold in special esteem. The period is usually taken to run from the first generation after the apostles to about the eighth century.",
-  "article": "Early Christianity (First–Third Centuries)"
+  "article": "Early Christianity (First–Third Centuries)",
+  "hover": false
  },
  {
   "term": "Clergy",
   "definition": "Those set apart by ordination for ministry in the church, such as bishops, priests or presbyters, and deacons. Churches differ on the number of offices and on how they are conferred.",
   "article": "Ecclesiology (Doctrine of the Church)",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Concupiscence",
@@ -340,13 +348,15 @@
  {
   "term": "Crucifixion",
   "definition": "The Roman form of execution by which Jesus was put to death, central to Christian teaching on the atonement.",
-  "article": "Atonement"
+  "article": "Atonement",
+  "hover": false
  },
  {
   "term": "Deification",
   "definition": "See theosis.",
   "article": "Salvation (Soteriology)",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Denomination",
@@ -383,7 +393,8 @@
   "term": "Election",
   "definition": "God's choice of a people, or of persons, for his purposes and for salvation. Traditions differ on whether it rests on God's will alone or on his foreknowledge of faith.",
   "article": "Election and Predestination",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Episcopal",
@@ -394,7 +405,8 @@
  {
   "term": "Eternal life",
   "definition": "Life in the age to come, which the New Testament says is given in Christ and begins now through faith.",
-  "article": "Eschatology"
+  "article": "Eschatology",
+  "hover": false
  },
  {
   "term": "Evangelical",
@@ -405,7 +417,12 @@
  {
   "term": "Exile",
   "definition": "The deportation of Judeans to Babylon in the sixth century BC, which shaped much of the Old Testament. It followed the earlier Assyrian deportation of the northern tribes.",
-  "article": "Old Testament Prophets"
+  "article": "Old Testament Prophets",
+  "match": [
+   "the Exile",
+   "the exile"
+  ],
+  "cs": true
  },
  {
   "term": "Exodus",
@@ -416,7 +433,11 @@
   "term": "Fall, the",
   "definition": "The Christian teaching, based on Genesis 3, that humanity turned away from God and so came under sin and death. Traditions differ on its effects.",
   "article": "Biblical Story of Creation, Fall, and Restoration",
-  "varies": true
+  "varies": true,
+  "match": [
+   "the Fall"
+  ],
+  "cs": true
  },
  {
   "term": "Filioque",
@@ -467,7 +488,8 @@
  {
   "term": "Holy Spirit",
   "definition": "The third person of the Trinity, who gives life, inspires the Scriptures, and works in the church and in believers.",
-  "article": "Pneumatology (Doctrine of the Holy Spirit)"
+  "article": "Pneumatology (Doctrine of the Holy Spirit)",
+  "hover": false
  },
  {
   "term": "Homoousios",
@@ -568,12 +590,17 @@
   "term": "Mary",
   "definition": "The mother of Jesus. Catholic and Orthodox churches give her a place of special honor, and Protestant churches generally honor her but give her no devotion of her own.",
   "article": "Catholic Church (Catholicism)",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Mass",
   "definition": "The name for the Eucharist and its service, used chiefly in the Catholic Church and also by some Anglicans and Lutherans.",
-  "article": "Catholic Church (Catholicism)"
+  "article": "Catholic Church (Catholicism)",
+  "match": [
+   "Mass"
+  ],
+  "cs": true
  },
  {
   "term": "Millennium",
@@ -662,7 +689,8 @@
  {
   "term": "Prophet",
   "definition": "In the Bible, a person who speaks for God. The Old Testament prophets called Israel to faithfulness and spoke of God's future.",
-  "article": "Old Testament Prophets"
+  "article": "Old Testament Prophets",
+  "hover": false
  },
  {
   "term": "Protestant",
@@ -701,7 +729,8 @@
  {
   "term": "Repentance",
   "definition": "A turning from sin to God, which the Gospels place at the start of Jesus's preaching.",
-  "article": "Salvation (Soteriology)"
+  "article": "Salvation (Soteriology)",
+  "hover": false
  },
  {
   "term": "Restorationism",
@@ -712,7 +741,8 @@
  {
   "term": "Resurrection",
   "definition": "The rising of Jesus from the dead, which Christians hold as the basis of their faith, and the hope of the resurrection of the dead at the end.",
-  "article": "Jesus of Nazareth"
+  "article": "Jesus of Nazareth",
+  "hover": false
  },
  {
   "term": "Righteousness of God",
@@ -730,7 +760,8 @@
   "term": "Saint",
   "definition": "In the New Testament, the word for all believers. In Catholic and Orthodox churches it is also used of people recognized for holiness, and some Protestant churches use it in the wider sense only.",
   "article": "Catholic Church (Catholicism)",
-  "varies": true
+  "varies": true,
+  "hover": false
  },
  {
   "term": "Sanctification",
@@ -751,7 +782,8 @@
  {
   "term": "Second Coming",
   "definition": "The return of Christ in glory at the end of the age. See Parousia.",
-  "article": "Eschatology"
+  "article": "Eschatology",
+  "hover": false
  },
  {
   "term": "Septuagint",
@@ -806,7 +838,8 @@
  {
   "term": "Torah",
   "definition": "The first five books of the Bible, also called the Pentateuch, and more widely the teaching and law given to Israel.",
-  "article": "Pentateuch (Torah)"
+  "article": "Pentateuch (Torah)",
+  "hover": false
  },
  {
   "term": "Total depravity",
@@ -840,6 +873,7 @@
   "term": "Worship",
   "definition": "The adoration of God, expressed in prayer, praise, the reading of Scripture, and the sacraments. Traditions differ widely in form.",
   "article": "Christian Theology",
-  "varies": true
+  "varies": true,
+  "hover": false
  }
 ]

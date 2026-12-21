@@ -1,0 +1,156 @@
+---
+// Adds hover (and keyboard or tap) definitions to the first mention of each glossary term in an article,
+// and fills the Key terms boxes. It works in the browser from /glossary.json, so one list serves every article.
+interface Props {
+	title: string;
+}
+const { title } = Astro.props;
+---
+
+<div hidden data-glossary-page={title}></div>
+
+<script>
+	type Entry = { term: string; def: string; anchor: string; article: string | null; url: string | null; match: string[] | null; cs: boolean };
+	const MAX = 14;
+	const SKIP = 'a, h1, h2, h3, h4, h5, h6, blockquote, sup, code, pre, figure, button, .theo-infobox, .theo-term, section.footnotes, [data-footnotes]';
+
+	async function run() {
+		const marker = document.querySelector<HTMLElement>('[data-glossary-page]');
+		const root = document.querySelector<HTMLElement>('.sl-markdown-content');
+		if (!marker || !root) return;
+		const pageTitle = marker.dataset.glossaryPage;
+		let entries: Entry[];
+		try {
+			entries = await (await fetch('/glossary.json')).json();
+		} catch {
+			return;
+		}
+		entries = entries.filter((e) => e.article !== pageTitle);
+
+		const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]");
+		const byWord = new Map<string, Entry>();
+		const ci: string[] = [];
+		const cs: string[] = [];
+		for (const e of entries) {
+			const forms = e.match ?? [e.term, e.term + 's', e.term + 'es'];
+			for (const f of forms) {
+				const key = (e.cs ? f : f.toLowerCase()).replace(/’/g, "'");
+				byWord.set(key, e);
+				(e.cs ? cs : ci).push(f);
+			}
+		}
+		const build = (list: string[], flags: string) =>
+			list.length ? new RegExp('(?<![\\w])(?:' + list.sort((a, b) => b.length - a.length).map(esc).join('|') + ')(?![\\w])', flags) : null;
+		const reCi = build(ci, 'gi');
+		const reCs = build(cs, 'g');
+
+		// Text before the Key Scripture References heading, outside quotations, links, headings and notes.
+		const stop = [...root.querySelectorAll('h2')].find((h) => /key scripture references/i.test(h.textContent ?? ''));
+		const nodes: Text[] = [];
+		const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+		let n: Node | null;
+		while ((n = walker.nextNode())) {
+			const t = n as Text;
+			if (stop && (stop.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING)) break;
+			const parent = t.parentElement;
+			if (!parent || parent.closest(SKIP) || !t.nodeValue?.trim()) continue;
+			nodes.push(t);
+		}
+
+		const used = new Map<Entry, true>();
+		const plan: { node: Text; start: number; end: number; entry: Entry }[] = [];
+		for (const node of nodes) {
+			if (used.size >= MAX) break;
+			const text = node.nodeValue ?? '';
+			const hits: { start: number; end: number; entry: Entry }[] = [];
+			for (const [re, fold] of [[reCi, true], [reCs, false]] as const) {
+				if (!re) continue;
+				re.lastIndex = 0;
+				let m: RegExpExecArray | null;
+				while ((m = re.exec(text))) {
+					const key = (fold ? m[0].toLowerCase() : m[0]).replace(/’/g, "'");
+					const entry = byWord.get(key);
+					if (entry) hits.push({ start: m.index, end: m.index + m[0].length, entry });
+				}
+			}
+			hits.sort((a, b) => a.start - b.start || b.end - a.end);
+			let last = -1;
+			for (const h of hits) {
+				if (h.start < last || used.has(h.entry) || used.size >= MAX) continue;
+				used.set(h.entry, true);
+				plan.push({ node, ...h });
+				last = h.end;
+			}
+		}
+
+		// Wrap from the end of each text node so earlier positions stay valid.
+		const tip = document.createElement('div');
+		tip.className = 'theo-tip';
+		tip.setAttribute('role', 'tooltip');
+		tip.id = 'theo-tip';
+		tip.hidden = true;
+		document.body.appendChild(tip);
+		const show = (el: HTMLElement) => {
+			tip.textContent = el.dataset.def ?? '';
+			tip.hidden = false;
+			const r = el.getBoundingClientRect();
+			const w = tip.offsetWidth;
+			const left = Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2));
+			const below = r.bottom + tip.offsetHeight + 12 < window.innerHeight;
+			tip.style.left = `${left + window.scrollX}px`;
+			tip.style.top = `${(below ? r.bottom + 6 : r.top - tip.offsetHeight - 6) + window.scrollY}px`;
+		};
+		const hide = () => (tip.hidden = true);
+		const attach = (el: HTMLElement) => {
+			el.addEventListener('mouseenter', () => show(el));
+			el.addEventListener('mouseleave', hide);
+			el.addEventListener('focus', () => show(el));
+			el.addEventListener('blur', hide);
+			el.addEventListener('keydown', (ev) => ev.key === 'Escape' && hide());
+		};
+
+		const spans = new Map<Entry, HTMLElement>();
+		const byNode = new Map<Text, typeof plan>();
+		for (const p of plan) byNode.set(p.node, [...(byNode.get(p.node) ?? []), p]);
+		for (const [node, items] of byNode) {
+			items.sort((a, b) => b.start - a.start);
+			for (const it of items) {
+				const text = node.nodeValue ?? '';
+				const mid = node.splitText(it.start);
+				mid.splitText(it.end - it.start);
+				const span = document.createElement('span');
+				span.className = 'theo-term';
+				span.tabIndex = 0;
+				span.dataset.def = it.entry.def;
+				span.setAttribute('aria-describedby', 'theo-tip');
+				span.textContent = mid.nodeValue;
+				mid.replaceWith(span);
+				attach(span);
+				spans.set(it.entry, span);
+				void text;
+			}
+		}
+
+		// Key terms boxes (side column and narrow-screen copy).
+		const ordered = [...used.keys()].sort((a, b) => a.term.localeCompare(b.term));
+		if (!ordered.length) return;
+		document.querySelectorAll<HTMLElement>('[data-keyterms]').forEach((box) => {
+			const ul = box.querySelector('ul')!;
+			ul.textContent = '';
+			for (const e of ordered) {
+				const li = document.createElement('li');
+				const a = document.createElement('a');
+				a.href = `/glossary/#${e.anchor}`;
+				a.textContent = e.term;
+				a.className = 'theo-term-link';
+				a.dataset.def = e.def;
+				attach(a);
+				li.appendChild(a);
+				ul.appendChild(li);
+			}
+			box.hidden = false;
+		});
+	}
+	if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+	else run();
+</script>

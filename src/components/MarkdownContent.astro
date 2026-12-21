@@ -2,6 +2,8 @@
 import Default from '@astrojs/starlight/components/MarkdownContent.astro';
 import Infobox from './Infobox.astro';
 import ArticleList from './ArticleList.astro';
+import KeyTerms from './KeyTerms.astro';
+import GlossaryHover from './GlossaryHover.astro';
 import { articleContext, getPublished, isDivisionIndex, loadIndex } from '../lib/encyclopedia';
 
 const entry = Astro.locals.starlightRoute?.entry;
@@ -21,6 +23,8 @@ const divisionList = isDivisionIndex(id) ? published.filter((p) => p.division ==
 
 <Default>
 	{row && <Infobox row={row} division={divisionKey} published={publishedMap} image={ctx?.image} inline />}
+	{row && <KeyTerms inline />}
+	{row && <GlossaryHover title={row.title} />}
 	<slot />
 	{divisionList && (divisionList.length ? <ArticleList items={divisionList} /> : <p>No articles in this division have been published yet.</p>)}
 </Default>
