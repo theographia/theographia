@@ -14,7 +14,7 @@ Jews and Christians read these covenants differently. For Judaism the covenant a
 
 ### The language of covenant
 
-The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people. The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the Latin translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the New Testament describes the second.
+The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people. The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the Latin translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
 
 Several features recur in the biblical covenants, though not every covenant has all of them.
 
@@ -52,7 +52,7 @@ At Mount Sinai, after the exodus from Egypt, God makes a covenant with the whole
 >
 > Exodus 19:5-6 (BSB)
 
-The Ten Commandments (Exodus 20), the laws of the "Book of the Covenant" (Exodus 20:22 to 23:33), and the ceremony in which the people agree to keep them (Exodus 24) belong to this covenant. The Sabbath is described as a sign of it (Exodus 31:16-17), and the chest that held the tablets of the law is called the ark of the covenant. The book of Deuteronomy presents itself as a renewal of the covenant on the plains of Moab, before Israel entered the land, and it sets out blessings and curses (Deuteronomy 27 to 30). Joshua leads a further renewal at Shechem (Joshua 24). These texts are treated in the article on the Pentateuch (Torah).[^ska-pentateuch]
+The Ten Commandments (Exodus 20), the laws of the "Book of the Covenant" (Exodus 20:22 to 23:33), and the ceremony in which the people agree to keep them (Exodus 24) belong to this covenant. The Sabbath is described as a sign of it (Exodus 31:16-17), and the chest that held the tablets of the law is called the ark of the covenant. The book of Deuteronomy presents itself as a renewal of the covenant on the plains of Moab, before Israel entered the land, and it sets out blessings and curses (Deuteronomy 27 to 30). Joshua leads a further renewal at Shechem (Joshua 24). These texts are treated in the article on the [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).[^ska-pentateuch]
 
 Scholars have compared the form of some of these texts, and Deuteronomy in particular, with ancient Near Eastern treaties between a great king and his vassals, which also contain a historical introduction, stipulations, blessings and curses, and a call to witnesses.[^bibleinterp-hittite][^encyclopedia-covenant] They disagree about which treaties are the best comparison and about what the comparison shows about the date of the texts. The covenant at Sinai is understood in Judaism as the central event in the relationship between God and Israel, one in which, in the tradition, the people accepted the Torah, and it is the basis for the commandments in Jewish life.[^levenson-sinai][^jewish-study-bible]
 
@@ -64,7 +64,7 @@ God's promise to David, through the prophet Nathan, is that his house will not f
 >
 > 2 Samuel 7:16 (BSB)
 
-The promise is not called a covenant in 2 Samuel 7 itself, but it is called one elsewhere, as in Psalm 89 and 2 Samuel 23:5. After the monarchy ended with the Babylonian conquest in the early sixth century BC, the promise to David became the basis for the hope of an anointed king, a messiah, from David's line. The New Testament presents Jesus as the son of David who fulfills this hope (see the article on Jesus of Nazareth).[^jewish-study-bible][^dumbrell-covenant]
+The promise is not called a covenant in 2 Samuel 7 itself, but it is called one elsewhere, as in Psalm 89 and 2 Samuel 23:5. After the monarchy ended with the Babylonian conquest in the early sixth century BC, the promise to David became the basis for the hope of an anointed king, a messiah, from David's line. The New Testament presents Jesus as the son of David who fulfills this hope (see the article on [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)).[^jewish-study-bible][^dumbrell-covenant]
 
 ### The promise of a new covenant
 
@@ -107,15 +107,11 @@ The churches have organized the biblical covenants in several ways.
 3. **Has the old covenant been replaced?** Some Christians have taught that the church has replaced Israel, a view often called supersessionism. Many churches in the twentieth century rejected it, appealing especially to Romans 9 to 11, and teach that God's covenant with the Jewish people has not been annulled. Jewish and Christian thinkers continue to discuss what this means.
 4. **The unity and diversity of the Bible.** Whether covenant is the central theme of the Bible, as some theologians hold, or one theme among others, is debated. See [Biblical Theology](/systematic-theology/biblical-theology/).
 
-### Where things stand
-
-Jews and Christians agree that the Bible tells of God binding himself to Noah, Abraham, Israel, and David, and that the prophets looked for a renewal of the covenant. They differ on how the covenants relate to one another, on whether the old covenant has been replaced, and on whether covenant is the central theme of the whole Bible. The questions matter because the answers shape how Christians understand their relation to the Jewish people and how the two parts of the Bible fit together.
-
 ## Historical Context
 
 **In ancient Israel.** Scholars disagree on when the covenant ideas of the Hebrew Bible took the shape they have in the text. Some hold that the idea of a covenant between God and Israel is early. Others argue that it was developed most fully in the seventh century BC and later, and that older traditions were edited in its light.[^encyclopedia-covenant] The question is related to the larger debates about the composition of the Pentateuch described in the article on the [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/).[^baden-composition]
 
-**The prophets and the exile.** The prophets of the eighth to sixth centuries BC call Israel back to the covenant, and they speak of its breaking. The images of marriage in Hosea and Jeremiah and the "lawsuit" speeches of some prophets use covenant language. The exile in Babylon was understood by many as the consequence of covenant unfaithfulness, and it prepared for the promise of renewal.[^blenkinsopp-prophecy] See Old Testament Prophets.
+**The prophets and the exile.** The prophets of the eighth to sixth centuries BC call Israel back to the covenant, and they speak of its breaking. The images of marriage in Hosea and Jeremiah and the "lawsuit" speeches of some prophets use covenant language. The exile in Babylon was understood by many as the consequence of covenant unfaithfulness, and it prepared for the promise of renewal.[^blenkinsopp-prophecy] See [Old Testament Prophets](/biblical-studies/old-testament-prophets/).
 
 **Second Temple Judaism.** In the centuries before and after the time of Jesus, Jewish groups differed over how to live under the covenant. Some, like the Dead Sea community, saw themselves as the community of a renewed covenant. Others understood faithfulness to the covenant chiefly as careful observance of the law, a pattern that E. P. Sanders named "covenantal nomism" in his study of Judaism in this period.[^nickelsburg-jewish-lit][^sanders-ppj]
 
@@ -135,6 +131,10 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 - **Luke 22:20.** The cup of the new covenant.
 - **2 Corinthians 3; Galatians 3 to 4; Romans 9 to 11.** Paul on the covenants.
 - **Hebrews 8 to 10.** The new covenant and the work of Christ.
+
+## Where Things Stand
+
+Jews and Christians agree that the Bible tells of God binding himself to Noah, Abraham, Israel, and David, and that the prophets looked for a renewal of the covenant. They differ on how the covenants relate to one another, on whether the old covenant has been replaced, and on whether covenant is the central theme of the whole Bible. The questions matter because the answers shape how Christians understand their relation to the Jewish people and how the two parts of the Bible fit together.
 
 ## Related Articles
 

@@ -12,7 +12,7 @@ The atonement is the Christian teaching about how the death of [Jesus Christ](/h
 
 Unlike the doctrines of the [Trinity](/systematic-theology/trinity/) and the person of Christ, which the early councils defined, the manner of the atonement was left open. The creeds confess that Christ was crucified and died for us and for our [salvation](/systematic-theology/salvation-soteriology/), and traditions have explained this in different ways, often drawing on different biblical images: sacrifice, ransom, victory over evil powers, satisfaction of justice, substitution, reconciliation, and moral and spiritual example. Many scholars and theologians hold that these models are complementary and each captures part of what the [New Testament](/biblical-studies/new-testament/) says. Others contend that one image is central, or that some models are not compatible with others, and this is itself one of the disputed questions below.
 
-This article describes the biblical language, the principal models and their history, the differences among traditions, and the main questions in contemporary discussion. It builds on [Christology](/systematic-theology/christology/), and it prepares for the articles on [Grace](/systematic-theology/grace/) and Salvation (Soteriology).
+This article describes the biblical language, the principal models and their history, the differences among traditions, and the main questions in contemporary discussion. It builds on [Christology](/systematic-theology/christology/), and it prepares for the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ## Core Concepts
 
@@ -77,10 +77,6 @@ Traditions disagree on several related questions.
 3. **The violence of the cross.** Some contemporary theologians, including feminist and womanist writers, have asked whether theories of the atonement can encourage the acceptance of suffering or violence, and others have defended traditional models against this charge.
 4. **Is the death of Christ necessary?** Anselm argued that it was, and others, such as Aquinas, held that God could have saved in other ways, though the cross was fitting.
 
-### Where things stand
-
-Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and no council has fixed a single theory of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether the cross can be read as violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
-
 ## Historical Context
 
 **The New Testament.** The earliest Christian writings already state that Christ died for sins "according to the Scriptures," and the New Testament uses many images from the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) sacrificial system, from the language of slavery and redemption, and from the courts and the battlefield.
@@ -103,6 +99,10 @@ The passages below are among those most often cited in the doctrine of the atone
 - **2 Corinthians 5:19.** God reconciling the world to himself in Christ.
 - **Colossians 2:15.** Victory over the powers by the cross.
 - **1 John 2:2.** Christ as the atoning sacrifice for the sins of the whole world.
+
+## Where Things Stand
+
+Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and no council has fixed a single theory of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether the cross can be read as violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
 
 ## Related Articles
 

@@ -75,11 +75,7 @@ Translations differ in their choices. Most modern translations are based on crit
 1. **Which tradition to prefer in the New Testament.** Many scholars favor an eclectic approach that gives weight to the earliest witnesses. Several positions are often run together but are distinct. *Byzantine Priority* holds that the Byzantine tradition, which is represented by the great majority of later manuscripts, usually preserves the original wording because it reflects a continuous line of transmission, and its advocates have published editions such as the Robinson-Pierpont Byzantine Textform. A *Majority Text* edition simply prints the reading found in most manuscripts and differs from the Textus Receptus in many places. A *Textus Receptus* position defends that sixteenth- and seventeenth-century printed text, and a *King James Only* position defends one English translation, usually on theological grounds. Many textual scholars reject all of these in favor of the eclectic method, because the earliest manuscripts and versions often attest readings that the Byzantine majority lacks. These positions are discussed within scholarly and church communities, and this article describes them without settling them.
 2. **What the goal of the discipline is.** Some critics hold that the aim is the earliest recoverable text, which may be a later form than the original composition, and others hold that the aim should be the "original" text. Some also study the text as it was read and used in particular communities.
 3. **The Old Testament.** The fact that different forms of some books existed, as the Dead Sea Scrolls show, has raised questions about what "the original text" means for the Hebrew Bible and which form is to be translated.
-4. **The effect on doctrine.** Scholars generally agree that most variants do not affect any central doctrine, though they differ on the significance of some. Traditions that hold that Scripture is without error, and those that do not, give different accounts of the relation between the doctrine and the variants. These positions are discussed in the article on Scripture and Its Authority.
-
-### Where things stand
-
-Textual critics of all traditions agree that the manuscripts differ in many details, that most differences are small and affect no teaching, and that a few, such as the ending of Mark, concern whether a passage belongs in the text. They disagree about which manuscript tradition to prefer, about what counts as the original text, and about how the variants bear on doctrines of Scripture. The work matters because it shows how the Bible reached the present, and why many translations carry notes where the evidence is divided.
+4. **The effect on doctrine.** Scholars generally agree that most variants do not affect any central doctrine, though they differ on the significance of some. Traditions that hold that Scripture is without error, and those that do not, give different accounts of the relation between the doctrine and the variants. These positions are discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ## Historical Context
 
@@ -99,6 +95,10 @@ The passages below illustrate concern for the text of Scripture and are cited in
 - **Revelation 22:18-19.** The warning against adding to or taking from the book.
 - **Mark 16:9-20 and John 7:53-8:11.** Passages whose place in the text is discussed by textual critics, listed here as references only.
 
+## Where Things Stand
+
+Textual critics of all traditions agree that the manuscripts differ in many details, that most differences are small and affect no teaching, and that a few, such as the ending of Mark, concern whether a passage belongs in the text. They disagree about which manuscript tradition to prefer, about what counts as the original text, and about how the variants bear on doctrines of Scripture. The work matters because it shows how the Bible reached the present, and why many translations carry notes where the evidence is divided.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -106,6 +106,8 @@ The passages below illustrate concern for the text of Scripture and are cited in
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [New Testament](/biblical-studies/new-testament/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Biblical Canon](/biblical-studies/biblical-canon/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 
 ## Selected Bibliography
 

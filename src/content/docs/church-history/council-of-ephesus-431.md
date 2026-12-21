@@ -61,8 +61,8 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 ### Reception in the churches
 
 - **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox][^odcc]
-- **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see Oriental Orthodox Churches).
-- **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See Church of the East Tradition.
+- **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)).
+- **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
 - **[Protestant](/denominations-and-traditions/protestant-christianity/) churches.** The [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions in general accept the teaching of the early councils about the Trinity and Christ, while holding that councils may err and are subject to [Scripture](/systematic-theology/scripture-and-its-authority/). Many Protestants use the title *Theotokos* as a way of safeguarding the doctrine of the incarnation, and some prefer to avoid it because of its associations with devotion to Mary.[^pelikan-creeds]
 
 ### Disputed questions
@@ -72,10 +72,6 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 3. **The meaning of the title.** Churches that accept *Theotokos* explain it in different ways, as a safeguard for the doctrine of Christ, as an expression of devotion, or both.
 4. **Was the division necessary?** Modern dialogues between the Church of the East and the Catholic and Orthodox churches have raised the question of how far the separation arose from differences of language and politics, and how far from differences of faith.
 
-### Where things stand
-
-The churches that count Ephesus as ecumenical agree that Christ is one person and that Mary may be called *Theotokos* as a way of confessing who her son is. They still discuss what Nestorius himself taught, how far politics shaped the council, and whether the division with the Church of the East was necessary. The question matters because the 1994 declaration between the Catholic Church and the Assyrian Church of the East suggests that a separation lasting centuries may have rested partly on language and politics.
-
 ## Historical Context
 
 **The background.** After the Council of Constantinople (381), the churches of Antioch, Alexandria, and Constantinople struggled for influence. The theologians of Antioch, such as Diodore of Tarsus and Theodore of Mopsuestia, and those of Alexandria, such as Athanasius and Cyril, had different habits of interpreting Scripture and speaking of Christ. Historians caution that the two schools were not rigid camps.[^kelly-ecd][^pelikan-ct1]
@@ -84,7 +80,7 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 
 **The controversy that followed.** The controversy over the person of Christ did not end at Ephesus. The teaching of the monk Eutyches, who opposed Nestorius, led to a second council at Ephesus in 449, and to the Council of Chalcedon in 451, and to the separation of the Oriental Orthodox churches. See [Ecumenical Councils](/church-history/ecumenical-councils/).[^davis-councils][^frend-monophysite]
 
-**In later history.** The title *Theotokos* became a mark of Christian devotion in both East and West. In the twentieth century, the Council of Ephesus was an object of ecumenical dialogue. See Eastern Orthodox Church and Catholic Church (Catholicism).[^ware-orthodox]
+**In later history.** The title *Theotokos* became a mark of Christian devotion in both East and West. In the twentieth century, the Council of Ephesus was an object of ecumenical dialogue. See [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/) and [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/).[^ware-orthodox]
 
 ## Key Scripture References
 
@@ -94,6 +90,10 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 - **Philippians 2:5-11.** Christ Jesus, who was in the form of God, took the form of a servant.
 - **Hebrews 2:14-17.** The Son shared in flesh and blood.
 
+## Where Things Stand
+
+The churches that count Ephesus as ecumenical agree that Christ is one person and that Mary may be called *Theotokos* as a way of confessing who her son is. They still discuss what Nestorius himself taught, how far politics shaped the council, and whether the division with the Church of the East was necessary. The question matters because the 1994 declaration between the Catholic Church and the Assyrian Church of the East suggests that a separation lasting centuries may have rested partly on language and politics.
+
 ## Related Articles
 
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
@@ -101,6 +101,8 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 - [Christology](/systematic-theology/christology/)
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
+- [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/)
 
 ## Selected Bibliography
 

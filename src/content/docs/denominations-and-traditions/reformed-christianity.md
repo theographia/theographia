@@ -26,11 +26,11 @@ The Reformed tradition gives great weight to God's majesty and rule over all thi
 >
 > 1 Corinthians 10:31 (BSB)
 
-See Providence and the article on [Doctrine of God](/systematic-theology/doctrine-of-god/).
+See [Providence](/systematic-theology/providence/) and the article on [Doctrine of God](/systematic-theology/doctrine-of-god/).
 
 ### Scripture
 
-Reformed churches hold that Scripture is the supreme authority for faith and life, and that it is sufficient for the church's teaching and worship. The confessions teach that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), speaking in and with the word, convinces the believer that Scripture is the word of God. Many Reformed churches hold that Scripture is without error, and others speak of it as the faithful witness to Christ, and Reformed scholars have taken full part in modern biblical scholarship. See Scripture and Its Authority.[^calvin-inst-wjk][^muller-after-calvin]
+Reformed churches hold that Scripture is the supreme authority for faith and life, and that it is sufficient for the church's teaching and worship. The confessions teach that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), speaking in and with the word, convinces the believer that Scripture is the word of God. Many Reformed churches hold that Scripture is without error, and others speak of it as the faithful witness to Christ, and Reformed scholars have taken full part in modern biblical scholarship. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^calvin-inst-wjk][^muller-after-calvin]
 
 ### Election and salvation
 
@@ -44,7 +44,7 @@ The Synod of Dort (1618-1619) answered the Remonstrants, the followers of Jacobu
 
 ### Covenant theology
 
-Reformed theologians have often organized the biblical story around the idea of the covenant: God's promise-bearing relationship with humanity, with Abraham and his descendants, and in Christ. From the late sixteenth century and in the seventeenth, many Reformed writers developed this into a system, sometimes called federal theology, with a covenant of works made with Adam and a covenant of grace made through Christ, though some Reformed theologians, among them Karl Barth, have reworked or rejected the covenant of works. Reformed Christians have held that the covenant of grace is one in substance in the Old and New Testaments, and that the church is the people of that covenant. Dispensationalists, who are mostly outside the Reformed tradition, distinguish between God's dealings with Israel and with the church. See Covenant in the Bible.[^muller-after-calvin][^benedict-purely]
+Reformed theologians have often organized the biblical story around the idea of the covenant: God's promise-bearing relationship with humanity, with Abraham and his descendants, and in Christ. From the late sixteenth century and in the seventeenth, many Reformed writers developed this into a system, sometimes called federal theology, with a covenant of works made with Adam and a covenant of grace made through Christ, though some Reformed theologians, among them Karl Barth, have reworked or rejected the covenant of works. Reformed Christians have held that the covenant of grace is one in substance in the Old and New Testaments, and that the church is the people of that covenant. Dispensationalists, who are mostly outside the Reformed tradition, distinguish between God's dealings with Israel and with the church. See [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/).[^muller-after-calvin][^benedict-purely]
 
 ### The sacraments
 
@@ -66,11 +66,7 @@ Reformed worship has centered on the reading and preaching of the Scriptures, wi
 
 ### Church order
 
-The Reformed churches teach that Christ has appointed the offices in the church. Calvin spoke of four: pastors, teachers (or doctors), elders, and deacons. In Presbyterian government, the local congregation is led by a session or consistory of the pastor and elders, and elders also sit in a higher body, the presbytery or classis, and in a synod or general assembly, which has authority over a region or a whole church. Reformed churches have held that there is no ranking among ministers of the word, that pastors and ruling elders share the government of the church, each with his own duties, and that bishops do not form a separate order. Some Reformed churches, such as that of Hungary, have bishops by name, and others have congregational forms. Many Reformed churches have ordained women as elders and pastors since the twentieth century, while others, among them the Presbyterian Church in America and many conservative churches, hold that the offices of pastor and elder are for men. See Ecclesiology (Doctrine of the Church).[^benedict-purely][^odcc]
-
-### Where things stand
-
-Reformed Christians agree on the sovereignty and glory of God, the authority of Scripture, the covenant, two sacraments, and the ordering of the church by elders. They differ on how the five points of Dort are to be stated, on whether Christ died for all or only for the elect, on the regulative principle of worship, and on the ordination of women. The matter is of weight because election and the covenant are the points on which Arminians, Lutherans, Baptists, and others differ most from them, and on which Reformed churches have most often divided among themselves.
+The Reformed churches teach that Christ has appointed the offices in the church. Calvin spoke of four: pastors, teachers (or doctors), elders, and deacons. In Presbyterian government, the local congregation is led by a session or consistory of the pastor and elders, and elders also sit in a higher body, the presbytery or classis, and in a synod or general assembly, which has authority over a region or a whole church. Reformed churches have held that there is no ranking among ministers of the word, that pastors and ruling elders share the government of the church, each with his own duties, and that bishops do not form a separate order. Some Reformed churches, such as that of Hungary, have bishops by name, and others have congregational forms. Many Reformed churches have ordained women as elders and pastors since the twentieth century, while others, among them the Presbyterian Church in America and many conservative churches, hold that the offices of pastor and elder are for men. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^benedict-purely][^odcc]
 
 ## Historical Context
 
@@ -94,6 +90,10 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 - **Genesis 17:7.** The covenant with Abraham and his descendants.
 - **Acts 2:38-39.** The promise to believers and their children.
 - **Romans 11:36.** All things are from God, through him, and to him.
+
+## Where Things Stand
+
+Reformed Christians agree on the sovereignty and glory of God, the authority of Scripture, the covenant, two sacraments, and the ordering of the church by elders. They differ on how the five points of Dort are to be stated, on whether Christ died for all or only for the elect, on the regulative principle of worship, and on the ordination of women. The matter is of weight because election and the covenant are the points on which Arminians, Lutherans, Baptists, and others differ most from them, and on which Reformed churches have most often divided among themselves.
 
 ## Related Articles
 

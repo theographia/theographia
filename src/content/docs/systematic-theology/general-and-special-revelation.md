@@ -79,14 +79,10 @@ The Catholic, Lutheran, and Reformed traditions mostly agree on a few points, th
 ### Disputed questions
 
 - **Does general revelation save?** The Reformed, Lutheran, and many evangelical traditions hold that general revelation is not enough for salvation, and they stress the need to preach the gospel to all. The Catholic Church teaches that people who, through no fault of their own, do not know the gospel but sincerely seek God and try to do his will as conscience shows it, can attain salvation by grace, and it holds that this is always through Christ. Among Protestants, some hold similar views, and others do not. Christians disagree about the fate of those who have not heard the gospel, and the question is treated further in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).[^lumen-gentium]
-- **How far does sin damage human knowledge of God?** Catholic teaching says that reason is wounded but retains its capacity, and Reformed teaching says that the understanding is darkened in every part, though some natural light remains (the Canons of Dort speak of "glimmerings of natural light"),[^schaff-creeds3] with the result that the knowledge is real but distorted, and a few theologians say that no knowledge of God is possible outside Christ. See Sin and Theological Anthropology.
+- **How far does sin damage human knowledge of God?** Catholic teaching says that reason is wounded but retains its capacity, and Reformed teaching says that the understanding is darkened in every part, though some natural light remains (the Canons of Dort speak of "glimmerings of natural light"),[^schaff-creeds3] with the result that the knowledge is real but distorted, and a few theologians say that no knowledge of God is possible outside Christ. See [Sin](/systematic-theology/sin/) and [Theological Anthropology](/systematic-theology/theological-anthropology/).
 - **Other religions.** Christians differ on whether the religions of other peoples contain true knowledge of God that comes from general revelation, from earlier revelation, or from both, and on whether to speak of them as preparations for the gospel, as distortions of the truth, or as both. The article on [Revelation](/systematic-theology/revelation/) discusses this further.
 - **Is revelation closed?** The Catholic Church teaches that public revelation was completed with Christ and the apostles, so that no further new public revelation is to be expected before the return of Christ, while private revelations may occur but do not add to the faith. Most Protestants hold that Scripture is complete. Pentecostal and charismatic Christians hold that the Spirit continues to speak, as a guide and not as a source of new doctrine. Some groups that most historic Christian churches do not regard as part of historic Christianity, among them the Latter-day Saints (who regard themselves as Christian), hold that additional scripture and continuing revelation have been given, and historic Christian churches do not accept this.[^dei-verbum]
 - **Science and the arts.** Many Christians hold that the sciences, philosophy, and the arts can uncover truth about the world that is part of God's gifts to all people, and the idea of common grace is one way in which this has been expressed. Others warn that human learning needs to be tested by Scripture.[^allison-baker-dict]
-
-### Where things stand
-
-Most Christians accept the distinction between general and special revelation, and the Catholic, Lutheran, and Reformed traditions mostly agree that general revelation shows that God exists and leaves human beings responsible, while the gospel is known only in special revelation. They disagree on whether general revelation can save, on how far sin damages human knowledge of God, on other religions, and on whether revelation is closed. The disagreements matter because they bear on how Christians speak with others about God and on the need to preach the gospel to all.
 
 ## Historical Context
 
@@ -111,6 +107,10 @@ The passages below are among those most cited for the distinction between genera
 - **1 Corinthians 2:9-12.** What God has revealed by his Spirit.
 - **2 Peter 1:20-21.** Prophecy and the work of the Holy Spirit.
 
+## Where Things Stand
+
+Most Christians accept the distinction between general and special revelation, and the Catholic, Lutheran, and Reformed traditions mostly agree that general revelation shows that God exists and leaves human beings responsible, while the gospel is known only in special revelation. They disagree on whether general revelation can save, on how far sin damages human knowledge of God, on other religions, and on whether revelation is closed. The disagreements matter because they bear on how Christians speak with others about God and on the need to preach the gospel to all.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -118,6 +118,8 @@ The passages below are among those most cited for the distinction between genera
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Revelation](/systematic-theology/revelation/)
+- [Sin](/systematic-theology/sin/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 
 ## Selected Bibliography
 

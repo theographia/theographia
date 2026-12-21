@@ -35,7 +35,7 @@ Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, 
 - **The Pentateuch (Torah).** Genesis opens with the creation of the world, the first human beings, and the early history of humanity, and then tells of Abraham, Isaac, Jacob, and Joseph. Exodus tells of Israel's deliverance from Egypt and the giving of the law at Sinai. Leviticus, Numbers, and Deuteronomy contain laws, wanderings in the wilderness, and Moses's farewell.
 - **The historical books.** These tell of Israel's settlement in the land, the judges, the monarchy under Saul, David, and Solomon, the division into two kingdoms, the fall of Israel and Judah, the exile in Babylon, and the return. They include Joshua through Esther in Christian arrangements, and in the Jewish arrangement are divided between the Prophets and the Writings.
 - **Poetry and wisdom.** Job, Psalms, Proverbs, Ecclesiastes, and the Song of Songs deal with prayer and praise, suffering, the conduct of life, and the limits of human wisdom. See [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/).
-- **The prophets.** The prophetic books record the messages of figures such as Isaiah, Jeremiah, Ezekiel, and the twelve shorter books, addressed to Israel and Judah and to the nations before, during, and after the exile. They call for justice and faithfulness to the [covenant](/biblical-studies/covenant-in-the-bible/) and speak of judgment and hope. See Old Testament Prophets.
+- **The prophets.** The prophetic books record the messages of figures such as Isaiah, Jeremiah, Ezekiel, and the twelve shorter books, addressed to Israel and Judah and to the nations before, during, and after the exile. They call for justice and faithfulness to the [covenant](/biblical-studies/covenant-in-the-bible/) and speak of judgment and hope. See [Old Testament Prophets](/biblical-studies/old-testament-prophets/).
 
 ### Major themes
 
@@ -71,10 +71,6 @@ Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted i
 3. **Authority and violence.** Some passages describe warfare and laws that raise difficult moral questions, and Jews and Christians have interpreted them in various ways, including by historical context, by moral development within Scripture, and by reading them symbolically.
 4. **Relation to the New Testament.** Christians differ on how far the law of Moses applies to believers, and on the nature of the continuity between the Testaments.
 
-### Where things stand
-
-Jews and Christians share the same writings, and both traditions agree that the collection grew over many centuries and speaks of creation, covenant, law, prophecy, judgment, and hope. They differ on how the collection is read, whether as the Tanakh complete in itself or as the first part of a Bible centered on Jesus Christ, and scholars disagree about dating, composition, and history. The differences matter because each name for the collection carries a reading of it, and a reader who knows this can follow each tradition's account on its own terms.
-
 ## Historical Context
 
 **Before the exile.** The oldest parts of the Old Testament may reflect traditions from Israel's early history, and the books preserve laws, songs, and narratives that were told and written during the period of the monarchy. Dating them precisely is difficult.
@@ -96,6 +92,10 @@ The passages below illustrate the divisions, themes, and use of the Old Testamen
 - **Deuteronomy 6:4-5.** The confession that the LORD is one and the command to love him.
 - **Jeremiah 31:31.** The promise of a new covenant.
 
+## Where Things Stand
+
+Jews and Christians share the same writings, and both traditions agree that the collection grew over many centuries and speaks of creation, covenant, law, prophecy, judgment, and hope. They differ on how the collection is read, whether as the Tanakh complete in itself or as the first part of a Bible centered on Jesus Christ, and scholars disagree about dating, composition, and history. The differences matter because each name for the collection carries a reading of it, and a reader who knows this can follow each tradition's account on its own terms.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -103,6 +103,8 @@ The passages below illustrate the divisions, themes, and use of the Old Testamen
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Creation](/systematic-theology/creation/)
 - [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 
 ## Selected Bibliography
 

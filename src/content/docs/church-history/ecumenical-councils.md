@@ -67,10 +67,6 @@ Historians study the councils as events as well as statements of doctrine, and t
 - **Reception over time.** A council was called ecumenical in the end because the churches received it, and some of the early councils were received only after decades of disputes. Some councils that claimed to speak for the whole church were not accepted.
 - **Language and translation.** The disputes were partly over words. Greek and Latin terms such as *ousia*, *hypostasis*, *physis*, and *persona* did not correspond exactly, and some disagreements, notably over Chalcedon, may have turned partly on the meaning of terms. Twentieth-century agreements between the Oriental Orthodox churches and the Catholic and Eastern Orthodox churches have declared that both sides hold the same Christological faith and that the differences lie largely in terminology, while the churches have not all drawn the same conclusion.
 
-### Where things stand
-
-The churches agree that the early councils produced the statements of faith on which the later creeds rest, and that the seven early councils are shared by the Catholic and Eastern Orthodox churches. They differ on the number of ecumenical councils and on what gives a council its authority, whether approval by the pope, reception by the whole church, or agreement with Scripture. The difference matters because it decides which doctrinal statements each church treats as binding.
-
 ## Historical Context
 
 **Before Nicaea.** The earliest Christian councils were local gatherings of bishops. The Council of Jerusalem in Acts 15 was the model, and by the third century, regular synods of bishops were common in the Greek East and in North Africa.
@@ -90,6 +86,10 @@ The passages below are among those most often cited in discussion of councils.
 - **Acts 15:1-35; Galatians 2:1-10.** The Jerusalem meeting as it is told in Acts and in Paul's letter.
 - **Jude 1:3.** The faith entrusted once for all, the appeal of the councils to the apostolic teaching.
 
+## Where Things Stand
+
+The churches agree that the early councils produced the statements of faith on which the later creeds rest, and that the seven early councils are shared by the Catholic and Eastern Orthodox churches. They differ on the number of ecumenical councils and on what gives a council its authority, whether approval by the pope, reception by the whole church, or agreement with Scripture. The difference matters because it decides which doctrinal statements each church treats as binding.
+
 ## Related Articles
 
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -99,7 +99,6 @@ The passages below are among those most often cited in discussion of councils.
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
 - First Council of Nicaea (325)
-- The Great Schism of 1054
 
 ## Selected Bibliography
 

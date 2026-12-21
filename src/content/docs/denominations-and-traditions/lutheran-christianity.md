@@ -34,7 +34,7 @@ Lutherans hold that Scripture is the only rule and norm of faith and life, and t
 
 ### The means of grace and the sacraments
 
-Lutherans teach that God gives faith and forgiveness through the "means of grace," the word proclaimed and the sacraments. The Augsburg Confession names baptism and the Lord's Supper as sacraments, and the *Apology of the Augsburg Confession* says that absolution, the announcement of forgiveness to the penitent, may also be called a sacrament, which some Lutherans have counted as a third.[^book-of-concord] See Sacraments and Ordinances.
+Lutherans teach that God gives faith and forgiveness through the "means of grace," the word proclaimed and the sacraments. The Augsburg Confession names baptism and the Lord's Supper as sacraments, and the *Apology of the Augsburg Confession* says that absolution, the announcement of forgiveness to the penitent, may also be called a sacrament, which some Lutherans have counted as a third.[^book-of-concord] See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
 
 - **Baptism.** Lutherans teach that baptism is God's work, in which he gives forgiveness, new birth, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). They baptize infants, as well as adults who come to faith, and they hold that the promise of baptism lasts through life. Paul's words are often cited:
 
@@ -59,11 +59,7 @@ Lutheran worship has kept much of the shape of the medieval Mass, increasingly i
 
 ### Ministry and church order
 
-Lutheran churches have ordained pastors who are called to preach and administer the sacraments. They have different forms of government. In Sweden, Finland, and other Nordic and Baltic countries, the churches kept the office of bishop, and some Lutheran churches elsewhere have bishops, among them the Evangelical Lutheran Church in America, and others are led by presidents and councils, as is the Missouri Synod. Lutherans have held that the ministry of the word is the essential office and that the form of church government is a matter of order that the church may arrange. They have not generally required a succession of bishops going back to the apostles as a mark of the true church, though some Nordic Lutherans value the continuity of their episcopate. The ordination of women has been practiced in many Lutheran churches since the twentieth century and is not accepted in others, among them the Missouri Synod. See Ecclesiology (Doctrine of the Church).[^gritsch-lutheranism][^odcc]
-
-### Where things stand
-
-Lutherans agree that sinners are justified by grace through faith, that God gives faith and forgiveness through the word and the sacraments, and that the confessions are a faithful exposition of Scripture. They differ on how strictly the confessions bind their clergy, on how Scripture is to be understood, on the ordination of women, and on relations with other Christians. The matter is of weight because the doctrine of justification is, for Lutherans, the center of the faith, and it is the point on which dialogue with the Catholic Church has concentrated.
+Lutheran churches have ordained pastors who are called to preach and administer the sacraments. They have different forms of government. In Sweden, Finland, and other Nordic and Baltic countries, the churches kept the office of bishop, and some Lutheran churches elsewhere have bishops, among them the Evangelical Lutheran Church in America, and others are led by presidents and councils, as is the Missouri Synod. Lutherans have held that the ministry of the word is the essential office and that the form of church government is a matter of order that the church may arrange. They have not generally required a succession of bishops going back to the apostles as a mark of the true church, though some Nordic Lutherans value the continuity of their episcopate. The ordination of women has been practiced in many Lutheran churches since the twentieth century and is not accepted in others, among them the Missouri Synod. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^gritsch-lutheranism][^odcc]
 
 ## Historical Context
 
@@ -87,6 +83,10 @@ Lutherans agree that sinners are justified by grace through faith, that God give
 - **Matthew 26:26-28.** The institution of the Lord's Supper.
 - **1 Corinthians 11:23-26.** Paul's account of the Supper.
 - **1 Peter 2:9.** A royal priesthood.
+
+## Where Things Stand
+
+Lutherans agree that sinners are justified by grace through faith, that God gives faith and forgiveness through the word and the sacraments, and that the confessions are a faithful exposition of Scripture. They differ on how strictly the confessions bind their clergy, on how Scripture is to be understood, on the ordination of women, and on relations with other Christians. The matter is of weight because the doctrine of justification is, for Lutherans, the center of the faith, and it is the point on which dialogue with the Catholic Church has concentrated.
 
 ## Related Articles
 

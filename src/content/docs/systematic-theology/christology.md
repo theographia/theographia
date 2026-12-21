@@ -12,7 +12,7 @@ Christology is the part of Christian theology that treats the person of [Jesus C
 
 The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
 
-This article describes the biblical basis, the terms and councils, the positions of the main traditions, and the questions that modern theologians discuss. It builds on [Christian Theology](/systematic-theology/christian-theology/) and [Trinity](/systematic-theology/trinity/), and it draws on the historical account in Jesus of Nazareth.
+This article describes the biblical basis, the terms and councils, the positions of the main traditions, and the questions that modern theologians discuss. It builds on [Christian Theology](/systematic-theology/christian-theology/) and [Trinity](/systematic-theology/trinity/), and it draws on the historical account in [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/).
 
 ## Core Concepts
 
@@ -88,10 +88,6 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 3. **The nature of the incarnation.** Whether the Son in becoming human gave up or limited some divine attributes is discussed.
 4. **The scope of Christ's saving work and its relation to other religions.** This is treated in other articles.
 
-### Where things stand
-
-Most Christians confess that Jesus Christ is one person who is truly God and truly human, as defined at Nicaea and Chalcedon. The Oriental Orthodox churches and the Church of the East express the faith differently, and scholars and churches still disagree on how early the doctrine took shape, on what Chalcedon means, and on whether the Son gave up or limited divine attributes. The question matters because the churches' dialogues turn on whether differences of wording hide one faith or two.
-
 ## Historical Context
 
 **The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
@@ -112,6 +108,10 @@ The passages below are among those most often cited in Christology.
 - **Hebrews 4:15.** A high priest who sympathizes with human weakness.
 - **Philippians 2:5-8.** The Son existing in the form of God, who emptied himself.
 - **Romans 1:3-4.** The Son descended from David and declared Son of God by his resurrection.
+
+## Where Things Stand
+
+Most Christians confess that Jesus Christ is one person who is truly God and truly human, as defined at Nicaea and Chalcedon. The Oriental Orthodox churches and the Church of the East express the faith differently, and scholars and churches still disagree on how early the doctrine took shape, on what Chalcedon means, and on whether the Son gave up or limited divine attributes. The question matters because the churches' dialogues turn on whether differences of wording hide one faith or two.
 
 ## Related Articles
 

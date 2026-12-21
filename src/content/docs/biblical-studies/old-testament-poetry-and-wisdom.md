@@ -10,7 +10,7 @@ In these books a good man loses everything and demands an answer from God, a tea
 
 Two things set these books apart. First, they are written in a poetic style whose main feature is not rhyme or fixed meter but the pairing of lines, so that a second line repeats, sharpens, or contrasts with the first. Second, they hold a share of the Old Testament that is less about the story of Israel's history than about human experience before God: praise, grief, doubt, the ordering of daily life, the problem of suffering, and love. The wisdom books in particular reflect a tradition of teaching found across the ancient Near East, which Israel's writers used and reshaped around the belief that wisdom begins with reverence for the LORD.
 
-This article is an overview of the books, their forms, and their reception. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and Old Testament (Hebrew Bible).
+This article is an overview of the books, their forms, and their reception. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/).
 
 ## Core Concepts
 
@@ -94,10 +94,6 @@ The Song of Songs is a collection of love poems, spoken by a woman and a man and
 
 Lamentations is a set of five poems, four of them acrostics, that mourn the destruction of Jerusalem by the Babylonians in 586 BC. It is Jewish custom to read it on the ninth of Av, the day of mourning for the destruction of both temples. It joins the lament psalms in showing that grief and protest have a place in the faith of Israel.
 
-### Where things stand
-
-Readers agree that these books are written largely in poetry built on paired lines, and that they speak of human experience before God in praise, grief, doubt, instruction, and love. They differ on how the books fit together, as with Ecclesiastes and Job, and on whether the Song of Songs is first about human love or about God and his people. The books matter because they show that grief and protest, as well as praise and trust, have a place in the faith of Israel.
-
 ## Historical Context
 
 The poetry and wisdom books come from many periods. Some psalms, such as those in praise of the king, probably come from the time of the monarchy, and others, such as the lament by the rivers of Babylon (Psalm 137), come from the exile. Proverbs has a core that is probably older than the rest, and the book reached its present form after the exile. Ecclesiastes and probably Song of Songs are generally dated by critical scholars to the Persian or Hellenistic periods, while traditional readers hold to a Solomonic origin. Job cannot be dated with certainty. These dates are the judgment of scholars, and the books themselves give little help in fixing them.
@@ -129,6 +125,10 @@ The Old Testaments of Catholic and Orthodox churches also include the wisdom boo
 - **Song of Songs 2.** The poem of the lovers in the spring.
 - **Lamentations 3.** A poem of hope in the midst of grief.
 - **Luke 24:44.** The Psalms among the Scriptures that speak of Christ.
+
+## Where Things Stand
+
+Readers agree that these books are written largely in poetry built on paired lines, and that they speak of human experience before God in praise, grief, doubt, instruction, and love. They differ on how the books fit together, as with Ecclesiastes and Job, and on whether the Song of Songs is first about human love or about God and his people. The books matter because they show that grief and protest, as well as praise and trust, have a place in the faith of Israel.
 
 ## Related Articles
 

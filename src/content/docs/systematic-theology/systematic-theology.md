@@ -30,12 +30,12 @@ Systematic theology usually proceeds by topics, called in Latin *loci*, "places.
 
 - **Foundations (prolegomena).** What theology is, and how God is known: [revelation](/systematic-theology/revelation/), [Scripture and its authority](/systematic-theology/scripture-and-its-authority/), the roles of tradition and reason, and the questions treated in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 - **God.** The nature and [attributes of God](/systematic-theology/doctrine-of-god/), and the [Trinity](/systematic-theology/trinity/). See Doctrine of God.
-- **Creation and [providence](/systematic-theology/providence/).** The world as made and governed by God. See Creation and Providence.
+- **Creation and [providence](/systematic-theology/providence/).** The world as made and governed by God. See [Creation](/systematic-theology/creation/) and Providence.
 - **Humanity and sin.** See [Theological Anthropology](/systematic-theology/theological-anthropology/) and [Sin](/systematic-theology/sin/).
 - **Christ.** The person and work of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). See [Christology](/systematic-theology/christology/), [Incarnation](/systematic-theology/incarnation/), and [Atonement](/systematic-theology/atonement/).
-- **The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and salvation.** See Pneumatology, Salvation (Soteriology), [Justification](/systematic-theology/justification/), and [Election and Predestination](/systematic-theology/election-and-predestination/).
+- **The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and salvation.** See Pneumatology, [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/), [Justification](/systematic-theology/justification/), and [Election and Predestination](/systematic-theology/election-and-predestination/).
 - **The church and the [sacraments](/systematic-theology/sacraments-and-ordinances/).** See Ecclesiology and Sacraments and Ordinances.
-- **The last things.** See Eschatology.
+- **The last things.** See [Eschatology](/systematic-theology/eschatology/).
 
 Christian ethics, which asks how Christians should live, is sometimes treated as a part of systematic theology and sometimes as a field of its own. See [Christian Ethics](/systematic-theology/christian-ethics/).
 
@@ -55,7 +55,7 @@ In practice, the branches cannot be fully separated, and many writers work in mo
 Systematic theologians draw on several sources, and traditions give them different weights.
 
 - **Scripture** is for most Christians the primary source and, for [Protestants](/denominations-and-traditions/protestant-christianity/), the final norm of doctrine. For Catholic and Orthodox theology, Scripture and the church's living tradition are received together.
-- **Tradition** includes the creeds, the decisions of councils, the liturgy, and the writings of the fathers and later teachers. See Creeds of the Early Church.
+- **Tradition** includes the creeds, the decisions of councils, the liturgy, and the writings of the fathers and later teachers. See [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).
 - **Reason** is used to clarify concepts, to test arguments, and, in some traditions, to show what can be known of God apart from revelation.
 - **Experience** is given a larger role in some Protestant, [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and modern liberal theology, and in the contextual theologies that begin from a particular community's situation.
 
@@ -97,10 +97,6 @@ On being ready to give an account of the faith, see 1 Peter 3:15.
 
 These texts do not describe a discipline of systematic theology, and the New Testament has no such discipline. They show a concern for faithful teaching that later theologians took up in this form.
 
-### Where things stand
-
-The traditions agree that systematic theology serves the church by gathering, ordering, and testing what it teaches, and most Christians treat Scripture as the primary source. They differ on how Scripture, tradition, reason, and experience are weighed, on who has the authority to state doctrine, and on whether the word "system" fits a Bible of story, poetry, law, and letters and a God beyond human understanding. The questions matter because the answers decide how each church states its faith and how much room it leaves for mystery.
-
 ## Historical Context
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The first attempts at an ordered statement of the faith were the "rules of faith" of writers such as Irenaeus and the creeds that grew out of baptismal teaching. Origen's *On First Principles*, written in the early third century, is often described as the first systematic work of Christian theology, though some of its teaching was later judged unorthodox. In the fourth and fifth centuries the councils fixed the language for the doctrines of the Trinity and of Christ, and [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/) wrote on almost every subject of doctrine.[^kelly-ecd][^pelikan-ct1]
@@ -125,6 +121,10 @@ The passages below are among those cited for the care of Christian teaching.
 - **Titus 1:9.** Holding to the trustworthy message in order to teach sound doctrine.
 - **Ephesians 4:11-15.** Teachers given to build up the church in the unity of the faith.
 
+## Where Things Stand
+
+The traditions agree that systematic theology serves the church by gathering, ordering, and testing what it teaches, and most Christians treat Scripture as the primary source. They differ on how Scripture, tradition, reason, and experience are weighed, on who has the authority to state doctrine, and on whether the word "system" fits a Bible of story, poetry, law, and letters and a God beyond human understanding. The questions matter because the answers decide how each church states its faith and how much room it leaves for mystery.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -132,6 +132,8 @@ The passages below are among those cited for the care of Christian teaching.
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Sin](/systematic-theology/sin/)
 - [Atonement](/systematic-theology/atonement/)
+- [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 
 ## Selected Bibliography
 

@@ -80,10 +80,6 @@ The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippi
 3. **Whether the incarnation was conditional on sin.** The question between Thomist and Scotist views.
 4. **The relation of the incarnation to other religions and to the cosmos.** Some theologians ask whether the incarnation has meaning for the whole of creation, and what it implies for relations with other faiths.
 
-### Where things stand
-
-The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Christian churches confess that the one person of Jesus Christ is truly God and truly human, and twentieth-century joint declarations have said that the disagreement with the Oriental Orthodox over Chalcedon was largely one of language. What remains disputed is how the divine and the human are related in Christ, what, if anything, the Son set aside in becoming human, and whether the incarnation was conditional on sin. The doctrine matters because it bears on how Christians understand who Jesus is, how human beings are redeemed, and what the incarnation says about the value of the human and the material.
-
 ## Historical Context
 
 **The New Testament and the second century.** The earliest Christians confessed Jesus as Lord, and the New Testament shows the growth of language that speaks of his pre-existence and of his being sent. In the second century, some teachers held that Christ's body was a mere appearance, a view known as Docetism, and Ignatius of Antioch wrote against those who said that Christ only seemed to suffer. Irenaeus argued against the Gnostics that the Son of God truly became human in order to sum up and renew humanity, a theme often called recapitulation.
@@ -96,7 +92,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Ch
 
 **The [Middle Ages](/church-history/medieval-christianity/) and [the Reformation](/church-history/protestant-reformation/).** Anselm, Aquinas, and others developed the theology of the incarnation in the West. At the Reformation, the Lutheran and Reformed traditions developed different accounts of how the properties of the natures are related, partly in the debate on the Lord's Supper.
 
-**The modern period.** Since the Enlightenment, the study of the historical Jesus and the criticism of the ancient categories have challenged the doctrine, and theologians have defended, reinterpreted, or rejected it. The topic is described in the article on Jesus of Nazareth.
+**The modern period.** Since the Enlightenment, the study of the historical Jesus and the criticism of the ancient categories have challenged the doctrine, and theologians have defended, reinterpreted, or rejected it. The topic is described in the article on [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/).
 
 ## Key Scripture References
 
@@ -109,6 +105,10 @@ The passages below are among those most often cited in the doctrine of the incar
 - **Philippians 2:6-11.** The Son who emptied himself and was exalted.
 - **Colossians 1:15-20; Romans 1:3-4; Romans 8:3.** Further New Testament statements on the Son's person and coming.
 
+## Where Things Stand
+
+The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Christian churches confess that the one person of Jesus Christ is truly God and truly human, and twentieth-century joint declarations have said that the disagreement with the Oriental Orthodox over Chalcedon was largely one of language. What remains disputed is how the divine and the human are related in Christ, what, if anything, the Son set aside in becoming human, and whether the incarnation was conditional on sin. The doctrine matters because it bears on how Christians understand who Jesus is, how human beings are redeemed, and what the incarnation says about the value of the human and the material.
+
 ## Related Articles
 
 - [Christology](/systematic-theology/christology/)
@@ -116,6 +116,7 @@ The passages below are among those most often cited in the doctrine of the incar
 - [Trinity](/systematic-theology/trinity/)
 - [Atonement](/systematic-theology/atonement/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - Virgin Birth
 
 ## Selected Bibliography

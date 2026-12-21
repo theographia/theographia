@@ -94,10 +94,6 @@ Catholic and Orthodox writers cite this passage as evidence that the apostolic t
 
 The modern study of the Bible raised new questions about authority. Some scholars hold that historical criticism has shown that parts of the Bible are not accurate as history or science or that the books reflect conflicting views, and they draw conclusions about its authority accordingly. Others, including many Catholic and Protestant scholars, hold that critical study and a high view of Scripture can be combined, and they stress that the Bible's authority rests on its role as God's word to the church and not on its conformity to modern standards of precision. Liberation, feminist, and postcolonial theologians raise further questions about how texts that have been used to justify oppression can be authoritative, and they differ in whether they answer by reinterpreting the text or by limiting its authority.
 
-### Where things stand
-
-Most Christian traditions confess that the Bible is God's word in some real sense and the church's primary witness to revelation, and Christians generally agree that it is the work of human authors through whom God worked. They disagree about the kinds of authority that Scripture has, about inerrancy and infallibility, about how Scripture relates to tradition and the church's teaching authority, and about what critical study of the Bible implies. The differences matter because many disagreements among the churches turn on which kind of authority is meant and on whether Scripture stands alone or is received together with tradition.
-
 ## Historical Context
 
 **The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the Jewish Scriptures, as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.[^metzger-canon]
@@ -118,6 +114,10 @@ The passages below are among those most often cited in the doctrine of Scripture
 - **Isaiah 40:8.** The word of God stands forever.
 - **2 Thessalonians 2:15.** The call to hold to the apostolic traditions, spoken or written.
 
+## Where Things Stand
+
+Most Christian traditions confess that the Bible is God's word in some real sense and the church's primary witness to revelation, and Christians generally agree that it is the work of human authors through whom God worked. They disagree about the kinds of authority that Scripture has, about inerrancy and infallibility, about how Scripture relates to tradition and the church's teaching authority, and about what critical study of the Bible implies. The differences matter because many disagreements among the churches turn on which kind of authority is meant and on whether Scripture stands alone or is received together with tradition.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -125,6 +125,8 @@ The passages below are among those most often cited in the doctrine of Scripture
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Biblical Canon](/biblical-studies/biblical-canon/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 
 ## Selected Bibliography
 

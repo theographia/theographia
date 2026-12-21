@@ -80,10 +80,6 @@ Christians who hold these views are in dialogue within and among the churches. T
 2. **Creation from nothing.** Whether it is taught in Scripture directly or is a development, and how it is related to modern cosmology, is discussed.
 3. **Human origins.** How to understand the first human beings, the fall, and original sin in light of the evidence of human evolution is discussed in several traditions.
 
-### Where things stand
-
-Christians agree that God is the creator, that creation is good, and that human beings, made in God's image, have a calling within it. They remain divided on how to read Genesis and how to relate it to the scientific consensus, and the question of human origins is still discussed in several traditions. Two practical questions follow from the doctrine. Christians have differed on how it applies to the environment, though many hold that human beings are called to care for creation as stewards, and traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
-
 ## Historical Context
 
 **The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and Judaism.** The Old Testament speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
@@ -107,6 +103,10 @@ The passages below are among those most often cited in the doctrine of creation.
 - **Colossians 1:16-17.** All things created through and for Christ.
 - **Hebrews 11:3.** The universe formed at God's command.
 - **Revelation 21:5.** The promise that God makes all things new.
+
+## Where Things Stand
+
+Christians agree that God is the creator, that creation is good, and that human beings, made in God's image, have a calling within it. They remain divided on how to read Genesis and how to relate it to the scientific consensus, and the question of human origins is still discussed in several traditions. Two practical questions follow from the doctrine. Christians have differed on how it applies to the environment, though many hold that human beings are called to care for creation as stewards, and traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
 
 ## Related Articles
 

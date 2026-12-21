@@ -82,10 +82,6 @@ The verse does not name its source, and traditions differ about whether it is an
 
 The Orthodox churches also receive some writings that the Catholic Church does not list as canonical, with variations from one church to another. **1 Esdras** is a Greek version of parts of Ezra, with a story of a contest among three royal guards, and it is placed in an appendix in the Latin Vulgate. **3 Maccabees** tells of a threat to the Jews of Egypt under a Ptolemaic king and of their rescue, and is a story of deliverance unrelated to the Maccabean revolt. **4 Maccabees**, printed in an appendix in some Greek Bibles, is a philosophical sermon about the power of reason over the passions, with the martyrs of 2 Maccabees as examples. The **Prayer of Manasseh** is a penitential prayer of the wicked king whom the book of Chronicles says prayed in captivity (2 Chronicles 33:11 to 13), and **Psalm 151** is an extra psalm in the Greek Psalter, a Hebrew form of which was found at Qumran. Another work, **2 Esdras**, an apocalypse written after the destruction of Jerusalem in AD 70, is found in the Latin appendix and in some Slavonic and Ethiopic Bibles.
 
-### Where things stand
-
-The books fall roughly into edifying stories, wisdom writings, additions to books of the Hebrew Bible, and histories of the Maccabean revolt, and scholars of every tradition read them as a source for the Judaism of the Second Temple period. Many scholars regard Tobit and Judith as edifying fiction, while 1 Maccabees is the main source for the history of the revolt. Catholic and Orthodox churches receive the books as Scripture, Protestant churches generally treat them as valuable for reading but not as Scripture, and the Orthodox lists vary, so the books matter both as a record of Jewish thought between the Old and New Testaments and as the ground of a continuing difference among the churches.
-
 ## Historical Context
 
 These writings come from a period of rapid change in the Jewish world. After the conquests of Alexander the Great (died 323 BC), Judea came under the rule of the Ptolemies of Egypt and then the Seleucids of Syria. Many Jews took on Greek language and customs, and the policy of Antiochus IV, who tried in 167 BC to suppress Jewish practice and placed a pagan altar in the temple, set off the Maccabean revolt. Out of this struggle came the Hasmonean dynasty of priest-kings, who ruled as high priests and later kings until the Roman general Pompey took Jerusalem in 63 BC and made Judea subject to Rome (the last Hasmonean ruler fell in 37 BC). The period is the subject of the planned article on Second Temple Judaism.[^nickelsburg-jewish-lit]
@@ -111,6 +107,10 @@ The books themselves are not quoted, because the Berean Standard Bible covers on
 - **John 10:22.** The Feast of Dedication.
 - **Hebrews 11:35.** The women who received back their dead.
 
+## Where Things Stand
+
+The books fall roughly into edifying stories, wisdom writings, additions to books of the Hebrew Bible, and histories of the Maccabean revolt, and scholars of every tradition read them as a source for the Judaism of the Second Temple period. Many scholars regard Tobit and Judith as edifying fiction, while 1 Maccabees is the main source for the history of the revolt. Catholic and Orthodox churches receive the books as Scripture, Protestant churches generally treat them as valuable for reading but not as Scripture, and the Orthodox lists vary, so the books matter both as a record of Jewish thought between the Old and New Testaments and as the ground of a continuing difference among the churches.
+
 ## Related Articles
 
 - [Biblical Canon](/biblical-studies/biblical-canon/)
@@ -118,6 +118,7 @@ The books themselves are not quoted, because the Berean Standard Bible covers on
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/)
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - Second Temple Judaism
 
 ## Selected Bibliography

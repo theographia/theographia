@@ -40,7 +40,7 @@ The Eucharist (Holy Communion) is the central act of worship in most Anglican ch
 >
 > Matthew 26:26-28 (BSB)
 
-See Sacraments and Ordinances.
+See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
 
 ### Ministry and the historic episcopate
 
@@ -51,10 +51,6 @@ Anglican churches are governed by bishops, with priests (also called presbyters)
 > Titus 1:5 (BSB)
 
 The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it. The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^odcc][^unitatis-redintegratio]
-
-### Where things stand
-
-Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the Supper of the Lord, and a common pattern of worship, and many of them regard the holding together of Catholic, Evangelical, and broad-church strands as characteristic of their tradition. They disagree on the weight of the Thirty-Nine Articles, on the nature of the bishop's office, and, more sharply, on the ordination of women and on sexuality. The communion matters as a test case of whether churches can be bound by shared worship and agreed ideals when they have no body that can make laws for them.
 
 ## Historical Context
 
@@ -80,6 +76,10 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 > There is one body and one Spirit, just as you were called to one hope when you were called; one Lord, one faith, one baptism; one God and Father of all, who is over all and through all and in all.
 >
 > Ephesians 4:4-6 (BSB)
+
+## Where Things Stand
+
+Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the Supper of the Lord, and a common pattern of worship, and many of them regard the holding together of Catholic, Evangelical, and broad-church strands as characteristic of their tradition. They disagree on the weight of the Thirty-Nine Articles, on the nature of the bishop's office, and, more sharply, on the ordination of women and on sexuality. The communion matters as a test case of whether churches can be bound by shared worship and agreed ideals when they have no body that can make laws for them.
 
 ## Related Articles
 

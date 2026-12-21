@@ -71,10 +71,6 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 3. **Providence and divine sovereignty.** The relation is discussed in the planned article on Divine Sovereignty.
 4. **God's action in nature.** Whether God acts in particular events or only sustains the whole is debated, as is the relation of providence to the sciences.
 
-### Where things stand
-
-All the major traditions confess that God sustains the world and guides it toward the end that he intends, and the Catholic, Lutheran, and Reformed traditions agree that God is not the author of sin. They differ on how God's action relates to created causes and to human freedom, on whether God determines every event or sets bounds within which creatures act, and on how God can govern a world with great suffering and evil. The doctrine matters because it underlies Christian trust and prayer.
-
 ## Historical Context
 
 **The ancient world.** Greek philosophy spoke of *pronoia*, the forethought of the divine mind that orders the world. The Stoics taught that a rational providence governs all things, and the Epicureans denied that the gods are concerned with the world. Early Christian writers took over the language of providence and set it within the biblical account of a personal Creator. They defended it against views that the world is ruled by fate or by the stars, and against the view of some Gnostic teachers that the material world is the work of a lesser power.[^odcc]
@@ -97,6 +93,10 @@ The passages below are among those most often cited in the doctrine of providenc
 - **Romans 8:28.** God works for the good of those who love him.
 - **Ephesians 1:11.** God works out everything according to the counsel of his will.
 - **Psalm 104; Daniel 4; the Book of Job.** God as sustainer of creatures, ruler of the nations, and the one whose ways exceed human understanding.
+
+## Where Things Stand
+
+All the major traditions confess that God sustains the world and guides it toward the end that he intends, and the Catholic, Lutheran, and Reformed traditions agree that God is not the author of sin. They differ on how God's action relates to created causes and to human freedom, on whether God determines every event or sets bounds within which creatures act, and on how God can govern a world with great suffering and evil. The doctrine matters because it underlies Christian trust and prayer.
 
 ## Related Articles
 

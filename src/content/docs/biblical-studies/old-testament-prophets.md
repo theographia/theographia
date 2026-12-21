@@ -10,7 +10,7 @@ The prophets of the [Old Testament](/biblical-studies/old-testament-hebrew-bible
 
 The prophets spoke into political and religious crises: the threat of Assyria in the eighth century BC, the rise of Babylon and the destruction of Jerusalem in 586 BC, the exile (the Babylonian exile of the sixth century BC), and the return under Persian rule. Their message was mainly about the [covenant](/biblical-studies/covenant-in-the-bible/), the binding agreement between God and Israel. They denounced idolatry and injustice, announced judgment, and also spoke of hope and restoration. Later Jews and Christians have read their words in different ways.
 
-This article gives an overview of prophecy, the books, and their interpretation. It builds on Old Testament (Hebrew Bible) and treats the Jewish and Christian readings each on its own terms, while separating what traditions teach from what historians can show.
+This article gives an overview of prophecy, the books, and their interpretation. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/) and treats the Jewish and Christian readings each on its own terms, while separating what traditions teach from what historians can show.
 
 ## Core Concepts
 
@@ -72,10 +72,6 @@ In Christian reading, this promise is taken up in the [New Testament](/biblical-
 
 **The Twelve** (Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi) are counted in Jewish tradition as one book, the "Book of the Twelve," written on a single scroll. In Christian usage they are called the Minor Prophets, because of their length, and not because of their importance; Isaiah, Jeremiah, Ezekiel, and sometimes Daniel are called the Major Prophets. The Twelve range from the eighth century (Hosea, Amos, Micah) to the Persian period (Haggai, Zechariah, Malachi). Jonah is mainly a story about a prophet, and it is unusual among the prophetic books in this respect.[^sweeney-prophetic]
 
-### Where things stand
-
-Jews and Christians agree that the prophets spoke in the name of the LORD to the people and rulers of their own time, held Israel to the covenant, condemned idolatry and injustice, and also spoke of hope beyond judgment. They differ on how to read passages such as the Servant of Isaiah and Jeremiah's new covenant, and scholars disagree about how the books of Isaiah and Daniel took shape and when. These questions matter because the prophetic books are read by both traditions as living [Scripture](/systematic-theology/scripture-and-its-authority/), and each reads them in light of its own account of what God has done.
-
 ## Historical Context
 
 The prophets of the books are placed by the books themselves in particular reigns, and the order of the main crises is widely agreed.
@@ -113,6 +109,10 @@ The writers of the [early church](/church-history/early-christianity-first-third
 - **Jonah 3 to 4.** The repentance of Nineveh and Jonah's anger.
 - **Micah 6:1-8.** The covenant lawsuit and what the LORD requires.
 - **Luke 24:44.** The Prophets among the Scriptures that speak of Christ.
+
+## Where Things Stand
+
+Jews and Christians agree that the prophets spoke in the name of the LORD to the people and rulers of their own time, held Israel to the covenant, condemned idolatry and injustice, and also spoke of hope beyond judgment. They differ on how to read passages such as the Servant of Isaiah and Jeremiah's new covenant, and scholars disagree about how the books of Isaiah and Daniel took shape and when. These questions matter because the prophetic books are read by both traditions as living [Scripture](/systematic-theology/scripture-and-its-authority/), and each reads them in light of its own account of what God has done.
 
 ## Related Articles
 

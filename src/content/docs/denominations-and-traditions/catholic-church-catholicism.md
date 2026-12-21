@@ -18,7 +18,7 @@ The church usually calls itself the Catholic Church. The word *catholic* comes f
 
 ### How the church understands itself
 
-The Catholic Church professes the creed's description of the church as one, holy, catholic, and apostolic. The Second Vatican Council, in its Dogmatic Constitution on the Church, *Lumen gentium* (1964), taught that the Church of Christ subsists in the Catholic Church, which is governed by the successor of Peter and the bishops in communion with him, and it added that many elements of sanctification and truth are found outside its visible structure.[^lumen-gentium] The council spoke of other Christians as brothers and sisters who are in a real though imperfect communion with the Catholic Church, and it called for the restoration of unity.[^unitatis-redintegratio] The article on Ecclesiology (Doctrine of the Church) describes the doctrine of the church in general.
+The Catholic Church professes the creed's description of the church as one, holy, catholic, and apostolic. The Second Vatican Council, in its Dogmatic Constitution on the Church, *Lumen gentium* (1964), taught that the Church of Christ subsists in the Catholic Church, which is governed by the successor of Peter and the bishops in communion with him, and it added that many elements of sanctification and truth are found outside its visible structure.[^lumen-gentium] The council spoke of other Christians as brothers and sisters who are in a real though imperfect communion with the Catholic Church, and it called for the restoration of unity.[^unitatis-redintegratio] The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) describes the doctrine of the church in general.
 
 ### Scripture and tradition
 
@@ -28,7 +28,7 @@ The Catholic Church teaches that God's [revelation](/systematic-theology/revelat
 >
 > 2 Thessalonians 2:15 (BSB)
 
-The Catholic canon of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) includes the [deuterocanonical](/biblical-studies/deuterocanonical-books-and-apocrypha/) books (see Deuterocanonical Books and Apocrypha and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. [Protestants](/denominations-and-traditions/protestant-christianity/) generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the Orthodox share the Catholic respect for tradition but not for the authority of the pope (see Scripture and Its Authority).
+The Catholic canon of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) includes the [deuterocanonical](/biblical-studies/deuterocanonical-books-and-apocrypha/) books (see Deuterocanonical Books and Apocrypha and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. [Protestants](/denominations-and-traditions/protestant-christianity/) generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the Orthodox share the Catholic respect for tradition but not for the authority of the pope (see [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)).
 
 ### The pope and the bishops
 
@@ -44,7 +44,7 @@ Other Christians differ. The Orthodox churches accept the early primacy of honor
 
 ### The sacraments and worship
 
-The Catholic Church teaches that there are seven sacraments, which Christ instituted: baptism, confirmation, the Eucharist, penance (reconciliation or confession), anointing of the sick, holy orders, and matrimony. They are signs that give the [grace](/systematic-theology/grace/) they signify, when they are celebrated rightly, and the church speaks of this as working *ex opere operato*, meaning that they are effective by Christ's action and not by the worthiness of the minister.[^ccc][^trent-waterworth] The general question is treated in Sacraments and Ordinances.
+The Catholic Church teaches that there are seven sacraments, which Christ instituted: baptism, confirmation, the Eucharist, penance (reconciliation or confession), anointing of the sick, holy orders, and matrimony. They are signs that give the [grace](/systematic-theology/grace/) they signify, when they are celebrated rightly, and the church speaks of this as working *ex opere operato*, meaning that they are effective by Christ's action and not by the worthiness of the minister.[^ccc][^trent-waterworth] The general question is treated in [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
 
 The Eucharist is the center of Catholic worship. At the Last Supper Jesus said:
 
@@ -60,7 +60,7 @@ Catholics honor the Virgin Mary as the Mother of God (*Theotokos*), a title affi
 
 ### Salvation, grace, and the moral life
 
-The Catholic Church teaches that [salvation](/systematic-theology/salvation-soteriology/) is a gift of God's grace, received through faith, baptism, and a life of charity, and that human beings cooperate with grace, a doctrine described in Grace and [Justification](/systematic-theology/justification/). The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563) set out the Catholic teaching on justification in response to [the Reformation](/church-history/protestant-reformation/), and rejected the view that faith alone justifies, in the sense in which it understood that view.[^trent-waterworth] The Catholic Church also teaches that those who die in God's grace but need further purification undergo a purification called purgatory. In 1999 the Catholic Church and the Lutheran World Federation signed a *Joint Declaration on the Doctrine of Justification*, which states a consensus on basic truths of the doctrine and leaves some differences of emphasis in place.[^jddj-pccu]
+The Catholic Church teaches that [salvation](/systematic-theology/salvation-soteriology/) is a gift of God's grace, received through faith, baptism, and a life of charity, and that human beings cooperate with grace, a doctrine described in [Grace](/systematic-theology/grace/) and [Justification](/systematic-theology/justification/). The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563) set out the Catholic teaching on justification in response to [the Reformation](/church-history/protestant-reformation/), and rejected the view that faith alone justifies, in the sense in which it understood that view.[^trent-waterworth] The Catholic Church also teaches that those who die in God's grace but need further purification undergo a purification called purgatory. In 1999 the Catholic Church and the Lutheran World Federation signed a *Joint Declaration on the Doctrine of Justification*, which states a consensus on basic truths of the doctrine and leaves some differences of emphasis in place.[^jddj-pccu]
 
 The church's moral teaching is set out in the Catechism and in its body of social teaching, which began with the encyclical *Rerum novarum* (1891) and treats work, property, the dignity of the human person, and care for the poor. The church holds that human life is to be protected from conception to natural death, that marriage is a lifelong union of a man and a woman, and that only baptized men may be ordained as priests, a teaching that Pope John Paul II restated in 1994. These teachings are discussed and in some cases opposed by Catholics, by other Christians, and by those outside the church, and the article on [Christian Ethics](/systematic-theology/christian-ethics/) describes the issues in general.[^ccc]
 
@@ -83,19 +83,15 @@ The Eastern Catholic churches, which include the Maronite, Melkite, Ukrainian Gr
 3. **The abuse crisis.** In recent decades, the sexual abuse of minors by priests and others in the church, and its concealment by some bishops, has been documented in many countries. Popes and bishops have acknowledged it and have introduced measures for the protection of children and for the accountability of bishops, and Catholics and others continue to discuss how adequate they have been.
 4. **Disagreement within the church.** Catholics differ on the interpretation of the Second Vatican Council, on the liturgy, and on the role of women, on questions of sexual morality, and on the structure of governance.
 
-### Where things stand
-
-The Catholic Church teaches that there are seven sacraments, that the Eucharist is the center of worship, and that Christ gave Peter a special role that continues in the bishop of Rome. Other Christians differ most on the universal jurisdiction and infallibility of the pope and on the relation of tradition to Scripture, and Catholics themselves differ on the interpretation of the Second Vatican Council, on the liturgy, and on governance. The disputes matter because they mark the main points at which the Orthodox and Protestants stand apart from Rome, and the points that ecumenical dialogue takes up.
-
 ## Historical Context
 
 **The early church.** Christians in Rome were among the earliest, and Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) were remembered there as martyrs. By the second and third centuries, the church of Rome had a special standing, and writers such as Irenaeus gave weight to it as a church whose teaching could be traced to Peter and Paul. Catholic teaching holds that Christ gave this office to Peter, and it sees in these centuries its early exercise and development. Many historians stress that the structure of authority took shape only gradually, and that the bishop of Rome did not exercise in the first centuries the universal jurisdiction that later popes claimed. The early councils described in [Ecumenical Councils](/church-history/ecumenical-councils/) were called by emperors, and the bishops of Rome took part, in most cases, through delegates.[^chadwick-early][^pelikan-ct1]
 
 **The early Middle Ages.** After the end of the Western Roman Empire, the bishop of Rome became a leading figure in the West, and Gregory the Great (pope 590-604) was an important example. The church converted the peoples of northern and western Europe, and monasteries kept learning alive. The West and the East grew apart in language, practice, and the understanding of papal authority, and the separation that is dated to 1054 is described in the planned article on the Great Schism of 1054.[^gonzalez-sc1]
 
-**The high and late Middle Ages.** The papacy reached the height of its power in the twelfth and thirteenth centuries, the period of the Crusades, the great cathedrals, the universities, the mendicant orders, and the scholastic theology of Thomas Aquinas (the method of reasoned, [systematic theology](/systematic-theology/systematic-theology/) taught in the medieval universities). The church also saw reform movements and conflict with rulers, the Inquisition, the exile of the popes at Avignon, and the Western Schism, during which rival claimants to the papacy divided Europe. See Medieval Christianity.[^macculloch-history]
+**The high and late Middle Ages.** The papacy reached the height of its power in the twelfth and thirteenth centuries, the period of the Crusades, the great cathedrals, the universities, the mendicant orders, and the scholastic theology of Thomas Aquinas (the method of reasoned, [systematic theology](/systematic-theology/systematic-theology/) taught in the medieval universities). The church also saw reform movements and conflict with rulers, the Inquisition, the exile of the popes at Avignon, and the Western Schism, during which rival claimants to the papacy divided Europe. See [Medieval Christianity](/church-history/medieval-christianity/).[^macculloch-history]
 
-**The Reformation and Catholic Reformation.** In the sixteenth century, Protestant movements broke with Rome. The Catholic Church answered with internal reform, new religious orders such as the Jesuits, and the Council of Trent. It also carried out missions in the Americas, Asia, and Africa, in the context of European colonial expansion. See Protestant Reformation and Catholic Reformation and Council of Trent.[^trent-waterworth][^gonzalez-sc2]
+**The Reformation and Catholic Reformation.** In the sixteenth century, Protestant movements broke with Rome. The Catholic Church answered with internal reform, new religious orders such as the Jesuits, and the Council of Trent. It also carried out missions in the Americas, Asia, and Africa, in the context of European colonial expansion. See [Protestant Reformation](/church-history/protestant-reformation/) and [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^trent-waterworth][^gonzalez-sc2]
 
 **The modern period.** The French Revolution and the later movements for national unity in Italy weakened the temporal power of the popes, who lost the Papal States in 1870. The First Vatican Council was interrupted that year when Rome was taken. In the twentieth century, the Second Vatican Council (1962-1965), called by Pope John XXIII, renewed the liturgy, taught about the church and about the Bible, encouraged the work of ecumenism and dialogue with other religions, and affirmed religious freedom. Its interpretation is still debated within the church. Catholicism today is a global church, with the largest numbers in Latin America, Africa, Asia, and Europe. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/).[^omalley-vatican2][^jenkins-next-christendom]
 
@@ -109,6 +105,10 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 - **Acts 2:42.** The apostles' teaching, fellowship, the breaking of bread, and the prayers.
 - **2 Thessalonians 2:15.** The traditions received by word and by letter.
 
+## Where Things Stand
+
+The Catholic Church teaches that there are seven sacraments, that the Eucharist is the center of worship, and that Christ gave Peter a special role that continues in the bishop of Rome. Other Christians differ most on the universal jurisdiction and infallibility of the pope and on the relation of tradition to Scripture, and Catholics themselves differ on the interpretation of the Second Vatican Council, on the liturgy, and on governance. The disputes matter because they mark the main points at which the Orthodox and Protestants stand apart from Rome, and the points that ecumenical dialogue takes up.
+
 ## Related Articles
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
@@ -116,6 +116,7 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - The Great Schism of 1054
 
 ## Selected Bibliography

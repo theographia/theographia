@@ -49,7 +49,7 @@ The writers of the New Testament books did not always identify themselves, and t
 - **The Gospel of John and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
 - **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.[^odcc]
 
-Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on Scripture and Its Authority.
+Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Major themes
 
@@ -70,10 +70,6 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 2. **Authorship of disputed books.** Whether certain letters are by the apostles to whom they are attributed, and the status of pseudonymous writing in the ancient world, are discussed by scholars of every tradition.
 3. **Diversity and unity.** Some scholars stress the differences among the New Testament writers, and others stress their common witness.
 4. **Interpretation of difficult texts.** Passages on matters such as divorce, the role of women in the church, wealth and poverty, and the end of the age have been understood in different ways in different traditions.
-
-### Where things stand
-
-Christians and scholars agree that the New Testament is a collection of twenty-seven Greek writings from the first century and perhaps the early second, that its writers refer constantly to the Scriptures of Israel, and that the churches received the collection over several centuries. They differ about the authorship of some books, the reliability of the Gospels as sources for Jesus, and how to read difficult texts. These questions matter because the same writings are received as Scripture by Christians and studied as ancient literature by historians, and each approach asks something different of them.
 
 ## Historical Context
 
@@ -98,6 +94,10 @@ The passages below are among those most often cited about the composition and pu
 - **Colossians 4:16.** The exchange and reading of letters among churches.
 - **2 Peter 3:15-16.** The letters of Paul and the rest of the Scriptures.
 
+## Where Things Stand
+
+Christians and scholars agree that the New Testament is a collection of twenty-seven Greek writings from the first century and perhaps the early second, that its writers refer constantly to the Scriptures of Israel, and that the churches received the collection over several centuries. They differ about the authorship of some books, the reliability of the Gospels as sources for Jesus, and how to read difficult texts. These questions matter because the same writings are received as Scripture by Christians and studied as ancient literature by historians, and each approach asks something different of them.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -105,6 +105,8 @@ The passages below are among those most often cited about the composition and pu
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [The Four Gospels](/biblical-studies/the-four-gospels/)
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 
 ## Selected Bibliography
 

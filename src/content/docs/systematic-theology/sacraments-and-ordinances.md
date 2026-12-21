@@ -84,13 +84,9 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 1. **Baptismal regeneration.** Whether baptism itself regenerates, treated in a planned article on Baptismal Regeneration.
 2. **The presence of Christ in the Supper.** The planned articles on the Eucharist (Lord's Supper) and the Real Presence in the Eucharist describe the positions.
-3. **The place of the sacraments in salvation.** The relation of the sacraments to grace and to faith, as in the articles on Grace and Salvation (Soteriology).
+3. **The place of the sacraments in salvation.** The relation of the sacraments to grace and to faith, as in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 4. **Open and closed communion.** Who may take part in the Supper, which relates to the unity of the churches.
 5. **Ministry.** Who may preside, and the role of women and the laity.
-
-### Where things stand
-
-Most churches agree that Christ gave baptism and the Lord's Supper, that baptism is the rite of entrance into the Christian life, and that Christ is present in the Supper in some way. They differ on how many such rites there are, on how God acts in them, on who may be baptized, receive communion, and administer the rites, and on what is present in the Supper. The differences matter because the presence of Christ in the Supper has been one of the main points of division among the churches, and because the question of who may share the Supper bears on the unity of the churches.
 
 ## Historical Context
 
@@ -111,6 +107,10 @@ The passages below are among those most often cited in the doctrine of the sacra
 - **Acts 2:38.** Repentance, baptism, forgiveness, and the Spirit.
 - **1 Corinthians 11:23-26.** The institution of the Lord's Supper.
 - **John 3:5; John 6; Matthew 26:26-28; 1 Corinthians 10:16-17.** Further texts on baptism and the Supper, read differently by the traditions.
+
+## Where Things Stand
+
+Most churches agree that Christ gave baptism and the Lord's Supper, that baptism is the rite of entrance into the Christian life, and that Christ is present in the Supper in some way. They differ on how many such rites there are, on how God acts in them, on who may be baptized, receive communion, and administer the rites, and on what is present in the Supper. The differences matter because the presence of Christ in the Supper has been one of the main points of division among the churches, and because the question of who may share the Supper bears on the unity of the churches.
 
 ## Related Articles
 

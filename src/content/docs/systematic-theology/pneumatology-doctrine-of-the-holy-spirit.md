@@ -12,7 +12,7 @@ Pneumatology is the part of Christian theology that treats the Holy Spirit: who 
 
 The historic churches confess the Holy Spirit as the third person of the [Trinity](/systematic-theology/trinity/), worshiped and glorified together with the Father and the Son. The great majority of Christians hold this, and they differ on how the Spirit is related to the Son within the life of God, on how the Spirit works through the church and its [sacraments](/systematic-theology/sacraments-and-ordinances/), and on how far the Spirit's gifts are to be expected in ordinary church life today.
 
-This article describes the biblical witness, the main points of doctrine, the history of the debates, and the positions of the major traditions. It presupposes [Christian Theology](/systematic-theology/christian-theology/) and the article on the Trinity.
+This article describes the biblical witness, the main points of doctrine, the history of the debates, and the positions of the major traditions. It presupposes [Christian Theology](/systematic-theology/christian-theology/) and the article on the [Trinity](/systematic-theology/trinity/).
 
 ## Core Concepts
 
@@ -61,10 +61,6 @@ Christian teaching describes the Spirit's work under several headings, which the
 
 The New Testament lists gifts such as teaching, service, prophecy, healing, and speaking in tongues. Christians differ on whether all of these gifts are meant to be present throughout the history of the church. Some traditions, often called cessationist, hold that certain miraculous gifts were given for the age of the apostles and ceased. [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches hold that all the gifts are available today, and they often teach a distinct experience of being filled with the Spirit, sometimes called baptism in the Spirit, which they understand in different ways. Catholic, Orthodox, and many other Protestant churches hold that the Spirit continues to give varied gifts to the church, without this particular teaching. All agree that, according to the New Testament, gifts are for the common good and are to be tested and ordered by love.
 
-### Where things stand
-
-The historic churches agree that the Holy Spirit is the third person of the Trinity, worshiped and glorified together with the Father and the Son, and that the Spirit's gifts are for the common good and are to be tested and ordered by love. They remain divided over how the Spirit is related to the Son within the life of God, which is the question of the *Filioque*, and over how far the Spirit's miraculous gifts are to be expected today. The first question helped to separate East and West, and the second shapes how churches understand the Spirit's place in ordinary church life.
-
 ## Historical Context
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
@@ -88,6 +84,10 @@ The passages below are among those most often cited in the doctrine of the Holy 
 - **Acts 2:1-4.** The Spirit comes at Pentecost.
 - **Galatians 5:22-23.** The fruit of the Spirit.
 - **1 Corinthians 12:4-7.** Varied gifts from the same Spirit for the common good.
+
+## Where Things Stand
+
+The historic churches agree that the Holy Spirit is the third person of the Trinity, worshiped and glorified together with the Father and the Son, and that the Spirit's gifts are for the common good and are to be tested and ordered by love. They remain divided over how the Spirit is related to the Son within the life of God, which is the question of the *Filioque*, and over how far the Spirit's miraculous gifts are to be expected today. The first question helped to separate East and West, and the second shapes how churches understand the Spirit's place in ordinary church life.
 
 ## Related Articles
 

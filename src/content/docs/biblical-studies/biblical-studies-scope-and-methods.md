@@ -57,14 +57,10 @@ Disagreements in biblical studies fall into a few recurring kinds.
 1. **Faith and criticism.** Some scholars hold that the Bible should be studied like any other ancient literature, setting aside belief about its divine origin as a matter for another discipline. Others argue that the Bible is best understood from within the faith community that received it, and that neutral reading is neither possible nor desirable. Many work between these positions.
 2. **Dating and authorship.** Scholars disagree about when many books were written and by whom, including the books of the [Pentateuch](/biblical-studies/pentateuch-torah/), Isaiah, Daniel, several letters attributed to [Paul](/historical-figures-and-councils/paul-the-apostle/), and the [Gospels](/biblical-studies/the-four-gospels/). Conservative and critical scholars often reach different conclusions, and so do scholars within each group.
 3. **History and the biblical narrative.** The degree to which biblical narratives can be matched with other evidence is debated, as in discussions of the early history of Israel. A reader should distinguish what a tradition teaches from what historians can show by their own methods.
-4. **The relation of Scripture, tradition, and church teaching.** [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox traditions treat the church's tradition as part of the setting in which Scripture is rightly read. Many Protestant traditions give priority to Scripture as the norm for doctrine while still valuing the church's history of interpretation. How these positions affect method is discussed in the article on Scripture and Its Authority.
+4. **The relation of Scripture, tradition, and church teaching.** [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox traditions treat the church's tradition as part of the setting in which Scripture is rightly read. Many Protestant traditions give priority to Scripture as the norm for doctrine while still valuing the church's history of interpretation. How these positions affect method is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 5. **Single or multiple meanings.** Some interpreters seek one determinate meaning, usually that intended by the human author. Others, including many premodern and some modern readers, hold that a text may carry further senses within the church's reading of the whole Bible.
 
 An encyclopedia article cannot settle these disputes. Theographia aims to state each position in terms its own supporters would accept, to say who holds it, and to separate the claims of tradition from the conclusions of historical inquiry.
-
-### Where things stand
-
-Scholars and traditions agree that the Bible is a collection of writings in many forms that can be studied in many ways, and that the methods answer different questions and are often combined. They disagree about how far critical study should shape the church's reading, how much history can be recovered, and how Scripture relates to tradition. The disagreements matter because a reader who knows which question a method is asking can see why careful scholars reach different conclusions from the same text.
 
 ## Historical Context
 
@@ -87,6 +83,10 @@ The passages below illustrate reading, teaching, and examining Scripture.
 - **Acts 8:30-31.** Philip and the Ethiopian official on understanding what is read.
 - **Acts 17:11.** The Bereans examine the Scriptures to test what they hear.
 
+## Where Things Stand
+
+Scholars and traditions agree that the Bible is a collection of writings in many forms that can be studied in many ways, and that the methods answer different questions and are often combined. They disagree about how far critical study should shape the church's reading, how much history can be recovered, and how Scripture relates to tradition. The disagreements matter because a reader who knows which question a method is asking can see why careful scholars reach different conclusions from the same text.
+
 ## Related Articles
 
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
@@ -94,6 +94,8 @@ The passages below illustrate reading, teaching, and examining Scripture.
 - [Biblical Canon](/biblical-studies/biblical-canon/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [New Testament](/biblical-studies/new-testament/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/)
 
 ## Selected Bibliography
 

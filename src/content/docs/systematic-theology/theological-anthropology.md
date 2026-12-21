@@ -72,7 +72,7 @@ On the origin of each soul, Christian writers have taken different views. In the
 
 ### Male and female
 
-Genesis speaks of human beings as "male and female," and the Christian traditions agree that men and women alike bear the image of God and share in the same [salvation](/systematic-theology/salvation-soteriology/). The New Testament says that in Christ believers are one (Galatians 3:28). They differ on the significance of sexual difference for roles in the family and the church. Some traditions teach that men and women have complementary roles and that certain offices are reserved to men, and others teach that the equal dignity of men and women means that there should be no such restrictions. These questions are touched on in the articles on Ecclesiology (Doctrine of the Church) and [Christian Ethics](/systematic-theology/christian-ethics/), and they are among the matters on which Christians who agree on the doctrine of the image of God disagree about its implications.
+Genesis speaks of human beings as "male and female," and the Christian traditions agree that men and women alike bear the image of God and share in the same [salvation](/systematic-theology/salvation-soteriology/). The New Testament says that in Christ believers are one (Galatians 3:28). They differ on the significance of sexual difference for roles in the family and the church. Some traditions teach that men and women have complementary roles and that certain offices are reserved to men, and others teach that the equal dignity of men and women means that there should be no such restrictions. These questions are touched on in the articles on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) and [Christian Ethics](/systematic-theology/christian-ethics/), and they are among the matters on which Christians who agree on the doctrine of the image of God disagree about its implications.
 
 ### Vocation and relationships
 
@@ -80,7 +80,7 @@ Christian anthropology holds that human beings are made for something. The vocat
 
 ### Sin, freedom, and renewal
 
-The Christian traditions hold that the human race is in a condition of sin, which affects the whole person, and that human beings are redeemed through Christ. They differ in the account of how far human freedom is damaged by sin and how it relates to grace, which is the subject of the article on Grace. Catholic and Orthodox teaching hold that human nature is wounded and weakened but is still able to cooperate with grace. The Reformed tradition teaches total depravity, which means that sin affects every part of the person, and it does not mean that human beings are as bad as they could be. Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) teaching holds that grace restores to all people the ability to respond to God. The renewal of the human person is described as [justification](/systematic-theology/justification/), adoption, sanctification, and in the East as deification, as described in the article on Salvation (Soteriology). In Christ, the traditions see the true human being, whose life shows what humanity is meant to be, as discussed in the article on [Christology](/systematic-theology/christology/).
+The Christian traditions hold that the human race is in a condition of sin, which affects the whole person, and that human beings are redeemed through Christ. They differ in the account of how far human freedom is damaged by sin and how it relates to grace, which is the subject of the article on [Grace](/systematic-theology/grace/). Catholic and Orthodox teaching hold that human nature is wounded and weakened but is still able to cooperate with grace. The Reformed tradition teaches total depravity, which means that sin affects every part of the person, and it does not mean that human beings are as bad as they could be. Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) teaching holds that grace restores to all people the ability to respond to God. The renewal of the human person is described as [justification](/systematic-theology/justification/), adoption, sanctification, and in the East as deification, as described in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). In Christ, the traditions see the true human being, whose life shows what humanity is meant to be, as discussed in the article on [Christology](/systematic-theology/christology/).
 
 ### Modern questions
 
@@ -88,10 +88,6 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 2. **Mind and brain.** Neuroscience raises the question of whether the soul is a separate reality or whether the mind is a function of the brain. Christian thinkers have responded with defenses of dualism and with non-reductive views of the person.
 3. **Technology and enhancement.** Genetic engineering, human enhancement, and artificial intelligence have led theologians to ask what is essential to being human and what limits there should be.
 4. **Gender, sexuality, and identity.** Contemporary debates on these topics are a subject on which Christian traditions have different teaching, and the article on [Christian Ethics](/systematic-theology/christian-ethics/) describes the main positions.
-
-### Where things stand
-
-All the major traditions share the claims that human beings are creatures made by God in his image, made for relationship with God and with one another, turned away from God in sin, and renewed in Christ, and they agree that men and women alike bear the image of God. They differ on what the image is and how far sin damaged it, on whether the person is best described as a composite of body and soul or as a single whole, on the roles of men and women, and on how freedom and grace are related, and modern science, philosophy, and technology have raised further questions. The doctrine matters because it grounds the value of every human life and shapes how Christians understand what is essential to being human.
 
 ## Historical Context
 
@@ -113,6 +109,10 @@ The passages below are among those most often cited in the doctrine of humanity.
 - **Genesis 9:6.** The image of God as the ground of the sanctity of human life.
 - **Colossians 3:9-10.** The new self renewed in the image of its Creator.
 - **Romans 5:12-21; 1 Corinthians 15:21-22 and 15:45-49.** Adam and Christ as the heads of two humanities.
+
+## Where Things Stand
+
+All the major traditions share the claims that human beings are creatures made by God in his image, made for relationship with God and with one another, turned away from God in sin, and renewed in Christ, and they agree that men and women alike bear the image of God. They differ on what the image is and how far sin damaged it, on whether the person is best described as a composite of body and soul or as a single whole, on the roles of men and women, and on how freedom and grace are related, and modern science, philosophy, and technology have raised further questions. The doctrine matters because it grounds the value of every human life and shapes how Christians understand what is essential to being human.
 
 ## Related Articles
 

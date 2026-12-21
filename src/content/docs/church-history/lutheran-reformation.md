@@ -38,10 +38,10 @@ The main points of Luther's teaching, as scholars describe it, are these:[^lohse
   >
   > Romans 3:28 (BSB)
 - **Law and gospel.** Luther distinguished between God's law, which shows human sin and condemns it, and the gospel, the promise of forgiveness in Christ. Right preaching, he held, distinguishes the two and uses each for its own purpose. See Romans 3:20.
-- **The authority of Scripture.** Luther held that Scripture is the standard of all church teaching and practice, and he denied that popes and councils are beyond error. This principle is known as *sola scriptura*. See Scripture and Its Authority.
+- **The authority of Scripture.** Luther held that Scripture is the standard of all church teaching and practice, and he denied that popes and councils are beyond error. This principle is known as *sola scriptura*. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 - **The theology of the cross.** Luther taught that God is known most truly in the suffering and cross of Christ, and not in human power and wisdom.
 - **The priesthood of all believers.** All baptized Christians have access to God and share in the church's priesthood, and the ordained ministry is an office of preaching and administering the sacraments, not a higher spiritual state.
-- **The sacraments.** In his treatise *The Babylonian Captivity of the Church* (1520), Luther criticized the medieval sacramental system. He kept baptism and the Lord's Supper as the main sacraments, and for a time held that penance was also one. He rejected the teaching that the Mass is a sacrifice offered by the priest, and he affirmed that Christ's true body and blood are present in, with, and under the bread and wine, while rejecting the philosophical explanation of transubstantiation. See Sacraments and Ordinances.[^lohse-luther]
+- **The sacraments.** In his treatise *The Babylonian Captivity of the Church* (1520), Luther criticized the medieval sacramental system. He kept baptism and the Lord's Supper as the main sacraments, and for a time held that penance was also one. He rejected the teaching that the Mass is a sacrifice offered by the priest, and he affirmed that Christ's true body and blood are present in, with, and under the bread and wine, while rejecting the philosophical explanation of transubstantiation. See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).[^lohse-luther]
 
 ### The break with Rome
 
@@ -60,10 +60,6 @@ The Lutheran churches were organized with the help of the rulers. Visitations of
 ### The confessions
 
 In 1529 Luther and the Swiss reformer Ulrich Zwingli met at Marburg and agreed on most points of doctrine but could not agree on the presence of Christ in the Supper, so the two reform movements remained separate; see [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/). In 1530 the Lutheran princes and cities presented their faith to the emperor at the Diet of Augsburg in the Augsburg Confession, written chiefly by Melanchthon. It claims that the Lutheran churches teach nothing contrary to the Scriptures and the catholic church, and it lists the abuses that they had changed. Melanchthon defended it in the *Apology of the Augsburg Confession* (1531). Luther wrote the Smalcald Articles in 1537, and a number of other documents were later included in the *Book of Concord* of 1580, which gathers the three ecumenical [creeds](/systematic-theology/creeds-of-the-early-church/) and the main Lutheran confessions, among them the Formula of Concord (1577) that settled many of the disputes within the movement after Luther's death.[^book-of-concord][^gritsch-lutheranism] See the planned articles on the Augsburg Confession and the Book of Concord, and Lutheran Christianity.
-
-### Where things stand
-
-Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), and historians agree that the movement began in 1517 as a dispute over indulgences and grew into a dispute over justification, the authority of Scripture, and the sacraments, and that princes and city councils shaped how the Lutheran churches were organized. They differ on whether it was a recovery of the gospel within the catholic tradition or a rebellion, and on details such as whether Luther posted the Theses on the church door. The question matters because the judgment on Luther's concerns has changed over time, as the 1999 Joint Declaration on justification shows.
 
 ## Historical Context
 
@@ -86,6 +82,10 @@ Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism
 - **Galatians 2:16.** A person is not justified by works of the law but through faith in Christ Jesus.
 - **1 Peter 2:9.** The royal priesthood, a text cited for the priesthood of all believers.
 
+## Where Things Stand
+
+Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), and historians agree that the movement began in 1517 as a dispute over indulgences and grew into a dispute over justification, the authority of Scripture, and the sacraments, and that princes and city councils shaped how the Lutheran churches were organized. They differ on whether it was a recovery of the gospel within the catholic tradition or a rebellion, and on details such as whether Luther posted the Theses on the church door. The question matters because the judgment on Luther's concerns has changed over time, as the 1999 Joint Declaration on justification shows.
+
 ## Related Articles
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -95,7 +95,6 @@ Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism
 - [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
 - [Martin Luther](/historical-figures-and-councils/martin-luther/)
 - Philip Melanchthon
-- Augsburg Confession
 
 ## Selected Bibliography
 

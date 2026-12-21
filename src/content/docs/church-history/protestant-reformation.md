@@ -34,13 +34,13 @@ Luther's colleagues, above all Philip Melanchthon, helped to organize the new ch
 
 ### Switzerland and the Reformed tradition
 
-Ulrich Zwingli began reforming the church in Zurich in 1519, preaching through the books of the Bible and abolishing the Mass and the use of images in worship. He and Luther met at Marburg in 1529 and agreed on most points but not on the presence of Christ in the Lord's Supper, as the article on Sacraments and Ordinances describes. Zwingli was killed in battle in 1531 and was succeeded in Zurich by Heinrich Bullinger.[^macculloch-reformation][^odcc]
+Ulrich Zwingli began reforming the church in Zurich in 1519, preaching through the books of the Bible and abolishing the Mass and the use of images in worship. He and Luther met at Marburg in 1529 and agreed on most points but not on the presence of Christ in the Lord's Supper, as the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/) describes. Zwingli was killed in battle in 1531 and was succeeded in Zurich by Heinrich Bullinger.[^macculloch-reformation][^odcc]
 
 [John Calvin](/historical-figures-and-councils/john-calvin/), a French humanist and lawyer who fled France, published the first edition of his *Institutes of the Christian Religion* in 1536 and worked in Geneva, with an interruption of a few years when he was expelled, until his death in 1564. His enlarged *Institutes* became the standard presentation of what came to be called the Reformed tradition. Calvin emphasized the sovereignty of God, the authority of Scripture, and the church ordered by pastors, teachers, elders, and deacons. His teaching on [predestination](/systematic-theology/election-and-predestination/) is discussed in the article on Election and Predestination. Geneva became a center from which pastors were sent to France, the Netherlands, Scotland, and elsewhere. John Knox brought the Reformed faith to Scotland, and Reformed churches were established in parts of Germany, Hungary, and Poland. Reformed churches are also called Presbyterian when they are governed by councils of elders.[^calvin-inst-wjk][^macculloch-reformation]
 
 ### The Anabaptists and other radical movements
 
-A group of Zurich reformers broke with Zwingli in 1525, when they concluded that infant baptism had no basis in Scripture and began to baptize adult believers again. Their opponents called them Anabaptists, meaning rebaptizers. The Anabaptists taught that the church is a community of those who have chosen to follow Christ, and many of them refused to swear oaths, to hold office, or to bear the sword. Their confession of 1527, the Schleitheim Articles, set out such convictions. Catholic, Lutheran, and Reformed authorities all persecuted them, and many were executed. The tradition continues among the Mennonites, the Amish, and the Hutterites (see Anabaptist Traditions), and it is one root of the later [Baptist](/denominations-and-traditions/baptist-traditions/) churches according to some historians (see Baptist Traditions). Historians often call the Anabaptists and other groups that went beyond the main reformers the [Radical Reformation](/church-history/radical-reformation/), though these groups were very different from one another. Some, such as those who tried to set up a kingdom at Münster in 1534 and 1535, were violent, while most were peaceful.[^macculloch-reformation][^odcc]
+A group of Zurich reformers broke with Zwingli in 1525, when they concluded that infant baptism had no basis in Scripture and began to baptize adult believers again. Their opponents called them Anabaptists, meaning rebaptizers. The Anabaptists taught that the church is a community of those who have chosen to follow Christ, and many of them refused to swear oaths, to hold office, or to bear the sword. Their confession of 1527, the Schleitheim Articles, set out such convictions. Catholic, Lutheran, and Reformed authorities all persecuted them, and many were executed. The tradition continues among the Mennonites, the Amish, and the Hutterites (see [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)), and it is one root of the later [Baptist](/denominations-and-traditions/baptist-traditions/) churches according to some historians (see Baptist Traditions). Historians often call the Anabaptists and other groups that went beyond the main reformers the [Radical Reformation](/church-history/radical-reformation/), though these groups were very different from one another. Some, such as those who tried to set up a kingdom at Münster in 1534 and 1535, were violent, while most were peaceful.[^macculloch-reformation][^odcc]
 
 ### The English Reformation
 
@@ -52,7 +52,7 @@ The reformers did not agree on everything, but several concerns were shared. Lat
 
 - **Scripture.** The reformers held that Scripture is the supreme authority for faith and life and that the teaching of popes, councils, and tradition must be judged by it. They translated the Bible into the languages of the people. They appealed to passages such as 2 Timothy 3:16-17.
 
-The Catholic response was that Scripture and apostolic tradition together are the source of the faith and that the church has the right to interpret both. See Scripture and Its Authority.
+The Catholic response was that Scripture and apostolic tradition together are the source of the faith and that the church has the right to interpret both. See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 - **[Grace](/systematic-theology/grace/) and faith.** The reformers held that [salvation](/systematic-theology/salvation-soteriology/) is the gift of God, received by faith and not earned. They read Paul in this way:
 
@@ -66,7 +66,7 @@ Catholic theologians agreed that grace is the beginning and root of justificatio
 >
 > James 2:24 (BSB)
 
-Lutheran and Reformed theologians replied that James speaks of the works that show a living faith. The difference was the main matter of the controversy, and it has been discussed carefully in recent ecumenical dialogues (talks between the churches that seek agreement). See the articles on [Justification](/systematic-theology/justification/) and Grace.
+Lutheran and Reformed theologians replied that James speaks of the works that show a living faith. The difference was the main matter of the controversy, and it has been discussed carefully in recent ecumenical dialogues (talks between the churches that seek agreement). See the articles on [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/).
 
 - **The church and the ministry.** Most reformers taught that all believers share in the priesthood of Christ, and denied that ordination gives the clergy a spiritual status above the laity, though Lutherans and Anglicans kept an ordained ministry with a distinct office. They rejected the authority of the pope over the whole church, in different degrees of sharpness, and they reduced or reshaped the ministry. Their views of the church differed: Lutherans and Anglicans kept more of the medieval structure, while Reformed churches and Anabaptists reordered the church more thoroughly.[^macculloch-reformation]
 
@@ -75,10 +75,6 @@ Lutheran and Reformed theologians replied that James speaks of the works that sh
 ### The spread, the wars, and the settlements
 
 In the Holy Roman Empire, the Lutheran princes formed an alliance for self-defense, the Schmalkaldic League, in 1531, and the emperor fought them in a war in 1546 and 1547. The Peace of Augsburg of 1555 allowed each ruler of the empire to choose between the Catholic and the Lutheran faith for his territory, and his subjects were to follow or move away. Calvinism was not included until 1648. Denmark-Norway and Sweden became Lutheran in the 1520s and 1530s. France had a long series of civil wars between Catholics and Huguenots, as French Reformed Protestants were called, beginning in 1562, with the massacre of St. Bartholomew's Day in 1572, and a limited toleration was given by the Edict of Nantes in 1598. The Dutch revolt against Spain was fought in part over religion and led to a Reformed church in the northern Netherlands. The Thirty Years' War (1618-1648), which began as a religious conflict in the empire and became a European struggle, was ended by the Peace of Westphalia. Poland and Hungary became places of unusually wide religious variety. Southern Europe, Ireland, and large parts of Poland and southern Germany remained Catholic.[^macculloch-reformation]
-
-### Where things stand
-
-Historians and the churches agree on the main events, from the challenge of 1517 to the settlements that left Western Europe divided among Catholic, Lutheran, Reformed, and other churches. They differ on whether the late medieval church was in decline, on how far the Reformation was welcomed or imposed from above, and on the central question of how a sinner is put right with God, where recent dialogues have narrowed a difference that was once the main matter of controversy. The questions matter because the same events are told as the recovery of the gospel, as a break with the church, and as a tangle of religion and politics.
 
 ## Historical Context
 
@@ -97,6 +93,10 @@ The passages below are among those most often cited in the Reformation controver
 - **1 Peter 2:9.** The royal priesthood of believers, cited in support of the priesthood of all believers.
 - **Matthew 16:18-19.** The words to Peter, at the center of the dispute about the authority of the pope.
 - **Matthew 26:26-28 and 1 Corinthians 11:23-26.** The institution of the Lord's Supper.
+
+## Where Things Stand
+
+Historians and the churches agree on the main events, from the challenge of 1517 to the settlements that left Western Europe divided among Catholic, Lutheran, Reformed, and other churches. They differ on whether the late medieval church was in decline, on how far the Reformation was welcomed or imposed from above, and on the central question of how a sinner is put right with God, where recent dialogues have narrowed a difference that was once the main matter of controversy. The questions matter because the same events are told as the recovery of the gospel, as a break with the church, and as a tangle of religion and politics.
 
 ## Related Articles
 

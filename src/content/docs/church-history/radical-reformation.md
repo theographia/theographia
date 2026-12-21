@@ -28,7 +28,7 @@ Williams distinguished three main groups.[^williams-radical]
 
 Taken together, the movements are distinguished by a few themes, though not every group held every one.
 
-- **A church of believers.** The church is a gathered community of those who have knowingly joined it, and not a whole society into which one is born. This is sometimes called the "believers' church" idea. See Ecclesiology (Doctrine of the Church).
+- **A church of believers.** The church is a gathered community of those who have knowingly joined it, and not a whole society into which one is born. This is sometimes called the "believers' church" idea. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).
 - **Believers' baptism.** Baptism is the sign of a personal commitment, and the baptism of infants is not baptism. Radicals pointed to the order of the Great Commission, in which disciples are made and then baptized:
 
 > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”
@@ -54,10 +54,6 @@ Catholic, Lutheran, Reformed, and Anglican authorities all opposed the radicals,
 > Romans 13:1 (BSB)
 
 They also feared that radical preaching could lead to revolt, a fear sharpened by the events of 1525 and 1534, though most radicals were not revolutionaries. And they held that the radicals' doctrine of the Spirit, and in some cases their rejection of the creeds, was dangerous to the truth of the gospel.[^lindberg-european][^macculloch-reformation] Many Anabaptists answered that no authority outside the Bible could bind the conscience, and that it was the state church, not they, that had departed from the New Testament. See [Christian Ethics](/systematic-theology/christian-ethics/) for the wider discussion, and the planned articles on Church and State and on Religious Liberty and Conscience.
-
-### Where things stand
-
-Historians agree that these movements wanted a more thorough reform than the main reformers and that they were opposed by Catholic and Protestant authorities alike, and the churches that took part in the persecution have since expressed regret. They disagree about whether "Radical Reformation" names a single thing, and about whether Anabaptism had one origin or several. The questions matter because for centuries the radicals were known mostly through their enemies, and the peaceful majority were judged by the deeds of a few.
 
 ## Historical Context
 
@@ -85,6 +81,10 @@ Historians agree that these movements wanted a more thorough reform than the mai
 - **Romans 13:1.** The authority of governing powers, a text central to the debate over church and state.
 - **Matthew 5:38-48.** The teaching on non-resistance and the love of enemies.
 - **Matthew 18:15-17.** The steps for settling a quarrel between believers.
+
+## Where Things Stand
+
+Historians agree that these movements wanted a more thorough reform than the main reformers and that they were opposed by Catholic and Protestant authorities alike, and the churches that took part in the persecution have since expressed regret. They disagree about whether "Radical Reformation" names a single thing, and about whether Anabaptism had one origin or several. The questions matter because for centuries the radicals were known mostly through their enemies, and the peaceful majority were judged by the deeds of a few.
 
 ## Related Articles
 
