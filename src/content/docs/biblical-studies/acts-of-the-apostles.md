@@ -112,7 +112,7 @@ Readers broadly agree that Acts and the Gospel of Luke form a two-part work, and
 
 ## Key Scripture References
 
-The passages below are among the most important in Acts. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among the most important in Acts.
 
 - **Luke 1:1-4.** The prologue to the two-volume work, addressed to Theophilus.
 - **Acts 1:8.** The commission to be witnesses to the ends of the earth.
@@ -128,8 +128,6 @@ The passages below are among the most important in Acts. Verses quoted in this a
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [The Four Gospels](/biblical-studies/the-four-gospels/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
@@ -137,8 +135,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Pauline Letters](/biblical-studies/pauline-letters/)
 
 ## Selected Bibliography
-
-The works below are standard commentaries and introductions for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Commentaries**
 
@@ -163,6 +159,12 @@ The works below are standard commentaries and introductions for the topics above
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Mittelstadt, Martin. [Review essay: for profit or delight? Richard Pervo's contributions to Lukan studies](https://www.pentecostaltheology.com/review-essay-for-profit-or-delight-richard-pervos-contributions-to-lukan-studies/).
+- Schaff, Philip, ed.. [Nicene and Post-Nicene Fathers, series 1, vol. 11: Chrysostom, Homilies on the Acts of the Apostles and the Epistle to the Romans (Christian Classics Ethereal Library)](https://www.ccel.org/ccel/schaff/npnf111.html).
+- Just, Felix. [Lectionary readings from the Acts of the Apostles](https://catholic-resources.org/Lectionary/Overview-Acts.htm).
 
 [^fitzmyer-acts]: Fitzmyer, Joseph A. *The Acts of the Apostles: A New Translation with Introduction and Commentary*. Anchor Bible 31. New York: Doubleday, 1998.
 [^johnson-acts]: Johnson, Luke Timothy. *The Acts of the Apostles*. Sacra Pagina 5. Collegeville, MN: Liturgical Press, 2006.

@@ -95,7 +95,7 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 
 ## Key Scripture References
 
-The passages below are among those most often cited in biblical theology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in biblical theology.
 
 - **Genesis 12:1-3.** The promise to Abraham.
 - **Galatians 3:8.** The gospel foretold to Abraham.
@@ -105,8 +105,6 @@ The passages below are among those most often cited in biblical theology. Verses
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -114,8 +112,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Method and interpretation**
 

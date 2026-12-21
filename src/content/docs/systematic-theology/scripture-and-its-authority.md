@@ -92,7 +92,7 @@ Catholic and Orthodox writers cite this passage as evidence that the apostolic t
 
 ### Critical and contextual views
 
-The modern study of the Bible raised new questions about authority. Some scholars hold that historical criticism has shown that parts of the Bible are not accurate as history or science or that the books reflect conflicting views, and they draw conclusions about its authority accordingly. Others, including many Catholic and Protestant scholars, hold that critical study and a high view of Scripture can be combined, and they stress that the Bible's authority rests on its role as God's word to the church and not on its conformity to modern standards of precision. Liberation, feminist, and postcolonial theologians raise further questions about how texts that have been used to justify oppression can be authoritative, and they differ in whether they answer by reinterpreting the text or by limiting its authority. This encyclopedia describes these positions in their own terms and does not seek to settle them.
+The modern study of the Bible raised new questions about authority. Some scholars hold that historical criticism has shown that parts of the Bible are not accurate as history or science or that the books reflect conflicting views, and they draw conclusions about its authority accordingly. Others, including many Catholic and Protestant scholars, hold that critical study and a high view of Scripture can be combined, and they stress that the Bible's authority rests on its role as God's word to the church and not on its conformity to modern standards of precision. Liberation, feminist, and postcolonial theologians raise further questions about how texts that have been used to justify oppression can be authoritative, and they differ in whether they answer by reinterpreting the text or by limiting its authority.
 
 ### Where things stand
 
@@ -110,7 +110,7 @@ Most Christian traditions confess that the Bible is God's word in some real sens
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of Scripture. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of Scripture.
 
 - **2 Timothy 3:16-17.** Scripture is God-breathed and useful for teaching and formation.
 - **2 Peter 1:20-21.** The prophetic word comes from God through human authors carried along by the Spirit.
@@ -120,8 +120,6 @@ The passages below are among those most often cited in the doctrine of Scripture
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -129,8 +127,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

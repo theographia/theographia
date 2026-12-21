@@ -124,7 +124,7 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 
 ## Key Scripture References
 
-The passages below are among those that were most important to Augustine's life and teaching. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those that were most important to Augustine's life and teaching.
 
 - **Romans 13:13-14.** The passage that ended his conversion crisis in the garden.
 - **Romans 5:12.** The text at the center of the debate on original sin.
@@ -136,8 +136,6 @@ The passages below are among those that were most important to Augustine's life 
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Sin](/systematic-theology/sin/)
@@ -147,8 +145,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Original Sin
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Biography and introductions**
 
@@ -171,6 +167,15 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
+- Aquinas, Thomas. [Summa Theologiae II-II, question 40, article 1 (on war), at New Advent](https://www.newadvent.org/summa/3040.htm).
+- Inters.org. [Augustine on interpreting sacred Scripture](https://inters.org/index.php/augustine-interpretating-sacred-scripture).
+- The Catholic Encyclopedia. [Jansenius and Jansenism](https://www.newadvent.org/cathen/08285a.htm).
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 
 [^brown-augustine]: Brown, Peter. *Augustine of Hippo: A Biography*. London: Faber and Faber, 2000.
 [^chadwick-augustine]: Chadwick, Henry. *Augustine: A Very Short Introduction*. Oxford: Oxford University Press, 2001.

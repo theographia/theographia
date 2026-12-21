@@ -101,8 +101,6 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Matthew 16:18-19.** Peter, the rock, and the keys.
 - **Matthew 28:19-20.** The commission to make disciples and baptize.
 - **Luke 22:19.** The institution of the Eucharist.
@@ -113,8 +111,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
@@ -123,8 +119,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Great Schism of 1054
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Catholic teaching and documents**
 
@@ -151,6 +145,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
 
 [^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.

@@ -73,8 +73,6 @@ The Church of the East and the Catholic Church have stated that they confess the
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Acts 2:9-11.** People from Mesopotamia and Persia hear the apostles at Pentecost.
 - **Matthew 28:19-20.** The commission to make disciples of all nations.
 - **Acts 11:26.** The disciples were first called Christians at Antioch.
@@ -82,8 +80,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Philippians 2:5-11.** The self-emptying of Christ.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
@@ -93,8 +89,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Great Schism of 1054
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The Church of the East**
 
@@ -112,6 +106,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
+- Pontifical Council for Promoting Christian Unity. [Guidelines for Admission to the Eucharist between the Chaldean Church and the Assyrian Church of the East](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiesa-assira-dell-oriente/altri-documenti/testo-in-inglese.html).
 
 [^moffett-asia1]: Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.

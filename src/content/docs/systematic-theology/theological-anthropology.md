@@ -105,7 +105,7 @@ All the major traditions share the claims that human beings are creatures made b
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of humanity. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of humanity.
 
 - **Genesis 1:26-27.** Creation in the image of God, male and female.
 - **Genesis 2:7.** The human being formed from the dust and given the breath of life.
@@ -116,8 +116,6 @@ The passages below are among those most often cited in the doctrine of humanity.
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Creation](/systematic-theology/creation/)
 - [Christology](/systematic-theology/christology/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
@@ -127,8 +125,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Image of God (Imago Dei)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

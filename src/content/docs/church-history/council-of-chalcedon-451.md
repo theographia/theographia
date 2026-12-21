@@ -94,8 +94,6 @@ The churches that accept the Definition agree on its core: Christ is one person,
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **John 1:14.** The Word became flesh.
 - **Colossians 2:9.** The fullness of the Deity dwells in Christ bodily.
 - **Hebrews 4:15.** A high priest who sympathizes with our weaknesses and is without sin.
@@ -103,8 +101,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **1 Timothy 2:5.** One mediator between God and men, the man Christ Jesus.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
@@ -114,8 +110,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Hypostatic Union
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The council and its background**
 
@@ -134,6 +128,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Orthodox-Oriental Orthodox Joint Commission. [Second Agreed Statement (1990)](https://www.ecupatria.org/documents/second-agreed-statement-1990/).
+- Paul VI and Shenouda III. [Common Declaration (1973)](https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html).
 
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.

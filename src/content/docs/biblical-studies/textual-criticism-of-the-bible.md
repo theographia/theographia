@@ -93,15 +93,13 @@ Textual critics of all traditions agree that the manuscripts differ in many deta
 
 ## Key Scripture References
 
-The passages below illustrate concern for the text of Scripture and are cited in discussions of its preservation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below illustrate concern for the text of Scripture and are cited in discussions of its preservation.
 
 - **Matthew 5:17-18.** The enduring character of the Law.
 - **Revelation 22:18-19.** The warning against adding to or taking from the book.
 - **Mark 16:9-20 and John 7:53-8:11.** Passages whose place in the text is discussed by textual critics, listed here as references only.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
@@ -110,8 +108,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Textual criticism**
 

@@ -110,7 +110,7 @@ The major traditions agree that all human beings sin, that sin has damaged human
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of sin. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of sin.
 
 - **Genesis 3:6.** The first disobedience.
 - **Romans 3:23.** All have sinned.
@@ -121,8 +121,6 @@ The passages below are among those most often cited in the doctrine of sin. Vers
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Theological Anthropology](/systematic-theology/theological-anthropology/)
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Atonement](/systematic-theology/atonement/)
@@ -132,8 +130,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Fall of Humanity
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

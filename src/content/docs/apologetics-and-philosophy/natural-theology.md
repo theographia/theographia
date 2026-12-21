@@ -8,7 +8,7 @@ id: "THG-0007"
 
 In 1934 the Swiss theologian Karl Barth answered Emil Brunner's argument that human beings have a "point of contact" for God's word with a pamphlet entitled *No!*, and Christians have not settled the dispute over whether anything can be known of God apart from the revelation in Christ.[^brunner-barth-nt] Natural theology is the study of what can be known about God from the natural world, human reason, and conscience, without relying on a particular revelation such as the Bible. It includes the classical arguments for God's existence, such as arguments from the origin or order of the world, and reflections on what the world and human life suggest about God's power, wisdom, and goodness. It is usually contrasted with revealed theology, which draws on God's self-disclosure in the history of Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and the two are related, in different ways, in each Christian tradition.[^odcc][^mcgrath-open-secret]
 
-Christians agree that [creation](/systematic-theology/creation/) says something about its Creator, since the Bible says so. They disagree about how much can be known from creation, whether human reason can reach it unaided, whether arguments for God's existence are sound or useful, and whether natural theology has a place in Christian theology at all. This article describes the biblical texts, the main arguments, the positions of the traditions, and the criticisms, and it presents each view in its own terms. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [General and Special Revelation](/systematic-theology/general-and-special-revelation/).
+Christians agree that [creation](/systematic-theology/creation/) says something about its Creator, since the Bible says so. They disagree about how much can be known from creation, whether human reason can reach it unaided, whether arguments for God's existence are sound or useful, and whether natural theology has a place in Christian theology at all. This article describes the biblical texts, the main arguments, the positions of the traditions, and the criticisms. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [General and Special Revelation](/systematic-theology/general-and-special-revelation/).
 
 ## Core Concepts
 
@@ -94,7 +94,7 @@ Christians agree that creation says something about its Creator, since the Bible
 
 ## Key Scripture References
 
-The passages below are among those most cited in discussions of natural theology. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain. Wisdom 13:1-9 is a deuterocanonical text and is given by reference only.
+The passages below are among those most cited in discussions of natural theology. Wisdom 13:1-9 is a deuterocanonical text and is given by reference only.
 
 - **Psalm 19:1-4.** The heavens declare the glory of God.
 - **Psalm 8 and Psalm 104.** God's work in creation.
@@ -106,8 +106,6 @@ The passages below are among those most cited in discussions of natural theology
 
 ## Related Articles
 
-Published articles are linked.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -115,8 +113,6 @@ Published articles are linked.
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Natural theology**
 

@@ -89,8 +89,6 @@ Protestants agree that the Bible is the supreme authority, that people are saved
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **2 Timothy 3:16-17.** The inspiration and usefulness of Scripture.
 - **Romans 3:21-28.** Justification by faith apart from the works of the law.
 - **Ephesians 2:8-9.** Saved by grace through faith.
@@ -100,8 +98,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Lutheran Christianity](/denominations-and-traditions/lutheran-christianity/)
 - [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
@@ -110,8 +106,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Creeds and Confessions
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History**
 
@@ -135,6 +129,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.

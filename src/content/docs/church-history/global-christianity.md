@@ -80,7 +80,7 @@ The study of world Christianity is a young field. Church history was written for
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the discussion of the worldwide church. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the discussion of the worldwide church.
 
 - **Acts 1:8.** The witness to the ends of the earth.
 - **Revelation 7:9.** A multitude from every nation, tribe, people, and language before the throne.
@@ -89,8 +89,6 @@ The passages below are among those most often cited in the discussion of the wor
 - **Galatians 3:28.** The unity of believers across divisions of ethnicity, status, and sex.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
@@ -102,7 +100,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard studies of world Christianity and general histories. The general outline in this article draws on these works; chapter and page references are not given. The few figures given in the text are Pew Research Center estimates for 2010 and 1910, and they depend on the source and the method of counting.[^pew-exec-2011]
+The few figures given in the text are Pew Research Center estimates for 2010 and 1910, and they depend on the source and the method of counting.[^pew-exec-2011]
 
 **World Christianity**
 
@@ -119,6 +117,10 @@ The works below are standard studies of world Christianity and general histories
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Pew Research Center. [Global Christianity: a report on the size and distribution of the world's Christian population (executive summary)](https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/). 2011.
 
 [^hastings-africa]: Hastings, Adrian. *The Church in Africa, 1450-1950*. Oxford University Press, 1996.
 [^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.

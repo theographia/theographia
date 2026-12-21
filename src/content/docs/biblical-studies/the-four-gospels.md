@@ -99,7 +99,7 @@ All four Gospels are received as Scripture, and the church chose to keep four an
 
 ## Key Scripture References
 
-The passages below are among those most often cited about the purpose and character of the Gospels. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited about the purpose and character of the Gospels.
 
 - **Mark 1:1.** The beginning of the gospel of Jesus Christ.
 - **Matthew 1:1.** The genealogy of Jesus Christ, son of David, son of Abraham.
@@ -109,8 +109,6 @@ The passages below are among those most often cited about the purpose and charac
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [New Testament](/biblical-studies/new-testament/)
@@ -118,8 +116,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Text, canon, and history**
 

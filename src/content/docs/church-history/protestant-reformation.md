@@ -88,7 +88,7 @@ Historians use many sources and have changed their accounts. Older writers on bo
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the Reformation controversies. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the Reformation controversies.
 
 - **Romans 1:17 and 3:21-28.** The righteousness of God, and justification by faith, central for Luther and Calvin.
 - **Ephesians 2:8-9.** Salvation by grace through faith.
@@ -100,8 +100,6 @@ The passages below are among those most often cited in the Reformation controver
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Medieval Christianity](/church-history/medieval-christianity/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
@@ -111,8 +109,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
 
 ## Selected Bibliography
-
-The works below are standard histories and primary-source collections. The general outline in this article draws on these works; chapter and page references are not given.
 
 **General histories**
 

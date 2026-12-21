@@ -80,7 +80,7 @@ Scholars and traditions agree that the Bible is a collection of writings in many
 
 ## Key Scripture References
 
-The passages below illustrate reading, teaching, and examining Scripture. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below illustrate reading, teaching, and examining Scripture.
 
 - **Nehemiah 8:8.** Public reading of the Law with explanation.
 - **Luke 24:27.** The risen Jesus interprets the Scriptures concerning himself.
@@ -89,8 +89,6 @@ The passages below illustrate reading, teaching, and examining Scripture. Verses
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Biblical Canon](/biblical-studies/biblical-canon/)
@@ -98,8 +96,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. Claims in this article about the history of the field and the range of methods rest on views widely held in these works; chapter and page references are not given.
 
 **Textual history and canon**
 

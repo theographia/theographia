@@ -10,7 +10,7 @@ In the fourth century, Athanasius and Jerome, both widely respected, treated som
 
 The differences are old: the books in question include Wisdom, Sirach, Judith, and Tobit. The question became a dividing line in the sixteenth century, when the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) defined its list and the Protestant Reformers set the books apart. Today the question is mostly a matter of which tradition one stands in, though the books are read with interest by scholars of every tradition because they are an important record of Jewish thought between the Old and New Testaments.
 
-This article gives an overview of the books, the history of their reception, and the positions of the churches. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), and it describes each tradition on its own terms. The books are taken one at a time in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/).
+This article gives an overview of the books, the history of their reception, and the positions of the churches. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/). The books are taken one at a time in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/).
 
 ## Core Concepts
 
@@ -115,8 +115,6 @@ The books discussed in this article are not quoted, because the Berean Standard 
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
@@ -124,8 +122,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **The books and their reception**
 
@@ -148,6 +144,11 @@ The works below are standard introductions and reference works. The general outl
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
+- Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
 
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^harrington-apocrypha]: Harrington, Daniel J. *Invitation to the Apocrypha*. Eerdmans, 1999.

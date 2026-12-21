@@ -80,8 +80,6 @@ The Reformed churches share with the Lutherans the main Protestant convictions a
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **John 6:63.** "The Spirit gives life; the flesh profits nothing," used by Zwingli in the dispute over the Supper.
 - **Matthew 26:26-28.** The words of institution, "This is My body."
 - **Ephesians 1:4-5.** God's choice of believers before the foundation of the world.
@@ -90,8 +88,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Exodus 20:4-5.** The commandment concerning images, read in Reformed teaching as forbidding images in worship; Lutherans and Catholics, who count it as part of the first commandment, did not read it so.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
@@ -104,8 +100,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Heinrich Bullinger
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Swiss reformers and Geneva**
 
@@ -132,6 +126,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
 
 [^gordon-swiss]: Gordon, Bruce. *The Swiss Reformation*. Manchester: Manchester University Press, 2002.
 [^gordon-calvin]: Gordon, Bruce. *Calvin*. New Haven: Yale University Press, 2009.

@@ -87,7 +87,7 @@ All the major traditions agree that salvation and everything good in the Christi
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of grace. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of grace.
 
 - **Ephesians 2:8-9.** Saved by grace through faith, as a gift of God.
 - **Romans 11:6.** Grace and works as incompatible grounds.
@@ -95,8 +95,6 @@ The passages below are among those most often cited in the doctrine of grace. Ve
 - **2 Corinthians 12:9.** God's grace is sufficient.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Christology](/systematic-theology/christology/)
@@ -106,8 +104,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Letter to the Romans
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 
@@ -131,6 +127,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+- Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.

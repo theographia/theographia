@@ -112,7 +112,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the Trinity. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the Trinity.
 
 - **Deuteronomy 6:4-5.** The LORD our God, the LORD is one.
 - **Matthew 28:19.** Baptism in the name of the Father, the Son, and the Holy Spirit.
@@ -121,8 +121,6 @@ The passages below are among those most often cited in the doctrine of the Trini
 - **John 14:16-17.** The promise of another Advocate, the Spirit of truth.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Doctrine of God](/systematic-theology/doctrine-of-god/)
 - [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
@@ -133,8 +131,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - First Council of Constantinople (381)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Doctrine and history**
 

@@ -108,7 +108,7 @@ Historians and the churches agree that Luther's teaching on justification by fai
 
 ## Key Scripture References
 
-The passages below are among those most important to Luther's teaching. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most important to Luther's teaching.
 
 - **Romans 1:16-17.** The righteousness of God that comes by faith.
 - **Ephesians 2:8-9.** Salvation by grace through faith.
@@ -120,8 +120,6 @@ The passages below are among those most important to Luther's teaching. Verses q
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Justification](/systematic-theology/justification/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
@@ -131,8 +129,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Ninety-Five Theses (1517)
 
 ## Selected Bibliography
-
-The works below are standard biographies and studies for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Biography**
 
@@ -154,6 +150,11 @@ The works below are standard biographies and studies for the topics above. The g
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Evangelical Lutheran Church in America. [Declaration of the ELCA to the Jewish Community (1994)](https://www.ccjr.us/dialogika-resources/documents-and-statements/protestant-churches/na/lutheran/elca94apr18).
+- Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
 
 [^brecht-luther1]: Brecht, Martin. *Martin Luther*, vol. 1: *His Road to Reformation, 1483-1521*. Philadelphia: Fortress Press, 1985.
 [^oberman-luther]: Oberman, Heiko A. *Luther: Man between God and the Devil*. New Haven: Yale University Press, 1989.

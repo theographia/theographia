@@ -96,7 +96,7 @@ The Pentateuch has been used and interpreted in many ways. In Second Temple Juda
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the study of the Pentateuch. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the study of the Pentateuch.
 
 - **Genesis 1:1-2:3.** The creation account.
 - **Genesis 12:1-3.** The call of Abraham and the promise of blessing for all the families of the earth.
@@ -110,8 +110,6 @@ The passages below are among those most often cited in the study of the Pentateu
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Creation](/systematic-theology/creation/)
@@ -119,8 +117,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **The Pentateuch and its study**
 

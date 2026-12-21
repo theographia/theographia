@@ -79,8 +79,6 @@ Historians agree that these movements wanted a more thorough reform than the mai
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Matthew 28:19-20.** The Great Commission, in which disciples are made and baptized.
 - **Matthew 5:33-37.** Jesus' teaching on oaths.
 - **Acts 2:44-45.** The sharing of goods in the early church.
@@ -89,8 +87,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Matthew 18:15-17.** The steps for settling a quarrel between believers.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
@@ -101,8 +97,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Church and State
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History**
 
@@ -125,6 +119,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation. [Lutheran-Mennonite dialogue](https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue).
+- Anabaptist World. [Swiss forgive, don't forget](https://anabaptistworld.org/swiss-forgive-dont-forget/).
 
 [^williams-radical]: Williams, George Huntston. *The Radical Reformation*. 3rd ed. Kirksville, MO: Truman State University Press, 2000.
 [^goertz-anabaptists]: Goertz, Hans-Jürgen. *The Anabaptists*. London: Routledge, 1996.

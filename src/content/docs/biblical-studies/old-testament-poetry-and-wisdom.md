@@ -10,7 +10,7 @@ In these books a good man loses everything and demands an answer from God, a tea
 
 Two things set these books apart. First, they are written in a poetic style whose main feature is not rhyme or fixed meter but the pairing of lines, so that a second line repeats, sharpens, or contrasts with the first. Second, they hold a share of the Old Testament that is less about the story of Israel's history than about human experience before God: praise, grief, doubt, the ordering of daily life, the problem of suffering, and love. The wisdom books in particular reflect a tradition of teaching found across the ancient Near East, which Israel's writers used and reshaped around the belief that wisdom begins with reverence for the LORD.
 
-This article is an overview of the books, their forms, and their reception. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and Old Testament (Hebrew Bible). It describes each tradition's reading on its own terms, and it separates what traditions teach from what historians and literary scholars can show.
+This article is an overview of the books, their forms, and their reception. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and Old Testament (Hebrew Bible).
 
 ## Core Concepts
 
@@ -116,8 +116,6 @@ The Old Testaments of Catholic and Orthodox churches also include the wisdom boo
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Psalm 1.** The two ways, and the delight in the law of God.
 - **Psalm 19.** The witness of creation and the praise of the law.
 - **Psalm 22 and Psalm 51.** A lament and a prayer of repentance.
@@ -134,8 +132,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Old Testament Prophets](/biblical-studies/old-testament-prophets/)
@@ -145,8 +141,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Biblical Literary Genres
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **Hebrew poetry and wisdom**
 

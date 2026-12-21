@@ -87,7 +87,7 @@ The traditions agree that salvation begins with God, that no one is saved by his
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of election. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of election.
 
 - **Ephesians 1:4-5.** Chosen in Christ before the foundation of the world.
 - **Romans 8:29-30.** Foreknew, predestined, called, justified, glorified.
@@ -98,8 +98,6 @@ The passages below are among those most often cited in the doctrine of election.
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
 - [Providence](/systematic-theology/providence/)
 - [Grace](/systematic-theology/grace/)
@@ -109,8 +107,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Letter to the Romans
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

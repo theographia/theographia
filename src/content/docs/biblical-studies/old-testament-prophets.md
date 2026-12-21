@@ -98,8 +98,6 @@ The writers of the [early church](/church-history/early-christianity-first-third
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Isaiah 2:1-5.** The vision of the nations at the mountain of the LORD.
 - **Isaiah 6.** The call of Isaiah.
 - **Isaiah 40.** The words of comfort in exile.
@@ -118,8 +116,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/)
 - [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
@@ -129,8 +125,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Biblical Literary Genres
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **The prophets and their books**
 

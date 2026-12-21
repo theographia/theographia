@@ -6,7 +6,7 @@ id: "THG-0529"
 
 ## Quick Summary
 
-In Amsterdam in 1609, John Smyth, a former Church of England minister, and his congregation of English Separatists came to hold that infant [baptism](/systematic-theology/sacraments-and-ordinances/) was not true baptism and baptized themselves as believers, and the Baptists who followed them were fined and imprisoned in England and the American colonies for insisting that faith must be free.[^mcbeth-baptist][^leonard-baptist-ways] Most Baptists identify as [Protestant](/denominations-and-traditions/protestant-christianity/) Christians and hold that baptism belongs to those who profess faith in Christ, that the local church is a company of such believers who govern themselves under Christ, and that conscience in matters of religion must be free. The tradition has since grown into one of the largest families of Protestant churches, with very large bodies in the United States and many in Africa, Asia, and Latin America.[^mcbeth-baptist][^leonard-baptist-ways] Baptists are not one church, and they are divided into many conventions, associations, and independent congregations that differ in theology and practice. This article presents the tradition in its own terms and notes the questions on which Baptists differ. It builds on Protestant Christianity.
+In Amsterdam in 1609, John Smyth, a former Church of England minister, and his congregation of English Separatists came to hold that infant [baptism](/systematic-theology/sacraments-and-ordinances/) was not true baptism and baptized themselves as believers, and the Baptists who followed them were fined and imprisoned in England and the American colonies for insisting that faith must be free.[^mcbeth-baptist][^leonard-baptist-ways] Most Baptists identify as [Protestant](/denominations-and-traditions/protestant-christianity/) Christians and hold that baptism belongs to those who profess faith in Christ, that the local church is a company of such believers who govern themselves under Christ, and that conscience in matters of religion must be free. The tradition has since grown into one of the largest families of Protestant churches, with very large bodies in the United States and many in Africa, Asia, and Latin America.[^mcbeth-baptist][^leonard-baptist-ways] Baptists are not one church, and they are divided into many conventions, associations, and independent congregations that differ in theology and practice. It builds on Protestant Christianity.
 
 ## Core Concepts
 
@@ -74,8 +74,6 @@ Baptists agree that baptism belongs to those who profess faith, that the local c
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Acts 2:41.** Those who embraced the message were baptized.
 - **Romans 6:3-4.** Baptism as union with Christ in his death and resurrection.
 - **1 Peter 2:9.** The royal priesthood of the people of God.
@@ -83,8 +81,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **Acts 8:26-39.** The baptism of the Ethiopian official after he came to faith.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -95,8 +91,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Second London Baptist Confession (1689)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History**
 
@@ -113,6 +107,17 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Christian History Institute. [Baptist liberties and the wall of separation](https://christianhistoryinstitute.org/magazine/article/baptist-liberties-and-the-wall-of-separation).
+- Association of Religion Data Archives. [Southern Baptist Convention timeline](https://www.thearda.com/us-religion/history/timelines/entry?etype=1&eid=18).
+- Southern Baptist Convention. [Resolution on racial reconciliation on the 150th anniversary of the Southern Baptist Convention](https://www.sbc.net/resource-library/resolutions/resolution-on-racial-reconciliation-on-the-150th-anniversary-of-the-southern-baptist-convention/).
+- Lifeway Research. [Southern Baptists' membership decline continues amid other areas of growth](https://research.lifeway.com/2025/04/30/southern-baptists-membership-decline-continues-amid-other-areas-of-growth/).
+- Baptist World Alliance. [Members](https://baptistworld.org/members/).
+- Christian Ethics Today. [A story every Baptist should know: a convention lost and a fellowship born](https://christianethicstoday.com/wp/a-story-every-baptist-should-know-a-convention-lost-and-a-fellowship-born/).
+- Baptist History Homepage. [First Baptist Church, Providence, Rhode Island](https://baptisthistoryhomepage.com/rhode.island.providence.fbc.html).
+- Rhode Island Colonial Charter site. [Roger Williams, champion of religious liberty](https://livelyexperiment.wordpress.com/2013/01/02/roger-williams-champion-of-religious-liberty/).
 
 [^mcbeth-baptist]: McBeth, H. Leon. *The Baptist Heritage: Four Centuries of Baptist Witness*. Nashville: Broadman Press, 1987.
 [^leonard-baptist-ways]: Leonard, Bill J. *Baptist Ways: A History*. Valley Forge, PA: Judson Press, 2003.

@@ -8,7 +8,7 @@ id: "THG-0587"
 
 Paul, also called Saul, was a Jew from Tarsus in Asia Minor, trained as a Pharisee, who set out for Damascus to arrest followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) and, according to Acts, was stopped on the road by a light from heaven and the voice of the one he was persecuting. In his own letters he speaks of the event more briefly, as a [revelation](/systematic-theology/revelation/) of God's Son that sent him to preach among the gentiles, the non-Jewish peoples of the eastern Mediterranean. As an apostle he founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are widely accepted as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the [New Testament](/biblical-studies/new-testament/).[^dunn-paul][^fredriksen-paul][^wright-paul]
 
-This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and New Testament, and it presents each tradition's reading on its own terms while separating what the churches teach from what historians can show.
+This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and New Testament.
 
 ## Core Concepts
 
@@ -119,7 +119,7 @@ Scholars agree that Paul was a Jew who believed he was called to bring the genti
 
 ## Key Scripture References
 
-The passages below are among the most important for the life and thought of Paul. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among the most important for the life and thought of Paul.
 
 - **Philippians 3:5-6.** Paul's account of his Jewish background.
 - **Acts 9:3-6.** The encounter on the road to Damascus.
@@ -134,8 +134,6 @@ The passages below are among the most important for the life and thought of Paul
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [New Testament](/biblical-studies/new-testament/)
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
@@ -143,8 +141,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [Justification](/systematic-theology/justification/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and studies for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Biography**
 
@@ -164,6 +160,12 @@ The works below are standard introductions and studies for the topics above. The
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Wesley, John. *The Journal of John Wesley*. Christian Classics Ethereal Library.
+- Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
+- Stendahl, Krister. [The Apostle Paul and the Introspective Conscience of the West, Harvard Theological Review 56 (1963)](https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/apostle-paul-and-the-introspective-conscience-of-the-west/4172993A034F101DAD79981809A47F52).
 
 [^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
 [^fredriksen-paul]: Fredriksen, Paula. *Paul: The Pagans' Apostle*. New Haven: Yale University Press, 2018.

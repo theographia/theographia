@@ -100,7 +100,7 @@ Most Christians accept the distinction between general and special revelation, a
 
 ## Key Scripture References
 
-The passages below are among those most cited for the distinction between general and special revelation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most cited for the distinction between general and special revelation.
 
 - **Psalm 19:1-4.** The heavens declare the glory of God (general), and verses 7-11 praise the law of the LORD (special).
 - **Romans 1:18-32 and 2:12-16.** God's witness in creation and conscience, and its rejection.
@@ -113,8 +113,6 @@ The passages below are among those most cited for the distinction between genera
 
 ## Related Articles
 
-Published articles are linked.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -122,8 +120,6 @@ Published articles are linked.
 - [Revelation](/systematic-theology/revelation/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Revelation in theology**
 
@@ -155,6 +151,11 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 [^holman-concise-dict]: Holman Bible Staff. *Holman Concise Bible Dictionary*. Nashville: B&H Publishing, 2011.

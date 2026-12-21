@@ -87,7 +87,7 @@ The traditions agree that the church belongs to Christ, is called together by th
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the church. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the church.
 
 - **Matthew 16:18.** Christ will build his church.
 - **1 Corinthians 12:27.** The church as the body of Christ.
@@ -98,8 +98,6 @@ The passages below are among those most often cited in the doctrine of the churc
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
 - [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
 - [New Testament](/biblical-studies/new-testament/)
@@ -109,8 +107,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Apostolic Succession
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

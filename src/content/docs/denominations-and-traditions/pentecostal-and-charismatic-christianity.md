@@ -6,7 +6,7 @@ id: "THG-0551"
 
 ## Quick Summary
 
-Meetings at a small mission on Azusa Street in Los Angeles in 1906 are commonly regarded as the beginning of a worldwide movement that, by one Pew Research Center estimate for 2010, included about 27 percent of the world's Christians (Pentecostals and charismatics together), and it remains the subject of strong disagreement among other Christians.[^pew-global-christianity] Pentecostal and Charismatic Christianity is the name for a cluster of movements that give central place to the experience of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and to the gifts of the Spirit, such as speaking in tongues, prophecy, and healing, which they believe to be given to [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) today as they were in the [New Testament](/biblical-studies/new-testament/). Pentecostal churches arose from the revivals of the early twentieth century, and Charismatic Christians are those in older churches and independent groups who share these emphases, especially since the 1960s.[^anderson-pentecostalism][^synan-holiness-pentecostal] Taken together, they have been among the fastest-growing parts of world Christianity since the middle of the twentieth century, with great strength in Africa, Latin America, and parts of Asia.[^cox-fire][^jenkins-next-christendom] This article presents the movements in their own terms and notes where others differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
+Meetings at a small mission on Azusa Street in Los Angeles in 1906 are commonly regarded as the beginning of a worldwide movement that, by one Pew Research Center estimate for 2010, included about 27 percent of the world's Christians (Pentecostals and charismatics together), and it remains the subject of strong disagreement among other Christians.[^pew-global-christianity] Pentecostal and Charismatic Christianity is the name for a cluster of movements that give central place to the experience of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and to the gifts of the Spirit, such as speaking in tongues, prophecy, and healing, which they believe to be given to [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) today as they were in the [New Testament](/biblical-studies/new-testament/). Pentecostal churches arose from the revivals of the early twentieth century, and Charismatic Christians are those in older churches and independent groups who share these emphases, especially since the 1960s.[^anderson-pentecostalism][^synan-holiness-pentecostal] Taken together, they have been among the fastest-growing parts of world Christianity since the middle of the twentieth century, with great strength in Africa, Latin America, and parts of Asia.[^cox-fire][^jenkins-next-christendom] It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
 ## Core Concepts
 
@@ -94,8 +94,6 @@ The Pentecostal churches also divided over doctrine. Wesleyan-holiness Pentecost
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Acts 2:1-4.** The day of Pentecost, the model for Pentecostal and charismatic renewal.
 - **Acts 1:8.** The promise of power for witness.
 - **1 Corinthians 12:7-11.** The manifestation of the Spirit and the gifts.
@@ -106,8 +104,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Wesleyan and Methodist Traditions](/denominations-and-traditions/wesleyan-and-methodist-traditions/)
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
 - [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
@@ -117,8 +113,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Baptism in the Holy Spirit
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History and theology**
 
@@ -132,6 +126,15 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Religion in Kansas Project. [The Topeka outpouring of 1901](https://ksreligion.omeka.net/exhibits/show/the-roots-of-pentecostalism-ks/beginning-of-pentecostalism/topeka-outpouring).
+- Pew Research Center. [Historical overview of Pentecostalism in Chile](https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-chile/).
+- Christian History Institute. [Sanctification scuffles](https://christianhistoryinstitute.org/magazine/article/sanctification-scuffles).
+- Christian History Institute. [Worldwide renewal: the charismatic movement](https://christianhistoryinstitute.org/magazine/article/worldwide-renewal-charismatic-movement).
+- Dictionary of African Christian Biography. [David du Plessis](https://dacb.org/stories/southafrica/duplessis-david/).
+- Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
 
 [^anderson-pentecostalism]: Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
 [^synan-holiness-pentecostal]: Synan, Vinson. *The Holiness-Pentecostal Tradition: Charismatic Movements in the Twentieth Century*. Grand Rapids: Eerdmans, 1997.

@@ -102,7 +102,7 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 
 ## Key Scripture References
 
-The passages below are among those most often cited in accounts of Jesus. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in accounts of Jesus.
 
 - **Luke 3:23.** The beginning of his ministry at about the age of thirty.
 - **Mark 1:14-15.** The proclamation of the kingdom of God.
@@ -117,8 +117,6 @@ The passages below are among those most often cited in accounts of Jesus. Verses
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [The Four Gospels](/biblical-studies/the-four-gospels/)
 - [Christology](/systematic-theology/christology/)
 - [Incarnation](/systematic-theology/incarnation/)
@@ -128,8 +126,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Gospels and New Testament**
 

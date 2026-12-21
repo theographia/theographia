@@ -6,7 +6,7 @@ id: "THG-0528"
 
 ## Quick Summary
 
-In the sixteenth century, members of the Anabaptist movement were put to death in [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Lutheran](/denominations-and-traditions/lutheran-christianity/), and [Reformed](/denominations-and-traditions/reformed-christianity/) lands for the offense of rebaptizing, and the memory of those martyrs remains central to the identity of the churches that descend from it.[^goertz-anabaptists][^snyder-anabaptist] The Anabaptist traditions are the churches that descend from this movement, chiefly the Mennonites, the Amish, and the Hutterites, together with groups of related origin such as the Church of the Brethren and the Brethren in Christ. They are known for baptizing believers who profess faith, for forming churches of committed disciples that stand apart from state power, for practicing mutual discipline and aid, and for a witness of nonviolence.[^snyder-anabaptist][^goertz-anabaptists] They number, by their own accounts, in the low millions across the world, and the larger part of the Mennonite family now lives outside Europe and North America.[^mwc-statistics] This article presents the tradition in its own terms. It rests on [Radical Reformation](/church-history/radical-reformation/) and on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
+In the sixteenth century, members of the Anabaptist movement were put to death in [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Lutheran](/denominations-and-traditions/lutheran-christianity/), and [Reformed](/denominations-and-traditions/reformed-christianity/) lands for the offense of rebaptizing, and the memory of those martyrs remains central to the identity of the churches that descend from it.[^goertz-anabaptists][^snyder-anabaptist] The Anabaptist traditions are the churches that descend from this movement, chiefly the Mennonites, the Amish, and the Hutterites, together with groups of related origin such as the Church of the Brethren and the Brethren in Christ. They are known for baptizing believers who profess faith, for forming churches of committed disciples that stand apart from state power, for practicing mutual discipline and aid, and for a witness of nonviolence.[^snyder-anabaptist][^goertz-anabaptists] They number, by their own accounts, in the low millions across the world, and the larger part of the Mennonite family now lives outside Europe and North America.[^mwc-statistics] It rests on [Radical Reformation](/church-history/radical-reformation/) and on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
 
 ## Core Concepts
 
@@ -91,8 +91,6 @@ Anabaptist churches agree on the call to follow Jesus in daily life, on the bapt
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **1 Peter 2:21.** Christ's example, which believers are to follow.
 - **Acts 2:41.** Those who received the message were baptized.
 - **Matthew 18:15-17.** The steps of discipline in the church.
@@ -103,8 +101,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Radical Reformation](/church-history/radical-reformation/)
@@ -114,8 +110,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Mennonite Churches
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **History and theology**
 
@@ -128,6 +122,18 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Mennonite World Conference. [Membership, map and statistics](https://mwc-cmm.org/en/membership-map-and-statistics/).
+- Mennonite Church USA. [Confession of Faith in a Mennonite Perspective: Discipline in the Church](https://www.mennoniteusa.org/who-are-mennonites/what-we-believe/confession-of-faith/discipline-in-the-church/).
+- Mennonite Church USA. [Confession of Faith in a Mennonite Perspective: Foot Washing](https://www.mennoniteusa.org/who-are-mennonites/what-we-believe/confession-of-faith/foot-washing/).
+- Young Center for Anabaptist and Pietist Studies, Elizabethtown College. [Amish diversity](https://groups.etown.edu/amishstudies/social-organization/diversity/).
+- Legal Information Institute, Cornell Law School. [Wisconsin v. Yoder, 406 U.S. 205 (1972)](https://www.law.cornell.edu/supremecourt/text/406/205).
+- Independence Hall Association. [Germantown: the Mennonites](https://www.ushistory.org/germantown/upper/mennonite.htm).
+- Goshen College, Mennonite Historical Library. [The Anabaptist Vision](https://www.goshen.edu/facilities/mennonite-historical-library/the-anabaptist-vision/).
+- Mennonite World Conference. [Interchurch Relations](https://mwc-cmm.org/en/interchurch-dialogue/).
+- Mennonite Church USA. [Mennonite Women's History Timeline](https://www.mennoniteusa.org/mennonite-womens-history-timeline/).
 
 [^snyder-anabaptist]: Snyder, C. Arnold. *Anabaptist History and Theology: An Introduction*. Kitchener, ON: Pandora Press, 1995.
 [^goertz-anabaptists]: Goertz, Hans-Jürgen. *The Anabaptists*. London: Routledge, 1996.

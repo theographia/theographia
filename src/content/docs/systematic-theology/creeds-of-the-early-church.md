@@ -95,7 +95,7 @@ The churches agree that the early creeds summarize the faith received from the a
 
 ## Key Scripture References
 
-The passages below are among those most often cited in discussions of the early confessions of faith. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in discussions of the early confessions of faith.
 
 - **1 Corinthians 15:3-4.** An early summary of the gospel, received and handed on.
 - **Romans 10:9.** The confession "Jesus is Lord."
@@ -106,8 +106,6 @@ The passages below are among those most often cited in discussions of the early 
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Trinity](/systematic-theology/trinity/)
 - [Christology](/systematic-theology/christology/)
@@ -117,8 +115,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Apostles' Creed
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Texts and collections of the creeds**
 
@@ -141,6 +137,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 
 [^rufinus-creed]: Rufinus of Aquileia. A Commentary on the Apostles' Creed (Nicene and Post-Nicene Fathers, 2nd series, vol. 3; Christian Classics Ethereal Library).
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.

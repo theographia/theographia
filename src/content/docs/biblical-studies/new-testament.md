@@ -91,7 +91,7 @@ Christians and scholars agree that the New Testament is a collection of twenty-s
 
 ## Key Scripture References
 
-The passages below are among those most often cited about the composition and purpose of the New Testament. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited about the composition and purpose of the New Testament.
 
 - **Luke 1:1-4.** The purpose of the Gospel of Luke.
 - **John 20:30-31.** The purpose of the Gospel of John.
@@ -100,8 +100,6 @@ The passages below are among those most often cited about the composition and pu
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
@@ -109,8 +107,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [The Four Gospels](/biblical-studies/the-four-gospels/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Text, canon, and history**
 

@@ -12,7 +12,7 @@ Eschatology is the part of Christian theology that treats the last things: death
 
 Christians hold, in all the major traditions, that history is moving toward a goal that God will bring about, that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) will return, that the dead will be raised, and that God will judge the world and make all things new. They differ on the order and nature of these events, on the state of the dead before the resurrection, on the fate of those who do not believe, and on how to read the symbolic language of books such as Daniel and Revelation.
 
-This article describes the biblical hope, the traditional topics, and the main interpretations, and it presents the traditions on their own terms. It builds on [Christian Theology](/systematic-theology/christian-theology/) and the article on the [New Testament](/biblical-studies/new-testament/).
+This article describes the biblical hope, the traditional topics, and the main interpretations. It builds on [Christian Theology](/systematic-theology/christian-theology/) and the article on the [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -98,7 +98,7 @@ All the major traditions confess that Christ will return, that the dead will be 
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the last things. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the last things.
 
 - **Revelation 21:1-4.** A new heaven and new earth.
 - **1 Corinthians 15:26.** Death as the last enemy.
@@ -106,8 +106,6 @@ The passages below are among those most often cited in the doctrine of the last 
 - **Matthew 24:36.** The day and hour are known only to the Father.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Creation](/systematic-theology/creation/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
@@ -118,8 +116,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Second Coming of Christ
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

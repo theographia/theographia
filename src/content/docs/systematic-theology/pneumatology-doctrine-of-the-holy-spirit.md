@@ -81,7 +81,7 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 
 ## Key Scripture References
 
-The passages below are among those most often cited in the doctrine of the Holy Spirit. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in the doctrine of the Holy Spirit.
 
 - **Genesis 1:2.** The Spirit of God at creation.
 - **John 14:26.** The Advocate sent by the Father in the name of Jesus.
@@ -90,8 +90,6 @@ The passages below are among those most often cited in the doctrine of the Holy 
 - **1 Corinthians 12:4-7.** Varied gifts from the same Spirit for the common good.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Trinity](/systematic-theology/trinity/)
 - [Pentecostal and Charismatic Christianity](/denominations-and-traditions/pentecostal-and-charismatic-christianity/)
@@ -102,8 +100,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Filioque
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

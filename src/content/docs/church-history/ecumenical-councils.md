@@ -83,7 +83,7 @@ The churches agree that the early councils produced the statements of faith on w
 
 ## Key Scripture References
 
-The passages below are among those most often cited in discussion of councils. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in discussion of councils.
 
 - **Acts 15:28.** The decision of the council at Jerusalem.
 - **Matthew 18:20.** Christ's presence where two or three gather in his name.
@@ -91,8 +91,6 @@ The passages below are among those most often cited in discussion of councils. V
 - **Jude 1:3.** The faith entrusted once for all, the appeal of the councils to the apostolic teaching.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
@@ -104,8 +102,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - The Great Schism of 1054
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Primary texts and collections**
 

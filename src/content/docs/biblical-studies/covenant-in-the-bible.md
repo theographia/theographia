@@ -125,8 +125,6 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Genesis 9:8-17.** The covenant with Noah and the rainbow.
 - **Genesis 15 and 17.** The covenant with Abraham and circumcision.
 - **Exodus 19 to 24.** The covenant at Sinai.
@@ -140,8 +138,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 - [Pentateuch (Torah)](/biblical-studies/pentateuch-torah/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
@@ -151,8 +147,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Mosaic Covenant and Sinai
 
 ## Selected Bibliography
-
-The works below are standard introductions. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The covenants**
 
@@ -179,6 +173,11 @@ The works below are standard introductions. The general outline in this article 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
 
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford: Oxford University Press, 2014.
 [^dumbrell-covenant]: Dumbrell, William J. *Covenant and Creation: A Theology of the Old Testament Covenants*. Eugene, OR: Wipf & Stock, 2009.

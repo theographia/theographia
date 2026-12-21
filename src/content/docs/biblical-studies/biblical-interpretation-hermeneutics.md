@@ -107,7 +107,7 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 ## Key Scripture References
 
-The passages below are among those most often cited in discussions of interpretation. Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+The passages below are among those most often cited in discussions of interpretation.
 
 - **Luke 10:26.** Jesus asks how the lawyer reads the Law.
 - **Luke 24:27.** The risen Jesus interprets the Scriptures concerning himself.
@@ -118,8 +118,6 @@ The passages below are among those most often cited in discussions of interpreta
 
 ## Related Articles
 
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
-
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Biblical Theology](/systematic-theology/biblical-theology/)
@@ -127,8 +125,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
-
-The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Interpretation and method**
 

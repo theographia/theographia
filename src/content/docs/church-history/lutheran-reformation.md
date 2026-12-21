@@ -79,8 +79,6 @@ Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism
 
 ## Key Scripture References
 
-Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
-
 - **Matthew 4:17.** "Repent," the text of the first of the Ninety-Five Theses.
 - **Romans 1:16-17.** The gospel and the righteousness of God that comes by faith.
 - **Romans 3:20-28.** The law brings knowledge of sin; justification by faith apart from works.
@@ -89,8 +87,6 @@ Verses quoted in this article are from the Berean Standard Bible (BSB), which is
 - **1 Peter 2:9.** The royal priesthood, a text cited for the priesthood of all believers.
 
 ## Related Articles
-
-Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
@@ -102,8 +98,6 @@ Published articles are linked. The others are planned and are listed by title; t
 - Augsburg Confession
 
 ## Selected Bibliography
-
-The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Luther and the Lutheran movement**
 
@@ -124,6 +118,10 @@ The works below are standard introductions and primary texts for the topics abov
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+**Also cited in the notes**
+
+- Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
 
 [^lindberg-european]: Lindberg, Carter. *The European Reformations*. Oxford: Wiley-Blackwell, 2010.
 [^kolb-luther]: Kolb, Robert. *Martin Luther: Confessor of the Faith*. Oxford: Oxford University Press, 2009.
