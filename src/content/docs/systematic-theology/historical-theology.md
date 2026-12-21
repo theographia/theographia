@@ -66,7 +66,7 @@ Historical theology serves several purposes. It shows how the church's central t
 
 ## Historical Context
 
-**The discipline itself has a history.** Christian writers have always looked back at their predecessors. In the second to fourth centuries, writers such as Irenaeus and Eusebius collected the teachings and the records of earlier generations, and the fathers regularly appealed to the faith received from the apostles. After the Reformation, the churches wrote histories to show that their teaching was the faith of the early church, and Protestant and Catholic historians wrote competing accounts of the origins of the doctrines in dispute.[^chadwick-early][^odcc]
+**The discipline itself has a history.** Christian writers have looked back at their predecessors. In the second to fourth centuries, writers such as Irenaeus and Eusebius collected the teachings and the records of earlier generations, and the fathers regularly appealed to the faith received from the apostles. After the Reformation, the churches wrote histories to show that their teaching was the faith of the early church, and Protestant and Catholic historians wrote competing accounts of the origins of the doctrines in dispute.[^chadwick-early][^odcc]
 
 **The nineteenth and twentieth centuries.** The rise of critical history in the nineteenth century made the history of doctrine a distinct field. Newman wrote on the development of doctrine, and Harnack wrote a large history of dogma which argued that dogma was a Greek growth on the gospel. The twentieth century saw both critical and constructive work. Pelikan's multivolume history of the development of doctrine appeared from 1971, and scholars in the Catholic *ressourcement* movement and in the Orthodox revival of patristic study returned to the fathers as living sources for theology. Alister McGrath's textbook and similar works introduced the subject to students in seminaries and universities.[^pelikan-ct1][^mcgrath-historical-theology][^odcc]
 
@@ -109,7 +109,7 @@ Published articles are linked.
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Histories of doctrine**
 

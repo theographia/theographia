@@ -90,7 +90,7 @@ The traditions that hold to unconditional election say that this teaching protec
 
 **The [Middle Ages](/church-history/medieval-christianity/).** In the ninth century, the monk Gottschalk taught a double predestination and was condemned by church authorities. Thomas Aquinas treated predestination as part of providence and said that God wills the salvation of the elect and permits the failure of the reprobate. Medieval theologians disagreed over the role of merit and foreknowledge.[^odcc]
 
-**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/), in *The Bondage of the Will* (1525), argued against Erasmus that the human will is not free to turn to God. Calvin gave a large place to election in his *Institutes*, and the doctrine had a central role in Reformed theology. The Council of Trent, in its decree on [justification](/systematic-theology/justification/), rejected the teaching that only the predestined are justified and that anyone can be certain of being among the elect without a special revelation.[^calvin-inst-wjk][^book-of-concord]
+**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/), in *The Bondage of the Will* (1525), argued against Erasmus that the human will is not free to turn to God. Calvin gave a large place to election in his *Institutes*, and the doctrine had a central role in Reformed theology. The Council of Trent, in its decree on [justification](/systematic-theology/justification/), rejected the teaching that only the predestined are justified and that anyone can be certain of being among the elect without a [special revelation](/systematic-theology/general-and-special-revelation/).[^calvin-inst-wjk][^book-of-concord]
 
 **Calvinists and Arminians.** Arminius, a professor at Leiden who died in 1609, questioned the teaching of the Reformed churches on predestination. After his death, his followers, the Remonstrants, set out their views in 1610, and the Synod of Dort, which met in the Netherlands in 1618-1619 with delegates from several Reformed churches, rejected them and issued the Canons of Dort. In England, the Wesleyan revival of the eighteenth century divided evangelicals into Calvinist and Arminian camps, a division that has continued.[^odcc]
 
@@ -120,7 +120,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

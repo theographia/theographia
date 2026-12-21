@@ -123,7 +123,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and reference works. The general outline in this article rests on the consensus of these works, and where scholars disagree the article says so; chapter and page references are not given.
+The works below are standard introductions and reference works. The general outline in this article draws on these works, and where scholars disagree the article says so; chapter and page references are not given.
 
 **The prophets and their books**
 

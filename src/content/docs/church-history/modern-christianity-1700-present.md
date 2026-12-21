@@ -52,7 +52,7 @@ The American and French revolutions changed the relation of church and state. Th
 
 The Catholic Church lost much of its political power in Europe in the age of revolution. Pope Pius IX lost the Papal States to the new Italian kingdom in 1870, and the First Vatican Council, held in 1869 and 1870, defined the authority of the pope, including the teaching that the pope is infallible when he speaks ex cathedra, that is, when he defines a doctrine of faith or morals for the whole church under certain conditions. The nineteenth century also saw a Catholic revival of devotion and the founding of many new missionary and teaching orders. Catholic social teaching began with Pope Leo XIII's encyclical *Rerum Novarum* (1891), on the condition of workers.[^odcc]
 
-The Second Vatican Council (1962-1965), called by Pope John XXIII, was the largest event of Catholic life in the twentieth century. It allowed the Mass to be celebrated in the local languages, encouraged the reading of Scripture, as in the Constitution on Divine Revelation, *Dei Verbum*, and the active part of the laity in the church, and affirmed religious liberty. Its Decree on Ecumenism, *Unitatis Redintegratio*, encouraged dialogue with other Christians, and the council's declaration *Nostra Aetate* changed the church's way of speaking about the Jews and other religions. The interpretation of the council, and the pace of change after it, has been a subject of continuing debate among Catholics.[^odcc]
+The Second Vatican Council (1962-1965), called by Pope John XXIII, was a major event of Catholic life in the twentieth century. It allowed the Mass to be celebrated in the local languages, encouraged the reading of Scripture, as in the Constitution on Divine Revelation, *Dei Verbum*, and the active part of the laity in the church, and affirmed religious liberty. Its Decree on Ecumenism, *Unitatis Redintegratio*, encouraged dialogue with other Christians, and the council's declaration *Nostra Aetate* changed the church's way of speaking about the Jews and other religions. The interpretation of the council, and the pace of change after it, has been a subject of continuing debate among Catholics.[^odcc]
 
 ### The Orthodox churches
 
@@ -68,7 +68,7 @@ Pentecostalism began in the early twentieth century, with its roots in the holin
 >
 > Acts 2:4 (BSB)
 
-The movement, together with the charismatic renewal that brought similar practices into Catholic and older Protestant churches from the 1960s, became one of the fastest-growing forms of Christianity. See also Pneumatology (Doctrine of the Holy Spirit).
+The movement, together with the charismatic renewal that brought similar practices into Catholic and older Protestant churches from the 1960s, became a rapidly growing form of Christianity. See also Pneumatology (Doctrine of the Holy Spirit).
 
 ### Wars, totalitarianism, and ecumenism
 
@@ -105,7 +105,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard histories and primary texts. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard histories and primary texts. The general outline in this article draws on these works; chapter and page references are not given.
 
 **General histories**
 

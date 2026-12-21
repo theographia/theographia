@@ -6,7 +6,7 @@ id: "THG-0587"
 
 ## Quick Summary
 
-Paul, also called Saul, was a Jew from Tarsus in Asia Minor who was trained as a Pharisee and at first opposed the followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). After an experience that he understood as the appearance of the risen Jesus, he became an apostle and carried the message about Jesus to non-Jewish peoples around the eastern Mediterranean. He founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are accepted by nearly all scholars as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the [New Testament](/biblical-studies/new-testament/).[^dunn-paul][^fredriksen-paul][^wright-paul]
+Paul, also called Saul, was a Jew from Tarsus in Asia Minor who was trained as a Pharisee and at first opposed the followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). After an experience that he understood as the appearance of the risen Jesus, he became an apostle and carried the message about Jesus to non-Jewish peoples around the eastern Mediterranean. He founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are widely accepted as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the [New Testament](/biblical-studies/new-testament/).[^dunn-paul][^fredriksen-paul][^wright-paul]
 
 This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and New Testament, and it presents each tradition's reading on its own terms while separating what the churches teach from what historians can show.
 
@@ -96,7 +96,7 @@ How Paul has been understood has changed over time, and the main readings are no
 
 ### Disputed questions
 
-1. **Which letters are by Paul?** Seven are accepted by almost all scholars, three are debated, and most critical scholars regard the pastoral letters as written after his death.
+1. **Which letters are by Paul?** Seven are widely accepted, three are debated, and many critical scholars regard the pastoral letters as written after his death.
 2. **Conversion or call?** Whether Paul's experience should be called a conversion, and what changed in his understanding of the law, is debated.
 3. **What does justification mean?** Whether it is a declaration, a making righteous, or a statement about membership in God's people has divided the churches and scholars.
 4. **Paul and women.** Passages that speak of the roles of women, such as 1 Corinthians 14:34-35, are read differently by traditions and scholars, and some scholars regard some of them as later additions or as limited to their setting. Paul also names women as co-workers and leaders, as in Romans 16.
@@ -140,7 +140,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and studies for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and studies for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Biography**
 

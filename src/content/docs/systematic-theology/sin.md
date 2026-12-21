@@ -77,7 +77,7 @@ These descriptions are not exclusive, and many theologians use several of them.
 
 ### Social and structural sin
 
-Christians have always known that sin is more than a private matter. In the twentieth century, the teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the work of theologians gave more attention to the ways in which sin is built into the structures of society, such as laws, economic systems, and cultures that damage people. The Social Gospel movement, led by Walter Rauschenbusch, and the liberation theologies of Latin America and elsewhere made this a major theme, and Pope John Paul II used the phrase "structures of sin" in his 1987 encyclical *Sollicitudo rei socialis*. Theologians differ on how this language should be used, and some warn that it can reduce the responsibility of individuals. Others hold that without it much of the Bible's concern with injustice cannot be understood.
+Christians have long held that sin is more than a private matter. In the twentieth century, the teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the work of theologians gave more attention to the ways in which sin is built into the structures of society, such as laws, economic systems, and cultures that damage people. The Social Gospel movement, led by Walter Rauschenbusch, and the liberation theologies of Latin America and elsewhere made this a major theme, and Pope John Paul II used the phrase "structures of sin" in his 1987 encyclical *Sollicitudo rei socialis*. Theologians differ on how this language should be used, and some warn that it can reduce the responsibility of individuals. Others hold that without it much of the Bible's concern with injustice cannot be understood.
 
 ### The consequences of sin and its forgiveness
 
@@ -139,7 +139,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 

@@ -36,7 +36,7 @@ A third text, Acts 3:21, speaks of "the restoration of all things." Several rest
 
 The word describes a family of ideas and not a single doctrine. Three questions help to distinguish the groups.
 
-- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of [baptism](/systematic-theology/sacraments-and-ordinances/), the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Some speak of a complete "apostasy" in which the true church disappeared, and others of a gradual corruption in which faithful believers always remained.
+- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of [baptism](/systematic-theology/sacraments-and-ordinances/), the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Some speak of a complete "apostasy" in which the true church disappeared, and others of a gradual corruption in which faithful believers remained.
 - **What is the standard?** Some groups hold that the standard is the New Testament, read as a pattern for the church. Others hold that the original church can be restored only by new [revelation](/systematic-theology/revelation/) and new authority.
 - **How is it restored?** Some seek to reform existing churches, some to unite divided churches in a common return to [Scripture](/systematic-theology/scripture-and-its-authority/), and some to establish a new church understood as the restored original.
 
@@ -73,13 +73,13 @@ Other Christians have answered differently. Most [Catholic](/denominations-and-t
 
 ### Jehovah's Witnesses
 
-Jehovah's Witnesses trace their origins to the Bible Student movement that began in the 1870s around Charles Taze Russell in Pennsylvania, and they took their present name in 1931. They teach that the church fell away from first-century belief and practice, and that God has progressively made the true understanding of the Bible clear through their organization. Among their teachings are that the doctrine of the Trinity is not biblical, that Jesus is God's Son and first creation, subordinate to Jehovah and not God Almighty, and that the divine name Jehovah should be used. Their practice includes door-to-door preaching, the refusal of military service, and the refusal of blood transfusions. They use their own translation of the Bible. Other Christian churches do not generally regard their teaching about Christ as agreeing with the creeds, while Witnesses regard their beliefs as a return to the Bible.[^penton-apocalypse]
+Jehovah's Witnesses trace their origins to the Bible Student movement that began in the 1870s around Charles Taze Russell in Pennsylvania, and they took their present name in 1931. They teach that the church fell away from first-century belief and practice, and that God has progressively made the true understanding of the Bible clear through their organization. They apply the phrase "faithful and discreet slave" (Matthew 24:45) to those whom Christ has appointed to give spiritual instruction to his followers, and in the organization's current teaching, set out in The Watchtower in 2013, this role is a small group of anointed men, identified with the Governing Body, who prepare spiritual instruction for the worldwide body, and Jesus is said to have appointed them in 1919.[^watchtower-2013-slave] Among their teachings are that the doctrine of the Trinity is not biblical, that Jesus is God's Son and first creation, subordinate to Jehovah and not God Almighty, and that the divine name Jehovah should be used. Their practice includes door-to-door preaching, the refusal of military service, and the refusal of blood transfusions. They use their own translation of the Bible. Other Christian churches do not generally regard their teaching about Christ as agreeing with the creeds, while Witnesses regard their beliefs as a return to the Bible.[^penton-apocalypse]
 
 ### Other movements
 
 Several other groups are sometimes placed in this family, though writers differ about whether the term fits them well.
 
-- **Seventh-day Adventists**, who came out of the Millerite expectation of Christ's return in the 1840s, hold that the Sabbath is the seventh day, and many describe themselves as restoring neglected biblical truths. Early Adventist leaders were largely non-Trinitarian, but the church has been formally Trinitarian since the twentieth century, and many scholars place them with Protestants or evangelicals.
+- **Seventh-day Adventists**, who came out of the Millerite expectation of Christ's return in the 1840s, hold that the Sabbath is the seventh day, and many describe themselves as restoring neglected biblical truths. Several early Adventist leaders, among them Joseph Bates and James White, rejected the Trinity, but the church came to Trinitarian doctrine gradually over several decades of the twentieth century, with a statement of beliefs in 1931 and the Fundamental Beliefs voted in 1980 expressing it, and many scholars place the Adventists with Protestants or evangelicals.[^abri-trinity-sda]
 - **[Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic Christians.** Many Pentecostals, though not all charismatics, speak of the restoration of the gifts of the Spirit seen in the New Testament, as in the day of Pentecost, when the believers were "filled with the Holy Spirit" and spoke in other tongues. The article on Pentecostal and Charismatic Christianity describes this tradition.
 
   > And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
@@ -145,7 +145,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and histories for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and histories for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **The Stone-Campbell movement**
 
@@ -186,3 +186,5 @@ The works below are standard introductions and histories for the topics above. T
 [^anderson-pentecostalism]: Anderson, Allan. *An Introduction to Pentecostalism: Global Charismatic Christianity*. Cambridge: Cambridge University Press, 2004.
 [^plymouth-brethren-enc]: Encyclopedia.com. [Plymouth Brethren](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/plymouth-brethren).
 [^ebsco-restorationism]: EBSCO Research Starters. [Restorationism](https://www.ebsco.com/research-starters/religion-and-philosophy/restorationism/).
+[^abri-trinity-sda]: Biblical Research Institute, General Conference of Seventh-day Adventists. [The Trinity in Seventh-day Adventist history](https://adventistbiblicalresearch.org/articles/the-trinity-in-seventh-day-adventist-history).
+[^watchtower-2013-slave]: Watch Tower Bible and Tract Society. [Who really is the faithful and discreet slave?](https://www.jw.org/en/library/magazines/w20130715/who-is-faithful-discreet-slave/) *The Watchtower*, 15 July 2013.

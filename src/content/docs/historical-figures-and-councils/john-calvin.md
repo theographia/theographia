@@ -20,7 +20,7 @@ Calvin left the *Institutes*, commentaries on most books of the Bible, sermons p
 
 ### Life to 1536
 
-Calvin was born on 10 July 1509 in Noyon in Picardy, in northern France. His father worked in the service of the cathedral chapter and the bishop. He was sent to Paris as a boy to study the arts, intended for a career in the church, and then, at his father's wish, he studied law at Orléans and Bourges. He was drawn to the humanist scholarship of the day, with its return to the ancient sources and languages, and in 1532 he published a commentary on a work of the Roman writer Seneca.[^gordon-calvin][^mcgrath-calvin-life]
+Calvin was born on 10 July 1509 in Noyon in Picardy, in northern France. His father worked in the service of the cathedral chapter and the bishop. He was sent to Paris as a boy to study the arts, intended for a career in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and then, at his father's wish, he studied law at Orléans and Bourges. He was drawn to the humanist scholarship of the day, with its return to the ancient sources and languages, and in 1532 he published a commentary on a work of the Roman writer Seneca.[^gordon-calvin][^mcgrath-calvin-life]
 
 At some point in these years, probably in 1533 or 1534, he turned to the reforming cause. Looking back in 1557, he wrote that God had by a sudden conversion brought his mind to a teachable state. Historians are not agreed on the date, nor on how sudden or complete the change was.[^gordon-calvin][^selderhuis-calvin] Protestants were by then under pressure in France, and after the Affair of the Placards in October 1534, when posters attacking the Mass were put up in Paris and other cities, persecution grew. Calvin left France and settled for a time in Basel.
 
@@ -36,7 +36,7 @@ The Genevan council, now seeking his return, asked him to come back in 1540. He 
 
 ### Calvin's Geneva
 
-Soon after his return the city adopted the *Ecclesiastical Ordinances* (1541), which set out four offices in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/): pastors, teachers, elders, and deacons. The pastors and elders met as the Consistory, which oversaw the conduct of the citizens through admonition and, in the last resort, exclusion from the Supper. The Consistory dealt with matters such as absence from church, quarrels, sexual conduct, and superstition. It was a church court, not a civil one, and serious crimes went to the city's magistrates.[^gordon-calvin][^benedict-purely]
+Soon after his return the city adopted the *Ecclesiastical Ordinances* (1541), which set out four offices in the church: pastors, teachers, elders, and deacons. The pastors and elders met as the Consistory, which oversaw the conduct of the citizens through admonition and, in the last resort, exclusion from the Supper. The Consistory dealt with matters such as absence from church, quarrels, sexual conduct, and superstition. It was a church court, not a civil one, and serious crimes went to the city's magistrates.[^gordon-calvin][^benedict-purely]
 
 The Consistory and Calvin's authority were bitterly contested for fourteen years. Many of the old Genevan families resented the growing number of French refugees and the power of the ministers, and in the 1540s and early 1550s the opposition, which Calvin called "Libertines," was strong. After the failure of its leaders in 1555, Calvin's supporters held the council. In this decade several people were banished, and some were executed, in disputes over religion and morals.[^gordon-calvin]
 
@@ -135,7 +135,7 @@ Published articles are linked.
 
 ## Selected Bibliography
 
-The works below are standard biographies, studies, and primary texts for the topics above. The outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard biographies, studies, and primary texts for the topics above. The outline in this article draws on these works; chapter and page references are not given.
 
 **Biographies and studies**
 

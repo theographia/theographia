@@ -10,7 +10,7 @@ The four Gospels, Matthew, Mark, Luke, and John, open the [New Testament](/bibli
 
 The four Gospels are alike and unlike. Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
 
-Christians receive all four as [Scripture](/systematic-theology/scripture-and-its-authority/), and they have never been combined into one in the church's canon. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
+Christians receive all four as [Scripture](/systematic-theology/scripture-and-its-authority/), and the church's canon keeps them as four separate books. This article describes what the Gospels are, how they relate, and the principal questions about their origin and use. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
 
 ## Core Concepts
 
@@ -47,7 +47,7 @@ The last verse of John acknowledges that no Gospel records everything:
 Each Gospel has its own emphases, and the summaries below describe commonly noted features, not complete accounts.
 
 - **Mark** is the shortest and moves quickly, with a strong focus on Jesus's deeds and on his suffering and death. It presents Jesus as the Son of God whose identity is understood only gradually.
-- **Matthew** is arranged around five major discourses, including the Sermon on the Mount, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
+- **Matthew** is often seen as arranged around five major discourses, including the Sermon on the Mount, and it stresses that Jesus fulfills the Law and the Prophets. It is addressed to a community that is closely concerned with its Jewish heritage.
 - **Luke** is the first of two volumes, the second being the [book of Acts](/biblical-studies/acts-of-the-apostles/). It gives particular attention to the poor and outcasts, to prayer, and to the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), and it presents the story of Jesus as the center of a wider history of [salvation](/systematic-theology/salvation-soteriology/).
 - **John** begins with a prologue on the Word who was with God, and it contains long discourses and a series of signs, together with sayings in which Jesus speaks of himself in the first person. It does not include the parables that are so prominent in the Synoptics.
 
@@ -55,7 +55,7 @@ Each Gospel has its own emphases, and the summaries below describe commonly note
 
 The similarities and differences among Matthew, Mark, and Luke raise what is called the *Synoptic problem*. The main proposals are as follows.
 
-- **Markan priority.** Mark was written first, and Matthew and Luke used it. This is the most widely held view among scholars.
+- **Markan priority.** Mark was written first, and Matthew and Luke used it. This is the most widely held view among critical scholars. Many [early church](/church-history/early-christianity-first-third-centuries/) writers, by contrast, held that Matthew was written first, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and conservative scholars still do.
 - **The Two-Source Hypothesis.** In addition to Mark, Matthew and Luke drew on a collection of sayings, usually called "Q," that is no longer extant. Some scholars modify this theory, and others reject Q.[^odcc]
 - **Other proposals.** Some argue that Matthew was first and Luke used Matthew, with Mark an abbreviation of both, and others have proposed further solutions. The question is still debated.
 
@@ -63,11 +63,11 @@ The relation of John to the Synoptics is also discussed. Some scholars hold that
 
 ### Authorship, date, and setting
 
-The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many scholars find these attributions plausible for some books and uncertain for others, and some propose different settings and authors. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
+The books do not name their authors within the text, and the titles "According to Matthew," and so on, were attached early. [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Scholars differ on these attributions. Many regard those to Mark and Luke as possible, many critical scholars doubt that Matthew and John were written by apostles, and others, especially in traditional and conservative scholarship, defend the traditional authors; some propose different authors and settings. Dates proposed by scholars generally range from about the 60s to the 90s of the first century, with the Gospel of John usually dated last, though some argue for earlier or later dates and there is discussion of each book. Scholars also differ over the communities for which each was written.[^odcc]
 
 ### Oral tradition and sources
 
-Most scholars hold that the stories and sayings of Jesus were told orally in the [early church](/church-history/early-christianity-first-third-centuries/) before they were written down, and that the evangelists drew on oral and written sources and shaped them for their purposes. Some stress the role of eyewitnesses in this process, and others stress the shaping done by communities. Luke refers to earlier accounts and eyewitnesses in his prologue.
+Many scholars hold that the stories and sayings of Jesus were told orally in the early church before they were written down, and that the evangelists drew on oral and written sources and shaped them for their purposes. Some stress the role of eyewitnesses in this process, and others stress the shaping done by communities. Luke refers to earlier accounts and eyewitnesses in his prologue.
 
 ### The Gospels as historical sources
 
@@ -116,7 +116,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and reference works for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and reference works for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Text, canon, and history**
 

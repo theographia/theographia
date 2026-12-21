@@ -109,7 +109,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and reference works for the topics above. Claims in this article about the history of the field and the range of methods rest on the general consensus of these works; chapter and page references are not given.
+The works below are standard introductions and reference works for the topics above. Claims in this article about the history of the field and the range of methods rest on views widely held in these works; chapter and page references are not given.
 
 **Textual history and canon**
 

@@ -98,7 +98,7 @@ When he returned to Wittenberg in 1522 to stop radical changes that others had b
 
 **The late medieval church.** At the end of the fifteenth century, the church in Europe was marked by widespread piety, by concern for the dead and for the fate of the soul, by calls for reform of the clergy, and by a trade in indulgences that many found troubling. The invention of printing made it possible for ideas to spread quickly, and humanist scholars were turning to the original texts of Scripture and the Fathers (see Medieval Christianity).[^macculloch-reformation][^lindberg-european]
 
-**The empire.** Germany was part of the Holy Roman Empire, a loose union of princes and cities under an emperor. Frederick the Wise of Saxony, who founded the University of Wittenberg, protected Luther, and several princes and cities later adopted his reform. Charles V, who became emperor in 1519, was bound to the Catholic church and was occupied with wars, and he could not suppress the movement. The Peace of Augsburg (1555) recognized the Lutheran church within the empire.[^lindberg-european][^gritsch-lutheranism]
+**The empire.** Germany was part of the Holy Roman Empire, a loose union of princes and cities under an emperor. Frederick the Wise of Saxony, who founded the University of Wittenberg, protected Luther, and several princes and cities later adopted his reform. Charles V, who became emperor in 1519, was bound to the Catholic church and was occupied with wars, and he could not suppress the movement. The Peace of Augsburg (1555) allowed the rulers of the imperial territories to choose between the Catholic church and the Lutheran confession of Augsburg for their lands, with a right of emigration for subjects of the other confession; it did not extend to Reformed Protestants or Anabaptists.[^lindberg-european][^gritsch-lutheranism]
 
 **After Luther.** Luther died on 18 February 1546 in Eisleben, the town of his birth, while on a journey to settle a dispute between noblemen. His colleague Philipp Melanchthon, who wrote the Augsburg Confession of 1530, and others continued his work, and the *Book of Concord* of 1580 became the collected confessional standard of most Lutheran churches. The reform spread to Scandinavia, the Baltic lands, and later North America and the wider world. The five hundredth anniversary of 1517, in 2017, was marked by Lutherans and Catholics together, including a joint service at Lund in 2016 (see [Protestant Reformation](/church-history/protestant-reformation/) and [Lutheran Christianity](/denominations-and-traditions/lutheran-christianity/)).[^gritsch-lutheranism][^book-of-concord]
 
@@ -128,7 +128,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard biographies and studies for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard biographies and studies for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Biography**
 

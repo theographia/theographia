@@ -6,7 +6,7 @@ id: "THG-0504"
 
 ## Quick Summary
 
-The Catholic Church is the largest Christian communion, with well over a billion baptized members. It understands itself as [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) founded on the apostles, governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc][^odcc]
+The Catholic Church is the largest Christian communion, with, by its own count, well over a billion baptized members. It understands itself as [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) founded on the apostles, governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc][^odcc]
 
 Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-and-ordinances/), above all the Eucharist, which is celebrated at Mass. Its teaching is drawn from [Scripture](/systematic-theology/scripture-and-its-authority/) and from apostolic tradition, as interpreted by the teaching office of the church, called the Magisterium, and it is set out in the *Catechism of the Catholic Church*. This article describes how the Catholic Church understands itself, its main teachings and practices, its structure, and its history, and it notes the points on which other Christians differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -117,7 +117,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Catholic teaching and documents**
 

@@ -32,7 +32,7 @@ The [New Testament](/biblical-studies/new-testament/) contains short confessions
 >
 > 1 Corinthians 15:3-4 (BSB)
 
-Most scholars regard the language of "received" and "passed on" as the language of tradition, which shows that a fixed summary of the gospel was already in use within a few decades of the death of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). Other short confessions are also found in Paul:
+Many scholars regard the language of "received" and "passed on" as the language of tradition, which shows that a fixed summary of the gospel was already in use within a few decades of the death of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). Other short confessions are also found in Paul:
 
 > that if you confess with your mouth, “Jesus is Lord,” and believe in your heart that God raised Him from the dead, you will be saved.
 >
@@ -122,7 +122,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Texts and collections of the creeds**
 

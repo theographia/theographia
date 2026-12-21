@@ -64,7 +64,7 @@ The major traditions have given different answers.
 
 ### Grace and works
 
-The question of whether salvation is by grace or by works is central to the [Protestant](/denominations-and-traditions/protestant-christianity/) and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). In 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.
+The question of whether salvation is by grace or by works is central to the [Protestant](/denominations-and-traditions/protestant-christianity/) and Catholic divide, and many dialogues have addressed it. The New Testament speaks of salvation by grace through faith, as in the texts above, and also of judgment according to works and of faith that shows itself in action. The church has taught that good works are the fruit and not the cause of grace, and the traditions differ on how works are related to final salvation, as explained in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). In 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification that stated a shared understanding of the basic truths of the doctrine of justification, while noting that some differences of expression and emphasis remain.[^lwf-jddj][^jddj-pccu]
 
 ### Grace and the church
 
@@ -108,7 +108,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Systematic treatments**
 
@@ -140,3 +140,5 @@ The works below are standard introductions and primary texts for the topics abov
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
+[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).

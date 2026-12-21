@@ -66,11 +66,13 @@ Scholars differ on how these texts should be read, for example on whether the ea
 In the first centuries, various proposals were judged to fail to hold together the full divinity and full humanity of Christ. The summaries below follow how the church's teachers described them, and historians debate how closely these descriptions match the views of the people involved.
 
 - **Docetism.** Christ only appeared to be human.
-- **Ebionism** and adoptionism. Christ was a mere man who was adopted by God or given divine power.
+- **Ebionism.** The name given by early Christian writers to Jewish Christian groups said to regard Jesus as the human Messiah, born in the ordinary way, who was chosen by God for his obedience to the Law. Our knowledge of them comes mostly from their opponents, and scholars debate how uniform they were.
+- **Adoptionism** (also called dynamic monarchianism). The view, associated with figures such as Theodotus of Byzantium and [Paul](/historical-figures-and-councils/paul-the-apostle/) of Samosata, that Jesus was a man on whom God's power or Spirit came, so that he was in some sense adopted as Son. It is distinct from Ebionism, and from the later Spanish adoptionism of the eighth century, which spoke of Christ as Son of God by adoption in his humanity.
 - **Arianism.** The Son is a creature, though the highest, and was not eternally God.
 - **Apollinarianism.** Christ had a human body and a lower (animal) soul, but the divine Word took the place of the rational human mind.[^kelly-ecd]
 - **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
-- **Monophysitism** or Eutychianism. The divine and human natures were so mixed that Christ has a single nature, which is neither fully divine nor fully human.
+- **Eutychianism.** Eutyches, a monk of Constantinople, was condemned in 448 and 451 for teaching, as his opponents understood him, that after the union Christ has one nature, and that his humanity is not of the same kind as ours, being absorbed into or transformed by the divinity. Scholars debate how far he held what was charged.
+- **Monophysitism** is the label that Chalcedonian writers gave to those who spoke of a single nature in Christ. It should not be applied without qualification to the Oriental Orthodox churches, which prefer the term *miaphysite*. They confess that Christ is fully divine and fully human, with a human nature and soul, united in one incarnate nature without mixture, confusion, or change, and they reject Eutyches.
 
 ### The councils
 
@@ -100,7 +102,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 ## Historical Context
 
-**The New Testament and the second century.** The earliest Christians worshiped Jesus and confessed him as Lord. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
+**The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with Alexandria and Antioch, emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
@@ -130,7 +132,7 @@ Published articles are linked. The others are planned and are listed by title; t
 
 ## Selected Bibliography
 
-The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+The works below are standard introductions and primary texts for the topics above. The general outline in this article draws on these works; chapter and page references are not given.
 
 **Doctrine and history**
 
