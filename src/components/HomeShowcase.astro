@@ -1,0 +1,154 @@
+---
+// Home page extras: picture ribbon, division pictures, featured article, Did you know, dates.
+// Every picture comes from src/data/article-images.json (public domain, already checked).
+import { DIVISIONS, getPublished, loadImages, loadIndex } from '../lib/encyclopedia';
+
+const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates';
+const images = loadImages();
+const index = loadIndex();
+const published = await getPublished();
+const idOf = (title: string) => index.find((r) => r.title === title)?.id;
+const withPictures = published
+	.map((p) => {
+		const id = idOf(p.title);
+		const img = id ? images[id] : undefined;
+		return img ? { ...p, id, img } : null;
+	})
+	.filter((x): x is NonNullable<typeof x> => x !== null);
+const src = (f: string) => `/images/articles/${f}`;
+
+const ribbonIds = ['THG-0430', 'THG-0338', 'THG-0046', 'THG-0246', 'THG-0003', 'THG-0191'];
+const ribbon = ribbonIds.map((id) => ({ id, img: images[id], p: withPictures.find((w) => w.id === id) })).filter((r) => r.img);
+
+const divisionPictures: Record<string, string> = {
+	'biblical-studies': 'THG-0338',
+	'systematic-theology': 'THG-0046',
+	'church-history': 'THG-0246',
+	'historical-figures-and-councils': 'THG-0436',
+	'apologetics-and-philosophy': 'THG-0001',
+	'denominations-and-traditions': 'THG-0503',
+};
+const divisionText: Record<string, string> = {
+	'biblical-studies': 'The texts, their languages, and the methods used to read them.',
+	'systematic-theology': 'The doctrines of the church, set out in order.',
+	'church-history': 'From the apostolic age to the global church today.',
+	'historical-figures-and-councils': 'The people and gatherings that shaped Christian belief.',
+	'apologetics-and-philosophy': 'Reasoned questions about faith, evil, and knowledge of God.',
+	'denominations-and-traditions': 'The major churches and traditions, described fairly in their own terms.',
+};
+
+// Dates that the published articles themselves state (checked against the article text).
+const dates = [
+	{ m: 10, d: 31, label: '31 October 1517', text: 'Martin Luther’s ninety-five propositions on indulgences, traditionally dated to this day.', title: 'Protestant Reformation' },
+	{ m: 4, d: 8, label: '8 April 1546', text: 'The Council of Trent’s fourth session lists the books it receives as sacred and canonical.', title: 'Catholic Reformation and Council of Trent' },
+	{ m: 12, d: 4, label: '4 December 1563', text: 'The Council of Trent closes.', title: 'Catholic Reformation and Council of Trent' },
+].map((x) => ({ ...x, url: published.find((p) => p.title === x.title)?.url }));
+
+const clip = (t: string, n = 150) => {
+	if (t.length <= n) return t;
+	const cut = t.slice(0, n).replace(/\s+\S*$/, '').replace(/[,;:]$/, '');
+	return cut + '…';
+};
+const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, description: clip(w.description), file: w.img.file, caption: w.img.caption }));
+---
+
+{part === 'ribbon' && (
+	<div class="theo-ribbon" role="group" aria-label="Pictures from the articles">
+		{ribbon.map((r) => (
+			<a href={r.p?.url ?? '/all-articles/'} title={r.img.caption}>
+				<img src={src(r.img.file)} alt={r.img.caption} loading="eager" />
+			</a>
+		))}
+	</div>
+)}
+
+{part === 'divisions' && (
+	<div class="theo-div-grid">
+		{DIVISIONS.map((d, i) => {
+			const img = images[divisionPictures[d.slug]];
+			return (
+				<a class="theo-div-card" href={`/${d.slug}/`}>
+					{img && <img src={src(img.file)} alt={img.caption} loading="lazy" />}
+					<span class="theo-div-text">
+						<strong>{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}. {d.label}</strong>
+						<span>{divisionText[d.slug]}</span>
+					</span>
+				</a>
+			);
+		})}
+	</div>
+)}
+
+{part === 'featured' && (
+	<div class="theo-feature-wrap">
+		<div class="theo-box">
+			<h2>Featured article</h2>
+			<div id="theo-featured" class="theo-featured">
+				{candidates[0] && (
+					<>
+						<a href={candidates[0].url}><img src={src(candidates[0].file)} alt={candidates[0].caption} /></a>
+						<div>
+							<p><strong><a href={candidates[0].url}>{candidates[0].title}</a></strong></p>
+							<p>{candidates[0].description}</p>
+							<p class="theo-small"><a href={candidates[0].url}>Read the article</a></p>
+						</div>
+					</>
+				)}
+			</div>
+		</div>
+		<div class="theo-box">
+			<h2>Did you know</h2>
+			<ul id="theo-dyk">
+				{candidates.slice(1, 4).map((c) => (
+					<li><a href={c.url}>{c.title}</a>: {c.description}</li>
+				))}
+			</ul>
+		</div>
+		<script type="application/json" id="theo-candidates" set:html={JSON.stringify(candidates)} />
+		<script is:inline>
+			(function () {
+				try {
+					var c = JSON.parse(document.getElementById('theo-candidates').textContent);
+					if (c.length < 2) return;
+					var day = Math.floor(Date.now() / 86400000);
+					var f = c[day % c.length];
+					var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); };
+					document.getElementById('theo-featured').innerHTML =
+						'<a href="' + esc(f.url) + '"><img src="/images/articles/' + esc(f.file) + '" alt="' + esc(f.caption) + '"></a>' +
+						'<div><p><strong><a href="' + esc(f.url) + '">' + esc(f.title) + '</a></strong></p><p>' + esc(f.description) +
+						'</p><p class="theo-small"><a href="' + esc(f.url) + '">Read the article</a></p></div>';
+					var html = '';
+					for (var i = 1; i <= 3; i++) {
+						var x = c[(day * 3 + i + 7) % c.length];
+						html += '<li><a href="' + esc(x.url) + '">' + esc(x.title) + '</a>: ' + esc(x.description) + '</li>';
+					}
+					document.getElementById('theo-dyk').innerHTML = html;
+				} catch (e) {}
+			})();
+		</script>
+	</div>
+)}
+
+{part === 'dates' && (
+	<div class="theo-box theo-box-wide">
+		<h2>On this day in church history</h2>
+		<ul id="theo-dates">
+			{dates.map((x) => (
+				<li data-m={x.m} data-d={x.d}>
+					<strong>{x.label}.</strong> {x.text} {x.url && <a href={x.url}>{x.title}</a>}
+				</li>
+			))}
+		</ul>
+		<p class="theo-small" id="theo-dates-note">Dates are those stated in the published articles. The entry for today’s date, if there is one, is highlighted.</p>
+		<script is:inline>
+			(function () {
+				try {
+					var n = new Date();
+					document.querySelectorAll('#theo-dates li').forEach(function (li) {
+						if (+li.dataset.m === n.getMonth() + 1 && +li.dataset.d === n.getDate()) li.classList.add('theo-today');
+					});
+				} catch (e) {}
+			})();
+		</script>
+	</div>
+)}

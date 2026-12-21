@@ -628,3 +628,165 @@ h4,
 .theo-box > p {
 	margin-top: 0.5rem !important;
 }
+
+/* Home page showcase: picture ribbon, division cards, featured article. */
+.theo-ribbon {
+	display: flex;
+	height: 150px;
+	margin: 0 0 1rem;
+	border: 1px solid var(--sl-color-gray-5);
+	overflow: hidden;
+	position: relative;
+}
+
+.theo-ribbon a {
+	flex: 1 1 0;
+	min-width: 0;
+	display: block;
+	border-right: 1px solid var(--sl-color-black);
+}
+
+.theo-ribbon img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	filter: sepia(0.35) brightness(0.8);
+	transition: filter 0.2s;
+	margin: 0;
+}
+
+.theo-ribbon a:hover img {
+	filter: none;
+}
+
+.theo-ribbon::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background: linear-gradient(to bottom, rgba(15, 27, 22, 0) 50%, rgba(15, 27, 22, 0.55));
+}
+
+.theo-div-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 0.8rem;
+	margin-top: 0.5rem;
+}
+
+@media (max-width: 62rem) {
+	.theo-div-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 34rem) {
+	.theo-div-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.theo-div-card {
+	display: block;
+	border: 1px solid var(--sl-color-gray-5);
+	text-decoration: none !important;
+	color: var(--sl-color-white) !important;
+	background: var(--sl-color-gray-6);
+	overflow: hidden;
+}
+
+.theo-div-card:hover {
+	border-color: var(--theo-gold);
+}
+
+.theo-div-card img {
+	display: block;
+	width: 100%;
+	height: 120px;
+	object-fit: cover;
+	object-position: center 30%;
+	margin: 0;
+	filter: sepia(0.2) brightness(0.9);
+}
+
+.theo-div-text {
+	display: block;
+	padding: 0.5rem 0.7rem 0.7rem;
+}
+
+.theo-div-text strong {
+	display: block;
+	color: var(--theo-gold-bright);
+	font-family: var(--theo-heading-font);
+}
+
+.theo-div-text span {
+	display: block;
+	font-size: 0.9rem;
+}
+
+.theo-feature-wrap {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	margin: 1rem 0;
+}
+
+@media (max-width: 50rem) {
+	.theo-feature-wrap {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.theo-feature-wrap > .theo-box {
+	margin: 0 !important;
+}
+
+.theo-featured {
+	display: flex;
+	gap: 0.8rem;
+	align-items: flex-start;
+	margin-top: 0.5rem;
+}
+
+.theo-featured img {
+	width: 140px;
+	max-height: 190px;
+	object-fit: cover;
+	margin: 0;
+	flex: none;
+}
+
+.theo-featured p {
+	margin: 0 0 0.4rem !important;
+}
+
+.theo-small {
+	font-size: 0.85rem;
+}
+
+.theo-today {
+	background: var(--sl-color-accent-low);
+	padding: 0.1rem 0.3rem;
+	border-left: 3px solid var(--theo-gold);
+}
+
+.sl-markdown-content .theo-featured img {
+	width: 140px !important;
+	min-width: 140px;
+	max-width: 140px;
+	height: auto;
+	max-height: 190px;
+	flex: none;
+}
+
+.theo-box > ul:first-of-type,
+.theo-box > .sl-heading-wrapper + ul {
+	margin-top: 0.5rem !important;
+}
+
+.theo-box > .sl-heading-wrapper + ul,
+.theo-box > .sl-heading-wrapper + p {
+	margin-top: 0.4rem !important;
+}

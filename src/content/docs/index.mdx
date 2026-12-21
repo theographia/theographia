@@ -4,10 +4,28 @@ description: A scholarly Christian encyclopedia covering biblical studies, syste
 tableOfContents: false
 ---
 
+import HomeShowcase from '../../components/HomeShowcase.astro';
+
 <div class="theo-welcome">
   <p class="theo-welcome-title">Welcome to Theographia</p>
   <p>A scholarly Christian encyclopedia: biblical studies, theology, church history, and the people and councils that shaped them, written to be read slowly and checked carefully.</p>
 </div>
+
+<HomeShowcase part="ribbon" />
+
+<div class="theo-main-grid">
+
+<div class="theo-box theo-box-wide">
+
+## The six divisions
+
+<HomeShowcase part="divisions" />
+
+</div>
+
+</div>
+
+<HomeShowcase part="featured" />
 
 <div class="theo-main-grid">
 
@@ -36,17 +54,6 @@ Articles are being written division by division. Each article cites its sources 
 
 </div>
 
-<div class="theo-box theo-box-wide">
-
-## The six divisions
-
-- [Biblical Studies](/biblical-studies/): the texts, their languages, and the methods used to read them.
-- [Systematic Theology](/systematic-theology/): the doctrines of the church, set out in order.
-- [Church History](/church-history/): from the apostolic age to the global church today.
-- [Historical Figures & Councils](/historical-figures-and-councils/): the people and gatherings that shaped Christian belief.
-- [Apologetics & Philosophy](/apologetics-and-philosophy/): reasoned questions about faith, evil, and knowledge of God.
-- [Denominations & Traditions](/denominations-and-traditions/): the major churches and traditions, described fairly in their own terms.
-
 </div>
 
-</div>
+<HomeShowcase part="dates" />
