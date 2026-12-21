@@ -21,7 +21,7 @@ Historians divide the Middle Ages in various ways. A common division is into the
 Christianity in the period existed in three main regions.
 
 - **The Latin West.** The area of the former Western Roman Empire and of the peoples who settled it, where the church used Latin and recognized the bishop of Rome as its head. It is the region of the church that later divided into Catholic and Protestant churches.
-- **The Greek East.** The Byzantine Empire, with its capital at Constantinople, and the churches that came from it among the Slavic and other peoples. This is the region of the church that became the Eastern Orthodox Church.
+- **The Greek East.** The Byzantine Empire, with its capital at Constantinople, and the churches that came from it among the Slavic and other peoples. This is the region of the church that became the [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/).
 - **The churches of Asia and Africa.** Communities in Egypt, Syria, Armenia, Ethiopia, Persia, and India, some of which did not accept the council of Chalcedon, and which lived for much of the period under Muslim rulers.
 
 ### The early Middle Ages in the West
@@ -110,8 +110,8 @@ Published articles are linked. The others are planned and are listed by title; t
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
-- Eastern Orthodox Church
-- Catholic Church (Catholicism)
+- [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
+- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - The Great Schism of 1054
 - The Crusades
 - Scholasticism

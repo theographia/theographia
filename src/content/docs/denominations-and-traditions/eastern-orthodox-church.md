@@ -1,0 +1,145 @@
+---
+title: Eastern Orthodox Church
+description: An introduction to the Eastern Orthodox Church, covering its self-understanding, its structure as a communion of self-governing churches, its teaching on tradition, councils, icons, and deification, its worship, its history, and how it relates to other Christians.
+id: "THG-0505"
+---
+
+## Quick Summary
+
+The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven ecumenical councils and share the same doctrine, worship, and sacramental life. It is the second-largest Christian communion, with a membership that estimates place at some two hundred million or more, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
+
+The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which Scripture, the creeds, the councils, the fathers, the liturgy, and the icons are parts. The churches are led by bishops and are not under a single head. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the Catholic Church attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Ecumenical Councils](/church-history/ecumenical-councils/).
+
+## Core Concepts
+
+### Names
+
+The word *Orthodox* comes from Greek words that mean right belief and right worship or glory. "Eastern Orthodox" is used to distinguish these churches from the Oriental Orthodox churches (the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches), which did not accept the Council of Chalcedon, and which are described in the planned article on the Oriental Orthodox Churches (see also [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)). The Orthodox commonly call themselves the Orthodox Church, or the Orthodox Catholic Church, using *catholic* in the sense of the whole church. "Greek Orthodox" refers, strictly, to the Greek-speaking churches, though it is sometimes used of all of them.[^ware-orthodox]
+
+### A communion of self-governing churches
+
+The Orthodox Church is made up of autocephalous (literally "self-headed") churches, each governed by its own synod of bishops and its own primate, and a few autonomous churches with a degree of self-government. The ancient patriarchates of Constantinople, Alexandria, Antioch, and Jerusalem are joined by the churches of Russia, Serbia, Romania, Bulgaria, Georgia, Cyprus, Greece, Poland, Albania, and the Czech Lands and Slovakia, and by others whose status is accepted in varying degrees. The Ecumenical Patriarchate granted autocephaly to a church in Ukraine in 2019, and the Moscow Patriarchate did not accept it, which is an example of the disputes over recognition that exist among the Orthodox.<sup class="theo-needed">source needed</sup> The churches are one in faith and are in communion with each other, in general, but each has its own language, customs, and church life.[^ware-orthodox]
+
+The Orthodox understand the unity of the church as a unity of faith and of the eucharistic communion of bishops, and they hold that the highest authority in the church belongs to a council of bishops whose decisions are received by the whole church. The patriarch of Constantinople is the "first among equals" and has a role in convening the churches and in resolving disputes, and how far this role extends is itself discussed among the Orthodox.[^louth-eo]
+
+### Holy Tradition and the councils
+
+The Orthodox churches hold that the life of the church in the Holy Spirit is the source and setting of the Scriptures, the creeds, and the decisions of the councils. They accept the Nicene-Constantinopolitan Creed without the *Filioque* clause that the Western churches added, and they confess that the Holy Spirit proceeds from the Father. The text most often cited for this is John 15:26:
+
+> When the Advocate comes, whom I will send to you from the Father — the Spirit of truth who proceeds from the Father — He will testify about Me.
+>
+> John 15:26 (BSB)
+
+The Orthodox also cite the apostle Paul's counsel to hold fast to the traditions received, whether by word or by letter:
+
+> Therefore, brothers, stand firm and cling to the traditions we taught you, whether by speech or by letter.
+>
+> 2 Thessalonians 2:15 (BSB)
+
+They recognize seven ecumenical councils, from Nicaea (325) to the Second Council of Nicaea (787), and they hold that a council is ecumenical when its decisions have been received by the whole church. They did not accept the later Western councils as ecumenical (see [Ecumenical Councils](/church-history/ecumenical-councils/)). The church of the Acts of the Apostles is a model for how the council of apostles and elders decided questions:
+
+> It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements:
+>
+> Acts 15:28 (BSB)
+
+The Orthodox use the Greek Septuagint as the Old Testament text in much of their worship, and their canon includes books that Protestants do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^ware-orthodox]
+
+### God, Christ, and human beings
+
+- **The Trinity.** The Orthodox stress the personal distinctness of Father, Son, and Spirit and the monarchy of the Father as the source of the Son and the Spirit. See [Trinity](/systematic-theology/trinity/).[^louth-eo]
+- **Christ.** The Orthodox hold the faith of Nicaea and Chalcedon (see [Christology](/systematic-theology/christology/) and [Incarnation](/systematic-theology/incarnation/)). Their devotion gives a central place to the resurrection, celebrated at Pascha (Easter), and they speak of Christ's death as the victory over death and the devil as well as the forgiveness of sin.
+- **Sin and the human person.** Orthodox teaching generally holds that Adam's fall brought death and corruption into human nature, and not that his guilt is inherited by all his descendants, a difference from much Western teaching. See [Sin](/systematic-theology/sin/) and [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/).[^ware-orthodox]
+- **Deification (*theosis*).** The Orthodox understand salvation as the healing of human nature and a sharing in the life of God, which they call deification or *theosis*. They find it in the Scriptures:
+
+  > Through these He has given us His precious and magnificent promises, so that through them you may become partakers of the divine nature, now that you have escaped the corruption in the world caused by evil desires.
+  >
+  > 2 Peter 1:4 (BSB)
+
+  They teach that this is a participation by grace, and not a becoming God in essence, and they have often said that the human being is transformed by God's grace and remains a creature. The fourteenth-century theologian Gregory Palamas, defending the monastic practice of prayer called hesychasm, taught that God is unknowable in his essence but is truly shared in his uncreated energies, a distinction that councils held in Constantinople in the fourteenth century affirmed, and that is of high standing in Orthodox theology.[^louth-eo]
+- **Apophatic theology.** The Orthodox stress that God is beyond all human concepts, and that the language of theology must be joined by prayer and silence.
+
+### Worship and the sacraments
+
+Orthodox worship is liturgical, sung, and richly sensory. The main service is the Divine Liturgy, in the form attributed to John Chrysostom, with the liturgy of Basil used on some days, and it is celebrated in the language of the people, among them Greek, Church Slavonic, Romanian, Arabic, and English. Churches have an iconostasis, a screen of icons, between the nave and the altar. The church year centers on Pascha, which has the greatest feast and a long period of fasting before it, and on the twelve great feasts. Many Orthodox churches follow the Julian calendar, and so celebrate Christmas on a date that corresponds to 7 January in the Gregorian calendar.[^ware-orthodox]
+
+The Orthodox speak of the sacraments as "mysteries." The main ones are the seven of baptism, chrismation (confirmation), the Eucharist, confession, the anointing of the sick, marriage, and ordination, though the Orthodox do not give the number the same weight that the Catholic Church does. Infants are baptized by immersion and chrismated and receive communion at the same service. The Orthodox teach that the bread and wine become the body and blood of Christ, and, in general, they do not explain how with the philosophical language that Catholic theology has used.[^ware-orthodox][^louth-eo] The general topic is treated in [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
+
+### Icons, saints, and Mary
+
+The Orthodox venerate icons, which the Second Council of Nicaea (787) defended on the ground that the incarnation of the Son of God makes it possible to depict Christ, and that the honor paid to an image passes to the person it represents. They honor the saints and especially the Virgin Mary, the *Theotokos* or God-bearer, whom they ask for prayer. The Orthodox celebrate the Dormition of Mary, her falling asleep, as a great feast, and they teach that she was taken into heaven, though they have not defined this by a dogma in the way the Catholic Church has defined the Assumption.[^ware-orthodox][^odcc]
+
+### Ministry and monasticism
+
+The Orthodox churches have bishops, priests, and deacons. Priests and deacons may be married if they marry before ordination, and bishops are chosen from the celibate clergy, who are often monks. Monasticism has had a central role, and the monastic community of Mount Athos in Greece has been a center of Orthodox spiritual life for more than a thousand years. Women are not ordained to the priesthood, and the question of a women's diaconate, which existed in the early church, has been discussed among Orthodox theologians.[^ware-orthodox]
+
+### Disputed questions
+
+1. **Relations with Rome.** The Orthodox and Catholic churches differ on the papacy, the *Filioque*, and teachings that the Catholic Church has defined in the West since the schism, such as the Immaculate Conception and purgatory. Dialogue has gone on since the 1960s, and the question of how primacy might work in a reunited church is under discussion.[^ware-orthodox][^unitatis-redintegratio]
+2. **Relations with Protestants and the ecumenical movement.** Some Orthodox churches take part in the World Council of Churches and other ecumenical organizations, and others and some groups of the Orthodox object to this participation.
+3. **Church and nation.** Orthodox churches have had close ties with national identities and governments, and the relation of the church to the state and to nationalism, and the disputes over jurisdiction in places like Ukraine and the diaspora, are matters of concern within the Orthodox world.<sup class="theo-needed">source needed</sup>
+4. **The calendar and church life in the modern world.** Churches differ on the calendar, on the use of modern languages, and on how to respond to modern questions.
+
+## Historical Context
+
+**The early church and the councils.** Christianity spread through the Greek-speaking Roman world, and the churches of the East, among them Antioch, Alexandria, Jerusalem, and later Constantinople, took a leading part in the councils that defined the doctrine of the Trinity and of Christ. After Constantine founded Constantinople as a new capital, the church there rose in importance, and the Council of Chalcedon (451) confirmed and extended the rank second to Rome's that the First Council of Constantinople (381) had given its bishop, a decision that Rome did not accept. The Orthodox speak of the five ancient patriarchates, of Rome, Constantinople, Alexandria, Antioch, and Jerusalem, as a model of the church's order.[^meyendorff-imperial][^davis-councils]
+
+**The Byzantine centuries.** The Eastern Roman or Byzantine Empire carried on for nearly a thousand years after the fall of the West, and the church and the empire were closely linked. The icon controversy of the eighth and ninth centuries ended with the restoration of the icons in 843, which the Orthodox celebrate as the Triumph of Orthodoxy. Missionaries, among them Cyril and Methodius, brought the faith to the Slavs, and the baptism of Rus' under Prince Vladimir at the end of the tenth century began the history of Russian Christianity.[^ware-orthodox]
+
+**Separation from Rome.** The churches of East and West grew apart over centuries, in language, in the doctrine of the Spirit and the *Filioque*, and in the understanding of papal authority. The mutual excommunications of 1054 are often taken as the date of the break, but historians stress that the separation was gradual. The sack of Constantinople by the Fourth Crusade in 1204 was a lasting wound. Attempts at reunion at the Councils of Lyon (1274) and Ferrara-Florence (1438-1439, with the union proclaimed in 1439) did not win acceptance among the Orthodox. See the planned article on the Great Schism of 1054, and [Medieval Christianity](/church-history/medieval-christianity/).[^ware-orthodox][^macculloch-history]
+
+**Under Ottoman and Russian rule.** The fall of Constantinople to the Ottomans in 1453 ended the empire, and the Ecumenical Patriarch became the head of the Orthodox Christians of the Ottoman Empire. Russia became the largest Orthodox nation, and the Russian Church was reorganized under a Holy Synod by Peter the Great in the early eighteenth century.[^ware-orthodox]
+
+**The twentieth century and after.** The Russian Revolution of 1917 was followed by severe persecution of the church in the Soviet Union and in other communist states, and by the migration of many Orthodox to the West. Since the end of communist rule in Europe in 1989 to 1991, the churches there have been revived and have faced new questions about their relation to the state and to each other. In 1965, Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/).[^ware-orthodox][^macculloch-history]
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **John 15:26.** The Spirit of truth who proceeds from the Father.
+- **2 Peter 1:4.** Partakers of the divine nature.
+- **Acts 15:28.** The council of Jerusalem: "it seemed good to the Holy Spirit and to us."
+- **2 Thessalonians 2:15.** Holding to the traditions received.
+- **John 1:14.** The Word became flesh.
+- **Matthew 17:1-8.** The transfiguration, in which Orthodox theology sees the uncreated light.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- The Great Schism of 1054
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**The Orthodox Church**
+
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+- Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
+
+**Councils and history**
+
+- Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
+- Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+
+**Reference and dialogue**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+[^meyendorff-imperial]: Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
+[^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
+[^unitatis-redintegratio]: Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). Online at the Vatican website.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.

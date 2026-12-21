@@ -1,0 +1,131 @@
+---
+title: Council of Chalcedon (451)
+description: An account of the Council of Chalcedon of 451, the fourth ecumenical council, covering the controversies that led to it, its Definition that Christ is one person in two natures, its other decisions, and why the Oriental Orthodox churches did not accept it.
+id: "THG-0251"
+---
+
+## Quick Summary
+
+The Council of Chalcedon, held in 451 in the city of Chalcedon across the Bosporus from Constantinople, is counted as the fourth ecumenical council by the Catholic Church, the Eastern Orthodox churches, and the churches of the Reformation. It issued a Definition of the faith that Jesus Christ is one person, fully God and fully human, "in two natures," which are joined without confusion, change, division, or separation. The Definition drew on the letters of Cyril of Alexandria and on the *Tome* of Pope Leo I.[^kelly-ecd][^davis-councils]
+
+The council also deposed Dioscorus, the bishop of Alexandria, and it passed canons on church order, among them the canon that raised the standing of the see of Constantinople and that Rome did not accept. The Oriental Orthodox churches did not accept the council, and the division between them and the churches that did has lasted for some fifteen centuries, although recent dialogue has narrowed the differences. This article describes what led to the council, what it decided, how it was received, and how its meaning is discussed. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/).
+
+## Core Concepts
+
+### The background
+
+The councils of Nicaea (325) and Constantinople (381) had confessed that the Son is fully God and of one substance with the Father. The next question was how, in the one Jesus Christ, divinity and humanity are related. The two main schools of theological thought in the East, centered in Alexandria and Antioch, tended to answer in different ways. Alexandrian writers emphasized the unity of Christ, the one Word of God who became flesh. Antiochene writers emphasized that his humanity is real and complete and was not absorbed by his divinity. Historians caution that these are broad tendencies and not fixed parties.[^kelly-ecd][^pelikan-ct1]
+
+At the Council of Ephesus (431), the teaching associated with Nestorius, the bishop of Constantinople, who was understood to separate the divine and the human in Christ, was condemned under the leadership of Cyril of Alexandria, and the council affirmed that Mary may be called the *Theotokos*, the God-bearer. In 433, Cyril and John of Antioch reached an agreement, called the Formula of Union, which spoke of two natures united in one Christ. Many in both camps were not satisfied.[^kelly-ecd]
+
+The new dispute arose in Constantinople. Eutyches, an elderly monastic leader, who opposed Nestorius, was understood by his opponents to teach that after the union the humanity of Christ was absorbed into the divinity, so that Christ was of one nature, and not of the same nature as other human beings. Flavian, the patriarch of Constantinople, condemned Eutyches at a local synod in 448. The Emperor Theodosius II, who was supported by Dioscorus of Alexandria, called a second council at Ephesus in 449, which restored Eutyches and deposed Flavian, who died soon afterward. Pope Leo I, who had sent a letter to Flavian setting out his view of the matter, known as the *Tome*, did not have it read at the council, and later described the council as a "brigandage" (*latrocinium*), from which the name "Robber Council" comes. The council of 449 is not counted as ecumenical by any church.[^kelly-ecd][^davis-councils][^frend-monophysite]
+
+### The council
+
+Theodosius died in 450. His successor, Marcian, who married the emperor's sister Pulcheria, called a new council, which was first planned for Nicaea and was then moved to Chalcedon, close to the capital. It met in the church of St. Euphemia from 8 October to the beginning of November 451. It was the largest council of the ancient church, with some five hundred or more bishops, almost all of them from the East, and delegates of the bishop of Rome. Imperial officials attended the sessions and directed the business.[^davis-councils][^percival-councils]
+
+At the second session, the *Tome* of Leo was read, and the bishops acclaimed it, saying in effect that Peter had spoken through Leo. Some bishops from Palestine and Illyria had doubts about whether it made too much of the distinction of the natures, and these were answered. At the third session Dioscorus, who had refused to appear before the council, was deposed, on the grounds, in the council's record, of his conduct and of his disobedience to the summons, and not of a finding of heresy.[^davis-councils][^percival-councils]
+
+### The Definition
+
+The Definition was agreed upon at the fifth session. A first draft was objected to by the Roman legates and the imperial officials, and was revised. The text confirms the creeds of Nicaea and Constantinople, the letters of Cyril, and the *Tome*, and it says that the council teaches:
+
+- One and the same Son, our Lord Jesus Christ, who is perfect in Godhead and perfect in manhood, truly God and truly man, with a rational soul and a body.
+- He is of one substance (*homoousios*) with the Father in his Godhead and of one substance with us in his manhood, like us in all things except sin.
+- He was begotten of the Father before the ages as to his Godhead, and in the last days, for us and for our salvation, he was born of the Virgin Mary, the *Theotokos*, as to his manhood.
+- He is made known in two natures, in one common English rendering "without confusion, without change, without division, without separation." The difference of the natures is not removed by the union, and the proper characteristics of each are kept and come together in one person (*prosōpon*) and one subsistence (*hypostasis*).[^percival-councils]
+
+The terms are Greek: *physis* (nature), *hypostasis* (subsistence or individual being), and *prosōpon* (person). The council did not explain how the two natures are united. It excluded the positions that its bishops took to be wrong at each end: the view that Christ is divided into two persons, which they associated with Nestorius, and the view that the humanity is absorbed or mixed with the divinity, which they associated with Eutyches. The Definition is accepted in the Catholic, Eastern Orthodox, Anglican, Lutheran, Reformed, and most other Protestant churches, and its teaching is described in [Christology](/systematic-theology/christology/), [Incarnation](/systematic-theology/incarnation/), and [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).[^kelly-ecd][^pelikan-creeds]
+
+The biblical texts to which later writers have pointed in support of the two natures include the statement that "the Word became flesh":
+
+> The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.
+>
+> John 1:14 (BSB)
+
+and the letters that speak of Christ's full divinity and his full humanity together:
+
+> For in Christ all the fullness of the Deity dwells in bodily form.
+>
+> Colossians 2:9 (BSB)
+
+> For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
+>
+> Hebrews 4:15 (BSB)
+
+### The canons
+
+The council issued a number of canons on church discipline, on monks and clergy, and on order. The best known is canon 28. It confirmed the third canon of the Council of Constantinople (381), and it granted to the see of Constantinople, "New Rome," equal privileges with the see of "Old Rome," on the ground that Constantinople was the seat of the emperor and senate, though it ranked second after Rome. It also gave the bishop of Constantinople the right to ordain the metropolitans of the regions of Pontus, Asia, and Thrace. The Roman legates protested, and Leo I refused to confirm the canon, which for him was contrary to the canons of Nicaea and the primacy of the see of Peter. The canon was accepted in the East and is part of the Orthodox canon law. Leo accepted the doctrinal Definition.[^percival-councils][^davis-councils][^meyendorff-imperial]
+
+### The Oriental Orthodox churches
+
+Many Christians in Egypt and Syria, and later in Armenia and elsewhere, did not accept the Definition. They held to a formula of Cyril of Alexandria that speaks of one nature of God the Word incarnate, and they saw in "two natures" a concession to Nestorius. They are often called "Monophysite" ("one-nature") by their opponents, a name that the Oriental Orthodox themselves do not accept, because it suggests the view of Eutyches that they also reject. They hold that Christ is fully God and fully human, that the divinity and humanity are united without mixture, and that there is one nature of the incarnate Word, a position that scholars often call miaphysite. The Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches belong to this family.[^frend-monophysite][^odcc]
+
+Official dialogues in the twentieth and twenty-first centuries between the Oriental Orthodox churches and the Eastern Orthodox and the Catholic churches have in many cases concluded that the two sides share the same faith in Christ and that the differences are in large part questions of the meaning of words, though the churches have not been reunited and some questions of authority and of the later councils remain.<sup class="theo-needed">source needed</sup> See the planned article on the Oriental Orthodox Churches.
+
+### Disputed questions
+
+1. **What does the Definition mean?** Chalcedonian churches differ in how they understand "nature" and "person." The Chalcedonian churches read the Definition together with the later teaching of the Second and Third Councils of Constantinople. Some modern theologians believe that the vocabulary of nature and person is bound to its time, and others defend it as a necessary protection of the gospel.[^pelikan-ct1][^meyendorff-imperial]
+2. **Was it a compromise?** Some historians describe the Definition as a balance between the Alexandrian and Antiochene traditions, and others emphasize that it was shaped by the pressure of the emperor and by church politics. Both the doctrinal and the political factors are well documented.[^frend-monophysite]
+3. **Was the dispute mostly about words?** Many modern scholars and church dialogues say that the language of "nature" had different senses for different parties. Others hold that real questions about the unity of Christ were at stake.
+4. **Who was at fault for the division?** Church historians of different traditions differ, and the older polemical accounts are now often corrected by shared historical research.
+
+## Historical Context
+
+**Before Chalcedon.** The path from Nicaea to Chalcedon is set out above. It cannot be understood without the struggle between the sees of Alexandria and Constantinople for influence, and without the role of the emperors in calling the councils. Cyril of Alexandria had defeated Nestorius, and Dioscorus tried to continue his policy.[^davis-councils][^meyendorff-imperial]
+
+**The aftermath in the East.** The reaction to the council was strong in Palestine, Egypt, and Syria. Monks in Jerusalem rose against the bishop who accepted the Definition, and much of the Egyptian church, which had supported Dioscorus, did not accept his successor, Proterius, who was murdered in Alexandria in 457. For much of the following century the emperors tried to find a formula that would bring back the opponents of Chalcedon. The Emperor Zeno's *Henotikon* (482) avoided the Definition and led to a break between Rome and Constantinople that lasted from 484 to 519. The Emperor Justinian called the Second Council of Constantinople (553) and condemned the "Three Chapters," in an attempt to win over those who rejected Chalcedon, and in the sixth century the opponents of Chalcedon formed their own churches, with separate lines of bishops, which became the Oriental Orthodox churches.[^frend-monophysite][^meyendorff-imperial]
+
+**Later councils.** The Third Council of Constantinople (680-681) condemned monothelitism, the teaching that Christ has only one will, and affirmed two wills, in harmony, and it is understood by the Catholic and Eastern Orthodox churches as drawing out the consequences of Chalcedon. See [Ecumenical Councils](/church-history/ecumenical-councils/).[^davis-councils]
+
+**The Middle Ages and after.** The Definition became part of the faith of the churches of the West and of the Byzantine world, and the Reformers of the sixteenth century affirmed it. In the modern period, historical study of the councils and of the sources that remain in Greek, Latin, and Syriac has given a richer account of the debates, and has been one basis of the ecumenical dialogues between the churches. See [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/) and [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/).[^pelikan-ct1]
+
+## Key Scripture References
+
+Verses quoted in this article are from the Berean Standard Bible (BSB), which is in the public domain.
+
+- **John 1:14.** The Word became flesh.
+- **Colossians 2:9.** The fullness of the Deity dwells in Christ bodily.
+- **Hebrews 4:15.** A high priest who sympathizes with our weaknesses and is without sin.
+- **Philippians 2:6-11.** Christ in the form of God who took the form of a servant.
+- **1 Timothy 2:5.** One mediator between God and men, the man Christ Jesus.
+
+## Related Articles
+
+Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
+
+- Oriental Orthodox Churches
+- Hypostatic Union
+- [Ecumenical Councils](/church-history/ecumenical-councils/)
+- [Trinity](/systematic-theology/trinity/)
+
+## Selected Bibliography
+
+The works below are standard introductions and primary texts for the topics above. The general outline in this article rests on the consensus of these works; chapter and page references are not given.
+
+**The council and its background**
+
+- Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
+- Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html). (A nineteenth-century translation of the council documents, used for what the council said.)
+- Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
+- Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+
+**Doctrine**
+
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+[^frend-monophysite]: Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+[^percival-councils]: Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. Christian Classics Ethereal Library.
+[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+[^meyendorff-imperial]: Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.

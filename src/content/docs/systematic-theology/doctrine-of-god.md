@@ -120,7 +120,7 @@ The passages below are among those most often cited in the doctrine of God. Vers
 Published articles are linked. The others are planned and are listed by title; they will become links as they are published.
 
 - [Christian Theology](/systematic-theology/christian-theology/)
-- Biblical Story of Creation, Fall, and Restoration
+- [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
 
 ## Selected Bibliography
 

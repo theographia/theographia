@@ -64,13 +64,17 @@ The New Testament records Jesus's prayer for unity and urges believers to avoid 
 
 The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The Second Vatican Council (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the Eastern churches in sections 14-18 and of the churches and communities of the West in sections 19-23.[^ccc][^odcc]
 
+A fuller account is given in [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/).
+
 #### The Eastern Orthodox churches
 
 The Eastern Orthodox churches are a communion of self-governing churches, such as the Ecumenical Patriarchate of Constantinople and the Russian, Serbian, Romanian, Greek, and Antiochian churches, that hold the faith of the first seven ecumenical councils. Each is led by bishops, and the patriarch of Constantinople holds a place of honor. They do not recognize the universal jurisdiction of the pope. Their worship is liturgical and sacramental, with a strong emphasis on icons and on the monastic tradition. Standard introductions are Kallistos Ware's *The Orthodox Church* and Andrew Louth's *Introducing Eastern Orthodox Theology*.[^ware-orthodox][^louth-eo]
 
+A fuller account is given in [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/).
+
 #### The Oriental Orthodox churches
 
-The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of Chalcedon, and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^odcc][^ware-orthodox]
+The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of the [Council of Chalcedon](/church-history/council-of-chalcedon-451/), and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^odcc][^ware-orthodox]
 
 #### The Church of the East
 
