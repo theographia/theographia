@@ -313,5 +313,96 @@
 		"credit": "Nuremberg Chronicle",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_f_244v_2_Concilium_florentinum.jpg"
+	},
+	"THG-0587": {
+		"file": "thg-0587.jpg",
+		"caption": "Saint Paul Preaching at Athens, engraving by Marcantonio Raimondi after Raphael (c. 1517-20).",
+		"credit": "Marcantonio Raimondi, after Raphael; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/106578"
+	},
+	"THG-0435": {
+		"file": "thg-0435.jpg",
+		"caption": "Pentecost, oil on panel by the workshop of Bernard van Orley (c. 1520).",
+		"credit": "Workshop of Bernard van Orley; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/41217"
+	},
+	"THG-0608": {
+		"file": "thg-0608.jpg",
+		"caption": "Saints Augustine and Peter, tempera panel by Paolo Veneziano (c. 1350).",
+		"credit": "Paolo Veneziano; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/8034"
+	},
+	"THG-0659": {
+		"file": "thg-0659.jpg",
+		"caption": "Martin Luther, engraving by Heinrich Aldegrever (1540).",
+		"credit": "Heinrich Aldegrever; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/27941"
+	},
+	"THG-0460": {
+		"file": "thg-0460.jpg",
+		"caption": "Adam and Eve, engraving by Albrecht Dürer (1504).",
+		"credit": "Albrecht Dürer; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/51498"
+	},
+	"THG-0459": {
+		"file": "thg-0459.jpg",
+		"caption": "Moses with the Tables of the Law, chiaroscuro woodcut by Ludolph Büsinck after Georges Lallemand (17th century).",
+		"credit": "Ludolph Büsinck, after Georges Lallemand; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/108954"
+	},
+	"THG-0586": {
+		"file": "thg-0586.jpg",
+		"caption": "The Baptism of Christ, tempera panel by Perugino (c. 1500-05).",
+		"credit": "Perugino; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/16197"
+	},
+	"THG-0504": {
+		"file": "thg-0504.jpg",
+		"caption": "View of St. Peter's Basilica and Piazza in the Vatican, etching by Giovanni Battista Piranesi (1748).",
+		"credit": "Giovanni Battista Piranesi; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/7391"
+	},
+	"THG-0290": {
+		"file": "thg-0290.jpg",
+		"caption": "Henry VIII, Elizabeth I and Edward VI, English panel painting (1597).",
+		"credit": "English school; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/87763"
+	},
+	"THG-0287": {
+		"file": "thg-0287.jpg",
+		"caption": "St. Matthew, woodcut by Georg Lemberger from the Luther Bible (1523).",
+		"credit": "Georg Lemberger; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/30986"
+	},
+	"THG-0526": {
+		"file": "thg-0526.jpg",
+		"caption": "Philip Melanchthon, engraving by Albrecht Dürer (1526).",
+		"credit": "Albrecht Dürer; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/4115"
+	},
+	"THG-0524": {
+		"file": "thg-0524.jpg",
+		"caption": "Martin Luther, etching by Daniel Hopfer after Lucas Cranach the Elder (1523).",
+		"credit": "Daniel Hopfer, after Lucas Cranach the Elder; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/60954"
+	},
+	"THG-0505": {
+		"file": "thg-0505.jpg",
+		"caption": "Icon with the Virgin and Child, Cretan tempera panel (c. 1500).",
+		"credit": "Cretan school; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/82511"
 	}
 }
