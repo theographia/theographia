@@ -70,6 +70,10 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | omalley-vatican2 | O'Malley, John W. | *What Happened at Vatican II* | Belknap Press of Harvard University Press | 2008 | 9780674031692 | A history of the Second Vatican Council by a Catholic historian. |
 | levenson-sinai | Levenson, Jon D. | *Sinai and Zion: An Entry into the Jewish Bible* | Harper & Row | 1987 | 9780062548283 | A Jewish scholar's study of the covenant themes of Sinai and Zion; first published in 1985, so confirm the edition from the title page. |
 | dumbrell-covenant | Dumbrell, William J. | *Covenant and Creation: A Theology of the Old Testament Covenants* | Wipf & Stock | 2009 | 9781608992386 | A reprint of a work first published in 1984; an evangelical treatment of the Old Testament covenants. |
+| moffett-asia1 | Moffett, Samuel Hugh | *A History of Christianity in Asia, vol. 1: Beginnings to 1500* | Orbis Books | 1998 | 9781570751622 | Second edition of volume 1; the catalog record does not state the edition, so confirm from the title page before citing it. |
+| binns-orthodox | Binns, John | *An Introduction to the Christian Orthodox Churches* | Cambridge University Press | 2002 | 9780521667388 | Covers the Eastern and Oriental Orthodox churches. |
+| duffy-altars | Duffy, Eamon | *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580* | Yale University Press | 1992 | 9780300060768 | Argues that late medieval English religion was vigorous and that the Reformation was imposed against considerable resistance; a revisionist work. |
+| haigh-english | Haigh, Christopher | *English Reformations: Religion, Politics, and Society under the Tudors* | Clarendon Press | 1993 | 9780198221623 | A revisionist account that stresses the slow and uneven pace of the English Reformation. |
 
 ## Online texts and documents
 
