@@ -30,7 +30,7 @@ Luther, who held that the words of Christ are to be taken as they stand, replied
 
 ### Division and the Anabaptists
 
-The Zurich movement also produced the first Anabaptists. A group of Zwingli's younger followers, among them Conrad Grebel and Felix Manz, came to think that Scripture teaches only the baptism of believers, and that the city council should not decide how the church was to be reformed. In January 1525 they began to baptize adults who had been baptized as infants, and the council, regarding this as a threat to order, banned the practice, and in 1527 Felix Manz was drowned in the Limmat, the first Anabaptist put to death by the Zurich authorities. Zwingli defended infant baptism as the sign of the covenant, which replaces circumcision. See [Protestant Reformation](/church-history/protestant-reformation/) and the planned article on the Radical Reformation.[^gordon-swiss][^macculloch-reformation]
+The Zurich movement also produced the first Anabaptists. A group of Zwingli's younger followers, among them Conrad Grebel and Felix Manz, came to think that Scripture teaches only the baptism of believers, and that the city council should not decide how the church was to be reformed. In January 1525 they began to baptize adults who had been baptized as infants, and the council, regarding this as a threat to order, banned the practice, and in 1527 Felix Manz was drowned in the Limmat, the first Anabaptist put to death by the Zurich authorities. Zwingli defended infant baptism as the sign of the covenant, which replaces circumcision. See [Protestant Reformation](/church-history/protestant-reformation/) and [Radical Reformation](/church-history/radical-reformation/).[^gordon-swiss][^macculloch-reformation]
 
 ### Wider spread and the end of Zwingli's life
 
@@ -95,7 +95,7 @@ Published articles are linked. The others are planned and are listed by title; t
 - Huldrych Zwingli
 - John Calvin
 - Heinrich Bullinger
-- Radical Reformation
+- [Radical Reformation](/church-history/radical-reformation/)
 
 ## Selected Bibliography
 

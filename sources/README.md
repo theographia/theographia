@@ -87,6 +87,22 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | potter-zwingli | Potter, G. R. | *Zwingli* | Cambridge University Press | 1976 | 9780521209397 |  |
 | muller-after-calvin | Muller, Richard A. | *After Calvin: Studies in the Development of a Theological Tradition* | Oxford University Press | 2003 | 9780195157017 |  |
 | sachs-anglicanism | Sachs, William L. | *The Transformation of Anglicanism: From State Church to Global Communion* | Cambridge University Press | 2002 | 9780521526616 | Catalog record gives the 2002 paperback printing; the work first appeared in 1993. |
+| williams-radical | Williams, George Huntston | *The Radical Reformation* | Truman State University Press | 2000 | 9780943549835 | Third edition (2000) of a work first published by Westminster Press in 1962; the standard survey of the whole radical Reformation. |
+| snyder-anabaptist | Snyder, C. Arnold | *Anabaptist History and Theology: An Introduction* | Pandora Press | 1995 | 9780969876212 |  |
+| goertz-anabaptists | Goertz, Hans-Jürgen | *The Anabaptists* | Routledge | 1996 | 9780415082389 |  |
+| roth-stayer-companion | Roth, John D., and James M. Stayer, eds. | *A Companion to Anabaptism and Spiritualism, 1521-1700* | Brill | 2006 | 9789004154025 | Catalog date 2006; the book is often cited as 2007. |
+| mcbeth-baptist | McBeth, H. Leon | *The Baptist Heritage: Four Centuries of Baptist Witness* | B&H Publishing Group | 1987 | 9781433671029 | First published by Broadman Press (Nashville), 1987; the catalog record is a later B&H printing. Confirm edition before citing beyond the work. |
+| leonard-baptist-ways | Leonard, Bill J. | *Baptist Ways: A History* | Judson Press | 2003 | 9780817012311 |  |
+| lumpkin-baptist-confessions | Lumpkin, William L. | *Baptist Confessions of Faith* | Judson Press | 1969 | 9780817000165 | Revised edition (1969); first published 1959. |
+| heitzenrater-wesley | Heitzenrater, Richard P. | *Wesley and the People Called Methodists* | Abingdon Press | 2013 | 9781426765537 | Second edition (2013); first published 1995. |
+| collins-wesley | Collins, Kenneth J. | *The Theology of John Wesley: Holy Love and the Way of Salvation* | Abingdon Press | 2007 | 9780687646333 |  |
+| rack-enthusiast | Rack, Henry D. | *Reasonable Enthusiast: John Wesley and the Rise of Methodism* | Trinity Press International | 1989 | 9780334013785 | Trinity Press International 1989 printing; Epworth Press (London) published the work in the same period. Confirm edition before citing beyond the work. |
+| oxford-methodist | Abraham, William J., and James E. Kirby, eds. | *The Oxford Handbook of Methodist Studies* | Oxford University Press | 2009 | 9780199212996 |  |
+| anderson-pentecostalism | Anderson, Allan | *An Introduction to Pentecostalism: Global Charismatic Christianity* | Cambridge University Press | 2004 | 9780521825733 | First edition (2004); a second edition appeared in 2013. |
+| synan-holiness-pentecostal | Synan, Vinson | *The Holiness-Pentecostal Tradition: Charismatic Movements in the Twentieth Century* | Eerdmans | 1997 | 9780802841032 |  |
+| wacker-heaven-below | Wacker, Grant | *Heaven Below: Early Pentecostals and American Culture* | Harvard University Press | 2001 | 9780674004993 |  |
+| cox-fire | Cox, Harvey | *Fire from Heaven: The Rise of Pentecostal Spirituality and the Reshaping of Religion in the Twenty-first Century* | Addison-Wesley | 1995 | 9780201626568 |  |
+| hollenweger-pentecostalism | Hollenweger, Walter J. | *Pentecostalism: Origins and Developments Worldwide* | Hendrickson | 1997 | 9780943575360 |  |
 
 ## Online texts and documents
 
@@ -111,3 +127,5 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | jerome-prefaces | Jerome | Prefaces to the books of the Vulgate (Nicene and Post-Nicene Fathers, 2nd series, vol. 6; Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf206.vii.html | Public-domain English translation (1892). The Preface to Samuel and Kings (the 'helmeted' preface) and the Preface to the books of Solomon were read through the Christian Open Library. The page check proves only that the volume page loads. |
 | lumen-gentium | Second Vatican Council | Lumen Gentium (Dogmatic Constitution on the Church, 1964) | https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html |  |
 | schaff-creeds3 | Schaff, Philip | The Creeds of Christendom, vol. 3 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/creeds3.html | Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship. |
+| wesley-sermons | Wesley, John | Sermons on Several Occasions (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/wesley/sermons.html | Public-domain edition of Wesley's published sermons; use it for Wesley's own words, not for current scholarship. The page check only proves the CCEL work page loads. |
+| wesley-journal | Wesley, John | The Journal of John Wesley (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/wesley/journal.html | Public-domain edition of Wesley's journal. Quotations used in articles were checked word for word with the Christian Open Library. The page check only proves the CCEL work page loads. |

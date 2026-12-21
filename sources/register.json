@@ -805,5 +805,183 @@
 		"url": "https://www.ccel.org/ccel/schaff/creeds3.html",
 		"expect": "Creeds of Christendom",
 		"note": "Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship."
+	},
+	{
+		"id": "williams-radical",
+		"kind": "book",
+		"who": "Williams, George Huntston",
+		"title": "The Radical Reformation",
+		"publisher": "Truman State University Press",
+		"year": "2000",
+		"isbn": "9780943549835",
+		"note": "Third edition (2000) of a work first published by Westminster Press in 1962; the standard survey of the whole radical Reformation."
+	},
+	{
+		"id": "snyder-anabaptist",
+		"kind": "book",
+		"who": "Snyder, C. Arnold",
+		"title": "Anabaptist History and Theology: An Introduction",
+		"publisher": "Pandora Press",
+		"year": "1995",
+		"isbn": "9780969876212",
+		"note": ""
+	},
+	{
+		"id": "goertz-anabaptists",
+		"kind": "book",
+		"who": "Goertz, Hans-Jürgen",
+		"title": "The Anabaptists",
+		"publisher": "Routledge",
+		"year": "1996",
+		"isbn": "9780415082389",
+		"note": ""
+	},
+	{
+		"id": "roth-stayer-companion",
+		"kind": "book",
+		"who": "Roth, John D., and James M. Stayer, eds.",
+		"title": "A Companion to Anabaptism and Spiritualism, 1521-1700",
+		"publisher": "Brill",
+		"year": "2006",
+		"isbn": "9789004154025",
+		"note": "Catalog date 2006; the book is often cited as 2007."
+	},
+	{
+		"id": "mcbeth-baptist",
+		"kind": "book",
+		"who": "McBeth, H. Leon",
+		"title": "The Baptist Heritage: Four Centuries of Baptist Witness",
+		"publisher": "B&H Publishing Group",
+		"year": "1987",
+		"isbn": "9781433671029",
+		"note": "First published by Broadman Press (Nashville), 1987; the catalog record is a later B&H printing. Confirm edition before citing beyond the work."
+	},
+	{
+		"id": "leonard-baptist-ways",
+		"kind": "book",
+		"who": "Leonard, Bill J.",
+		"title": "Baptist Ways: A History",
+		"publisher": "Judson Press",
+		"year": "2003",
+		"isbn": "9780817012311",
+		"note": ""
+	},
+	{
+		"id": "lumpkin-baptist-confessions",
+		"kind": "book",
+		"who": "Lumpkin, William L.",
+		"title": "Baptist Confessions of Faith",
+		"publisher": "Judson Press",
+		"year": "1969",
+		"isbn": "9780817000165",
+		"note": "Revised edition (1969); first published 1959."
+	},
+	{
+		"id": "heitzenrater-wesley",
+		"kind": "book",
+		"who": "Heitzenrater, Richard P.",
+		"title": "Wesley and the People Called Methodists",
+		"publisher": "Abingdon Press",
+		"year": "2013",
+		"isbn": "9781426765537",
+		"note": "Second edition (2013); first published 1995."
+	},
+	{
+		"id": "collins-wesley",
+		"kind": "book",
+		"who": "Collins, Kenneth J.",
+		"title": "The Theology of John Wesley: Holy Love and the Way of Salvation",
+		"publisher": "Abingdon Press",
+		"year": "2007",
+		"isbn": "9780687646333",
+		"note": ""
+	},
+	{
+		"id": "rack-enthusiast",
+		"kind": "book",
+		"who": "Rack, Henry D.",
+		"title": "Reasonable Enthusiast: John Wesley and the Rise of Methodism",
+		"publisher": "Trinity Press International",
+		"year": "1989",
+		"isbn": "9780334013785",
+		"note": "Trinity Press International 1989 printing; Epworth Press (London) published the work in the same period. Confirm edition before citing beyond the work."
+	},
+	{
+		"id": "oxford-methodist",
+		"kind": "book",
+		"who": "Abraham, William J., and James E. Kirby, eds.",
+		"title": "The Oxford Handbook of Methodist Studies",
+		"publisher": "Oxford University Press",
+		"year": "2009",
+		"isbn": "9780199212996",
+		"note": ""
+	},
+	{
+		"id": "anderson-pentecostalism",
+		"kind": "book",
+		"who": "Anderson, Allan",
+		"title": "An Introduction to Pentecostalism: Global Charismatic Christianity",
+		"publisher": "Cambridge University Press",
+		"year": "2004",
+		"isbn": "9780521825733",
+		"note": "First edition (2004); a second edition appeared in 2013."
+	},
+	{
+		"id": "synan-holiness-pentecostal",
+		"kind": "book",
+		"who": "Synan, Vinson",
+		"title": "The Holiness-Pentecostal Tradition: Charismatic Movements in the Twentieth Century",
+		"publisher": "Eerdmans",
+		"year": "1997",
+		"isbn": "9780802841032",
+		"note": ""
+	},
+	{
+		"id": "wacker-heaven-below",
+		"kind": "book",
+		"who": "Wacker, Grant",
+		"title": "Heaven Below: Early Pentecostals and American Culture",
+		"publisher": "Harvard University Press",
+		"year": "2001",
+		"isbn": "9780674004993",
+		"note": ""
+	},
+	{
+		"id": "cox-fire",
+		"kind": "book",
+		"who": "Cox, Harvey",
+		"title": "Fire from Heaven: The Rise of Pentecostal Spirituality and the Reshaping of Religion in the Twenty-first Century",
+		"publisher": "Addison-Wesley",
+		"year": "1995",
+		"isbn": "9780201626568",
+		"note": ""
+	},
+	{
+		"id": "hollenweger-pentecostalism",
+		"kind": "book",
+		"who": "Hollenweger, Walter J.",
+		"title": "Pentecostalism: Origins and Developments Worldwide",
+		"publisher": "Hendrickson",
+		"year": "1997",
+		"isbn": "9780943575360",
+		"note": ""
+	},
+	{
+		"id": "wesley-sermons",
+		"kind": "online",
+		"who": "Wesley, John",
+		"title": "Sermons on Several Occasions (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/wesley/sermons.html",
+		"expect": "Sermons on Several Occasions",
+		"note": "Public-domain edition of Wesley's published sermons; use it for Wesley's own words, not for current scholarship. The page check only proves the CCEL work page loads."
+	},
+	{
+		"id": "wesley-journal",
+		"kind": "online",
+		"who": "Wesley, John",
+		"title": "The Journal of John Wesley (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/wesley/journal.html",
+		"expect": "Journal of John Wesley",
+		"note": "Public-domain edition of Wesley's journal. Quotations used in articles were checked word for word with the Christian Open Library. The page check only proves the CCEL work page loads."
 	}
 ]
