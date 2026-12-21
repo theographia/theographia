@@ -397,7 +397,11 @@
 	{
 		"term": "Ecumenical movement",
 		"definition": "The modern effort to bring Christian churches closer together, in which the World Council of Churches, founded in 1948, has been prominent.",
-		"article": "Modern Christianity (1700–Present)"
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"ecumenical movement",
+			"ecumenism"
+		]
 	},
 	{
 		"term": "Election",
@@ -422,7 +426,12 @@
 		"term": "Evangelical",
 		"definition": "Describing a movement, strong since the eighteenth-century revivals, that stresses the Bible, the cross of Christ, conversion, and active mission. The word also has older and wider senses.",
 		"article": "Modern Christianity (1700–Present)",
-		"varies": true
+		"varies": true,
+		"match": [
+			"evangelical",
+			"evangelicalism",
+			"evangelicals"
+		]
 	},
 	{
 		"term": "Exile",
@@ -2011,5 +2020,80 @@
 		"match": [
 			"Heidelberg Catechism"
 		]
+	},
+	{
+		"term": "Monothelitism",
+		"definition": "A seventh-century teaching that Christ, though he has two natures, has only one will. The Third Council of Constantinople (680-681) rejected it and taught two wills, divine and human, in the one person of Christ.",
+		"article": "Ecumenical Councils",
+		"match": [
+			"monothelitism",
+			"monothelite"
+		],
+		"varies": true
+	},
+	{
+		"term": "Dei Verbum",
+		"definition": "The Second Vatican Council's Dogmatic Constitution on Divine Revelation (1965). It teaches that revelation comes through Scripture and Tradition together, guarded by the church's teaching office, and encourages Catholics to read the Bible.",
+		"article": "Scripture and Its Authority",
+		"match": [
+			"dei verbum"
+		],
+		"varies": true
+	},
+	{
+		"term": "Nostra aetate",
+		"definition": "The Second Vatican Council's Declaration on the Relation of the Church to Non-Christian Religions (1965). It speaks of the bond between the church and the Jewish people and rejects hatred and persecution of Jews.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"nostra aetate"
+		],
+		"varies": true
+	},
+	{
+		"term": "Unitatis redintegratio",
+		"definition": "The Second Vatican Council's Decree on Ecumenism (1964). It commits the Catholic Church to the search for Christian unity and speaks of other Christians as brothers and sisters in Christ.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"unitatis redintegratio"
+		],
+		"varies": true
+	},
+	{
+		"term": "Rerum novarum",
+		"definition": "An encyclical of Pope Leo XIII (1891) on the condition of workers. It defended workers' rights and fair wages and criticized both unrestrained capitalism and socialism, and it is often seen as the start of modern Catholic social teaching.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"rerum novarum"
+		]
+	},
+	{
+		"term": "Antisemitism",
+		"definition": "Hostility toward, or discrimination against, Jews. Historians distinguish the older Christian anti-Judaism, which was religious in its grounds, from the modern racial form, though the two are connected and historians discuss how.",
+		"article": "Martin Luther",
+		"match": [
+			"antisemitism",
+			"anti-semitism"
+		],
+		"varies": true
+	},
+	{
+		"term": "Colonialism",
+		"definition": "The rule of one people over distant lands and their peoples, as in the European empires from the sixteenth century. Missions and colonial governments were often joined, and historians and churches continue to assess that record.",
+		"article": "Global Christianity",
+		"match": [
+			"colonialism",
+			"colonial"
+		],
+		"varies": true
+	},
+	{
+		"term": "Vocation",
+		"definition": "In Christian teaching, God's call to a way of life or service. In the medieval church the word often meant a call to the priesthood or religious life; the Reformers widened it to ordinary work, family and civic life.",
+		"article": "Christian Ethics",
+		"match": [
+			"vocation",
+			"vocations"
+		],
+		"varies": true
 	}
 ]
