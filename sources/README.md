@@ -131,6 +131,10 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | mcgrath-open-secret | McGrath, Alister E. | *The Open Secret: A New Vision for Natural Theology* | Blackwell | 2008 | 9781405126915 |  |
 | dulles-models | Dulles, Avery | *Models of Revelation* | Doubleday | 1983 | 9780385179751 | Later editions exist (Orbis Books, 1992). |
 | brunner-barth-nt | Brunner, Emil, and Karl Barth | *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth* | Wipf & Stock | 2002 | 9781592441129 | Reprint of the 1946 English translation. |
+| brown-nt | Brown, Raymond E. | *An Introduction to the New Testament* | Doubleday | 1997 | 9780385247672 | Anchor Bible Reference Library; ISBN verified in Open Library (OL998953M). |
+| burridge-gospels | Burridge, Richard A. | *What Are the Gospels? A Comparison with Graeco-Roman Biography* | Wm. B. Eerdmans Publishing Company | 2004 | 9780802809711 | Second edition; ISBN verified in Open Library (OL7903047M). First published 1992. |
+| goodacre-synoptic | Goodacre, Mark | *The Synoptic Problem: A Way Through the Maze* | T. & T. Clark Publishers | 2004 | 9780567080561 | ISBN verified in Open Library (OL7854051M); first published 2001. |
+| bauckham-eyewitnesses | Bauckham, Richard | *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony* | Wm. B. Eerdmans Publishing Company | 2006 | 9780802831620 | ISBN verified in Open Library (OL7903644M); second edition 2017. |
 
 ## Online texts and documents
 
