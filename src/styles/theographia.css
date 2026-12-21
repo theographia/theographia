@@ -537,3 +537,94 @@ h4,
 .theo-needed::after {
 	content: ']';
 }
+
+/* Main Page home: welcome banner and boxes, in the candlelit theme. */
+.theo-welcome {
+	border: 1px solid var(--sl-color-gray-5);
+	background: var(--sl-color-gray-6);
+	padding: 0.9rem 1.2rem;
+	margin: 0 0 1rem;
+	text-align: center;
+}
+
+.theo-welcome .theo-welcome-title {
+	font-family: var(--theo-heading-font);
+	font-size: 1.8rem;
+	letter-spacing: 0.06em;
+	margin: 0;
+	color: var(--theo-gold-bright);
+}
+
+.theo-welcome p {
+	margin: 0.3rem 0 0;
+}
+
+.theo-main-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	align-items: stretch;
+}
+
+@media (max-width: 50rem) {
+	.theo-main-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+.theo-box {
+	border: 1px solid var(--sl-color-gray-5);
+	background: var(--sl-color-black);
+	padding: 0 0.9rem 0.7rem;
+}
+
+.theo-box > h2,
+.theo-box > .sl-heading-wrapper h2 {
+	margin: 0 -0.9rem 0.6rem !important;
+	padding: 0.35rem 0.9rem !important;
+	font-size: 1.05rem !important;
+	border-bottom: 1px solid var(--sl-color-gray-5) !important;
+	background: var(--sl-color-gray-6);
+}
+
+.theo-box .sl-heading-wrapper {
+	margin: 0;
+}
+
+.theo-box ul {
+	margin: 0.3rem 0 0 !important;
+	padding-left: 1.2rem;
+}
+
+.theo-box li {
+	margin: 0.2rem 0 !important;
+}
+
+.theo-box-wide {
+	grid-column: 1 / -1;
+}
+
+.theo-main-grid > * {
+	margin-top: 0 !important;
+}
+
+.theo-box > .sl-heading-wrapper {
+	display: block;
+	margin: 0 -0.9rem 0.6rem;
+}
+
+.theo-box > .sl-heading-wrapper h2 {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	margin: 0 !important;
+}
+
+.theo-box > .sl-heading-wrapper {
+	margin-bottom: 0;
+}
+
+.theo-box > ul,
+.theo-box > p {
+	margin-top: 0.5rem !important;
+}
