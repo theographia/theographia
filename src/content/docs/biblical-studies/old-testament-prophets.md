@@ -58,7 +58,7 @@ Micah sums up what is asked in a verse that is often quoted:
 >
 > Jeremiah 31:33 (BSB)
 
-In Christian reading, this promise is taken up in the New Testament and applied to the work of Christ. In Jewish reading, the promise concerns the renewal of the covenant between God and Israel, and Jewish interpreters understand it in relation to the Torah and to the future restoration of the people. The article on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/) notes the same difference of emphasis.
+In Christian reading, this promise is taken up in the [New Testament](/biblical-studies/new-testament/) and applied to the work of Christ. In Jewish reading, the promise concerns the renewal of the covenant between God and Israel, and Jewish interpreters understand it in relation to the Torah and to the future restoration of the people. The article on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/) notes the same difference of emphasis.
 
 ### The prophetic books
 

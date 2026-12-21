@@ -93,7 +93,7 @@ Other writings called gospels circulated in early Christianity, such as the Gosp
 
 **The first generation.** The first Christians proclaimed Jesus orally and in letters, and the Gospels, as written narratives, appeared a generation or more after his death. They arose in a Jewish and Greco-Roman world in which accounts of notable people and sacred stories were familiar forms.[^chadwick-early]
 
-**The second century.** The four Gospels were already widely read in the churches in the second century. Writers such as Irenaeus argued that the church has four Gospels and that these are authoritative, in response to those who preferred a single Gospel or additional ones. The Gospels were read in worship together with the writings of the apostles and the Old Testament.[^metzger-canon][^chadwick-early]
+**The second century.** The four Gospels were already widely read in the churches in the second century. Writers such as Irenaeus argued that the church has four Gospels and that these are authoritative, in response to those who preferred a single Gospel or additional ones. The Gospels were read in worship together with the writings of the apostles and the [Old Testament](/biblical-studies/old-testament-hebrew-bible/).[^metzger-canon][^chadwick-early]
 
 **Later history.** The Gospels have been among the most commented-on, preached, and translated texts in history. In the modern period, critical study developed methods of source, form, and redaction criticism on the Gospels, and in recent decades, narrative and literary approaches and the study of oral tradition have added to the picture.
 

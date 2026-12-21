@@ -6,7 +6,7 @@ id: "THG-0114"
 
 ## Quick Summary
 
-In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some New Testament writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people, against oneself, and against creation.
+In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some [New Testament](/biblical-studies/new-testament/) writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people, against oneself, and against creation.
 
 The major traditions agree that all human beings sin, that sin has damaged human life and is the root of death and alienation, and that God forgives sin in Christ. They differ on how sin is passed on from Adam, on how far it damages the human will, on how to classify the gravity of sins, and on how forgiveness is received. Jewish and Muslim teaching also treats sin as a serious matter, and Jewish tradition does not teach that sin is inherited in the way that most Christian churches have taught.
 
@@ -89,7 +89,7 @@ The Christian message is that sin is forgiven and its power broken through Chris
 >
 > 1 John 1:8-9 (BSB)
 
-The churches differ on the form of confession. The Catholic Church teaches that sins committed after baptism are forgiven in the sacrament of penance, in which a priest pronounces absolution. The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, though it is less common in practice. Many other Protestant churches stress confession to God, common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
+The churches differ on the form of confession. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that sins committed after baptism are forgiven in the sacrament of penance, in which a priest pronounces absolution. The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, though it is less common in practice. Many other Protestant churches stress confession to God, common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
 
 ### Sin and responsibility
 

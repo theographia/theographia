@@ -16,11 +16,11 @@ The idea of a global Christianity is not only about numbers. The faith did not b
 
 Statements about the number of Christians depend on how Christians are counted. Surveys and censuses sometimes ask people to identify their religion, which includes many who rarely attend a church, and sometimes count only members or attenders recorded by the churches. In some countries, such as China, the government's restrictions on religion and the existence of unregistered churches make any number uncertain, and estimates vary widely. Scholars who study world Christianity use many sources, including national censuses, surveys, and church records, and the figures in popular reports are estimates and should be read as such. This article uses no exact figures for that reason, but only the broad outline that these sources support.
 
-World Christianity is also very varied. The main families are the Catholic Church, the largest single body; the Orthodox churches, which include the Eastern Orthodox and the Oriental Orthodox; the Protestant and Anglican churches; and a large and very diverse group of Pentecostal, charismatic, and independent churches. The article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) describes these. Scholars often count the independent churches, which are not part of an older denomination and were founded locally, as a separate category, since they are among the fastest-growing groups.
+World Christianity is also very varied. The main families are the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), the largest single body; the Orthodox churches, which include the Eastern Orthodox and the Oriental Orthodox; the Protestant and Anglican churches; and a large and very diverse group of Pentecostal, charismatic, and independent churches. The article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) describes these. Scholars often count the independent churches, which are not part of an older denomination and were founded locally, as a separate category, since they are among the fastest-growing groups.
 
 ### An old global faith
 
-From its beginning, the New Testament presents the faith as one that is meant to cross boundaries. The risen Christ says to his disciples:
+From its beginning, the [New Testament](/biblical-studies/new-testament/) presents the faith as one that is meant to cross boundaries. The risen Christ says to his disciples:
 
 > But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”
 >
@@ -56,7 +56,7 @@ A large part of the recent growth is in Pentecostal and charismatic churches, wh
 
 ### Migration, mission in reverse, and the West
 
-Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and they found congregations that are among the most vibrant in the cities of the West. Churches in the Global South send missionaries to the West and to other parts of the world, so that the older picture of mission from the West to the rest has been replaced by mission from everywhere to everywhere. In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the Anglican Communion.
+Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and they found congregations that are among the most vibrant in the cities of the West. Churches in the Global South send missionaries to the West and to other parts of the world, so that the older picture of mission from the West to the rest has been replaced by mission from everywhere to everywhere. In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the [Anglican Communion](/denominations-and-traditions/anglican-communion/).
 
 ### Colonialism, politics, and persecution
 

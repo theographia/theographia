@@ -16,7 +16,7 @@ This article describes the biblical hope, the traditional topics, and the main i
 
 ### The biblical hope
 
-The Old Testament looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) looks forward to the day of the LORD, to the restoration of Israel, and to a time when God will bring justice and peace to the earth. Later writings, such as the book of Daniel, speak of the resurrection of the dead. The New Testament proclaims that the kingdom of God has come near in Jesus, and that it will be completed at his return. Interpreters often describe this as a tension between the "already" and the "not yet": the age to come has begun in the life, death, and resurrection of Jesus, and it awaits its fulfilment.
 
 The New Testament sets out the hope for the renewal of creation in vivid images.
 
@@ -32,7 +32,7 @@ Paul describes the destruction of death as the last stage of Christ's victory.
 
 ### Death and the intermediate state
 
-Christians have held different views on what happens between a person's death and the resurrection. The Catholic Church teaches that the soul is judged at death, and that those who die in grace but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most Protestant churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
+Christians have held different views on what happens between a person's death and the resurrection. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that the soul is judged at death, and that those who die in grace but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most Protestant churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
 
 ### The return of Christ
 

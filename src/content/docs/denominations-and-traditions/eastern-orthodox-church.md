@@ -8,7 +8,7 @@ id: "THG-0505"
 
 The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven ecumenical councils and share the same doctrine, worship, and sacramental life. It is the second-largest Christian communion, with a membership that estimates place at some two hundred million or more, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
 
-The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which Scripture, the creeds, the councils, the fathers, the liturgy, and the icons are parts. The churches are led by bishops and are not under a single head. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the Catholic Church attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Ecumenical Councils](/church-history/ecumenical-councils/).
+The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which Scripture, the creeds, the councils, the fathers, the liturgy, and the icons are parts. The churches are led by bishops and are not under a single head. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Ecumenical Councils](/church-history/ecumenical-councils/).
 
 ## Core Concepts
 
@@ -36,13 +36,13 @@ The Orthodox also cite the apostle Paul's counsel to hold fast to the traditions
 >
 > 2 Thessalonians 2:15 (BSB)
 
-They recognize seven ecumenical councils, from Nicaea (325) to the Second Council of Nicaea (787), and they hold that a council is ecumenical when its decisions have been received by the whole church. They did not accept the later Western councils as ecumenical (see [Ecumenical Councils](/church-history/ecumenical-councils/)). The church of the Acts of the Apostles is a model for how the council of apostles and elders decided questions:
+They recognize seven ecumenical councils, from Nicaea (325) to the Second Council of Nicaea (787), and they hold that a council is ecumenical when its decisions have been received by the whole church. They did not accept the later Western councils as ecumenical (see [Ecumenical Councils](/church-history/ecumenical-councils/)). The church of the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) is a model for how the council of apostles and elders decided questions:
 
 > It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements:
 >
 > Acts 15:28 (BSB)
 
-The Orthodox use the Greek Septuagint as the Old Testament text in much of their worship, and their canon includes books that Protestants do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^ware-orthodox]
+The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) text in much of their worship, and their canon includes books that Protestants do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^ware-orthodox]
 
 ### God, Christ, and human beings
 
@@ -81,7 +81,7 @@ The Orthodox churches have bishops, priests, and deacons. Priests and deacons ma
 
 ## Historical Context
 
-**The early church and the councils.** Christianity spread through the Greek-speaking Roman world, and the churches of the East, among them Antioch, Alexandria, Jerusalem, and later Constantinople, took a leading part in the councils that defined the doctrine of the Trinity and of Christ. After Constantine founded Constantinople as a new capital, the church there rose in importance, and the Council of Chalcedon (451) confirmed and extended the rank second to Rome's that the First Council of Constantinople (381) had given its bishop, a decision that Rome did not accept. The Orthodox speak of the five ancient patriarchates, of Rome, Constantinople, Alexandria, Antioch, and Jerusalem, as a model of the church's order.[^meyendorff-imperial][^davis-councils]
+**The early church and the councils.** Christianity spread through the Greek-speaking Roman world, and the churches of the East, among them Antioch, Alexandria, Jerusalem, and later Constantinople, took a leading part in the councils that defined the doctrine of the Trinity and of Christ. After Constantine founded Constantinople as a new capital, the church there rose in importance, and the [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/) confirmed and extended the rank second to Rome's that the First Council of Constantinople (381) had given its bishop, a decision that Rome did not accept. The Orthodox speak of the five ancient patriarchates, of Rome, Constantinople, Alexandria, Antioch, and Jerusalem, as a model of the church's order.[^meyendorff-imperial][^davis-councils]
 
 **The Byzantine centuries.** The Eastern Roman or Byzantine Empire carried on for nearly a thousand years after the fall of the West, and the church and the empire were closely linked. The icon controversy of the eighth and ninth centuries ended with the restoration of the icons in 843, which the Orthodox celebrate as the Triumph of Orthodoxy. Missionaries, among them Cyril and Methodius, brought the faith to the Slavs, and the baptism of Rus' under Prince Vladimir at the end of the tenth century began the history of Russian Christianity.[^ware-orthodox]
 

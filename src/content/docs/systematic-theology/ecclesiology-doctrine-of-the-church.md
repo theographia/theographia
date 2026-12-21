@@ -6,7 +6,7 @@ id: "THG-0163"
 
 ## Quick Summary
 
-Ecclesiology is the part of Christian theology that treats the church: what it is, how it is related to Christ and the Holy Spirit, how it is ordered, and what it is for. The word comes from the Greek *ekklesia*, which means an assembly or gathering and which the New Testament uses for the community of those who follow Jesus Christ.
+Ecclesiology is the part of Christian theology that treats the church: what it is, how it is related to Christ and the Holy Spirit, how it is ordered, and what it is for. The word comes from the Greek *ekklesia*, which means an assembly or gathering and which the [New Testament](/biblical-studies/new-testament/) uses for the community of those who follow Jesus Christ.
 
 All the major Christian traditions agree that the church belongs to Christ, that it is called together by the Spirit, and that it is sent into the world to worship God and to bear witness to the gospel. They differ on what makes a church a true church, on who has authority in it, on the nature and number of the sacraments, and on the relation of the visible church to the company of all believers. These differences lie behind the divisions among Catholic, Orthodox, Protestant, and other churches, which are surveyed in the article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
@@ -54,7 +54,7 @@ The Nicene Creed, in the form used by most churches, confesses belief in one, ho
 
 - **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.[^ccc]
 - **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the early church, and later movements, held that the church must be a community of the pure. The majority tradition, especially after Augustine's controversy with the Donatists, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.
-- **Catholic.** The word means universal or whole. It points to the church's extension through all places and times, and to its fullness of faith. The word is also the name of the Roman Catholic Church, and the Orthodox, Anglican, and Lutheran churches also use it of themselves in the creedal sense.
+- **Catholic.** The word means universal or whole. It points to the church's extension through all places and times, and to its fullness of faith. The word is also the name of the Roman [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/), and the Orthodox, Anglican, and Lutheran churches also use it of themselves in the creedal sense.
 - **Apostolic.** The church is founded on the apostles and keeps their teaching and mission. Churches differ on whether apostolicity is preserved chiefly by the faithful keeping of apostolic teaching or also by the historic succession of bishops, a question that a planned article on apostolic succession will treat.
 
 ### Ministry, order, and authority

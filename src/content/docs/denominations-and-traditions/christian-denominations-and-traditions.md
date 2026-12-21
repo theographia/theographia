@@ -8,7 +8,7 @@ id: "THG-0503"
 
 Christians are organized in many churches. The word *denomination* is used mainly in Protestant and English-speaking settings for a distinct church body within a wider Christian community. Churches that see themselves as the one church, such as the Catholic Church and the Orthodox churches, do not usually describe themselves as denominations. The word *tradition* is broader: it names a family of churches that share a history, teaching, worship, and structure.
 
-The main families are the Catholic Church, the Eastern Orthodox churches, the Oriental Orthodox churches, the Church of the East and its descendants, and the churches of the Protestant Reformation and their offshoots, which include Lutheran, Reformed, Anglican, Anabaptist, Baptist, Methodist, Pentecostal, and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
+The main families are the Catholic Church, the Eastern Orthodox churches, the Oriental Orthodox churches, the Church of the East and its descendants, and the churches of the [Protestant Reformation](/church-history/protestant-reformation/) and their offshoots, which include Lutheran, Reformed, Anglican, Anabaptist, Baptist, Methodist, Pentecostal, and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
 
 These families share a great deal. Nearly all confess one God as Father, Son, and Holy Spirit, hold that Jesus Christ is Lord, and honor the Bible. They differ on the nature of the church and its authority, on the sacraments, on how salvation is described, and on worship and ministry. This article gives a map of the families, says briefly how each arose, and states the main points of difference. Each has its own more detailed article.
 
@@ -18,7 +18,7 @@ These families share a great deal. Nearly all confess one God as Father, Son, an
 
 - **Church** can mean the whole Christian community, a particular body such as the Catholic Church, a regional or national church, or a local congregation. Writers must be read with attention to which sense they intend.
 - **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.[^odcc]
-- **Communion** names a fellowship of churches that recognize each other's teaching and sacraments and are in full fellowship, as in the Anglican Communion or the communion of the Eastern Orthodox churches.[^odcc]
+- **Communion** names a fellowship of churches that recognize each other's teaching and sacraments and are in full fellowship, as in the [Anglican Communion](/denominations-and-traditions/anglican-communion/) or the communion of the Eastern Orthodox churches.[^odcc]
 - **Tradition** is used for a family with a shared inheritance, for example the Reformed tradition or the Wesleyan tradition. The word also means, in Catholic and Orthodox usage, the teaching handed on in the church.
 - **Confession** refers to a body defined by a written statement of faith, such as the Lutheran confessions collected in the *Book of Concord*.
 
@@ -44,7 +44,7 @@ Four sets of questions explain most of the differences.
 
 Christians have often described one another in unflattering terms, and the vocabulary of division is itself disputed. For example, some traditions call themselves "catholic" or "orthodox" in a sense that other traditions share, and the labels "Roman Catholic," "Greek Orthodox," and "Protestant" are accepted by some bodies and rejected by others. This encyclopedia uses the names that churches use for themselves where it can, and states each tradition's teaching as its own members would.
 
-The New Testament records Jesus's prayer for unity and urges believers to avoid division. These texts are cited by every tradition in its own way, in discussion of how unity is to be understood and restored:
+The [New Testament](/biblical-studies/new-testament/) records Jesus's prayer for unity and urges believers to avoid division. These texts are cited by every tradition in its own way, in discussion of how unity is to be understood and restored:
 
 > I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message, that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me.
 >
@@ -95,7 +95,7 @@ Later movements added further families: **Baptist** churches, **Methodist** and 
 
 #### Other groups and independent churches
 
-Some groups, such as the Church of Jesus Christ of Latter-day Saints, Jehovah's Witnesses, and Christian Science, arose in the Christian world but differ from the historic churches on matters such as the Trinity or the sources of authority, and most other Christian bodies do not count them as part of the historic Christian family. They are described in their own terms in separate articles. Alongside them stand many independent churches in Africa, Asia, and Latin America that arose from local initiative and do not belong to any older denomination.
+Some groups, such as the Church of Jesus Christ of Latter-day Saints, Jehovah's Witnesses, and Christian Science, arose in the Christian world but differ from the historic churches on matters such as the [Trinity](/systematic-theology/trinity/) or the sources of authority, and most other Christian bodies do not count them as part of the historic Christian family. They are described in their own terms in separate articles. Alongside them stand many independent churches in Africa, Asia, and Latin America that arose from local initiative and do not belong to any older denomination.
 
 ## Historical Context
 

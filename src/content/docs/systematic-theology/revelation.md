@@ -8,7 +8,7 @@ id: "THG-0002"
 
 In Christian theology, *revelation* names God's act of making himself known. The word translates the Latin *revelatio*, "an unveiling," and the Greek *apokalypsis*. It is the starting point of most Christian teaching, since Christians hold that God can be known only because God has chosen to be known.
 
-This article is about the doctrine of revelation. It is not about the biblical book called Revelation, or the Apocalypse, which has its own place among the New Testament articles.
+This article is about the doctrine of revelation. It is not about the biblical book called Revelation, or the Apocalypse, which has its own place among the [New Testament](/biblical-studies/new-testament/) articles.
 
 Christians commonly distinguish two things. *General revelation* is God's self-disclosure through creation, human conscience, and history, available in some sense to all people. *Special revelation* is God's self-disclosure in particular events and words, especially in the history of Israel and, for Christians, in Jesus Christ, and in the Scriptures that bear witness to him. Traditions agree that God has spoken in Christ. They differ on how far general revelation can lead to a true knowledge of God, on how special revelation is preserved and communicated, and on the roles of Scripture, tradition, and the church's teaching authority in that process.
 
@@ -81,7 +81,7 @@ Christian writers also stress that revelation does not give exhaustive knowledge
 
 ### Revelation and other religions
 
-Christian traditions differ on how the doctrine of revelation applies to other religions. Some hold that Christ is the only saving revelation of God and that other religions contain at most partial or distorted knowledge. Others, including the Catholic Church in the declaration *Nostra aetate* of the Second Vatican Council, say that the church rejects nothing that is true and holy in other religions while continuing to proclaim Christ. Still others argue that God is revealed more widely than Christians have usually allowed. These questions are large enough to need their own treatment.
+Christian traditions differ on how the doctrine of revelation applies to other religions. Some hold that Christ is the only saving revelation of God and that other religions contain at most partial or distorted knowledge. Others, including the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) in the declaration *Nostra aetate* of the Second Vatican Council, say that the church rejects nothing that is true and holy in other religions while continuing to proclaim Christ. Still others argue that God is revealed more widely than Christians have usually allowed. These questions are large enough to need their own treatment.
 
 ## Historical Context
 

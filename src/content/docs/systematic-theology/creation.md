@@ -32,11 +32,11 @@ Other biblical writers speak of creation by God's word and as the work of the So
 >
 > Colossians 1:16-17 (BSB)
 
-Christians therefore speak of creation as the work of the whole Trinity: the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
+Christians therefore speak of creation as the work of the whole [Trinity](/systematic-theology/trinity/): the Father creates through the Son, in the power of the Spirit. The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
 
 ### Creation from nothing
 
-Christian theology has taught since the second century that God created the world *ex nihilo*, out of nothing, meaning that God did not make the world out of pre-existing matter and that nothing exists that is not made by God. The doctrine excludes the view that matter is eternal and independent, which was held by some philosophers, and the view that the material world is evil or the work of a lesser power, which was held by some Gnostic groups. The New Testament letter to the Hebrews is often cited, though scholars and traditions differ on whether the Bible itself states the doctrine directly or whether it is a development of what the Bible teaches:
+Christian theology has taught since the second century that God created the world *ex nihilo*, out of nothing, meaning that God did not make the world out of pre-existing matter and that nothing exists that is not made by God. The doctrine excludes the view that matter is eternal and independent, which was held by some philosophers, and the view that the material world is evil or the work of a lesser power, which was held by some Gnostic groups. The [New Testament](/biblical-studies/new-testament/) letter to the Hebrews is often cited, though scholars and traditions differ on whether the Bible itself states the doctrine directly or whether it is a development of what the Bible teaches:
 
 > By faith we understand that the universe was formed at God’s command, so that what is seen was not made out of what was visible.
 >
@@ -86,7 +86,7 @@ Christians interpret the Genesis accounts in different ways. The following posit
 - **Intelligent design** holds that some features of the natural world are best explained by the action of an intelligent cause. It is controversial; most scientific bodies do not regard it as science, and some Christians also reject it on theological or scientific grounds.
 - **Literary and ancient Near Eastern readings** interpret Genesis in the light of the literature of the ancient world, as a theological account that responds to the creation stories of Israel's neighbors, and not as a report of events.
 
-Christians who hold these views are in dialogue within and among the churches. The Catholic Church holds that the teaching of the faith about creation is not in conflict with the findings of science, and the Orthodox churches likewise do not hold a single position on how Genesis is to be read in relation to science. The scientific consensus on the age of the earth and on evolution is the settled position of the relevant sciences, and the question for the theological traditions is how to relate it to Scripture and doctrine.
+Christians who hold these views are in dialogue within and among the churches. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) holds that the teaching of the faith about creation is not in conflict with the findings of science, and the Orthodox churches likewise do not hold a single position on how Genesis is to be read in relation to science. The scientific consensus on the age of the earth and on evolution is the settled position of the relevant sciences, and the question for the theological traditions is how to relate it to Scripture and doctrine.
 
 ### Disputed questions
 
@@ -98,7 +98,7 @@ Christians who hold these views are in dialogue within and among the churches. T
 
 ## Historical Context
 
-**The Old Testament and Judaism.** The Old Testament speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
+**The Old Testament and Judaism.** The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
 
 **The early church.** The church affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and Augustine wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.[^kelly-ecd]
 

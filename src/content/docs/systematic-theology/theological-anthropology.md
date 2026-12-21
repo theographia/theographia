@@ -39,9 +39,9 @@ Together, these texts say that human beings belong to the creation, since they a
 The meaning of the "image of God" has been discussed from the early church to the present. The Hebrew Bible says little about it directly, and the interpretations have developed in several directions, which are not mutually exclusive.
 
 - **Structural or substantive views.** The image is a quality or capacity in human beings, such as reason, will, or the ability to love. Many of the Fathers and medieval theologians, including Augustine and Aquinas, held a view of this kind, and located the image chiefly in the human mind, which can know and love God.
-- **Functional views.** The image is the role of ruling and caring for creation on God's behalf, as the context of Genesis 1:26 suggests. Many modern Old Testament scholars favor this, drawing on the ancient Near Eastern background in which a king was called the image of a god.
+- **Functional views.** The image is the role of ruling and caring for creation on God's behalf, as the context of Genesis 1:26 suggests. Many modern [Old Testament](/biblical-studies/old-testament-hebrew-bible/) scholars favor this, drawing on the ancient Near Eastern background in which a king was called the image of a god.
 - **Relational views.** The image is the relationship of human beings to God and to each other. Karl Barth and Emil Brunner, in different ways, argued that the image is found in the relation between persons, with Barth drawing attention to the words "male and female He created them."
-- **Christological views.** Christ is the true image of God, and human beings are being renewed in his image. The New Testament speaks of this in a passage about the new self:
+- **Christological views.** Christ is the true image of God, and human beings are being renewed in his image. The [New Testament](/biblical-studies/new-testament/) speaks of this in a passage about the new self:
 
 > Do not lie to one another, since you have taken off the old self with its practices, and have put on the new self, which is being renewed in knowledge in the image of its Creator.
 >
@@ -66,7 +66,7 @@ The Bible uses a range of words for human beings, such as the Hebrew *nephesh* (
 - **Dichotomy.** The human being is composed of two elements, body and soul (or spirit), and the soul survives death. This has been the most common view in the history of the church.
 - **Trichotomy.** The human being has three parts, body, soul, and spirit. It has been held in some Eastern writers and in some modern Protestant groups, and has been criticized by many theologians as resting on a particular reading of a few texts.
 - **Holistic or monistic views.** The human being is a single living whole, and the soul is not a separate substance. Many modern biblical scholars and theologians, in the churches of the Reformation and in Catholic thought, have taken views of this kind, often in combination with the doctrine of the resurrection of the body, in which the whole person is raised.
-- **The soul as the form of the body.** Thomas Aquinas, drawing on Aristotle, taught that the rational soul is the form of the body, so that the human person is a unity of body and soul. The Council of Vienne (1311-1312) taught that the rational soul is of itself the form of the human body, and the Catholic Church has kept this language.[^aquinas-summa][^ccc]
+- **The soul as the form of the body.** Thomas Aquinas, drawing on Aristotle, taught that the rational soul is the form of the body, so that the human person is a unity of body and soul. The Council of Vienne (1311-1312) taught that the rational soul is of itself the form of the human body, and the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) has kept this language.[^aquinas-summa][^ccc]
 
 The early church was influenced in different ways by Platonic philosophy, which stressed the separation of the soul from the body. Christian teaching differed from it in holding that the body is part of God's good creation, that the human being is not complete without it, and that the end of the Christian hope is the resurrection of the body and not only the immortality of the soul. These topics are discussed in the planned articles on Soul, Spirit, and Body and on Humanity as Embodied Persons, and the hope of resurrection in the article on [Eschatology](/systematic-theology/eschatology/).
 
@@ -78,7 +78,7 @@ Genesis speaks of human beings as "male and female," and the Christian tradition
 
 ### Vocation and relationships
 
-Christian anthropology holds that human beings are made for something. The vocation named in Genesis includes caring for creation, the family and community, work, and above all the knowledge and love of God. The church has taught that the human heart finds rest in God, as Augustine wrote at the opening of the *Confessions*. The tradition holds that human beings are made for community, in marriage, in family, in society, and in the church, and many modern theologians have drawn on the doctrine of the Trinity, which describes God as a communion of persons, in order to describe human beings as persons in relation.
+Christian anthropology holds that human beings are made for something. The vocation named in Genesis includes caring for creation, the family and community, work, and above all the knowledge and love of God. The church has taught that the human heart finds rest in God, as Augustine wrote at the opening of the *Confessions*. The tradition holds that human beings are made for community, in marriage, in family, in society, and in the church, and many modern theologians have drawn on the doctrine of the [Trinity](/systematic-theology/trinity/), which describes God as a communion of persons, in order to describe human beings as persons in relation.
 
 ### Sin, freedom, and renewal
 

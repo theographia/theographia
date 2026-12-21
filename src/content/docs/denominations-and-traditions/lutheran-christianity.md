@@ -6,7 +6,7 @@ id: "THG-0526"
 
 ## Quick Summary
 
-Lutheran Christianity is the family of churches that trace their teaching to Martin Luther and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans teach that sinners are made right with God by grace alone, through faith alone, for the sake of Christ, and they hold that God gives this grace through the means of grace: the preaching of the gospel and the sacraments of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. This article presents the tradition in its own terms and notes where Lutherans differ among themselves and with others. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
+Lutheran Christianity is the family of churches that trace their teaching to [Martin Luther](/historical-figures-and-councils/martin-luther/) and the sixteenth-century movement at Wittenberg, and that hold to confessions, most of them collected in the *Book of Concord* (1580). Lutherans teach that sinners are made right with God by grace alone, through faith alone, for the sake of Christ, and they hold that God gives this grace through the means of grace: the preaching of the gospel and the sacraments of baptism and the Lord's Supper.[^lohse-luther][^book-of-concord] Lutheran churches are found in Germany, the Nordic countries, North America, and increasingly in Africa and Asia, and they range from national churches to small confessional synods. This article presents the tradition in its own terms and notes where Lutherans differ among themselves and with others. It builds on [Protestant Christianity](/denominations-and-traditions/protestant-christianity/) and the [Lutheran Reformation](/church-history/lutheran-reformation/).
 
 ## Core Concepts
 
@@ -22,7 +22,7 @@ The central teaching of the Lutheran tradition is justification by faith. Luther
 >
 > Ephesians 2:8-9 (BSB)
 
-The Smalcald Articles say that nothing in this article may be given up, later Lutheran writers called it the article by which the church stands or falls, and the confessions teach that good works are the fruit and not the cause of salvation. The Catholic Church teaches that justification involves both the forgiveness of sins and the renewal of the person by grace.[^ccc] The two traditions argued about this in the sixteenth century, and from the 1960s they held long dialogues; see [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/).[^lohse-luther][^book-of-concord]
+The Smalcald Articles say that nothing in this article may be given up, later Lutheran writers called it the article by which the church stands or falls, and the confessions teach that good works are the fruit and not the cause of salvation. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that justification involves both the forgiveness of sins and the renewal of the person by grace.[^ccc] The two traditions argued about this in the sixteenth century, and from the 1960s they held long dialogues; see [Justification](/systematic-theology/justification/) and [Grace](/systematic-theology/grace/).[^lohse-luther][^book-of-concord]
 
 ### Law and gospel
 

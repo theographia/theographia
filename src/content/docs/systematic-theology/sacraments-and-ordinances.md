@@ -8,7 +8,7 @@ id: "THG-0164"
 
 Sacraments and ordinances are the rites that Christian churches practice in obedience to Christ and as a way of living in the gospel. Baptism and the Lord's Supper, also called the Eucharist or Holy Communion, are practiced by almost all churches. The word "sacrament" comes from the Latin *sacramentum*, which the early Latin church used to translate the Greek *mysterion*, "mystery." Many Protestant churches prefer the word "ordinance," to stress that these rites were ordained or commanded by Christ and are acts of obedience.
 
-The churches agree that baptism and the Lord's Supper have been given by Christ and are important for Christian life. They differ on how many such rites there are, on how God acts in them, on who may receive them and who may administer them, and on what is present in the Lord's Supper. Some groups, such as the Quakers and the Salvation Army, do not practice the outward rites of baptism and communion at all, and understand the baptism and the supper of the New Testament as spiritual realities.
+The churches agree that baptism and the Lord's Supper have been given by Christ and are important for Christian life. They differ on how many such rites there are, on how God acts in them, on who may receive them and who may administer them, and on what is present in the Lord's Supper. Some groups, such as the Quakers and the Salvation Army, do not practice the outward rites of baptism and communion at all, and understand the baptism and the supper of the [New Testament](/biblical-studies/new-testament/) as spiritual realities.
 
 This article describes the biblical basis, the main concepts, the history of the doctrine, and the teaching of the traditions. It builds on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/). The individual rites will have their own articles.
 
@@ -28,7 +28,7 @@ Paul interprets baptism as sharing in the death and resurrection of Christ:
 >
 > Romans 6:3-4 (BSB)
 
-In the Acts of the Apostles, Peter links baptism with repentance, forgiveness, and the gift of the Spirit:
+In the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), Peter links baptism with repentance, forgiveness, and the gift of the Spirit:
 
 > Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit.
 >
@@ -48,7 +48,7 @@ Augustine described a sacrament as a visible sign of an invisible grace, and the
 
 ### The number of sacraments
 
-- **Seven.** The Catholic Church counts seven sacraments: baptism, confirmation, the Eucharist, penance (reconciliation), the anointing of the sick, holy orders, and matrimony. The number was set out by Peter Lombard in the twelfth century and was confirmed by the Council of Florence (1439) and the Council of Trent. The Eastern Orthodox churches commonly list seven "mysteries" as well, including chrismation (which is given at baptism), though they have not always held to a fixed number and do not draw the same distinctions as the West.[^ccc]
+- **Seven.** The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) counts seven sacraments: baptism, confirmation, the Eucharist, penance (reconciliation), the anointing of the sick, holy orders, and matrimony. The number was set out by Peter Lombard in the twelfth century and was confirmed by the Council of Florence (1439) and the Council of Trent. The Eastern Orthodox churches commonly list seven "mysteries" as well, including chrismation (which is given at baptism), though they have not always held to a fixed number and do not draw the same distinctions as the West.[^ccc]
 - **Two or "two and others."** Lutheran, Reformed, Methodist, and many other Protestant churches count baptism and the Lord's Supper as the sacraments instituted by Christ. The Lutheran confessions also call absolution a sacrament in some places. The Anglican Articles speak of two "sacraments of the gospel" and of five other rites "commonly called sacraments" that have grown out of corrupt practice or are states of life.
 - **Ordinances.** Baptist, Pentecostal, and many other evangelical and free churches speak of ordinances. They hold that Christ commanded baptism and the Lord's Supper to be observed, and they do not teach that these rites convey grace by the act itself, while many of them hold that the Lord is present to those who observe them in faith.
 - **No outward rites.** Quakers and the Salvation Army understand the baptism and supper of the New Testament as inward and do not practice water baptism or communion.

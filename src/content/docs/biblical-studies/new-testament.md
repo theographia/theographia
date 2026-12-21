@@ -6,9 +6,9 @@ id: "THG-0340"
 
 ## Quick Summary
 
-The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of Jesus in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of Jesus of Nazareth and to the life and teaching of the first churches. It consists of four Gospels, the Acts of the Apostles, twenty-one letters, and the book of Revelation.
+The New Testament is the second part of the Christian Bible. It is a collection of twenty-seven writings in Greek, composed by early followers of Jesus in the first century and perhaps the early second, that bear witness to the life, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/) and to the life and teaching of the first churches. It consists of four Gospels, the [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/), twenty-one letters, and the book of Revelation.
 
-Christians receive the New Testament as Scripture alongside the Old Testament. Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
+Christians receive the New Testament as Scripture alongside the [Old Testament](/biblical-studies/old-testament-hebrew-bible/). Jews do not, and the New Testament is not part of the Tanakh. Nearly all Christian traditions today use the same twenty-seven books; some Eastern churches, such as the Ethiopian Orthodox, include further writings, and the Syriac tradition historically omitted several of the shorter letters and Revelation.
 
 The New Testament is studied as a theological witness and as a body of ancient literature. Scholars ask who wrote each book, for whom, when, and why, and how the writings relate to one another and to Second Temple Judaism and the Greco-Roman world in which they arose. This article describes the collection, its contents, and the main questions that traditions and scholars discuss. It builds on the overview in [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/).
 
