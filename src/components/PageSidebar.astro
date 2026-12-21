@@ -3,6 +3,7 @@
 import MobileTableOfContents from 'virtual:starlight/components/MobileTableOfContents';
 import Infobox from './Infobox.astro';
 import ArticleTools from './ArticleTools.astro';
+import KeyTerms from './KeyTerms.astro';
 import { articleContext } from '../lib/encyclopedia';
 
 const { toc, entry } = Astro.locals.starlightRoute;
@@ -14,6 +15,7 @@ const ctx = await articleContext(entry);
 {ctx && (
 	<div class="theo-side sl-hidden lg:sl-block">
 		<Infobox row={ctx.row} division={ctx.division} published={ctx.publishedMap} image={ctx.image} />
+		<KeyTerms />
 		<ArticleTools title={ctx.row.title} id={ctx.row.id} />
 	</div>
 )}

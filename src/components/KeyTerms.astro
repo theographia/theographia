@@ -1,0 +1,13 @@
+---
+// Filled in the browser by GlossaryHover.astro: lists the glossary terms that appear in the article.
+interface Props {
+	inline?: boolean;
+}
+const { inline = false } = Astro.props;
+---
+
+<aside class:list={['theo-infobox', 'theo-keyterms', { 'theo-infobox-inline': inline }]} aria-label="Key terms" data-keyterms hidden>
+	<div class="theo-infobox-title">Key terms</div>
+	<ul class="theo-keyterms-list"></ul>
+	<p class="theo-keyterms-more"><a href="/glossary/">Full glossary</a></p>
+</aside>

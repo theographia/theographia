@@ -1056,3 +1056,57 @@ h4,
 .theo-glossary dt{font-weight:700;margin-top:.9rem;color:var(--sl-color-white)}
 .theo-glossary dd{margin:.15rem 0 0}
 .theo-varies{color:var(--sl-color-gray-3)}
+
+/* ---------- Glossary hover definitions and Key terms box ---------- */
+
+.theo-term {
+	border-bottom: 1px dotted var(--theo-gold);
+	cursor: help;
+}
+
+.theo-term:focus-visible,
+.theo-term-link:focus-visible {
+	outline: 2px solid var(--theo-gold);
+	outline-offset: 2px;
+}
+
+.theo-tip {
+	position: absolute;
+	z-index: 50;
+	max-width: min(20rem, calc(100vw - 16px));
+	padding: 0.55rem 0.75rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-top: 3px solid var(--theo-gold);
+	background: var(--sl-color-gray-6);
+	color: var(--sl-color-text);
+	font-size: 0.88rem;
+	line-height: 1.4;
+	box-shadow: 0 4px 14px rgb(0 0 0 / 0.35);
+	pointer-events: none;
+}
+
+.theo-tip[hidden] {
+	display: none;
+}
+
+.theo-keyterms .theo-keyterms-list {
+	margin: 0;
+	padding: 0.5rem 0.8rem 0.2rem;
+	list-style: none;
+	columns: 2;
+	column-gap: 1rem;
+}
+
+.theo-keyterms .theo-keyterms-list li {
+	break-inside: avoid;
+}
+
+.theo-keyterms .theo-keyterms-more {
+	margin: 0;
+	padding: 0.2rem 0.8rem 0.6rem;
+	font-size: 0.85rem;
+}
+
+.theo-keyterms[hidden] {
+	display: none;
+}
