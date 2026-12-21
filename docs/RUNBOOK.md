@@ -53,6 +53,9 @@ Every article must have one public-domain picture in its infobox (artwork, manus
 2. **Glossary.** Run `python3 scripts/glossary-candidates.py`. From the list pick only real technical terms that readers of the new articles would need (usually 3 to 10 per batch; ignore names of people, places and books). Add each to `src/data/glossary.json` with a definition of one or two sentences in your own words (not copied from a dictionary), `article` set to the exact title of the best live article, `varies: true` where traditions differ, `match` listing every spelling to detect, and `hover: false` for very common words. Check each definition against the three dictionaries in the project docs (`project_search`) where they cover it; list in the PR any term you could not check.
 3. Include both in the same batch pull request. The audit and build must still pass. List the new terms and the number of links added in the PR description.
 
+### 3d. Audit backlog (two live articles per run; Jonathan 2026-12-21)
+After 3c, open `docs/AUDIT-BACKLOG.md` and take the first two unchecked articles. Check every listed lead against sources (use the register; verify and add a source if needed), fix what is confirmed, soften or remove what cannot be sourced, and leave correct text alone. Tick the item with a short note. No `source needed` flags. Keep these edits in the same pull request, run the audit and build again, and list in the PR what was fixed, what was already correct and what could not be verified. If this step fails, skip it and still merge the new articles only if they pass on their own.
+
 ## 4. Mechanical audit (Gate E)
 1. Save every fetched verse in a file `verses.json` kept outside the repo (scratchpad): `{"John 3:16": "exact BSB text", ...}`.
 2. `python3 scripts/audit-articles.py --verses verses.json <the 5 files>` must print `PROBLEMS: 0`.
