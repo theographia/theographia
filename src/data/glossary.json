@@ -25,11 +25,11 @@
  },
  {
   "term": "Catechism",
-  "definition": "A summary of Christian teaching, often in question-and-answer form, used to instruct new or young believers."
+  "definition": "A summary of Christian teaching, often in question-and-answer form, used to instruct the young and new believers."
  },
  {
   "term": "Chalcedonian Definition",
-  "definition": "The statement of the Council of Chalcedon (451) that Christ is one person in two natures, divine and human. Most churches accept it; the Oriental Orthodox churches do not use its wording.",
+  "definition": "The statement of the Council of Chalcedon (451) that Jesus Christ is one person, fully God and fully human, in two natures. The Catholic, Eastern Orthodox and Protestant churches accept it; the Oriental Orthodox churches did not accept the council.",
   "article": "Council of Chalcedon (451)"
  },
  {
@@ -39,7 +39,7 @@
  },
  {
   "term": "Church",
-  "definition": "The community of those who follow Christ. Traditions differ on what makes a church, on its visible structure, and on whether it is one institution or a fellowship of many.",
+  "definition": "The community of those who follow Christ. All the major traditions hold that it belongs to Christ and is called together by the Spirit; they differ on what makes a church a true church, who has authority in it, and how the visible church relates to the company of all believers.",
   "article": "Ecclesiology (Doctrine of the Church)",
   "varies": true
  },
@@ -110,13 +110,13 @@
  },
  {
   "term": "Justification",
-  "definition": "How a sinner is put right with God. Protestant traditions generally teach that it is by faith and counted as a gift; Catholic teaching includes an inward renewal of the person. The traditions have had formal conversations on how far they agree.",
+  "definition": "How a sinner is put right with God. In the Lutheran and Reformed traditions it is chiefly God's declaration that the sinner is righteous because of Christ's righteousness; Catholic teaching includes forgiveness and an inward renewal of the person by grace.",
   "article": "Justification",
   "varies": true
  },
  {
   "term": "Liturgy",
-  "definition": "The prescribed form of public worship in a church."
+  "definition": "The ordered form of a church's public worship."
  },
  {
   "term": "Messiah",
@@ -125,7 +125,7 @@
  },
  {
   "term": "Orthodoxy",
-  "definition": "Right belief, as opposed to heresy. Also the name of the Eastern Orthodox churches, and, with another word, of the Oriental Orthodox churches.",
+  "definition": "The word means 'right belief.' It is also the name of the Eastern Orthodox churches and, as 'Oriental Orthodox,' of a separate family of churches.",
   "article": "Eastern Orthodox Church",
   "varies": true
  },
@@ -136,7 +136,7 @@
  },
  {
   "term": "Predestination",
-  "definition": "The teaching that God has determined beforehand the salvation of some or all people. Traditions differ widely on what this means and on how it relates to human freedom.",
+  "definition": "The teaching that God has determined beforehand the destiny of those whom he saves. Traditions differ on its basis and scope, and on how it relates to human freedom.",
   "article": "Election and Predestination",
   "varies": true
  },
@@ -158,7 +158,7 @@
  },
  {
   "term": "Sacrament",
-  "definition": "A rite understood to convey or signify God's grace. Catholic and Orthodox churches count seven (or more broadly 'mysteries'); most Protestant churches count two, baptism and the Lord's Supper, and many call them ordinances.",
+  "definition": "A rite understood to convey or signify God's grace. The Catholic Church counts seven sacraments; most Protestant churches count two, baptism and the Lord's Supper, and many call them ordinances.",
   "article": "Sacraments and Ordinances",
   "varies": true
  },
@@ -191,7 +191,7 @@
  },
  {
   "term": "Theodicy",
-  "definition": "An attempt to explain how a good and powerful God can allow evil and suffering."
+  "definition": "An attempt to explain how God's justice can be maintained given the evil and suffering that exist in the world."
  },
  {
   "term": "Tradition",
