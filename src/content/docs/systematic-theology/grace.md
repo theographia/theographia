@@ -12,7 +12,7 @@ In Christian teaching, grace is God's free and undeserved favor toward human bei
 
 All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the [sacraments](/systematic-theology/sacraments-and-ordinances/). These differences go back to the disputes in the [early church](/church-history/early-christianity-first-third-centuries/) over Pelagius and Augustine and to the divisions of the sixteenth-century Reformation.
 
-This article describes the biblical language, the main terms and distinctions, the history of the debates, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), and it is followed by the article on Salvation (Soteriology).
+This article describes the biblical language, the main terms and distinctions, the history of the debates, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), and it is followed by the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ## Core Concepts
 
@@ -69,10 +69,6 @@ Most traditions teach that grace is given through the life of the church, in the
 3. **Grace and nature.** Whether grace builds on nature or contradicts it, and how far human beings can know God without grace, is discussed.
 4. **Cheap grace.** Dietrich Bonhoeffer's criticism of the use of grace as an excuse for a lack of discipleship has been widely taken up, and Christians of all traditions have said that grace and obedience belong together.
 
-### Where things stand
-
-All the major traditions agree that salvation and everything good in the Christian life come from God's initiative and not from human merit, and Christians of all traditions say that grace and obedience belong together. They remain divided on whether God alone works in conversion or God and the human being cooperate, on whether grace can be resisted, and on how grace is conveyed through the church and the sacraments. The divisions go back to the dispute between Augustine and Pelagius and to the Reformation, and they shape how each tradition speaks of freedom, works, and the means of grace.
-
 ## Historical Context
 
 **The Bible and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles (non-Jews). The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
@@ -94,6 +90,10 @@ The passages below are among those most often cited in the doctrine of grace.
 - **Titus 2:11-12.** The grace of God that appears, brings salvation, and instructs.
 - **2 Corinthians 12:9.** God's grace is sufficient.
 
+## Where Things Stand
+
+All the major traditions agree that salvation and everything good in the Christian life come from God's initiative and not from human merit, and Christians of all traditions say that grace and obedience belong together. They remain divided on whether God alone works in conversion or God and the human being cooperate, on whether grace can be resisted, and on how grace is conveyed through the church and the sacraments. The divisions go back to the dispute between Augustine and Pelagius and to the Reformation, and they shape how each tradition speaks of freedom, works, and the means of grace.
+
 ## Related Articles
 
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
@@ -101,6 +101,7 @@ The passages below are among those most often cited in the doctrine of grace.
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
+- [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)
 - Letter to the Romans
 
 ## Selected Bibliography

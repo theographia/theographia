@@ -10,7 +10,7 @@ Jews, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), O
 
 Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. Nearly all Christian traditions receive the same twenty-seven books of the New Testament, though some ancient Syriac churches long used a shorter list, and the Ethiopian Orthodox canon adds further texts.
 
-The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), Old Testament (Hebrew Bible), and New Testament.
+The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/), and [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -81,10 +81,6 @@ The last chapter of the Bible includes a warning against adding to or taking fro
 
 Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Scholars generally observe that similar warnings appear elsewhere in ancient literature, including in the Old Testament.
 
-### Where things stand
-
-Historians and the churches agree that the canon took shape gradually, that writings were used as Scripture before lists were drawn up, and that the Old Testament lists still differ among Jews, Catholics, Orthodox and Protestants. They disagree about what the process means: whether the church recognized books that already had divine authority, or whether its decision gave the list its authority. The question matters because the answer shapes how each tradition understands the authority of Scripture and of the church.
-
 ## Historical Context
 
 **Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. The Dead Sea Scrolls include copies of many books later in the Hebrew Bible and other works such as 1 Enoch, and scholars debate how far this shows that different groups held different sets of Scripture.[^tov-tc]
@@ -106,6 +102,10 @@ The passages below are among those most often cited in discussions of the canon.
 - **2 Peter 3:15-16.** Paul's letters and "the rest of the Scriptures."
 - **Jude 1:14-15.** A citation of a prophecy attributed to Enoch.
 - **Revelation 22:18-19.** The warning against adding to or taking from the book.
+
+## Where Things Stand
+
+Historians and the churches agree that the canon took shape gradually, that writings were used as Scripture before lists were drawn up, and that the Old Testament lists still differ among Jews, Catholics, Orthodox and Protestants. They disagree about what the process means: whether the church recognized books that already had divine authority, or whether its decision gave the list its authority. The question matters because the answer shapes how each tradition understands the authority of Scripture and of the church.
 
 ## Related Articles
 

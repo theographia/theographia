@@ -28,7 +28,7 @@ Zwingli's teaching on the [Lord's Supper](/systematic-theology/sacraments-and-or
 >
 > John 6:63 (BSB)
 
-Luther, who held that the words of Christ are to be taken as they stand, replied that Christ's body and blood are truly present in the Supper. At the Marburg Colloquy, a meeting arranged in October 1529 by Philip of Hesse, Luther, Zwingli, and others agreed fully on fourteen of fifteen articles and on the fifteenth agreed on much but not on the bodily presence of Christ, and the two movements remained apart. See Sacraments and Ordinances.[^potter-zwingli][^lindberg-european]
+Luther, who held that the words of Christ are to be taken as they stand, replied that Christ's body and blood are truly present in the Supper. At the Marburg Colloquy, a meeting arranged in October 1529 by Philip of Hesse, Luther, Zwingli, and others agreed fully on fourteen of fifteen articles and on the fifteenth agreed on much but not on the bodily presence of Christ, and the two movements remained apart. See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).[^potter-zwingli][^lindberg-european]
 
 ### Division and the Anabaptists
 
@@ -60,11 +60,7 @@ The Reformed churches share with the [Lutherans](/denominations-and-traditions/l
   >
   > Ephesians 1:4-5 (BSB)
 - **Union with Christ and the Supper.** Calvin taught that believers are united with Christ by the Spirit and faith, and that in the Lord's Supper they truly receive Christ's body and blood by the Spirit though Christ's body is in heaven. This differs from Zwingli's view that the bread and wine signify Christ's body and that Christ is present through faith and not in the elements, and from the Lutheran teaching that Christ's body and blood are present in, with, and under the bread and wine and received by all who communicate. In the Consensus Tigurinus (1549), Calvin and Bullinger agreed on a common statement of the Reformed doctrine.[^gordon-calvin]
-- **The church and its order.** The Reformed churches value the preaching of the word and the right administration of the sacraments as the marks of the church, and they have emphasized discipline and the ministry of elders and deacons as well as pastors. They did not keep bishops as a necessary part of the church, though some Reformed churches, as in Hungary, kept bishops. See Ecclesiology (Doctrine of the Church).
-
-### Where things stand
-
-The Reformed churches share with the Lutherans the main Protestant convictions about Scripture, justification by faith, and the priesthood of all believers, and they differ most clearly from them on how Christ is present in the Lord's Supper. Historians differ about how far Zwingli's reform owed to Luther, and the death of Servetus at Geneva has been criticized from the sixteenth century to the present. The differences matter because they explain why the two movements met at Marburg in 1529 and still remained apart.
+- **The church and its order.** The Reformed churches value the preaching of the word and the right administration of the sacraments as the marks of the church, and they have emphasized discipline and the ministry of elders and deacons as well as pastors. They did not keep bishops as a necessary part of the church, though some Reformed churches, as in Hungary, kept bishops. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).
 
 ## Historical Context
 
@@ -87,6 +83,10 @@ The Reformed churches share with the Lutherans the main Protestant convictions a
 - **Romans 9:10-24.** The teaching about God's choice and mercy that Calvin and his critics both discussed.
 - **Exodus 20:4-5.** The commandment concerning images, read in Reformed teaching as forbidding images in worship; Lutherans and Catholics, who count it as part of the first commandment, did not read it so.
 
+## Where Things Stand
+
+The Reformed churches share with the Lutherans the main Protestant convictions about Scripture, justification by faith, and the priesthood of all believers, and they differ most clearly from them on how Christ is present in the Lord's Supper. Historians differ about how far Zwingli's reform owed to Luther, and the death of Servetus at Geneva has been criticized from the sixteenth century to the present. The differences matter because they explain why the two movements met at Marburg in 1529 and still remained apart.
+
 ## Related Articles
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -96,8 +96,6 @@ The Reformed churches share with the Lutherans the main Protestant convictions a
 - [Lutheran Reformation](/church-history/lutheran-reformation/)
 - [John Calvin](/historical-figures-and-councils/john-calvin/)
 - [Radical Reformation](/church-history/radical-reformation/)
-- Huldrych Zwingli
-- Heinrich Bullinger
 
 ## Selected Bibliography
 

@@ -46,7 +46,7 @@ The Holy Spirit is a leading presence throughout the book. The Spirit comes on t
 >
 > Acts 2:4 (BSB)
 
-Christians have read this event differently. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and many [Protestant](/denominations-and-traditions/protestant-christianity/) traditions see Pentecost as the founding of the church by the Spirit, a unique event, and they differ on whether miraculous gifts continue. Classical [Pentecostals](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) read the book also as a pattern for later experience, in which believers receive a "baptism in the Holy Spirit" distinct from conversion, often with speaking in tongues as its sign, though Pentecostal groups differ on this. The articles on Pneumatology (Doctrine of the Holy Spirit) and Pentecostal and Charismatic Christianity describe these views.[^anderson-pentecostalism]
+Christians have read this event differently. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and many [Protestant](/denominations-and-traditions/protestant-christianity/) traditions see Pentecost as the founding of the church by the Spirit, a unique event, and they differ on whether miraculous gifts continue. Classical [Pentecostals](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) read the book also as a pattern for later experience, in which believers receive a "baptism in the Holy Spirit" distinct from conversion, often with speaking in tongues as its sign, though Pentecostal groups differ on this. The articles on [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and Pentecostal and Charismatic Christianity describe these views.[^anderson-pentecostalism]
 
 ### The church and its life
 
@@ -76,7 +76,7 @@ Paul, first called Saul, is introduced at the stoning of Stephen and is then the
 >
 > Acts 17:22-23 (BSB)
 
-The Paul of Acts and the Paul of the letters are the same figure to most readers, but scholars have noted differences. Acts emphasizes his preaching and mission, and shows him as a Roman citizen of Tarsus who regularly begins in the synagogue, while the letters emphasize his pastoral and theological writing about [justification](/systematic-theology/justification/), the law, and the Spirit. Acts rarely calls him an apostle, and it does not mention his letters. The accounts of his visits to Jerusalem in Acts and in Galatians are not easily matched. Some scholars take the differences to show that Acts is late or loose, others that the two writers had different aims, and others that the accounts can be reconciled. See Paul the Apostle and [Pauline Letters](/biblical-studies/pauline-letters/).[^dunn-paul][^fitzmyer-acts][^keener-acts1]
+The Paul of Acts and the Paul of the letters are the same figure to most readers, but scholars have noted differences. Acts emphasizes his preaching and mission, and shows him as a Roman citizen of Tarsus who regularly begins in the synagogue, while the letters emphasize his pastoral and theological writing about [justification](/systematic-theology/justification/), the law, and the Spirit. Acts rarely calls him an apostle, and it does not mention his letters. The accounts of his visits to Jerusalem in Acts and in Galatians are not easily matched. Some scholars take the differences to show that Acts is late or loose, others that the two writers had different aims, and others that the accounts can be reconciled. See [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/) and [Pauline Letters](/biblical-studies/pauline-letters/).[^dunn-paul][^fitzmyer-acts][^keener-acts1]
 
 ### Genre, sources, and historical value
 
@@ -97,10 +97,6 @@ Acts has sometimes been read in ways that have harmed Jews, especially in its ac
 3. **Is it history?** This is the question treated above under genre, sources, and historical value: scholars differ on how far the book reflects the events and how far it reflects the author's purposes.
 4. **Is it a pattern?** Whether the practices of the first church, including the sharing of goods and the experience of the Spirit, are meant to be repeated is a matter on which churches differ.
 5. **Why does it end as it does?** The book closes with Paul alive in Rome and does not report the outcome of his trial. Explanations include that the author wrote at that time, that he wished to end on the progress of the gospel, or that he had no more to say.
-
-### Where things stand
-
-Readers broadly agree that Acts and the Gospel of Luke form a two-part work, and that the book's most prominent subject is the entry of non-Jews into a movement that began among Jews. They differ about who wrote it, how closely it follows the events, and whether the practices of the first church are meant to be repeated. The questions matter because Acts is the only extended narrative of the movement's first generation, so every account of those years must decide how far to rely on it.
 
 ## Historical Context
 
@@ -126,6 +122,10 @@ The passages below are among the most important in Acts.
 - **Acts 17:22-23.** Paul at the Areopagus in Athens.
 - **Acts 28:30-31.** Paul preaching in Rome.
 
+## Where Things Stand
+
+Readers broadly agree that Acts and the Gospel of Luke form a two-part work, and that the book's most prominent subject is the entry of non-Jews into a movement that began among Jews. They differ about who wrote it, how closely it follows the events, and whether the practices of the first church are meant to be repeated. The questions matter because Acts is the only extended narrative of the movement's first generation, so every account of those years must decide how far to rely on it.
+
 ## Related Articles
 
 - [The Four Gospels](/biblical-studies/the-four-gospels/)
@@ -133,6 +133,8 @@ The passages below are among the most important in Acts.
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
 - [Pauline Letters](/biblical-studies/pauline-letters/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
 
 ## Selected Bibliography
 

@@ -68,7 +68,7 @@ In defining the doctrine, the church rejected several positions as inadequate. T
 
 ### The councils and creeds
 
-The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and confessed the Holy Spirit as Lord and giver of life, worshiped together with the Father and the Son, which the church read as affirming his divinity, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils.[^kelly-ecd][^pelikan-ct1] The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*.[^kelly-ecd] The [Ecumenical Councils](/church-history/ecumenical-councils/) article treats the councils in general, and the creeds are treated in Creeds of the Early Church; individual councils are planned as separate articles; the Spirit's place in the doctrine is also treated in Pneumatology (Doctrine of the Holy Spirit).
+The council of Nicaea (325) responded to the dispute over Arius by affirming that the Son is *homoousios* with the Father. The council of Constantinople (381) confirmed this and confessed the Holy Spirit as Lord and giver of life, worshiped together with the Father and the Son, which the church read as affirming his divinity, and the creed that is commonly called the Nicene Creed, or the Niceno-Constantinopolitan Creed, is associated with these councils.[^kelly-ecd][^pelikan-ct1] The theologians known as the Cappadocians, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa, in the fourth century, helped to clarify the distinction between one *ousia* and three *hypostaseis*.[^kelly-ecd] The [Ecumenical Councils](/church-history/ecumenical-councils/) article treats the councils in general, and the creeds are treated in [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/); individual councils are planned as separate articles; the Spirit's place in the doctrine is also treated in [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
 
 ### Eastern and Western approaches
 
@@ -96,10 +96,6 @@ The Trinity is a point of difference between historic Christianity and several o
 3. **The Filioque.** East and West differ about whether and how the Spirit proceeds from the Son.
 4. **Persons and analogies.** How far human analogies, whether psychological or social, are helpful or misleading is debated.
 
-### Where things stand
-
-The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East traditions and most Protestant churches confess one God in three persons, each fully God, and the Trinity is described as the attempt to hold together Israel's confession of one God with what the New Testament says of the Father, the Son, and the Spirit. Still disputed are whether the doctrine is biblical or goes beyond the text, the Filioque, subordination, and the use of human analogies, and some groups that arose from Christian movements reject it altogether. Its roots lie in worship as well as argument: Christians are baptized in the one name of the Father, the Son, and the Holy Spirit, the earliest Christians gave Jesus a devotion that included hymns and prayer, and the creed of 381 confesses the Spirit as worshiped together with the Father and the Son.
-
 ## Historical Context
 
 **The New Testament and the second and third centuries.** Many scholars, among them Larry Hurtado, hold that the earliest Christians gave Jesus a devotion that included hymns, prayer, and baptism in his name, and that this arose within Jewish monotheism. Whether and how far to call this "worship", and how it related to the exaltation of a human or angelic agent of God, is debated. The early Christians also prayed to God by the Spirit and used triadic expressions for the faith. Writers of the second and early third centuries, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with a formula of one substance in three persons. His terms did not yet carry the technical meanings they later received: for example, his *persona* is not the later, more developed notion of a person, and the later Nicene vocabulary was worked out after him.[^kelly-ecd][^pelikan-ct1]
@@ -119,6 +115,10 @@ The passages below are among those most often cited in the doctrine of the Trini
 - **2 Corinthians 13:14.** The grace of the Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit.
 - **Matthew 3:16-17.** The baptism of Jesus.
 - **John 14:16-17.** The promise of another Advocate, the Spirit of truth.
+
+## Where Things Stand
+
+The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East traditions and most Protestant churches confess one God in three persons, each fully God, and the Trinity is described as the attempt to hold together Israel's confession of one God with what the New Testament says of the Father, the Son, and the Spirit. Still disputed are whether the doctrine is biblical or goes beyond the text, the Filioque, subordination, and the use of human analogies, and some groups that arose from Christian movements reject it altogether. Its roots lie in worship as well as argument: Christians are baptized in the one name of the Father, the Son, and the Holy Spirit, the earliest Christians gave Jesus a devotion that included hymns and prayer, and the creed of 381 confesses the Spirit as worshiped together with the Father and the Son.
 
 ## Related Articles
 

@@ -29,8 +29,8 @@ The subject matter is doctrine, the beliefs that the church teaches and confesse
 Teachers divide the history in different ways, and the boundaries are matters of convenience. A common scheme has four periods, and the periods are treated in the articles on [early Christianity](/church-history/early-christianity-first-third-centuries/), [medieval Christianity](/church-history/medieval-christianity/), the Reformation, and modern Christianity listed below.
 
 - **The patristic period (to about the fifth century).** The recognition of the [New Testament](/biblical-studies/new-testament/) canon, the creeds, and the doctrines of the Trinity and of the person of [Christ](/systematic-theology/christology/), through the work of the fathers and the first councils. See Early Christianity and [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/).
-- **The medieval period.** The development of scholastic theology, the carefully argued method of the medieval Western schools and universities, in the Latin West, of Byzantine theology, including its monastic and liturgical strands, in the Greek East, and the growing division between East and West. See Medieval Christianity.
-- **The Reformation and post-Reformation period.** The sixteenth-century debates over [justification](/systematic-theology/justification/), the church, and the sacraments, the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) response at [Trent](/church-history/catholic-reformation-and-council-of-trent/), and the confessional orthodoxy of the next century. See Protestant Reformation.
+- **The medieval period.** The development of scholastic theology, the carefully argued method of the medieval Western schools and universities, in the Latin West, of Byzantine theology, including its monastic and liturgical strands, in the Greek East, and the growing division between East and West. See [Medieval Christianity](/church-history/medieval-christianity/).
+- **The Reformation and post-Reformation period.** The sixteenth-century debates over [justification](/systematic-theology/justification/), the church, and the sacraments, the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) response at [Trent](/church-history/catholic-reformation-and-council-of-trent/), and the confessional orthodoxy of the next century. See [Protestant Reformation](/church-history/protestant-reformation/).
 - **The modern period.** The questions raised by the Enlightenment, historical criticism, and science, and the theologies that responded to them. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Global Christianity](/church-history/global-christianity/).
 
 ### Tradition and the development of doctrine
@@ -62,13 +62,9 @@ Historical theology serves several purposes. It shows how the church's central t
 ### Examples of historical work
 
 - **The Arian controversy and Nicaea.** Historians study how the fourth-century debate over the relation of the Son to the Father led to the councils of Nicaea (325) and Constantinople (381), and how long it took for their terms to be accepted. See [Trinity](/systematic-theology/trinity/) and [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).[^kelly-ecd]
-- **Chalcedon and its aftermath.** The definition of 451 is treated by most churches as the standard statement of the person of Christ, and the Oriental Orthodox churches did not accept it, though modern dialogues have found much of the difference to be one of wording. See Oriental Orthodox Churches.[^davis-councils][^frend-monophysite]
-- **Augustine and the Pelagian controversy.** The dispute over grace and free will in the early fifth century shaped later Western discussion of [sin](/systematic-theology/sin/) and grace. See Augustine of Hippo and [Grace](/systematic-theology/grace/).
+- **Chalcedon and its aftermath.** The definition of 451 is treated by most churches as the standard statement of the person of Christ, and the Oriental Orthodox churches did not accept it, though modern dialogues have found much of the difference to be one of wording. See [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/).[^davis-councils][^frend-monophysite]
+- **Augustine and the Pelagian controversy.** The dispute over grace and free will in the early fifth century shaped later Western discussion of [sin](/systematic-theology/sin/) and grace. See [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/) and [Grace](/systematic-theology/grace/).
 - **The Reformation debates.** Historians now study the many forms of the Reformation and the teaching on justification before Luther as well as after, so that the sixteenth-century positions are described more accurately than the older polemics allowed. See [Justification](/systematic-theology/justification/).
-
-### Where things stand
-
-Historical theology reads doctrine in its setting, tries to describe past debates as the participants saw them, and distinguishes what a tradition teaches from what historians can show. What remains disputed is what the history shows, whether growth, preservation, decline, or a human story, and how much weight tradition should carry beside Scripture. The question matters because each answer shapes how a church understands its own teaching, and because a re-examined shared history has helped churches to understand one another, as in the dialogue behind the 1999 Joint Declaration.
 
 ## Historical Context
 
@@ -97,6 +93,10 @@ See also 2 Timothy 2:2 and Jude 1:3. Catholic and Orthodox writers cite 2 Thessa
 - **1 Corinthians 11:2 and 11:23.** Paul hands on what he received.
 - **Galatians 1:6-9.** A warning against another gospel.
 
+## Where Things Stand
+
+Historical theology reads doctrine in its setting, tries to describe past debates as the participants saw them, and distinguishes what a tradition teaches from what historians can show. What remains disputed is what the history shows, whether growth, preservation, decline, or a human story, and how much weight tradition should carry beside Scripture. The question matters because each answer shapes how a church understands its own teaching, and because a re-examined shared history has helped churches to understand one another, as in the dialogue behind the 1999 Joint Declaration.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -104,6 +104,8 @@ See also 2 Timothy 2:2 and Jude 1:3. Catholic and Orthodox writers cite 2 Thessa
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
 - [Trinity](/systematic-theology/trinity/)
+- [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
+- [Systematic Theology](/systematic-theology/systematic-theology/)
 
 ## Selected Bibliography
 

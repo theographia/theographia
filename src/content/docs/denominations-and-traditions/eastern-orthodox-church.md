@@ -8,7 +8,7 @@ id: "THG-0505"
 
 Orthodox worship is a sung liturgy, richly sensory and celebrated in the language of the people, and the Orthodox churches have no single head: each is led by its own bishops, and none holds the universal authority that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven [ecumenical councils](/church-history/ecumenical-councils/) (councils of bishops from the whole church) and share the same doctrine, worship, and sacramental life. It is one of the largest Christian communions, with a membership that is estimated in the hundreds of millions and varies with how members are counted, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
 
-The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which [Scripture](/systematic-theology/scripture-and-its-authority/), the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the Catholic Church attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on Ecumenical Councils.
+The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which [Scripture](/systematic-theology/scripture-and-its-authority/), the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the Catholic Church attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Ecumenical Councils](/church-history/ecumenical-councils/).
 
 ## Core Concepts
 
@@ -42,13 +42,13 @@ They recognize seven ecumenical councils, from Nicaea (325) to the Second Counci
 >
 > Acts 15:28 (BSB)
 
-The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) text in much of their worship, and their canon includes books that [Protestants](/denominations-and-traditions/protestant-christianity/) do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and Scripture and Its Authority.[^ware-orthodox]
+The Orthodox use the Greek Septuagint as the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) text in much of their worship, and their canon includes books that [Protestants](/denominations-and-traditions/protestant-christianity/) do not accept. See [Biblical Canon](/biblical-studies/biblical-canon/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).[^ware-orthodox]
 
 ### God, Christ, and human beings
 
 - **The [Trinity](/systematic-theology/trinity/).** The Orthodox stress the personal distinctness of Father, Son, and Spirit and the monarchy of the Father as the source of the Son and the Spirit. See Trinity.[^louth-eo]
 - **Christ.** The Orthodox hold the faith of Nicaea and Chalcedon (see [Christology](/systematic-theology/christology/) and [Incarnation](/systematic-theology/incarnation/)). Their devotion gives a central place to the resurrection, celebrated at Pascha (Easter), and they speak of Christ's death as the victory over death and the devil as well as the forgiveness of [sin](/systematic-theology/sin/).
-- **Sin and the human person.** Orthodox teaching generally holds that Adam's fall brought death and corruption into human nature, and not that his guilt is inherited by all his descendants, a difference from much Western teaching. See Sin and [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/).[^ware-orthodox]
+- **Sin and the human person.** Orthodox teaching generally holds that Adam's fall brought death and corruption into human nature, and not that his guilt is inherited by all his descendants, a difference from much Western teaching. See [Sin](/systematic-theology/sin/) and [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/).[^ware-orthodox]
 - **Deification (*theosis*).** The Orthodox understand [salvation](/systematic-theology/salvation-soteriology/) as the healing of human nature and a sharing in the life of God, which they call deification or *theosis*. They find it in the Scriptures:
 
   > Through these He has given us His precious and magnificent promises, so that through them you may become partakers of the divine nature, now that you have escaped the corruption in the world caused by evil desires.
@@ -79,10 +79,6 @@ The Orthodox churches have bishops, priests, and deacons. Priests and deacons ma
 3. **Church and nation.** Orthodox churches have had close ties with national identities and governments, and the relation of the church to the state and to nationalism, and the disputes over jurisdiction in places like Ukraine and the diaspora, are matters of concern within the Orthodox world.[^assembly-chambesy][^cwr-ukraine-2019]
 4. **The calendar and church life in the modern world.** Churches differ on the calendar, on the use of modern languages, and on how to respond to modern questions.
 
-### Where things stand
-
-The Orthodox churches agree on the faith of the seven councils, on the liturgy, and on the sacramental life, and they are one in doctrine even where they are not at present in full communion. What is disputed is how the churches are to relate to one another, to Rome, to Protestants, and to the nations and states in which they live. The question matters because a church with no single head has no single authority to settle these disputes, and must rely on councils and the reception of their decisions by the whole church.
-
 ## Historical Context
 
 **The early church and the councils.** Christianity spread through the Greek-speaking Roman world, and the churches of the East, among them Antioch, Alexandria, Jerusalem, and later Constantinople, took a leading part in the councils that defined the doctrine of the Trinity and of Christ. After Constantine founded Constantinople as a new capital, the church there rose in importance, and the Council of Chalcedon (451) confirmed and extended the rank second to Rome's that the First Council of Constantinople (381) had given its bishop, a decision that Rome did not accept. The Orthodox speak of the five ancient patriarchates, of Rome, Constantinople, Alexandria, Antioch, and Jerusalem, as a model of the church's order.[^meyendorff-imperial][^davis-councils]
@@ -104,6 +100,10 @@ The Orthodox churches agree on the faith of the seven councils, on the liturgy, 
 - **John 1:14.** The Word became flesh.
 - **Matthew 17:1-8.** The transfiguration, in which Orthodox theology sees the uncreated light.
 
+## Where Things Stand
+
+The Orthodox churches agree on the faith of the seven councils, on the liturgy, and on the sacramental life, and they are one in doctrine even where they are not at present in full communion. What is disputed is how the churches are to relate to one another, to Rome, to Protestants, and to the nations and states in which they live. The question matters because a church with no single head has no single authority to settle these disputes, and must rely on councils and the reception of their decisions by the whole church.
+
 ## Related Articles
 
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
@@ -111,6 +111,7 @@ The Orthodox churches agree on the faith of the seven councils, on the liturgy, 
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
+- [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
 - The Great Schism of 1054
 
 ## Selected Bibliography

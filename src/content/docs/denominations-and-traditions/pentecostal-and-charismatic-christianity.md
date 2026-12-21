@@ -60,7 +60,7 @@ Early Pentecostals summarized their message as the "full gospel": [Jesus Christ]
 >
 > Joel 2:28-29 (BSB)
 
-Most Pentecostals hold the [Trinity](/systematic-theology/trinity/), the deity of Christ, and salvation by [grace](/systematic-theology/grace/) through faith as conservative evangelical Protestants do, though Oneness Pentecostals differ on the Trinity and some groups differ on salvation, and Pentecostals have regarded the Bible as the supreme authority.[^anderson-pentecostalism] See [Eschatology](/systematic-theology/eschatology/) and Salvation (Soteriology).
+Most Pentecostals hold the [Trinity](/systematic-theology/trinity/), the deity of Christ, and salvation by [grace](/systematic-theology/grace/) through faith as conservative evangelical Protestants do, though Oneness Pentecostals differ on the Trinity and some groups differ on salvation, and Pentecostals have regarded the Bible as the supreme authority.[^anderson-pentecostalism] See [Eschatology](/systematic-theology/eschatology/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ### Worship and life
 
@@ -71,10 +71,6 @@ Pentecostal worship is expressive and participatory: lively music, spontaneous p
 Within the movement and among other Christians there are several controversies. Pentecostals themselves differ about speaking in tongues as the necessary evidence of Spirit baptism, about the Trinity, and about the place of women and of the old holiness standards of dress and conduct.
 
 Many Christians outside it have doubted that the gifts of the New Testament have continued in the form that Pentecostals describe, have questioned particular claims of healing and prophecy, and have criticized the emotionalism, or the authority, of some leaders. The "prosperity gospel" or "Word of Faith" teaching, which holds that God gives health and wealth to those who have faith and give generously, has been taken up in some Pentecostal and charismatic churches, and has been strongly criticized by many Pentecostals and many other Christians as contrary to the gospel, while its defenders say that it expresses God's goodness and meets the needs of the poor.[^cox-fire][^anderson-pentecostalism] See [Christian Ethics](/systematic-theology/christian-ethics/).
-
-### Where things stand
-
-Pentecostal and Charismatic Christians agree that the Holy Spirit gives power and gifts to the church today, and many hold the Trinity, the deity of Christ, and salvation by grace as other conservative evangelical Protestants do. Disputed are the nature and evidence of Spirit baptism, whether the gifts of the New Testament have continued, and, within the movements themselves, the Trinity, the place of women, and the prosperity gospel. The questions matter because they bear on how Christians understand the work of the Spirit in worship and in daily life, and on how churches that differ on them can relate to one another.
 
 ## Historical Context
 
@@ -101,6 +97,10 @@ The Pentecostal churches also divided over doctrine. Wesleyan-holiness Pentecost
 - **1 Corinthians 14:39-40.** Prophecy and tongues, to be used in order.
 - **Acts 8:14-17, 10:44-46, 19:1-7.** Other accounts in Acts of the coming of the Spirit.
 - **Galatians 5:22-23.** The fruit of the Spirit.
+
+## Where Things Stand
+
+Pentecostal and Charismatic Christians agree that the Holy Spirit gives power and gifts to the church today, and many hold the Trinity, the deity of Christ, and salvation by grace as other conservative evangelical Protestants do. Disputed are the nature and evidence of Spirit baptism, whether the gifts of the New Testament have continued, and, within the movements themselves, the Trinity, the place of women, and the prosperity gospel. The questions matter because they bear on how Christians understand the work of the Spirit in worship and in daily life, and on how churches that differ on them can relate to one another.
 
 ## Related Articles
 

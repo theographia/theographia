@@ -79,10 +79,6 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 3. **Historical description or theological reading?** Whether biblical theology should be done as a historical discipline that sets aside the claims of faith, or as a theological discipline within the church, is a long-standing disagreement.
 4. **How far should the New Testament's reading of the Old Testament be followed?** Some argue that the New Testament writers' interpretations are a model for later readers, and others hold that they reflect first-century methods that cannot be repeated.
 
-### Where things stand
-
-Scholars agree that the Bible's writers are many and that themes such as covenant, kingdom, and temple run through it, and that the field must be distinguished from exegesis, systematic theology, and [historical theology](/systematic-theology/historical-theology/). They disagree on whether one theology of the whole Bible can be stated, on whether it has a center, and on whether the work is historical description or theological reading. The disagreement matters because the answer shapes how the Old Testament is read beside the New and how systematic theology draws on Scripture.
-
 ## Historical Context
 
 **The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
@@ -103,6 +99,10 @@ The passages below are among those most often cited in biblical theology.
 - **Matthew 5:17.** Jesus's fulfillment of the Law and the Prophets.
 - **Ephesians 1:9-10.** The plan for the fullness of time, to bring all things together in Christ.
 
+## Where Things Stand
+
+Scholars agree that the Bible's writers are many and that themes such as covenant, kingdom, and temple run through it, and that the field must be distinguished from exegesis, systematic theology, and [historical theology](/systematic-theology/historical-theology/). They disagree on whether one theology of the whole Bible can be stated, on whether it has a center, and on whether the work is historical description or theological reading. The disagreement matters because the answer shapes how the Old Testament is read beside the New and how systematic theology draws on Scripture.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -110,6 +110,8 @@ The passages below are among those most often cited in biblical theology.
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [New Testament](/biblical-studies/new-testament/)
 
 ## Selected Bibliography
 

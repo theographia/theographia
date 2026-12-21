@@ -12,7 +12,7 @@ Justification is the Christian teaching about how sinful human beings are put in
 
 All the main Christian traditions hold that justification is the gift of God and not something that human beings earn. They differ on what justification is. In the Lutheran and [Reformed](/denominations-and-traditions/reformed-christianity/) traditions, justification is chiefly God's declaration that the sinner is righteous, on account of the righteousness of Christ, which is counted as the believer's own. In Catholic teaching, justification includes both the forgiveness of [sins](/systematic-theology/sin/) and an inner renewal of the person by [grace](/systematic-theology/grace/). [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) teaching places the topic within the broader account of [salvation](/systematic-theology/salvation-soteriology/) as healing and union with God. In the twentieth century, these differences were the subject of a series of ecumenical agreements.
 
-This article describes the biblical language, the history, and the positions of the churches. It builds on Salvation (Soteriology) and draws on the article on Grace.
+This article describes the biblical language, the history, and the positions of the churches. It builds on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and draws on the article on [Grace](/systematic-theology/grace/).
 
 ## Core Concepts
 
@@ -62,10 +62,6 @@ The first is the "new perspective on Paul," a loose group of views rather than a
 
 The second is ecumenical. In 1999, the Lutheran World Federation and the Catholic Church signed the *Joint Declaration on the Doctrine of Justification*, which states that a consensus exists on the basic truths of the doctrine and that the remaining differences of explanation are not church-dividing, and that the condemnations of the sixteenth century do not apply to the teaching as set out in the Declaration.[^lwf-jddj][^jddj-pccu] Other churches, including the World Methodist Council, have since associated themselves with it. Some Lutheran theologians and others criticized the Declaration as not resolving the differences. The Finnish school of Luther interpretation, associated with Tuomo Mannermaa, has also argued that Luther taught that Christ is present in faith and that this has a place for the Eastern idea of participation, a reading that is debated among Luther scholars.
 
-### Where things stand
-
-All the main Christian traditions hold that justification is God's gift and not something that human beings earn, and the 1999 Joint Declaration states that the remaining differences between Lutherans and Catholics are not church-dividing. What is still disputed is whether justification is a declaration or a making righteous, or both, what its ground is, and what place works have, and whether the new readings of Paul and the Joint Declaration, which some critics say leaves the differences unresolved, have settled the older disagreements. The question matters because these differences helped to divide the Reformation churches, and the way each tradition answers it shapes how it speaks of grace, faith, and good works.
-
 ## Historical Context
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** Paul wrote of justification in letters that dealt with the place of gentile believers and the Jewish law, in particular Galatians and Romans. The early Fathers wrote less about justification as a distinct topic, and they stressed the forgiveness of sins in [baptism](/systematic-theology/sacraments-and-ordinances/) and the life of the Christian. Augustine, in the controversy with Pelagius, gave the doctrine a central place and taught that justification is the work of God's grace that heals and renews the will.[^kelly-ecd]
@@ -87,6 +83,10 @@ The passages below are among those most often cited in the doctrine of justifica
 - **James 2:24.** Justified by deeds and not by faith alone.
 - **Romans 4; Galatians 3.** Abraham as the example of justification by faith.
 
+## Where Things Stand
+
+All the main Christian traditions hold that justification is God's gift and not something that human beings earn, and the 1999 Joint Declaration states that the remaining differences between Lutherans and Catholics are not church-dividing. What is still disputed is whether justification is a declaration or a making righteous, or both, what its ground is, and what place works have, and whether the new readings of Paul and the Joint Declaration, which some critics say leaves the differences unresolved, have settled the older disagreements. The question matters because these differences helped to divide the Reformation churches, and the way each tradition answers it shapes how it speaks of grace, faith, and good works.
+
 ## Related Articles
 
 - [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/)
@@ -94,6 +94,7 @@ The passages below are among those most often cited in the doctrine of justifica
 - [Atonement](/systematic-theology/atonement/)
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
 - [Martin Luther](/historical-figures-and-councils/martin-luther/)
+- [Protestant Reformation](/church-history/protestant-reformation/)
 - Letter to the Galatians
 
 ## Selected Bibliography

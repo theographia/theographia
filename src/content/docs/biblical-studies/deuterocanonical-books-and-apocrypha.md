@@ -42,10 +42,6 @@ The books were written, for the most part, between about the third century BC an
 
 The Septuagint, the Greek translation of the Jewish Scriptures made in stages from the third century BC, is the main route by which these books reached the church. The great Greek manuscripts of the fourth and fifth centuries, Codex Vaticanus, Codex Sinaiticus, and Codex Alexandrinus, include some or most of them among the books of the Old Testament. It was once common to say that Greek-speaking Jews in Alexandria had a wider canon than Jews in Palestine. Most scholars now doubt that a fixed "Alexandrian canon" existed, and they point out that the manuscripts are Christian copies from a later period, so that they show what Christians were reading but not necessarily what Jews had defined as Scripture. See [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/) for the Septuagint and its manuscripts.[^tov-tc]
 
-### Where things stand
-
-The churches agree on what these books are: ancient Jewish writings, most of them from the Second Temple period, that reached the church through the Greek Old Testament and are not in the Hebrew Bible. They differ on whether the books are Scripture, and scholars of every tradition read them as a record of Jewish thought between the Old and New Testaments. The question matters because it divides the Catholic and Orthodox Old Testaments from the Protestant one, and behind it lies a disagreement about how Scripture is known.
-
 ## Historical Context
 
 ### In Judaism
@@ -78,7 +74,7 @@ Augustine and the church of North Africa took a different course. Augustine coun
 
 ### The sixteenth century and after
 
-The question became a point of dispute in [the Reformation](/church-history/protestant-reformation/). [Martin Luther](/historical-figures-and-councils/martin-luther/) placed the books in a separate section of his German Bible, described as not equal to Holy Scripture but good and useful to read. [Reformed](/denominations-and-traditions/reformed-christianity/) and [Anglican](/denominations-and-traditions/anglican-communion/) churches followed a similar course, and the Anglican Articles of Religion and the Westminster Confession state the position in their own words: the Anglican Articles say that the church reads these books for example of life and instruction of manners but does not use them to establish doctrine, a thought that echoes Jerome, and the Westminster Confession holds that they are not of divine inspiration, are not part of the canon, and have no authority in the church other than that of human writings. Protestant Bibles in English usually printed the Apocrypha, in a separate section, for several centuries, and in the early nineteenth century Bible societies stopped printing them in most editions. The Catholic Church answered at the Council of Trent, in the fourth session of 8 April 1546, which listed the books it received as sacred and canonical, including the deuterocanonical books, and pronounced a penalty on those who did not accept them. The decree is described in Catholic Reformation and Council of Trent, and the Protestant side in Protestant Reformation. The First Vatican Council in 1870 repeated the list.[^trent-waterworth][^odcc]
+The question became a point of dispute in [the Reformation](/church-history/protestant-reformation/). [Martin Luther](/historical-figures-and-councils/martin-luther/) placed the books in a separate section of his German Bible, described as not equal to Holy Scripture but good and useful to read. [Reformed](/denominations-and-traditions/reformed-christianity/) and [Anglican](/denominations-and-traditions/anglican-communion/) churches followed a similar course, and the Anglican Articles of Religion and the Westminster Confession state the position in their own words: the Anglican Articles say that the church reads these books for example of life and instruction of manners but does not use them to establish doctrine, a thought that echoes Jerome, and the Westminster Confession holds that they are not of divine inspiration, are not part of the canon, and have no authority in the church other than that of human writings. Protestant Bibles in English usually printed the Apocrypha, in a separate section, for several centuries, and in the early nineteenth century Bible societies stopped printing them in most editions. The Catholic Church answered at the Council of Trent, in the fourth session of 8 April 1546, which listed the books it received as sacred and canonical, including the deuterocanonical books, and pronounced a penalty on those who did not accept them. The decree is described in [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/), and the Protestant side in Protestant Reformation. The First Vatican Council in 1870 repeated the list.[^trent-waterworth][^odcc]
 
 ### The churches today
 
@@ -100,7 +96,7 @@ Each tradition appeals to the same verses in this debate. The statement that "Al
 >
 > 2 Timothy 3:16 (BSB)
 
-The article on Scripture and Its Authority describes how the traditions understand the relation between Scripture, tradition, and the church.
+The article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/) describes how the traditions understand the relation between Scripture, tradition, and the church.
 
 ## Key Scripture References
 
@@ -113,6 +109,10 @@ The books discussed in this article are not quoted, because the Berean Standard 
 - **John 10:22.** The Feast of Dedication, which Hanukkah continues.
 - **Luke 24:44.** The Law of Moses, the Prophets, and the Psalms.
 
+## Where Things Stand
+
+The churches agree on what these books are: ancient Jewish writings, most of them from the Second Temple period, that reached the church through the Greek Old Testament and are not in the Hebrew Bible. They differ on whether the books are Scripture, and scholars of every tradition read them as a record of Jewish thought between the Old and New Testaments. The question matters because it divides the Catholic and Orthodox Old Testaments from the Protestant one, and behind it lies a disagreement about how Scripture is known.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -120,6 +120,8 @@ The books discussed in this article are not quoted, because the Berean Standard 
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Biblical Canon](/biblical-studies/biblical-canon/)
 - [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/)
+- [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
 
 ## Selected Bibliography
 

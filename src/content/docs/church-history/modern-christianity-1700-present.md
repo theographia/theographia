@@ -68,7 +68,7 @@ Pentecostalism began in the early twentieth century, with its roots in the holin
 >
 > Acts 2:4 (BSB)
 
-The movement, together with the charismatic renewal that brought similar practices into Catholic and older Protestant churches from the 1960s, became a rapidly growing form of Christianity. See also Pneumatology (Doctrine of the Holy Spirit).
+The movement, together with the charismatic renewal that brought similar practices into Catholic and older Protestant churches from the 1960s, became a rapidly growing form of Christianity. See also [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
 
 ### Wars, totalitarianism, and ecumenism
 
@@ -77,10 +77,6 @@ The two world wars shook confidence in Western Christian civilization. In German
 The ecumenical movement, which grew from the missionary conferences of the early twentieth century, led to the founding of the World Council of Churches at Amsterdam in 1948, and to a series of unions of churches, such as the Church of South India in 1947. Dialogue between churches produced agreements on once divisive matters, as in the case of Catholic and Lutheran agreement on justification described in the article on [Justification](/systematic-theology/justification/). Not all Christians have supported the movement, and many evangelical, Pentecostal, and Orthodox groups have taken part with reservations or have stayed apart.[^macculloch-history]
 
 In the late twentieth century, the churches also took different positions on questions such as the ordination of women, on which the Catholic and Orthodox churches hold that ordination is reserved to men while many Protestant and Anglican churches ordain women, on the place of the poor, on which Latin American Catholic theologians developed what is called liberation theology, and on the moral questions that are described in [Christian Ethics](/systematic-theology/christian-ethics/). Some of these disputes have caused divisions within churches and communions.
-
-### Where things stand
-
-Historians agree that the period brought the loss of Christianity's legal dominance in Europe, the growth of the faith across the world, and a lasting range of Christian answers to modern science, criticism, and politics. They disagree about the causes of secularization and about whether it is an inevitable result of modernity, and about how to judge the missionary movement's ties to colonial power. The questions matter because Christians still differ on how to relate their faith to modern thought and on whether and how far the churches should work together.
 
 ## Historical Context
 
@@ -96,6 +92,10 @@ The passages below are among those most often cited in the movements of the mode
 - **Luke 4:18-19.** The proclamation of good news to the poor, cited in the Social Gospel and in liberation theology.
 - **John 17:20-23.** The prayer of Jesus that his followers may be one, cited by the ecumenical movement.
 
+## Where Things Stand
+
+Historians agree that the period brought the loss of Christianity's legal dominance in Europe, the growth of the faith across the world, and a lasting range of Christian answers to modern science, criticism, and politics. They disagree about the causes of secularization and about whether it is an inevitable result of modernity, and about how to judge the missionary movement's ties to colonial power. The questions matter because Christians still differ on how to relate their faith to modern thought and on whether and how far the churches should work together.
+
 ## Related Articles
 
 - [History of Christianity](/church-history/history-of-christianity/)
@@ -103,6 +103,7 @@ The passages below are among those most often cited in the movements of the mode
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
 - [Global Christianity](/church-history/global-christianity/)
 - [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/)
+- [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
 - Mission and Evangelism
 
 ## Selected Bibliography

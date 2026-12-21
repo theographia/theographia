@@ -47,7 +47,7 @@ Augustine held that God is the highest good, unchanging, and the source of all t
 
 ### The Trinity
 
-In *On the Trinity* Augustine defended the doctrine of Nicaea and developed it in a way that became characteristic of the West. He gave priority to the unity of the divine being and spoke of the three persons as relations within it. He looked for traces of the Trinity in the human mind, in the triads of memory, understanding, and will, and of the mind's knowing and loving of itself. In the first of these, the mind remembers itself, understands itself, and wills itself, and these are not three minds but one mind, each activity containing the other two, which for him was a dim likeness of three persons who are one God. He taught that [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father principally and from the Son also, and this was one of the sources of the Western addition of the *filioque* to the creed, which the Eastern churches have not accepted (see Trinity).[^kelly-ecd][^pelikan-ct1]
+In *On the Trinity* Augustine defended the doctrine of Nicaea and developed it in a way that became characteristic of the West. He gave priority to the unity of the divine being and spoke of the three persons as relations within it. He looked for traces of the Trinity in the human mind, in the triads of memory, understanding, and will, and of the mind's knowing and loving of itself. In the first of these, the mind remembers itself, understands itself, and wills itself, and these are not three minds but one mind, each activity containing the other two, which for him was a dim likeness of three persons who are one God. He taught that [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father principally and from the Son also, and this was one of the sources of the Western addition of the *filioque* to the creed, which the Eastern churches have not accepted (see [Trinity](/systematic-theology/trinity/)).[^kelly-ecd][^pelikan-ct1]
 
 ### Sin, grace, and the Pelagian controversy
 
@@ -61,11 +61,11 @@ Augustine's own teaching, in outline, was as follows.
   >
   > Romans 5:12 (BSB)
 
-  The last words of this verse are translated and understood in several ways. Augustine read the Latin *in quo* ("in whom") as referring to Adam, while many scholars now take the underlying Greek expression to mean "because" or "on the ground that." See Sin. Infant [baptism](/systematic-theology/sacraments-and-ordinances/), which was already the practice of the church, was for him a sign that even infants need forgiveness.
+  The last words of this verse are translated and understood in several ways. Augustine read the Latin *in quo* ("in whom") as referring to Adam, while many scholars now take the underlying Greek expression to mean "because" or "on the ground that." See [Sin](/systematic-theology/sin/). Infant [baptism](/systematic-theology/sacraments-and-ordinances/), which was already the practice of the church, was for him a sign that even infants need forgiveness.
 - **Grace.** Without God's grace the will cannot turn to God or do any saving good. Grace comes first, heals the will, and enables it to love what is good, and it is not given because of merit.
 - **Predestination.** In his later works he taught that God, apart from any foreseen merit, chooses some persons for [salvation](/systematic-theology/salvation-soteriology/) and gives them the gift of perseverance. Whether he also held that God chooses the rest for condemnation is debated. He is usually read as saying that God leaves them in the condemnation they deserve. See [Election and Predestination](/systematic-theology/election-and-predestination/).[^kelly-ecd][^pelikan-ct1]
 
-A council at Carthage in 418, backed by an imperial edict and by Pope Zosimus, condemned Pelagian teaching, and the [Council of Ephesus](/church-history/council-of-ephesus-431/) in 431 confirmed the condemnation of Caelestius and his followers. Later, the local Council of Orange in 529 affirmed the priority and necessity of grace in language drawn largely from Augustine, but it rejected the teaching that anyone is predestined to evil and did not adopt his teaching on predestination. See Grace and [Ecumenical Councils](/church-history/ecumenical-councils/).[^odcc]
+A council at Carthage in 418, backed by an imperial edict and by Pope Zosimus, condemned Pelagian teaching, and the [Council of Ephesus](/church-history/council-of-ephesus-431/) in 431 confirmed the condemnation of Caelestius and his followers. Later, the local Council of Orange in 529 affirmed the priority and necessity of grace in language drawn largely from Augustine, but it rejected the teaching that anyone is predestined to evil and did not adopt his teaching on predestination. See [Grace](/systematic-theology/grace/) and [Ecumenical Councils](/church-history/ecumenical-councils/).[^odcc]
 
 ### The church and the sacraments: the Donatist controversy
 
@@ -75,7 +75,7 @@ North Africa had been divided since the persecution under Diocletian in the earl
 >
 > Matthew 13:30 (BSB)
 
-He held that the sacraments belong to Christ and that their validity does not depend on the holiness of the minister, and that schism is a grave sin against love. In the later part of the dispute he accepted the use of imperial force against the Donatists, a position that has been criticized from his own time to the present, and that some scholars have cited as the root of later church support for coercion. His defenders point out that he was moved by a concern for those he saw as imperiled by schism and that he asked for moderation in punishment.[^brown-augustine][^chadwick-augustine] See Sacraments and Ordinances and Ecclesiology (Doctrine of the Church).
+He held that the sacraments belong to Christ and that their validity does not depend on the holiness of the minister, and that schism is a grave sin against love. In the later part of the dispute he accepted the use of imperial force against the Donatists, a position that has been criticized from his own time to the present, and that some scholars have cited as the root of later church support for coercion. His defenders point out that he was moved by a concern for those he saw as imperiled by schism and that he asked for moderation in punishment.[^brown-augustine][^chadwick-augustine] See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/) and [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).
 
 ### The City of God
 
@@ -108,19 +108,15 @@ The work does not simply equate the city of God with the visible church or the e
 4. **Coercion.** Whether his acceptance of force against the Donatists was a failure of his own principles or a consequence of them is discussed.
 5. **Sexuality.** His view of desire and marriage has been criticized and defended.
 
-### Where things stand
-
-Scholars agree that Augustine shaped Western teaching on God, sin, grace, and the church more than any other writer of his age, and that his own life, told in the *Confessions*, is the source of much of his thought. They differ over how Platonic he was, whether his doctrine of original sin faithfully develops Paul, how far he taught predestination to condemnation, and whether his acceptance of force against the Donatists followed from his principles or betrayed them. These questions matter because Catholics, Orthodox, Lutherans, Reformed, and Wesleyans each claim, correct, or set aside some part of him.
-
 ## Historical Context
 
 **Roman North Africa.** North Africa was one of the most Christian regions of the Roman Empire, the home of Tertullian and Cyprian in earlier centuries. The church was divided by the Donatist schism, and the empire was under pressure from invasion. Augustine lived at the end of Roman rule in the West, and his later years saw the Goths in Italy and the Vandals in Africa. His own city of Hippo was under siege when he died (see [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).[^brown-augustine]
 
 **The early reception.** After his death his writings were gathered and widely copied. Prosper of Aquitaine and others defended his teaching on grace, and the Council of Orange in 529 adopted much of it in a moderate form. Gregory the Great and other writers of the early [Middle Ages](/church-history/medieval-christianity/) passed on a large part of it.[^pelikan-ct1][^fitzgerald-augustine]
 
-**The Middle Ages.** Augustine was among the most quoted authorities in the West after Scripture. Peter Lombard's *Sentences* is full of citations from him, and Thomas Aquinas drew on him, while Anselm and Bonaventure developed his themes. A rule of life attributed to him was adopted by many communities, and the Order of Saint Augustine was formed in the thirteenth century (see Medieval Christianity).[^fitzgerald-augustine]
+**The Middle Ages.** Augustine was among the most quoted authorities in the West after Scripture. Peter Lombard's *Sentences* is full of citations from him, and Thomas Aquinas drew on him, while Anselm and Bonaventure developed his themes. A rule of life attributed to him was adopted by many communities, and the Order of Saint Augustine was formed in the thirteenth century (see [Medieval Christianity](/church-history/medieval-christianity/)).[^fitzgerald-augustine]
 
-**The Reformation and after.** The Reformation was in part a conflict over how to read Augustine. Luther and Calvin appealed to him, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) answered the Reformers with a decree on [justification](/systematic-theology/justification/), so that both sides claimed his authority (see Protestant Reformation). In the seventeenth century the Jansenists, following Cornelius Jansen's *Augustinus* (1640), appealed to his anti-Pelagian writings, and propositions drawn from the book were condemned by the pope in 1653.[^cathen-jansenius] In the modern period, Augustine has been studied by historians, philosophers, and theologians of all traditions, and Peter Brown's biography is widely regarded as the standard account of his life.[^brown-augustine][^fitzgerald-augustine]
+**The Reformation and after.** The Reformation was in part a conflict over how to read Augustine. Luther and Calvin appealed to him, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) answered the Reformers with a decree on [justification](/systematic-theology/justification/), so that both sides claimed his authority (see [Protestant Reformation](/church-history/protestant-reformation/)). In the seventeenth century the Jansenists, following Cornelius Jansen's *Augustinus* (1640), appealed to his anti-Pelagian writings, and propositions drawn from the book were condemned by the pope in 1653.[^cathen-jansenius] In the modern period, Augustine has been studied by historians, philosophers, and theologians of all traditions, and Peter Brown's biography is widely regarded as the standard account of his life.[^brown-augustine][^fitzgerald-augustine]
 
 ## Key Scripture References
 
@@ -133,6 +129,10 @@ The passages below are among those that were most important to Augustine's life 
 - **Luke 14:23.** The text that Augustine used in the later argument for the use of force against the Donatists.
 - **Genesis 1 to 3.** The accounts of creation and of the Fall, on which he wrote several works.
 - **Romans 9.** The chapter at the center of later debates on predestination.
+
+## Where Things Stand
+
+Scholars agree that Augustine shaped Western teaching on God, sin, grace, and the church more than any other writer of his age, and that his own life, told in the *Confessions*, is the source of much of his thought. They differ over how Platonic he was, whether his doctrine of original sin faithfully develops Paul, how far he taught predestination to condemnation, and whether his acceptance of force against the Donatists followed from his principles or betrayed them. These questions matter because Catholics, Orthodox, Lutherans, Reformed, and Wesleyans each claim, correct, or set aside some part of him.
 
 ## Related Articles
 

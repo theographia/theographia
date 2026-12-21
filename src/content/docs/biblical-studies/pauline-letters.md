@@ -10,7 +10,7 @@ The letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) are re
 
 Not every letter is accepted as Paul's own work by every reader. Seven are accepted by almost all scholars as written by Paul: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon. Of the other six, often called deutero-Pauline (written in Paul's name by followers, on the critical view), opinion is graded rather than uniform: Colossians and 2 Thessalonians divide scholars closely, Ephesians draws more scepticism, and the three "pastoral letters," 1 and 2 Timothy and Titus, are regarded by most critical scholars as post-Pauline and defended as Paul's by others. The [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, Oriental Orthodox, Church of the East, and [Protestant](/denominations-and-traditions/protestant-christianity/) churches have received all thirteen as [Scripture](/systematic-theology/scripture-and-its-authority/), and have taken from them much of their teaching about Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and Christian life.[^dunn-paul]
 
-This article gives an overview of the letters, their themes, and the ways they have been read. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and New Testament.
+This article gives an overview of the letters, their themes, and the ways they have been read. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/) and [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -82,7 +82,7 @@ Places of writing are likewise reconstructed rather than stated, except where a 
 >
 > Galatians 2:15-16 (BSB)
 
-The article on [Justification](/systematic-theology/justification/) describes the history of this doctrine, and Salvation (Soteriology) and [Grace](/systematic-theology/grace/) place it in the wider doctrine of salvation.
+The article on [Justification](/systematic-theology/justification/) describes the history of this doctrine, and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and [Grace](/systematic-theology/grace/) place it in the wider doctrine of salvation.
 
 **Christ, the Spirit, and the church.** Paul describes believers as being "in Christ," as having received the Spirit, and as forming one body of many members. Christological statements run through the letters, among them the passage in Philippians about the one who humbled himself:
 
@@ -103,10 +103,6 @@ Such passages were important in the development of the doctrine described in [Ch
 3. **Faith, law, and Israel.** How "works of the law" and *pistis Christou* should be understood, and how Paul's teaching relates to the Judaism of his time.
 4. **Conduct and office.** How passages on women and men, sexual conduct, slavery, and church office should be read today.
 5. **Collection.** When and how the letters were gathered, and what Marcion's collection changed.
-
-### Where things stand
-
-Scholars and the churches agree that the letters are real letters addressed to particular situations, that they are among the earliest Christian writings that survive, and that all thirteen are received as Scripture. They disagree about whether Paul wrote six of them, about how to read his teaching on the law, the Gentiles, and Israel, and about passages on the roles of women and men and on sexual conduct. The letters matter because the churches have taken from them much of their teaching about Christ, salvation, the church, and Christian life.
 
 ## Historical Context
 
@@ -140,6 +136,10 @@ Modern scholarship has also changed the picture. E. P. Sanders, in *Paul and Pal
 - **1 Timothy 3 and Titus 1.** Qualifications for leaders.
 - **Philemon.** The appeal for Onesimus.
 - **2 Peter 3:15-16.** Paul's letters read alongside the other Scriptures.
+
+## Where Things Stand
+
+Scholars and the churches agree that the letters are real letters addressed to particular situations, that they are among the earliest Christian writings that survive, and that all thirteen are received as Scripture. They disagree about whether Paul wrote six of them, about how to read his teaching on the law, the Gentiles, and Israel, and about passages on the roles of women and men and on sexual conduct. The letters matter because the churches have taken from them much of their teaching about Christ, salvation, the church, and Christian life.
 
 ## Related Articles
 

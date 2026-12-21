@@ -92,10 +92,6 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 3. **Whether sin can be overcome in this life.** [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Holiness traditions teach that Christians can be made perfect in love in this life, and other traditions hold that sin remains in believers until death.
 4. **The reality of sin in modern thought.** Some modern writers treat the idea of sin as outdated, and others interpret it in psychological or social terms. Christian theologians reply that the concept names a reality that is obvious in human experience and that it is more than a feeling of guilt.
 
-### Where things stand
-
-The major traditions agree that all human beings sin, that sin has damaged human life, and that forgiveness is given by God on account of Christ and not earned by the penitent. They disagree on how sin is passed on from Adam, on how far it damages the human will, on how to classify sins, and on whether sin can be overcome in this life. The questions matter because they shape how each tradition understands grace and freedom, repentance and confession, and the Christian life.
-
 ## Historical Context
 
 **The Bible and Judaism.** The Hebrew Bible knows the seriousness of sin and the possibility of forgiveness through repentance and sacrifice, and it uses the account of Genesis 3 in a limited way. Jewish thought developed the idea of two impulses in the human heart, the inclination to good and the inclination to evil, which a person must master, and it does not teach that guilt is inherited from Adam. The New Testament proclaims that in Christ God has dealt with sin, and [Paul's letters](/biblical-studies/pauline-letters/) connect sin with Adam and Christ with the new humanity.[^odcc]
@@ -118,6 +114,10 @@ The passages below are among those most often cited in the doctrine of sin.
 - **Psalm 51:3-5.** A confession of sin against God alone.
 - **1 John 1:8-9.** Confession and forgiveness.
 - **Romans 5 to 8; Mark 7:20-23; Hebrews 4:15.** Sin and death, sin from the heart, and the sinless Christ.
+
+## Where Things Stand
+
+The major traditions agree that all human beings sin, that sin has damaged human life, and that forgiveness is given by God on account of Christ and not earned by the penitent. They disagree on how sin is passed on from Adam, on how far it damages the human will, on how to classify sins, and on whether sin can be overcome in this life. The questions matter because they shape how each tradition understands grace and freedom, repentance and confession, and the Christian life.
 
 ## Related Articles
 

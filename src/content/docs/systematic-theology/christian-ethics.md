@@ -48,11 +48,11 @@ Christian ethicists have used several approaches, often in combination.
 
 ### Grace and the moral life
 
-The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) tradition distinguishes law and gospel and holds that good works are the fruit of faith. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition speaks of the law as a guide to the grateful life of believers. The [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on Grace and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) tradition distinguishes law and gospel and holds that good works are the fruit of faith. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition speaks of the law as a guide to the grateful life of believers. The [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ### Sources of moral knowledge
 
-Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law. Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the Fathers, and the life of the church. The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on Scripture and Its Authority.
+Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law. Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the Fathers, and the life of the church. The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Areas of moral concern
 
@@ -71,10 +71,6 @@ The traditions have developed teaching on many areas of life. The most discussed
 2. **The relation of law and gospel,** and whether the commands of the Old Testament still bind Christians. Catholic and Reformed theology has often distinguished moral, ceremonial, and civil law.
 3. **The place of the church's teaching authority** against the individual conscience.
 4. **How far Christians should seek to shape public life** and by what means.
-
-### Where things stand
-
-The major traditions agree that the moral life answers what God has done in Christ and that love of God and neighbor stands at its center. They differ on the sources of moral knowledge, on natural law beside Scripture, on how rules, virtues, and consequences are weighed, and on questions such as war, wealth, sexuality, and the taking of life. The differences matter because they shape how each tradition understands the relation of grace to conduct and how the church relates to public life.
 
 ## Historical Context
 
@@ -95,6 +91,10 @@ The passages below are among those most often cited in Christian ethics.
 - **Matthew 22:37-40.** The two great commandments.
 - **Matthew 5:43-44.** Love of enemies.
 - **Romans 12:1-2.** A life offered to God and a renewed mind.
+
+## Where Things Stand
+
+The major traditions agree that the moral life answers what God has done in Christ and that love of God and neighbor stands at its center. They differ on the sources of moral knowledge, on natural law beside Scripture, on how rules, virtues, and consequences are weighed, and on questions such as war, wealth, sexuality, and the taking of life. The differences matter because they shape how each tradition understands the relation of grace to conduct and how the church relates to public life.
 
 ## Related Articles
 

@@ -104,10 +104,6 @@ Christians differ on questions about the scope of salvation. The main traditions
 5. **Salvation outside the visible church or without explicit faith.** Traditions differ widely.
 6. **Final destiny.** Eternal punishment, annihilation, and universal salvation are held in different traditions.
 
-### Where things stand
-
-The churches agree that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death, and that it will be completed in the resurrection and the renewal of creation. They disagree on how a person is put right with God, on the part that works play, on election, on whether the saved can fall away, and on the scope of salvation, though many ecumenical dialogues have found the teachings on justification closer than the historic polemics suggested. These questions matter because the relation of faith and works is a central point of division among the churches, and because on the final destiny of the lost and of those who have not heard the gospel no agreement exists among Christians.
-
 ## Historical Context
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The New Testament offers many images for salvation. The early church taught that Christ saves by his [incarnation](/systematic-theology/incarnation/), death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
@@ -130,6 +126,10 @@ The passages below are among those most often cited in the doctrine of salvation
 - **Philippians 2:12-13.** Working out salvation as God works in believers.
 - **Romans 8:29-30.** Foreknowledge, predestination, calling, justification, and glorification.
 
+## Where Things Stand
+
+The churches agree that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death, and that it will be completed in the resurrection and the renewal of creation. They disagree on how a person is put right with God, on the part that works play, on election, on whether the saved can fall away, and on the scope of salvation, though many ecumenical dialogues have found the teachings on justification closer than the historic polemics suggested. These questions matter because the relation of faith and works is a central point of division among the churches, and because on the final destiny of the lost and of those who have not heard the gospel no agreement exists among Christians.
+
 ## Related Articles
 
 - [Christology](/systematic-theology/christology/)
@@ -137,6 +137,7 @@ The passages below are among those most often cited in the doctrine of salvation
 - [Sin](/systematic-theology/sin/)
 - [Creation](/systematic-theology/creation/)
 - [New Testament](/biblical-studies/new-testament/)
+- [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - Letter to the Romans
 
 ## Selected Bibliography

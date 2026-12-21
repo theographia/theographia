@@ -89,10 +89,6 @@ The letter to Timothy urges care in the teaching of Scripture:
 5. **Contextual readings.** Liberation, feminist, womanist, postcolonial, and other approaches argue that readers' social location affects interpretation and that the Bible should be read with attention to the poor and the marginalized. Their critics ask how such readings are tested against the text. The debate continues and is not settled by this article.
 6. **Applying ancient texts.** Traditions differ about how commands given to Israel or to the [early church](/church-history/early-christianity-first-third-centuries/) apply to later believers, and about which instructions are bound to their time and which are lasting. The discussion of the law of Moses, of the role of women in ministry, and of war and violence are well-known examples, and each has its own article.
 
-### Where things stand
-
-Traditions agree that interpretation needs attention to the words, the genre, and the setting of a passage, and that Scripture has been read in more than one sense from early times. They disagree about who has the authority to interpret, whether a text has one meaning or several, and how far historical criticism and the reader's own situation should shape the reading. These differences matter because they explain why churches that honor the same book can reach different conclusions from it.
-
 ## Historical Context
 
 **Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^odcc]
@@ -116,6 +112,10 @@ The passages below are among those most often cited in discussions of interpreta
 - **2 Corinthians 3:6.** The contrast of the letter and the Spirit, which has been read in many ways.
 - **2 Timothy 2:15.** The charge to handle the word of truth accurately.
 
+## Where Things Stand
+
+Traditions agree that interpretation needs attention to the words, the genre, and the setting of a passage, and that Scripture has been read in more than one sense from early times. They disagree about who has the authority to interpret, whether a text has one meaning or several, and how far historical criticism and the reader's own situation should shape the reading. These differences matter because they explain why churches that honor the same book can reach different conclusions from it.
+
 ## Related Articles
 
 - [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/)
@@ -123,6 +123,8 @@ The passages below are among those most often cited in discussions of interpreta
 - [Biblical Theology](/systematic-theology/biblical-theology/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [New Testament](/biblical-studies/new-testament/)
+- [Pauline Letters](/biblical-studies/pauline-letters/)
+- [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
 
 ## Selected Bibliography
 

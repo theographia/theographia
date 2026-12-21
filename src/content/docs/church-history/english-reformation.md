@@ -62,17 +62,13 @@ See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authori
 3. **What was Anglicanism?** Anglicans have understood their church as Catholic and reformed, and some have stressed its continuity with the [medieval church](/church-history/medieval-christianity/) and others its Protestant character. The question was a source of continuing conflict in the church.
 4. **Politics or religion?** The part played by the king's marriage, by the wish for the wealth of the church, and by sincere religious conviction is discussed, and historians generally hold that all of these were present.
 
-### Where things stand
-
-Historians agree that the English Reformation began with a question of authority, was carried out under royal direction, and was a long and uneven process, and that Elizabeth's settlement gave England a church that saw itself as both Catholic and reformed. They disagree about how far the English people welcomed it, whether to speak of one Reformation or several, and what Anglicanism essentially is. The questions matter because the answers decide whether the Church of England is understood as a continuation of the medieval church or as a Protestant body.
-
 ## Historical Context
 
 **Scotland, Wales, and Ireland.** In Wales, the Acts of Union of 1536 and 1543 joined the country to England, the English settlement was extended to it, and a Welsh Bible was published in 1588. The Reformation in Scotland took a different course, and in 1560 the Scottish Parliament abolished papal authority and adopted a Reformed confession, under the influence of John Knox, which led to a Presbyterian church. In Ireland, the Reformation was imposed by the crown but did not win the majority of the people, who largely remained Catholic, and this became a long-term source of political and religious conflict. See [Protestant Reformation](/church-history/protestant-reformation/).[^macculloch-reformation]
 
 **The seventeenth century.** Under the Stuart kings, the tensions within the church and between the king and Parliament contributed to the English Civil Wars of the 1640s. Episcopacy and the Prayer Book were abolished during the Commonwealth, and a number of Protestant groups, such as [Baptists](/denominations-and-traditions/baptist-traditions/) and Quakers, grew. The monarchy and the Church of England were restored in 1660, and the Act of Uniformity of 1662 led to the removal of about two thousand ministers who would not conform, who became the first generation of the Nonconformists, or Dissenters. The Toleration Act of 1689 gave limited freedom of worship to most Protestant dissenters.[^macculloch-reformation][^gonzalez-sc2]
 
-**The spread of the Church of England.** With English colonization and trade, the Church of England spread to North America and then, in the eighteenth and nineteenth centuries, around the world. After the American Revolution, the Episcopal Church was organized in the United States, and the Anglican Communion of churches, linked by shared history and the see of Canterbury, took shape in the nineteenth and twentieth centuries. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and Protestant Christianity.[^odcc]
+**The spread of the Church of England.** With English colonization and trade, the Church of England spread to North America and then, in the eighteenth and nineteenth centuries, around the world. After the American Revolution, the Episcopal Church was organized in the United States, and the Anglican Communion of churches, linked by shared history and the see of Canterbury, took shape in the nineteenth and twentieth centuries. See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).[^odcc]
 
 **Memory.** The English Reformation has been remembered differently by Anglicans, Catholics, Puritans, and Nonconformists. The Catholic view stresses the loss of the monasteries and the suffering of the recusants, the Anglican view the creation of a national church, and the Puritan view the unfinished work of reform.[^duffy-altars]
 
@@ -84,6 +80,10 @@ Historians agree that the English Reformation began with a question of authority
 - **1 Peter 2:9.** The priesthood of all believers.
 - **Matthew 16:18-19.** The text on which the papal claim to authority rests.
 
+## Where Things Stand
+
+Historians agree that the English Reformation began with a question of authority, was carried out under royal direction, and was a long and uneven process, and that Elizabeth's settlement gave England a church that saw itself as both Catholic and reformed. They disagree about how far the English people welcomed it, whether to speak of one Reformation or several, and what Anglicanism essentially is. The questions matter because the answers decide whether the Church of England is understood as a continuation of the medieval church or as a Protestant body.
+
 ## Related Articles
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -91,6 +91,8 @@ Historians agree that the English Reformation began with a question of authority
 - [Justification](/systematic-theology/justification/)
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Anglican Communion](/denominations-and-traditions/anglican-communion/)
+- [New Testament](/biblical-studies/new-testament/)
+- [Martin Luther](/historical-figures-and-councils/martin-luther/)
 
 ## Selected Bibliography
 

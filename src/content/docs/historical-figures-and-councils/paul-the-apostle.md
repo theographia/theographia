@@ -8,7 +8,7 @@ id: "THG-0587"
 
 Paul, also called Saul, was a Jew from Tarsus in Asia Minor, trained as a Pharisee, who set out for Damascus to arrest followers of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) and, according to Acts, was stopped on the road by a light from heaven and the voice of the one he was persecuting. In his own letters he speaks of the event more briefly, as a [revelation](/systematic-theology/revelation/) of God's Son that sent him to preach among the gentiles, the non-Jewish peoples of the eastern Mediterranean. As an apostle he founded or visited churches in Asia Minor, Macedonia, and Greece, and wrote letters to them. Seven of the thirteen letters that bear his name are widely accepted as his, and they are the earliest Christian writings that survive, beginning about twenty years after the death of Jesus. Paul died in Rome, according to church tradition as a martyr under the emperor Nero. His thought has shaped Christian teaching on Christ, [salvation](/systematic-theology/salvation-soteriology/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the place of Jews and gentiles in the purpose of God as much as that of any other writer in the [New Testament](/biblical-studies/new-testament/).[^dunn-paul][^fredriksen-paul][^wright-paul]
 
-This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and New Testament.
+This article describes what is known of his life, his letters and their main themes, the ways in which he has been read, and his place in history. It builds on [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) and [New Testament](/biblical-studies/new-testament/).
 
 ## Core Concepts
 
@@ -74,7 +74,7 @@ Many scholars regard this passage as a formula that Paul received from the earli
   >
   > Galatians 3:28 (BSB)
 
-  Churches of all traditions cite this verse, and they differ on how it bears on the roles of women in the church and on other social questions (see Ecclesiology (Doctrine of the Church)).
+  Churches of all traditions cite this verse, and they differ on how it bears on the roles of women in the church and on other social questions (see [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)).
 - **Jews and gentiles.** Paul understood himself as the apostle to the gentiles, and he argued that gentile believers share in the blessings promised to Israel without becoming subject to the law of Moses. In Romans 9 to 11 he writes of the place of Israel in the purpose of God, and he affirms that God has not rejected his people.
 - **The end.** Paul expected the return of Christ and the resurrection of the dead, and in his earlier letters he seems to hope that it will come in his lifetime (1 Thessalonians 4; 1 Corinthians 15; see [Eschatology](/systematic-theology/eschatology/)).
 - **Conduct.** His letters give practical instruction on marriage, money, worship, relations with the authorities, and conflict, and they treat love as the greatest of the gifts (1 Corinthians 13).
@@ -103,17 +103,13 @@ How Paul has been understood has changed over time, and the main readings are no
 5. **Paul and slavery.** Paul accepts the institution in places and in his letter to Philemon asks Philemon to receive Onesimus, traditionally understood as a runaway slave, as a brother. Readers disagree on what this shows, and the letters were used both to defend slavery and to oppose it.
 6. **Did Paul reach Spain?** He planned a mission to Spain (Romans 15:24), and some early writers suggest that he went, but the evidence is slight.
 
-### Where things stand
-
-Scholars agree that Paul was a Jew who believed he was called to bring the gentiles to the God of Israel, that seven of the letters are his own, and that they are the earliest Christian writings that survive. They differ over whether his experience is best called a conversion or a call, what justification means, and what the letters on women and slavery show. These questions matter because the churches have read Paul in different ways, and each reading has shaped their teaching on salvation and on the place of Jews and gentiles.
-
 ## Historical Context
 
 **The first century.** Paul lived in the Judaism of the Second Temple period and in the Greek-speaking cities of the Roman Empire, which gave him a Jewish education and a Greek language and rhetoric. The movement he joined was Jewish in its beginnings, and the question of whether gentiles could join without keeping the law was one of the first major questions it faced (see [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).
 
 **The early church.** Paul's letters were collected within a generation or two of his death. A later letter in the New Testament speaks of them alongside other writings, and says that some things in them are hard to understand (2 Peter 3:15-16). In the second century Marcion made Paul the only apostle he accepted and rejected the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) as Christian [Scripture](/systematic-theology/scripture-and-its-authority/), and the church rejected both choices while keeping the letters of Paul within a wider canon (see [Biblical Canon](/biblical-studies/biblical-canon/)). Writers of the third and fourth centuries, such as Origen and John Chrysostom, wrote commentaries and homilies on the letters, and Chrysostom's admiration of Paul has been long remembered in the East.
 
-**Augustine and the [Middle Ages](/church-history/medieval-christianity/).** In the West the reading of Romans by Augustine, in his dispute with Pelagius, set the terms of later discussion of sin, grace, and free will (see Augustine of Hippo). Medieval theologians wrote commentaries on the letters, and Thomas Aquinas's commentaries on Paul are among his works.
+**Augustine and the [Middle Ages](/church-history/medieval-christianity/).** In the West the reading of Romans by Augustine, in his dispute with Pelagius, set the terms of later discussion of sin, grace, and free will (see [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)). Medieval theologians wrote commentaries on the letters, and Thomas Aquinas's commentaries on Paul are among his works.
 
 **The Reformation and after.** A disputed reading of Paul, above all of Romans and Galatians, was central to the Reformation. The Reformers presented it as a recovery of Paul's meaning, and their Catholic opponents as an innovation. Luther's account of coming to understand "the righteousness of God," dated variously between about 1513 and 1519, is traditionally a turning point, and the Roman Catholic Church answered at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (see Catholic Reformation and Council of Trent). John Wesley's religious experience in 1738 is associated with hearing Luther's preface to Romans read at a meeting in London, as his journal tells.[^wesley-journal] In the twentieth century Karl Barth's commentary on Romans, the critical work of scholars such as Rudolf Bultmann, and then the new perspective changed the study of Paul. Recent years have seen new attention to his Jewish setting and to his relationship to the Roman Empire, and to the relations of Christians and Jews.
 
@@ -132,6 +128,10 @@ The passages below are among the most important for the life and thought of Paul
 - **2 Corinthians 11:21-33.** Paul's account of his sufferings.
 - **Philemon.** The letter to a slave owner about his slave Onesimus.
 
+## Where Things Stand
+
+Scholars agree that Paul was a Jew who believed he was called to bring the gentiles to the God of Israel, that seven of the letters are his own, and that they are the earliest Christian writings that survive. They differ over whether his experience is best called a conversion or a call, what justification means, and what the letters on women and slavery show. These questions matter because the churches have read Paul in different ways, and each reading has shaped their teaching on salvation and on the place of Jews and gentiles.
+
 ## Related Articles
 
 - [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
@@ -139,6 +139,8 @@ The passages below are among the most important for the life and thought of Paul
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [Pauline Letters](/biblical-studies/pauline-letters/)
 - [Justification](/systematic-theology/justification/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Revelation](/systematic-theology/revelation/)
 
 ## Selected Bibliography
 

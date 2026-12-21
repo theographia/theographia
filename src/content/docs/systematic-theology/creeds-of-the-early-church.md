@@ -79,15 +79,11 @@ The Definition of Chalcedon (451) is a statement of the faith about Christ rathe
 - **Churches that do not use creeds as tests.** Some churches, among them many [Baptist](/denominations-and-traditions/baptist-traditions/) congregations and the churches of the Stone-Campbell (Restoration) movement, hold that only Scripture is the rule of faith and that creeds are human statements that cannot be made binding. Many of these churches nevertheless agree with the content of the creeds.
 - **Groups that reject the creeds' teaching.** Unitarian churches and non-Trinitarian groups such as Jehovah's Witnesses do not accept the creeds' doctrine of the Trinity and of Christ, and they understand the Christian faith differently. The historic churches hold that the creeds state the faith of the Bible, and these groups hold that they add to it.
 
-### Where things stand
-
-The churches agree that the early creeds summarize the faith received from the apostles, and most that use creeds confess the Nicene-Constantinopolitan Creed. They differ on the *Filioque*, on whether Chalcedon belongs among the authoritative statements, and on whether any creed should be a test of faith. The differences matter because a shared creed is a bond among churches, and the disputes over its wording are among the standing issues between them.
-
 ## Historical Context
 
 **The first three centuries.** Before Nicaea, there was no creed accepted by all the churches. Local churches had baptismal creeds that were similar in structure and differed in wording, and teachers appealed to the rule of faith. Historians study the earliest forms to trace how the churches' common faith was put into words. The study of this period is described in the article on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
-**The age of the councils.** After Constantine, bishops met in councils that could speak for the church across the empire. The councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451) produced statements of faith in response to specific disputes. The church later called these the first four of the ecumenical councils, described in the article on Ecumenical Councils. The process was gradual, was affected by imperial politics, and was marked by serious disagreement, and historians describe it in this way while the churches also see in it the guidance of the Holy Spirit.
+**The age of the councils.** After Constantine, bishops met in councils that could speak for the church across the empire. The councils of Nicaea (325), Constantinople (381), Ephesus (431), and Chalcedon (451) produced statements of faith in response to specific disputes. The church later called these the first four of the ecumenical councils, described in the article on [Ecumenical Councils](/church-history/ecumenical-councils/). The process was gradual, was affected by imperial politics, and was marked by serious disagreement, and historians describe it in this way while the churches also see in it the guidance of the Holy Spirit.
 
 **The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** In the West, the Apostles' Creed became the creed of catechesis and the Nicene Creed the creed of the Mass. The Reformation produced new confessions in many churches, which were written alongside and not in place of the ancient creeds, as the planned article on Creeds and Confessions will describe.
 
@@ -103,6 +99,10 @@ The passages below are among those most often cited in discussions of the early 
 - **Matthew 28:19.** Baptism in the name of the Father, the Son, and the Holy Spirit.
 - **Philippians 2:6-11.** A passage often thought to preserve an early confession of Christ.
 - **Jude 1:3.** The faith entrusted once for all to the saints.
+
+## Where Things Stand
+
+The churches agree that the early creeds summarize the faith received from the apostles, and most that use creeds confess the Nicene-Constantinopolitan Creed. They differ on the *Filioque*, on whether Chalcedon belongs among the authoritative statements, and on whether any creed should be a test of faith. The differences matter because a shared creed is a bond among churches, and the disputes over its wording are among the standing issues between them.
 
 ## Related Articles
 

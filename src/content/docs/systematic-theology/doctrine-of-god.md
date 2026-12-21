@@ -82,10 +82,6 @@ Twentieth-century and more recent theologians have debated whether the classical
 4. **God and evil.** The question of why a good and powerful God permits evil is planned as a separate article on the problem of evil.
 5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.
 
-### Where things stand
-
-Christians agree that there is one God, creator and sustainer, holy, loving, just, and merciful, made known to Israel and in Jesus Christ. They disagree on how the attributes are to be arranged and understood, on whether God changes or suffers, on God and time, and on how divine foreknowledge relates to human freedom. The differences matter because they reflect different traditions' accounts of God's transcendence and of God's presence in the world.
-
 ## Historical Context
 
 **The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and it denies that other gods are equal to him. The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.
@@ -109,6 +105,10 @@ The passages below are among those most often cited in the doctrine of God.
 - **James 1:17.** The Father with whom there is no change.
 - **1 John 4:8.** God is love.
 
+## Where Things Stand
+
+Christians agree that there is one God, creator and sustainer, holy, loving, just, and merciful, made known to Israel and in Jesus Christ. They disagree on how the attributes are to be arranged and understood, on whether God changes or suffers, on God and time, and on how divine foreknowledge relates to human freedom. The differences matter because they reflect different traditions' accounts of God's transcendence and of God's presence in the world.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -116,6 +116,8 @@ The passages below are among those most often cited in the doctrine of God.
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)
 - [Trinity](/systematic-theology/trinity/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [Revelation](/systematic-theology/revelation/)
 
 ## Selected Bibliography
 

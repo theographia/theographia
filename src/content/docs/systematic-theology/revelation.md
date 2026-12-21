@@ -73,7 +73,7 @@ The traditions differ on how revelation is transmitted to later generations.
 - **Catholic teaching.** The Second Vatican Council's constitution on revelation, *Dei Verbum*, teaches that revelation is the self-communication of God and that it is handed on through Sacred Tradition and Sacred Scripture, which together form one deposit of the word of God entrusted to [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). The task of authentically interpreting that word belongs to the Magisterium, which is not above the word of God but serves it. The council presented revelation chiefly as God's self-communication, and not merely as a list of doctrines.[^dei-verbum][^ccc]
 - **Orthodox teaching.** Orthodox theology holds that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) preserves the apostolic faith in the life of the whole church, including its liturgy, its councils, and the writings of the Fathers, and that Scripture is the chief written expression of that faith within the church's tradition.[^ware-orthodox][^louth-eo]
 - **Protestant teaching.** The Reformers held that Scripture is the supreme and sufficient written witness to revelation, to which the church's teaching and tradition are subordinate. This position, sometimes called *sola scriptura*, is understood differently among Lutheran, Reformed, [Anglican](/denominations-and-traditions/anglican-communion/), and other Protestant churches, and some of them place a greater value on [creeds](/systematic-theology/creeds-of-the-early-church/) and confessions than others.[^calvin-inst-wjk]
-- **Other views.** [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic traditions emphasize the continuing work of the Holy Spirit in guiding believers and in gifts such as prophecy, and they generally hold that such guidance must be tested against Scripture. Some liberal Protestant theologians, following Friedrich Schleiermacher, have located revelation chiefly in human religious experience, while critics of this approach object that it makes revelation depend on human consciousness. The relation between revelation and Scripture's authority is the subject of the article on Scripture and Its Authority.
+- **Other views.** [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic traditions emphasize the continuing work of the Holy Spirit in guiding believers and in gifts such as prophecy, and they generally hold that such guidance must be tested against Scripture. Some liberal Protestant theologians, following Friedrich Schleiermacher, have located revelation chiefly in human religious experience, while critics of this approach object that it makes revelation depend on human consciousness. The relation between revelation and Scripture's authority is the subject of the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Limits and mystery
 
@@ -82,10 +82,6 @@ Christian writers also stress that revelation does not give exhaustive knowledge
 ### Revelation and other religions
 
 Christian traditions differ on how the doctrine of revelation applies to other religions. Some hold that Christ is the only saving revelation of God and that other religions contain at most partial or distorted knowledge. Others, including the Catholic Church in the declaration *Nostra aetate* of the Second Vatican Council, say that the church rejects nothing that is true and holy in other religions while continuing to proclaim Christ. Still others argue that God is revealed more widely than Christians have usually allowed. These questions are large enough to need their own treatment.
-
-### Where things stand
-
-The traditions agree that God has spoken in Christ, that knowledge of God depends on God's initiative, and that revelation is genuine and sufficient for knowing and worshiping God while God remains greater than what has been disclosed. They differ on how far general revelation can lead to a true knowledge of God, on how special revelation is handed on through Scripture, tradition, and the church's teaching authority, and on how the doctrine applies to other religions. The answers matter because they fix what Christians take to be the starting point and the limits of their teaching about God.
 
 ## Historical Context
 
@@ -109,6 +105,10 @@ The passages below are among those most often cited in the doctrine of revelatio
 - **John 1:14.** The Word became flesh.
 - **John 1:18.** The Son makes the unseen God known.
 
+## Where Things Stand
+
+The traditions agree that God has spoken in Christ, that knowledge of God depends on God's initiative, and that revelation is genuine and sufficient for knowing and worshiping God while God remains greater than what has been disclosed. They differ on how far general revelation can lead to a true knowledge of God, on how special revelation is handed on through Scripture, tradition, and the church's teaching authority, and on how the doctrine applies to other religions. The answers matter because they fix what Christians take to be the starting point and the limits of their teaching about God.
+
 ## Related Articles
 
 - [Christian Theology](/systematic-theology/christian-theology/)
@@ -116,6 +116,8 @@ The passages below are among those most often cited in the doctrine of revelatio
 - [History of Christianity](/church-history/history-of-christianity/)
 - [New Testament](/biblical-studies/new-testament/)
 - [Creation](/systematic-theology/creation/)
+- [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
+- [General and Special Revelation](/systematic-theology/general-and-special-revelation/)
 
 ## Selected Bibliography
 

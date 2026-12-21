@@ -60,7 +60,7 @@ Traditions differ about how the Lord's Supper was understood and celebrated in t
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on Ecclesiology (Doctrine of the Church) treats the question.[^chadwick-early][^chc1]
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.[^chadwick-early][^chc1]
 
 ### Christians and the Roman Empire
 
@@ -86,10 +86,6 @@ During these centuries, Christians read the Jewish Scriptures in Greek and gathe
 4. **Extent of persecution.** Historians disagree about how systematic and widespread persecution was.
 5. **Numbers.** The size of the early Christian population and the rate of its growth are estimated in various ways, and the estimates are uncertain.
 
-### Where things stand
-
-Historians agree that Christianity began as a Jewish movement, welcomed non-Jews, and lived as a minority religion under real risk of hostility, and that by the end of the period the main outlines of its teaching, its offices, and its New Testament were in place. They disagree about how diverse the early church was, how quickly the office of bishop developed, and how widespread persecution was. The answers matter because they shape how the church's later teaching is understood to relate to its beginnings.
-
 ## Historical Context
 
 **The first generation (about AD 30-70).** The movement began in Jerusalem and spread to Judea, Samaria, Syria, Asia Minor, Greece, and Rome. Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^gonzalez-sc1][^chc1]
@@ -107,6 +103,10 @@ The passages below are among those most often cited in accounts of the early chu
 - **Galatians 3:28.** Unity in Christ across social and ethnic lines.
 - **1 Corinthians 11:23-26.** The tradition of the Lord's Supper.
 
+## Where Things Stand
+
+Historians agree that Christianity began as a Jewish movement, welcomed non-Jews, and lived as a minority religion under real risk of hostility, and that by the end of the period the main outlines of its teaching, its offices, and its New Testament were in place. They disagree about how diverse the early church was, how quickly the office of bishop developed, and how widespread persecution was. The answers matter because they shape how the church's later teaching is understood to relate to its beginnings.
+
 ## Related Articles
 
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
@@ -114,6 +114,7 @@ The passages below are among those most often cited in accounts of the early chu
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [New Testament](/biblical-studies/new-testament/)
 - [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
+- [The Four Gospels](/biblical-studies/the-four-gospels/)
 - The Apostolic Fathers
 
 ## Selected Bibliography

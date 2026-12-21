@@ -44,7 +44,7 @@ Protestants appeal to the sufficiency of Scripture, as in Scripture and Its Auth
 
 The differing accounts are set out in the article on [Justification](/systematic-theology/justification/). In 1999 the Catholic Church and the Lutheran World Federation signed a *Joint Declaration on the Doctrine of Justification*, which states that the condemnations of the sixteenth century do not apply to the teaching of the other side as it is presented in the declaration.[^lwf-jddj][^jddj-pccu]
 
-**The sacraments and worship.** The council affirmed that there are seven sacraments instituted by Christ (session 7, 1547), and taught on baptism, confirmation, the Eucharist, penance, the anointing of the sick, orders, and marriage in other sessions. It taught the real presence of Christ in the Eucharist and used the term transubstantiation (session 13, 1551), described the Mass as a sacrifice (session 22, 1562), and set out the church's teaching on penance and confession. In the twenty-fourth session (1563), in the decree Tametsi it ruled that a marriage, in order to be valid, must be entered before the parish priest (or another priest authorized by him or by the bishop) and two or three witnesses, after the banns had been announced, to end the problem of secret marriages, which had until then been held valid though unlawful.[^cathen-tametsi] The decree bound only in the regions where it was promulgated, so it did not apply everywhere at once; it was replaced by the decree Ne Temere in 1908. See Sacraments and Ordinances for the different traditions.[^trent-waterworth]
+**The sacraments and worship.** The council affirmed that there are seven sacraments instituted by Christ (session 7, 1547), and taught on baptism, confirmation, the Eucharist, penance, the anointing of the sick, orders, and marriage in other sessions. It taught the real presence of Christ in the Eucharist and used the term transubstantiation (session 13, 1551), described the Mass as a sacrifice (session 22, 1562), and set out the church's teaching on penance and confession. In the twenty-fourth session (1563), in the decree Tametsi it ruled that a marriage, in order to be valid, must be entered before the parish priest (or another priest authorized by him or by the bishop) and two or three witnesses, after the banns had been announced, to end the problem of secret marriages, which had until then been held valid though unlawful.[^cathen-tametsi] The decree bound only in the regions where it was promulgated, so it did not apply everywhere at once; it was replaced by the decree Ne Temere in 1908. See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/) for the different traditions.[^trent-waterworth]
 
 **Purgatory, saints, images, and indulgences.** In its last session (1563), the council affirmed the existence of purgatory and the value of prayers for the dead, the intercession of the saints, and the use of sacred images, with warnings against superstition and error. It affirmed that the church has the power to grant indulgences (the remission, through the church, of the penalty that remains due for sins already forgiven), and ordered that abuses connected with them, in particular the seeking of money, be abolished.[^trent-waterworth]
 
@@ -57,10 +57,6 @@ The decrees had to be received and enforced, and it took decades. In 1566 the Ro
 ### Missions overseas
 
 The same period saw a great expansion of Catholic missions, along with the Spanish and Portuguese empires. Francis Xavier, a companion of Ignatius, began the Jesuit mission to India, Southeast Asia, and Japan in the 1540s. Jesuits in China, among them Matteo Ricci, studied Chinese learning and tried to present Christianity in terms the Chinese could understand, which led to a long dispute in the church over the Chinese rites. In Latin America, Franciscans, Dominicans, and Jesuits took part in the conversion of native peoples, and some, such as Bartolomé de las Casas, spoke against the cruelty of Spanish rule, while the missions as a whole were bound up with colonial conquest and forced labor. Historians continue to assess this mixed record. See [Global Christianity](/church-history/global-christianity/).[^gonzalez-sc2]
-
-### Where things stand
-
-Catholics and Protestants agree that Trent shaped Catholic teaching and discipline until the Second Vatican Council, and that the reform of bishops, clergy, and orders was real, if uneven. They differ on whether the council clarified the faith or hardened a division, and on whether its decree on justification condemned what Protestants actually taught. The question matters because the name chosen for the movement, and the judgment on Trent that goes with it, still shapes how the Reformation divide is understood.
 
 ## Historical Context
 
@@ -79,6 +75,10 @@ The passages below are among those most often cited in the debates with which th
 - **Matthew 26:26-28 and John 6:53-58.** The Last Supper and the bread of life discourse, texts for the teaching on the Eucharist.
 - **James 5:14-15.** The anointing of the sick, cited for the sacrament.
 
+## Where Things Stand
+
+Catholics and Protestants agree that Trent shaped Catholic teaching and discipline until the Second Vatican Council, and that the reform of bishops, clergy, and orders was real, if uneven. They differ on whether the council clarified the faith or hardened a division, and on whether its decree on justification condemned what Protestants actually taught. The question matters because the name chosen for the movement, and the judgment on Trent that goes with it, still shapes how the Reformation divide is understood.
+
 ## Related Articles
 
 - [Protestant Reformation](/church-history/protestant-reformation/)
@@ -86,6 +86,8 @@ The passages below are among those most often cited in the debates with which th
 - [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/)
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Protestant Christianity](/denominations-and-traditions/protestant-christianity/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Sin](/systematic-theology/sin/)
 
 ## Selected Bibliography
 

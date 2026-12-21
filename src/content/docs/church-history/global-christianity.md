@@ -70,10 +70,6 @@ The worldwide church is held together by shared [creeds](/systematic-theology/cr
 
 Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and they found congregations that are among the most vibrant in the cities of the West. Churches in the Global South send missionaries to the West and to other parts of the world, so that the older picture of mission from the West to the rest has been replaced by mission from everywhere to everywhere. In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the Anglican Communion.
 
-### Where things stand
-
-Scholars agree that Christianity is now a worldwide religion whose largest populations are outside Europe and North America, and that it was never only a European faith. They differ on how the numbers should be counted, on how much the spread owed to translation and local leadership as against missionary and colonial structures, and on how far churches of different cultures can hold together. The question matters because the churches of the Global South are now sending missionaries and members to the West, so that mission runs in every direction.
-
 ## Historical Context
 
 The study of world Christianity is a young field. Church history was written for a long time as the history of the Western church with a chapter on missions, and scholars from the Global South have called for a history that treats all regions as centers of the story. The change was helped by the work of missiologists such as Andrew Walls, and by historians such as Hastings and Sanneh in the late twentieth century. Scholars also stress that a single account cannot hold the variety of local histories, and that the older story of European expansion needs to be told together with the story of the Christians who received the faith and made it their own. Different traditions describe this history in their own terms. The Catholic Church stresses its universality under the bishop of Rome, the Orthodox churches stress their local, self-governing character, and Protestants and independent churches point to the translation of [Scripture](/systematic-theology/scripture-and-its-authority/) and the leadership of ordinary believers.[^sanneh-disciples]
@@ -87,6 +83,10 @@ The passages below are among those most often cited in the discussion of the wor
 - **Acts 2:5-11.** The hearing of the gospel in the many languages of Pentecost.
 - **Matthew 28:19-20.** The command to make disciples of all nations.
 - **Galatians 3:28.** The unity of believers across divisions of ethnicity, status, and sex.
+
+## Where Things Stand
+
+Scholars agree that Christianity is now a worldwide religion whose largest populations are outside Europe and North America, and that it was never only a European faith. They differ on how the numbers should be counted, on how much the spread owed to translation and local leadership as against missionary and colonial structures, and on how far churches of different cultures can hold together. The question matters because the churches of the Global South are now sending missionaries and members to the West, so that mission runs in every direction.
 
 ## Related Articles
 

@@ -12,7 +12,7 @@ Ecclesiology is the part of Christian theology that treats the church: what it i
 
 All the major Christian traditions agree that it is called together by the Spirit, and that it is sent into the world to worship God and to bear witness to the gospel. They differ on what makes a church a true church, on who has authority in it, on the nature and number of the [sacraments](/systematic-theology/sacraments-and-ordinances/), and on the relation of the visible church to the company of all believers. These differences lie behind the divisions among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, [Protestant](/denominations-and-traditions/protestant-christianity/), and other churches, which are surveyed in the article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
-This article describes the biblical images of the church, the classical marks of the church, the main questions of ministry and authority, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), [Christology](/systematic-theology/christology/), and Pneumatology (Doctrine of the Holy Spirit).
+This article describes the biblical images of the church, the classical marks of the church, the main questions of ministry and authority, and the positions of the major traditions. It builds on [Christian Theology](/systematic-theology/christian-theology/), [Christology](/systematic-theology/christology/), and [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
 
 ## Core Concepts
 
@@ -69,13 +69,9 @@ Many Protestant churches in [the Reformation](/church-history/protestant-reforma
 
 All traditions hold that the church exists to worship God, to teach and nurture its members, to bear witness to the gospel, and to serve others. Debates have concerned the relation of evangelism to works of justice and mercy, the relation of church and state, and the place of the church in public life, which are treated in the article on [Christian Ethics](/systematic-theology/christian-ethics/).
 
-### Where things stand
-
-The traditions agree that the church belongs to Christ, is called together by the Spirit, and is sent to worship God and bear witness to the gospel. They differ on what makes a church a true church, on how it is ordered and who holds authority, on the number of the sacraments, and on how the visible church relates to the company of all believers. These differences lie behind the divisions among the churches, and they set the terms on which Christians discuss unity.
-
 ## Historical Context
 
-**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles (non-Jews) made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on Early Christianity (First–Third Centuries) describes.[^chadwick-early]
+**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles (non-Jews) made the church a community of both Jews and gentiles. The Council of Jerusalem described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.[^chadwick-early]
 
 **The age of the councils.** After the conversion of Constantine, the church was publicly recognized, and the [ecumenical councils](/church-history/ecumenical-councils/) defined the faith and the order of the church. The patriarchates of Rome, Constantinople, Alexandria, Antioch, and Jerusalem became centers of authority, and the question of the primacy of Rome became more acute.[^chadwick-early][^gonzalez-sc1]
 
@@ -95,6 +91,10 @@ The passages below are among those most often cited in the doctrine of the churc
 - **Ephesians 4:11-13.** Ministries given to build up the body.
 - **Acts 2:42.** The common life of the first community.
 - **1 Corinthians 11:23-26.** The institution of the Lord's Supper.
+
+## Where Things Stand
+
+The traditions agree that the church belongs to Christ, is called together by the Spirit, and is sent to worship God and bear witness to the gospel. They differ on what makes a church a true church, on how it is ordered and who holds authority, on the number of the sacraments, and on how the visible church relates to the company of all believers. These differences lie behind the divisions among the churches, and they set the terms on which Christians discuss unity.
 
 ## Related Articles
 
