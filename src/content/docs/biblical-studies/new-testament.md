@@ -31,7 +31,7 @@ The New Testament was written in Koine Greek, the common Greek of the eastern Me
   > John 20:30-31 (BSB)
 
 - **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the [early church](/church-history/early-christianity-first-third-centuries/) from Jerusalem into the wider Roman world, with a focus on the apostles Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/).
-- **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of the church. See [Pauline Letters](/biblical-studies/pauline-letters/).
+- **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). See [Pauline Letters](/biblical-studies/pauline-letters/).
 - **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in Asia Minor. It uses symbolic imagery and has been read in many ways.
 
 The letters were written to be read aloud in congregations and passed from church to church, as one letter of Paul states:
@@ -53,12 +53,12 @@ Christian traditions hold that the books were written under the Spirit's inspira
 
 ### Major themes
 
-- **Jesus Christ.** The New Testament presents Jesus as the Messiah, the Son of God, and Lord, who died and rose again for the salvation of the world. Later doctrine of the person of Christ is built on this witness.
+- **Jesus Christ.** The New Testament presents Jesus as the Messiah, the Son of God, and Lord, who died and rose again for the [salvation](/systematic-theology/salvation-soteriology/) of the world. Later doctrine of the person of Christ is built on this witness.
 - **The kingdom of God.** The Gospels present the announcement of God's reign as central to Jesus's message.
-- **Salvation, grace, and faith.** The letters, especially those of Paul, speak of salvation as God's gift and of the response of faith.
-- **The Holy Spirit and the church.** Acts and the letters describe the Spirit's work in the community of believers, and the nature of the church as the body of Christ.
+- **Salvation, [grace](/systematic-theology/grace/), and faith.** The letters, especially those of Paul, speak of salvation as God's gift and of the response of faith.
+- **The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and the church.** Acts and the letters describe the Spirit's work in the community of believers, and the nature of the church as the body of Christ.
 - **Ethics and discipleship.** The New Testament includes teaching about love, justice, and holy living.
-- **Hope and the end.** Many books look forward to the return of Christ, resurrection, and the renewal of creation.
+- **Hope and the end.** Many books look forward to the return of Christ, resurrection, and the renewal of [creation](/systematic-theology/creation/).
 
 ### Relation to the Old Testament
 

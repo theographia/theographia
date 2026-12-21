@@ -8,7 +8,7 @@ id: "THG-0046"
 
 The doctrine of the Trinity is the Christian teaching that there is one God who exists eternally as three persons, Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Each is fully God, and they are not three gods. The persons are distinct from one another and are not three parts or three roles of one being. The doctrine is stated in the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) and is accepted by the [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and by nearly all [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
 
-The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of the church as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
+The word *Trinity* does not appear in the Bible. The doctrine was formed in the first centuries of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as Christians tried to explain what the Scriptures say about God, about [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and about the Holy Spirit, and to do so in a way that was faithful to Israel's confession that God is one. Christians hold that the doctrine is not an addition to the Bible but a description of what it shows, and others, including some within the Christian tradition, disagree.
 
 This article describes the biblical basis of the doctrine, the key terms, the main stages in its development, the differences between Eastern and Western traditions, and the views of those who do not hold it. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
 
@@ -34,11 +34,11 @@ Christians point to several kinds of evidence in the New Testament.
   >
   > Matthew 28:19 (BSB)
 
-  > The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.
+  > The [grace](/systematic-theology/grace/) of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.
   >
   > 2 Corinthians 13:14 (BSB)
 
-- **The baptism of Jesus.** At the [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus, the [Gospels](/biblical-studies/the-four-gospels/) describe the Son, the Spirit, and the voice of the Father together:
+- **The [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus.** At the baptism of Jesus, the [Gospels](/biblical-studies/the-four-gospels/) describe the Son, the Spirit, and the voice of the Father together:
 
   > As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him. And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”
   >
@@ -50,8 +50,8 @@ Christians point to several kinds of evidence in the New Testament.
   >
   > John 14:16-17 (BSB)
 
-- **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of creation and the forgiveness of sins. The article on [Christology](/systematic-theology/christology/) describes these texts.
-- **The Old Testament.** Some Christian writers see hints of plurality in God in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and others hold that the doctrine is based on the New Testament revelation.
+- **Divine claims about the Son.** The New Testament calls Jesus Lord, speaks of him as the Word who was God, and ascribes to him the work of [creation](/systematic-theology/creation/) and the forgiveness of [sins](/systematic-theology/sin/). The article on [Christology](/systematic-theology/christology/) describes these texts.
+- **The [Old Testament](/biblical-studies/old-testament-hebrew-bible/).** Some Christian writers see hints of plurality in God in the Old Testament, and others hold that the doctrine is based on the New Testament [revelation](/systematic-theology/revelation/).
 
 How best to read these texts is part of what Christians and others discuss. The article on [Doctrine of God](/systematic-theology/doctrine-of-god/) treats the attributes of the one God.
 
@@ -83,7 +83,7 @@ The council of Nicaea (325) responded to the dispute over Arius by affirming tha
 The Eastern and Western churches have emphasized different aspects of the doctrine, and scholars debate how great the difference is.
 
 - **Eastern emphasis.** Orthodox theology often starts from the three persons and understands the unity of God as grounded in the Father, who is the source of the Son and the Spirit. It emphasizes the mutual communion of the persons.[^ware-orthodox][^louth-eo]
-- **Western emphasis.** Western theology, following Augustine, often begins with the unity of the divine being and then considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
+- **Western emphasis.** Western theology, following [Augustine](/historical-figures-and-councils/augustine-of-hippo/), often begins with the unity of the divine being and then considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
 - **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and this issue has been one of the points of dispute between East and West.[^ware-orthodox] It is treated in its own article.
 
 ### Modern discussions
@@ -107,7 +107,7 @@ The Trinity is a point of difference between historic Christianity and several o
 
 **The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West, though the creed of 381 states the Spirit's place by saying that he is worshiped and glorified with the Father and the Son.[^kelly-ecd]
 
-**The Middle Ages** (see [Medieval Christianity](/church-history/medieval-christianity/))**.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.[^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/)** (see Medieval Christianity)**.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.[^odcc]
 
 **The Reformation and after** (see [Protestant Reformation](/church-history/protestant-reformation/))**.** The Reformers accepted the early creeds and the doctrine of the Trinity, although some radical groups rejected it. In the following centuries, Unitarian movements arose in several places, and the Enlightenment brought critical questions. In the twentieth century, the doctrine regained a central place in theology.
 

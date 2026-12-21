@@ -16,7 +16,7 @@ This article gives an outline of the period and notes the main points of discuss
 
 ### Sources
 
-- **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the book of Acts, which tells of the church's early spread.
+- **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the [book of Acts](/biblical-studies/acts-of-the-apostles/), which tells of the church's early spread.
 - **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as Clement of Rome and Ignatius of Antioch, are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
 - **Outside sources.** A few Roman and Jewish writers refer to Christians, and inscriptions and archaeological remains give further evidence of Christian life.
 
@@ -32,13 +32,13 @@ The first believers continued to take part in the life of Judaism, and the relat
 
 ### The mission to the gentiles
 
-The church soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of Moses:
+[The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of Moses:
 
 > It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: You must abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality. You will do well to avoid these things. Farewell.
 >
 > Acts 15:28-29 (BSB)
 
-Paul's letters present the unity of Jews and gentiles in Christ as central to the gospel:
+[Paul's letters](/biblical-studies/pauline-letters/) present the unity of Jews and gentiles in Christ as central to the gospel:
 
 > There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.
 >
@@ -58,7 +58,7 @@ Traditions differ about how the Lord's Supper was understood and celebrated in t
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.[^chadwick-early][^chc1]
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on Ecclesiology (Doctrine of the Church) treats the question.[^chadwick-early][^chc1]
 
 ### Christians and the Roman Empire
 
@@ -70,7 +70,7 @@ From the beginning, Christians disagreed about the right understanding of Jesus 
 
 ### Writers and thinkers
 
-Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of salvation from creation to redemption. Tertullian of Carthage wrote in Latin on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later theology.[^chadwick-early]
+Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of [salvation](/systematic-theology/salvation-soteriology/) from [creation](/systematic-theology/creation/) to redemption. Tertullian of Carthage wrote in Latin on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later theology.[^chadwick-early]
 
 ### Scripture and canon
 

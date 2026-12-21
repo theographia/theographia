@@ -6,7 +6,7 @@ id: "THG-0045"
 
 ## Quick Summary
 
-The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and the church say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The last question has its own article, [Trinity](/systematic-theology/trinity/).
+The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The last question has its own article, [Trinity](/systematic-theology/trinity/).
 
 Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood: whether God is changeless, whether God can suffer, how God's knowledge of the future relates to human freedom, and how God's transcendence relates to God's presence in the world.
 
@@ -77,8 +77,8 @@ Classical theism, the main line of thought in early and [medieval Christianity](
 
 - **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining [Scripture](/systematic-theology/scripture-and-its-authority/) and philosophy. The First Vatican Council taught that God is one, eternal, immense, and without change, creator of all.
 - **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with Gregory Palamas in the fourteenth century.
-- **Reformed and Lutheran theology** stress the sovereignty and majesty of God, and God's righteousness and grace. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition has developed detailed accounts of God's decrees and providence, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology has stressed the hidden and the revealed God and the cross as the place where God is known.
-- **Wesleyan and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.
+- **[Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology** stress the sovereignty and majesty of God, and God's righteousness and [grace](/systematic-theology/grace/). The Reformed tradition has developed detailed accounts of God's decrees and [providence](/systematic-theology/providence/), and Lutheran theology has stressed the hidden and the revealed God and the cross as the place where God is known.
+- **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.
 
 ### Contemporary discussions
 
@@ -86,7 +86,7 @@ Twentieth-century and more recent theologians have debated whether the classical
 
 ### Disputed questions
 
-1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with creation in Christ or in love. Positions differ on whether this is compatible with God's changelessness.
+1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with [creation](/systematic-theology/creation/) in Christ or in love. Positions differ on whether this is compatible with God's changelessness.
 2. **God and time.** Is God timeless or everlasting?
 3. **Foreknowledge and freedom.** How divine knowledge of the future relates to human freedom is answered differently in Reformed, Arminian, Catholic, and open-theist accounts.
 4. **God and evil.** The question of why a good and powerful God permits evil is planned as a separate article on the problem of evil.
@@ -94,7 +94,7 @@ Twentieth-century and more recent theologians have debated whether the classical
 
 ## Historical Context
 
-**The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into covenant with Israel, and it denies that other gods are equal to him. The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.
+**The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and it denies that other gods are equal to him. The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.
 
 **The early church.** Christian writers of the second and third centuries presented the God of the Bible as the one creator, against those who said that the creator was lower than the true God, and they used the language of Greek philosophy, with care, to speak of God's nature. The fourth-century councils addressed the doctrine of the Trinity and the identity of the Son, which also shaped how the attributes were understood.
 

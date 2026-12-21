@@ -19,7 +19,7 @@ The Oriental Orthodox hold that Christ is fully God and fully human, and they ex
 ### The churches
 
 - **The Coptic Orthodox Church of Alexandria,** in Egypt, which is led by the Pope of Alexandria. It traces its origin to the evangelist Mark, according to its tradition, and it is the largest Christian community in the Middle East. The Copts speak Arabic today, and the liturgy uses the Coptic language, the last stage of the ancient Egyptian language, together with Arabic.[^binns-orthodox]
-- **The Ethiopian Orthodox Tewahedo Church,** the largest of the family. Christianity came to the kingdom of Aksum in the fourth century, and the church long received its chief bishop from Alexandria. It became autocephalous in the twentieth century. The word *Tewahedo* means "made one" and expresses the teaching of the unity of Christ. The Book of Acts tells of an Ethiopian official who had come to Jerusalem to worship and was baptized, and the church sees in him a sign of the early presence of Christianity in Africa:
+- **The Ethiopian Orthodox Tewahedo Church,** the largest of the family. Christianity came to the kingdom of Aksum in the fourth century, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) long received its chief bishop from Alexandria. It became autocephalous in the twentieth century. The word *Tewahedo* means "made one" and expresses the teaching of the unity of Christ. The Book of Acts tells of an Ethiopian official who had come to Jerusalem to worship and was baptized, and the church sees in him a sign of the early presence of Christianity in Africa:
 
   > So he started out, and on his way he met an Ethiopian eunuch, a court official in charge of the entire treasury of Candace, queen of the Ethiopians. He had gone to Jerusalem to worship,
   >
@@ -37,7 +37,7 @@ The Oriental Orthodox churches confess the faith of Nicaea and Constantinople, a
 
 The Chalcedonian churches, the Catholic and Eastern Orthodox, hold that Christ is one person in two natures, and the Chalcedon article describes the Definition. The two families use the Greek word *physis* in different ways: for the Oriental Orthodox, as in Cyril, a nature is a concrete reality, so that to say that Christ has two natures after the union would be to say that there are two things, while Chalcedon uses the word in the sense of the characteristics that belong to being divine or being human. Modern theologians in both families have said that the difference is in large part one of language, though some of the Chalcedonians and the Oriental Orthodox hold that it is still a real difference.[^davis-councils][^frend-monophysite]
 
-The text most often cited by both families for the incarnation is the prologue of John:
+The text most often cited by both families for the [incarnation](/systematic-theology/incarnation/) is the prologue of John:
 
 > The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.
 >

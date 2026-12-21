@@ -6,7 +6,7 @@ id: "THG-0191"
 
 ## Quick Summary
 
-Eschatology is the part of Christian theology that treats the last things: death, the final destiny of individuals, the return of Christ, the resurrection of the dead, the judgment, and the renewal of all creation. The name comes from the Greek *eschaton*, which means the end or the last.
+Eschatology is the part of Christian theology that treats the last things: death, the final destiny of individuals, the return of Christ, the resurrection of the dead, the judgment, and the renewal of all [creation](/systematic-theology/creation/). The name comes from the Greek *eschaton*, which means the end or the last.
 
 Christians hold, in all the major traditions, that history is moving toward a goal that God will bring about, that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) will return, that the dead will be raised, and that God will judge the world and make all things new. They differ on the order and nature of these events, on the state of the dead before the resurrection, on the fate of those who do not believe, and on how to read the symbolic language of books such as Daniel and Revelation.
 
@@ -32,7 +32,7 @@ The New Testament sets out the hope for the renewal of creation in vivid images.
 
 ### Death and the intermediate state
 
-Christians have held different views on what happens between a person's death and the resurrection. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that the soul is judged at death, and that those who die in grace but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most [Protestant](/denominations-and-traditions/protestant-christianity/) churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
+Christians have held different views on what happens between a person's death and the resurrection. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) teaches that the soul is judged at death, and that those who die in [grace](/systematic-theology/grace/) but are not fully purified undergo purification, which it calls purgatory, before entering heaven. The Orthodox churches pray for the dead and teach that the departed await the final judgment, and they do not accept the Catholic doctrine of purgatory in its Western form, though some Orthodox writers speak of a process of purification. Most [Protestant](/denominations-and-traditions/protestant-christianity/) churches reject purgatory, and teach that believers are with Christ after death, while some hold that the dead are in a state of unconscious waiting until the resurrection, an understanding sometimes called soul sleep. The question depends in part on how Christians understand the soul and the body, which the traditions answer differently.
 
 ### The return of Christ
 
@@ -48,11 +48,11 @@ The New Testament also teaches that the time is not known.
 >
 > Matthew 24:36 (BSB)
 
-Christians have drawn two lessons from this saying. The first is that the church should be ready and watchful. The second is that predictions of the date have a long record of failure and have been regarded by the major traditions as contrary to Jesus's teaching.
+Christians have drawn two lessons from this saying. The first is that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) should be ready and watchful. The second is that predictions of the date have a long record of failure and have been regarded by the major traditions as contrary to Jesus's teaching.
 
 ### Resurrection and judgment
 
-The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
+The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on Grace and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
 
 ### Heaven, hell, and final destiny
 
@@ -76,9 +76,9 @@ Each view is held by serious interpreters who appeal to the same texts. Christia
 
 **The Old Testament and the Second Temple period.** Jewish writings of the centuries before Jesus developed hopes of resurrection, judgment, and a coming kingdom, often in apocalyptic writings that use symbolic visions. Historians use this background to read the New Testament.
 
-**The early church.** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of [Augustine](/historical-figures-and-councils/augustine-of-hippo/), the amillennial reading became general in the West.[^kelly-ecd]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of [Augustine](/historical-figures-and-councils/augustine-of-hippo/), the amillennial reading became general in the West.[^kelly-ecd]
 
-**The Middle Ages.** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc]
 
 **The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^book-of-concord]
 

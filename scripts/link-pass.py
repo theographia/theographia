@@ -44,7 +44,7 @@ for f, a in sorted(arts.items()):
     n = 0
     for url, phrases in targets.items():
         if url == a['url'] or url not in live: continue
-        if url in t:
+        if url in body:
             # Already linked somewhere. If the link sits at a later mention than the first plain mention of the same
             # name, move it: unlink the later one and link the earlier one (first-mention rule).
             lm = re.search(r'\[([^\]]+)\]\(' + re.escape(url) + r'\)', body)
@@ -52,12 +52,12 @@ for f, a in sorted(arts.items()):
             head_part = body[:lm.start()]
             best = None
             for ph, skip, skipb in phrases:
-                for x in re.finditer(r'(?<![\w\[/\-*"“])' + re.escape(ph) + r'(?![\w\]\-*(\'’])', head_part):
+                for x in re.finditer(r'(?<![\w\[/\-"“])' + re.escape(ph) + r'(?![\w\]\-(\'’])', head_part):
                     ls = head_part.rfind('\n', 0, x.start()) + 1
                     ln = head_part[ls:head_part.find('\n', x.start()) if head_part.find('\n', x.start()) != -1 else len(head_part)]
                     if ln.startswith(('#','>','|','[^','<')) or '(BSB)' in ln: continue
                     off = x.start() - ls
-                    spans = [(y.start(), y.end()) for y in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|\*[^*]+\*', ln)]
+                    spans = [(y.start(), y.end()) for y in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|(?<!\*)\*[^*\s][^*]*\*(?!\*)', ln)]
                     if any(s_ <= off < e for s_, e in spans): continue
                     pre = ln[:off]
                     if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue
@@ -74,10 +74,10 @@ for f, a in sorted(arts.items()):
         for ln in body.split('\n'):
             if done or ln.startswith(('#','>','|','[^','<')) or not ln.strip() or '(BSB)' in ln:
                 new.append(ln); continue
-            spans = [(x.start(), x.end()) for x in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|\*[^*]+\*', ln)]
+            spans = [(x.start(), x.end()) for x in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|(?<!\*)\*[^*\s][^*]*\*(?!\*)', ln)]
             best = None
             for ph, skip, skipb in phrases:
-                for x in re.finditer(r'(?<![\w\[/\-*"“])' + re.escape(ph) + r'(?![\w\]\-*(\'’])', ln):
+                for x in re.finditer(r'(?<![\w\[/\-"“])' + re.escape(ph) + r'(?![\w\]\-(\'’])', ln):
                     if any(s_ <= x.start() < e for s_, e in spans): continue
                     pre = ln[:x.start()]
                     if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue

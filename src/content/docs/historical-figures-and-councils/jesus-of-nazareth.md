@@ -17,9 +17,9 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
 ### Sources
 
 - **The Gospels.** Matthew, Mark, Luke, and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and scholars differ on how to use them as history.[^fee-stuart]
-- **Other New Testament writings.** Paul's letters, written within a few decades of the crucifixion, refer to Jesus's teaching, death, and resurrection, and give early summaries of the Christian message, such as the one [Paul](/historical-figures-and-councils/paul-the-apostle/) says he passed on:
+- **Other New Testament writings.** [Paul's letters](/biblical-studies/pauline-letters/), written within a few decades of the crucifixion, refer to Jesus's teaching, death, and resurrection, and give early summaries of the Christian message, such as the one [Paul](/historical-figures-and-councils/paul-the-apostle/) says he passed on:
 
-  > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
+  > For what I received I passed on to you as of first importance: that Christ died for our [sins](/systematic-theology/sin/) according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
   >
   > 1 Corinthians 15:3-5 (BSB)
 
@@ -28,7 +28,7 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
 
 ### His Jewish setting
 
-Jesus lived in Galilee, in a Jewish world under Roman rule. He taught in synagogues and in the open air, in Aramaic, the common language of the region, and he is presented in the Gospels as appealing to the Law and the Prophets and as engaging in debate with other Jewish teachers. Understanding the Judaism of his time, with its varied groups, hopes for God's rule, and practices of Torah and temple, is regarded by scholars of all traditions as essential for reading him. The Gospels give no precise dates, and scholars estimate that he was born a few years before the turn of the era and that his ministry began when he was about thirty:
+Jesus lived in Galilee, in a Jewish world under Roman rule. He taught in synagogues and in the open air, in Aramaic, the common language of the region, and he is presented in the Gospels as appealing to the Law and the Prophets and as engaging in debate with other Jewish teachers. Understanding the Judaism of his time, with its varied groups, hopes for God's rule, and practices of [Torah](/biblical-studies/pentateuch-torah/) and temple, is regarded by scholars of all traditions as essential for reading him. The Gospels give no precise dates, and scholars estimate that he was born a few years before the turn of the era and that his ministry began when he was about thirty:
 
 > Jesus Himself was about thirty years old when He began His ministry. He was regarded as the son of Joseph, the son of Heli,
 >

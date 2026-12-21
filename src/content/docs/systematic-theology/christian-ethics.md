@@ -6,7 +6,7 @@ id: "THG-0208"
 
 ## Quick Summary
 
-Christian ethics is the study of how Christians understand the good life and right action in the light of faith in God. It asks what God requires, how [Scripture](/systematic-theology/scripture-and-its-authority/) and the church's tradition guide conduct, how reason and conscience are used, and how the moral life is related to grace, the church, and the world.
+Christian ethics is the study of how Christians understand the good life and right action in the light of faith in God. It asks what God requires, how [Scripture](/systematic-theology/scripture-and-its-authority/) and the church's tradition guide conduct, how reason and conscience are used, and how the moral life is related to [grace](/systematic-theology/grace/), [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the world.
 
 The major Christian traditions teach that the moral life is a response to what God has done in Christ, and that love of God and neighbor is its center. They differ on the sources of moral knowledge, on the place of natural law and reason alongside Scripture, on how rules, virtues, and consequences are to be weighed, and on particular questions that divide Christians, such as war, wealth, sexuality, and the taking of life. This article describes the sources and approaches and does not argue for a position on the contested questions.
 
@@ -58,7 +58,7 @@ Christian ethicists have used several approaches, often in combination.
 
 ### Grace and the moral life
 
-The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) tradition distinguishes law and gospel and holds that good works are the fruit of faith. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition speaks of the law as a guide to the grateful life of believers. The Wesleyan tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+The traditions teach that the moral life is a response to grace and not a way of earning it. The Catholic tradition speaks of grace as healing and elevating human nature so that good works can merit an increase of grace, a teaching that Protestants dispute. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) tradition distinguishes law and gospel and holds that good works are the fruit of faith. The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition speaks of the law as a guide to the grateful life of believers. The [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) tradition stresses growth in holiness and the hope of perfect love, and the Orthodox tradition speaks of the moral life as part of the path to deification. These matters are treated further in the articles on Grace and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ### Sources of moral knowledge
 
@@ -69,11 +69,11 @@ Christians draw on Scripture, tradition, reason, and experience, and traditions 
 The traditions have developed teaching on many areas of life. The most discussed include the following.
 
 - **Life and death.** Questions of abortion, euthanasia, and the use of medical technology, on which the Catholic and Orthodox churches and many Protestant churches hold that human life is to be protected from conception to natural death, while other Protestant churches and Christians hold a range of other positions.
-- **War and peace.** Christians have held three main positions: pacifism, which rejects violence, the just war tradition, which sets conditions under which force may be used, and, in some periods, the crusade. Early Christian writers were more often critical of military service, and the just war theory was developed by [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and later writers. The historic peace churches, such as the Mennonites and Quakers, hold to nonviolence.
+- **War and peace.** Christians have held three main positions: pacifism, which rejects violence, the just war tradition, which sets conditions under which force may be used, and, in some periods, the crusade. Early Christian writers were more often critical of military service, and the just war theory was developed by [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and later writers. The historic peace churches, such as the [Mennonites](/denominations-and-traditions/anabaptist-traditions/) and Quakers, hold to nonviolence.
 - **Wealth and poverty.** The Bible speaks often of care for the poor and warns about riches. Traditions differ on how this applies to economic life and to the role of the state.
 - **Sexuality, marriage, and family.** The churches have historically taught that sexual relations belong within marriage between a man and a woman, a teaching still held by the Catholic and Orthodox churches and many Protestant churches. Some churches and Christians have in recent decades changed their teaching on questions of divorce, contraception, and same-sex relationships, and these are among the most disputed matters between and within denominations.
 - **Church and state.** Christians have taught obedience to authority and also the right to resist injustice, and the traditions give varied accounts of how the church should relate to political life.
-- **Creation and the environment.** Christians increasingly speak of care for creation as a moral duty, based on the doctrine of [Creation](/systematic-theology/creation/).
+- **[Creation](/systematic-theology/creation/) and the environment.** Christians increasingly speak of care for creation as a moral duty, based on the doctrine of Creation.
 
 ### Disputed questions
 
@@ -84,11 +84,11 @@ The traditions have developed teaching on many areas of life. The most discussed
 
 ## Historical Context
 
-**The early church.** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.[^chadwick-early]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.[^chadwick-early]
 
-**Augustine and the Middle Ages.** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
+**Augustine and the [Middle Ages](/church-history/medieval-christianity/).** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
 
-**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Many [Anabaptists](/denominations-and-traditions/anabaptist-traditions/), for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. The Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
 
 **The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.[^odcc]
 

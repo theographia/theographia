@@ -14,7 +14,7 @@ The tradition is often called "Nestorian," a name that its members reject, becau
 
 ### Names
 
-Scholars today generally call this tradition the Church of the East, or the East Syriac or Assyrian church, after its language and its heartland. "Nestorian" was a name given by its opponents, and it is rejected by the church, because it suggests that the church follows Nestorius and holds the teaching of two persons in Christ, which the church denies. "Assyrian" is used in modern times for the people and the church of the northern Mesopotamian communities, and the church's official name is the Assyrian Church of the East. The name "Church of the East" is also used in a more general sense for the whole tradition across Asia.[^odcc][^moffett-asia1]
+Scholars today generally call this tradition the Church of the East, or the East Syriac or Assyrian church, after its language and its heartland. "Nestorian" was a name given by its opponents, and it is rejected by [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), because it suggests that the church follows Nestorius and holds the teaching of two persons in Christ, which the church denies. "Assyrian" is used in modern times for the people and the church of the northern Mesopotamian communities, and the church's official name is the Assyrian Church of the East. The name "Church of the East" is also used in a more general sense for the whole tradition across Asia.[^odcc][^moffett-asia1]
 
 ### Origins
 
@@ -34,7 +34,7 @@ In theology the church followed the school of Antioch, and especially Theodore o
 
 ### Teaching about Christ
 
-The Church of the East confesses the faith of Nicaea and Constantinople, and it holds that Christ is fully God and fully human. The tradition speaks of two natures in Christ, each with its own *qnoma* (a Syriac word that is usually translated "hypostasis," or individual reality), united in one *parsopa* (person), the person of Christ, the Son of God. In the Common Christological Declaration signed by the Catholic pope and the head of the Assyrian Church of the East in 1994, the two sides stated that they confess the same faith in the incarnation of the Son of God, while expressing it in different words.[^vatican-christological-1994]
+The Church of the East confesses the faith of Nicaea and Constantinople, and it holds that Christ is fully God and fully human. The tradition speaks of two natures in Christ, each with its own *qnoma* (a Syriac word that is usually translated "hypostasis," or individual reality), united in one *parsopa* (person), the person of Christ, the Son of God. In the Common Christological Declaration signed by the Catholic pope and the head of the Assyrian Church of the East in 1994, the two sides stated that they confess the same faith in the [incarnation](/systematic-theology/incarnation/) of the Son of God, while expressing it in different words.[^vatican-christological-1994]
 
 The traditional point of difference is the title of Mary. The church has used the title "Mother of Christ," and it has held that Mary may be called mother of God only with qualifications, which is the language that Nestorius defended. In more recent times, the Common Christological Declaration of 1994 recognized as legitimate both the title "Mother of Christ our God and Saviour" and the Catholic title "Mother of God."[^vatican-christological-1994] See [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) and [Christology](/systematic-theology/christology/).
 
