@@ -1050,3 +1050,5 @@ h4,
 .sl-markdown-content .theo-thumblist li{display:flex;align-items:center;gap:.7rem;margin:0 0 .55rem;padding:0}
 .sl-markdown-content .theo-thumblist img,.theo-thumb-empty{flex:0 0 auto;width:44px !important;height:44px !important;object-fit:cover;border-radius:4px;border:1px solid var(--sl-color-hairline);margin:0}
 .theo-thumb-empty{display:inline-block;background:var(--sl-color-gray-6)}
+
+.theo-report{margin:.4rem 0 0;font-size:.85rem}
