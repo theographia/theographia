@@ -34,7 +34,7 @@ Christians point to several kinds of evidence in the New Testament.
   >
   > Matthew 28:19 (BSB)
 
-  > The [grace](/systematic-theology/grace/) of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.
+  > The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with all of you.
   >
   > 2 Corinthians 13:14 (BSB)
 

@@ -44,7 +44,7 @@ The New Testament canon took shape in the first four centuries.
   >
   > 1 Timothy 5:18 (BSB)
 
-  > Consider also that our Lord’s patience brings [salvation](/systematic-theology/salvation-soteriology/), just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
+  > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
   >
   > 2 Peter 3:15-16 (BSB)
 

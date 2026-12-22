@@ -21,7 +21,7 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
 - **The Gospels.** Matthew, Mark, Luke, and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and scholars differ on how to use them as history.[^fee-stuart]
 - **Other New Testament writings.** [Paul's letters](/biblical-studies/pauline-letters/), written within a few decades of the crucifixion, refer to Jesus's teaching, death, and resurrection, and give early summaries of the Christian message, such as the one [Paul](/historical-figures-and-councils/paul-the-apostle/) says he passed on:
 
-  > For what I received I passed on to you as of first importance: that Christ died for our [sins](/systematic-theology/sin/) according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
+  > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
   >
   > 1 Corinthians 15:3-5 (BSB)
 
