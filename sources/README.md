@@ -168,6 +168,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | mcgrath-christian-history | McGrath, Alister E. | *Christian History: An Introduction* | Wiley-Blackwell | 2013 | 9781118337806 | In Jonathan's Calibre library; passages read 2026-12-22. |
 | mcgrath-dangerous-idea | McGrath, Alister E. | *Christianity's Dangerous Idea: The Protestant Revolution* | HarperOne | 2007 | 9780060822132 | In Jonathan's Calibre library; passages read 2026-12-22. |
 | olson-handbook | Olson, Roger E., et al. | *Handbook of Denominations in the United States* | Abingdon Press | 2018 | 9781501822513 | 14th edition. In Jonathan's Calibre library; passages read 2026-12-22. |
+| arand-lutheran-confessions | Arand, Charles P., Robert Kolb, and James A. Nestingen | *The Lutheran Confessions: History and Theology of the Book of Concord* | Fortress Press | 2012 | 9781451410594 | The ISBN is the e-book's: the print ISBN is cataloged under an earlier working title. In Jonathan's Calibre library; passages read 2026-12-22. |
 
 ## Online texts and documents
 
@@ -424,3 +425,5 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | gedsh-syriac-orthodox | Kiraz, George A. | Syriac Orthodox Church (Gorgias Encyclopedic Dictionary of the Syriac Heritage) | https://gedsh.bethmardutho.org/Syriac-Orthodox-Church | Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22. |
 | gedsh-armenian | Van Rompay, Lucas | Armenian Christianity, Syriac contacts with (Gorgias Encyclopedic Dictionary of the Syriac Heritage) | https://gedsh.bethmardutho.org/Armenian-Christianity-Syriac-contacts-with | Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22. |
 | denysenko-orthodox | Denysenko, Nicholas | Orthodox Christianity: The Basics (Routledge, 2026) | https://doi.org/10.4324/9781003433217 | A book, ISBN 9781032559780; not in Open Library, so entered by its DOI, which Crossref lists. In Jonathan's Calibre library; passages read 2026-12-22. |
+| bookofconcord-online | Evangelical Lutheran Church | The Book of Concord (online text) | https://bookofconcord.org/ | Read online 2026-12-22. |
+| lcms-witness-quia | The Lutheran Witness (LCMS) | "Not to Depart ... a Finger's Breadth": Unconditional Subscription to the Book of Concord | https://witness.lcms.org/2024/not-to-depart-a-fingers-breadth/ | Read online 2026-12-22. |
