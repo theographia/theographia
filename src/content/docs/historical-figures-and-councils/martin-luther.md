@@ -50,7 +50,7 @@ When he returned to Wittenberg in 1522 to stop radical changes that others had b
 
 - **Justification by faith alone.** For Luther, God declares the sinner righteous for Christ's sake, and this righteousness is received by faith alone and not earned by works. He saw this as the center of the gospel and the teaching on which, in a phrase later attached to his view, the church stands or falls.
 
-  > For it is by [grace](/systematic-theology/grace/) you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
+  > For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
   >
   > Ephesians 2:8-9 (BSB)
 
