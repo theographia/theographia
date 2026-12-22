@@ -5375,5 +5375,17 @@
 		"match": [
 			"faith seeking understanding"
 		]
+	},
+	{
+		"term": "Preambles to faith",
+		"definition": "In Catholic theology, truths about God that reason can establish from creation before faith, such as God's existence and some of his attributes. Catholic teaching holds that revelation is still needed for mysteries beyond reason and so that these truths can be known by all with certainty.",
+		"article": "Faith and Reason",
+		"varies": true,
+		"match": [
+			"preambles to faith",
+			"preambles of faith",
+			"preamble of faith",
+			"preambles of the faith"
+		]
 	}
 ]
