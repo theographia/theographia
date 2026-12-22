@@ -890,11 +890,11 @@
 		"id": "collins-wesley",
 		"kind": "book",
 		"who": "Collins, Kenneth J.",
-		"title": "The Theology of John Wesley: Holy Love and the Way of Salvation",
+		"title": "The Theology of John Wesley: Holy Love and the Shape of Grace",
 		"publisher": "Abingdon Press",
 		"year": "2007",
 		"isbn": "9780687646333",
-		"note": ""
+		"note": "Subtitle corrected 2026-12-22 from the book's own title page (it had been entered with the subtitle of another book). In Jonathan's Calibre library; passages read 2026-12-22."
 	},
 	{
 		"id": "rack-enthusiast",
@@ -3733,5 +3733,25 @@
 		"url": "https://www.ccel.org/s/schaff/history/7_ch08.htm",
 		"expect": "Diet of Speier",
 		"note": "Public-domain nineteenth-century history. Read online 2026-12-22 for the Diet of Speyer (1529)."
+	},
+	{
+		"id": "wesley-hymns-1739",
+		"kind": "online",
+		"who": "Wesley, John, and Charles Wesley",
+		"title": "Hymns and Sacred Poems (1739)",
+		"url": "https://quod.lib.umich.edu/e/ecco/K034809.000.0001.001",
+		"expect": "Hymns and sacred poems",
+		"skipUrlCheck": true,
+		"note": "Preface, p. viii, read 2026-12-22 in the Christian Open Library's copy of this text (word for word)."
+	},
+	{
+		"id": "stevens-mec2",
+		"kind": "online",
+		"who": "Stevens, Abel",
+		"title": "History of the Methodist Episcopal Church in the United States of America, vol. 2 (1864)",
+		"url": "https://archive.org/details/methepisc02stev",
+		"expect": "Methodist Episcopal Church",
+		"skipUrlCheck": true,
+		"note": "Read 2026-12-22 in the Christian Open Library's copy: twenty-four articles from Wesley, one added by the 1784 conference."
 	}
 ]
