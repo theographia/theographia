@@ -2384,5 +2384,23 @@
 		"year": "2005",
 		"isbn": "9780802831675",
 		"note": "Cited as the author's own statement of his view; the text was not read."
+	},
+	{
+		"id": "cathen-francis",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "St. Francis of Assisi",
+		"url": "https://www.newadvent.org/cathen/06221a.htm",
+		"expect": "Perugia",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-ignatius",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "St. Ignatius of Antioch",
+		"url": "https://www.newadvent.org/cathen/07644a.htm",
+		"expect": "Smyrna",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
 	}
 ]
