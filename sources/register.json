@@ -3667,5 +3667,33 @@
 		"year": "2018",
 		"isbn": "9781501822513",
 		"note": "14th edition. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "arand-lutheran-confessions",
+		"kind": "book",
+		"who": "Arand, Charles P., Robert Kolb, and James A. Nestingen",
+		"title": "The Lutheran Confessions: History and Theology of the Book of Concord",
+		"publisher": "Fortress Press",
+		"year": "2012",
+		"isbn": "9781451410594",
+		"note": "The ISBN is the e-book's: the print ISBN is cataloged under an earlier working title. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "bookofconcord-online",
+		"kind": "online",
+		"who": "Evangelical Lutheran Church",
+		"title": "The Book of Concord (online text)",
+		"url": "https://bookofconcord.org/",
+		"expect": "Book of Concord",
+		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "lcms-witness-quia",
+		"kind": "online",
+		"who": "The Lutheran Witness (LCMS)",
+		"title": "\"Not to Depart ... a Finger's Breadth\": Unconditional Subscription to the Book of Concord",
+		"url": "https://witness.lcms.org/2024/not-to-depart-a-fingers-breadth/",
+		"expect": "quia",
+		"note": "Read online 2026-12-22."
 	}
 ]
