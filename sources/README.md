@@ -135,6 +135,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | burridge-gospels | Burridge, Richard A. | *What Are the Gospels? A Comparison with Graeco-Roman Biography* | Wm. B. Eerdmans Publishing Company | 2004 | 9780802809711 | Second edition; ISBN verified in Open Library (OL7903047M). First published 1992. |
 | goodacre-synoptic | Goodacre, Mark | *The Synoptic Problem: A Way Through the Maze* | T. & T. Clark Publishers | 2004 | 9780567080561 | ISBN verified in Open Library (OL7854051M); first published 2001. |
 | bauckham-eyewitnesses | Bauckham, Richard | *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony* | Wm. B. Eerdmans Publishing Company | 2006 | 9780802831620 | ISBN verified in Open Library (OL7903644M); second edition 2017. |
+| pascal-pensees | Pascal, Blaise | *Pensées* | Penguin Books | 1995 | 9780140446456 |  |
+| kierkegaard-postscript | Kierkegaard, Søren | *Concluding Unscientific Postscript to Philosophical Fragments* | Princeton University Press | 1992 | 9780691020815 |  |
+| plantinga-wcb | Plantinga, Alvin | *Warranted Christian Belief* | Oxford University Press | 2000 | 9780195131932 |  |
 
 ## Online texts and documents
 
@@ -233,3 +236,5 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | watchtower-2013-slave | Watch Tower Bible and Tract Society (jw.org) | Who really is the faithful and discreet slave? (The Watchtower, 15 July 2013) | https://www.jw.org/en/library/magazines/w20130715/who-is-faithful-discreet-slave/ | Jehovah's Witnesses' own statement of current teaching. |
 | cathen-tametsi | Meehan, Andrew | Tametsi (The Catholic Encyclopedia, vol. 14, 1912) | https://www.newadvent.org/cathen/14441b.htm | Public-domain encyclopedia of 1912; use for the decree's content, not for later law. |
 | schaff-herzog-trent | Schaff-Herzog Encyclopedia of Religious Knowledge | Trent, Council of (Christian Classics Ethereal Library) | https://ccel.org/s/schaff/encyc/encyc12/htm/ii.iii.htm | Nineteenth-century reference work; used for the Protestant envoys and the safe-conduct. |
+| fides-et-ratio | John Paul II | Fides et Ratio (encyclical letter, 1998) | https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html |  |
+| newman-grammar | Newman, John Henry | An Essay in Aid of a Grammar of Assent (Newman Reader) | https://www.newmanreader.org/works/grammar/index.html |  |

@@ -84,11 +84,20 @@ These divisions are conveniences. A single work often does several of these thin
 Disagreements in theology are often about authority and method before they are about any single doctrine. Four questions recur.
 
 1. **How are Scripture, tradition, and the church's teaching authority related?** Catholic theology holds that the Magisterium, the church's teaching office, authoritatively interprets Scripture and tradition together. Orthodox theology locates authority in the whole church, expressed above all in the [ecumenical councils](/church-history/ecumenical-councils/) and the Fathers. Many Protestant traditions hold that Scripture is the final authority for doctrine and that creeds and confessions are subordinate to it, a position often summarized by the phrase *sola scriptura*, though they interpret that phrase in different ways.
-2. **Which councils and creeds are binding?** Churches that accept the first seven ecumenical councils, the first three, or only the early creeds give different weights to later developments.
+2. **Which councils and creeds are binding?** Eastern Orthodox and Catholics both accept the first seven ecumenical councils, and Catholics count later ones as well. The Oriental Orthodox accept the first three, and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) the first two. Many Protestants honor the early creeds and councils as subordinate to Scripture.
 3. **How much can reason and philosophy contribute?** Some theologians draw heavily on philosophical categories, as Aquinas did with Aristotle. Others, among them Karl Barth in the twentieth century, argued that theology should take its form chiefly from God's self-revelation in Christ and be wary of fitting it into an independent philosophical system.
 4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that the social location of the theologian shapes the questions asked and the answers heard, and that this should be acknowledged openly. Other theologians worry that this risks letting a particular context control the message, and they stress the continuity of the church's teaching across contexts.
 
 A reader should keep these disagreements in view when using this encyclopedia. The article on each doctrine sets out the main positions in the terms their own adherents use.
+
+### Disputed questions
+
+1. **How are Scripture, tradition, and the church's teaching authority related?** Catholic theology holds that the Magisterium interprets Scripture and tradition together. Orthodox theology locates authority in the whole church, above all in the ecumenical councils and the Fathers, and many Protestant traditions hold that Scripture is the final authority with creeds and confessions subordinate to it.
+2. **Which councils and creeds are binding?** Churches that accept the first seven ecumenical councils, the first three, or only the early creeds give different weights to later developments.
+3. **How much can reason and philosophy contribute?** Some theologians draw heavily on philosophical categories, as Aquinas did with Aristotle. Others, among them Karl Barth, argue that theology should take its form chiefly from God's self-revelation in Christ and be wary of fitting it into an independent philosophical system.
+4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that social location shapes the questions asked and should be acknowledged openly. Other theologians worry that this lets a particular context control the message.
+5. **How should theology be understood?** In the Eastern Christian tradition the word has often meant participation in the knowledge of God through prayer and worship. In the Latin West it came to mean an organized body of teaching studied in the universities, and modern universities add a third sense: an academic field studied by believers and non-believers alike.
+6. **Whom is theology for?** Many hold that it serves chiefly the church, in its worship, teaching, and mission. Others stress that it also speaks to the university and to public life, and so must give reasons that outsiders can weigh. Many theologians try to do both.
 
 ## Historical Context
 

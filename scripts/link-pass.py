@@ -55,7 +55,7 @@ for f, a in sorted(arts.items()):
                 for x in re.finditer(r'(?<![\w\[/\-"“])' + re.escape(ph) + r'(?![\w\]\-(\'’])', head_part):
                     ls = head_part.rfind('\n', 0, x.start()) + 1
                     ln = head_part[ls:head_part.find('\n', x.start()) if head_part.find('\n', x.start()) != -1 else len(head_part)]
-                    if ln.startswith(('#','>','|','[^','<')) or '(BSB)' in ln: continue
+                    if ln.lstrip().startswith(('#','>','|','[^','<')) or '(BSB)' in ln: continue
                     off = x.start() - ls
                     spans = [(y.start(), y.end()) for y in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|(?<!\*)\*[^*\s][^*]*\*(?!\*)', ln)]
                     if any(s_ <= off < e for s_, e in spans): continue
@@ -72,7 +72,7 @@ for f, a in sorted(arts.items()):
             continue
         done = False; new = []
         for ln in body.split('\n'):
-            if done or ln.startswith(('#','>','|','[^','<')) or not ln.strip() or '(BSB)' in ln:
+            if done or ln.lstrip().startswith(('#','>','|','[^','<')) or not ln.strip() or '(BSB)' in ln:
                 new.append(ln); continue
             spans = [(x.start(), x.end()) for x in re.finditer(r'\[[^\]]*\]\([^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|(?<!\*)\*[^*\s][^*]*\*(?!\*)', ln)]
             best = None
