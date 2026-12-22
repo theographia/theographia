@@ -330,7 +330,7 @@
 		"publisher": "Allen Lane",
 		"year": "2003",
 		"isbn": "9780713993707",
-		"note": "UK edition. The US edition has a different title (The Reformation: A History, Viking, 2004), and page numbers differ."
+		"note": "UK edition. The US edition has a different title (The Reformation: A History, Viking, 2004), and page numbers differ. Copy in Jonathan's Calibre library; passages read 2026-12-22."
 	},
 	{
 		"id": "janz-reformation-reader",
@@ -3397,5 +3397,35 @@
 		"year": "1992",
 		"isbn": "9780830817771",
 		"note": "First edition. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "mcgrath-reformation-thought",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Reformation Thought: An Introduction",
+		"publisher": "Wiley-Blackwell",
+		"year": "2012",
+		"isbn": "9780470672815",
+		"note": "4th edition. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "hawthorne-dpl",
+		"kind": "book",
+		"who": "Hawthorne, Gerald F., Ralph P. Martin, and Daniel G. Reid, eds.",
+		"title": "Dictionary of Paul and His Letters",
+		"publisher": "InterVarsity Press",
+		"year": "1993",
+		"isbn": "9780830817788",
+		"note": "First edition. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "vanhoozer-dtib",
+		"kind": "book",
+		"who": "Vanhoozer, Kevin J., ed.",
+		"title": "Dictionary for Theological Interpretation of the Bible",
+		"publisher": "Baker Academic",
+		"year": "2005",
+		"isbn": "9780801026942",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
 	}
 ]
