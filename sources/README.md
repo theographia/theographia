@@ -430,3 +430,4 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | bookofconcord-online | Evangelical Lutheran Church | The Book of Concord (online text) | https://bookofconcord.org/ | Read online 2026-12-22. |
 | lcms-witness-quia | The Lutheran Witness (LCMS) | "Not to Depart ... a Finger's Breadth": Unconditional Subscription to the Book of Concord | https://witness.lcms.org/2024/not-to-depart-a-fingers-breadth/ | Read online 2026-12-22. |
 | wcrc-timeline | World Communion of Reformed Churches | WCRC History and Timeline | https://wcrc.eu/about/history/detail-timeline/ | Read online 2026-12-22. |
+| schaff-hcc7-speyer | Schaff, Philip | History of the Christian Church, vol. 7, ch. 8: The Political Situation between 1526 and 1529 | https://www.ccel.org/s/schaff/history/7_ch08.htm | Public-domain nineteenth-century history. Read online 2026-12-22 for the Diet of Speyer (1529). |
