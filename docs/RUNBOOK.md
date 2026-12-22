@@ -24,17 +24,17 @@ Folder: the script prints it. Theology & Doctrine goes to `systematic-theology`,
 ## 3. Draft (Gate C)
 Follow the standard exactly. Use an existing article of the same kind as the template (for example `src/content/docs/systematic-theology/grace.md`).
 - File name: lowercase hyphenated title slug, no ID. Front matter exactly: `title`, `description`, `id: "THG-####"` (quote the title if it has a colon). No H1 in the body.
-- Sections, in this order: `## Quick Summary`, `## Core Concepts` (or a topic-specific second heading), `## Historical Context`, `## Key Scripture References`, `## Related Articles`, `## Selected Bibliography`.
+- Sections, in this order: `## Quick Summary`, `## Core Concepts` (or a topic-specific second heading), `## Historical Context`, `## Key Scripture References`, `## Where Things Stand`, `## Related Articles`, `## Selected Bibliography`.
 - Related Articles: exact titles from the index. Link only pages that exist; list the rest as plain text.
 - **No repeated boilerplate (2026-12-21).** Fairness statements, "page references are not given", the BSB public-domain note and "planned titles are not linked" live on `/how-we-work/` only. Do not write them in articles, even if an older draft did.
 - **Historical Context does not repeat the second section.** It gives the sequence of events the second section has not already told; point back rather than retell.
 - **Reader-report rules (Jonathan, 2026-12-21, from an outside reader's report):**
   - Hook: the first two sentences of the Quick Summary invite (a concrete stake, tension, reversal or scene already in the article); the definition follows.
-  - Closing: end the second section (after Disputed Questions) with `### Where things stand`, two or three sentences: what is agreed, what is disputed, why it matters. No new facts there.
+  - Closing: put `## Where Things Stand` after Key Scripture References and before Related Articles, two or three sentences: what is agreed, what is disputed, why it matters. No new facts there.
   - Related Articles: 5 to 7 entries, published pages linked first (always include pages linked in the body), at most 2 to 3 planned titles as plain text.
   - Block quotes: at most two Scripture block quotes in a row; turn the rest into references in prose. Keep any inline Scripture quotation exact and labelled (BSB) with its reference.
   - Gloss background words in plain words at first use (gentile = non-Jew, canon, covenant, apostle, indulgence, Filioque, scholastic, ecumenical).
-  - Let a topic's natural shape bend the template, but keep the six H2 headings in order.
+  - Let a topic's natural shape bend the template, but keep the seven H2 headings in order.
 - Whenever the text says "the article on X": link it if X is published, otherwise say "a planned article".
 - Tone: scholarly, plain, even-handed. Each tradition in its own terms (what a tradition teaches versus what historians can show). No false balance on settled matters. Sensitive topics (other religions, groups outside historic Christianity, ethics, sexuality, life and death) get extra care and the fairest wording.
 - Scripture quotes: fetch each verse with the Bible connector (BSB), copy exactly, block-quote with the reference and `(BSB)` on its own `>` line:

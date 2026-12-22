@@ -40,7 +40,7 @@ Several questions run through the whole history.
 - **Church and political power.** The relation of the church to emperors, kings, and states has ranged from persecution to establishment to separation.
 - **Authority.** The roles of [Scripture](/systematic-theology/scripture-and-its-authority/), tradition, bishops, councils, and individual conscience have been argued over in every age.
 - **Mission and culture.** Christianity has moved across languages and cultures, and each movement has led to translation, adaptation, and sometimes conflict.
-- **Faith and reason.** Christians have sought to relate their beliefs to philosophy, science, and the arts, with varied results.
+- **[Faith and reason](/apologetics-and-philosophy/faith-and-reason/).** Christians have sought to relate their beliefs to philosophy, science, and the arts, with varied results.
 
 ## Historical Context
 

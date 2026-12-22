@@ -537,5 +537,12 @@
 		"credit": "After George Romney",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:John_Wesley_by_George_Romney.jpg"
+	},
+	"THG-0009": {
+		"file": "thg-0009.jpg",
+		"caption": "The School of Athens, fresco by Raphael in the Apostolic Palace, Vatican (1509-1511).",
+		"credit": "Raphael",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
 	}
 }
