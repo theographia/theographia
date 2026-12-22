@@ -3753,5 +3753,14 @@
 		"expect": "Methodist Episcopal Church",
 		"skipUrlCheck": true,
 		"note": "Read 2026-12-22 in the Christian Open Library's copy: twenty-four articles from Wesley, one added by the 1784 conference."
+	},
+	{
+		"id": "pew-christian-traditions",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Global Christianity: Christian Traditions",
+		"url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-traditions/",
+		"expect": "801 million Protestants",
+		"note": "2010 estimates; counts Anglicans and independent churches as Protestants. Read online 2026-12-22."
 	}
 ]
