@@ -81,6 +81,14 @@ The last chapter of the Bible includes a warning against adding to or taking fro
 
 Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Scholars generally observe that similar warnings appear elsewhere in ancient literature, including in the Old Testament.
 
+### Disputed questions
+
+1. **When were the limits of the Hebrew canon settled?** Some scholars hold that they were settled before the time of Jesus. Others hold that the process continued into the first and second centuries AD, and an older view that a council at Jamnia around AD 90 closed the canon is now widely doubted.
+2. **Did the church recognize the canon or give it its authority?** Many Protestants hold that the books are Scripture because they are God's word, and that the church recognized them and did not make them canonical. The Catholic Church holds that it discerned the canon over time and that the Council of Trent defined it as a matter of faith, while the Orthodox churches emphasize the canon as received in the church's life and worship, without a single definition for every church.
+3. **Which books belong in the Old Testament?** Protestants adopted the Hebrew canon, the Council of Trent listed the deuterocanonical books as canonical, and Orthodox and Ethiopian Orthodox churches have broader canons that vary among them. The traditions differ, and this article does not call any of them correct or incorrect.
+4. **Why were some New Testament books disputed for a time?** Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation were disputed in some regions. Historians discuss how consistently the criteria of apostolic connection, agreement with the rule of faith, widespread use, and age were applied.
+5. **Does Revelation 22 close the canon?** Many readers take its warning to refer to the book of Revelation itself, while others see in it a principle that applies to the whole Bible.
+
 ## Historical Context
 
 **Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. The Dead Sea Scrolls include copies of many books later in the Hebrew Bible and other works such as 1 Enoch, and scholars debate how far this shows that different groups held different sets of Scripture.[^tov-tc]

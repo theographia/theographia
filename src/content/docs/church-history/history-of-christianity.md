@@ -42,6 +42,14 @@ Several questions run through the whole history.
 - **Mission and culture.** Christianity has moved across languages and cultures, and each movement has led to translation, adaptation, and sometimes conflict.
 - **[Faith and reason](/apologetics-and-philosophy/faith-and-reason/).** Christians have sought to relate their beliefs to philosophy, science, and the arts, with varied results.
 
+### Disputed questions
+
+1. **How should the Reformation be judged?** Protestant accounts often stress the recovery of the apostolic message after periods of error, while Catholic accounts stress the continuity of teaching and succession.
+2. **When did the Eastern and Western churches separate?** The separation is often dated by a mutual excommunication in 1054, but it developed over a long period through disputes over papal authority, the wording of the creed, and other matters.
+3. **How extensive was persecution in the early centuries?** Christians were sometimes persecuted by local action and at times by imperial order, and historians debate the extent and frequency of persecution.
+4. **How should the conversion of Constantine be judged?** Churches describe it in sharply contrasting ways depending on the author's tradition. Catholic and Orthodox accounts stress the continuity of the church, Protestant accounts stress recovery of the apostolic message, and historians who write without such commitments use evidence and argument.
+5. **Should the history of Christianity be told as a single story of progress or decline?** Some historians prefer to avoid a single line of progress or decline and to write instead about many Christianities that developed in different places at the same time. That emphasis brings in communities such as the Church of the East and Ethiopian Christianity, which are often left out of accounts centered on Rome and Western Europe.
+
 ## Historical Context
 
 **Origins in the first century.** Christianity began with the followers of Jesus after his crucifixion in Roman Judea. The New Testament presents the early movement as spreading outward from Jerusalem, and the [book of Acts](/biblical-studies/acts-of-the-apostles/) frames that growth with a commission given before Jesus's ascension:
