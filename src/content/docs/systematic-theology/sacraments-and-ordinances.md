@@ -38,7 +38,7 @@ The [Gospels](/biblical-studies/the-four-gospels/) of Matthew, Mark, and Luke al
 
 ### What a sacrament is
 
-[Augustine](/historical-figures-and-councils/augustine-of-hippo/) described a sacrament as a visible sign of an invisible [grace](/systematic-theology/grace/), and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.[^odcc]
+[Augustine](/historical-figures-and-councils/augustine-of-hippo/) described a sacrament as a visible sign of an invisible [grace](/systematic-theology/grace/), and the Western tradition has used a form of this definition ever since.[^odcc] The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.
 
 ### The number of sacraments
 
@@ -141,13 +141,13 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 - Thomas Aquinas. *Summa Theologica*, Part III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

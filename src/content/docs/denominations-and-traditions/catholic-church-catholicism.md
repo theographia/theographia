@@ -14,7 +14,7 @@ Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-
 
 ### Names
 
-The church usually calls itself the Catholic Church. The word *catholic* comes from a Greek word meaning "according to the whole," and it was used in the early church for the church spread through the world. "Roman Catholic" is the name often used by others, and especially in ecumenical settings (meetings and dialogues between different churches) and in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, such as many [Anglicans](/denominations-and-traditions/anglican-communion/) and Orthodox. Some Catholics prefer not to use it, because the church includes Eastern churches that are not Roman in rite.[^odcc]
+The church usually calls itself the Catholic Church. The word *catholic* comes from a Greek word meaning "general" or "universal," and it was used in the early church for the universal church as distinct from local communities.[^odcc] "Roman Catholic" is the name often used by others, especially in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, among them many [Anglicans](/denominations-and-traditions/anglican-communion/). Some Catholics object to it when it is taken to mean that theirs is only one kind of Catholicism among several.[^cathen-roman-catholic]
 
 ### How the church understands itself
 
@@ -128,6 +128,7 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 - Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
 - Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 - Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
+- [Roman Catholic](https://www.newadvent.org/cathen/13121a.htm). *The Catholic Encyclopedia*.
 
 **History**
 
@@ -139,7 +140,7 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 
 **Reference and other traditions**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 
@@ -152,7 +153,7 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 - Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
 
 [^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^lumen-gentium]: Second Vatican Council. *Lumen gentium* (Dogmatic Constitution on the Church, 1964). Online at the Vatican website.
 [^unitatis-redintegratio]: Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). Online at the Vatican website.
 [^dei-verbum]: Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). Online at the Vatican website.
@@ -166,3 +167,4 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 [^jddj-pccu]: Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
+[^cathen-roman-catholic]: [Roman Catholic](https://www.newadvent.org/cathen/13121a.htm). *The Catholic Encyclopedia*.

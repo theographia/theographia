@@ -56,7 +56,7 @@ The Oriental Orthodox churches have preserved distinct traditions.
 
 ### Relations with other churches
 
-Since the 1960s, there have been official dialogues between the Oriental Orthodox churches and the Eastern Orthodox, Catholic, and other churches. In the dialogue with the Eastern Orthodox, joint statements have said that the two families share the faith in Christ and have differed in their language, and a joint commission has recommended that the anathemas on the persons of the other side be lifted. In the dialogue with the Catholic Church, popes and patriarchs of the Coptic, Syriac, Armenian, and other churches have signed common declarations of the faith in Christ. The churches are not in full communion, and issues remain, among them the authority of the later councils, and how the earlier condemnations are to be treated.[^odcc][^orthodox-oriental-1990]
+Since the 1960s, there have been official dialogues between the Oriental Orthodox churches and the Eastern Orthodox, Catholic, and other churches. In the dialogue with the Eastern Orthodox, joint statements have said that the two families share the faith in Christ and have differed in their language, and a joint commission has recommended that the anathemas on the persons of the other side be lifted. In the dialogue with the Catholic Church, popes and patriarchs of the Coptic, Syriac, Armenian, and other churches have signed common declarations of the faith in Christ. The churches are not in full communion, and issues remain, among them the authority of the later councils, and how the earlier condemnations are to be treated.[^orthodox-oriental-1990]
 
 ### Disputed questions
 
@@ -114,7 +114,7 @@ The Oriental Orthodox churches agree with the Chalcedonian churches that Christ 
 
 **Reference and global history**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 
 **Translation used**
@@ -127,7 +127,7 @@ The Oriental Orthodox churches agree with the Chalcedonian churches that Christ 
 - Diocese of the Armenian Church of America. [Holy Martyrs of the Armenian Genocide](https://armenianchurch.us/the-saints/holy-martyrs-of-the-armenian-genocide/).
 
 [^binns-orthodox]: Binns, John. *An Introduction to the Christian Orthodox Churches*. Cambridge: Cambridge University Press, 2002.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^frend-monophysite]: Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
 [^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
 [^hastings-africa]: Hastings, Adrian. *The Church in Africa, 1450-1950*. Oxford: Oxford University Press, 1996.

@@ -50,7 +50,7 @@ The most famous psalm in the collection is Psalm 23, a song of trust that uses t
 >
 > Psalm 23:2-3 (BSB)
 
-Scholars have also asked how the five books were arranged, and some have found a progression in the whole collection, from the opening call to obey the law, through lament, toward the praise that fills the last psalms. Whether this arrangement was deliberate is debated.[^odcc]
+Scholars have also asked how the five books were arranged, and some have found a progression in the whole collection, from the opening call to obey the law, through lament, toward the praise that fills the last psalms. Whether this arrangement was deliberate is debated.
 
 ### Wisdom literature
 
@@ -152,7 +152,7 @@ Readers agree that these books are written largely in poetry built on paired lin
 
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -161,5 +161,5 @@ Readers agree that these books are written largely in poetry built on paired lin
 [^alter-poetry]: Alter, Robert. *The Art of Biblical Poetry*. Basic Books, 2011.
 [^kugel-poetry]: Kugel, James L. *The Idea of Biblical Poetry: Parallelism and Its History*. Johns Hopkins University Press, 1998.
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford University Press, 2014.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^crenshaw-wisdom]: Crenshaw, James L. *Old Testament Wisdom: An Introduction*. Westminster John Knox Press, 1998.

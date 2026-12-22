@@ -123,7 +123,7 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -142,7 +142,7 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 [^wcc-presbyterian-korea]: World Council of Churches. [Presbyterian Church of Korea](https://www.oikoumene.org/member-churches/presbyterian-church-of-korea).

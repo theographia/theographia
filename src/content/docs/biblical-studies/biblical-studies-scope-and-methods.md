@@ -112,7 +112,7 @@ Scholars and traditions agree that the Bible is a collection of writings in many
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -123,4 +123,4 @@ Scholars and traditions agree that the Bible is a collection of writings in many
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
 [^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

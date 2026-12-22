@@ -133,7 +133,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Ch
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 - Thomas Aquinas. *Summa Theologica*, Part III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 

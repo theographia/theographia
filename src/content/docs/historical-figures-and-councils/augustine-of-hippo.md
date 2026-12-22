@@ -170,7 +170,7 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 
 **Also cited in the notes**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
 - Aquinas, Thomas. [Summa Theologiae II-II, question 40, article 1 (on war), at New Advent](https://www.newadvent.org/summa/3040.htm).
 - Inters.org. [Augustine on interpreting sacred Scripture](https://inters.org/index.php/augustine-interpretating-sacred-scripture).
@@ -185,7 +185,7 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 [^augustine-antipelagian-ccel]: Augustine. *Anti-Pelagian Writings*. Nicene and Post-Nicene Fathers, 1st series, vol. 5. Christian Classics Ethereal Library.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^lohse-luther]: Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
 [^aquinas-summa-war]: Aquinas, Thomas. [Summa Theologiae II-II, question 40, article 1 (on war), at New Advent](https://www.newadvent.org/summa/3040.htm).

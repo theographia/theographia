@@ -100,7 +100,7 @@ A reader should keep these disagreements in view when using this encyclopedia. T
 
 **The Reformation and its aftermath.** In the sixteenth century, [Martin Luther](/historical-figures-and-councils/martin-luther/), John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.[^odcc][^gonzalez-sc2]
 
-**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches. In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.[^odcc]
+**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches.[^odcc] In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.
 
 ## Key Scripture References
 
@@ -131,7 +131,7 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 
 **Reference and surveys**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
@@ -165,6 +165,6 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.

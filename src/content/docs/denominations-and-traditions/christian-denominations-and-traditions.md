@@ -17,7 +17,7 @@ These families share a great deal, as noted above. They differ on the nature of 
 ### Words used for church groupings
 
 - **Church** can mean the whole Christian community, a particular body such as the Catholic Church, a regional or national church, or a local congregation. Writers must be read with attention to which sense they intend.
-- **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.[^odcc]
+- **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.
 - **Communion** names a fellowship of churches that recognize each other's teaching and sacraments and are in full fellowship, as in the Anglican Communion or the communion of the Eastern Orthodox churches.[^odcc]
 - **Tradition** is used for a family with a shared inheritance, for example the Reformed tradition or the Wesleyan tradition. The word also means, in Catholic and Orthodox usage, the teaching handed on in the church.
 - **Confession** refers to a body defined by a written statement of faith, such as the Lutheran confessions collected in the *Book of Concord*.
@@ -136,7 +136,7 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009. (UK edition.)
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 
 **Eastern churches**
@@ -154,7 +154,7 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.

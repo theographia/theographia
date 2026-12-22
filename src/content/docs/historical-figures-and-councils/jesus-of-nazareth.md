@@ -137,13 +137,13 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.

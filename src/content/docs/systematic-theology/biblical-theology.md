@@ -83,11 +83,11 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 
 **The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
 
-**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.[^odcc]
+**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.
 
-**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field was shaped by historical criticism and by studies of the religious development of Israel and the early church.[^odcc]
+**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church.[^odcc] In the nineteenth century, the field was shaped by historical criticism and by studies of the religious development of Israel and the early church.
 
-**The twentieth century.** The Dutch American theologian Geerhardus Vos developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the United States, emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined. Brevard Childs and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.[^odcc]
+**The twentieth century.** The Dutch American theologian Geerhardus Vos developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the United States, emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined.[^odcc] Brevard Childs and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.
 
 ## Key Scripture References
 
@@ -124,7 +124,7 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -132,4 +132,4 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 
 [^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

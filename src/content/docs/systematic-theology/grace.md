@@ -79,7 +79,7 @@ Most traditions teach that grace is given through the life of the church, in the
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord][^erickson-ct]
 
-**The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.[^odcc]
+**The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.
 
 ## Key Scripture References
 
@@ -123,7 +123,7 @@ All the major traditions agree that salvation and everything good in the Christi
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -135,7 +135,7 @@ All the major traditions agree that salvation and everything good in the Christi
 - Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

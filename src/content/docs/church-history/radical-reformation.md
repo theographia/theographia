@@ -114,7 +114,7 @@ Historians agree that these movements wanted a more thorough reform than the mai
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -133,6 +133,6 @@ Historians agree that these movements wanted a more thorough reform than the mai
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^gordon-swiss]: Gordon, Bruce. *The Swiss Reformation*. Manchester: Manchester University Press, 2002.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^lwf-mennonite-dialogue]: Lutheran World Federation. [Lutheran-Mennonite dialogue](https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue).
 [^anabaptistworld-swiss]: Anabaptist World. [Swiss forgive, don't forget](https://anabaptistworld.org/swiss-forgive-dont-forget/).

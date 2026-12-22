@@ -14,7 +14,7 @@ Protestants share certain convictions. They hold that the Bible is the supreme a
 
 ### The name
 
-The word "Protestant" comes from the protest made in 1529 by a group of German princes and cities at the Diet of Speyer against a decision to limit the spread of the Lutheran reform. It was first used of the supporters of [Luther](/historical-figures-and-councils/martin-luther/), and then of the churches of the Reformation in general. Many Protestants have preferred other names, such as "evangelical," "Reformed," or "Christian," and some groups, such as many Anglicans, understand themselves as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Reformed. The term is widely used in scholarship and in everyday speech for the family as a whole.[^odcc]
+The word "Protestant" comes from the protest made in 1529 by a group of German princes and cities at the Diet of Speyer against a decision to limit the spread of the Lutheran reform.[^odcc] It was first used of the supporters of [Luther](/historical-figures-and-councils/martin-luther/), and then of the churches of the Reformation in general. Many Protestants have preferred other names, such as "evangelical," "Reformed," or "Christian," and some groups, such as many Anglicans, understand themselves as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Reformed. The term is widely used in scholarship and in everyday speech for the family as a whole.
 
 ### Common convictions
 
@@ -125,7 +125,7 @@ Protestants agree that the Bible is the supreme authority, that people are saved
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -137,7 +137,7 @@ Protestants agree that the Bible is the supreme authority, that people are saved
 
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.

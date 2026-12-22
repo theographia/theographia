@@ -78,9 +78,9 @@ The traditions have developed teaching on many areas of life. The most discussed
 
 **Augustine and the [Middle Ages](/church-history/medieval-christianity/).** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
 
-**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.
 
-**The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.[^odcc]
+**The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century.[^odcc] Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.
 
 ## Key Scripture References
 
@@ -124,7 +124,7 @@ The major traditions agree that the moral life answers what God has done in Chri
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -133,6 +133,6 @@ The major traditions agree that the moral life answers what God has done in Chri
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

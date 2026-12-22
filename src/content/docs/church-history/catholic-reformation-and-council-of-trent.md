@@ -95,7 +95,7 @@ Catholics and Protestants agree that Trent shaped Catholic teaching and discipli
 
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Primary texts**
 
@@ -117,7 +117,7 @@ Catholics and Protestants agree that Trent shaped Catholic teaching and discipli
 - Second Vatican Council. Unitatis Redintegratio (Decree on Ecumenism, 1964).
 
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. Allen Lane, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^trent-waterworth]: Council of Trent. The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive).
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
 [^cathen-tametsi]: Meehan, Andrew. [Tametsi](https://www.newadvent.org/cathen/14441b.htm). *The Catholic Encyclopedia*, vol. 14. New York: Robert Appleton, 1912.

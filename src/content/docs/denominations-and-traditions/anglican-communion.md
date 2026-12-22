@@ -50,7 +50,7 @@ Anglican churches are governed by bishops, with priests (also called presbyters)
 >
 > Titus 1:5 (BSB)
 
-The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it. The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^odcc][^unitatis-redintegratio]
+The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it.[^odcc] The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^unitatis-redintegratio]
 
 ## Historical Context
 
@@ -115,7 +115,7 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -136,7 +136,7 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 [^cummings-bcp]: Cummings, Brian, ed. *The Book of Common Prayer: The Texts of 1549, 1559, and 1662*. Oxford: Oxford University Press, 2011.
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^unitatis-redintegratio]: *Unitatis Redintegratio* (Decree on Ecumenism), Second Vatican Council, 1964.
 [^haigh-english]: Haigh, Christopher. *English Reformations: Religion, Politics, and Society under the Tudors*. Oxford: Clarendon Press, 1993.
 [^duffy-altars]: Duffy, Eamon. *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580*. New Haven: Yale University Press, 1992.

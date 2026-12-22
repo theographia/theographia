@@ -43,7 +43,7 @@ A well-known New Testament passage shows the difficulty of understanding the tex
 
 Jewish and Christian interpreters have often spoken of more than one sense in a text.
 
-- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In Jewish interpretation, the closest term is *peshat*, though the two are not identical.[^odcc]
+- **Literal or historical sense.** What the words say in their ordinary meaning in context.[^odcc] Some traditions call it the plain sense. In Jewish interpretation, the closest term is *peshat*, though the two are not identical.
 - **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the [Middle Ages](/church-history/medieval-christianity/) names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).[^odcc]
 - **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.[^odcc]
 
@@ -63,7 +63,7 @@ In the Gospel of Luke, the risen [Jesus](/historical-figures-and-councils/jesus-
 
 Different traditions have given rules of interpretation. A few appear in many of them.
 
-- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. This is a principle of [the Reformation](/church-history/protestant-reformation/), but it also appears in earlier writers.[^odcc]
+- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. This is a principle of [the Reformation](/church-history/protestant-reformation/), but it also appears in earlier writers.
 - **The rule of faith.** Early Christian writers such as Irenaeus appealed to the church's received teaching about God and Christ as a guide to reading Scripture as a whole. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox traditions continue to emphasize the role of the church's tradition.
 - **Attention to the human author and original setting.** This is stressed by historical, grammatical, and literary study, and by many [Protestants](/denominations-and-traditions/protestant-christianity/).
 - **Humility and prayer.** Many traditions add that interpretation is a spiritual task for which the reader needs to be open to correction, and that it is done within a community.
@@ -137,7 +137,7 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Church teaching**
 
@@ -149,5 +149,5 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
 [^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^dei-verbum]: Second Vatican Council. Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965).

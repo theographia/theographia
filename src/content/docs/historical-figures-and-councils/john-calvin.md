@@ -156,7 +156,7 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 
 **Also cited in the notes**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
 
 [^gordon-calvin]: Gordon, Bruce. *Calvin*. New Haven: Yale University Press, 2009.
@@ -170,5 +170,5 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 [^calvin-inst-ccel]: Calvin, John. *Institutes of the Christian Religion*, trans. Henry Beveridge. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html). The two phrases quoted were checked against the Christian Open Library's copy of the 1845 Beveridge edition.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^books-culture-calvinism]: Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).

@@ -49,7 +49,7 @@ How best to read these texts is part of what Christians and others discuss. The 
 
 ### Key terms
 
-The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified.[^odcc]
+The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified.
 
 - **Substance or essence** (Greek *ousia*, Latin *substantia* or *essentia*): what God is, the one divine being that the three share.
 - **Person** (Greek *hypostasis* or *prosōpon*, Latin *persona*): who the three are, the distinct subjects Father, Son, and Spirit. It is not the same as "person" in modern psychology, and the church has cautioned that the term is used because no human word is adequate.
@@ -148,7 +148,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 **Systematic treatments and reference**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -159,5 +159,5 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ*. Grand Rapids: Eerdmans, 2005.

@@ -145,7 +145,7 @@ Jews and Christians share the opening of the story, and Christians broadly agree
 
 **Also cited in the notes**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848.
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
@@ -155,7 +155,7 @@ Jews and Christians share the opening of the story, and Christians broadly agree
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^ska-pentateuch]: Ska, Jean Louis. *Introduction to Reading the Pentateuch*. Winona Lake, IN: Eisenbrauns, 2006.
 [^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
 [^trent-waterworth]: Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.

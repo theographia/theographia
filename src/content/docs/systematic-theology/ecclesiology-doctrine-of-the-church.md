@@ -63,7 +63,7 @@ Many Protestant churches in [the Reformation](/church-history/protestant-reforma
 
 ### Visible and invisible church
 
-[Augustine](/historical-figures-and-councils/augustine-of-hippo/) and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible. The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.[^odcc]
+[Augustine](/historical-figures-and-councils/augustine-of-hippo/) and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible.[^odcc] The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.
 
 ### Mission and the church's purpose
 
@@ -77,7 +77,7 @@ All traditions hold that the church exists to worship God, to teach and nurture 
 
 **East and West.** The churches of East and West drifted apart, and the break between Rome and Constantinople, commonly dated to 1054, is regarded by historians as the result of a long process.[^ware-orthodox]
 
-**The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and Anglican traditions with differing views of the church, and the Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^gonzalez-sc2][^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and Anglican traditions with differing views of the church, and the Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^gonzalez-sc2]
 
 **The modern period.** Denominations multiplied, and the missionary movement spread them worldwide. The modern ecumenical movement sought visible unity, and the Second Vatican Council (1962-1965) renewed Catholic teaching on the church and opened the way to dialogue. Today most Christians live outside Europe and North America, and the church's center of gravity has moved to the global South.[^gonzalez-sc2]
 
@@ -125,13 +125,13 @@ The traditions agree that the church belongs to Christ, is called together by th
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

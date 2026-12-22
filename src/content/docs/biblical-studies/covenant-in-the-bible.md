@@ -168,7 +168,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 - Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah*. Minneapolis: Fortress Press, 2005.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -184,7 +184,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford: Oxford University Press, 2014.
 [^dumbrell-covenant]: Dumbrell, William J. *Covenant and Creation: A Theology of the Old Testament Covenants*. Eugene, OR: Wipf & Stock, 2009.
 [^levenson-sinai]: Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
 [^ska-pentateuch]: Ska, Jean Louis. *Introduction to Reading the Pentateuch*. Winona Lake, IN: Eisenbrauns, 2006.
 [^sweeney-prophetic]: Sweeney, Marvin A. *The Prophetic Literature*. Nashville: Abingdon Press, 2005.

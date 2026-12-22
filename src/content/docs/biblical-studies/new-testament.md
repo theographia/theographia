@@ -47,7 +47,7 @@ The writers of the New Testament books did not always identify themselves, and t
 - **Paul's letters.** Many scholars consider Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon to be certainly by Paul. Ephesians, Colossians, and 2 Thessalonians are debated, and the pastoral letters (1 and 2 Timothy and Titus) are disputed by many critical scholars and defended by others. Paul's letters are generally regarded as the earliest writings in the New Testament.
 - **The Synoptic problem.** Why Matthew, Mark, and Luke agree and differ as they do is a long-debated question. A widely held view is that Mark was written first and that Matthew and Luke used it, along with other material. Other solutions have defenders.[^odcc]
 - **The Gospel of John and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
-- **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.[^odcc]
+- **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.
 
 Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
@@ -120,13 +120,13 @@ Christians and scholars agree that the New Testament is a collection of twenty-s
 **Reading the New Testament**
 
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.

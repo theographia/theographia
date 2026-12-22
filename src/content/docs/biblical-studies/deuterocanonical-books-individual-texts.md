@@ -131,7 +131,7 @@ The books fall roughly into edifying stories, wisdom writings, additions to book
 
 **Reference and background**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
 
@@ -142,4 +142,4 @@ The books fall roughly into edifying stories, wisdom writings, additions to book
 [^desilva-apocrypha]: deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. Baker Academic, 2018.
 [^harrington-apocrypha]: Harrington, Daniel J. *Invitation to the Apocrypha*. Eerdmans, 1999.
 [^nickelsburg-jewish-lit]: Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah: A Literary and Historical Introduction*. Fortress Press, 2005.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

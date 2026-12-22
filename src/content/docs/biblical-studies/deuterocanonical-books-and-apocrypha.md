@@ -18,8 +18,8 @@ This article gives an overview of the books, the history of their reception, and
 
 Three terms are used, and they do not mean the same thing to everyone.
 
-- **Deuterocanonical** is the Catholic term. It does not mean "less inspired." It records that these books were questioned in some places before [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a whole settled the matter, and it is used in contrast with the **protocanonical** books, which are those accepted from the beginning by Jews and Christians alike.[^odcc]
-- **Apocrypha** is the term used in most Protestant churches for the same books. In early Christian use the word could mean books that were hidden, secret, or spurious, and it was applied to heretical writings. In Protestant usage it generally refers to the books of the Greek and Latin Old Testaments that are not in the Hebrew Bible, and carries the sense of books that are good to read but not Scripture. The Reformers did not give the books the dismissive sense that the word has acquired.[^odcc]
+- **Deuterocanonical** is the Catholic term. In Catholic teaching it does not mark a second or lesser canon. It records that these books were questioned in some places before [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a whole settled the matter, and it is used in contrast with the **protocanonical** books, whose place in the canon was not contested.[^cathen-canon-ot][^odcc]
+- **Apocrypha** is the term used in most Protestant churches for the same books. In early Christian use the word could mean books that were hidden, secret, or spurious, and it was applied to heretical writings. In Protestant usage it generally refers to the books of the Greek and Latin Old Testaments that are not in the Hebrew Bible, and carries the sense of books that are good to read but not Scripture. The Reformers did not give the books the dismissive sense that the word has acquired.[^cathen-apocrypha][^odcc]
 - **Pseudepigrapha** is a different category. It names a large body of Jewish writings, such as 1 Enoch and Jubilees, that were attributed to ancient figures and that are not in any of the standard canons, except that the Ethiopian Orthodox Tewahedo Church receives Enoch and Jubilees. The Orthodox churches also use the term *anagignoskomena*, "things read," for some of the books discussed here.
 
 ### What the books are
@@ -131,6 +131,8 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 - Harrington, Daniel J. *Invitation to the Apocrypha*. Grand Rapids: Eerdmans, 1999.
 - Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah: A Literary and Historical Introduction*. 2nd ed. Minneapolis: Fortress Press, 2005.
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+- [Canon of the Old Testament](https://www.newadvent.org/cathen/03267a.htm). *The Catholic Encyclopedia*.
+- [Apocrypha](https://www.newadvent.org/cathen/01601a.htm). *The Catholic Encyclopedia*.
 
 **Primary texts**
 
@@ -140,7 +142,7 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 
 **Translation used**
@@ -152,7 +154,7 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
 - Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^harrington-apocrypha]: Harrington, Daniel J. *Invitation to the Apocrypha*. Eerdmans, 1999.
 [^desilva-apocrypha]: deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. Baker Academic, 2018.
 [^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
@@ -161,3 +163,5 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 [^athanasius-letter39]: Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
 [^jerome-prefaces]: Jerome. Prefaces to the books of the Vulgate (Nicene and Post-Nicene Fathers, 2nd series, vol. 6; Christian Classics Ethereal Library).
 [^trent-waterworth]: Council of Trent. The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive).
+[^cathen-canon-ot]: [Canon of the Old Testament](https://www.newadvent.org/cathen/03267a.htm). *The Catholic Encyclopedia*.
+[^cathen-apocrypha]: [Apocrypha](https://www.newadvent.org/cathen/01601a.htm). *The Catholic Encyclopedia*.

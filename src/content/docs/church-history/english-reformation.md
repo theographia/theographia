@@ -106,7 +106,7 @@ Historians agree that the English Reformation began with a question of authority
 
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -117,4 +117,4 @@ Historians agree that the English Reformation began with a question of authority
 [^duffy-altars]: Duffy, Eamon. *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580*. New Haven: Yale University Press, 1992.
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

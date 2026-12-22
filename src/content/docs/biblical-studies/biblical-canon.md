@@ -18,7 +18,7 @@ The process by which these collections took shape was gradual, and historians de
 
 Writers use the word in two related senses. In one sense, a *closed canon* is a fixed list that no book can be added to or removed from. In another sense, the canon is the body of writings that actually functioned as Scripture in a community, whether or not a formal list existed. The history of the canon includes both: writings were used as authoritative before lists were drawn up, and lists were later made.
 
-The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* ("second canon") books, a name that reflects that their place in the canon was questioned by some and later confirmed at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/). The term itself is usually credited to the sixteenth-century Dominican Sixtus of Siena (1566), after Trent, and the council did not use it.[^odcc] Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical*. Jewish writings of this kind are often called *pseudepigrapha*, and early Christian ones *New Testament apocrypha*.
+The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* ("second canon") books, a name that reflects that their place in the canon was questioned by some and later confirmed at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^odcc] The term itself is modern: it is not found before the sixteenth century.[^cathen-canon-ot] Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical*. Jewish writings of this kind are often called *pseudepigrapha*, and early Christian ones *New Testament apocrypha*.
 
 ### The Old Testament canon
 
@@ -132,10 +132,11 @@ Historians and the churches agree that the canon took shape gradually, that writ
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
+- [Canon of the Old Testament](https://www.newadvent.org/cathen/03267a.htm). *The Catholic Encyclopedia*.
 
 **History and reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
 
@@ -144,6 +145,7 @@ Historians and the churches agree that the canon took shape gradually, that writ
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
+[^cathen-canon-ot]: [Canon of the Old Testament](https://www.newadvent.org/cathen/03267a.htm). *The Catholic Encyclopedia*.

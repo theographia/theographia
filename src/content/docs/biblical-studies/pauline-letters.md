@@ -165,7 +165,7 @@ Scholars and the churches agree that the letters are real letters addressed to p
 **Reception and reference**
 
 - Hemer, Colin J. *The Book of Acts in the Setting of Hellenistic History*. Tübingen: J. C. B. Mohr (Paul Siebeck), 1989.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -175,7 +175,7 @@ Scholars and the churches agree that the letters are real letters addressed to p
 [^sanders-ppj]: Sanders, E. P. *Paul and Palestinian Judaism*. 1517 Media, 2017.
 [^fredriksen-paul]: Fredriksen, Paula. *Paul: The Pagans' Apostle*. Yale University Press, 2018.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. Doubleday, 1997.
 [^wright-paul]: Wright, N. T. *Paul: A Biography*. HarperCollins Publishers, 2018.
 [^hemer-acts]: Hemer, Colin J. *The Book of Acts in the Setting of Hellenistic History*. J. C. B. Mohr (Paul Siebeck), 1989.

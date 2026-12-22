@@ -48,13 +48,13 @@ The [early church](/church-history/early-christianity-first-third-centuries/) in
 >
 > Acts 4:32 (BSB)
 
-Benedict of Nursia wrote a Rule for monks in the sixth century, which became the standard rule in the West. It organized the life of a monastery around common prayer, work, and study, under an abbot. Monasteries were centers of prayer, learning, hospitality, and agriculture, and their libraries and scriptoria preserved and copied the texts of the ancient world. Reform movements arose repeatedly, among them the abbey of Cluny, founded in 910, and the Cistercians, who began at Cîteaux in 1098. In the thirteenth century, the mendicant orders, the Franciscans and the Dominicans, founded by [Francis of Assisi](/historical-figures-and-councils/francis-of-assisi/) and Dominic, took a new form of religious life in the towns, based on poverty, preaching, and study. Religious women also lived in convents, and some, such as Hildegard of Bingen in the twelfth century, were important writers and leaders. The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.[^odcc]
+Benedict of Nursia wrote a Rule for monks in the sixth century, which became the standard rule in the West. It organized the life of a monastery around common prayer, work, and study, under an abbot. Monasteries were centers of prayer, learning, and agriculture, and the copying of manuscripts was a work often done by monks. Reform movements arose repeatedly, among them the abbey of Cluny, founded in 910, and the Cistercians, who began at Cîteaux in 1098. In the thirteenth century, the mendicant orders, the Franciscans and the Dominicans, founded by [Francis of Assisi](/historical-figures-and-councils/francis-of-assisi/) and Dominic, took a new form of religious life in the towns, based on poverty, preaching, and study. Religious women also lived in convents, and some, such as Hildegard of Bingen in the twelfth century, were important writers and leaders.[^odcc] The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.
 
 ### The papacy and the reform of the church
 
 The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.[^macculloch-history][^odcc]
 
-The church in the West developed a body of law, called canon law, and a large administration. It was a major landowner and its bishops and abbots were often also political rulers. Many in the church criticized its wealth and worldliness, and the demand for reform recurs throughout the period.[^odcc]
+The church in the West developed a body of law, called canon law, and a large administration.[^odcc] It was a major landowner and its bishops and abbots were often also political rulers. Many in the church criticized its wealth and worldliness, and the demand for reform recurs throughout the period.
 
 ### The Christian East
 
@@ -125,7 +125,7 @@ Historians agree that in this period Christianity became the common religion of 
 
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **The Eastern church and the councils**
 
@@ -144,6 +144,6 @@ Historians agree that in this period Christianity became the common religion of 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).

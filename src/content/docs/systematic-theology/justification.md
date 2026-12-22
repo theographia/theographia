@@ -75,11 +75,11 @@ The second is ecumenical. In 1999, the Lutheran World Federation and the Catholi
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** Paul wrote of justification in letters that dealt with the place of gentile believers and the Jewish law, in particular Galatians and Romans. The early Fathers wrote less about justification as a distinct topic, and they stressed the forgiveness of sins in [baptism](/systematic-theology/sacraments-and-ordinances/) and the life of the Christian. Augustine, in the controversy with Pelagius, gave the doctrine a central place and taught that justification is the work of God's grace that heals and renews the will.[^kelly-ecd]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians developed the teaching on the infusion of grace, the role of the sacraments, and the merit of works done in grace. Thomas Aquinas taught that justification is the movement of God by which the sinner is turned from sin to God. Some late medieval theologians taught that God would give grace to those who did what lay within their power, and the Reformers took this to be a sign of a doctrine of earning grace, though historians debate how widespread and how far removed from the teaching of Aquinas this teaching was.[^aquinas-summa][^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians developed the teaching on the infusion of grace, the role of the sacraments, and the merit of works done in grace. Thomas Aquinas taught that justification is the movement of God by which the sinner is turned from sin to God. Some late medieval theologians taught that God would give grace to those who did what lay within their power, and the Reformers took this to be a sign of a doctrine of earning grace, though historians debate how widespread and how far removed from the teaching of Aquinas this teaching was.[^aquinas-summa]
 
 **The Reformation.** Luther came to the view that justification is received by faith alone, and he set it at the center of his teaching, in the context of the dispute over indulgences in 1517. An indulgence, in Catholic teaching, is a remission by the church of the temporal punishment still owed for sins that have already been forgiven, and in the late Middle Ages it could be obtained through prayer, pilgrimage, or a charitable gift. Philip Melanchthon gave the doctrine its form in the Lutheran confessions, and Calvin developed it in the Reformed churches. Catholic theologians replied, and the Council of Trent set out the Catholic teaching in 1547. The doctrine was one of the main points of disagreement between the churches.[^book-of-concord][^calvin-inst-wjk][^macculloch-history]
 
-**The modern period.** The Pietists, the Methodists, and the evangelical movements stressed the personal experience of forgiveness. Liberal [Protestant](/denominations-and-traditions/protestant-christianity/) theology of the nineteenth century often reinterpreted the doctrine, and twentieth-century theologians such as Karl Barth and Rudolf Bultmann returned to it in different ways. Ecumenical dialogues from the 1960s led to the Joint Declaration.[^odcc]
+**The modern period.** The Pietists, the Methodists, and the evangelical movements stressed the personal experience of forgiveness. Liberal [Protestant](/denominations-and-traditions/protestant-christianity/) theology of the nineteenth century often reinterpreted the doctrine, and twentieth-century theologians such as Karl Barth and Rudolf Bultmann returned to it in different ways. Ecumenical dialogues from the 1960s led to the Joint Declaration.
 
 ## Key Scripture References
 
@@ -126,7 +126,7 @@ All the main Christian traditions hold that justification is God's gift and not 
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -144,7 +144,6 @@ All the main Christian traditions hold that justification is God's gift and not 
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).

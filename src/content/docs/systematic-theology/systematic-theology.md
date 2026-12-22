@@ -8,7 +8,7 @@ id: "THG-0005"
 
 Some biblical scholars and theologians hold that the Bible is largely story, poetry, law, and letters, and that arranging it under topical headings distorts it, while defenders reply that every reader organizes what he reads and that the [creeds](/systematic-theology/creeds-of-the-early-church/) themselves are a kind of summary that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has found necessary.
 
-Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that sets out what Christians believe as a connected whole. It takes the topics of Christian teaching one by one, such as God, [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and the [last things](/systematic-theology/eschatology/), and asks what the church teaches about each, on what grounds, and how the topics fit together without contradiction. It is sometimes called dogmatic theology, especially in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and continental European usage.[^erickson-ct][^odcc]
+Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that sets out what Christians believe as a connected whole. It takes the topics of Christian teaching one by one, such as God, [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and the [last things](/systematic-theology/eschatology/), and asks what the church teaches about each, on what grounds, and how the topics fit together without contradiction. It is sometimes called dogmatic theology, especially in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and continental European usage.[^erickson-ct]
 
 The work it names is much older than the label. Christian teachers from the second century on have written summaries and larger treatments of the faith, and the form took shape in the medieval universities and in the confessional writing of [the Reformation](/church-history/protestant-reformation/). Traditions differ on its sources and norms, on whether the word "system" is apt, and on how far it should be shaped by present-day questions. This article describes the discipline, its method, its history, and its critics. It builds on [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -26,7 +26,7 @@ The aim is not only to inform. Christians have usually described theology as a s
 
 ### The topics, or loci
 
-Systematic theology usually proceeds by topics, called in Latin *loci*, "places." The order differs from author to author, but the main topics are these.[^erickson-ct][^odcc]
+Systematic theology usually proceeds by topics, called in Latin *loci*, "places." The order differs from author to author, but the main topics are these.[^erickson-ct]
 
 - **Foundations (prolegomena).** What theology is, and how God is known: [revelation](/systematic-theology/revelation/), [Scripture and its authority](/systematic-theology/scripture-and-its-authority/), the roles of tradition and reason, and the questions treated in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 - **God.** The nature and [attributes of God](/systematic-theology/doctrine-of-god/), and the [Trinity](/systematic-theology/trinity/). See Doctrine of God.
@@ -59,7 +59,7 @@ Systematic theologians draw on several sources, and traditions give them differe
 - **Reason** is used to clarify concepts, to test arguments, and, in some traditions, to show what can be known of God apart from revelation.
 - **Experience** is given a larger role in some Protestant, [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and modern liberal theology, and in the contextual theologies that begin from a particular community's situation.
 
-The traditions differ on how these sources relate. They also differ on who has the authority to state doctrine for the church, and on whether theology is chiefly an academic work, the work of the teaching office of the church, or a task of every believer.[^erickson-ct][^odcc]
+The traditions differ on how these sources relate. They also differ on who has the authority to state doctrine for the church, and on whether theology is chiefly an academic work, the work of the teaching office of the church, or a task of every believer.[^erickson-ct]
 
 ### Approaches in the traditions
 
@@ -107,7 +107,7 @@ These texts do not describe a discipline of systematic theology, and the New Tes
 
 **The Reformation.** In 1521 Philip Melanchthon published his *Loci Communes*, the "common topics" of Christian teaching, often called the first systematic statement of Reformation theology, and John Calvin's *Institutes of the Christian Religion*, first published in 1536 and enlarged until 1559, became a model of the form. See [John Calvin](/historical-figures-and-councils/john-calvin/) and [Martin Luther](/historical-figures-and-councils/martin-luther/). In the following century, Lutheran and Reformed writers produced very large systematic works, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563) stated Catholic teaching on many disputed doctrines.[^odcc][^calvin-inst-wjk]
 
-**The modern period.** In the early nineteenth century Friedrich Schleiermacher's *The Christian Faith* made religious consciousness the starting point of dogmatics. Charles Hodge's *Systematic Theology* (1871-1873) stated Reformed doctrine for American Presbyterians and other evangelicals, and Herman Bavinck's *Reformed Dogmatics* did so in the Netherlands. In the twentieth century Karl Barth's *Church Dogmatics*, begun in the 1930s and left unfinished at his death, organized dogmatics around the Word of God in Jesus Christ, Paul Tillich's *Systematic Theology* arranged it as a correlation of human questions and the answers of the Christian message, and Karl Rahner's *Foundations of Christian Faith* (German original 1976) was a Catholic introduction to the faith as a whole. Since the 1960s the field has widened to include the contextual and global theologies named above.[^odcc][^bavinck-rd1][^erickson-ct]
+**The modern period.** In the early nineteenth century Friedrich Schleiermacher's *The Christian Faith* made religious consciousness the starting point of dogmatics.[^odcc] Charles Hodge's *Systematic Theology* (1871-1873) stated Reformed doctrine for American Presbyterians and other evangelicals, and Herman Bavinck's *Reformed Dogmatics* did so in the Netherlands. In the twentieth century Karl Barth's *Church Dogmatics*, begun in the 1930s and left unfinished at his death, organized dogmatics around the Word of God in Jesus Christ, Paul Tillich's *Systematic Theology* arranged it as a correlation of human questions and the answers of the Christian message, and Karl Rahner's *Foundations of Christian Faith* (German original 1976) was a Catholic introduction to the faith as a whole. Since the 1960s the field has widened to include the contextual and global theologies named above.[^bavinck-rd1][^erickson-ct]
 
 ## Key Scripture References
 
@@ -141,7 +141,7 @@ The traditions agree that systematic theology serves the church by gathering, or
 
 - Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Reformed and other systematic works**
 
@@ -166,7 +166,7 @@ The traditions agree that systematic theology serves the church by gathering, or
 
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
 [^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.

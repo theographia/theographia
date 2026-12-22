@@ -86,7 +86,7 @@ Several writers do not fit neatly at either edge. Blaise Pascal, a seventeenth-c
 
 **The modern period.** The Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher reorganized Protestant theology around Christian religious consciousness, and after Charles Darwin's *Origin of Species* (1859) the argument from adaptation was debated afresh.[^odcc][^macculloch-history] Conservative Protestants in the nineteenth and twentieth centuries defended the truth and reliability of the Bible, including inerrancy, while liberal Protestants stressed religious experience and historical study.[^odcc][^macculloch-history]
 
-**The twentieth century and after.** A notable Protestant rejection of natural theology came from Karl Barth. In 1934 Emil Brunner argued that there is a point of contact in human beings for God's word, and Barth replied in a pamphlet entitled *No!*, holding that natural theology puts human reason beside Christ as a source of the knowledge of God. The Barmen Declaration of the German Confessing Church, of which Barth was the chief drafter that year, rejected the claim that the church could and must acknowledge, as a source of its proclamation, other events, powers, figures, or truths as God's revelation besides Jesus Christ, the one Word of God attested in Scripture.[^brunner-barth-nt][^odcc] In the late twentieth century arguments for and against belief in God received renewed attention in analytic philosophy of religion.[^odcc][^macculloch-history]
+**The twentieth century and after.** A notable Protestant rejection of natural theology came from Karl Barth. In 1934 Emil Brunner argued that there is a point of contact in human beings for God's word, and Barth replied in a pamphlet entitled *No!*, holding that natural theology puts human reason beside Christ as a source of the knowledge of God. The Barmen Declaration of the German Confessing Church, of which Barth was the chief drafter that year, rejected the claim that the church could and must acknowledge, as a source of its proclamation, other events, powers, figures, or truths as God's revelation besides Jesus Christ, the one Word of God attested in Scripture.[^brunner-barth-nt][^odcc] In the late twentieth century arguments for and against belief in God received renewed attention in analytic philosophy of religion.[^macculloch-history]
 
 ## Key Scripture References
 
@@ -127,7 +127,7 @@ The main traditions agree that faith is not contrary to reason but differ on how
 
 **History and reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
@@ -146,7 +146,7 @@ The main traditions agree that faith is not contrary to reason but differ on how
 - Sykes, Stephen, John Booty, and Jonathan Knight, eds. *The Study of Anglicanism*, rev. ed. London: SPCK; Minneapolis: Fortress Press, 1998.
 - Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^anselm-proslogium]: Anselm of Canterbury. *Proslogium*, preface. Translated by Sidney Norton Deane. Fordham University Internet Medieval Sourcebook.
 [^aquinas-summa]: Aquinas, Thomas. *Summa Theologica* (Christian Classics Ethereal Library).
 [^ccc]: Catholic Church. *Catechism of the Catholic Church* (Vatican website).

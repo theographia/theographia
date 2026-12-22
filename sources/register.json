@@ -5,9 +5,9 @@
 		"who": "Cross, F. L., and E. A. Livingstone, eds.",
 		"title": "The Oxford Dictionary of the Christian Church",
 		"publisher": "Oxford University Press",
-		"year": "2005",
-		"isbn": "9780192802903",
-		"note": "Commonly cited as the 3rd edition, revised; the catalog record does not state the edition, so confirm from the title page before citing it."
+		"year": "1997",
+		"isbn": "9780192116550",
+		"note": "3rd edition, 1997 (not the 2005 revision): the copy in Jonathan's Google Drive, title page checked. Footnotes were checked against its entries on 2026-12-22."
 	},
 	{
 		"id": "pelikan-ct1",
@@ -2402,5 +2402,32 @@
 		"url": "https://www.newadvent.org/cathen/07644a.htm",
 		"expect": "Smyrna",
 		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-canon-ot",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Canon of the Old Testament",
+		"url": "https://www.newadvent.org/cathen/03267a.htm",
+		"expect": "protocanonical",
+		"note": "Public-domain encyclopedia of 1907-12; Catholic perspective. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-apocrypha",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Apocrypha",
+		"url": "https://www.newadvent.org/cathen/01601a.htm",
+		"expect": "Apocrypha",
+		"note": "Public-domain encyclopedia of 1907-12; Catholic perspective. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-roman-catholic",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Roman Catholic",
+		"url": "https://www.newadvent.org/cathen/13121a.htm",
+		"expect": "Vaughan",
+		"note": "Public-domain encyclopedia of 1907-12; Catholic perspective. Read 2026-12-22."
 	}
 ]
