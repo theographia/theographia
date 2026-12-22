@@ -1989,5 +1989,185 @@
 		"publisher": "Oxford University Press",
 		"year": "2000",
 		"isbn": "9780195131932"
+	},
+	{
+		"id": "kidd-whitefield",
+		"kind": "book",
+		"who": "Kidd, Thomas S.",
+		"title": "George Whitefield: America's Spiritual Founding Father",
+		"publisher": "Yale University Press",
+		"year": "2014",
+		"isbn": "9780300182125"
+	},
+	{
+		"id": "stout-divine-dramatist",
+		"kind": "book",
+		"who": "Stout, Harry S.",
+		"title": "The Divine Dramatist: George Whitefield and the Rise of Modern Evangelicalism",
+		"publisher": "W.B. Eerdmans",
+		"year": "1991",
+		"isbn": "9780802801548"
+	},
+	{
+		"id": "aitken-newton",
+		"kind": "book",
+		"who": "Aitken, Jonathan",
+		"title": "John Newton: From Disgrace to Amazing Grace",
+		"publisher": "Crossway Books",
+		"year": "2007",
+		"isbn": "9781433501418"
+	},
+	{
+		"id": "hague-wilberforce",
+		"kind": "book",
+		"who": "Hague, William",
+		"title": "William Wilberforce: The Life of the Great Anti-Slave Trade Campaigner",
+		"publisher": "HarperPress",
+		"year": "2007",
+		"isbn": "9780007228850"
+	},
+	{
+		"id": "tomkins-wilberforce",
+		"kind": "book",
+		"who": "Tomkins, Stephen",
+		"title": "William Wilberforce: A Biography",
+		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"year": "2007",
+		"isbn": "9780802825933"
+	},
+	{
+		"id": "dallimore-spurgeon",
+		"kind": "book",
+		"who": "Dallimore, Arnold A.",
+		"title": "Spurgeon: A New Biography",
+		"publisher": "Moody Press",
+		"year": "1984",
+		"isbn": "9780802404299"
+	},
+	{
+		"id": "drummond-spurgeon",
+		"kind": "book",
+		"who": "Drummond, Lewis A.",
+		"title": "Spurgeon: Prince of Preachers",
+		"publisher": "Kregel Publications",
+		"year": "1992",
+		"isbn": "9780825424724"
+	},
+	{
+		"id": "painter-truth",
+		"kind": "book",
+		"who": "Painter, Nell Irvin",
+		"title": "Sojourner Truth: A Life, A Symbol",
+		"publisher": "W.W. Norton & Company",
+		"year": "1996",
+		"isbn": "9780393317084"
+	},
+	{
+		"id": "washington-truth",
+		"kind": "book",
+		"who": "Washington, Margaret",
+		"title": "Sojourner Truth's America",
+		"publisher": "University of Illinois Press",
+		"year": "2009",
+		"isbn": "9780252034190"
+	},
+	{
+		"id": "mabee-truth",
+		"kind": "book",
+		"who": "Mabee, Carleton, with Susan Mabee Newhouse",
+		"title": "Sojourner Truth: Slave, Prophet, Legend",
+		"publisher": "New York University Press",
+		"year": "1993",
+		"isbn": "9780814754849"
+	},
+	{
+		"id": "penn-whitefield",
+		"kind": "online",
+		"who": "Penn & Slavery Project",
+		"title": "George Whitefield",
+		"url": "https://pennandslaveryproject.archives.upenn.edu/2025/07/10/george-whitefield",
+		"expect": "instrumental in advocating for the legalization of slavery in Georgia",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "newton-thoughts",
+		"kind": "online",
+		"who": "Newton, John",
+		"title": "Thoughts upon the African Slave Trade (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/cache/epub/68056/pg68056-images.html",
+		"expect": "heart now shudders",
+		"note": "Public-domain text of the 1788 pamphlet; quotation checked against this text."
+	},
+	{
+		"id": "cowper-newton",
+		"kind": "online",
+		"who": "Cowper & Newton Museum",
+		"title": "John Newton (1725 - 1807)",
+		"url": "https://cowperandnewtonmuseum.org.uk/john-newton-1725-1807/",
+		"expect": "heart now shudders",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "bbc-wilberforce",
+		"kind": "online",
+		"who": "Hochschild, Adam",
+		"title": "William Wilberforce: The Real Abolitionist? (BBC History)",
+		"url": "https://www.bbc.co.uk/history/british/abolition/william_wilberforce_article_01.shtml",
+		"expect": "A clumsy strategist",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "english-heritage-wilberforce",
+		"kind": "online",
+		"who": "English Heritage",
+		"title": "William Wilberforce",
+		"url": "https://www.english-heritage.org.uk/visit/blue-plaques/wilberforce-william/",
+		"expect": "Peterloo Massacre",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "historyparl-1833",
+		"kind": "online",
+		"who": "Baker, Joe",
+		"title": "1833 Slavery Abolition Act: The Long Road to Emancipation in the British West Indies (History of Parliament)",
+		"url": "https://historyofparliament.com/2024/08/28/1833-slavery-abolition-act",
+		"expect": "20 million",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "wilberforce-practical-view",
+		"kind": "online",
+		"who": "Wilberforce, William",
+		"title": "A Practical View of the Prevailing Religious System of Professed Christians (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/25709",
+		"expect": "Real Christianity",
+		"note": "Public-domain text of the 1797 work; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "chi-down-grade",
+		"kind": "online",
+		"who": "Hopkins, Mark",
+		"title": "The Down-Grade Controversy (Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/down-grade-controversy",
+		"expect": "vote of censure",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "nps-truth",
+		"kind": "online",
+		"who": "National Park Service",
+		"title": "Sojourner Truth",
+		"url": "https://www.nps.gov/people/sojourner-truth.htm",
+		"expect": "Frances Dana Barker Gage",
+		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "truth-narrative",
+		"kind": "online",
+		"who": "Truth, Sojourner, and Olive Gilbert",
+		"title": "The Narrative of Sojourner Truth (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/1674",
+		"expect": "Sojourner Truth",
+		"note": "Public-domain text of the 1850 narrative; checked that the page loads and contains the expected text."
 	}
 ]

@@ -210,5 +210,8 @@
 		"/historical-figures-and-councils/john-wesley/",
 		"\\s+(?:Church|Chapel|University|College|Theological)"
 	],
-	"John Wesley": "/historical-figures-and-councils/john-wesley/"
+	"John Wesley": "/historical-figures-and-councils/john-wesley/",
+	"Whitefield": "/historical-figures-and-councils/george-whitefield/",
+	"Wilberforce": "/historical-figures-and-councils/william-wilberforce/",
+	"Spurgeon": "/historical-figures-and-councils/charles-h-spurgeon/"
 }
