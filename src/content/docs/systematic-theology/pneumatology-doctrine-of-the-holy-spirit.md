@@ -71,7 +71,7 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **The Reformation.** The Reformers stressed the Spirit's work through the word, with [Calvin](/historical-figures-and-councils/john-calvin/) giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
 
-**Revival and Pentecostalism.** Pentecostalism has roots in the nineteenth-century Holiness movement and emerged as a distinct movement in the United States in the early twentieth century. The charismatic renewal began among mainline Protestants in the United States in 1960 and had spread to parts of the U.S. Catholic Church by 1967; charismatics are also found in Orthodox and some other Protestant denominations. Pew's analysis of Center for the Study of Global Christianity estimates put Pentecostals and charismatics together at about 27% of all Christians in 2010.[^pew-global-christianity]
+**Revival and Pentecostalism.** Pentecostalism has roots in the nineteenth-century Holiness movement and emerged as a distinct movement in the United States in the early twentieth century. The charismatic renewal began among mainline Protestants in the United States in 1960 and had spread to parts of the U.S. Catholic Church by 1967; charismatics are also found in Orthodox and some other Protestant denominations.[^burgess-nidpcm] Pew's analysis of Center for the Study of Global Christianity estimates put Pentecostals and charismatics together at about 27% of all Christians in 2010.[^pew-global-christianity]
 
 **The twentieth century and after.** Ecumenical conversation returned to the Filioque: in 1995 the Pontifical Council for Promoting Christian Unity issued a clarification on the Greek and Latin traditions regarding the procession of the Holy Spirit as a contribution to Catholic–Orthodox dialogue.[^pcpcu-filioque-1995] Orthodox teaching gives the Spirit a central place in deification and the life of the church: the Holy Spirit is the agent of deification, and participation in the life of the Trinity takes place within the Church.[^odcc][^goarch-spirituality]
 
@@ -105,6 +105,7 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 
 **Traditions and confessions**
 
@@ -137,3 +138,4 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 [^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
 [^pew-global-christianity]: Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.

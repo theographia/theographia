@@ -62,7 +62,7 @@ The Orthodox churches faced very different conditions. In the Ottoman Empire, Or
 
 In the late nineteenth and early twentieth centuries, many Protestants responded to the problems of industrial cities with the Social Gospel, associated with Walter Rauschenbusch, which argued that the church must work for social justice as part of the kingdom of God. Others stressed personal conversion and held that social change would follow from changed lives, and the relative weight of the two has been debated since.
 
-Pentecostalism began in the early twentieth century, with its roots in the holiness movement, and a revival at Azusa Street in Los Angeles in 1906, led by the African American preacher William Seymour, is often taken as its beginning. Pentecostals stress the experience of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), speaking in tongues, healing, and prophecy, and they find the model in the day of Pentecost:
+Pentecostalism began in the early twentieth century, with its roots in the holiness movement, and a revival at Azusa Street in Los Angeles in 1906, led by the African American preacher William Seymour, is often taken as its beginning.[^burgess-nidpcm] Pentecostals stress the experience of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), speaking in tongues, healing, and prophecy, and they find the model in the day of Pentecost:
 
 > And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
 >
@@ -116,6 +116,7 @@ Historians agree that the period brought the loss of Christianity's legal domina
 - Leo XIII. [*Rerum Novarum*](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html).
 - Dicastery for the Doctrine of the Faith. [*A Journey of Hope: Sixty Years of Nostra Aetate*](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 
 **Evangelicalism, missions, and world Christianity**
 
@@ -139,3 +140,4 @@ Historians agree that the period brought the loss of Christianity's legal domina
 [^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
 [^unitatis-redintegratio]: Second Vatican Council. [*Unitatis Redintegratio*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.

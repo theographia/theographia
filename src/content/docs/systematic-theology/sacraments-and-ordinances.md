@@ -52,7 +52,7 @@ The [Gospels](/biblical-studies/the-four-gospels/) of Matthew, Mark, and Luke al
 The churches agree that baptism is the rite of entrance into the Christian life, and that it is administered with water in the name of the Father, the Son, and the Holy Spirit. They differ on several points.
 
 - **Meaning.** Catholic, Orthodox, Oriental Orthodox, Lutheran, and Anglican churches teach that baptism confers grace, including the forgiveness of [sins](/systematic-theology/sin/) and new birth. Reformed churches teach that it is a sign and seal of the [covenant](/biblical-studies/covenant-in-the-bible/) of grace. Baptist and similar churches teach that it is a public testimony to faith and obedience.
-- **Subjects.** The Catholic, Orthodox, Oriental Orthodox, and Church of the East traditions, and the Lutheran, Anglican, Reformed, and Methodist churches, baptize infants as well as adults, and together they include the large majority of the world's Christians. They understand it as an act of God's grace that does not depend on the child's decision. Baptist and Pentecostal churches, and the churches that descend from the [Anabaptists](/denominations-and-traditions/anabaptist-traditions/), baptize only those who profess faith, and they regard infant baptism as not supported by Scripture. These traditions have been in conflict over this since the sixteenth century, as described in the planned article on Infant Baptism and Believer's Baptism.
+- **Subjects.** The Catholic, Orthodox, Oriental Orthodox, and Church of the East traditions, and the Lutheran, Anglican, Reformed, and Methodist churches, baptize infants as well as adults, and together they include the large majority of the world's Christians. They understand it as an act of God's grace that does not depend on the child's decision. Baptist and most Pentecostal churches, and the churches that descend from the [Anabaptists](/denominations-and-traditions/anabaptist-traditions/), baptize only those who profess faith, and they regard infant baptism as not supported by Scripture. There are exceptions: the Pentecostal churches of Chile, which grew out of Methodism, baptize infants.[^burgess-nidpcm] These traditions have been in conflict over this since the sixteenth century, as described in the planned article on Infant Baptism and Believer's Baptism.
 - **Mode.** Immersion, pouring, and sprinkling are used. The Orthodox practice is immersion, and Baptist churches baptize by immersion. Many other churches accept the other modes.
 
 ### The Lord's Supper
@@ -128,6 +128,7 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 
 **Traditions and confessions**
 
@@ -162,3 +163,4 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 [^cathen-sacraments]: [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
 [^wcc-bem-tanner]: World Council of Churches. [Faith and Order today: Mary Tanner on miracles of the ecumenical movement](https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
