@@ -20,7 +20,7 @@ Knox's thought was formed by the Reformed wing of the Reformation. He taught [sa
 >
 > John 4:23-24 (BSB)
 
-His preaching was direct, vivid, and often vehement. He believed the Reformation was a conflict between Christ and Antichrist and expected rulers and nations to choose sides. This view gave him courage, made him enemies, and shaped his account of the Scottish struggle, in which God's [providence](/systematic-theology/providence/) seemed to act in political events.[^knox-history-ccel][^dawson-knox][^macculloch-reformation]
+His preaching was direct, vivid, and often vehement. He believed the Reformation was a conflict between Christ and Antichrist and expected rulers and nations to choose sides. This view gave him courage, made him enemies, and shaped his account of the Scottish struggle, in which God's [providence](/systematic-theology/providence/) seemed to act in political events.[^knox-history-ccel][^dawson-knox]
 
 ### Scripture, salvation, and Christian freedom
 
@@ -58,19 +58,19 @@ Reformed churches honor Knox as a reformer and preacher and often as a founder o
 
 ### From Haddington to the galleys
 
-Knox was born about 1514 in Haddington, East Lothian; older biographies gave 1505. He probably studied at St Andrews without taking a degree and was ordained a priest by 1540. By the early 1540s he was an apostolic notary and tutor to sons of Protestant-leaning lairds in East Lothian. In 1545 he attached himself to the reformer George Wishart, who was burned at St Andrews on 1 March 1546. Protestant nobles killed Cardinal David Beaton and seized St Andrews Castle in May 1546. Knox entered it with his pupils in April 1547 and soon accepted a call to preach there. The French captured the castle in July 1547, and Knox served at the oar for about nineteen months before release in early 1549.[^dawson-knox][^odcc]
+Knox was born about 1514 in Haddington, East Lothian; older biographies gave 1505. He probably studied at St Andrews without taking a degree and was ordained a priest by 1540. By the early 1540s he was an apostolic notary and tutor to sons of Protestant-leaning lairds in East Lothian. In 1545 he attached himself to the reformer George Wishart, who was burned at St Andrews on 1 March 1546. Protestant nobles killed Cardinal David Beaton and seized St Andrews Castle in May 1546. Knox entered it with his pupils in April 1547 and soon accepted a call to preach there. The French captured the castle in July 1547, and Knox served at the oar for about nineteen months before release in early 1549.[^dawson-knox][^odcc][^cathen-knox]
 
 ### England, exile, and Geneva
 
-After release, Knox became a licensed preacher in England under Edward VI, at Berwick and then Newcastle. He was appointed a royal chaplain and took part in revising the 1552 *Book of Common Prayer*, though his precise role is disputed. He refused the bishopric of Rochester. When Mary I restored Catholic worship in 1553, Knox fled to the continent, reaching Dieppe in January 1554. He led the English refugee congregation in Frankfurt until a liturgy dispute drove him out, then served as co-pastor with Christopher Goodman in Geneva from 1556 to 1559, after preaching in Scotland in 1555 and 1556.[^dawson-knox][^macculloch-reformation]
+After release, Knox became a licensed preacher in England under Edward VI, at Berwick and then Newcastle. He was appointed a royal chaplain and took part in revising the 1552 *Book of Common Prayer*, though his precise role is disputed. He refused the bishopric of Rochester. When Mary I restored Catholic worship in 1553, Knox fled to the continent, reaching Dieppe in January 1554. He led the English refugee congregation in Frankfurt until a liturgy dispute drove him out, then served as co-pastor with Christopher Goodman in Geneva from 1556 to 1559, after preaching in Scotland in 1555 and 1556.[^dawson-knox][^macculloch-reformation][^cathen-knox]
 
-Geneva was the formative experience of his mature ministry. There he worked with [Calvin](/historical-figures-and-councils/john-calvin/), used a simple Reformed order of worship, and became convinced that Reformed worship and discipline should be established in Scotland. In 1558 he published the *First Blast* and the Scottish resistance tracts; in January 1559 he left Geneva and arrived at Leith on 2 May 1559.[^dawson-knox][^macculloch-reformation][^lindberg-european]
+Geneva was the formative experience of his mature ministry. There he worked with [Calvin](/historical-figures-and-councils/john-calvin/), used a simple Reformed order of worship, and became convinced that Reformed worship and discipline should be established in Scotland. In 1558 he published the *First Blast* and the Scottish resistance tracts; in January 1559 he left Geneva and arrived at Leith on 2 May 1559.[^dawson-knox][^macculloch-reformation][^lindberg-european][^cathen-knox]
 
 ### Return to Scotland and the crisis of 1559-1560
 
 Knox returned to a Scotland ruled by Mary of Guise, regent for her daughter Mary Queen of Scots, with French troops and Catholic establishment. The Lords of the Congregation invited him to preach. In May 1559 he preached at Perth against idolatry; a riot followed, the town's friaries were sacked, and iconoclasm spread. Armed conflict broke out with the regent's French-backed forces. Despite Elizabeth's hostility to Knox, England sent aid under the Treaty of Berwick in February 1560. Mary of Guise died in June 1560, and the Treaty of Edinburgh in July removed French and English troops. In August 1560 the Reformation Parliament approved the Scots Confession, which Knox helped to draft, abolished papal jurisdiction, and outlawed the Mass, though these acts did not receive royal assent.[^dawson-knox][^knox-history-ccel][^lindberg-european]
 
-Mary Queen of Scots returned from France in August 1561 and had Mass celebrated privately at Holyrood. In his *History* Knox reports saying from the pulpit that one Mass "was more fearful unto him, than if ten thousand armed enemies were landed in any part of the Realm, of purpose to suppress the whole Religion." He debated Mary between 1561 and 1563 over her religion, her marriages, and the limits of her authority. He opposed her marriage to Lord Darnley in 1565 and preached against the court in language that led to his being barred from the pulpit while the court was in Edinburgh. Whether this was persecution or restraint of a seditious preacher became a matter of dispute.[^knox-history-ccel][^dawson-knox][^macculloch-reformation]
+Mary Queen of Scots returned from France in August 1561 and had Mass celebrated privately at Holyrood. In his *History* Knox reports saying from the pulpit that one Mass "was more fearful unto him, than if ten thousand armed enemies were landed in any part of the Realm, of purpose to suppress the whole Religion." He debated Mary between 1561 and 1563 over her religion, her marriages, and the limits of her authority. He opposed her marriage to Lord Darnley in 1565 and preached against the court in language that led to his being barred from the pulpit while the court was in Edinburgh. Whether this was persecution or restraint of a seditious preacher became a matter of dispute.[^knox-history-ccel][^dawson-knox][^cathen-knox]
 
 ### Revolution, later years, and death
 
@@ -119,9 +119,11 @@ Reformed Christians, historians, and many critics agree that Knox was a powerful
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- [John Knox](https://www.newadvent.org/cathen/08680a.htm). *The Catholic Encyclopedia*.
 
 [^knox-history-ccel]: Knox, John. [History of the Reformation of Religion in Scotland](https://ccel.org/ccel/knox/history_reformation/history_reformation.i.html). Christian Classics Ethereal Library.
 [^dawson-knox]: Dawson, Jane. *John Knox*. New Haven: Yale University Press, 2015.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^lindberg-european]: Lindberg, Carter. *The European Reformations*. Oxford: Wiley-Blackwell, 2010.
+[^cathen-knox]: [John Knox](https://www.newadvent.org/cathen/08680a.htm). *The Catholic Encyclopedia*.
