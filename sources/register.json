@@ -3627,5 +3627,25 @@
 		"expect": "",
 		"skipUrlCheck": true,
 		"note": "A book, ISBN 9781032559780; not in Open Library, so entered by its DOI, which Crossref lists. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "marienberg-catholicism",
+		"kind": "book",
+		"who": "Marienberg, Evyatar",
+		"title": "Catholicism Today: An Introduction to the Contemporary Catholic Church",
+		"publisher": "Taylor & Francis Group",
+		"year": "2014",
+		"isbn": "9780415719438",
+		"note": "Routledge imprint. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "mcgrath-christian-history",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Christian History: An Introduction",
+		"publisher": "Wiley-Blackwell",
+		"year": "2013",
+		"isbn": "9781118337806",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
 	}
 ]
