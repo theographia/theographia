@@ -2428,6 +2428,14 @@
 		"expect": "Sermon 76 on the New Testament"
 	},
 	{
+		"id": "cathen-apocrypha",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Apocrypha",
+		"url": "https://www.newadvent.org/cathen/01601a.htm",
+		"expect": "Protestant"
+	},
+	{
 		"id": "cathen-scripture",
 		"kind": "online",
 		"who": "Catholic Encyclopedia",

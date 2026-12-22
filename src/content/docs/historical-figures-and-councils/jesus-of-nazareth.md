@@ -25,7 +25,7 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
   >
   > 1 Corinthians 15:3-5 (BSB)
 
-- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers, though they add little to the account. That Jesus was crucified is accepted by virtually all scholars.[^bibleinterp-powell-jesus]
+- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers. The Roman historian Tacitus, writing about AD 116, says that "Christus" was executed under Tiberius by Pontius Pilate. The Jewish historian Josephus mentions Jesus in two passages of his *Antiquities*, one of which most scholars think contains later Christian additions. Most historians take these writers to confirm that Jesus lived and was crucified under Pilate, while holding that they add little else.[^odcc][^bibleinterp-powell-jesus]
 - **Other early Christian writings.** Writings outside the New Testament, such as the Gospel of Thomas, contain sayings and stories attributed to Jesus. Scholars differ on their historical value.
 
 ### His Jewish setting
@@ -132,6 +132,7 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **History and doctrine**
 
@@ -152,3 +153,4 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^bibleinterp-powell-jesus]: Powell, Mark Allan. [Issues in Jesus Research and Scholarship](https://bibleinterp.arizona.edu/articles/jesusresearch). *The Bible and Interpretation*.
 [^bibleinterp-myles-quests]: Myles, Robert J. [The Neoliberal Lives of Jesus](https://bibleinterp.arizona.edu/opeds/2016/05/myl408025). *The Bible and Interpretation*.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

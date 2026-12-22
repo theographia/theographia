@@ -286,6 +286,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | sep-faith | Stanford Encyclopedia of Philosophy | Faith | https://plato.stanford.edu/archives/spr2026/entries/faith/ |  |
 | sep-natural-theology | Stanford Encyclopedia of Philosophy | Natural Theology and Natural Religion | https://plato.stanford.edu/archives/spr2026/entries/natural-theology/ |  |
 | augustine-sermon76 | Augustine of Hippo | Sermon 76 on the New Testament | https://www.newadvent.org/fathers/160376.htm |  |
+| cathen-apocrypha | Catholic Encyclopedia | Apocrypha | https://www.newadvent.org/cathen/01601a.htm |  |
 | cathen-scripture | Catholic Encyclopedia | Scripture | https://www.newadvent.org/cathen/13635b.htm |  |
 | schaff-creeds2-trent | Philip Schaff, ed. | Creeds of Christendom, vol. 2: Council of Trent, Fourth Session | https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html |  |
 | westminster-confession-ccel | Westminster Assembly | Westminster Confession of Faith | https://www.ccel.org/creeds/westminster.htm |  |
