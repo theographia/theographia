@@ -148,6 +148,13 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | painter-truth | Painter, Nell Irvin | *Sojourner Truth: A Life, A Symbol* | W.W. Norton & Company | 1996 | 9780393317084 |  |
 | washington-truth | Washington, Margaret | *Sojourner Truth's America* | University of Illinois Press | 2009 | 9780252034190 |  |
 | mabee-truth | Mabee, Carleton, with Susan Mabee Newhouse | *Sojourner Truth: Slave, Prophet, Legend* | New York University Press | 1993 | 9780814754849 |  |
+| brent-ignatius | Brent, Allen | *Ignatius of Antioch: A Martyr Bishop and the Origin of Episcopacy* | T & T Clark | 2009 | 9780567222640 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
+| thompson-francis | Thompson, Augustine | *Francis of Assisi: A New Biography* | Cornell University Press | 2012 | 9780801464263 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
+| vauchez-francis | Vauchez, André | *Francis of Assisi: The Life and Afterlife of a Medieval Saint* | Yale University Press | 2012 | 9780300178944 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
+| fudge-hus | Fudge, Thomas A. | *Jan Hus: Religious Reform and Social Revolution in Bohemia* | I. B. Tauris | 2010 | 9781848851429 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
+| dawson-knox | Dawson, Jane | *John Knox* | Yale University Press | 2015 | 9780300214185 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
+| daniell-tyndale | Daniell, David | *William Tyndale: A Biography* | Yale University Press | 1994 | 9780300183887 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
+| tyndale-obedience | Tyndale, William, and David Daniell, ed. | *The Obedience of a Christian Man* | Penguin Books | 2000 | 9780140434774 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the text was not read here. |
 
 ## Online texts and documents
 
@@ -258,3 +265,8 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | chi-down-grade | Hopkins, Mark | The Down-Grade Controversy (Christian History Institute) | https://christianhistoryinstitute.org/magazine/article/down-grade-controversy | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
 | nps-truth | National Park Service | Sojourner Truth | https://www.nps.gov/people/sojourner-truth.htm | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
 | truth-narrative | Truth, Sojourner, and Olive Gilbert | The Narrative of Sojourner Truth (Project Gutenberg) | https://www.gutenberg.org/ebooks/1674 | Public-domain text of the 1850 narrative; checked that the page loads and contains the expected text. |
+| francis-testament | Francis of Assisi | The Testament of St. Francis (Fordham University, Internet Medieval Sourcebook) | https://sourcebooks.fordham.edu/source/stfran-test.asp | English translation by David Burr; checked that the page loads and contains the expected text. |
+| hus-letters | Hus, Jan, and Herbert B. Workman and R. Martin Pope, trans. | The Letters of John Hus (Wikisource) | https://en.wikisource.org/wiki/The_letters_of_John_Hus | English translation of the 1904 edition; checked that the page loads and contains the expected text. Letter 70 (21 June 1415) was read. |
+| knox-history-ccel | Knox, John | History of the Reformation of Religion in Scotland (Christian Classics Ethereal Library) | https://ccel.org/ccel/knox/history_reformation/history_reformation.i.html | CCEL edition; checked that the page loads and contains the expected text. Book Fourth was read for the quotation used in this batch. |
+| foxe-tyndale | Foxe, John | The Acts and Monuments: William Tyndale (Christian Classics Ethereal Library) | https://www.ccel.org/f/foxe/martyrs/fox112.htm | Sixteenth-century martyrology, written decades after Tyndale's death; checked that the page loads and contains the expected text. |
+| jp2-hus | John Paul II | Address to the Participants in the International Symposium on Jan Hus (17 December 1999) | https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html | Read 2026-12-22. |

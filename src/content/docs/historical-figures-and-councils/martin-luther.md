@@ -38,7 +38,7 @@ In 1517 the Dominican preacher Johann Tetzel was selling a special indulgence in
 
 The first thesis says that when Christ said "Repent," he meant that the whole life of believers should be one of repentance. The theses were printed and circulated widely. A separate article on *The Ninety-Five Theses (1517)* is planned.[^brecht-luther1][^kolb-luther]
 
-A series of confrontations followed. In 1518 Luther was questioned by the papal legate Cardinal Cajetan at Augsburg. In 1519, in a debate at Leipzig with Johann Eck, he denied that papal primacy rests on divine right, said that councils had erred, and defended some teachings of Jan Hus. In 1520 he published three treatises: *To the Christian Nobility of the German Nation*, *The Babylonian Captivity of the Church*, and *The Freedom of a Christian*. The pope's bull *Exsurge Domine* condemned forty-one of his statements. Luther burned it in December 1520, and in January 1521 he was excommunicated.[^brecht-luther1][^oberman-luther]
+A series of confrontations followed. In 1518 Luther was questioned by the papal legate Cardinal Cajetan at Augsburg. In 1519, in a debate at Leipzig with Johann Eck, he denied that papal primacy rests on divine right, said that councils had erred, and defended some teachings of [Jan Hus](/historical-figures-and-councils/jan-hus/). In 1520 he published three treatises: *To the Christian Nobility of the German Nation*, *The Babylonian Captivity of the Church*, and *The Freedom of a Christian*. The pope's bull *Exsurge Domine* condemned forty-one of his statements. Luther burned it in December 1520, and in January 1521 he was excommunicated.[^brecht-luther1][^oberman-luther]
 
 ### Worms, the Wartburg, and Wittenberg
 

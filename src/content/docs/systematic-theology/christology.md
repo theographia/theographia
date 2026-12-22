@@ -90,7 +90,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 ## Historical Context
 
-**The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as Ignatius and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
+**The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as [Ignatius](/historical-figures-and-councils/ignatius-of-antioch/) and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with Alexandria and Antioch, emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 

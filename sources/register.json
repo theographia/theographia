@@ -2169,5 +2169,120 @@
 		"url": "https://www.gutenberg.org/ebooks/1674",
 		"expect": "Sojourner Truth",
 		"note": "Public-domain text of the 1850 narrative; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "brent-ignatius",
+		"kind": "book",
+		"who": "Brent, Allen",
+		"title": "Ignatius of Antioch: A Martyr Bishop and the Origin of Episcopacy",
+		"publisher": "T & T Clark",
+		"year": "2009",
+		"isbn": "9780567222640",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here."
+	},
+	{
+		"id": "thompson-francis",
+		"kind": "book",
+		"who": "Thompson, Augustine",
+		"title": "Francis of Assisi: A New Biography",
+		"publisher": "Cornell University Press",
+		"year": "2012",
+		"isbn": "9780801464263",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here."
+	},
+	{
+		"id": "vauchez-francis",
+		"kind": "book",
+		"who": "Vauchez, André",
+		"title": "Francis of Assisi: The Life and Afterlife of a Medieval Saint",
+		"publisher": "Yale University Press",
+		"year": "2012",
+		"isbn": "9780300178944",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here."
+	},
+	{
+		"id": "fudge-hus",
+		"kind": "book",
+		"who": "Fudge, Thomas A.",
+		"title": "Jan Hus: Religious Reform and Social Revolution in Bohemia",
+		"publisher": "I. B. Tauris",
+		"year": "2010",
+		"isbn": "9781848851429",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here."
+	},
+	{
+		"id": "dawson-knox",
+		"kind": "book",
+		"who": "Dawson, Jane",
+		"title": "John Knox",
+		"publisher": "Yale University Press",
+		"year": "2015",
+		"isbn": "9780300214185",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here."
+	},
+	{
+		"id": "daniell-tyndale",
+		"kind": "book",
+		"who": "Daniell, David",
+		"title": "William Tyndale: A Biography",
+		"publisher": "Yale University Press",
+		"year": "1994",
+		"isbn": "9780300183887",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here."
+	},
+	{
+		"id": "tyndale-obedience",
+		"kind": "book",
+		"who": "Tyndale, William, and David Daniell, ed.",
+		"title": "The Obedience of a Christian Man",
+		"publisher": "Penguin Books",
+		"year": "2000",
+		"isbn": "9780140434774",
+		"note": "Added for the 2026-12-22 batch; ISBN verified in Open Library, but the text was not read here."
+	},
+	{
+		"id": "francis-testament",
+		"kind": "online",
+		"who": "Francis of Assisi",
+		"title": "The Testament of St. Francis (Fordham University, Internet Medieval Sourcebook)",
+		"url": "https://sourcebooks.fordham.edu/source/stfran-test.asp",
+		"expect": "Testament of St. Francis",
+		"note": "English translation by David Burr; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "hus-letters",
+		"kind": "online",
+		"who": "Hus, Jan, and Herbert B. Workman and R. Martin Pope, trans.",
+		"title": "The Letters of John Hus (Wikisource)",
+		"url": "https://en.wikisource.org/wiki/The_letters_of_John_Hus",
+		"expect": "The letters of John Hus",
+		"note": "English translation of the 1904 edition; checked that the page loads and contains the expected text. Letter 70 (21 June 1415) was read."
+	},
+	{
+		"id": "knox-history-ccel",
+		"kind": "online",
+		"who": "Knox, John",
+		"title": "History of the Reformation of Religion in Scotland (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/knox/history_reformation/history_reformation.i.html",
+		"expect": "History of the Reformation of Religion in Scotland",
+		"note": "CCEL edition; checked that the page loads and contains the expected text. Book Fourth was read for the quotation used in this batch."
+	},
+	{
+		"id": "foxe-tyndale",
+		"kind": "online",
+		"who": "Foxe, John",
+		"title": "The Acts and Monuments: William Tyndale (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/f/foxe/martyrs/fox112.htm",
+		"expect": "open the king of England",
+		"note": "Sixteenth-century martyrology, written decades after Tyndale's death; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "jp2-hus",
+		"kind": "online",
+		"who": "John Paul II",
+		"title": "Address to the Participants in the International Symposium on Jan Hus (17 December 1999)",
+		"url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html",
+		"expect": "deep regret",
+		"note": "Read 2026-12-22."
 	}
 ]

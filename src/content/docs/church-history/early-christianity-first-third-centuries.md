@@ -19,7 +19,7 @@ This article gives an outline of the period and notes the main points of discuss
 ### Sources
 
 - **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the [book of Acts](/biblical-studies/acts-of-the-apostles/), which tells of the church's early spread.
-- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as Clement of Rome and Ignatius of Antioch, are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
+- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as Clement of Rome and [Ignatius of Antioch](/historical-figures-and-councils/ignatius-of-antioch/), are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
 - **Outside sources.** A few Roman and Jewish writers refer to Christians, and inscriptions and archaeological remains give further evidence of Christian life.
 
 ### The Jerusalem church and the Jewish setting
