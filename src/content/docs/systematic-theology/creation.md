@@ -88,9 +88,9 @@ Christians who hold these views are in dialogue within and among the churches. T
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the world's dependence on God can be shown by reason, but that the world had a beginning in time is known by faith and cannot be demonstrated. Medieval theology also discussed [providence](/systematic-theology/providence/) and the order of the world.[^aquinas-summa]
 
-**The Reformation and the rise of modern science.** Peter Harrison has argued that Protestant conceptions of nature and humanity helped to give rise to science in the seventeenth century. Natural philosophers such as Newton, Kepler, Hooke, and Boyle sometimes appealed to supernatural agents.[^sep-religion-science]
+**The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations, and the historian Peter Harrison has argued that Protestant conceptions of nature and humanity helped to give rise to science in the seventeenth century.[^sep-religion-science] Many early students of nature saw their work in religious terms: for Isaac Newton, belief in God rested chiefly on the admirable order of the universe.[^odcc]
 
-**The modern period.** Geology and evolutionary theory challenged biblical accounts of creation; Charles Darwin's *On the Origin of Species* (1859) led to a wide debate about creation and evolution, and the doctrine of creation has continued to be reinterpreted. Creationists deny the role of natural selection, while theistic evolutionists hold that God creates through natural processes. Since the 1960s, the relationship between science and religion has been a systematic field of study and dialogue.[^sep-religion-science]
+**The modern period.** Geology and evolutionary theory challenged biblical accounts of creation; Charles Darwin's *On the Origin of Species* (1859) led to a wide debate about creation and evolution, and the doctrine of creation has continued to be reinterpreted. Creationists deny that natural selection has a role in the origin of species, while theistic evolutionists hold that God creates through natural processes. Since the 1960s, the relationship between science and religion has been a systematic field of study and dialogue.[^sep-religion-science]
 
 ## Key Scripture References
 
@@ -123,6 +123,7 @@ Christians agree that God is the creator, that creation is good, and that human 
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Eastern and Western traditions**
 
@@ -151,3 +152,4 @@ Christians agree that God is the creator, that creation is good, and that human 
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^sep-religion-science]: De Cruz, Helen. ["Religion and Science."](https://plato.stanford.edu/archives/sum2022/entries/religion-science/) *Stanford Encyclopedia of Philosophy* (Summer 2022 Edition).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

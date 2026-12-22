@@ -163,7 +163,7 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 [^athanasius-letter39]: Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
 [^jerome-prefaces]: Jerome. Prefaces to the books of the Vulgate (Nicene and Post-Nicene Fathers, 2nd series, vol. 6; Christian Classics Ethereal Library).
 [^trent-waterworth]: Council of Trent. The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive).
-[^cathen-scripture]: Catholic Encyclopedia. *Scripture*. https://www.newadvent.org/cathen/13635b.htm
-[^goarch-teachings]: Greek Orthodox Archdiocese of America. *Teachings of the Orthodox Church*. https://www.goarch.org/-/teachings-of-the-orthodox-church
-[^cofe-articles-religion]: Church of England. *Articles of Religion*. https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion
+[^cathen-scripture]: Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
+[^goarch-teachings]: Greek Orthodox Archdiocese of America. [*Teachings of the Orthodox Church*](https://www.goarch.org/-/teachings-of-the-orthodox-church).
+[^cofe-articles-religion]: Church of England. [*Articles of Religion*](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

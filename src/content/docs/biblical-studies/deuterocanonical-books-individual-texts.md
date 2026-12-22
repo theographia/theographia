@@ -56,7 +56,7 @@ Baruch is a short book attributed to the scribe of Jeremiah and set in Babylon a
 
 ### The additions to Daniel
 
-The Greek Daniel has three additions that are not in the Hebrew and Aramaic text: the Song of the Three Children, Susanna, and Bel and the Dragon. They are present in the Septuagint; Catholic Bibles retain them as part of Daniel, while Protestant Bibles place them in the Apocrypha.[^bibleodyssey-daniel-additions][^cofe-articles-religion]
+The Greek Daniel has three additions that are not in the Hebrew and Aramaic text. **The Prayer of Azariah and the Song of the Three Young Men** is placed in chapter 3, between the account of the three men thrown into the furnace and the report that they came out unharmed. It includes the prayer of one of them in the fire and a hymn calling on all [creation](/systematic-theology/creation/) to bless the Lord, which has a long history in Christian worship (in the Latin *Benedicite*). **Susanna** tells how Daniel, as a young man, defends a woman who has been falsely accused by two elders, and how he examines the witnesses separately. **Bel and the Dragon** tells how Daniel exposes the fraud of a pagan priesthood and kills a sacred serpent. The Daniel of the Hebrew Bible is discussed in [Old Testament Prophets](/biblical-studies/old-testament-prophets/). The additions come from the Greek tradition, in which two forms of the text exist (the Old Greek and the form attributed to Theodotion), and Catholic and Orthodox Bibles include them.[^odcc][^bibleodyssey-daniel-additions]
 
 ### 1 Maccabees
 
@@ -128,6 +128,7 @@ The books fall roughly into edifying stories, wisdom writings, additions to book
 - deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. Grand Rapids: Baker Academic, 2018.
 - Harrington, Daniel J. *Invitation to the Apocrypha*. Grand Rapids: Eerdmans, 1999.
 - Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah: A Literary and Historical Introduction*. 2nd ed. Minneapolis: Fortress Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Reference and background**
 
@@ -143,5 +144,5 @@ The books fall roughly into edifying stories, wisdom writings, additions to book
 [^desilva-apocrypha]: deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. Baker Academic, 2018.
 [^harrington-apocrypha]: Harrington, Daniel J. *Invitation to the Apocrypha*. Eerdmans, 1999.
 [^nickelsburg-jewish-lit]: Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah: A Literary and Historical Introduction*. Fortress Press, 2005.
-[^bibleodyssey-daniel-additions]: HarperCollins Bible Dictionary (via Bible Odyssey). *Daniel, Additions to*. https://www.bibleodyssey.org/dictionary/daniel-additions-to/
-[^cofe-articles-religion]: Church of England. *Articles of Religion*. https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion
+[^bibleodyssey-daniel-additions]: HarperCollins Bible Dictionary (via Bible Odyssey). [*Daniel, Additions to*](https://www.bibleodyssey.org/dictionary/daniel-additions-to/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

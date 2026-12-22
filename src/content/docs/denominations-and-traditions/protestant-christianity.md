@@ -14,7 +14,7 @@ Protestants share certain convictions. They hold that the Bible is the supreme a
 
 ### The name
 
-The word "Protestant" comes from the protest made in 1529 by a group of German princes and cities at the Diet of Speyer, against the decision to withdraw the earlier Speyer decree and require Lutherans and other religious dissenters to end their separation. The name attached first to the followers of [Luther](/historical-figures-and-councils/martin-luther/) and other Reformation theologians, and then to the churches of the Reformation in general.[^britannica-germany-speyer]
+The word "Protestant" comes from the protest made in 1529 by a group of German princes and cities at the Diet of Speyer against a decision to limit the spread of the Lutheran reform.[^odcc][^britannica-germany-speyer] It was first used of the supporters of [Luther](/historical-figures-and-councils/martin-luther/), and then of the churches of the Reformation in general. Many Protestants have preferred other names, such as "evangelical," "Reformed," or "Christian," and some groups, such as many Anglicans, understand themselves as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Reformed. The term is widely used in scholarship and in everyday speech for the family as a whole.
 
 ### Common convictions
 

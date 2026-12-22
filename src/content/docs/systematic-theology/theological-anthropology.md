@@ -95,6 +95,8 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with Maximus the Confessor and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.[^aquinas-summa][^odcc]
 
+**The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as Friedrich Schleiermacher, Karl Barth, Karl Rahner, and Wolfhart Pannenberg gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.
+
 **The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between Erasmus and Luther in the 1520s, belong to the history of the doctrine.[^calvin-inst-wjk][^book-of-concord]
 
 ## Key Scripture References

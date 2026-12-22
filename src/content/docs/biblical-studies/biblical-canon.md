@@ -6,9 +6,9 @@ id: "THG-0341"
 
 ## Quick Summary
 
-Jews, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), Orthodox and [Protestants](/denominations-and-traditions/protestant-christianity/) do not hold exactly the same list of [Old Testament](/biblical-studies/old-testament-hebrew-bible/) books, and Athanasius's Easter letter of 367 names exactly the twenty-seven books of the [New Testament](/biblical-studies/new-testament/). The *canon* of [Scripture](/systematic-theology/scripture-and-its-authority/) is the list of books that a community receives as Scripture and as its authoritative rule of faith and life. The word comes from the Greek *kanōn*, meaning a rod, rule, or standard. Asking about the canon means asking which writings belong in the Bible, how that was decided, and what authority the decision has.
+Jews, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), Orthodox and [Protestants](/denominations-and-traditions/protestant-christianity/) do not hold exactly the same list of [Old Testament](/biblical-studies/old-testament-hebrew-bible/) books, and the earliest surviving list that names exactly the twenty-seven books of the [New Testament](/biblical-studies/new-testament/) comes only from an Easter letter of Athanasius in the year 367. The *canon* of [Scripture](/systematic-theology/scripture-and-its-authority/) is the list of books that a community receives as Scripture and as its authoritative rule of faith and life. The word comes from the Greek *kanōn*, meaning a rod, rule, or standard. Asking about the canon means asking which writings belong in the Bible, how that was decided, and what authority the decision has.
 
-Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not. Nearly all Christian traditions receive the same twenty-seven books of the New Testament, though some far-Eastern churches long used a New Testament without several letters and Revelation.
+Jews and Christians share most of the books of the Hebrew Bible, but their canons are not identical. Jews receive the Tanakh, and the Christian Old Testament includes the same writings in a different order. Catholic and Orthodox Christians receive additional books and parts of books in their Old Testaments that Protestants do not, and some Eastern churches include more still. Nearly all Christian traditions receive the same twenty-seven books of the New Testament, though some ancient Syriac churches long used a shorter list, and the Ethiopian Orthodox canon adds further texts.
 
 The process by which these collections took shape was gradual, and historians describe it from evidence that is incomplete. Traditions also differ on how to understand it: some say that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) recognized books that already had divine authority, and others that the church's decision gave the list its authority. This article describes the main stages and differences. It builds on [Biblical Studies: Scope and Methods](/biblical-studies/biblical-studies-scope-and-methods/), [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/), and [New Testament](/biblical-studies/new-testament/).
 
@@ -18,7 +18,7 @@ The process by which these collections took shape was gradual, and historians de
 
 Writers use the word in two related senses. In one sense, a *closed canon* is a fixed list that no book can be added to or removed from. In another sense, the canon is the body of writings that actually functioned as Scripture in a community, whether or not a formal list existed. The history of the canon includes both: writings were used as authoritative before lists were drawn up, and lists were later made.
 
-The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* books. The distinction between protocanonical and deuterocanonical books, made in the sixteenth century by the Dominican Sixtus of Siena, concerns the time at which the books were recognized, not a difference of authority: the deuterocanonical books were doubted by some churches for a time and later accepted.[^cathen-scripture]
+The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call these *deuterocanonical* books. The distinction between protocanonical and deuterocanonical books, made in the sixteenth century by the Dominican Sixtus of Siena, concerns the time at which the books were recognized, not a difference of authority: the deuterocanonical books were doubted by some churches for a time and later accepted.[^cathen-scripture] Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical*. Jewish writings of this kind are often called *pseudepigrapha*, and early Christian ones *New Testament apocrypha*.
 
 ### The Old Testament canon
 
@@ -60,7 +60,7 @@ The Bible itself refers to writings that are not in the canon. The letter of Jud
 >
 > Jude 1:14-15 (BSB)
 
-Scholars commonly connect this passage with the book of 1 Enoch, which is a Jewish work of the Second Temple period. The passage shows that the citation of a work and its canonical status are different questions. Christians have used noncanonical works for devotion and instruction, and traditions differ on how they should be regarded.
+Scholars commonly connect this passage with the book of 1 Enoch, which is a Jewish work of the Second Temple period that most churches do not include in their canons, though the Ethiopian Orthodox Tewahedo Church does. The passage shows that the citation of a work and its canonical status are different questions. Christians have used noncanonical works for devotion and instruction, and traditions differ on how they should be regarded.
 
 ### Different understandings of the canon
 
@@ -83,10 +83,10 @@ Many readers take the warning to refer to the book itself, and not to the whole 
 
 ### Disputed questions
 
-1. **When were the limits of the Hebrew canon settled?** Torah and Prophets were recognized early, while the third division solidified later and its boundaries were not fixed for all Jewish communities in the Second Temple period.
+1. **When were the limits of the Hebrew canon settled?** Some scholars hold that they were settled before the time of Jesus. Others hold that the process continued into the first and second centuries AD, and an older view that a council at Jamnia around AD 90 closed the canon is now widely doubted.[^odcc]
 2. **Did the church recognize the canon or give it its authority?** Many Protestants hold that the books are Scripture because they are God's word, and that the church recognized them and did not make them canonical. The Catholic Church holds that it discerned the canon over time and that the Council of Trent defined it as a matter of faith, while the Orthodox churches emphasize the canon as received in the church's life and worship, without a single definition for every church.
-3. **Which books belong in the Old Testament?** Protestants adopted the Hebrew canon, the Council of Trent listed the deuterocanonical books as canonical, and Catholic and Orthodox churches recognize the additional books as part of their canon.
-4. **Which New Testament books were disputed for a time?** Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation took much longer to be recognized in some regions. A work had to claim apostolic authority and to be consistent with the church's received teaching.
+3. **Which books belong in the Old Testament?** Protestants adopted the Hebrew canon, the Council of Trent listed the deuterocanonical books as canonical, and Orthodox and Ethiopian Orthodox churches have broader canons that vary among them.[^odcc]
+4. **Which New Testament books were disputed for a time?** Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation were disputed in some regions. Historians discuss how consistently the criteria of apostolic connection, agreement with the rule of faith, widespread use, and age were applied.[^odcc]
 5. **Does Revelation 22 close the canon?** Many readers take its warning to refer to the book of Revelation itself, while others see in it a principle that applies to the whole Bible.
 
 ## Historical Context
@@ -95,7 +95,7 @@ Many readers take the warning to refer to the book itself, and not to the whole 
 
 **The early church and the Septuagint.** The church received the Jewish Scriptures largely in Greek, in forms that varied, and added the writings of the apostles. In the second century Marcion challenged the equal authority of the two testaments, and debates of this kind increased attention to which books were authoritative.[^bibleodyssey-why-bible][^bibleodyssey-versions]
 
-**The fourth century and after.** Athanasius's list of 367 names the present twenty-seven books, and by the end of the fourth century there was general agreement about which books had scriptural status, though canon lists remained fluid for centuries and some far-Eastern churches did not include several New Testament letters or Revelation.[^athanasius-festal39][^bibleodyssey-versions][^bibleodyssey-nt-canon]
+**The fourth century and after.** Athanasius's list of 367 and the decisions of regional councils in the West match the present twenty-seven books, which became the form the Latin church received. In the East the list was settled more gradually, and Revelation in particular was disputed for longer, while the Syriac and Ethiopian churches kept lists that differed from the Greek and Latin ones. The extent of the Old Testament continued to differ among regions.[^athanasius-festal39][^odcc]
 
 **The Reformation.** Luther's German Bible included the additional books as books useful for reading but not equal to Scripture.[^schaff-hcc7-luther-bible] The Westminster Confession lists the books of the Old Testament without them and says the Apocrypha are no part of the canon and of no authority in the church.[^westminster-confession-ccel] The [Church of England](/denominations-and-traditions/anglican-communion/) likewise held that they may be read for example of life and instruction in manners but not to establish doctrine.[^cofe-articles-religion] In 1546, the Council of Trent listed the books of the Old and New Testaments as canonical, including the deuterocanonical books.[^schaff-creeds2-trent]
 
@@ -142,21 +142,23 @@ Historians and the churches agree that the canon took shape gradually, that writ
 - Bible Odyssey (Society of Biblical Literature). [*2 Peter*](https://www.bibleodyssey.org/articles/2-peter/).
 - Bible Odyssey (Society of Biblical Literature). [*The "Other" Bible from Qumran*](https://www.bibleodyssey.org/articles/the-other-bible-from-qumran/).
 - Athanasius of Alexandria. [*Festal Letter 39 (for 367)*](https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^cathen-scripture]: Catholic Encyclopedia. *Scripture*. https://www.newadvent.org/cathen/13635b.htm
-[^schaff-hcc7-luther-bible]: Philip Schaff. *History of the Christian Church, vol. 7: Luther's Translation of the Bible*. https://www.ccel.org/ccel/schaff/hcc7.ii.iv.iii.html
-[^westminster-confession-ccel]: Westminster Assembly. *Westminster Confession of Faith*. https://www.ccel.org/creeds/westminster.htm
-[^cofe-articles-religion]: Church of England. *Articles of Religion*. https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion
-[^schaff-creeds2-trent]: Philip Schaff, ed. *Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*. https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html
-[^bibleodyssey-nt-canon]: Bible Odyssey (Society of Biblical Literature). *The New Testament Canon*. https://www.bibleodyssey.org/articles/the-new-testament-canon/
-[^bibleodyssey-why-bible]: Bible Odyssey (Society of Biblical Literature). *Why Does the Bible Look the Way It Does?* https://www.bibleodyssey.org/articles/why-does-the-bible-look-the-way-it-does/
-[^bibleodyssey-vulgate]: Bible Odyssey (Society of Biblical Literature). *Vulgate*. https://www.bibleodyssey.org/articles/vulgate/
-[^bibleodyssey-versions]: Bible Odyssey (Society of Biblical Literature). *What Are the Earliest Versions and Translations of the Bible?* https://www.bibleodyssey.org/articles/what-are-the-earliest-versions-and-translations-of-the-bible/
-[^bibleodyssey-paul-authorship]: Bible Odyssey (Society of Biblical Literature). *Paul and Authorship*. https://www.bibleodyssey.org/articles/paul-and-authorship/
-[^bibleodyssey-2peter]: Bible Odyssey (Society of Biblical Literature). *2 Peter*. https://www.bibleodyssey.org/articles/2-peter/
-[^bibleodyssey-qumran]: Bible Odyssey (Society of Biblical Literature). *The "Other" Bible from Qumran*. https://www.bibleodyssey.org/articles/the-other-bible-from-qumran/
-[^athanasius-festal39]: Athanasius of Alexandria. *Festal Letter 39 (for 367)*. https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html
+[^cathen-scripture]: Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
+[^schaff-hcc7-luther-bible]: Philip Schaff. [*History of the Christian Church, vol. 7: Luther's Translation of the Bible*](https://www.ccel.org/ccel/schaff/hcc7.ii.iv.iii.html).
+[^westminster-confession-ccel]: Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm).
+[^cofe-articles-religion]: Church of England. [*Articles of Religion*](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
+[^schaff-creeds2-trent]: Philip Schaff, ed. [*Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*](https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html).
+[^bibleodyssey-nt-canon]: Bible Odyssey (Society of Biblical Literature). [*The New Testament Canon*](https://www.bibleodyssey.org/articles/the-new-testament-canon/).
+[^bibleodyssey-why-bible]: Bible Odyssey (Society of Biblical Literature). [*Why Does the Bible Look the Way It Does?*](https://www.bibleodyssey.org/articles/why-does-the-bible-look-the-way-it-does/).
+[^bibleodyssey-vulgate]: Bible Odyssey (Society of Biblical Literature). [*Vulgate*](https://www.bibleodyssey.org/articles/vulgate/).
+[^bibleodyssey-versions]: Bible Odyssey (Society of Biblical Literature). [*What Are the Earliest Versions and Translations of the Bible?*](https://www.bibleodyssey.org/articles/what-are-the-earliest-versions-and-translations-of-the-bible/).
+[^bibleodyssey-paul-authorship]: Bible Odyssey (Society of Biblical Literature). [*Paul and Authorship*](https://www.bibleodyssey.org/articles/paul-and-authorship/).
+[^bibleodyssey-2peter]: Bible Odyssey (Society of Biblical Literature). [*2 Peter*](https://www.bibleodyssey.org/articles/2-peter/).
+[^bibleodyssey-qumran]: Bible Odyssey (Society of Biblical Literature). [*The "Other" Bible from Qumran*](https://www.bibleodyssey.org/articles/the-other-bible-from-qumran/).
+[^athanasius-festal39]: Athanasius of Alexandria. [*Festal Letter 39 (for 367)*](https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

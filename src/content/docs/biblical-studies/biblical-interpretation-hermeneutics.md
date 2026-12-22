@@ -91,15 +91,15 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 ## Historical Context
 
-**Within the Bible and early Judaism.** In Second Temple Judaism, communities at Qumran wrote commentaries (*pesharim*) that read prophecy as speaking to their own time, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^bibleodyssey-rabbis][^bibleodyssey-dss-hebrew-bible]
+**Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^odcc][^bibleodyssey-rabbis][^bibleodyssey-dss-hebrew-bible]
 
 **The New Testament and the early church.** The New Testament writers read the Old Testament in light of Jesus, using typology and other methods. In the early church, the school of Alexandria, associated with Origen, favored allegorical interpretation, and the school of Antioch gave more weight to the literal and historical sense, though the difference should not be exaggerated. [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/), in his work on Christian teaching, set out principles that shaped Western interpretation, including that interpretation should serve the love of God and neighbor.
 
-**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary — including glosses — was a central form of medieval writing; the Bible was one of the two set texts in the university theology faculties.[^ccc][^sep-medieval-philosophy]
+**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary took the form of glosses collected in standard compilations. Jewish interpreters such as Rashi produced detailed commentaries attentive to the plain sense. In the twelfth and thirteenth centuries, interpretation was taught in the schools and universities.[^odcc][^sep-medieval-philosophy]
 
-**The Reformation.** Reformation confessions stressed Scripture's clarity on matters of salvation: the Westminster Confession holds that things necessary for salvation are clearly propounded somewhere in Scripture.[^westminster-confession-ccel] The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) declared that, in matters of faith and morals, no one should interpret Scripture contrary to the sense held by the church or the unanimous consent of the Fathers.[^schaff-creeds2-trent]
+**The Reformation.** Reformers such as [Martin Luther](/historical-figures-and-councils/martin-luther/) and [John Calvin](/historical-figures-and-councils/john-calvin/) criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of [salvation](/systematic-theology/salvation-soteriology/).[^westminster-confession-ccel] They did not discard all spiritual or Christological reading. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) declared that, in matters of faith and morals, no one should interpret Scripture contrary to the sense held by the church or the unanimous consent of the Fathers.[^odcc][^schaff-creeds2-trent]
 
-**The modern period.** In the nineteenth century, Friedrich Schleiermacher developed a universal hermeneutics, a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences; in the twentieth century, Hans-Georg Gadamer and Paul Ricoeur developed philosophical hermeneutics.[^sep-hermeneutics] Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on [revelation](/systematic-theology/revelation/).[^dei-verbum]
+**The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics.[^sep-hermeneutics][^odcc] Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on [revelation](/systematic-theology/revelation/).[^dei-verbum] Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.
 
 ## Key Scripture References
 
@@ -131,6 +131,7 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 **Interpretation and method**
 
 - Stanford Encyclopedia of Philosophy. [*Hermeneutics*](https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Text and history**
 
@@ -151,11 +152,12 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^sep-hermeneutics]: Stanford Encyclopedia of Philosophy. *Hermeneutics* (Winter 2022), §§1.3, 2–2.2. https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/
-[^dei-verbum]: Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965), §§10, 12. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
-[^ccc]: Catholic Church. *Catechism of the Catholic Church*, §§110, 112, 115–118. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iii_the_holy_spirit,_interpreter_of_scripture.html
-[^westminster-confession-ccel]: Westminster Assembly. *Westminster Confession of Faith*. https://www.ccel.org/creeds/westminster.htm
-[^bibleodyssey-rabbis]: Krista Dalton (Bible Odyssey). *The Rabbis*. https://www.bibleodyssey.org/articles/the-rabbis/
-[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/
-[^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. *Medieval Philosophy*. https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/
-[^schaff-creeds2-trent]: Philip Schaff, ed. *Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*. https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html
+[^sep-hermeneutics]: Stanford Encyclopedia of Philosophy. [*Hermeneutics*](https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/) (Winter 2022), §§1.3, 2–2.2.
+[^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965), §§10, 12.
+[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iii_the_holy_spirit,_interpreter_of_scripture.html), §§110, 112, 115–118.
+[^westminster-confession-ccel]: Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm).
+[^bibleodyssey-rabbis]: Krista Dalton (Bible Odyssey). [*The Rabbis*](https://www.bibleodyssey.org/articles/the-rabbis/).
+[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
+[^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
+[^schaff-creeds2-trent]: Philip Schaff, ed. [*Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*](https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

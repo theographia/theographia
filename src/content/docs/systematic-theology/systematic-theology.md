@@ -8,7 +8,7 @@ id: "THG-0005"
 
 Some biblical scholars and theologians hold that the Bible is largely story, poetry, law, and letters, and that arranging it under topical headings distorts it, while defenders reply that every reader organizes what he reads and that the [creeds](/systematic-theology/creeds-of-the-early-church/) themselves are a kind of summary that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has found necessary.
 
-Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that develops the church's teaching as a whole (dogmatics, or the doctrine of faith) and relates it to Christian life and to the defence of the faith.[^britannica-theology]
+Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that sets out what Christians believe as a connected whole. It takes the topics of Christian teaching one by one, such as God, [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and the [last things](/systematic-theology/eschatology/), and asks what the church teaches about each, on what grounds, and how the topics fit together without contradiction. It is sometimes called dogmatic theology, especially in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and continental European usage.
 
 The work it names is much older than the label. Christian teachers from the second century on have written summaries and larger treatments of the faith, and the form took shape in the medieval universities and in the confessional writing of [the Reformation](/church-history/protestant-reformation/). Traditions differ on its sources and norms, on whether the word "system" is apt, and on how far it should be shaped by present-day questions. This article describes the discipline, its method, its history, and its critics. It builds on [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -156,7 +156,6 @@ The traditions agree that systematic theology serves the church by gathering, or
 - Vatican. [Informative Dossier on the *Catechism of the Catholic Church*](https://www.vatican.va/roman_curia/congregations/cfaith/ccc_documents/rc_con_cfaith_doc_19920625_informative-ccc_en.html).
 - [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
 
-[^britannica-theology]: Encyclopaedia Britannica. [Theology: Functions of theology](https://www.britannica.com/topic/theology/Functions-of-theology).
 [^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website.
 [^vatican-ccc-dossier]: Vatican. [Informative Dossier on the *Catechism of the Catholic Church*](https://www.vatican.va/roman_curia/congregations/cfaith/ccc_documents/rc_con_cfaith_doc_19920625_informative-ccc_en.html).
 [^oca-brochure]: Orthodox Church in America. [The Orthodox Church: A Parish Brochure (Part II)](https://www.oca.org/reflections/fr.-john-breck/the-orthodox-church-a-parish-brochure-part-ii).

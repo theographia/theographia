@@ -160,6 +160,6 @@ Christians agree that creation says something about its Creator, since the Bible
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The Belgic Confession, article 2, in Schaff's English translation, was checked against the Christian Open Library's copy.
 [^brunner-barth-nt]: Brunner, Emil, and Karl Barth. *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth*. Eugene, OR: Wipf & Stock, 2002.
-[^sep-natural-theology]: Stanford Encyclopedia of Philosophy. *Natural Theology and Natural Religion*. https://plato.stanford.edu/archives/spr2026/entries/natural-theology/
-[^biologos-darwin-responses]: BioLogos. *How have Christians responded to Darwin's Origin of Species?*. https://biologos.org/common-questions/how-have-christians-responded-to-darwins-origin-of-species
+[^sep-natural-theology]: Stanford Encyclopedia of Philosophy. [*Natural Theology and Natural Religion*](https://plato.stanford.edu/archives/spr2026/entries/natural-theology/).
+[^biologos-darwin-responses]: BioLogos. [*How have Christians responded to Darwin's Origin of Species?*](https://biologos.org/common-questions/how-have-christians-responded-to-darwins-origin-of-species).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
