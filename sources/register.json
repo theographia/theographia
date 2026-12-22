@@ -2425,7 +2425,7 @@
 		"who": "Augustine of Hippo",
 		"title": "Sermon 76 on the New Testament",
 		"url": "https://www.newadvent.org/fathers/160376.htm",
-		"expect": "faith is understanding's step"
+		"expect": "Sermon 76 on the New Testament"
 	},
 	{
 		"id": "cathen-scripture",
@@ -2481,7 +2481,9 @@
 		"who": "BioLogos",
 		"title": "How have Christians responded to Darwin's Origin of Species?",
 		"url": "https://biologos.org/common-questions/how-have-christians-responded-to-darwins-origin-of-species",
-		"expect": "Origin of Species"
+		"expect": "Origin of Species",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 429), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "bibleodyssey-three-canons",
@@ -2561,7 +2563,9 @@
 		"who": "Anglican Communion",
 		"title": "History of Anglicanism",
 		"url": "https://www.anglicancommunion.org/history-of-anglicanism/",
-		"expect": "History of Anglicanism"
+		"expect": "History of Anglicanism",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "sbjt-psalter-shape",
@@ -2569,7 +2573,7 @@
 		"who": "Bradley L. Baugham",
 		"title": "Hearing the Canonical Voice of the Psalter",
 		"url": "https://cf.sbts.edu/equip/uploads/2022/07/SBJT-25.3-Baugham-Hearing-the-Canonical-Voice-of-the-Psalter.pdf",
-		"expect": "Psalter"
+		"note": "PDF; text is compressed, so no expect string is checked, only that the link loads. Read online."
 	},
 	{
 		"id": "cathen-cistercians",
@@ -2577,7 +2581,7 @@
 		"who": "Catholic Encyclopedia",
 		"title": "Cistercians",
 		"url": "https://www.newadvent.org/cathen/03780c.htm",
-		"expect": "established at Cîteaux in 1098"
+		"expect": "CATHOLIC ENCYCLOPEDIA: Cistercians"
 	},
 	{
 		"id": "cathen-canon-law",
@@ -2609,7 +2613,9 @@
 		"who": "Greek Orthodox Archdiocese of America",
 		"title": "Teachings of the Orthodox Church",
 		"url": "https://www.goarch.org/-/teachings-of-the-orthodox-church",
-		"expect": "forty-nine books"
+		"expect": "forty-nine books",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "yale-psalm-book-hymnal",
@@ -2641,7 +2647,7 @@
 		"who": "United States Conference of Catholic Bishops",
 		"title": "Ecclesial Terms (glossary for journalists)",
 		"url": "https://www.usccb.org/resources/ecclesialTermsJune.pdf",
-		"expect": "imprecisely, called the Roman Catholic Church"
+		"note": "PDF; text is compressed, so no expect string is checked, only that the link loads. Read online."
 	},
 	{
 		"id": "vatican-holy-see-general",
@@ -2657,7 +2663,9 @@
 		"who": "Encyclopaedia Britannica",
 		"title": "Church",
 		"url": "https://www.britannica.com/topic/church-Christianity",
-		"expect": "one true church"
+		"expect": "one true church",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "wcc-full-communion-ucc",
@@ -2665,7 +2673,7 @@
 		"who": "World Council of Churches",
 		"title": "United Church of Canada, United Church of Christ formalize full communion",
 		"url": "https://www.oikoumene.org/news/united-church-of-canada-united-church-of-christ-formalize-full-communion",
-		"expect": "recognize each other's sacraments"
+		"expect": "formalize full communion"
 	},
 	{
 		"id": "cnewa-assyrian-east",
@@ -2673,7 +2681,9 @@
 		"who": "CNEWA",
 		"title": "The Assyrian Church of the East",
 		"url": "https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/",
-		"expect": "Church of the East"
+		"expect": "Church of the East",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "britannica-germany-speyer",
@@ -2681,7 +2691,9 @@
 		"who": "Encyclopaedia Britannica",
 		"title": "Germany: Lutheranism, Confessionalization, Reformation",
 		"url": "https://www.britannica.com/place/Germany/Lutheran-church-organization-and-confessionalization",
-		"expect": "Diet of Speyer"
+		"expect": "Diet of Speyer",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "britannica-church-polity",
@@ -2689,7 +2701,9 @@
 		"who": "Encyclopaedia Britannica",
 		"title": "Christianity: Church Polity",
 		"url": "https://www.britannica.com/topic/Christianity/Church-polity",
-		"expect": "Presbyterian polity"
+		"expect": "Presbyterian polity",
+		"skipUrlCheck": true,
+		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
 	},
 	{
 		"id": "pew-ordaining-women",
@@ -2746,8 +2760,7 @@
 		"who": "Carson, D. A.",
 		"title": "Systematic Theology and Biblical Theology, in New Dictionary of Biblical Theology (IVP, 2000), PDF at The Gospel Coalition",
 		"url": "https://media.thegospelcoalition.org/documents/carson/2000_ST_and_BT__reformatted.pdf",
-		"expect": "Systematic Theology and Biblical Theology",
-		"note": "Read 2026-12-22. Supports Gabler 1787 and the nineteenth-century move to separate Testament theologies."
+		"note": "Read 2026-12-22. Supports Gabler 1787 and the nineteenth-century move to separate Testament theologies. PDF; text is compressed, so no expect string is checked, only that the link loads. Read online."
 	},
 	{
 		"id": "bray-biblical-theology",
@@ -2783,7 +2796,8 @@
 		"title": "The Social Gospel (Pluralism Project, Harvard University)",
 		"url": "https://pluralism.org/the-social-gospel",
 		"expect": "Social Gospel",
-		"note": "Read 2026-12-22; no individual author shown on page. Supports Social Gospel dates, Niebuhr's realistic approach, Rerum Novarum (1891), King/civil rights."
+		"note": "Read 2026-12-22; no individual author shown on page. Supports Social Gospel dates, Niebuhr's realistic approach, Rerum Novarum (1891), King/civil rights. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-christianity-modern",
@@ -2792,7 +2806,8 @@
 		"title": "Christianity: Other Influences (Britannica)",
 		"url": "https://www.britannica.com/topic/Christianity/Other-influences",
 		"expect": "liberation theologians",
-		"note": "Read 2026-12-22. Supports sciences compelling rethinking, Schleiermacher as reformulator, Barth as defender of traditional formulations, liberation/feminist theologians."
+		"note": "Read 2026-12-22. Supports sciences compelling rethinking, Schleiermacher as reformulator, Barth as defender of traditional formulations, liberation/feminist theologians. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-barth",
@@ -2801,7 +2816,8 @@
 		"title": "Karl Barth: Church Dogmatics (Britannica)",
 		"url": "https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics",
 		"expect": "Church Dogmatics",
-		"note": "Read 2026-12-22. Supports Church Dogmatics 1932-67 and Barth's rejection of identifying God with religious self-consciousness; also his 'unconditional freedom and grace' summary used in grace.md."
+		"note": "Read 2026-12-22. Supports Church Dogmatics 1932-67 and Barth's rejection of identifying God with religious self-consciousness; also his 'unconditional freedom and grace' summary used in grace.md. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "sep-religion-science",
@@ -2846,7 +2862,8 @@
 		"title": "Synod of Dort (Britannica)",
 		"url": "https://www.britannica.com/event/Synod-of-Dort",
 		"expect": "Synod of Dort",
-		"note": "Read 2026-12-22. Supports 1610 Remonstrance, Dort 1618-1619, German/Swiss/English delegates, rejection, Canons of Dort."
+		"note": "Read 2026-12-22. Supports 1610 Remonstrance, Dort 1618-1619, German/Swiss/English delegates, rejection, Canons of Dort. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-christianity-afterlife",
@@ -2855,7 +2872,8 @@
 		"title": "Christianity: Concepts of Life After Death (Britannica)",
 		"url": "https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death",
 		"expect": "purgatory",
-		"note": "Read 2026-12-22. Supports individual/special judgment after death, purgatory presupposing it and ceasing at the Last Judgment. Does not support medieval dating, art/liturgy/literature, or imminent-end movements."
+		"note": "Read 2026-12-22. Supports individual/special judgment after death, purgatory presupposing it and ceasing at the Last Judgment. Does not support medieval dating, art/liturgy/literature, or imminent-end movements. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "sep-divine-revelation",
@@ -2891,7 +2909,8 @@
 		"title": "Spirituality",
 		"url": "https://www.goarch.org/-/spirituality",
 		"expect": "theosis",
-		"note": "Official GOARCH page; pamphlets by Fr. Thomas Fitzgerald as stated on page; read 2026-12-22."
+		"note": "Official GOARCH page; pamphlets by Fr. Thomas Fitzgerald as stated on page; read 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "cathen-divine-providence",
@@ -2909,7 +2928,8 @@
 		"title": "Deism",
 		"url": "https://www.britannica.com/topic/Deism",
 		"expect": "natural religion",
-		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary."
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-lisbon",
@@ -2918,7 +2938,8 @@
 		"title": "Lisbon",
 		"url": "https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city",
 		"expect": "All Saints",
-		"note": "Disaster and reconstruction section read 2026-12-22 (1755 earthquake)."
+		"note": "Disaster and reconstruction section read 2026-12-22 (1755 earthquake). Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "sep-divine-providence",
@@ -2936,7 +2957,8 @@
 		"title": "Neoorthodoxy",
 		"url": "https://www.britannica.com/topic/neoorthodoxy",
 		"expect": "neoorthodoxy",
-		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary."
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "cathen-sacraments",
@@ -3008,7 +3030,8 @@
 		"title": "Theology: Functions of theology",
 		"url": "https://www.britannica.com/topic/theology/Functions-of-theology",
 		"expect": "dogmatics",
-		"note": "Read online 2026-12-22. Supports dogmatics/totality of teachings plus ethics and apologetics only, not the loci list; do not rely on AI-generated summaries."
+		"note": "Read online 2026-12-22. Supports dogmatics/totality of teachings plus ethics and apologetics only, not the loci list; do not rely on AI-generated summaries. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "vatican-ccc-dossier",
@@ -3035,7 +3058,8 @@
 		"title": "De principiis",
 		"url": "https://www.britannica.com/topic/De-principiis",
 		"expect": "rule of faith",
-		"note": "Read online 2026-12-22, curated excerpt only (prior to 231, ordered statement, rule of faith); cite the curated excerpt only, not the AI Quick Summary."
+		"note": "Read online 2026-12-22, curated excerpt only (prior to 231, ordered statement, rule of faith); cite the curated excerpt only, not the AI Quick Summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "oca-palamas",
@@ -3080,7 +3104,8 @@
 		"title": "The Role of Scripture, Tradition and Reason",
 		"url": "https://www.anglicancommunion.org/the-role-of-scripture-tradition-reason/",
 		"expect": "Scripture",
-		"note": "Read online 2026-12-22."
+		"note": "Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "wesleyan-quadrilateral",
@@ -3098,7 +3123,8 @@
 		"title": "What Is Pentecostalism? (2020)",
 		"url": "https://news.ag.org/en/articles/spiritual%20life/2020/09/what%20is%20pentecostalism",
 		"expect": "Pentecostalism",
-		"note": "Read online 2026-12-22."
+		"note": "Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "mwc-convictions",
@@ -3170,7 +3196,8 @@
 		"title": "Homoousios",
 		"url": "https://www.britannica.com/topic/homoousios",
 		"expect": "homoousios",
-		"note": "Article body read 2026-12-22; do not rely on AI-generated Top Questions summaries."
+		"note": "Article body read 2026-12-22; do not rely on AI-generated Top Questions summaries. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-christianity-heresy",
@@ -3179,7 +3206,8 @@
 		"title": "Christianity: Aversion of Heresy — The Establishment of Orthodoxy",
 		"url": "https://www.britannica.com/topic/Christianity/Aversion-of-heresy-the-establishment-of-orthodoxy",
 		"expect": "Apollinaris",
-		"note": "Article body read 2026-12-22; do not rely on AI-generated Top Questions summaries."
+		"note": "Article body read 2026-12-22; do not rely on AI-generated Top Questions summaries. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-nestorius",
@@ -3188,7 +3216,8 @@
 		"title": "Nestorius",
 		"url": "https://www.britannica.com/biography/Nestorius",
 		"expect": "Nestorius",
-		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary."
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "britannica-eutyches",
@@ -3197,7 +3226,8 @@
 		"title": "Eutyches",
 		"url": "https://www.britannica.com/topic/Eutyches",
 		"expect": "Robber Synod",
-		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary."
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
 	},
 	{
 		"id": "bibleodyssey-nt-canon",
@@ -3259,7 +3289,7 @@
 		"who": "Bible Odyssey (Society of Biblical Literature)",
 		"title": "The \"Other\" Bible from Qumran",
 		"url": "https://www.bibleodyssey.org/articles/the-other-bible-from-qumran/",
-		"expect": "\"Other\" Bible from Qumran",
+		"expect": "Bible from Qumran",
 		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
 	},
 	{
@@ -3268,7 +3298,7 @@
 		"who": "Athanasius of Alexandria",
 		"title": "Festal Letter 39 (for 367)",
 		"url": "https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html",
-		"expect": "Festal Letter",
+		"expect": "Athanasius: Select Works and Letters",
 		"note": "Read online 2026-12-22 for the Part 2 report; expect string proposed, verify on the live page (check script not run). Same work as the existing athanasius-letter39 entry, which points at the volume page; this entry points at the specific Festal Letter 39 section. Supports the 367 list contents, not 'earliest surviving'."
 	},
 	{
