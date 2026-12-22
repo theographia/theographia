@@ -293,7 +293,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | schaff-hcc7-luther-bible | Philip Schaff | History of the Christian Church, vol. 7: Luther's Translation of the Bible | https://www.ccel.org/ccel/schaff/hcc7.ii.iv.iii.html |  |
 | cofe-articles-religion | Church of England | Articles of Religion | https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion |  |
 | ucla-erasmus-novum | UCLA Clark Library | Erasmus, Novum Instrumentum omne (1516) | https://clarklibrary.ucla.edu/collections/tudor/chrzanowski/title-list/1516b/ |  |
-| biologos-darwin-responses | BioLogos | How have Christians responded to Darwin's Origin of Species? | https://biologos.org/common-questions/how-have-christians-responded-to-darwins-origin-of-species | Site refuses scripted requests (HTTP 429), so the link is not checked automatically; read in a browser. |
+| chi-darwinism | Christian History Institute | What Is Darwinism? (Christian History 107) | https://christianhistoryinstitute.org/magazine/article/107-what-is-darwinism | Read 2026-12-22. |
 | bibleodyssey-three-canons | Bible Odyssey (Society of Biblical Literature) | Three Biblical Canons | https://www.bibleodyssey.org/articles/three-biblical-canons/ |  |
 | bibleodyssey-covenant | Bible Odyssey (Society of Biblical Literature) | Covenant in the Hebrew Bible | https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/ |  |
 | bibleodyssey-daniel-additions | HarperCollins Bible Dictionary (via Bible Odyssey) | Daniel, Additions to | https://www.bibleodyssey.org/dictionary/daniel-additions-to/ |  |
@@ -309,7 +309,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | cathen-canon-law | Catholic Encyclopedia | Canon Law | https://www.newadvent.org/cathen/09056a.htm |  |
 | cathen-pius-ix | Catholic Encyclopedia | Pope Pius IX | https://www.newadvent.org/cathen/12134b.htm |  |
 | vatican-rerum-novarum | Leo XIII | Rerum Novarum | https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html |  |
-| goarch-teachings | Greek Orthodox Archdiocese of America | Teachings of the Orthodox Church | https://www.goarch.org/-/teachings-of-the-orthodox-church | Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
+| oca-canon | Orthodox Church in America | Canon of Scripture | https://www.oca.org/questions/scripture/canon-of-scripture | Read 2026-12-22. |
 | yale-psalm-book-hymnal | Yale Divinity Library | From Psalm Book to Hymnal | https://divinity-adhoc.library.yale.edu/Exhibits/hymnexh.htm |  |
 | princeton-barth-major-works | Center for Barth Studies, Princeton Theological Seminary | Major Works | https://barth.ptsem.edu/major-works/ |  |
 | vatican-nostra-aetate-note | Dicastery for the Doctrine of the Faith | A Journey of Hope: Sixty Years of Nostra Aetate | https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html |  |
@@ -345,7 +345,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | goarch-spirituality | Greek Orthodox Archdiocese of America | Spirituality | https://www.goarch.org/-/spirituality | Official GOARCH page; pamphlets by Fr. Thomas Fitzgerald as stated on page; read 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
 | cathen-divine-providence | The Catholic Encyclopedia | Divine Providence | https://www.newadvent.org/cathen/12510a.htm | Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22. |
 | britannica-deism | Encyclopaedia Britannica | Deism | https://www.britannica.com/topic/Deism | Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
-| britannica-lisbon | Encyclopaedia Britannica | Lisbon | https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city | Disaster and reconstruction section read 2026-12-22 (1755 earthquake). Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
+| maxwell-lisbon | Maxwell, Kenneth | Lisbon 1755: The First 'Modern' Disaster | https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf | PDF read 2026-12-22. |
 | sep-divine-providence | McCann, Hugh J., and Daniel M. Johnson | Divine Providence (Stanford Encyclopedia of Philosophy, Winter 2022 Edition) | https://plato.stanford.edu/archives/win2022/entries/providence-divine/ | Archived Winter 2022 edition read 2026-12-22. |
 | britannica-neoorthodoxy | Encyclopaedia Britannica | Neoorthodoxy | https://www.britannica.com/topic/neoorthodoxy | Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
 | cathen-sacraments | The Catholic Encyclopedia | Sacraments | https://www.newadvent.org/cathen/13295a.htm | Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22. |
@@ -363,9 +363,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | apology-xviii | Apology of the Augsburg Confession | Article XVIII: Of Free Will (§§67–76) | https://bookofconcord.org/defense/of-free-will/ | Read online 2026-12-22. |
 | iep-luther | Internet Encyclopedia of Philosophy | Martin Luther | https://iep.utm.edu/luther/ | Read online 2026-12-22. |
 | sep-fideism | Stanford Encyclopedia of Philosophy | Fideism | https://plato.stanford.edu/archIves/sum2015/entries/fideism/ | Read online 2026-12-22. URL reproduces the report's archIves capitalization verbatim. |
-| anglican-communion-reason | Anglican Communion Office | The Role of Scripture, Tradition and Reason | https://www.anglicancommunion.org/the-role-of-scripture-tradition-reason/ | Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
+| fulcrum-anglican-theology | Fulcrum Anglican | Doing Anglican Theology (2007) | https://www.fulcrum-anglican.org.uk/articles/doing-anglican-theology/ | Read 2026-12-22. |
 | wesleyan-quadrilateral | The Wesleyan Church | The Wesleyan Quadrilateral | https://www.wesleyan.org/the-wesleyan-quadrilateral | Read online 2026-12-22. |
-| ag-pentecostalism | Assemblies of God News | What Is Pentecostalism? (2020) | https://news.ag.org/en/articles/spiritual%20life/2020/09/what%20is%20pentecostalism | Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser. |
+| ag-fundamental-truths | Assemblies of God | Statement of Fundamental Truths | https://ag.org/-/media/AGORGV2/Beliefs/Fundamental-Truths/Statement-of-Fundamental-Truths.pdf | PDF read 2026-12-22. |
 | mwc-convictions | Mennonite World Conference | Vision, Mission and Shared Convictions | https://mwc-cmm.org/en/vision-mission-and-shared-convictions/ | Read online 2026-12-22. |
 | pascal-pensees-ccel | Pascal, Blaise | Pensées, Section IV (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/pascal/pensees.v.html | Section IV fragments 277-278 opened and read 2026-12-22; expect string verified in the opened text. |
 | sep-kant-religion | Stanford Encyclopedia of Philosophy | Kant's Philosophy of Religion | https://plato.stanford.edu/archIves/spr2005/entries/kant-religion/ | Read online 2026-12-22. URL reproduces the report's archIves capitalization verbatim. |

@@ -81,7 +81,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk][^erickson-ct]
 
-**The modern period.** Deism stressed natural religion and knowledge of God by reason, rejecting knowledge through revelation; later theologians often represented it as belief in a creator who then withdrew from the world, though few historical Deists accepted so stark a view.[^odcc][^britannica-deism] On 1 November 1755, with Lisbon's churches crowded for All Saints' Day, an earthquake devastated the city with great loss of life; the shock left its mark on the thinking of generations to come.[^britannica-lisbon] The problem of evil remains a central question for the doctrine: if all things occur under God's providential guidance, what good could justify such suffering as the Holocaust?[^sep-divine-providence] Process theology, a twentieth-century movement, answers by holding that God is himself in process of development through his relation to a changing world.[^odcc]
+**The modern period.** Deism stressed natural religion and knowledge of God by reason, rejecting knowledge through revelation; later theologians often represented it as belief in a creator who then withdrew from the world, though few historical Deists accepted so stark a view.[^odcc][^britannica-deism] On 1 November 1755, with Lisbon's churches crowded for All Saints' Day, an earthquake devastated the city with great loss of life. Voltaire answered it with a poem attacking the claim that "all is well," and Jean-Jacques Rousseau wrote to him in protest.[^maxwell-lisbon] The problem of evil remains a central question for the doctrine: if all things occur under God's providential guidance, what good could justify such suffering as the Holocaust?[^sep-divine-providence] Process theology, a twentieth-century movement, answers by holding that God is himself in process of development through his relation to a changing world.[^odcc]
 
 ## Key Scripture References
 
@@ -136,7 +136,7 @@ All the major traditions confess that God sustains the world and guides it towar
 **Also cited in the notes**
 
 - Encyclopaedia Britannica. [Deism](https://www.britannica.com/topic/Deism).
-- Encyclopaedia Britannica. [Lisbon](https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city).
+- Maxwell, Kenneth. ["Lisbon 1755: The First 'Modern' Disaster."](https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf) University of Oxford, Modern Languages.
 - [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
 - McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.
 
@@ -149,7 +149,7 @@ All the major traditions confess that God sustains the world and guides it towar
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^cathen-boethius]: [Boethius](https://www.newadvent.org/cathen/02610b.htm). *The Catholic Encyclopedia*.
 [^britannica-deism]: Encyclopaedia Britannica. [Deism](https://www.britannica.com/topic/Deism).
-[^britannica-lisbon]: Encyclopaedia Britannica. [Lisbon](https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city).
+[^maxwell-lisbon]: Maxwell, Kenneth. ["Lisbon 1755: The First 'Modern' Disaster."](https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf) University of Oxford, Modern Languages.
 [^cathen-divine-providence]: [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
 [^sep-divine-providence]: McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
