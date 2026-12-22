@@ -5386,5 +5386,51 @@
 			"preamble of faith",
 			"preambles of the faith"
 		]
+	},
+	{
+		"term": "Abolitionism",
+		"definition": "The movement to end the slave trade and slavery. Many Christians took part in it, while others defended slavery, often also appealing to the Bible.",
+		"article": "William Wilberforce",
+		"match": [
+			"abolitionism",
+			"abolitionist",
+			"abolitionists",
+			"abolition of the slave trade",
+			"abolition of slavery"
+		],
+		"varies": false
+	},
+	{
+		"term": "Colportage",
+		"definition": "The selling or giving out of Bibles, tracts and Christian books by travelling agents, called colporteurs.",
+		"article": "Charles H. Spurgeon",
+		"match": [
+			"colportage",
+			"colporteur",
+			"colporteurs"
+		],
+		"varies": false
+	},
+	{
+		"term": "Itinerant preacher",
+		"definition": "A preacher who travels from place to place instead of serving one settled congregation.",
+		"article": "George Whitefield",
+		"match": [
+			"itinerant",
+			"itinerants",
+			"itinerancy"
+		],
+		"varies": false
+	},
+	{
+		"term": "Nonconformists",
+		"definition": "In England, Protestants who did not belong to or conform to the established Church of England, such as Baptists, Congregationalists and, later, Methodists.",
+		"article": "Charles H. Spurgeon",
+		"match": [
+			"Nonconformist",
+			"Nonconformists",
+			"Nonconformity"
+		],
+		"varies": false
 	}
 ]
