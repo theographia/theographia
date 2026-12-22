@@ -6,11 +6,11 @@ id: "THG-0080"
 
 ## Quick Summary
 
-The [creeds](/systematic-theology/creeds-of-the-early-church/) confess that Christ died for human beings, yet no ecumenical council has ever defined how that death saves. The question has been answered with images, such as a ransom, a victory, a debt repaid, and a sacrifice, and Christians still disagree about which image comes first.
+The [creeds](/systematic-theology/creeds-of-the-early-church/) confess that Christ died for human beings, yet there has never been one official definition, shared by the churches, of how that death saves. The question has been answered with images, such as a ransom, a victory, a debt repaid, and a sacrifice, and Christians still disagree about which image comes first.
 
-The atonement is the Christian teaching about how the death of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), with his life and resurrection, accomplishes the reconciliation of human beings to God and the forgiveness of [sins](/systematic-theology/sin/). The English word comes from "at-one-ment," meaning to bring into unity. Christians hold that Christ's death was the means by which God overcame the separation caused by sin, and they have used several images and models to explain it.
+The atonement is the Christian teaching about how the death of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), with his life and resurrection, accomplishes the reconciliation of human beings to God and the forgiveness of [sins](/systematic-theology/sin/). The English word comes from "at-one-ment," meaning to bring into unity.[^odcc] Christians hold that Christ's death was the means by which God overcame the separation caused by sin, and they have used several images and models to explain it.
 
-Unlike the doctrines of the [Trinity](/systematic-theology/trinity/) and the person of Christ, which the early councils defined, the manner of the atonement was left open. The creeds confess that Christ was crucified and died for us and for our [salvation](/systematic-theology/salvation-soteriology/), and traditions have explained this in different ways, often drawing on different biblical images: sacrifice, ransom, victory over evil powers, satisfaction of justice, substitution, reconciliation, and moral and spiritual example. Many scholars and theologians hold that these models are complementary and each captures part of what the [New Testament](/biblical-studies/new-testament/) says. Others contend that one image is central, or that some models are not compatible with others, and this is itself one of the disputed questions below.
+Unlike the doctrines of the [Trinity](/systematic-theology/trinity/) and the person of Christ, which the early councils defined, the manner of the atonement was left open.[^kelly-ecd][^odcc] The creeds confess that Christ was crucified and died for us and for our [salvation](/systematic-theology/salvation-soteriology/), and traditions have explained this in different ways, often drawing on different biblical images: sacrifice, ransom, victory over evil powers, satisfaction of justice, substitution, reconciliation, and moral and spiritual example. Many scholars and theologians hold that these models are complementary and each captures part of what the [New Testament](/biblical-studies/new-testament/) says. Others contend that one image is central, or that some models are not compatible with others, and this is itself one of the disputed questions below.
 
 This article describes the biblical language, the principal models and their history, the differences among traditions, and the main questions in contemporary discussion. It builds on [Christology](/systematic-theology/christology/), and it prepares for the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
@@ -26,7 +26,7 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
   >
   > Mark 10:45 (BSB)
 
-- **Suffering servant and bearing sin.** The New Testament writers applied the suffering servant passage of Isaiah to the death of Christ, and Christians have traditionally read it as foretelling him. Jewish interpretation has generally understood the servant differently, most often as the people Israel or its righteous remnant, as in medieval commentators such as Rashi.
+- **Suffering servant and bearing sin.** The New Testament writers applied the suffering servant passage of Isaiah to the death of Christ, and Christians have traditionally read it as foretelling him. Jewish interpretation has varied. The ancient Aramaic version, the Targum, calls the servant the Messiah but moves the suffering to others,[^green-djg] while medieval commentators such as Rashi and Ibn Ezra take him to be the people Israel or the righteous within it.[^rashi-isaiah-52]
 
   > But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all.
   >
@@ -36,7 +36,7 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
 
   See Romans 3:23-25 and 1 John 2:2.
 
-  The Greek word translated "atoning sacrifice" in these verses, *hilastērion* or a related term, is also translated "propitiation" or "expiation" in other versions, and scholars and traditions differ on whether it means the turning away of God's wrath, the removal of sin, or both.
+  The Greek word translated "atoning sacrifice" in these verses, *hilastērion* or a related term, is also translated "propitiation" or "expiation" in other versions, and scholars and traditions differ on whether it means the turning away of God's wrath, the removal of sin, or both.[^ndt-davie]
 
 - **Reconciliation.** Paul speaks of God's action to restore a broken relationship:
 
@@ -50,17 +50,17 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
 
 The following models are often distinguished. Each is named by later writers, and the divisions are not sharp. Many theologians, ancient and modern, combine them.
 
-- **Ransom and Christus Victor.** In the [early church](/church-history/early-christianity-first-third-centuries/), many writers described Christ's death as a ransom or as a victory over sin, death, and the devil. Irenaeus spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and Origen and Gregory of Nyssa used the image of a ransom. In the twentieth century, the Swedish theologian Gustaf Aulén called this the "classic" view and named it *Christus Victor*, and the theme of victory over death and the devil is prominent in [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) theology. Some early formulations of the ransom theory, in which the ransom is paid to the devil, were criticized by later theologians, and the details are discussed.[^kelly-ecd][^pelikan-ct1]
+- **Ransom and Christus Victor.** In the [early church](/church-history/early-christianity-first-third-centuries/), many writers described Christ's death as a ransom or as a victory over sin, death, and the devil. Irenaeus spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and Origen and Gregory of Nyssa described a ransom paid to the devil. Others objected at the time: Gregory of Nazianzus rejected the idea that anything was owed to the devil.[^kelly-ecd][^odcc] In the twentieth century, the Swedish theologian Gustaf Aulén called this the "classic" view and named it *Christus Victor*. His critics answered that victory was one image among many in the early writers and that he had overstated its place.[^mcgrath-christian-theology] The theme of victory over death and the devil is prominent in [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) theology.[^ware-orthodox]
 - **Satisfaction.** Anselm of Canterbury, in the eleventh century, argued in *Cur Deus Homo* that sin dishonors God, that human beings cannot repay what is owed, and that the God-man alone can make satisfaction on their behalf. The idea of satisfaction was developed by Thomas Aquinas and became central in Western [Catholic](/denominations-and-traditions/catholic-church-catholicism/) thought.[^aquinas-summa][^odcc]
-- **Penal substitution.** The Reformers did not all state this teaching in the same way. [Martin Luther](/historical-figures-and-councils/martin-luther/) described Christ as taking the sins and guilt of believers upon himself and giving them his righteousness in return, in what he called an exchange. [John Calvin](/historical-figures-and-councils/john-calvin/) said most plainly that Christ bore the penalty and punishment that sin deserves, as the substitute for sinners, so that God's justice and mercy are both upheld. Later [Reformed](/denominations-and-traditions/reformed-christianity/) theology developed this into the model now called penal substitution, and some scholars debate how closely Luther's language matches that later form. The model is held by many [Protestants](/denominations-and-traditions/protestant-christianity/), especially in the Reformed and evangelical traditions, and it is among the most debated models today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son.[^calvin-inst-wjk][^erickson-ct]
-- **Moral influence or exemplar.** Peter Abelard, in the twelfth century, rejected the idea that the devil holds rights over humanity and emphasized that Christ's death shows God's love and so moves human beings to love in return. His view is traditionally summarized as the moral influence theory, and it became important in modern liberal theology. Some scholars argue that this summary is too narrow for Abelard himself, who also spoke of Christ's death in terms of redemption and intercession, and others have argued that the moral influence view is insufficient by itself.[^odcc]
-- **Other models.** These include the *governmental* theory associated with Hugo Grotius, according to which Christ's death upholds the moral order of God's government, and the views of various modern theologians who stress Christ's solidarity with the suffering, such as in liberation theology, or the cross as a critique of violence.
+- **Penal substitution.** The Reformers did not all state this teaching in the same way. [Martin Luther](/historical-figures-and-councils/martin-luther/) described Christ as taking the sins and guilt of believers upon himself and giving them his righteousness in return, in what he called an exchange, and he spoke of Christ as bearing the punishment due to sinners.[^ndt-davie][^odcc] [John Calvin](/historical-figures-and-councils/john-calvin/) said most plainly that Christ bore the penalty and punishment that sin deserves, as the substitute for sinners, so that God's justice and mercy are both upheld.[^calvin-inst-wjk] Later [Reformed](/denominations-and-traditions/reformed-christianity/) theology developed this into the model now called penal substitution, and some scholars debate how closely Luther's language matches that later form. The model is held by many [Protestants](/denominations-and-traditions/protestant-christianity/), especially in the Reformed and evangelical traditions, and it is among the most debated models today. Its supporters appeal to passages such as Isaiah 53 and Romans 3, and its critics argue that it is a late development, that it separates the Father from the Son, or that it presents God as violent. Its defenders reply that it describes the love of God, who gives himself in the person of the Son. Evangelical writers such as Leon Morris, J. I. Packer, and John Stott defended it in the twentieth century.[^erickson-ct][^ndt-davie]
+- **Moral influence or exemplar.** Peter Abelard, in the twelfth century, emphasized that Christ's death shows God's love and so moves human beings to love in return. His view is traditionally summarized as the moral influence theory, and it became important in modern liberal theology. Alister McGrath argues that this summary is too narrow for Abelard himself, who also spoke of Christ's death as a sacrifice for sin,[^mcgrath-christian-theology] and others have argued that the moral influence view is insufficient by itself.[^odcc][^allison-baker-dict]
+- **Other models.** These include the *governmental* theory associated with Hugo Grotius, according to which Christ's death upholds the moral order of God's government,[^erickson-ct][^allison-baker-dict] and the views of various modern theologians who stress Christ's solidarity with the suffering, such as in liberation theology, or, following the French thinker René Girard, the cross as an exposure of human violence.[^mcgrath-christian-theology]
 
 ### The scope and effect of the atonement
 
 Traditions disagree on several related questions.
 
-- **For whom did Christ die?** The classical Reformed position, affirmed at the Synod of Dort, is that Christ died effectively for the elect, called limited or particular atonement. Others, including [Lutherans](/denominations-and-traditions/lutheran-christianity/), Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Reformed theologians who hold the classical view distinguish the sufficiency of his death for all from its efficacy for the elect.
+- **For whom did Christ die?** The classical Reformed position, affirmed at the Synod of Dort (1618-19), is that Christ died effectively for the elect, called limited or particular atonement.[^odcc][^allison-baker-dict] The Reformed were not all of one mind before Dort, and scholars disagree about Calvin's own view.[^ndt-davie] Others, including [Lutherans](/denominations-and-traditions/lutheran-christianity/), Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Reformed theologians who hold the classical view distinguish the sufficiency of his death for all from its efficacy for the elect, a distinction already found in Peter Lombard in the twelfth century.[^ndt-davie]
 - **How is it applied?** Churches differ on how the benefits of Christ's work come to individuals, whether by faith, the [sacraments](/systematic-theology/sacraments-and-ordinances/), or both. These questions belong to the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 - **The role of the resurrection.** Most traditions stress that the death of Christ cannot be separated from his resurrection and ascension, and that the resurrection is God's vindication of the cross and the beginning of the new [creation](/systematic-theology/creation/). The Eastern tradition places special emphasis on it.
 
@@ -74,8 +74,8 @@ Traditions disagree on several related questions.
 
 1. **Is one model primary?** Some theologians hold that one image is the center of the biblical witness, and others hold that no single model can be.
 2. **God's wrath and justice.** How the New Testament language of wrath, propitiation, and justice should be understood is debated.
-3. **The violence of the cross.** Some contemporary theologians, including feminist and womanist writers, have asked whether theories of the atonement can encourage the acceptance of suffering or violence, and others have defended traditional models against this charge.
-4. **Is the death of Christ necessary?** Anselm argued that it was, and others, such as Aquinas, held that God could have saved in other ways, though the cross was fitting.
+3. **The violence of the cross.** Some contemporary theologians, including feminist and womanist writers, have asked whether theories of the atonement can encourage the acceptance of suffering or violence,[^mcgrath-christian-theology] and others have defended traditional models against this charge.
+4. **Is the death of Christ necessary?** Anselm argued that it was, and others, such as Aquinas, held that God could have saved in other ways, though the cross was fitting.[^odcc][^aquinas-summa]
 
 ## Historical Context
 
@@ -83,7 +83,7 @@ Traditions disagree on several related questions.
 
 **The early church.** The Fathers, East and West, spoke of redemption, ransom, recapitulation, and victory. Athanasius, in his work on the incarnation, stressed that the Word became human to restore humanity and overcome death, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) taught that Christ is both priest and sacrifice and the mediator who reconciles.[^kelly-ecd][^pelikan-ct1]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Anselm's satisfaction theory is a landmark, and Abelard's emphasis on love was a response. Aquinas wove them into a fuller account.[^odcc][^aquinas-summa]
+**The [Middle Ages](/church-history/medieval-christianity/).** Anselm's satisfaction theory is a landmark, and Abelard, a generation later, put the emphasis on love. Aquinas drew on both.[^odcc][^mcgrath-christian-theology][^aquinas-summa]
 
 **The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.[^calvin-inst-wjk][^book-of-concord]
 
@@ -102,7 +102,7 @@ The passages below are among those most often cited in the doctrine of the atone
 
 ## Where Things Stand
 
-Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and no council has fixed a single theory of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether the cross can be read as violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
+Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and there is no single official theory, shared by the churches, of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether the cross can be read as violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
 
 ## Related Articles
 
@@ -123,6 +123,9 @@ Christians agree that the death of Christ, together with his resurrection, recon
 
 **History and traditions**
 
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley-Blackwell, 2017.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
@@ -134,6 +137,8 @@ Christians agree that the death of Christ, together with his resurrection, recon
 
 - Thomas Aquinas. *Summa Theologica*, III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
+- Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. *Dictionary of Jesus and the Gospels*. Downers Grove, IL: InterVarsity Press, 1992.
+- Rashi and Ibn Ezra. [Commentaries on Isaiah 52:13](https://hebrewbible.app/en/texts/Isaiah.52.13). Hebrew Bible.
 
 **Translation used**
 
@@ -144,6 +149,11 @@ Christians agree that the death of Christ, together with his resurrection, recon
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Wiley-Blackwell, 2017.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. IVP Academic, 2016.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Baker Books, 2016.
+[^green-djg]: Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. *Dictionary of Jesus and the Gospels*. InterVarsity Press, 1992.
+[^rashi-isaiah-52]: Rashi and Ibn Ezra. [Commentaries on Isaiah 52:13](https://hebrewbible.app/en/texts/Isaiah.52.13). Hebrew Bible.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.

@@ -32,12 +32,12 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | tov-tc | Tov, Emanuel | *Textual Criticism of the Hebrew Bible* | Fortress Press | 2011 | 9780800696641 | Edition and exact print date not confirmed by the catalog record. |
 | fee-stuart | Fee, Gordon D., and Douglas Stuart | *How to Read the Bible for All Its Worth*, 4th ed. | Zondervan | 2014 | 9780310517832 |  |
 | thiselton-hermeneutics | Thiselton, Anthony C. | *Hermeneutics: An Introduction* | Eerdmans | 2009 | 9780802864109 |  |
-| ware-orthodox | Ware, Kallistos | *The Orthodox Church* | Penguin | 1993 | 9780140146561 | Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). |
-| louth-eo | Louth, Andrew | *Introducing Eastern Orthodox Theology* | IVP Academic | 2013 | 9780830840458 | There is no chapter on the church as such; do not cite a chapter for ecclesiology. |
+| ware-orthodox | Ware, Kallistos | *The Orthodox Church* | Penguin | 1993 | 9780140146561 | Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). Copy in Jonathan's Calibre library; passages read 2026-12-22. |
+| louth-eo | Louth, Andrew | *Introducing Eastern Orthodox Theology* | IVP Academic | 2013 | 9780830840458 | There is no chapter on the church as such; do not cite a chapter for ecclesiology. Copy in Jonathan's Calibre library; passages read 2026-12-22. |
 | bavinck-rd1 | Bavinck, Herman | *Reformed Dogmatics* | Baker Academic | 2003 | 9780801026553 | Four volumes, edited by John Bolt, volume 1 shown (Prolegomena). Other volumes not yet verified. |
 | erickson-ct | Erickson, Millard J. | *Christian Theology* | Baker Academic | 2013 | 9780801036439 | Edition statement not confirmed by the catalog record. 3rd edition, 2013: copy in Jonathan's Calibre library; passages read 2026-12-22. |
 | book-of-concord | Kolb, Robert, and Timothy J. Wengert, eds. | *The Book of Concord: The Confessions of the Evangelical Lutheran Church* | Fortress Press | 2000 | 9780800627409 | Catalog lists the church body as author; editors are from the title page and should be confirmed when cited. |
-| calvin-inst-wjk | Calvin, John | *Institutes of the Christian Religion* | Westminster John Knox Press | 2001 | 9780664220280 | Editor and translator not confirmed by the catalog record; confirm before citing. |
+| calvin-inst-wjk | Calvin, John | *Institutes of the Christian Religion* | Westminster John Knox Press | 2001 | 9780664220280 | Editor and translator not confirmed by the catalog record; confirm before citing. The McNeill/Battles text was read in Jonathan's Calibre library on 2026-12-22. |
 | gonzalez-sc1 | González, Justo L. | *The Story of Christianity, vol. 1* | HarperOne | 2010 | 9780061855887 | Catalog subtitle: The Early Church to the Reformation. |
 | chadwick-early | Chadwick, Henry | *The Early Church* | Penguin | 1993 | 9780140231991 | Volume 1 of the Penguin History of the Church. |
 | chc1 | Mitchell, Margaret M., and Frances M. Young, eds. | *Origins to Constantine* | Cambridge University Press | 2006 | 9780521812399 | Volume 1 of The Cambridge History of Christianity. Other volumes not yet verified. |
@@ -121,7 +121,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | fitzgerald-augustine | Fitzgerald, Allan D., and John C. Cavadini, eds. | *Augustine through the Ages: An Encyclopedia* | Eerdmans | 1999 | 9780802838438 |  |
 | oberman-luther | Oberman, Heiko A. | *Luther: Man between God and the Devil* | Yale University Press | 1989 | 9780300037944 | Translated by Eileen Walliser-Schwarzbart. |
 | brecht-luther1 | Brecht, Martin | *Martin Luther, vol. 1: His Road to Reformation, 1483-1521* | Fortress Press | 1985 | 9780800624637 | First of three volumes (1985-1993), translated by James L. Schaaf. Other volumes not verified. |
-| allison-baker-dict | Allison, Gregg R. | *The Baker Compact Dictionary of Theological Terms* | Baker Books | 2016 | 9781493404858 | Used to check glossary definitions. |
+| allison-baker-dict | Allison, Gregg R. | *The Baker Compact Dictionary of Theological Terms* | Baker Books | 2016 | 9781493404858 | Used to check glossary definitions. Used in the Atonement article 2026-12-22. |
 | holman-concise-dict | Holman Bible Staff | *Holman Concise Bible Dictionary* | Holman Reference | 2011 | 9780805495485 | Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference. |
 | hahn-catholic-dict | Hahn, Scott | *Catholic Bible Dictionary* | Doubleday | 2009 | 9780385512299 | Used to check glossary definitions. |
 | mcgrath-calvin-life | McGrath, Alister E. | *A Life of John Calvin: A Study in the Shaping of Western Culture* | Blackwell | 1990 | 9780631163985 |  |
@@ -159,6 +159,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | burgess-nidpcm | Burgess, Stanley M., and Eduard M. van der Maas, eds. | *The New International Dictionary of Pentecostal and Charismatic Movements* | Zondervan | 2002 | 9780310224815 | Revised and expanded edition. In Jonathan's Calibre library; entries read 2026-12-22. |
 | mcgrath-christian-theology | McGrath, Alister E. | *Christian Theology: An Introduction* | Wiley-Blackwell | 2017 | 9781118874387 | 6th edition, from the book's own copyright page. In Jonathan's Calibre library; passages read 2026-12-22. |
 | ndt-davie | Davie, Martin, et al., eds. | *New Dictionary of Theology: Historical and Systematic* | IVP Academic | 2016 | 9780830824557 | 2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. |
+| green-djg | Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. | *Dictionary of Jesus and the Gospels* | InterVarsity Press | 1992 | 9780830817771 | First edition. In Jonathan's Calibre library; passages read 2026-12-22. |
 
 ## Online texts and documents
 
@@ -393,3 +394,4 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | athanasius-festal39 | Athanasius of Alexandria | Festal Letter 39 (for 367) | https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html | Read online 2026-12-22 for the Part 2 report; expect string proposed, verify on the live page (check script not run). Same work as the existing athanasius-letter39 entry, which points at the volume page; this entry points at the specific Festal Letter 39 section. Supports the 367 list contents, not 'earliest surviving'. |
 | sep-hermeneutics | Stanford Encyclopedia of Philosophy | Hermeneutics | https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/ | Read online 2026-12-22 (Winter 2022 edition, §§1.3, 2-2.2). URL copied verbatim from the report, including the capital I in archIves. |
 | cathen-roman-catholic | The Catholic Encyclopedia | Roman Catholic | https://www.newadvent.org/cathen/13121a.htm | Public-domain encyclopedia of 1907-12; Catholic perspective. Read 2026-12-22. |
+| rashi-isaiah-52 | Rashi and Ibn Ezra | Commentaries on Isaiah 52:13 | https://hebrewbible.app/en/texts/Isaiah.52.13 | Rashi (trans. A. J. Rosenberg) and Ibn Ezra (trans. M. Friedlander, 1873), read through the Hebrew Bible connector 2026-12-22. Both take the servant as Israel or the righteous within it. |
