@@ -2484,14 +2484,13 @@
 		"expect": "Novum Instrumentum"
 	},
 	{
-		"id": "biologos-darwin-responses",
+		"id": "chi-darwinism",
 		"kind": "online",
-		"who": "BioLogos",
-		"title": "How have Christians responded to Darwin's Origin of Species?",
-		"url": "https://biologos.org/common-questions/how-have-christians-responded-to-darwins-origin-of-species",
-		"expect": "Origin of Species",
-		"skipUrlCheck": true,
-		"note": "Site refuses scripted requests (HTTP 429), so the link is not checked automatically; read in a browser."
+		"who": "Christian History Institute",
+		"title": "What Is Darwinism? (Christian History 107)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/107-what-is-darwinism",
+		"expect": "Asa Gray",
+		"note": "Read 2026-12-22."
 	},
 	{
 		"id": "bibleodyssey-three-canons",
@@ -2616,14 +2615,13 @@
 		"expect": "Rerum Novarum"
 	},
 	{
-		"id": "goarch-teachings",
+		"id": "oca-canon",
 		"kind": "online",
-		"who": "Greek Orthodox Archdiocese of America",
-		"title": "Teachings of the Orthodox Church",
-		"url": "https://www.goarch.org/-/teachings-of-the-orthodox-church",
-		"expect": "forty-nine books",
-		"skipUrlCheck": true,
-		"note": "Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser."
+		"who": "Orthodox Church in America",
+		"title": "Canon of Scripture",
+		"url": "https://www.oca.org/questions/scripture/canon-of-scripture",
+		"expect": "longer canon",
+		"note": "Read 2026-12-22."
 	},
 	{
 		"id": "yale-psalm-book-hymnal",
@@ -2940,14 +2938,12 @@
 		"skipUrlCheck": true
 	},
 	{
-		"id": "britannica-lisbon",
+		"id": "maxwell-lisbon",
 		"kind": "online",
-		"who": "Encyclopaedia Britannica",
-		"title": "Lisbon",
-		"url": "https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city",
-		"expect": "All Saints",
-		"note": "Disaster and reconstruction section read 2026-12-22 (1755 earthquake). Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
-		"skipUrlCheck": true
+		"who": "Maxwell, Kenneth",
+		"title": "Lisbon 1755: The First 'Modern' Disaster",
+		"url": "https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf",
+		"note": "PDF read 2026-12-22."
 	},
 	{
 		"id": "sep-divine-providence",
@@ -3106,14 +3102,13 @@
 		"note": "Read online 2026-12-22. URL reproduces the report's archIves capitalization verbatim."
 	},
 	{
-		"id": "anglican-communion-reason",
+		"id": "fulcrum-anglican-theology",
 		"kind": "online",
-		"who": "Anglican Communion Office",
-		"title": "The Role of Scripture, Tradition and Reason",
-		"url": "https://www.anglicancommunion.org/the-role-of-scripture-tradition-reason/",
-		"expect": "Scripture",
-		"note": "Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
-		"skipUrlCheck": true
+		"who": "Fulcrum Anglican",
+		"title": "Doing Anglican Theology (2007)",
+		"url": "https://www.fulcrum-anglican.org.uk/articles/doing-anglican-theology/",
+		"expect": "equilateral triangle",
+		"note": "Read 2026-12-22."
 	},
 	{
 		"id": "wesleyan-quadrilateral",
@@ -3125,14 +3120,12 @@
 		"note": "Read online 2026-12-22."
 	},
 	{
-		"id": "ag-pentecostalism",
+		"id": "ag-fundamental-truths",
 		"kind": "online",
-		"who": "Assemblies of God News",
-		"title": "What Is Pentecostalism? (2020)",
-		"url": "https://news.ag.org/en/articles/spiritual%20life/2020/09/what%20is%20pentecostalism",
-		"expect": "Pentecostalism",
-		"note": "Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
-		"skipUrlCheck": true
+		"who": "Assemblies of God",
+		"title": "Statement of Fundamental Truths",
+		"url": "https://ag.org/-/media/AGORGV2/Beliefs/Fundamental-Truths/Statement-of-Fundamental-Truths.pdf",
+		"note": "PDF read 2026-12-22."
 	},
 	{
 		"id": "mwc-convictions",

@@ -68,7 +68,7 @@ See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authori
 
 **The seventeenth century.** Under the Stuart kings, the tensions within the church and between the king and Parliament contributed to the English Civil Wars of the 1640s. Episcopacy and the Prayer Book were abolished during the Commonwealth, and a number of Protestant groups, such as [Baptists](/denominations-and-traditions/baptist-traditions/) and Quakers, grew. The monarchy and the Church of England were restored in 1660, and the Act of Uniformity of 1662 led to the removal of about two thousand ministers who would not conform, who became the first generation of the Nonconformists, or Dissenters. The Toleration Act of 1689 gave limited freedom of worship to most Protestant dissenters.[^macculloch-reformation][^gonzalez-sc2]
 
-**The spread of the Church of England.** Anglican missionary work spread with European exploration and colonial expansion. After the American Revolution, the Episcopal Church was organized in the United States, setting a precedent for autonomous churches; the Anglican Communion is now a global family of such churches, linked by shared history and the see of Canterbury.[^anglican-communion-history] See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
+**The spread of the Church of England.** Anglican missionary work spread with European exploration and colonial expansion. After the American Revolution, the Episcopal Church was organized in the United States, setting a precedent for autonomous churches; the Anglican Communion is now a global family of such churches, linked by shared history and the see of Canterbury.[^odcc][^anglican-communion-history] See [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) and [Protestant Christianity](/denominations-and-traditions/protestant-christianity/).
 
 **Memory.** The English Reformation has been remembered differently by Anglicans, Catholics, Puritans, and Nonconformists. The Catholic view stresses the loss of the monasteries and the suffering of the recusants, the Anglican view the creation of a national church, and the Puritan view the unfinished work of reform.[^duffy-altars]
 
@@ -101,6 +101,7 @@ Historians agree that the English Reformation began with a question of authority
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - Duffy, Eamon. *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580*. New Haven: Yale University Press, 1992.
 - Haigh, Christopher. *English Reformations: Religion, Politics, and Society under the Tudors*. Oxford: Clarendon Press, 1993.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **General and doctrinal**
 
@@ -118,3 +119,4 @@ Historians agree that the English Reformation began with a question of authority
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 [^anglican-communion-history]: Anglican Communion. [*History of Anglicanism*](https://www.anglicancommunion.org/history-of-anglicanism/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
