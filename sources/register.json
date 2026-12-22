@@ -3714,5 +3714,15 @@
 		"url": "https://wcrc.eu/about/history/detail-timeline/",
 		"expect": "Grand Rapids",
 		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "chute-baptist-story",
+		"kind": "book",
+		"who": "Chute, Anthony L., Nathan A. Finn, and Michael A. G. Haykin",
+		"title": "The Baptist Story: From English Sect to Global Movement",
+		"publisher": "B&H Academic",
+		"year": "2015",
+		"isbn": "9781433673757",
+		"note": "Written by Southern Baptist historians. In Jonathan's Calibre library; passages read 2026-12-22."
 	}
 ]
