@@ -49,7 +49,7 @@ Theology presupposes that God can be known, and most of the tradition holds that
 >
 > Hebrews 1:1-2 (BSB)
 
-[John Calvin](/historical-figures-and-councils/john-calvin/) (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.[^calvin-inst-wjk]
+[John Calvin](/historical-figures-and-councils/john-calvin/) (sixteenth century) began his *Institutes of the Christian Religion* by tying theology to self-knowledge: "Our wisdom, in so far as it ought to be deemed true and solid Wisdom, consists almost entirely of two parts: the knowledge of God and of ourselves" (*Institutes* 1.1.1, in Henry Beveridge's translation). Many theologians outside the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition would put it differently, but the link between knowing God and understanding the human condition recurs throughout the field.[^calvin-inst-ccel]
 
 ### The main topics
 
@@ -89,15 +89,6 @@ Disagreements in theology are often about authority and method before they are a
 4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that the social location of the theologian shapes the questions asked and the answers heard, and that this should be acknowledged openly. Other theologians worry that this risks letting a particular context control the message, and they stress the continuity of the church's teaching across contexts.
 
 A reader should keep these disagreements in view when using this encyclopedia. The article on each doctrine sets out the main positions in the terms their own adherents use.
-
-### Disputed questions
-
-1. **How are Scripture, tradition, and the church's teaching authority related?** Catholic theology holds that the Magisterium interprets Scripture and tradition together. Orthodox theology locates authority in the whole church, above all in the ecumenical councils and the Fathers, and many Protestant traditions hold that Scripture is the final authority with creeds and confessions subordinate to it.
-2. **Which councils and creeds are binding?** Churches that accept the first seven ecumenical councils, the first three, or only the early creeds give different weights to later developments.
-3. **How much can reason and philosophy contribute?** Some theologians draw heavily on philosophical categories, as Aquinas did with Aristotle. Others, among them Karl Barth, argue that theology should take its form chiefly from God's self-revelation in Christ and be wary of fitting it into an independent philosophical system.
-4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that social location shapes the questions asked and should be acknowledged openly. Other theologians worry that this lets a particular context control the message.
-5. **How should theology be understood?** In the Eastern Christian tradition the word has often meant participation in the knowledge of God through prayer and worship. In the Latin West it came to mean an organized body of teaching studied in the universities, and modern universities add a third sense: an academic field studied by believers and non-believers alike.
-6. **Whom is theology for?** Many hold that it serves chiefly the church, in its worship, teaching, and mission. Others stress that it also speaks to the university and to public life, and so must give reasons that outsiders can weigh. Many theologians try to do both.
 
 ## Historical Context
 
@@ -170,7 +161,7 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^anselm-proslogium]: Anselm of Canterbury. Proslogium (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook).
-[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^calvin-inst-ccel]: Calvin, John. *Institutes of the Christian Religion*. Christian Classics Ethereal Library.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
