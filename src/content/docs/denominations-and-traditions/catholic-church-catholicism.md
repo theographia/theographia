@@ -14,7 +14,7 @@ Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-
 
 ### Names
 
-The church usually calls itself the Catholic Church. The word *catholic* means "universal," in the sense of "according to the totality" or "in keeping with the whole."[^ccc] "Roman Catholic" is a common but imprecise name for the Latin Church: the Catholic Church also includes Eastern Catholic churches with their own liturgical and legal traditions, which are not Roman in rite.[^usccb-ecclesial-terms]
+The church usually calls itself the Catholic Church. The word *catholic* means "universal," in the sense of "according to the totality" or "in keeping with the whole."[^ccc] "Roman Catholic" is the name often used by others, especially in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, among them many [Anglicans](/denominations-and-traditions/anglican-communion/). Some Catholics object to it when it is taken to mean that theirs is only one kind of Catholicism among several.[^cathen-roman-catholic] Others avoid it because the church also includes Eastern Catholic churches, with their own liturgical and legal traditions, that are not Roman in rite.[^usccb-ecclesial-terms]
 
 ### How the church understands itself
 
@@ -170,3 +170,4 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 [^usccb-ecclesial-terms]: United States Conference of Catholic Bishops. [Ecclesial Terms (glossary for journalists)](https://www.usccb.org/resources/ecclesialTermsJune.pdf).
 [^vatican-holy-see-general]: Holy See. [Holy See — State of Vatican City: General Information](https://www.vatican.va/roman_curia/secretariat_state/documents/informazione_generale/sp_ss_scv_info-generale_en.html).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^cathen-roman-catholic]: [Roman Catholic](https://www.newadvent.org/cathen/13121a.htm). *The Catholic Encyclopedia*.

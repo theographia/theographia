@@ -48,7 +48,7 @@ The Eastern Orthodox churches do not accept any council after the seventh as ecu
 
 ### The later councils of the West
 
-The Catholic Church counts as ecumenical a further fourteen councils, from the Fourth Council of Constantinople (869-870) to the Second Vatican Council (1962-1965).[^ewtn-21-councils] Among them are the four Lateran councils of the twelfth and thirteenth centuries, the Councils of Lyon (1245 and 1274) and Vienne (1311-1312), and the Council of Constance (1414-1418), which ended the Western Schism of rival popes. The Council of Basel-Ferrara-Florence (1431-1445) attempted reunion with the Orthodox; Ware writes that the decrees of Florence were never accepted by more than a minute fraction of the Byzantine clergy and people.[^ware-orthodox] The Fifth Lateran Council (1512-1517) was followed by the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563), which responded to the [Protestant Reformation](/church-history/protestant-reformation/). The First Vatican Council (1869-1870) defined papal infallibility, and the Second Vatican Council (1962-1965) addressed the role of the church in the modern world and renewed the liturgy.[^ewtn-21-councils]
+The Catholic Church counts as ecumenical a further fourteen councils, from the Fourth Council of Constantinople (869-870) to the Second Vatican Council (1962-1965).[^ewtn-21-councils] Among them are the four Lateran councils of the twelfth and thirteenth centuries, the fourth of which (1215) issued a statement on the Eucharist and required annual confession,[^odcc] the Councils of Lyon (1245 and 1274) and Vienne (1311-1312), and the Council of Constance (1414-1418), which ended the Western Schism of rival popes. The Council of Basel-Ferrara-Florence (1431-1445) attempted reunion with the Orthodox; Ware writes that the decrees of Florence were never accepted by more than a minute fraction of the Byzantine clergy and people.[^ware-orthodox] The Fifth Lateran Council (1512-1517) was followed by the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563), which responded to the [Protestant Reformation](/church-history/protestant-reformation/). The First Vatican Council (1869-1870) defined papal infallibility, and the Second Vatican Council (1962-1965) addressed the role of the church in the modern world and renewed the liturgy.[^ewtn-21-councils]
 
 ### Authority and reception
 
@@ -107,6 +107,7 @@ The churches agree that the early councils produced the statements of faith on w
 - Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). A nineteenth-century work, useful for texts and not for current scholarship.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **History**
 
@@ -141,3 +142,4 @@ The churches agree that the early councils produced the statements of faith on w
 [^britannica-christianity-heresy]: Encyclopaedia Britannica. "Christianity: Aversion of Heresy — The Establishment of Orthodoxy." https://www.britannica.com/topic/Christianity/Aversion-of-heresy-the-establishment-of-orthodoxy
 [^britannica-nestorius]: Encyclopaedia Britannica. "Nestorius." https://www.britannica.com/biography/Nestorius
 [^britannica-eutyches]: Encyclopaedia Britannica. "Eutyches." https://www.britannica.com/topic/Eutyches
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

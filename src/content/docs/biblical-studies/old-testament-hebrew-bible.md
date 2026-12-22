@@ -127,8 +127,8 @@ Jews and Christians share the same writings, and both traditions agree that the 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
-[^bibleodyssey-three-canons]: Bible Odyssey (Society of Biblical Literature). *Three Biblical Canons*. https://www.bibleodyssey.org/articles/three-biblical-canons/
-[^cathen-scripture]: Catholic Encyclopedia. *Scripture*. https://www.newadvent.org/cathen/13635b.htm
-[^bibleodyssey-septuagint]: Bible Odyssey (Society of Biblical Literature). *What Is the Septuagint?*. https://www.bibleodyssey.org/articles/what-is-the-septuagint/
-[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/
+[^bibleodyssey-three-canons]: Bible Odyssey (Society of Biblical Literature). [*Three Biblical Canons*](https://www.bibleodyssey.org/articles/three-biblical-canons/).
+[^cathen-scripture]: Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
+[^bibleodyssey-septuagint]: Bible Odyssey (Society of Biblical Literature). [*What Is the Septuagint?*](https://www.bibleodyssey.org/articles/what-is-the-septuagint/).
+[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

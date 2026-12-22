@@ -66,7 +66,7 @@ The Latin churches added the words *Filioque*, "and the Son," to the statement t
 
 ### The Athanasian Creed and the Definition of Chalcedon
 
-The Athanasian Creed, also called by its opening words *Quicunque vult*, is named after Athanasius of Alexandria, but historians do not think he wrote it. It was composed in Latin and used in the Western churches, and theories of its origin and date differ. It is an exposition of the doctrine of the Trinity and of the Incarnation.[^schaff-herzog-athanasian]
+The Athanasian Creed, also called by its opening words *Quicunque vult*, is named after Athanasius of Alexandria, but historians do not think he wrote it. It was composed in Latin, probably in the fifth or sixth century, and it is used in the Western churches.[^odcc][^schaff-herzog-athanasian] It sets out the doctrine of the Trinity and of the person of Christ in a form that is more detailed than the Nicene Creed.
 
 The Definition of Chalcedon (451) is a statement of the faith about Christ rather than a creed in the liturgical sense. It confirmed the creeds of Nicaea and Constantinople and taught that Christ is one person in two natures, as discussed in the article on [Christology](/systematic-theology/christology/). The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches did not accept Chalcedon, and the churches therefore differ on how far the list of authoritative statements extends.
 

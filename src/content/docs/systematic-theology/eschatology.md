@@ -86,7 +86,7 @@ Beyond the millennium, Christians disagree about how Daniel and Revelation relat
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of [Augustine](/historical-figures-and-councils/augustine-of-hippo/), the amillennial reading became general in the West.[^kelly-ecd]
 
-**Purgatory and judgment.** The belief in purgatory presupposes a special judgment for each individual at once after death, and purgatory ceases with the Last Judgment, at which the resurrected are assigned either to eternal life or to eternal damnation.[^britannica-christianity-afterlife]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc][^britannica-christianity-afterlife]
 
 **The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^book-of-concord]
 

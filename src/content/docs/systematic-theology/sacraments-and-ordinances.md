@@ -38,7 +38,7 @@ The [Gospels](/biblical-studies/the-four-gospels/) of Matthew, Mark, and Luke al
 
 ### What a sacrament is
 
-A definition derived from [Augustine](/historical-figures-and-councils/augustine-of-hippo/) describes a sacrament as an outward sign of inward [grace](/systematic-theology/grace/), instituted by Christ for our sanctification. Peter Lombard's twelfth-century definition likewise called it an outward sign of inward grace that bears its image and is its cause. Catholic teaching holds that the sacraments do not merely signify grace but, by divine institution, cause it; other churches differ over the nature and effect of the signs.[^cathen-sacraments]
+[Augustine](/historical-figures-and-councils/augustine-of-hippo/) described a sacrament as a visible sign of an invisible [grace](/systematic-theology/grace/), and the Western tradition has used a form of this definition ever since.[^odcc] The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.[^cathen-sacraments]
 
 ### The number of sacraments
 
@@ -96,7 +96,7 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 **The Reformation.** The Reformers questioned the sacramental system of the medieval church. [Luther](/historical-figures-and-councils/martin-luther/) reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.[^macculloch-history][^calvin-inst-wjk]
 
-**The modern period.** Ecumenical discussion included *Baptism, Eucharist and Ministry* (BEM), approved in 1982, which explored common ground on the sacraments and church leadership and was sent to churches and councils worldwide for their responses, as a basis for further dialogue.[^wcc-bem-tanner]
+**The modern period.** The liturgical movement sought to restore the people's active part in worship, and in the Catholic Church frequent communion was encouraged from the time of Pope Pius X.[^odcc] Ecumenical discussion included *Baptism, Eucharist and Ministry* (BEM), approved in 1982, which explored common ground on the sacraments and church leadership and was sent to churches and councils worldwide for their responses, as a basis for further dialogue.[^wcc-bem-tanner]
 
 ## Key Scripture References
 

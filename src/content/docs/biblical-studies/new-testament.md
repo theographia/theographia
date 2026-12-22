@@ -130,5 +130,5 @@ Christians and scholars agree that the New Testament is a collection of twenty-s
 [^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
-[^bibleodyssey-synoptic]: Bible Odyssey (Society of Biblical Literature). *Did the Authors of the Canonical Gospels Know Each Other?*. https://www.bibleodyssey.org/articles/did-the-authors-of-the-canonical-gospels-know-each-other/
-[^bibleodyssey-nt-religious-text]: Bible Odyssey (Society of Biblical Literature). *In What Ways Is the New Testament a "Religious Text"?*. https://www.bibleodyssey.org/articles/in-what-ways-is-the-new-testament-a-religious-text/
+[^bibleodyssey-synoptic]: Bible Odyssey (Society of Biblical Literature). [*Did the Authors of the Canonical Gospels Know Each Other?*](https://www.bibleodyssey.org/articles/did-the-authors-of-the-canonical-gospels-know-each-other/).
+[^bibleodyssey-nt-religious-text]: Bible Odyssey (Society of Biblical Literature). [*In What Ways Is the New Testament a "Religious Text"?*](https://www.bibleodyssey.org/articles/in-what-ways-is-the-new-testament-a-religious-text/).

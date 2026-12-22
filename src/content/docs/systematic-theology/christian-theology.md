@@ -100,7 +100,7 @@ A reader should keep these disagreements in view when using this encyclopedia. T
 
 **The Reformation and its aftermath.** In the sixteenth century, [Martin Luther](/historical-figures-and-councils/martin-luther/), John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.[^odcc][^gonzalez-sc2]
 
-**The modern period.** The physical and human sciences have compelled the rethinking of certain Christian doctrines. Friedrich Schleiermacher was among the theologians who sought to reformulate traditional beliefs so as to connect with modern consciousness, while Karl Barth was among those who defended the traditional formulations; Barth's *Church Dogmatics* (1932–67) rejected the identification of God with religious self-consciousness.[^britannica-christianity-modern][^britannica-barth] Liberation theologians and feminist theologians have also reshaped modern Christian thought.[^britannica-christianity-modern]
+**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches.[^odcc] In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.
 
 ## Key Scripture References
 
@@ -172,6 +172,4 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
-[^britannica-christianity-modern]: Encyclopaedia Britannica. ["Christianity: Other Influences."](https://www.britannica.com/topic/Christianity/Other-influences)
-[^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -14,7 +14,7 @@ Jews and Christians read these covenants differently. For Judaism the covenant a
 
 ### The language of covenant
 
-The Hebrew *berit* is usually translated ‘covenant.’ It is used of formal agreements and of the relationship that God establishes with people, as with Abraham and at Sinai.[^bibleodyssey-covenant] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
+The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people.[^bibleodyssey-covenant] The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the Latin translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
 
 Several features recur in the biblical covenants, though not every covenant has all of them.
 
@@ -153,6 +153,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 - Dumbrell, William J. *Covenant and Creation: A Theology of the Old Testament Covenants*. Eugene, OR: Wipf & Stock, 2009.
 - Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford: Oxford University Press, 2014.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **The Torah and the prophets**
 
@@ -198,4 +199,5 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^encyclopedia-covenant]: Encyclopedia.com. [Covenant](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant).
 [^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
-[^bibleodyssey-covenant]: Bible Odyssey (Society of Biblical Literature). *Covenant in the Hebrew Bible*. https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/
+[^bibleodyssey-covenant]: Bible Odyssey (Society of Biblical Literature). [*Covenant in the Hebrew Bible*](https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

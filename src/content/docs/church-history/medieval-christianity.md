@@ -48,13 +48,13 @@ The [early church](/church-history/early-christianity-first-third-centuries/) in
 >
 > Acts 4:32 (BSB)
 
-Reform movements arose repeatedly in Western monasticism, among them the Cistercians, established at Cîteaux in 1098 to restore literal observance of the Rule of St Benedict. The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.[^cathen-cistercians]
+Benedict of Nursia wrote a Rule for monks in the sixth century, which became the standard rule in the West. It organized the life of a monastery around common prayer, work, and study, under an abbot. Monasteries were centers of prayer, learning, and agriculture, and the copying of manuscripts was a work often done by monks. Reform movements arose repeatedly, among them the abbey of Cluny, founded in 910, and the Cistercians, who began at Cîteaux in 1098. In the thirteenth century, the mendicant orders, the Franciscans and the Dominicans, founded by [Francis of Assisi](/historical-figures-and-councils/francis-of-assisi/) and Dominic, took a new form of religious life in the towns, based on poverty, preaching, and study. Religious women also lived in convents, and some, such as Hildegard of Bingen in the twelfth century, were important writers and leaders.[^odcc][^cathen-cistercians] The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.
 
 ### The papacy and the reform of the church
 
 The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.[^macculloch-history][^odcc]
 
-The church in the West developed a body of law, called canon law; Gratian's *Decretum* in the mid-twelfth century was its first scientific treatise, and canon law was taught at Bologna and other universities.[^cathen-canon-law]
+The church in the West developed a body of law, called canon law, and a large administration.[^odcc] Gratian's *Decretum*, compiled in the mid-twelfth century, became the foundation of its study.[^cathen-canon-law] The church was a major landowner and its bishops and abbots were often also political rulers. Many in the church criticized its wealth and worldliness, and the demand for reform recurs throughout the period.
 
 ### The Christian East
 
@@ -72,7 +72,7 @@ The Greek and Latin churches had long differed in language, in culture, in the c
 
 ### Scholastic theology and learning
 
-Medieval theology was transformed in the twelfth and thirteenth centuries by the rise of the universities. Commentary and glosses were central to teaching, Peter Lombard's *Sentences* became a standard theology text, and translations of Aristotle into Latin transformed university syllabuses.[^sep-medieval-philosophy]
+Medieval theology began in the monastic and cathedral schools and was transformed in the twelfth and thirteenth centuries by the rise of the universities, at Paris, Bologna, Oxford, and elsewhere. The method called scholasticism sought to set out the faith in orderly argument, using the logic of Aristotle, whose works became available in Latin in this period. Anselm of Canterbury (died 1109) gave arguments for the existence of God and for the [incarnation](/systematic-theology/incarnation/), as discussed in the article on the Incarnation. Peter Abelard (died 1142) was a brilliant and controversial teacher of logic and theology. Peter Lombard compiled the *Sentences* in the twelfth century, which became the standard textbook for theology for centuries. Thomas Aquinas (died 1274), a Dominican, wrote the *Summa Theologica*, an influential work of medieval theology. Bonaventure, Duns Scotus, and William of Ockham gave other directions to scholastic thought. Scholastic theologians discussed the sacraments, as described in the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/), as well as [grace](/systematic-theology/grace/), the nature of God, and the destiny of the soul, and the church's teaching on purgatory, indulgences (grants of remission of the penalties due for [sins](/systematic-theology/sin/) already forgiven), and penance became more precise in this period. The language of the church and of learning in the West was Latin.[^odcc][^sep-medieval-philosophy]
 
 The Middle Ages also produced a rich mystical tradition, including Bernard of Clairvaux in the twelfth century, and later Meister Eckhart, Catherine of Siena, and Julian of Norwich, as the planned article on Medieval Mysticism describes. Art and architecture, in the Romanesque and Gothic cathedrals, and in poetry such as Dante's *Divine Comedy*, expressed the Christian vision of the world.
 
@@ -149,7 +149,7 @@ Historians agree that in this period Christianity became the common religion of 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
-[^cathen-cistercians]: Catholic Encyclopedia. *Cistercians*. https://www.newadvent.org/cathen/03780c.htm
-[^cathen-canon-law]: Catholic Encyclopedia. *Canon Law*. https://www.newadvent.org/cathen/09056a.htm
-[^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. *Medieval Philosophy*. https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/
+[^cathen-cistercians]: Catholic Encyclopedia. [*Cistercians*](https://www.newadvent.org/cathen/03780c.htm).
+[^cathen-canon-law]: Catholic Encyclopedia. [*Canon Law*](https://www.newadvent.org/cathen/09056a.htm).
+[^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

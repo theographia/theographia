@@ -73,7 +73,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 ## Historical Context
 
-**The ancient world.** Greek philosophy used *pronoia* for providence or foresight. The Epicureans explicitly denied providence, while the Stoics opposed them and argued for providence from the adaptation of means to ends in nature, though they did not clearly distinguish God, nature, force, and fate. In Gnostic theories, by contrast, the world was shut off from the supreme god, who had nothing directly to do with human affairs.[^cathen-divine-providence]
+**The ancient world.** Greek philosophy used *pronoia* for providence or foresight. The Epicureans explicitly denied providence, while the Stoics opposed them and argued for providence from the adaptation of means to ends in nature, though they did not clearly distinguish God, nature, force, and fate. In Gnostic theories, by contrast, the world was shut off from the supreme god, who had nothing directly to do with human affairs.[^cathen-divine-providence] Early Christian writers set the language of providence within the biblical account of a personal Creator. Irenaeus answered the Gnostics by insisting on God's complete self-sufficiency and perfection.[^odcc]
 
 **The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the [Middle Ages](/church-history/medieval-christianity/).[^kelly-ecd][^cathen-boethius]
 
@@ -81,7 +81,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk][^erickson-ct]
 
-**The modern period.** Deism stressed natural religion and knowledge of God by reason, rejecting knowledge through revelation; later theologians often represented it as belief in a creator who then withdrew from the world, though few historical Deists accepted so stark a view.[^britannica-deism] On 1 November 1755, with Lisbon's churches crowded for All Saints' Day, an earthquake devastated the city and about 60,000 lives were lost; the shock left its mark on the thinking of generations to come.[^britannica-lisbon] The problem of evil remains a central question for the doctrine: if all things occur under God's providential guidance, what good could justify such suffering as the Holocaust?[^sep-divine-providence]
+**The modern period.** Deism stressed natural religion and knowledge of God by reason, rejecting knowledge through revelation; later theologians often represented it as belief in a creator who then withdrew from the world, though few historical Deists accepted so stark a view.[^britannica-deism] On 1 November 1755, with Lisbon's churches crowded for All Saints' Day, an earthquake devastated the city and about 60,000 lives were lost; the shock left its mark on the thinking of generations to come.[^britannica-lisbon] The problem of evil remains a central question for the doctrine: if all things occur under God's providential guidance, what good could justify such suffering as the Holocaust?[^sep-divine-providence] Process theology, a twentieth-century movement, answers by holding that God is himself in process of development through his relation to a changing world.[^odcc]
 
 ## Key Scripture References
 
@@ -113,6 +113,7 @@ All the major traditions confess that God sustains the world and guides it towar
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -151,3 +152,4 @@ All the major traditions confess that God sustains the world and guides it towar
 [^britannica-lisbon]: Encyclopaedia Britannica. [Lisbon](https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city).
 [^cathen-divine-providence]: [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
 [^sep-divine-providence]: McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

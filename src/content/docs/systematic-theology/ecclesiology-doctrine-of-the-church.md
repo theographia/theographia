@@ -36,7 +36,7 @@ The first letter of Peter applies to the church the language used of Israel (1 P
 
 ### The marks of the church
 
-The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) confesses belief in one, holy, catholic, and apostolic church. The four marks are unity, holiness, catholicity, and apostolicity.[^lumen-gentium]
+The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.[^odcc]
 
 - **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.[^ccc]
 - **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the [early church](/church-history/early-christianity-first-third-centuries/), and later movements, held that the church must be a community of the pure. A major tradition, especially after Augustine's controversy with the Donatists, a North African group that tied the validity of the sacraments to the holiness of the minister, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.
@@ -45,7 +45,7 @@ The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) confesses b
 
 ### Ministry, order, and authority
 
-The New Testament mentions apostles, elders or presbyters, overseers or bishops, deacons, and others, and scholars debate how the offices developed in the first and second centuries. In the earliest churches "bishop" and "presbyter" named the same office; the development was gradual and uneven, and by the end of the second century the pattern of one bishop with a college of presbyters and a band of deacons had become general.[^lindsay-early-church]
+The New Testament mentions apostles, elders or presbyters, overseers or bishops, deacons, and others, and scholars debate how the offices developed in the first and second centuries. In the earliest churches "bishop" and "presbyter" named the same office; the development was gradual and uneven, and by the end of the second century the pattern of one bishop with a college of presbyters and a band of deacons had become general.[^lindsay-early-church] The churches now fall into three broad patterns.
 
 - **Episcopal.** Authority is held by bishops, who are regarded as successors of the apostles. This is the pattern of the Catholic, Orthodox, and Anglican churches, and of some Lutheran churches. The Catholic Church teaches that the bishop of Rome has a primacy of jurisdiction over the whole church, which the Orthodox churches do not accept, who give the bishop of Rome at most a primacy of honor.[^ccc][^ware-orthodox]
 - **[Presbyterian](/denominations-and-traditions/reformed-christianity/).** Authority is held by elders in representative assemblies, as in the Reformed and Presbyterian churches.
@@ -63,7 +63,7 @@ Many Protestant churches in [the Reformation](/church-history/protestant-reforma
 
 ### Visible and invisible church
 
-The Second Vatican Council taught that the church of Christ subsists in the Catholic Church, while recognizing many elements of sanctification and truth outside its visible structure,[^lumen-gentium] and described other baptized Christians as in a certain, though imperfect, communion with it.[^unitatis-redintegratio]
+[Augustine](/historical-figures-and-councils/augustine-of-hippo/) and many later writers distinguished between the church as it appears, including both true and false believers, and the company of those who are truly God's. The Reformers used this distinction, speaking of an invisible church known only to God, though they did not mean that the church is merely invisible.[^odcc] The Catholic and Orthodox churches generally place greater weight on the visible, institutional church as the body in which the Spirit works. The Second Vatican Council taught that the church of Christ is found in its fullness in the Catholic Church while recognizing elements of sanctification and truth outside its visible bounds, and described other baptized Christians as in a certain, though imperfect, communion with it. Theologians continue to discuss how the Council's wording on this point should be read.[^lumen-gentium][^unitatis-redintegratio]
 
 ### Mission and the church's purpose
 
@@ -111,6 +111,7 @@ The traditions agree that the church belongs to Christ, is called together by th
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -145,3 +146,4 @@ The traditions agree that the church belongs to Christ, is called together by th
 [^lumen-gentium]: Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (Dogmatic Constitution on the Church, 1964), section 8.
 [^lindsay-early-church]: Lindsay, Thomas M. [*Church and the Ministry in the Early Centuries*](https://ccel.org/ccel/lindsay/early_church/early_church.xiii.html), appendix. Christian Classics Ethereal Library.
 [^unitatis-redintegratio]: Second Vatican Council. [*Unitatis Redintegratio*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) (Decree on Ecumenism, 1964), section 3.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
