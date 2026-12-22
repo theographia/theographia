@@ -22,7 +22,7 @@ Foxe tells the famous story that a visiting cleric said, "We were better to be w
 
 Tyndale went to Germany in 1524 and produced a translation of the New Testament from the Greek text of Erasmus, with reference to Erasmus's Latin version, the Latin Vulgate, and Luther's German New Testament. The first printing, begun at Cologne in 1525, was interrupted by opponents, but a complete edition appeared at Worms in 1526. It was the first printed English New Testament and the first made from Greek rather than from the Latin Vulgate; the earlier Wycliffite versions of the fourteenth century were manuscript translations from Latin.[^daniell-tyndale][^odcc][^haigh-english]
 
-Tyndale revised the New Testament in 1534 and translated the [Pentateuch](/biblical-studies/pentateuch-torah/), printed in 1530, from the Hebrew. He also translated Jonah and the historical books from Joshua through 2 Chronicles, unpublished at his death and later printed in Matthew's Bible (1537). His renderings were plain, direct, and often memorable. He chose "congregation" for the Greek *ekklēsia* rather than "church," "love" rather than "charity," "repent" rather than "do penance," and "elder" or "senior" rather than "priest." These choices were linguistic, but they also carried theological weight, because they detached biblical vocabulary from Latin terms tied to the claims and practices of the [medieval church](/church-history/medieval-christianity/). His work was not a paraphrase; it aimed at a literal rendering ordinary people could understand.[^daniell-tyndale][^tyndale-obedience][^odcc]
+Tyndale revised the New Testament in 1534 and translated the [Pentateuch](/biblical-studies/pentateuch-torah/), printed in 1530, from the Hebrew. He published a translation of Jonah in 1531. His version of the historical books from Joshua through 2 Chronicles was unpublished at his death and was later printed in Matthew's Bible (1537). His renderings were plain, direct, and often memorable. He chose "congregation" for the Greek *ekklēsia* rather than "church," "love" rather than "charity," "repent" rather than "do penance," and "elder" or "senior" rather than "priest." These choices were linguistic, but they also carried theological weight, because they detached biblical vocabulary from Latin terms tied to the claims and practices of the [medieval church](/church-history/medieval-christianity/). His work was not a paraphrase; it aimed at a literal rendering ordinary people could understand.[^daniell-tyndale][^tyndale-obedience][^odcc]
 
 ### Scripture, salvation, and reform
 
@@ -38,7 +38,7 @@ The example of the Bereans, who tested teaching against Scripture, became a favo
 
 “Now the Bereans were more noble-minded than the Thessalonians, for they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true.” (Acts 17:11, BSB)
 
-And Jesus's answer to the tempter expressed the sufficiency of God's word for Tyndale's program:
+Jesus's answer to the tempter likewise speaks of life sustained by God's word:
 
 [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’” (Matthew 4:4, BSB)
 

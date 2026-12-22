@@ -8,7 +8,7 @@ id: "THG-0658"
 
 In July 1415 a Czech priest stood before the Council of Constance, refused to recant, and was burned outside the city walls. Within a generation his followers had defied crusades and made his memory a banner for reform in Bohemia. Jan Hus (c. 1369-1415) was a Bohemian priest, preacher at the Bethlehem Chapel in Prague, and master of the University of Prague. He attacked clerical wealth and corruption, appealed to [Scripture](/systematic-theology/scripture-and-its-authority/) and Christ against abuse of papal power, and was condemned as a heretic. His teaching anticipated some concerns of the [Protestant Reformation](/church-history/protestant-reformation/) but was not identical with it; he retained [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching on the [Eucharist](/systematic-theology/sacraments-and-ordinances/) and did not found a separate church.
 
-The Catholic Church (Catholicism) has not reversed the council's verdict, while many [Protestants](/denominations-and-traditions/protestant-christianity/) honor Hus as a forerunner of reform and Czechs as a national hero. This article builds on [Medieval Christianity](/church-history/medieval-christianity/) and sets out his teaching, trial, and legacy.[^fudge-hus][^odcc][^hus-letters]
+The Catholic Church (Catholicism) has expressed regret for his death without formally reversing the council's verdict, while many [Protestants](/denominations-and-traditions/protestant-christianity/) honor Hus as a forerunner of reform and Czechs as a national hero. This article builds on [Medieval Christianity](/church-history/medieval-christianity/) and sets out his teaching, trial, and legacy.[^fudge-hus][^odcc][^hus-letters]
 
 ## Core Concepts
 
@@ -20,7 +20,7 @@ Hus left a substantial body of writing: Latin treatises such as *On the Church* 
 
 Hus's most controversial teaching concerned [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Following the English reformer John Wyclif, he argued that the true church is the whole company of the predestined, known fully only to God, and that Christ alone is its head. The visible church contains both good and bad; a pope or bishop who lives contrary to Christ may not belong to the true church at all, however valid his office may appear. Hus did not deny the papal office as such, but he held that pope and cardinals could err and that obedience was owed to them only when their commands agreed with the law of Christ. In 1412 he appealed from the pope to Christ as supreme judge.[^fudge-hus][^odcc][^macculloch-reformation]
 
-This appeal to God above human authority is central to his case and to his later reputation:
+His appeal to God above human authority may be set beside the words of the apostles:
 
 But Peter and the other apostles replied, “We must obey God rather than men” (Acts 5:29, BSB).
 
@@ -38,7 +38,7 @@ At Constance he was accused of holding Wyclif's teaching that the substance of b
 
 ### The Eucharist and the chalice
 
-On the Eucharist, Hus remained a Catholic traditionalist. He affirmed transubstantiation, the conversion of the bread and wine into Christ's body and blood, and accepted communion in one kind for the laity, usual in the Latin West. He did not make the cup for the laity the center of his program. His followers, above all the Prague preacher Jakoubek of Stříbro, introduced communion under both kinds in 1414, while Hus was already on his way to Constance, and he initially urged them to wait. From prison in June 1415, after the Council had condemned the lay chalice, he urged a priest not to oppose the cup of the Lord. The chalice became the Hussite emblem chiefly after his death.[^fudge-hus][^lindberg-european]
+On the Eucharist, Hus remained a Catholic traditionalist. He affirmed transubstantiation, the conversion of the bread and wine into Christ's body and blood, and accepted communion in one kind for the laity, usual in the Latin West. He did not make the cup for the laity the center of his program. His followers, above all the Prague preacher Jakoubek of Stříbro, introduced communion under both kinds in 1414, while Hus was already on his way to Constance. From prison in June 1415, after the Council had condemned the lay chalice, he urged a priest not to oppose the cup of the Lord. The chalice became the Hussite emblem chiefly after his death.[^fudge-hus][^lindberg-european]
 
 The biblical text at the center of that later dispute was the account of the Last Supper:
 
@@ -50,7 +50,7 @@ The biblical text at the center of that later dispute was the account of the Las
 
 At Constance, Hus refused to recant the articles extracted from his books unless his errors were shown to him from Scripture and reason. He complained that the articles were distorted, that witnesses testified falsely, and that he was asked to abjure opinions he had never held. In a letter of 21 June 1415, shortly before his death, he wrote: "I refuse to confess that the articles which have been extracted in their proper sense are erroneous, and I refuse to abjure those which have been laid to my charge by false witnesses".[^hus-letters][^fudge-hus][^odcc]
 
-Catholics have traditionally regarded the Council of Constance as an ecumenical council that rightly condemned Hus, and the [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/) has not overturned its verdict. Modern Catholic historians, however, often acknowledge the abuses Hus attacked and the seriousness of his religious concerns, while still judging some of his ecclesiology contrary to Catholic faith. Protestants, especially [Lutherans](/denominations-and-traditions/lutheran-christianity/), have honored him as a witness to truth and a forerunner of reform. At the Leipzig Disputation of 1519, Martin Luther was forced to concede that some articles condemned with Hus were Christian and evangelical; he later said that he and his friends were Hussites without knowing it. This did not make Hus a Lutheran; Luther himself said Hus had attacked the life of the church more than its doctrine.[^fudge-hus][^odcc][^lindberg-european][^macculloch-reformation]
+Catholics have traditionally regarded the Council of Constance as an ecumenical council that rightly condemned Hus, and the [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/) has not overturned its verdict. Modern Catholic historians, however, often acknowledge the abuses Hus attacked and the seriousness of his religious concerns, while still judging some of his ecclesiology contrary to Catholic faith. Protestants, especially [Lutherans](/denominations-and-traditions/lutheran-christianity/), have honored him as a witness to truth and a forerunner of reform. At the Leipzig Disputation of 1519, Martin Luther maintained that some articles condemned with Hus were Christian and evangelical; he later said that he and his friends were Hussites without knowing it. In 1999 Pope John Paul II expressed "deep regret for the cruel death inflicted on John Hus," without declaring him free of doctrinal error.[^jp2-hus] This did not make Hus a Lutheran; Luther himself said Hus had attacked the life of the church more than its doctrine.[^fudge-hus][^odcc][^lindberg-european][^macculloch-reformation]
 
 ## Historical Context
 
@@ -68,7 +68,7 @@ In 1414 Hus was summoned to answer his teaching before the council at Constance,
 
 ### The Council of Constance and the execution
 
-The council examined Hus in public hearings in June 1415. Thirty articles drawn from his writings were read against him, and he answered that their meaning had been distorted. He refused to recant unless refuted from Scripture; Sigismund withdrew the safe conduct and the council pressed him. On 6 July 1415 he was condemned as a heretic, degraded, and handed to the civil power; he was burned that day at Constance and his ashes thrown into the Rhine. The council's decree of 15 June 1415 had already forbidden the lay chalice. Jerome of Prague, who came to support Hus, was burned at Constance on 30 May 1416.[^fudge-hus][^odcc][^macculloch-reformation]
+The council examined Hus in public hearings in June 1415. Thirty articles drawn from his writings were read against him, and he answered that their meaning had been distorted. He refused to recant unless refuted from Scripture; Sigismund did not enforce the safe conduct, and the council pressed him. On 6 July 1415 he was condemned as a heretic, degraded, and handed to the civil power; he was burned that day at Constance and his ashes thrown into the Rhine. The council's decree of 15 June 1415 had already forbidden the lay chalice. Jerome of Prague, who came to support Hus, was burned at Constance on 30 May 1416.[^fudge-hus][^odcc][^macculloch-reformation]
 
 The breach of the safe conduct became a lasting grievance. The council held that a promise of safe passage did not prevent it from judging a suspected heretic. Luther and later Protestants made his case a symbol of Roman treachery, while Catholic writers stressed his obstinacy in error; modern historians note that the trial record comes largely from his allies.[^fudge-hus][^odcc]
 
@@ -82,7 +82,7 @@ Hus was remembered by Luther and the Protestant reformers as a martyr and foreru
 
 The passages below are central to the themes of Hus's life and trial.
 
-- **Acts 5:29.** Obedience to God rather than men, the text behind his appeal to Christ.
+- **Acts 5:29.** Obedience to God rather than men, a text that parallels his appeal to Christ.
 - **2 Timothy 3:16-17.** The authority and usefulness of Scripture.
 - **Luke 22:19-20.** The institution of the Lord's Supper, later central to the Hussite dispute over the chalice.
 
@@ -104,6 +104,7 @@ Historians and churches agree that Hus was a reform preacher, that the Council o
 
 **Primary sources**
 
+- John Paul II. [Address to the Participants in the International Symposium on Jan Hus (17 December 1999)](https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html). Vatican.
 - Hus, Jan. [The Letters of John Hus](https://en.wikisource.org/wiki/The_letters_of_John_Hus). Translated by Herbert B. Workman and R. Martin Pope. London: Hodder and Stoughton, 1904. Wikisource.
 
 **Biography and scholarship**
@@ -122,3 +123,4 @@ Historians and churches agree that Hus was a reform preacher, that the Council o
 [^hus-letters]: Hus, Jan. [The Letters of John Hus](https://en.wikisource.org/wiki/The_letters_of_John_Hus). Translated by Herbert B. Workman and R. Martin Pope. London: Hodder and Stoughton, 1904. Wikisource.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^lindberg-european]: Lindberg, Carter. *The European Reformations*. Oxford: Wiley-Blackwell, 2010.
+[^jp2-hus]: John Paul II. [Address to the Participants in the International Symposium on Jan Hus (17 December 1999)](https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html). Vatican.

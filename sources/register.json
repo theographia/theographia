@@ -2275,5 +2275,14 @@
 		"url": "https://www.ccel.org/f/foxe/martyrs/fox112.htm",
 		"expect": "open the king of England",
 		"note": "Sixteenth-century martyrology, written decades after Tyndale's death; checked that the page loads and contains the expected text."
+	},
+	{
+		"id": "jp2-hus",
+		"kind": "online",
+		"who": "John Paul II",
+		"title": "Address to the Participants in the International Symposium on Jan Hus (17 December 1999)",
+		"url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html",
+		"expect": "deep regret",
+		"note": "Read 2026-12-22."
 	}
 ]

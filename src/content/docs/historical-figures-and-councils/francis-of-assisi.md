@@ -24,9 +24,9 @@ The heart of his teaching was not a theory of poverty but a way of life. The fri
 
 Francis is best known today for his relationship with the natural world. Near the end of his life, while ill and nearly blind at San Damiano, he composed the *Canticle of Brother Sun*, also called the *Canticle of the Creatures*. The poem praises God through "Brother Sun," "Sister Moon," the stars, wind, water, fire, and "Sister Death," treating creatures as kin who reveal the goodness of their Maker. It is one of the earliest surviving poems in an Italian vernacular by a named author, and it shaped later Catholic devotion and the modern image of Francis as a patron of creation.[^francis-testament][^vauchez-francis][^odcc]
 
-The vision behind the Canticle is not a vague nature mysticism. Francis praises God through creation, which is good because it comes from God, and meets death as a sister who leads the soul to eternal life. The Gospel image of the birds and lilies stands behind this confidence:
+The vision behind the Canticle is not a vague nature mysticism. Francis praises God through creation, which is good because it comes from God, and meets death as a sister who leads the soul to eternal life. Jesus's words about the birds and lilies express a similar trust:
 
-> Look at the birds of the air: They do not sow or reap or gather into barns—and yet your heavenly Father feeds them. Are you not much more valuable than they? Who of you by worrying can add a single hour to his life? And why do you worry about clothes? Consider how the lilies of the field grow: They do not labor or spin. Yet I tell you that not even Solomon in all his glory was adorned like one of these.
+> Look at the birds of the air: They do not sow or reap or gather into barns, and yet your heavenly Father feeds them. Are you not much more valuable than they? Who of you by worrying can add a single hour to his life? And why do you worry about clothes? Consider how the lilies of the field grow: They do not labor or spin. Yet I tell you that not even Solomon in all his glory was adorned like one of these.
 >
 > Matthew 6:26-29 (BSB)
 

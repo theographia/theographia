@@ -22,7 +22,7 @@ The letters have a clear purpose. Ignatius thanks churches that sent representat
 
 The most influential theme in the letters is unity around the local bishop. Ignatius repeatedly tells the churches to respect their bishop, the council of presbyters, and the deacons, and to do nothing that concerns [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) without the bishop. For him this is not mere administration: the bishop stands in the place of God and represents the unity of the congregation, especially when the church gathers for the Eucharist. He tells the churches to gather around their bishop, and then adds the sentence that became famous: "Wherever Jesus Christ is, there is the Catholic Church" (Smyrnaeans 8).[^anf1]
 
-This is the earliest clear evidence for a single bishop presiding over a city church alongside presbyters and deacons. Historians caution that Ignatius is writing to churches in Asia Minor and urging an ideal of unity; his letters do not prove that every Christian community had the same structure, and some scholars think his view was a program for unity rather than a description of settled practice everywhere. The letters also reflect a church in which the Eucharist was the center of unity, and Ignatius links obedience to the bishop with right worship. The passage that most directly grounds this appeal is Paul's plea to a divided church:
+This is the earliest clear evidence for a single bishop presiding over a city church alongside presbyters and deacons. Historians caution that Ignatius is writing to churches in Asia Minor and urging an ideal of unity; his letters do not prove that every Christian community had the same structure, and some scholars think his view was a program for unity rather than a description of settled practice everywhere. The letters also reflect a church in which the Eucharist was the center of unity, and Ignatius links obedience to the bishop with right worship. His appeal for unity echoes Paul's plea to a divided church:
 
 > I appeal to you, brothers, in the name of our Lord Jesus Christ, that all of you agree together, so that there may be no divisions among you and that you may be united in mind and conviction.
 >
@@ -34,7 +34,7 @@ The Catholic Church (Catholicism), the Orthodox churches, and other episcopal ch
 
 Ignatius wrote against teachers who said that Christ only seemed to be born, suffer, and die, a position later called docetism. He insists that Christ truly took flesh, truly suffered, and truly rose, and he ties this confession to the Eucharist: the bread and cup are the flesh and blood of the crucified and risen Lord, given for the healing and immortality of believers. In his letter to the Ephesians he calls the Eucharist "the medicine of immortality," and in Smyrnaeans he says that those who deny the reality of Christ's flesh and passion stay away from the Eucharist.[^anf1][^kelly-ecd][^pelikan-ct1]
 
-The Gospel of John, which Ignatius's language echoes, sets out the same claim in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
+His language resembles that of the Gospel of John, in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > So Jesus said to them, “Truly, truly, I tell you, unless you eat the flesh and drink the blood of the Son of Man, you have no life in you. Whoever eats My flesh and drinks My blood has eternal life, and I will raise him up at the last day. For My flesh is real food, and My blood is real drink. Whoever eats My flesh and drinks My blood remains in Me, and I in him.
 >
@@ -46,13 +46,13 @@ Historians are careful not to read later medieval or [Reformation](/church-histo
 
 Ignatius understood his coming death as a share in Christ's passion and a way of becoming fully a disciple. He asks the Roman Christians not to intervene, and he uses striking images of his own body as grain that must be ground so that it may become pure bread. His language expresses intense desire for martyrdom, though he does not court death for its own sake; he sees it as the completion of his witness to Christ. The image echoes Jesus's saying that a grain of wheat must fall into the ground and die:
 
-"Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed; but if it dies, it bears much fruit" (John 12:24, BSB). Ignatius expects to be thrown to wild beasts in Rome, and he writes that he is "the wheat of God, and let me be ground by the teeth of the wild beasts, that I may be found the pure bread of Christ" (Romans 4).[^anf1]
+"Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit" (John 12:24, BSB). Ignatius expects to be thrown to wild beasts in Rome, and he writes that he is "the wheat of God, and let me be ground by the teeth of the wild beasts, that I may be found the pure bread of Christ" (Romans 4).[^anf1]
 
 His attitude has divided readers. Admirers see a pastor who gave his life freely for Christ; critics have wondered whether his desire for death was excessive. His letters are the only reliable evidence for his own outlook, and the account of his death in Rome comes from later tradition. He was a bishop under guard, sent to the capital for execution, writing to churches that might have had the means to save him.[^odcc][^chadwick-early][^brent-ignatius]
 
 ### Judaism, the Lord's Day, and other disputes
 
-Ignatius also warns the Magnesians and Philadelphians against adopting Jewish practices as required for Christians, contrasting the "old order" with the new hope in Christ. His sharp language reflects a church still close to the synagogue; the letters do not describe a complete break with Jewish Scripture.[^anf1][^chc1][^brent-ignatius]
+Ignatius also warns the Magnesians and Philadelphians against adopting Jewish practices as required for Christians, describing those who had lived in the "ancient order of things" as having come to a new hope. His sharp language reflects a church still close to the synagogue; the letters do not describe a complete break with Jewish Scripture.[^anf1][^chc1][^brent-ignatius]
 
 His letters show a network of congregations in Asia Minor and Syria, linked by messengers and letters, gathered around a bishop and the Eucharist, and facing disagreement over how to live the faith in a non-Christian empire. He is not a source for a later hierarchy of cardinal, archbishop, and pope.[^odcc][^chadwick-early]
 
@@ -60,7 +60,7 @@ His letters show a network of congregations in Asia Minor and Syria, linked by m
 
 ### Antioch and the Roman world
 
-Antioch in Syria was one of the largest cities of the Roman Empire and one of the earliest centers of Christian faith outside Jerusalem. The New Testament connects the city with the mission to the Gentiles and with the first use of the name "Christians." Ignatius served as its bishop, although the dates of his episcopate are uncertain. His letters are our first substantial Christian writings from the period after the apostolic generation.[^odcc][^chadwick-early][^macculloch-history]
+Antioch in Syria was one of the largest cities of the Roman Empire and one of the earliest centers of Christian faith outside Jerusalem. The New Testament connects the city with the mission to the Gentiles and with the first use of the name "Christians." Ignatius served as its bishop, although the dates of his episcopate are uncertain. His letters are among the first substantial Christian writings from the period after the apostolic generation.[^odcc][^chadwick-early][^macculloch-history]
 
 Persecution in this period was local and sporadic rather than a sustained empire-wide campaign. Roman authorities could act against Christians when they were accused or when public order was disturbed, and Christians who refused sacrifice could be executed. Ignatius was arrested at Antioch and sent under guard to Rome, where he expected to die; why he was condemned and who accused him are not recorded.[^anf1][^chadwick-early][^chc1]
 
@@ -82,12 +82,12 @@ The passages below are central to the themes of Ignatius's letters.
 
 - **John 6:53-56.** The eating of the Son of Man's flesh and blood, which Ignatius connects with the Eucharist.
 - **John 12:24.** The grain of wheat that dies and bears fruit, echoed in Ignatius's image of himself as wheat ground by beasts.
-- **1 Corinthians 1:10.** Paul's appeal for unity, which Ignatius turns toward obedience to the bishop.
+- **1 Corinthians 1:10.** Paul's appeal for unity, which Ignatius echoes when urging the Ephesians to be united with their bishop.
 - **1 John 4:2-3.** The test of spirits by confessing that Jesus Christ has come in the flesh, a text often cited alongside Ignatius's anti-docetic teaching.
 
 ## Where Things Stand
 
-Most historians and churches agree that Ignatius's seven letters are the earliest substantial Christian witness after the New Testament, and that they testify to the importance of bishops, the Eucharist, and martyrdom in the early second century. They differ over the date of the letters, whether all seven are authentic, and how far his view of church order was widely shared, while Catholic and Orthodox Christians honor him as a bishop and martyr and many Protestants read him as an early witness rather than a binding authority. These questions matter because claims about early ministry, worship, and martyrdom are argued from these few letters.
+Most historians and churches agree that Ignatius's seven letters are among the earliest substantial Christian writings after the New Testament, and that they testify to the importance of bishops, the Eucharist, and martyrdom in the early second century. They differ over the date of the letters, whether all seven are authentic, and how far his view of church order was widely shared, while Catholic and Orthodox Christians honor him as a bishop and martyr and many Protestants read him as an early witness rather than a binding authority. These questions matter because claims about early ministry, worship, and martyrdom are argued from these few letters.
 
 ## Related Articles
 
