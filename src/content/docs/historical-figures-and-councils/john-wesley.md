@@ -104,7 +104,7 @@ Historians and the churches agree that Wesley's preaching and organization creat
 
 **Theology**
 
-- Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.
+- Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Shape of Grace*. Nashville: Abingdon Press, 2007.
 - Abraham, William J., and James E. Kirby, eds. *The Oxford Handbook of Methodist Studies*. Oxford: Oxford University Press, 2009.
 
 **Wesley's own writings**
@@ -118,7 +118,7 @@ Historians and the churches agree that Wesley's preaching and organization creat
 
 [^heitzenrater-wesley]: Heitzenrater, Richard P. *Wesley and the People Called Methodists*. 2nd ed. Nashville: Abingdon Press, 2013.
 [^rack-enthusiast]: Rack, Henry D. *Reasonable Enthusiast: John Wesley and the Rise of Methodism*. Trinity Press International, 1989.
-[^collins-wesley]: Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.
+[^collins-wesley]: Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Shape of Grace*. Nashville: Abingdon Press, 2007.
 [^wesley-journal]: Wesley, John. *The Journal of John Wesley*. Christian Classics Ethereal Library.
 [^wesley-sermons]: Wesley, John. *Sermons on Several Occasions*. Christian Classics Ethereal Library.
 [^bebbington-evangelicalism]: Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. London: Routledge, 1993.
