@@ -6,9 +6,9 @@ id: "THG-0644"
 
 ## Quick Summary
 
-A wealthy merchant's son abandoned his inheritance, embraced poverty, and began a movement that spread across Europe within a generation. His followers were soon preaching in cities and teaching in universities, and stories of his love for creation and his reception of the stigmata were already shaping Christian devotion. Francis of Assisi (c. 1181-1226) was an Italian layman, preacher, and founder of the Order of Friars Minor, commonly called the Franciscans. He called his companions "lesser brothers" and sought to follow Christ in poverty, humility, and peace.
+A wealthy merchant's son abandoned his inheritance, embraced poverty, and began a movement that spread across Europe within a generation. His followers were soon preaching in cities and teaching in universities, and stories of his love for [creation](/systematic-theology/creation/) and his reception of the stigmata were already shaping Christian devotion. Francis of Assisi (c. 1181-1226) was an Italian layman, preacher, and founder of the Order of Friars Minor, commonly called the Franciscans. He called his companions "lesser brothers" and sought to follow Christ in poverty, humility, and peace.
 
-Catholics honor Francis as a saint; many Protestants and modern readers admire his simplicity and praise of creation. The historical Francis is harder to recover than the legends suggest, because the early accounts were written to edify and later revised amid disputes over poverty. This article builds on [Medieval Christianity](/church-history/medieval-christianity/) and sets out his life, main themes, and sources.[^francis-testament][^thompson-francis][^vauchez-francis][^odcc]
+[Catholics](/denominations-and-traditions/catholic-church-catholicism/) honor Francis as a saint; many [Protestants](/denominations-and-traditions/protestant-christianity/) and modern readers admire his simplicity and praise of creation. The historical Francis is harder to recover than the legends suggest, because the early accounts were written to edify and later revised amid disputes over poverty. This article builds on [Medieval Christianity](/church-history/medieval-christianity/) and sets out his life, main themes, and sources.[^francis-testament][^thompson-francis][^vauchez-francis][^odcc]
 
 ## Core Concepts
 
@@ -18,7 +18,7 @@ Francis's own *Testament*, dictated at the end of his life, gives the most direc
 
 His conversion was not a single moment. The later biographies place a decisive turning point at the ruined church of San Damiano and include the dramatic scene in which Francis stripped off his clothes before the bishop of Assisi and renounced his father's inheritance. The *Testament* says little about these scenes, and historians treat their details with caution. What is secure is that Francis moved from the life of a prosperous merchant's son to penance, service to lepers, and preaching, and gathered companions who wanted to live the same way.[^francis-testament][^thompson-francis][^vauchez-francis]
 
-The heart of his teaching was not a theory of poverty but a way of life. The friars were to own nothing, to work with their hands, to beg when necessary, to preach repentance and peace, and to live among the poor. Francis did not reject the church or its sacraments; he insisted on reverence for priests, churches, and the Eucharist, even when he criticized the wealth and power of clergy. His movement was a renewal of the gospel life within the church, not a break from it, and Francis himself was never ordained a priest.[^francis-testament][^thompson-francis][^odcc]
+The heart of his teaching was not a theory of poverty but a way of life. The friars were to own nothing, to work with their hands, to beg when necessary, to preach repentance and peace, and to live among the poor. Francis did not reject [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) or its [sacraments](/systematic-theology/sacraments-and-ordinances/); he insisted on reverence for priests, churches, and the Eucharist, even when he criticized the wealth and power of clergy. His movement was a renewal of the gospel life within the church, not a break from it, and Francis himself was never ordained a priest.[^francis-testament][^thompson-francis][^odcc]
 
 ### Creation, praise, and the Canticle
 
@@ -40,7 +40,7 @@ The 1223 Rule is a compromise between Francis's ideals and the needs of a large 
 
 The Gospel call behind this poverty was the basis of the Franciscan vocation:
 
-Jesus told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.” (Matthew 19:21, BSB)
+[Jesus](/historical-figures-and-councils/jesus-of-nazareth/) told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.” (Matthew 19:21, BSB)
 
 The Church also gave the movement forms Francis did not create himself: the women who followed Clare of Assisi were organized as enclosed sisters, and lay people attached to the friars were later organized as the Franciscan Third Order, now usually called the Secular Franciscan Order.[^odcc][^thompson-francis]
 
@@ -52,7 +52,7 @@ The earliest lives are not neutral. Thomas of Celano wrote a *Life* soon after F
 
 ### Assessments and disputed questions
 
-The [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/) venerates Francis as a saint and model of evangelical poverty; his feast is 4 October, and Pope Francis chose his name in 2013 after him. Many Protestants and modern admirers see a critic of wealth and ecclesiastical power, a peacemaker, and a forerunner of concern for nature. Critics of later Franciscan wealth invoke his *Testament*, though historians note that Francis remained loyal to the church and did not seek social revolution. The disputed questions are the reliability of the early biographies, the exact sequence of his conversion, the meaning of the stigmata, which sources are earliest, and whether the order's later divisions were faithful to his intentions.[^thompson-francis][^vauchez-francis][^odcc]
+The Catholic Church (Catholicism) venerates Francis as a saint and model of evangelical poverty; his feast is 4 October, and Pope Francis chose his name in 2013 after him. Many Protestants and modern admirers see a critic of wealth and ecclesiastical power, a peacemaker, and a forerunner of concern for nature. Critics of later Franciscan wealth invoke his *Testament*, though historians note that Francis remained loyal to the church and did not seek social revolution. The disputed questions are the reliability of the early biographies, the exact sequence of his conversion, the meaning of the stigmata, which sources are earliest, and whether the order's later divisions were faithful to his intentions.[^thompson-francis][^vauchez-francis][^odcc]
 
 ## Historical Context
 

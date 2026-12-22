@@ -82,7 +82,7 @@ The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippi
 
 ## Historical Context
 
-**The New Testament and the second century.** The earliest Christians confessed Jesus as Lord, and the New Testament shows the growth of language that speaks of his pre-existence and of his being sent. In the second century, some teachers held that Christ's body was a mere appearance, a view known as Docetism, and Ignatius of Antioch wrote against those who said that Christ only seemed to suffer. Irenaeus argued against the Gnostics that the Son of God truly became human in order to sum up and renew humanity, a theme often called recapitulation.
+**The New Testament and the second century.** The earliest Christians confessed Jesus as Lord, and the New Testament shows the growth of language that speaks of his pre-existence and of his being sent. In the second century, some teachers held that Christ's body was a mere appearance, a view known as Docetism, and [Ignatius of Antioch](/historical-figures-and-councils/ignatius-of-antioch/) wrote against those who said that Christ only seemed to suffer. Irenaeus argued against the Gnostics that the Son of God truly became human in order to sum up and renew humanity, a theme often called recapitulation.
 
 **The fourth century.** The Council of Nicaea (325) responded to the teaching of Arius that the Son was a creature, and affirmed that the Son is of one substance with the Father. The Council of Constantinople (381) rejected the view of Apollinaris that Christ had no human mind.[^kelly-ecd] The great theologians of the century, among them Athanasius and the Cappadocian Fathers, stressed that in the incarnation God took human nature in order to heal it.
 

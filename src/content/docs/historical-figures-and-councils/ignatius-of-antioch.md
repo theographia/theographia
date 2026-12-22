@@ -8,7 +8,7 @@ id: "THG-0610"
 
 Imagine a condemned prisoner writing seven short letters while soldiers march him across Asia Minor toward Rome. The letters urge Christians to hold together, warn against teachers who deny that Christ truly suffered, and beg the churches not to rescue him from the death he expects. Ignatius of Antioch (died about 107-110, by traditional dating) was a bishop of Antioch in Syria and one of the earliest Christian writers after the [New Testament](/biblical-studies/new-testament/). His seven letters, written on his journey to Roman execution, are the main evidence for his life and thought.
 
-Ignatius is the earliest Christian writer to use the phrase "the Catholic Church," and his letters are a central witness to early Christian teaching on bishops, the Eucharist, and martyrdom. Catholics and Orthodox Christians honor him as a bishop and martyr; Protestants value him as an early witness, while historians debate the date and authenticity of the letters and how far they describe the churches of his time. This article builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) and presents his letters, their setting, and their reception.[^anf1][^odcc][^brent-ignatius]
+Ignatius is the earliest Christian writer to use the phrase "the Catholic Church," and his letters are a central witness to early Christian teaching on bishops, the [Eucharist](/systematic-theology/sacraments-and-ordinances/), and martyrdom. [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox Christians honor him as a bishop and martyr; [Protestants](/denominations-and-traditions/protestant-christianity/) value him as an early witness, while historians debate the date and authenticity of the letters and how far they describe the churches of his time. This article builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) and presents his letters, their setting, and their reception.[^anf1][^odcc][^brent-ignatius]
 
 ## Core Concepts
 
@@ -20,7 +20,7 @@ The letters have a clear purpose. Ignatius thanks churches that sent representat
 
 ### The bishop and the unity of the church
 
-The most influential theme in the letters is unity around the local bishop. Ignatius repeatedly tells the churches to respect their bishop, the council of presbyters, and the deacons, and to do nothing that concerns the church without the bishop. For him this is not mere administration: the bishop stands in the place of God and represents the unity of the congregation, especially when the church gathers for the Eucharist. He tells the churches to gather around their bishop, and then adds the sentence that became famous: "Wherever Jesus Christ is, there is the Catholic Church" (Smyrnaeans 8).[^anf1]
+The most influential theme in the letters is unity around the local bishop. Ignatius repeatedly tells the churches to respect their bishop, the council of presbyters, and the deacons, and to do nothing that concerns [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) without the bishop. For him this is not mere administration: the bishop stands in the place of God and represents the unity of the congregation, especially when the church gathers for the Eucharist. He tells the churches to gather around their bishop, and then adds the sentence that became famous: "Wherever Jesus Christ is, there is the Catholic Church" (Smyrnaeans 8).[^anf1]
 
 This is the earliest clear evidence for a single bishop presiding over a city church alongside presbyters and deacons. Historians caution that Ignatius is writing to churches in Asia Minor and urging an ideal of unity; his letters do not prove that every Christian community had the same structure, and some scholars think his view was a program for unity rather than a description of settled practice everywhere. The letters also reflect a church in which the Eucharist was the center of unity, and Ignatius links obedience to the bishop with right worship. The passage that most directly grounds this appeal is Paul's plea to a divided church:
 
@@ -28,19 +28,19 @@ This is the earliest clear evidence for a single bishop presiding over a city ch
 >
 > 1 Corinthians 1:10 (BSB)
 
-The [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/), the Orthodox churches, and other episcopal churches have appealed to Ignatius in support of the office of bishop and of apostolic succession, while many Protestants read him as evidence for early oversight without treating his model as binding. His phrase "the Catholic Church" means the whole church gathered around Christ, not the later institutional papacy, and it should not be read anachronistically.[^anf1][^odcc][^chadwick-early][^brent-ignatius]
+The Catholic Church (Catholicism), the Orthodox churches, and other episcopal churches have appealed to Ignatius in support of the office of bishop and of apostolic succession, while many Protestants read him as evidence for early oversight without treating his model as binding. His phrase "the Catholic Church" means the whole church gathered around Christ, not the later institutional papacy, and it should not be read anachronistically.[^anf1][^odcc][^chadwick-early][^brent-ignatius]
 
 ### The Eucharist, the flesh of Christ, and docetism
 
 Ignatius wrote against teachers who said that Christ only seemed to be born, suffer, and die, a position later called docetism. He insists that Christ truly took flesh, truly suffered, and truly rose, and he ties this confession to the Eucharist: the bread and cup are the flesh and blood of the crucified and risen Lord, given for the healing and immortality of believers. In his letter to the Ephesians he calls the Eucharist "the medicine of immortality," and in Smyrnaeans he says that those who deny the reality of Christ's flesh and passion stay away from the Eucharist.[^anf1][^kelly-ecd][^pelikan-ct1]
 
-The Gospel of John, which Ignatius's language echoes, sets out the same claim in the words of Jesus:
+The Gospel of John, which Ignatius's language echoes, sets out the same claim in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > So Jesus said to them, “Truly, truly, I tell you, unless you eat the flesh and drink the blood of the Son of Man, you have no life in you. Whoever eats My flesh and drinks My blood has eternal life, and I will raise him up at the last day. For My flesh is real food, and My blood is real drink. Whoever eats My flesh and drinks My blood remains in Me, and I in him.
 >
 > John 6:53-56 (BSB)
 
-Historians are careful not to read later medieval or Reformation controversies back into Ignatius. His letters do not use the technical terms of transubstantiation or consubstantiation, and they do not settle every question later Christians asked about Christ's presence in the Supper. They do show, however, that early Christian worship centered on the Eucharist and that the reality of Christ's incarnation was bound up with it.[^kelly-ecd][^pelikan-ct1][^chc1]
+Historians are careful not to read later medieval or [Reformation](/church-history/protestant-reformation/) controversies back into Ignatius. His letters do not use the technical terms of transubstantiation or consubstantiation, and they do not settle every question later Christians asked about Christ's presence in the Supper. They do show, however, that early Christian worship centered on the Eucharist and that the reality of Christ's [incarnation](/systematic-theology/incarnation/) was bound up with it.[^kelly-ecd][^pelikan-ct1][^chc1]
 
 ### Martyrdom and the imitation of Christ
 

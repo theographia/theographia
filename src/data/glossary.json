@@ -5511,5 +5511,81 @@
 			"Second Great Awakening"
 		],
 		"varies": false
+	},
+	{
+		"term": "Recension",
+		"definition": "A version of an ancient text produced by editing or revising earlier copies. The letters of Ignatius survive in short Syriac, middle Greek and longer Greek recensions, and scholars generally treat the middle recension as the authentic collection.",
+		"article": "Ignatius of Antioch",
+		"match": [
+			"recension",
+			"recensions"
+		],
+		"varies": false
+	},
+	{
+		"term": "Simony",
+		"definition": "The buying or selling of church offices, sacraments or other spiritual benefits. The word comes from Simon Magus in Acts 8, who offered the apostles money to buy the power of the Holy Spirit.",
+		"article": "Jan Hus",
+		"match": [
+			"simony",
+			"simoniac",
+			"simoniacs"
+		],
+		"varies": false
+	},
+	{
+		"term": "Stigmata",
+		"definition": "The wounds of Christ on the hands, feet and side, which Francis of Assisi was reported to have received in 1224. Catholics regard Francis's stigmata as a miracle; historians can trace the early reports but cannot verify the miracle by ordinary historical evidence.",
+		"article": "Francis of Assisi",
+		"match": [
+			"stigmata"
+		],
+		"varies": true
+	},
+	{
+		"term": "Consubstantiation",
+		"definition": "A term often used, though imprecisely, for the Lutheran teaching that Christ's body and blood are truly present with the bread and wine in the Eucharist, rather than the bread and wine changing substance as in transubstantiation. Lutheran confessions generally affirm Christ's real presence without defining how it occurs.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"consubstantiation"
+		],
+		"varies": true
+	},
+	{
+		"term": "Episcopate",
+		"definition": "The office of bishop, or the body of bishops considered together. Ignatius's letters are the earliest clear evidence for a single bishop presiding over a city church, and churches differ today on whether bishops are essential to church order.",
+		"article": "Ignatius of Antioch",
+		"match": [
+			"episcopate"
+		],
+		"varies": true
+	},
+	{
+		"term": "Vernacular",
+		"definition": "The everyday language of a region, as opposed to Latin or another learned language. The translation of Scripture and worship into the vernacular became a major aim of the Reformation and is now common across most Christian traditions.",
+		"article": "William Tyndale",
+		"match": [
+			"vernacular"
+		],
+		"varies": false
+	},
+	{
+		"term": "Toleration",
+		"definition": "The principle that people should be free to hold and practice religious beliefs different from those of the official church, without punishment or coercion by the state. Most sixteenth-century churches rejected it in principle, and it became widely accepted in Europe only in the seventeenth and eighteenth centuries.",
+		"article": "Protestant Reformation",
+		"match": [
+			"toleration"
+		],
+		"varies": true
+	},
+	{
+		"term": "Presbytery",
+		"definition": "A council of elders (presbyters) that governs a group of congregations in Presbyterian and some Reformed church order. It stands between the local congregation's governing body and the higher synod or general assembly.",
+		"article": "Reformed Christianity",
+		"match": [
+			"presbytery",
+			"presbyteries"
+		],
+		"varies": true
 	}
 ]

@@ -214,5 +214,18 @@
 	"Whitefield": "/historical-figures-and-councils/george-whitefield/",
 	"Wilberforce": "/historical-figures-and-councils/william-wilberforce/",
 	"Spurgeon": "/historical-figures-and-councils/charles-h-spurgeon/",
+	"Ignatius": [
+		"/historical-figures-and-councils/ignatius-of-antioch/",
+		"\\s+(?:of\\s+Loyola|Loyola)",
+		"(?:companion of|Loyola|Jesuit)\\s+$"
+	],
+	"Francis": [
+		"/historical-figures-and-councils/francis-of-assisi/",
+		"\\s+(?:of\\s+Assisi|Xavier|de Sales|Asbury|I\\b|Bacon|Turretin)",
+		"(?:Pope|King)\\s+$"
+	],
+	"Hus": "/historical-figures-and-councils/jan-hus/",
+	"Knox": "/historical-figures-and-councils/john-knox/",
+	"Tyndale": "/historical-figures-and-councils/william-tyndale/",
 	"Church of England": "/denominations-and-traditions/anglican-communion/"
 }
