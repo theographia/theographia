@@ -112,7 +112,7 @@ Christians differ on questions about the scope of salvation. The main traditions
 
 **The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century [Reformation](/church-history/protestant-reformation/), and Calvin and others developed Reformed teaching on election and perseverance. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.[^book-of-concord][^calvin-inst-wjk]
 
-**The modern period.** In the eighteenth century, Wesley and the revival movements emphasized conversion, assurance, and holiness. Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue has produced statements on justification and salvation that have brought some churches closer.[^odcc]
+**The modern period.** In the eighteenth century, [Wesley](/historical-figures-and-councils/john-wesley/) and the revival movements emphasized conversion, assurance, and holiness. Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue has produced statements on justification and salvation that have brought some churches closer.[^odcc]
 
 ## Key Scripture References
 

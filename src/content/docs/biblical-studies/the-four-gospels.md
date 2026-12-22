@@ -53,7 +53,7 @@ The similarities and differences among Matthew, Mark, and Luke raise what is cal
 
 - **The Two-Source Hypothesis.** Mark was written first (Markan priority), and Matthew and Luke used it independently, together with a collection of sayings, usually called "Q," that is no longer extant. This is the most widely held view among critical scholars, though the existence and shape of Q are debated.[^goodacre-synoptic][^brown-nt]
 - **The Farrer hypothesis.** Mark was written first and Matthew used Mark, but Luke used both Mark and Matthew, so no Q is needed. Austin Farrer proposed it, and Michael Goulder and Mark Goodacre have developed it; its supporters point especially to the minor agreements.[^goodacre-synoptic]
-- **The Griesbach, or Two-Gospel, hypothesis.** Matthew was written first, Luke used Matthew, and Mark is a shorter conflation of both. Many early church writers held that Matthew was written first, and some Catholic and conservative scholars still defend Matthean priority in some form.
+- **The Griesbach, or Two-Gospel, hypothesis.** Matthew was written first, Luke used Matthew, and Mark is a shorter conflation of both. Many [early church](/church-history/early-christianity-first-third-centuries/) writers held that Matthew was written first, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and conservative scholars still defend Matthean priority in some form.
 
 No solution has full agreement, and the choice affects how the agreements and differences are weighed as evidence. The relation of John to the Synoptics is also discussed: some scholars hold that John knew one or more of them, and others hold that he drew on independent tradition.
 
