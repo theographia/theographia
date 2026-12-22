@@ -3035,7 +3035,7 @@
 	},
 	{
 		"term": "Stone-Campbell movement",
-		"definition": "The nineteenth-century American movement associated with Barton Stone and Alexander Campbell that sought Christian unity by restoring New Testament patterns; it gave rise to Churches of Christ and Christian Churches.",
+		"definition": "The nineteenth-century American movement associated with Barton Stone and Alexander Campbell that sought Christian unity by restoring New Testament patterns; it gave rise to the Disciples of Christ, the Churches of Christ and the independent Christian Churches.",
 		"article": "Restorationist Christianity",
 		"match": [
 			"Stone-Campbell"
@@ -3113,7 +3113,7 @@
 	},
 	{
 		"term": "Diatessaron",
-		"definition": "Tatian's harmony of the four Gospels into one continuous narrative, made around AD 170. It was the standard Gospel text in much of the Syriac church for about two centuries.",
+		"definition": "Tatian's harmony of the four Gospels into one continuous narrative, made between about AD 150 and 175. It was the standard Gospel text in much of the Syriac church until the fifth century.",
 		"article": "The Four Gospels",
 		"match": [
 			"Diatessaron"
@@ -3129,7 +3129,7 @@
 	},
 	{
 		"term": "Gospel of Thomas",
-		"definition": "An early collection of sayings attributed to Jesus, preserved in Coptic and Greek fragments. Scholars debate its date and whether it is independent of the canonical Gospels.",
+		"definition": "An early collection of sayings attributed to Jesus, preserved complete in Coptic and in part in Greek fragments. Scholars debate its date and whether it is independent of the canonical Gospels.",
 		"article": "The Four Gospels",
 		"varies": true,
 		"match": [
@@ -3284,7 +3284,7 @@
 	},
 	{
 		"term": "Pelagius",
-		"definition": "A British monk (about AD 354-420 or later) whose teaching on human ability and grace was opposed by Augustine and condemned by the church.",
+		"definition": "A British teacher of the ascetic life, active in Rome (about AD 354-420 or later), whose teaching on human ability and grace was opposed by Augustine and condemned by the church.",
 		"article": "Augustine of Hippo",
 		"match": [
 			"Pelagius"
@@ -4032,7 +4032,7 @@
 	},
 	{
 		"term": "Seventh-day Adventists",
-		"definition": "A Protestant movement that emerged from the Millerite disappointment of 1844, teaching the seventh-day Sabbath, the soon return of Christ and, in its early decades, an investigative judgment. It became a worldwide church with a strong emphasis on health and education.",
+		"definition": "A Protestant movement that emerged from the Millerite disappointment of 1844, teaching the seventh-day Sabbath, the soon return of Christ and an investigative judgment that it holds began in heaven in 1844. It became a worldwide church with a strong emphasis on health and education.",
 		"article": "Restorationist Christianity",
 		"varies": true,
 		"match": [
@@ -5012,7 +5012,7 @@
 	},
 	{
 		"term": "Sign gifts",
-		"definition": "Charismatic gifts such as speaking in tongues, prophecy and healing, regarded by Pentecostals as signs of the Spirit's presence. Whether they continue today is disputed.",
+		"definition": "Gifts such as speaking in tongues, prophecy and healing. The name is often used by those who hold that these gifts were signs confirming the apostles' message and have ceased; Pentecostal and charismatic Christians hold that they continue.",
 		"article": "Pentecostal and Charismatic Christianity",
 		"varies": true,
 		"match": [
