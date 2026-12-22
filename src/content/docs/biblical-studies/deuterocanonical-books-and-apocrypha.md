@@ -19,7 +19,7 @@ This article gives an overview of the books, the history of their reception, and
 Three terms are used, and they do not mean the same thing to everyone.
 
 - **Deuterocanonical** is the Catholic term. It does not mean "less inspired." It records that these books were questioned in some places before [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a whole settled the matter, and it is used in contrast with the **protocanonical** books, the books whose place was not similarly questioned.[^cathen-scripture]
-- **Apocrypha** is the term used in most Protestant churches for the same books.[^cathen-scripture]
+- **Apocrypha** is the term used in most Protestant churches for the same books. In early Christian use the word could mean books that were hidden, secret, or spurious, and it was applied to heretical writings. In Protestant usage it generally refers to the books of the Greek and Latin Old Testaments that are not in the Hebrew Bible, and carries the sense of books that are good to read but not Scripture. The Reformers did not give the books the dismissive sense that the word has acquired.[^cathen-apocrypha][^odcc][^cathen-scripture]
 - **Pseudepigrapha** is a different category. It names a large body of Jewish writings, such as 1 Enoch and Jubilees, that were attributed to ancient figures and that are not in any of the standard canons, except that the Ethiopian Orthodox Tewahedo Church receives Enoch and Jubilees. The Orthodox churches also use the term *anagignoskomena*, "things read," for some of the books discussed here.
 
 ### What the books are
@@ -79,8 +79,8 @@ The question became a point of dispute in [the Reformation](/church-history/prot
 ### The churches today
 
 - **Catholic Church.** The forty-six books of the Old Testament, including the deuterocanonical books, are received as inspired and are read in the liturgy. Catholics teach that the church defined the canon, as stated at Trent.
-- **Orthodox churches.** The Greek Orthodox Archdiocese counts forty-nine Old Testament books, and Scripture is read at every service of worship.[^goarch-teachings]
-- **Anglican churches.** The Articles of Religion set these books apart from the canonical books while providing that the church reads them for example of life and instruction of manners, not to establish doctrine.[^cofe-articles-religion]
+- **Orthodox churches.** The books are received in the Greek Old Testament and used in worship. The lists vary, and Orthodox writers have differed on whether the books stand in all respects on the same level as the rest of the Old Testament.[^odcc] The Greek Orthodox Archdiocese counts forty-nine Old Testament books.[^goarch-teachings]
+- **Anglican and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches.** The books are set apart from the canon but are read, and Anglican lectionaries have included readings from them.[^odcc] The Church of England's Articles of Religion say that the church reads them for example of life and instruction of manners, but not to establish doctrine.[^cofe-articles-religion]
 - **Reformed, [Baptist](/denominations-and-traditions/baptist-traditions/), and most other Protestant churches.** The books are not Scripture and are not used for doctrine. Some Protestants read them for historical and devotional value and others do not read them at all.
 - **Ecumenical and scholarly use.** Many Bibles for general use, among them the New Revised Standard Version and its successors, are published in editions that include the books, and scholars of every tradition use them as evidence for the history of Judaism and the background of the New Testament.
 
@@ -141,6 +141,7 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 
 **Reference**
 
+- Catholic Encyclopedia. [Apocrypha](https://www.newadvent.org/cathen/01601a.htm).
 - Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
 - Greek Orthodox Archdiocese of America. [*Teachings of the Orthodox Church*](https://www.goarch.org/-/teachings-of-the-orthodox-church).
 - Church of England. [*Articles of Religion*](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
@@ -167,3 +168,4 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 [^goarch-teachings]: Greek Orthodox Archdiocese of America. [*Teachings of the Orthodox Church*](https://www.goarch.org/-/teachings-of-the-orthodox-church).
 [^cofe-articles-religion]: Church of England. [*Articles of Religion*](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^cathen-apocrypha]: Catholic Encyclopedia. [Apocrypha](https://www.newadvent.org/cathen/01601a.htm).

@@ -62,7 +62,7 @@ The Reformers and the churches that followed them are often described as holding
 
 ### Church order
 
-Protestant churches have several patterns of government. **Episcopal** churches, such as the Anglican churches and the Lutheran church in Sweden, are led by bishops. **Presbyterian** churches are governed by assemblies of elders (presbyters). **Congregational** churches hold that each local congregation has the autonomous right to order its own life. Other forms exist, among them the association polity of the Society of Friends.[^britannica-church-polity] The question of who may be ordained, and especially of the ordination of women, is answered differently: in the United States, many denominations began ordaining women in the decades after the Second World War, while others, among them the Southern Baptists, do not ordain women.[^pew-ordaining-women]
+Protestant churches have several patterns of government. **Episcopal** churches, such as the Anglican churches and the Lutheran church in Sweden, are led by bishops. **Presbyterian** churches are governed by assemblies of elders (presbyters). **Congregational** churches hold that each local congregation has the autonomous right to order its own life. Other forms exist, among them the association polity of the Society of Friends.[^odcc][^britannica-church-polity] The question of who may be ordained, and especially of the ordination of women, is answered differently: in the United States, many denominations began ordaining women in the decades after the Second World War, while others, among them the Southern Baptists, do not ordain women.[^pew-ordaining-women]
 
 ### Disputed questions
 

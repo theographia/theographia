@@ -17,8 +17,8 @@ These families share a great deal, as noted above. They differ on the nature of 
 ### Words used for church groupings
 
 - **Church** can mean the whole Christian community, a particular body such as the Catholic Church, a regional or national church, or a local congregation. Writers must be read with attention to which sense they intend.
-- **Denomination** names an organized Christian body in relation to other such bodies. The bodies themselves differ on what this implies: many consider themselves the one true church, or at least a part of the true church.[^britannica-church]
-- **Communion** names a fellowship of churches in full fellowship with one another; "full communion" between churches means that they recognize each other's sacraments and ordination of ministers.[^wcc-full-communion-ucc]
+- **Denomination** names an organized Christian body in relation to other such bodies. The term implies that no single body is the whole church, a view held by many Protestants and rejected by some other churches, which hold that the one church of Christ is found fully in them.
+- **Communion** names a fellowship of churches in full fellowship with one another, as in the Anglican Communion or the communion of the Eastern Orthodox churches;[^odcc] "full communion" between churches means that they recognize each other's sacraments and ordination of ministers.[^wcc-full-communion-ucc]
 - **Tradition** is used for a family with a shared inheritance, for example the Reformed tradition or the Wesleyan tradition. The word also means, in Catholic and Orthodox usage, the teaching handed on in the church.
 - **Confession** refers to a body defined by a written statement of faith, such as the Lutheran confessions collected in the *Book of Concord*.
 
@@ -76,7 +76,7 @@ The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, A
 
 #### The Church of the East
 
-The Church of the East grew in the Persian Empire and spread across Asia, as far as India, Tibet, China, and Mongolia. It fell out of communion with the church of the Roman Empire after the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) condemned Nestorian christology, and it accepts only the first two ecumenical councils. It is often labeled "Nestorian," a name its synod has asked not be used. Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in full communion with Rome.[^cnewa-assyrian-east]
+The Church of the East grew in the Persian Empire and spread across Asia, as far as India, Tibet, China, and Mongolia. It fell out of communion with the church of the Roman Empire after the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) condemned Nestorian christology, and it accepts only the first two ecumenical councils. It is often labeled "Nestorian," a name its synod has asked not be used. Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in full communion with Rome.[^odcc][^cnewa-assyrian-east]
 
 A fuller account is given in Church of the East Tradition.
 
@@ -168,7 +168,6 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 [^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
 [^unitatis-redintegratio]: Second Vatican Council. Unitatis Redintegratio (Decree on Ecumenism, 1964).
-[^britannica-church]: Encyclopaedia Britannica. [Church](https://www.britannica.com/topic/church-Christianity).
 [^wcc-full-communion-ucc]: World Council of Churches. [United Church of Canada, United Church of Christ formalize full communion](https://www.oikoumene.org/news/united-church-of-canada-united-church-of-christ-formalize-full-communion).
 [^cnewa-assyrian-east]: CNEWA. [The Assyrian Church of the East](https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
