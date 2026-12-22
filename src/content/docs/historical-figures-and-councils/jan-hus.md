@@ -18,7 +18,7 @@ Hus left a substantial body of writing: Latin treatises such as *On the Church* 
 
 ### The true church and the papacy
 
-Hus's most controversial teaching concerned [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Following the English reformer John Wyclif, he argued that the true church is the whole company of the predestined, known fully only to God, and that Christ alone is its head. The visible church contains both good and bad; a pope or bishop who lives contrary to Christ may not belong to the true church at all, however valid his office may appear. Hus did not deny the papal office as such, but he held that pope and cardinals could err and that obedience was owed to them only when their commands agreed with the law of Christ. In 1412 he appealed from the pope to Christ as supreme judge.[^fudge-hus][^odcc][^macculloch-reformation]
+Hus's most controversial teaching concerned [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Following the English reformer John Wyclif, he argued that the true church is the whole company of the predestined, known fully only to God, and that Christ alone is its head. The visible church contains both good and bad; a pope or bishop who lives contrary to Christ may not belong to the true church at all, however valid his office may appear. Hus did not deny the papal office as such, but he held that pope and cardinals could err and that obedience was owed to them only when their commands agreed with the law of Christ. In 1412 he appealed from the pope to Christ as supreme judge.[^fudge-hus][^odcc][^schaff-hcc6]
 
 His appeal to God above human authority may be set beside the words of the apostles:
 
@@ -32,7 +32,7 @@ Hus also appealed to Scripture as the supreme standard, insisting that no pope o
 
 ### Indulgences, simony, and the reform of the clergy
 
-Hus preached in Czech at the Bethlehem Chapel, founded in 1391 for preaching in the language of the people. He attacked the wealth, luxury, and simony of the clergy and called for a church that lived more plainly by the gospel. In 1412, when a papal bull authorized the sale of indulgences to finance a crusade against the king of Naples, Hus preached against it and against the excommunications that followed. The crisis turned his protest into a public conflict with the authorities in Prague. He also criticized the excessive veneration of images and relics.[^fudge-hus][^macculloch-reformation][^lindberg-european]
+Hus preached in Czech at the Bethlehem Chapel, founded in 1391 for preaching in the language of the people. He attacked the wealth, luxury, and simony of the clergy and called for a church that lived more plainly by the gospel. In 1412, when a papal bull authorized the sale of indulgences to finance a crusade against the king of Naples, Hus preached against it and against the excommunications that followed. The crisis turned his protest into a public conflict with the authorities in Prague. He also criticized the excessive veneration of images and relics.[^fudge-hus][^lindberg-european][^cathen-hus][^schaff-hcc6]
 
 At Constance he was accused of holding Wyclif's teaching that the substance of bread remains in the Eucharist, known as remanence, and of defending other condemned articles. He denied remanence and insisted that he held the Catholic faith on the sacrament. Wyclif's doctrines had been condemned at Prague in 1403 and later at the council; Hus had copied Wyclif's works and admired some of his ideas, but the relation between them is debated.[^fudge-hus][^odcc]
 
@@ -58,7 +58,7 @@ Catholics have traditionally regarded the Council of Constance as an ecumenical 
 
 Hus was born about 1369 in Husinec in southern Bohemia. He studied at the University of Prague, received the master of arts degree in 1396, and was ordained a priest in 1400. In 1402 he became preacher and administrator of the Bethlehem Chapel in Prague, a foundation created for Czech preaching, and he also taught at the university. Prague was then a major center of learning and reform: the university was founded in 1348, the city became an archbishopric in 1344, and the Czech reform tradition of Milíč of Kroměříž and Matěj of Janov had already called for frequent preaching and a simpler clergy.[^fudge-hus][^odcc]
 
-Wyclif's writings reached Prague near the end of the fourteenth century. In 1403 the university condemned forty-five articles drawn from Wyclif, and Hus was among those who refused to accept the condemnation. In 1409 King Wenceslaus IV issued the decree of Kutná Hora, giving the Czech nation three votes in the university and the other nations one vote among them; German masters and students left Prague, and Hus was elected rector of the university in the autumn of that year. In 1410 Archbishop Zbyněk Zajíc burned Wyclif's books and excommunicated Hus; Rome followed with a further sentence in 1411.[^fudge-hus][^macculloch-reformation]
+Wyclif's writings reached Prague near the end of the fourteenth century. In 1403 the university condemned forty-five articles drawn from Wyclif, and Hus was among those who refused to accept the condemnation. In 1409 King Wenceslaus IV issued the decree of Kutná Hora, giving the Czech nation three votes in the university and the other nations one vote among them; German masters and students left Prague, and Hus was elected rector of the university in the autumn of that year. In 1410 Archbishop Zbyněk Zajíc burned Wyclif's books and excommunicated Hus; Rome followed with a further sentence in 1411.[^fudge-hus][^macculloch-reformation][^cathen-hus][^schaff-hcc6]
 
 ### Excommunication and exile
 
@@ -68,13 +68,13 @@ In 1414 Hus was summoned to answer his teaching before the council at Constance,
 
 ### The Council of Constance and the execution
 
-The council examined Hus in public hearings in June 1415. Thirty-nine articles drawn from his writings were put to him on 8 June (thirty appeared in the final condemnation), and he answered that their meaning had been distorted. He refused to recant unless refuted from Scripture; Sigismund did not enforce the safe conduct, and the council pressed him. On 6 July 1415 he was condemned as a heretic, degraded, and handed to the civil power; he was burned that day at Constance and his ashes thrown into the Rhine. The council's decree of 15 June 1415 had already forbidden the lay chalice. Jerome of Prague, who came to support Hus, was burned at Constance on 30 May 1416.[^fudge-hus][^odcc][^macculloch-reformation]
+The council examined Hus in public hearings in June 1415. Thirty-nine articles drawn from his writings were put to him on 8 June (thirty appeared in the final condemnation), and he answered that their meaning had been distorted. He refused to recant unless refuted from Scripture; Sigismund did not enforce the safe conduct, and the council pressed him. On 6 July 1415 he was condemned as a heretic, degraded, and handed to the civil power; he was burned that day at Constance and his ashes thrown into the Rhine. The council's decree of 15 June 1415 had already forbidden the lay chalice. Jerome of Prague, who came to support Hus, was burned at Constance on 30 May 1416.[^fudge-hus][^odcc][^macculloch-reformation][^schaff-hcc6][^cathen-hus]
 
 The breach of the safe conduct became a lasting grievance. The council held that a promise of safe passage did not prevent it from judging a suspected heretic. Luther and later Protestants made his case a symbol of Roman treachery, while Catholic writers stressed his obstinacy in error; modern historians note that the trial record comes largely from his allies.[^fudge-hus][^odcc]
 
 ### Aftermath and memory
 
-Hus's execution shocked Bohemia. In September 1415 Bohemian and Moravian nobles protested and bound themselves to defend his teaching, and the movement soon took the name Hussite. After 1419 the Hussite Wars pitted Bohemian forces against papal and imperial crusades. The Hussites demanded free preaching, the chalice for the laity, clerical poverty, and punishment of mortal [sins](/systematic-theology/sin/), the Four Articles of Prague. They negotiated the Compactata of Basel in 1436, which allowed the chalice to Czechs and Moravians. The Utraquist church survived until the Battle of White Mountain in 1620, and the Unity of Brethren, founded in 1457 and later known as the Moravian Church, grew from this Hussite milieu.[^fudge-hus][^macculloch-reformation][^lindberg-european]
+Hus's execution shocked Bohemia. In September 1415 Bohemian and Moravian nobles protested and bound themselves to defend his teaching, and the movement soon took the name Hussite. After 1419 the Hussite Wars pitted Bohemian forces against papal and imperial crusades. The Hussites demanded free preaching, the chalice for the laity, clerical poverty, and punishment of mortal [sins](/systematic-theology/sin/), the Four Articles of Prague. They negotiated the Compactata of Basel in 1436, which allowed the chalice to Czechs and Moravians. The Utraquist church survived until the Battle of White Mountain in 1620, and the Unity of Brethren, founded in 1457 and later known as the Moravian Church, grew from this Hussite milieu.[^fudge-hus][^macculloch-reformation][^lindberg-european][^schaff-hcc6][^cathen-hussites]
 
 Hus was remembered by Luther and the Protestant reformers as a martyr and forerunner, though he was not a Lutheran, and by Czechs as a symbol of national and religious identity. The [History of Christianity](/church-history/history-of-christianity/) records his long legacy. July 6 is a public holiday in the Czech Republic, and modern scholars on both sides have sought to understand him in his fifteenth-century context.[^odcc][^fudge-hus]
 
@@ -117,6 +117,9 @@ Historians and churches agree that Hus was a reform preacher, that the Council o
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- Schaff, Philip, and David S. Schaff. [History of the Christian Church, vol. 6 (Christian Classics Ethereal Library)](https://www.ccel.org/ccel/schaff/hcc6.html).
+- [Jan Hus](https://www.newadvent.org/cathen/07584b.htm). *The Catholic Encyclopedia*.
+- [Hussites](https://www.newadvent.org/cathen/07585a.htm). *The Catholic Encyclopedia*.
 
 [^fudge-hus]: Fudge, Thomas A. *Jan Hus: Religious Reform and Social Revolution in Bohemia*. London: I. B. Tauris, 2010.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
@@ -124,3 +127,6 @@ Historians and churches agree that Hus was a reform preacher, that the Council o
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^lindberg-european]: Lindberg, Carter. *The European Reformations*. Oxford: Wiley-Blackwell, 2010.
 [^jp2-hus]: John Paul II. [Address to the Participants in the International Symposium on Jan Hus (17 December 1999)](https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html). Vatican.
+[^schaff-hcc6]: Schaff, Philip, and David S. Schaff. [History of the Christian Church, vol. 6 (Christian Classics Ethereal Library)](https://www.ccel.org/ccel/schaff/hcc6.html).
+[^cathen-hus]: [Jan Hus](https://www.newadvent.org/cathen/07584b.htm). *The Catholic Encyclopedia*.
+[^cathen-hussites]: [Hussites](https://www.newadvent.org/cathen/07585a.htm). *The Catholic Encyclopedia*.

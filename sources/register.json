@@ -2284,5 +2284,59 @@
 		"url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1999/december/documents/hf_jp-ii_spe_17121999_jan-hus.html",
 		"expect": "deep regret",
 		"note": "Read 2026-12-22."
+	},
+	{
+		"id": "cathen-hus",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Jan Hus",
+		"url": "https://www.newadvent.org/cathen/07584b.htm",
+		"expect": "Bethlehem",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-hussites",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Hussites",
+		"url": "https://www.newadvent.org/cathen/07585a.htm",
+		"expect": "Compactata",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-knox",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "John Knox",
+		"url": "https://www.newadvent.org/cathen/08680a.htm",
+		"expect": "Rochester",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-versions",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Versions of the Bible",
+		"url": "https://www.newadvent.org/cathen/15367a.htm",
+		"expect": "Tyndale",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "schaff-hcc6",
+		"kind": "online",
+		"who": "Schaff, Philip, and David S. Schaff",
+		"title": "History of the Christian Church, vol. 6 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc6.html",
+		"expect": "History of the Christian Church",
+		"note": "Public-domain history of the early 1900s; dated, so use it for dates and events. Sections on Hus read 2026-12-22."
+	},
+	{
+		"id": "parker-tyndale-answer",
+		"kind": "online",
+		"who": "Tyndale, William",
+		"title": "An Answer to Sir Thomas More's Dialogue (Parker Society edition, 1850; Internet Archive)",
+		"url": "https://archive.org/details/answertosirthoma00tynduoft",
+		"expect": "Thomas More",
+		"note": "The editor's introduction gives the dates of the exchange with More. Read 2026-12-22."
 	}
 ]
