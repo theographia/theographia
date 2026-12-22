@@ -3022,5 +3022,292 @@
 		"url": "https://www.newadvent.org/cathen/15047a.htm",
 		"expect": "trias",
 		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "britannica-theology",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Theology: Functions of theology",
+		"url": "https://www.britannica.com/topic/theology/Functions-of-theology",
+		"expect": "dogmatics",
+		"note": "Read online 2026-12-22. Supports dogmatics/totality of teachings plus ethics and apologetics only, not the loci list; do not rely on AI-generated summaries. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "vatican-ccc-dossier",
+		"kind": "online",
+		"who": "Vatican",
+		"title": "Informative Dossier on the Catechism of the Catholic Church",
+		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/ccc_documents/rc_con_cfaith_doc_19920625_informative-ccc_en.html",
+		"expect": "1992",
+		"note": "Read online 2026-12-22. Supports formal approval 25 June 1992, not the promulgation date."
+	},
+	{
+		"id": "oca-brochure",
+		"kind": "online",
+		"who": "Orthodox Church in America",
+		"title": "The Orthodox Church: A Parish Brochure (Part II)",
+		"url": "https://www.oca.org/reflections/fr.-john-breck/the-orthodox-church-a-parish-brochure-part-ii",
+		"expect": "Holy Tradition",
+		"note": "Read online 2026-12-22 (Bible within Holy Tradition, Creed/councils, liturgical prayer)."
+	},
+	{
+		"id": "britannica-de-principiis",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "De principiis",
+		"url": "https://www.britannica.com/topic/De-principiis",
+		"expect": "rule of faith",
+		"note": "Read online 2026-12-22, curated excerpt only (prior to 231, ordered statement, rule of faith); cite the curated excerpt only, not the AI Quick Summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "oca-palamas",
+		"kind": "online",
+		"who": "Orthodox Church in America",
+		"title": "Saint Gregory Palamas",
+		"url": "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/fourteenth-century/saint-gregory-palamas",
+		"expect": "Gregory Palamas",
+		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "apology-xviii",
+		"kind": "online",
+		"who": "Apology of the Augsburg Confession",
+		"title": "Article XVIII: Of Free Will (§§67–76)",
+		"url": "https://bookofconcord.org/defense/of-free-will/",
+		"expect": "Of Free Will",
+		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "iep-luther",
+		"kind": "online",
+		"who": "Internet Encyclopedia of Philosophy",
+		"title": "Martin Luther",
+		"url": "https://iep.utm.edu/luther/",
+		"expect": "Martin Luther",
+		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "sep-fideism",
+		"kind": "online",
+		"who": "Stanford Encyclopedia of Philosophy",
+		"title": "Fideism",
+		"url": "https://plato.stanford.edu/archIves/sum2015/entries/fideism/",
+		"expect": "Fideism",
+		"note": "Read online 2026-12-22. URL reproduces the report's archIves capitalization verbatim."
+	},
+	{
+		"id": "anglican-communion-reason",
+		"kind": "online",
+		"who": "Anglican Communion Office",
+		"title": "The Role of Scripture, Tradition and Reason",
+		"url": "https://www.anglicancommunion.org/the-role-of-scripture-tradition-reason/",
+		"expect": "Scripture",
+		"note": "Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "wesleyan-quadrilateral",
+		"kind": "online",
+		"who": "The Wesleyan Church",
+		"title": "The Wesleyan Quadrilateral",
+		"url": "https://www.wesleyan.org/the-wesleyan-quadrilateral",
+		"expect": "Wesleyan Quadrilateral",
+		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "ag-pentecostalism",
+		"kind": "online",
+		"who": "Assemblies of God News",
+		"title": "What Is Pentecostalism? (2020)",
+		"url": "https://news.ag.org/en/articles/spiritual%20life/2020/09/what%20is%20pentecostalism",
+		"expect": "Pentecostalism",
+		"note": "Read online 2026-12-22. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "mwc-convictions",
+		"kind": "online",
+		"who": "Mennonite World Conference",
+		"title": "Vision, Mission and Shared Convictions",
+		"url": "https://mwc-cmm.org/en/vision-mission-and-shared-convictions/",
+		"expect": "Shared Convictions",
+		"note": "Read online 2026-12-22."
+	},
+	{
+		"id": "pascal-pensees-ccel",
+		"kind": "online",
+		"who": "Pascal, Blaise",
+		"title": "Pensées, Section IV (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/pascal/pensees.v.html",
+		"expect": "heart has its reasons",
+		"note": "Section IV fragments 277-278 opened and read 2026-12-22; expect string verified in the opened text."
+	},
+	{
+		"id": "sep-kant-religion",
+		"kind": "online",
+		"who": "Stanford Encyclopedia of Philosophy",
+		"title": "Kant's Philosophy of Religion",
+		"url": "https://plato.stanford.edu/archIves/spr2005/entries/kant-religion/",
+		"expect": "Kant",
+		"note": "Read online 2026-12-22. URL reproduces the report's archIves capitalization verbatim."
+	},
+	{
+		"id": "ekd-barmen",
+		"kind": "online",
+		"who": "Evangelical Church in Germany (EKD)",
+		"title": "The Barmen Declaration",
+		"url": "https://www.ekd.de/en/The-Barmen-Declaration-303.htm?_hsenc=p2ANqtz-9saeEYJozaBE-UzEOIAmyCQCFFe7Y-FenGUgsCLyL_wV049fvxOrUUzF-FuCiz-r5KBR50TGF3Yp92scy6bVO9DdPJyA&_hsmi=309519418",
+		"expect": "one Word of God",
+		"note": "Opened and read 2026-12-22 (thesis 1 verified); expect string verified in the opened text. URL verbatim from search results, tracking parameters included; the clean overview page was not opened, so it was not substituted."
+	},
+	{
+		"id": "ewtn-21-councils",
+		"kind": "online",
+		"who": "EWTN",
+		"title": "The 21 Ecumenical Councils of the Church",
+		"url": "https://www.ewtn.com/catholicism/library/21-ecumenical-councils-of-the-church-29827",
+		"expect": "21 Ecumenical Councils",
+		"note": "Opened and read 2026-12-22. Catholic source used only for the Catholic 21 list."
+	},
+	{
+		"id": "oca-councils",
+		"kind": "online",
+		"who": "Orthodox Church in America",
+		"title": "Lives of all saints commemorated on July 13",
+		"url": "https://www.oca.org/saints/all-lives/20149/07/13",
+		"expect": "Seven Holy Ecumenical Councils",
+		"note": "Re-opened and read 2026-12-22 (Seven Holy Ecumenical Councils list; 843 restoration; icons honoured, worship only the Triune God)."
+	},
+	{
+		"id": "wcc-oriental-orthodox",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Oriental Orthodox Churches",
+		"url": "https://www.oikoumene.org/node/6097",
+		"expect": "first three ecumenical councils",
+		"note": "Opened and read 2026-12-22. Dictionary of the Ecumenical Movement entry (2002)."
+	},
+	{
+		"id": "britannica-homoousios",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Homoousios",
+		"url": "https://www.britannica.com/topic/homoousios",
+		"expect": "homoousios",
+		"note": "Article body read 2026-12-22; do not rely on AI-generated Top Questions summaries. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "britannica-christianity-heresy",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Christianity: Aversion of Heresy — The Establishment of Orthodoxy",
+		"url": "https://www.britannica.com/topic/Christianity/Aversion-of-heresy-the-establishment-of-orthodoxy",
+		"expect": "Apollinaris",
+		"note": "Article body read 2026-12-22; do not rely on AI-generated Top Questions summaries. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "britannica-nestorius",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Nestorius",
+		"url": "https://www.britannica.com/biography/Nestorius",
+		"expect": "Nestorius",
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "britannica-eutyches",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Eutyches",
+		"url": "https://www.britannica.com/topic/Eutyches",
+		"expect": "Robber Synod",
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary. Site refuses scripted requests (HTTP 403), so the link is not checked automatically; read in a browser.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "bibleodyssey-nt-canon",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "The New Testament Canon",
+		"url": "https://www.bibleodyssey.org/articles/the-new-testament-canon/",
+		"expect": "The New Testament Canon",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "bibleodyssey-why-bible",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "Why Does the Bible Look the Way It Does?",
+		"url": "https://www.bibleodyssey.org/articles/why-does-the-bible-look-the-way-it-does/",
+		"expect": "Why Does the Bible Look the Way It Does?",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "bibleodyssey-vulgate",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "Vulgate",
+		"url": "https://www.bibleodyssey.org/articles/vulgate/",
+		"expect": "Vulgate",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "bibleodyssey-versions",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "What Are the Earliest Versions and Translations of the Bible?",
+		"url": "https://www.bibleodyssey.org/articles/what-are-the-earliest-versions-and-translations-of-the-bible/",
+		"expect": "What Are the Earliest Versions and Translations of the Bible?",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "bibleodyssey-paul-authorship",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "Paul and Authorship",
+		"url": "https://www.bibleodyssey.org/articles/paul-and-authorship/",
+		"expect": "Paul and Authorship",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "bibleodyssey-2peter",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "2 Peter",
+		"url": "https://www.bibleodyssey.org/articles/2-peter/",
+		"expect": "2 Peter",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "bibleodyssey-qumran",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "The \"Other\" Bible from Qumran",
+		"url": "https://www.bibleodyssey.org/articles/the-other-bible-from-qumran/",
+		"expect": "Bible from Qumran",
+		"note": "Read online 2026-12-22 for the Part 2 report. Expect string proposed from the title/summary read; verify on the live page (check script not run)."
+	},
+	{
+		"id": "athanasius-festal39",
+		"kind": "online",
+		"who": "Athanasius of Alexandria",
+		"title": "Festal Letter 39 (for 367)",
+		"url": "https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html",
+		"expect": "Athanasius: Select Works and Letters",
+		"note": "Read online 2026-12-22 for the Part 2 report; expect string proposed, verify on the live page (check script not run). Same work as the existing athanasius-letter39 entry, which points at the volume page; this entry points at the specific Festal Letter 39 section. Supports the 367 list contents, not 'earliest surviving'."
+	},
+	{
+		"id": "sep-hermeneutics",
+		"kind": "online",
+		"who": "Stanford Encyclopedia of Philosophy",
+		"title": "Hermeneutics",
+		"url": "https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/",
+		"expect": "The Hermeneutical Circle",
+		"note": "Read online 2026-12-22 (Winter 2022 edition, §§1.3, 2-2.2). URL copied verbatim from the report, including the capital I in archIves."
 	}
 ]
