@@ -9,7 +9,7 @@ verses.json maps a reference label as written in the article, e.g. "John 3:16" o
 quote block in an article ("> text", blank ">" line, "> Ref (BSB)") is compared
 with it. Missing references are listed so you can fetch them and re-run.
 
-Checks: front matter title/ID against sources/article-index.csv; no H1; the six
+Checks: front matter title/ID against sources/article-index.csv; no H1; the seven
 sections in order; quotes; internal links resolve and are not self-links; plain-text
 Related Articles titles exist in the index; sentences that point to "the article on X"
 without a link. Exit code 1 if any problem is found.
@@ -33,7 +33,7 @@ for p in glob.glob('src/content/docs/**/*.md', recursive=True):
     rel = os.path.relpath(p, 'src/content/docs')[:-3]
     slugs.add('/' + rel.replace('/index', '') + '/')
 
-SECTIONS_TAIL = ['Historical Context', 'Key Scripture References', 'Related Articles', 'Selected Bibliography']
+SECTIONS_TAIL = ['Historical Context', 'Key Scripture References', 'Where Things Stand', 'Related Articles', 'Selected Bibliography']
 problems, missing = 0, set()
 for f in files:
     s = open(f, encoding='utf-8').read()
@@ -46,7 +46,7 @@ for f in files:
     if aid not in by_id or by_id[aid]['Title'] != title:
         print(f'  FRONT MATTER MISMATCH: {title!r} / {aid} vs index {by_id.get(aid, {}).get("Title")!r}'); problems += 1
     heads = re.findall(r'^## (.*)$', s, re.M)
-    if len(heads) != 6 or heads[0] != 'Quick Summary' or heads[2:] != SECTIONS_TAIL:
+    if len(heads) != 7 or heads[0] != 'Quick Summary' or heads[2:] != SECTIONS_TAIL:
         print('  SECTION ORDER PROBLEM:', heads); problems += 1
     if any(l.startswith('# ') for l in s.splitlines()):
         print('  H1 in body'); problems += 1
