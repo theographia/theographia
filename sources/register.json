@@ -17,7 +17,7 @@
 		"publisher": "University of Chicago Press",
 		"year": "1971",
 		"isbn": "9780226653716",
-		"note": "Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified."
+		"note": "Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified. Copy in Jonathan's Calibre library (labelled there as volume 2); passages read 2026-12-22."
 	},
 	{
 		"id": "pelikan-creeds",
@@ -37,7 +37,7 @@
 		"publisher": "Continuum",
 		"year": "2001",
 		"isbn": "9780826452528",
-		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing."
+		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. The text read on 2026-12-22 is the 4th edition (A. & C. Black, 1968) in Jonathan's Calibre library, not the 2001 printing."
 	},
 	{
 		"id": "metzger-canon",
@@ -126,7 +126,7 @@
 		"publisher": "Baker Academic",
 		"year": "2013",
 		"isbn": "9780801036439",
-		"note": "Edition statement not confirmed by the catalog record."
+		"note": "Edition statement not confirmed by the catalog record. 3rd edition, 2013: copy in Jonathan's Calibre library; passages read 2026-12-22."
 	},
 	{
 		"id": "book-of-concord",
@@ -2412,7 +2412,7 @@
 		"publisher": "Wm. B. Eerdmans Publishing Company",
 		"year": "2005",
 		"isbn": "9780802831675",
-		"note": "Cited as the author's own statement of his view; the text was not read."
+		"note": "Cited as the author's own statement of his view; the text was not read. The text has since been read, in Jonathan's Calibre library, on 2026-12-22."
 	},
 	{
 		"id": "cathen-francis",
@@ -3358,5 +3358,25 @@
 		"year": "2002",
 		"isbn": "9780310224815",
 		"note": "Revised and expanded edition. In Jonathan's Calibre library; entries read 2026-12-22."
+	},
+	{
+		"id": "mcgrath-christian-theology",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Christian Theology: An Introduction",
+		"publisher": "Wiley-Blackwell",
+		"year": "2017",
+		"isbn": "9781118874387",
+		"note": "6th edition, from the book's own copyright page. In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "ndt-davie",
+		"kind": "book",
+		"who": "Davie, Martin, et al., eds.",
+		"title": "New Dictionary of Theology: Historical and Systematic",
+		"publisher": "IVP Academic",
+		"year": "2016",
+		"isbn": "9780830824557",
+		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work."
 	}
 ]

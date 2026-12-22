@@ -24,9 +24,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | ID | Author or editor | Title | Publisher | Year | ISBN | Notes |
 |---|---|---|---|---|---|---|
 | odcc | Cross, F. L., and E. A. Livingstone, eds. | *The Oxford Dictionary of the Christian Church* | Oxford University Press | 1997 | 9780192116550 | 3rd edition, 1997 (not the 2005 revision): the copy in Jonathan's Google Drive, title page checked. Footnotes were checked against its entries on 2026-12-22. |
-| pelikan-ct1 | Pelikan, Jaroslav | *The Emergence of the Catholic Tradition (100-600)* | University of Chicago Press | 1971 | 9780226653716 | Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified. |
+| pelikan-ct1 | Pelikan, Jaroslav | *The Emergence of the Catholic Tradition (100-600)* | University of Chicago Press | 1971 | 9780226653716 | Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified. Copy in Jonathan's Calibre library (labelled there as volume 2); passages read 2026-12-22. |
 | pelikan-creeds | Pelikan, Jaroslav, and Valerie Hotchkiss, eds. | *Creeds and Confessions of Faith in the Christian Tradition* | Yale University Press | 2003 | 9780300093919 | Four volumes with CD-ROM. A standard collection of creed and confession texts. |
-| kelly-ecd | Kelly, J. N. D. | *Early Christian Doctrines* | Continuum | 2001 | 9780826452528 | This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. |
+| kelly-ecd | Kelly, J. N. D. | *Early Christian Doctrines* | Continuum | 2001 | 9780826452528 | This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. The text read on 2026-12-22 is the 4th edition (A. & C. Black, 1968) in Jonathan's Calibre library, not the 2001 printing. |
 | metzger-canon | Metzger, Bruce M. | *The Canon of the New Testament: Its Origin, Development, and Significance* | Oxford University Press | 1997 | 9780198269540 | The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987. |
 | metzger-text | Metzger, Bruce M., and Bart D. Ehrman | *The Text of the New Testament: Its Transmission, Corruption, and Restoration* | Oxford University Press | 2005 | 9780195161229 | 4th edition (2005), Metzger and Ehrman. Catalog record lists Metzger only; co-author confirmed by blind review. |
 | tov-tc | Tov, Emanuel | *Textual Criticism of the Hebrew Bible* | Fortress Press | 2011 | 9780800696641 | Edition and exact print date not confirmed by the catalog record. |
@@ -35,7 +35,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | ware-orthodox | Ware, Kallistos | *The Orthodox Church* | Penguin | 1993 | 9780140146561 | Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). |
 | louth-eo | Louth, Andrew | *Introducing Eastern Orthodox Theology* | IVP Academic | 2013 | 9780830840458 | There is no chapter on the church as such; do not cite a chapter for ecclesiology. |
 | bavinck-rd1 | Bavinck, Herman | *Reformed Dogmatics* | Baker Academic | 2003 | 9780801026553 | Four volumes, edited by John Bolt, volume 1 shown (Prolegomena). Other volumes not yet verified. |
-| erickson-ct | Erickson, Millard J. | *Christian Theology* | Baker Academic | 2013 | 9780801036439 | Edition statement not confirmed by the catalog record. |
+| erickson-ct | Erickson, Millard J. | *Christian Theology* | Baker Academic | 2013 | 9780801036439 | Edition statement not confirmed by the catalog record. 3rd edition, 2013: copy in Jonathan's Calibre library; passages read 2026-12-22. |
 | book-of-concord | Kolb, Robert, and Timothy J. Wengert, eds. | *The Book of Concord: The Confessions of the Evangelical Lutheran Church* | Fortress Press | 2000 | 9780800627409 | Catalog lists the church body as author; editors are from the title page and should be confirmed when cited. |
 | calvin-inst-wjk | Calvin, John | *Institutes of the Christian Religion* | Westminster John Knox Press | 2001 | 9780664220280 | Editor and translator not confirmed by the catalog record; confirm before citing. |
 | gonzalez-sc1 | González, Justo L. | *The Story of Christianity, vol. 1* | HarperOne | 2010 | 9780061855887 | Catalog subtitle: The Early Church to the Reformation. |
@@ -155,8 +155,10 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | dawson-knox | Dawson, Jane | *John Knox* | Yale University Press | 2015 | 9780300214185 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
 | daniell-tyndale | Daniell, David | *William Tyndale: A Biography* | Yale University Press | 1994 | 9780300183887 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
 | tyndale-obedience | Tyndale, William, and David Daniell, ed. | *The Obedience of a Christian Man* | Penguin Books | 2000 | 9780140434774 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the text was not read here. |
-| hurtado-lord | Hurtado, Larry W. | *Lord Jesus Christ* | Wm. B. Eerdmans Publishing Company | 2005 | 9780802831675 | Cited as the author's own statement of his view; the text was not read. |
+| hurtado-lord | Hurtado, Larry W. | *Lord Jesus Christ* | Wm. B. Eerdmans Publishing Company | 2005 | 9780802831675 | Cited as the author's own statement of his view; the text was not read. The text has since been read, in Jonathan's Calibre library, on 2026-12-22. |
 | burgess-nidpcm | Burgess, Stanley M., and Eduard M. van der Maas, eds. | *The New International Dictionary of Pentecostal and Charismatic Movements* | Zondervan | 2002 | 9780310224815 | Revised and expanded edition. In Jonathan's Calibre library; entries read 2026-12-22. |
+| mcgrath-christian-theology | McGrath, Alister E. | *Christian Theology: An Introduction* | Wiley-Blackwell | 2017 | 9781118874387 | 6th edition, from the book's own copyright page. In Jonathan's Calibre library; passages read 2026-12-22. |
+| ndt-davie | Davie, Martin, et al., eds. | *New Dictionary of Theology: Historical and Systematic* | IVP Academic | 2016 | 9780830824557 | 2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. |
 
 ## Online texts and documents
 
