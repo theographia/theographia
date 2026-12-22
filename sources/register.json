@@ -3427,5 +3427,113 @@
 		"year": "2005",
 		"isbn": "9780801026942",
 		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "gedsh-church-east",
+		"kind": "online",
+		"who": "Brock, Sebastian P., and James F. Coakley",
+		"title": "Church of the East (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Church-of-the-East",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-ecumenical",
+		"kind": "online",
+		"who": "Brock, Sebastian P.",
+		"title": "Ecumenical dialogue (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Ecumenical-dialogue",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-china",
+		"kind": "online",
+		"who": "Takahashi, Hidemi",
+		"title": "China, Syriac Christianity in (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/China-Syriac-Christianity-in",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-thomas-christians",
+		"kind": "online",
+		"who": "Brock, Sebastian P.",
+		"title": "Thomas Christians (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Thomas-Christians",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-dadisho",
+		"kind": "online",
+		"who": "Van Rompay, Lucas",
+		"title": "Dadishoʿ I (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Dadisho-I",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-martyrs",
+		"kind": "online",
+		"who": "Brock, Sebastian P.",
+		"title": "Martyrs and persecutions (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Martyrs-and-persecutions",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-babai",
+		"kind": "online",
+		"who": "Brock, Sebastian P.",
+		"title": "Babai the Great (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Babai-the-Great",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-baghdad",
+		"kind": "online",
+		"who": "Takahashi, Hidemi",
+		"title": "Baghdad (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Baghdad",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-liturgy",
+		"kind": "online",
+		"who": "Brock, Sebastian P.",
+		"title": "Liturgy (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Liturgy",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-nisibis",
+		"kind": "online",
+		"who": "Becker, Adam H.",
+		"title": "Nisibis, School of (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Nisibis-School-of",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-theodore",
+		"kind": "online",
+		"who": "Van Rompay, Lucas",
+		"title": "Theodore of Mopsuestia (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Theodore-of-Mopsuestia",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "wcc-assyrian",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Holy Apostolic Catholic Assyrian Church of the East",
+		"url": "https://www.oikoumene.org/member-churches/holy-apostolic-catholic-assyrian-church-of-the-east",
+		"expect": "Assyrian",
+		"note": "The church's own account as a WCC member. Read 2026-12-22."
 	}
 ]
