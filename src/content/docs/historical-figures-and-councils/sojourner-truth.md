@@ -20,7 +20,7 @@ In 1844 Truth moved to Northampton, Massachusetts, and joined the Northampton As
 
 ### Faith, preaching, and reform
 
-Truth's Christian faith was at the center of her public life. She spoke as a preacher and exhorted audiences to repentance and faith, and she drew on the Bible to argue against slavery and for the dignity of women. Her religious language was not a private comfort added to her reform work; it was the foundation from which she spoke. She joined the Methodist tradition, and she moved easily among evangelical Protestants, abolitionists, and other reformers without fitting neatly into any single movement. Her theology emphasized God's justice, the equality of men and women before God, and the hope of freedom.[^washington-truth][^nps-truth][^painter-truth] She read the Bible as a message of good news to the poor and liberty to captives:
+Truth's Christian faith was at the center of her public life. She spoke as a preacher and exhorted audiences to repentance and faith, and she drew on the Bible to argue against slavery and for the dignity of women. Her religious language was not a private comfort added to her reform work; it was the foundation from which she spoke. She joined the Methodist tradition, and she moved easily among evangelical [Protestants](/denominations-and-traditions/protestant-christianity/), abolitionists, and other reformers without fitting neatly into any single movement. Her theology emphasized God's justice, the equality of men and women before God, and the hope of freedom.[^washington-truth][^nps-truth][^painter-truth] Isaiah's message of good news to the poor and liberty to captives speaks to those themes:
 
 > The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners,
 >
@@ -28,13 +28,13 @@ Truth's Christian faith was at the center of her public life. She spoke as a pre
 
 Truth's public career took her across the northern states. She spoke at antislavery meetings, women's rights conventions, and religious gatherings, and she supported herself partly by selling photographs of herself. During the Civil War she helped recruit Black men for the Union Army. In 1864 she worked for the National Freedmen's Relief Association in Washington, D.C., where she met President Abraham Lincoln, and she pressed for desegregation of the city's streetcars. After the war she advocated for land grants for formerly enslaved people and continued to speak for the rights of African Americans and women. In 1872 she returned to Battle Creek, Michigan, and attempted to vote, though she was turned away. She died at her home in Battle Creek on 26 November 1883.[^nps-truth][^washington-truth][^painter-truth]
 
-Truth's message joined the two great reform causes of her age. She argued that the same God who heard the cries of enslaved people also called women to speak and act. The Exodus story, in which God sees the suffering of an oppressed people, gave her a language for abolition:
+Truth's message joined the two great reform causes of her age. She argued that the same God who heard the cries of enslaved people also called women to speak and act. The Exodus story, in which God sees the suffering of an oppressed people, gave many opponents of slavery a language for abolition:
 
 > The LORD said, “I have indeed seen the affliction of My people in Egypt. I have heard them crying out because of their oppressors, and I am aware of their sufferings.
 >
 > Exodus 3:7 (BSB)
 
-For her, the Christian gospel also overturned the hierarchies of race, status, and sex:
+A verse often cited against hierarchies of race, status, and sex reads:
 
 > There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.
 >
@@ -44,7 +44,7 @@ For her, the Christian gospel also overturned the hierarchies of race, status, a
 
 In May 1851 Truth attended the Ohio Women's Rights Convention in Akron, Ohio, where she gave the speech that became known as the "Ain't I a Woman?" speech. She spoke without a written text, and her words survive only in reports written by other people. The earliest detailed report was published by Marius Robinson, the editor of the *Anti-Slavery Bugle*, on 21 June 1851, within a month of the convention. Robinson's version presents Truth as a forceful advocate of women's rights who cited her own labor and her reading of the Bible, and it does not contain the phrase "Ain't I a Woman?"[^nps-truth][^painter-truth]
 
-Twelve years later, in 1863, Frances Dana Barker Gage published a different version of the speech in the *New York Independent*. Gage had presided at the convention, and her account presented Truth speaking in the dialect then associated with enslaved Black people in the South. She added the repeated question "Ain't I a Woman?" and included a claim that Truth had borne thirteen children, most of whom were sold into slavery. Truth grew up in New York speaking Dutch, not a Southern slave dialect, and she had five children, not thirteen. Gage's version was reprinted in later years and became the version most people recognize.[^nps-truth][^mabee-truth][^painter-truth]
+Twelve years later, in 1863, Frances Dana Barker Gage published a different version of the speech in the *New York Independent*. Gage had presided at the convention, and her account presented Truth speaking in the dialect then associated with enslaved Black people in the South. She added a repeated question, now usually quoted as "Ain't I a Woman?", and included a claim that Truth had borne thirteen children, most of whom were sold into slavery. Truth grew up in New York speaking Dutch, not a Southern slave dialect, and she had five children, not thirteen. Gage's version was reprinted in later years and became the version most people recognize.[^nps-truth][^mabee-truth][^painter-truth]
 
 Historians therefore treat the famous version with caution. The speech was memorable, and there is no doubt that Truth spoke powerfully about women's rights, her labor, her faith, and her experience of slavery. The exact wording, dialect, and some details in Gage's account are later additions and should not be quoted as if they were a transcript. The scholarly consensus, associated especially with Nell Irvin Painter's biography, favors Robinson's report as the more reliable record of what Truth said. This does not diminish the speech; it clarifies how a powerful oral performance became a famous text through memory and editing.[^painter-truth][^mabee-truth][^nps-truth]
 
@@ -73,7 +73,7 @@ After her death in 1883, Truth's *Narrative* and her speeches continued to circu
 
 ## Key Scripture References
 
-The passages below are central to Truth's preaching and to the biblical arguments for freedom and equality.
+The passages below are often cited in biblical arguments for freedom and equality.
 
 - **Exodus 3:7-8.** God sees the suffering of an oppressed people and comes to deliver them.
 - **Isaiah 61:1-2.** The Spirit anoints the preacher to bring good news to the poor and freedom to captives.
