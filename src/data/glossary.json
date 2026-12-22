@@ -5432,5 +5432,84 @@
 			"Nonconformity"
 		],
 		"varies": false
+	},
+	{
+		"term": "Holy Club",
+		"definition": "An informal group of Oxford students in the late 1720s and 1730s, first gathered by Charles Wesley and led by his brother John. They met for prayer, Bible study, fasting and works of mercy, and other students mocked them as 'Methodists'; George Whitefield was briefly a member.",
+		"article": "John Wesley",
+		"match": [
+			"Holy Club"
+		],
+		"varies": false
+	},
+	{
+		"term": "Curate",
+		"definition": "In the Church of England, a priest or licensed minister who assists the incumbent of a parish. John Newton served as curate at Olney before becoming rector of St Mary Woolnoth in London.",
+		"article": "John Newton",
+		"match": [
+			"curate",
+			"curates"
+		],
+		"varies": false
+	},
+	{
+		"term": "Clapham Sect",
+		"definition": "A circle of evangelical Anglican families and friends in Britain from about 1790 to 1830, many of them living near Clapham, south of London. Its members, including William Wilberforce, worked for the abolition of slavery, missions, and moral and social reform.",
+		"article": "William Wilberforce",
+		"match": [
+			"Clapham Sect"
+		],
+		"varies": false
+	},
+	{
+		"term": "Gradual emancipation",
+		"definition": "The policy of ending slavery step by step instead of at once. Such laws often freed only children born after a set date and required them to work for their former owners for years before becoming fully free.",
+		"article": "William Wilberforce",
+		"match": [
+			"gradual emancipation",
+			"gradual emancipation law",
+			"gradual emancipation laws"
+		],
+		"varies": false
+	},
+	{
+		"term": "Down-Grade Controversy",
+		"definition": "A dispute among British Baptists in 1887-88, when Charles Spurgeon warned that liberal theology was spreading in Nonconformist churches and then withdrew from the Baptist Union. Many Baptists thought his charges were too vague and divisive, and the Union passed a vote of censure against him.",
+		"article": "Charles H. Spurgeon",
+		"match": [
+			"Down-Grade Controversy",
+			"Down-Grade",
+			"Down Grade"
+		],
+		"varies": false
+	},
+	{
+		"term": "Particular Baptists",
+		"definition": "The Calvinist branch of English Baptist life, which arose in the 1630s and 1640s and held that Christ died to save the elect. Charles Spurgeon's church belonged to this tradition.",
+		"article": "Baptist Traditions",
+		"match": [
+			"Particular Baptist",
+			"Particular Baptists"
+		],
+		"varies": false
+	},
+	{
+		"term": "General Baptists",
+		"definition": "The older branch of English Baptist life, which held that Christ died for all people and that salvation is open to all who believe. Many General Baptists in the eighteenth century moved toward Unitarian views.",
+		"article": "Baptist Traditions",
+		"match": [
+			"General Baptist",
+			"General Baptists"
+		],
+		"varies": false
+	},
+	{
+		"term": "Second Great Awakening",
+		"definition": "A series of Protestant religious revivals in the United States from about 1790 to the 1840s. It led to rapid church growth and helped inspire reform movements such as abolition and women's rights.",
+		"article": "Sojourner Truth",
+		"match": [
+			"Second Great Awakening"
+		],
+		"varies": false
 	}
 ]
