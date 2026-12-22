@@ -90,9 +90,9 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 ## Historical Context
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^gonzalez-sc1]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^odcc][^gonzalez-sc1]
 
-**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^aquinas-summa]
+**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^odcc][^aquinas-summa]
 
 **The Reformation.** The Reformers questioned the sacramental system of the medieval church. [Luther](/historical-figures-and-councils/martin-luther/) reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.[^macculloch-history][^calvin-inst-wjk]
 
@@ -127,6 +127,7 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -160,3 +161,4 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^cathen-sacraments]: [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
 [^wcc-bem-tanner]: World Council of Churches. [Faith and Order today: Mary Tanner on miracles of the ecumenical movement](https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -73,9 +73,9 @@ Most traditions teach that grace is given through the life of the church, in the
 
 **The Bible and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles (non-Jews). The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
 
-**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd]
+**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd][^odcc]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa][^odcc]
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord][^erickson-ct]
 
@@ -109,6 +109,7 @@ All the major traditions agree that salvation and everything good in the Christi
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -146,3 +147,4 @@ All the major traditions agree that salvation and everything good in the Christi
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

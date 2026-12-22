@@ -60,7 +60,7 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 
 ### Reception in the churches
 
-- **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox]
+- **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox][^odcc]
 - **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)).
 - **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
 - **[Protestant](/denominations-and-traditions/protestant-christianity/) churches.** The [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions in general accept the teaching of the early councils about the Trinity and Christ, while holding that councils may err and are subject to [Scripture](/systematic-theology/scripture-and-its-authority/). Many Protestants use the title *Theotokos* as a way of safeguarding the doctrine of the incarnation, and some prefer to avoid it because of its associations with devotion to Mary.[^pelikan-creeds]
@@ -112,6 +112,7 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 - Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html). (A nineteenth-century translation of the council documents.)
 - Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
 - Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Doctrine and reception**
 
@@ -138,3 +139,4 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 [^moffett-asia1]: Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
 [^frend-monophysite]: Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
 [^vatican-christological-1994]: John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

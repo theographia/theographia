@@ -14,7 +14,7 @@ The tradition is often called "Nestorian," a name that its members reject, becau
 
 ### Names
 
-Scholars today generally call this tradition the Church of the East, or the East Syriac or Assyrian church, after its language and its heartland. "Nestorian" was a name given by its opponents, and it is rejected by [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), because it suggests that the church follows Nestorius and holds the teaching of two persons in Christ, which the church denies. "Assyrian" is used in modern times for the people and the church of the northern Mesopotamian communities, and the church's official name is the Assyrian Church of the East. The name "Church of the East" is also used in a more general sense for the whole tradition across Asia.[^moffett-asia1]
+Scholars today generally call this tradition the Church of the East, or the East Syriac or Assyrian church, after its language and its heartland. "Nestorian" was a name given by its opponents, and it is rejected by [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), because it suggests that the church follows Nestorius and holds the teaching of two persons in Christ, which the church denies. "Assyrian" is used in modern times for the people and the church of the northern Mesopotamian communities, and the church's official name is the Assyrian Church of the East. The name "Church of the East" is also used in a more general sense for the whole tradition across Asia.[^odcc][^moffett-asia1]
 
 ### Origins
 
@@ -96,6 +96,7 @@ The Church of the East and the Catholic Church have stated that they confess the
 - Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Doctrine and councils**
 
@@ -118,3 +119,4 @@ The Church of the East and the Catholic Church have stated that they confess the
 [^davis-councils]: Davis, Leo Donald. *The First Seven Ecumenical Councils (325-787): Their History and Theology*. Collegeville, MN: Liturgical Press, 1990.
 [^vatican-christological-1994]: John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
 [^pccu-chaldean-assyrian-2001]: Pontifical Council for Promoting Christian Unity. [Guidelines for Admission to the Eucharist between the Chaldean Church and the Assyrian Church of the East](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiesa-assira-dell-oriente/altri-documenti/testo-in-inglese.html).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

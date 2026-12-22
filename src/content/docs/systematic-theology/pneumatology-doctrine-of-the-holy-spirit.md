@@ -44,7 +44,7 @@ The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) in its late
 
 ### The Filioque
 
-The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and most [Protestant](/denominations-and-traditions/protestant-christianity/) churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox]
+The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and most [Protestant](/denominations-and-traditions/protestant-christianity/) churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox][^odcc]
 
 ### The work of the Spirit
 
@@ -65,7 +65,7 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
 
-**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd]
+**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd][^odcc]
 
 **East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.[^ware-orthodox]
 
@@ -104,6 +104,7 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -135,3 +136,4 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 [^goarch-spirituality]: Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).
 [^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
 [^pew-global-christianity]: Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

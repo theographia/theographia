@@ -95,7 +95,7 @@ The work does not simply equate the city of God with the visible church or the e
 
 ### How the traditions have received him
 
-- **Catholic.** The Catholic Church honors him as a saint and a doctor of the church. It has accepted his teaching on grace and original sin in the form that the councils defined, and it has not made his teaching on predestination a rule of faith. The Order of Saint Augustine and other religious communities follow a rule that bears his name.
+- **Catholic.** The Catholic Church honors him as a saint and a doctor of the church.[^odcc] It has accepted his teaching on grace and original sin in the form that the councils defined, and it has not made his teaching on predestination a rule of faith. The Order of Saint Augustine and other religious communities follow a rule that bears his name.
 - **Orthodox.** The Orthodox churches commemorate Augustine, often as "Blessed Augustine," and they have regarded some of his teachings, such as his account of original sin as inherited guilt and the procession of the Spirit from the Father and the Son, which they object to chiefly as an addition to the creed, as not binding or as mistaken. Orthodox writers differ in how strongly they criticize him.[^ware-orthodox]
 - **[Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/).** [Martin Luther](/historical-figures-and-councils/martin-luther/), who had been a friar of the Augustinian order, and [John Calvin](/historical-figures-and-councils/john-calvin/) quoted Augustine constantly and regarded his teaching on sin and grace as close to the teaching of Paul. On predestination the two traditions diverged. The Lutheran confession in the *Formula of Concord* (1577) teaches election to salvation only and does not teach that God predestines anyone to condemnation, while Reformed teachers such as Calvin developed a stricter doctrine of predestination and claimed Augustine's support. Which tradition is closer to Augustine depends partly on how his own teaching on those not chosen is read (see above), and neither followed him on every point (see Martin Luther, [Lutheran Reformation](/church-history/lutheran-reformation/), and [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)).[^lohse-luther][^book-of-concord]
 - **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and others.** Wesleyan and Arminian traditions accepted his teaching on the sinfulness of the human will but rejected his doctrine of unconditional predestination, and spoke instead of a grace that comes first to all people.
@@ -151,6 +151,7 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 - Brown, Peter. *Augustine of Hippo: A Biography*. New ed. London: Faber and Faber, 2000.
 - Chadwick, Henry. *Augustine: A Very Short Introduction*. Oxford: Oxford University Press, 2001.
 - Fitzgerald, Allan D., and John C. Cavadini, eds. *Augustine through the Ages: An Encyclopedia*. Grand Rapids: Eerdmans, 1999.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Primary texts (nineteenth-century translations)**
 
@@ -194,3 +195,4 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 [^schaff-hcc3]: Schaff, Philip. [History of the Christian Church, vol. 3: Nicene and Post-Nicene Christianity, A.D. 311-600](https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxxiii.html). Christian Classics Ethereal Library.
 [^cathen-orange]: Weber, N. A. [Councils of Orange](https://ccel.org/ccel/herbermann/cathen11/cathen11.html?term=Councils%20of%20Orange). *The Catholic Encyclopedia*, vol. 11. Christian Classics Ethereal Library.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

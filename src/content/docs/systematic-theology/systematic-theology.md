@@ -66,7 +66,7 @@ The traditions differ on how these sources relate. They also differ on who has t
 - **Catholic.** The *Catechism of the Catholic Church* is a systematic summary of the faith in four parts: the profession of faith, the celebration of the Christian mystery (liturgy and the sacraments), life in Christ, and prayer.[^ccc] It was formally approved in 1992.[^vatican-ccc-dossier]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theology is commonly presented through Scripture read within Holy Tradition, the fathers, the councils, and the liturgy, with a strong reserve about defining God exhaustively.[^oca-brochure][^ware-orthodox] Ware stresses that faith is expressed in prayer (*lex orandi, lex credendi*), that Tradition includes the Bible, the Creed, the decrees of the ecumenical councils, and the writings of the fathers, and that, in the apophatic approach, God cannot be properly comprehended by the human mind, so language about him is inevitably inexact.[^ware-orthodox]
 - **Protestant.** The Reformation churches wrote confessions and catechisms and produced large works of theology in which Scripture is the supreme authority ([Anglican](/denominations-and-traditions/anglican-communion/) and [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/) accounts also give tradition and reason a subordinate place, and Methodist accounts commonly add experience). [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), Anglican, [Baptist](/denominations-and-traditions/baptist-traditions/), Wesleyan, and Pentecostal writers have each produced their own systematic works, and evangelical theology has stressed the authority and sufficiency of Scripture.
-- **Modern and contextual.** From the nineteenth century some theologians have rebuilt systematic theology around religious experience, history, or the questions of modern culture. In the twentieth century, liberation, Black, feminist, and other contextual theologians argued that all theology is shaped by the situation of those who write it, and they wrote systematic theology from the standpoint of the poor, the oppressed, and the churches of Africa, Asia, and Latin America.
+- **Modern and contextual.** From the nineteenth century some theologians have rebuilt systematic theology around religious experience, history, or the questions of modern culture. In the twentieth century, liberation, Black, feminist, and other contextual theologians argued that all theology is shaped by the situation of those who write it, and they wrote systematic theology from the standpoint of the poor, the oppressed, and the churches of Africa, Asia, and Latin America.[^odcc]
 
 ### Criticisms and disputes
 
@@ -142,6 +142,7 @@ The traditions agree that systematic theology serves the church by gathering, or
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Aquinas, Thomas. *Summa Theologiae* (CCEL edition titled *Summa Theologica*). [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -163,3 +164,4 @@ The traditions agree that systematic theology serves the church by gathering, or
 [^britannica-de-principiis]: Encyclopaedia Britannica. [De principiis](https://www.britannica.com/topic/De-principiis).
 [^cathen-john-damascene]: [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
 [^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html). Christian Classics Ethereal Library.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

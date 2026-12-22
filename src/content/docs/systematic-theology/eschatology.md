@@ -88,7 +88,7 @@ Beyond the millennium, Christians disagree about how Daniel and Revelation relat
 
 **Purgatory and judgment.** The belief in purgatory presupposes a special judgment for each individual at once after death, and purgatory ceases with the Last Judgment, at which the resurrected are assigned either to eternal life or to eternal damnation.[^britannica-christianity-afterlife]
 
-**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^book-of-concord]
+**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^book-of-concord]
 
 **The modern period.** Modern biblical scholars, among them Albert Schweitzer, argued that the preaching of Jesus was thoroughly eschatological, which led to a lasting discussion of how far Jesus expected an imminent end. Theologians in the twentieth century, such as Jürgen Moltmann, renewed attention to hope as central to Christian faith. Christians continue to debate how to read prophecy and what the hope means for the care of the earth and the pursuit of justice.
 
@@ -120,6 +120,7 @@ All the major traditions confess that Christ will return, that the dead will be 
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -151,3 +152,4 @@ All the major traditions confess that Christ will return, that the dead will be 
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^britannica-christianity-afterlife]: Encyclopaedia Britannica. ["Christianity: Concepts of Life After Death."](https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death)
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
