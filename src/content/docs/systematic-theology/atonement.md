@@ -123,7 +123,7 @@ Christians agree that the death of Christ, together with his resurrection, recon
 
 **History and traditions**
 
-- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley-Blackwell, 2017.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley, 2016.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
@@ -149,7 +149,7 @@ Christians agree that the death of Christ, together with his resurrection, recon
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
-[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Wiley-Blackwell, 2017.
+[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Wiley, 2016.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. IVP Academic, 2016.
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Baker Books, 2016.
 [^green-djg]: Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. *Dictionary of Jesus and the Gospels*. InterVarsity Press, 1992.

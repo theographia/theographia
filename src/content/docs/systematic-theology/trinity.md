@@ -149,7 +149,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 **Systematic treatments and reference**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
-- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley-Blackwell, 2017.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley, 2016.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
 **Translation used**
@@ -172,7 +172,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 [^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ*. Grand Rapids: Eerdmans, 2005.
 [^cathen-blessed-trinity]: [The Blessed Trinity](https://www.newadvent.org/cathen/15047a.htm). *The Catholic Encyclopedia*.
 [^cathen-john-damascene]: [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
-[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley-Blackwell, 2017.
+[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley, 2016.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 [^penton-apocalypse]: Penton, M. James. *Apocalypse Delayed: The Story of Jehovah's Witnesses*. Toronto: University of Toronto Press, 1985.
