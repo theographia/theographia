@@ -3535,5 +3535,77 @@
 		"url": "https://www.oikoumene.org/member-churches/holy-apostolic-catholic-assyrian-church-of-the-east",
 		"expect": "Assyrian",
 		"note": "The church's own account as a WCC member. Read 2026-12-22."
+	},
+	{
+		"id": "wcc-oriental-family",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Orthodox churches (Oriental)",
+		"url": "https://www.oikoumene.org/church-families/orthodox-churches-oriental",
+		"expect": "Oriental Orthodox",
+		"note": "Read 2026-12-22."
+	},
+	{
+		"id": "wcc-ethiopian",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Ethiopian Orthodox Tewahedo Church",
+		"url": "https://www.oikoumene.org/member-churches/ethiopian-orthodox-tewahedo-church",
+		"expect": "Tewahedo",
+		"note": "The church's own account as a WCC member. Read 2026-12-22."
+	},
+	{
+		"id": "wcc-coptic",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Coptic Orthodox Church",
+		"url": "https://www.oikoumene.org/member-churches/coptic-orthodox-church",
+		"expect": "Coptic",
+		"note": "The church's own account as a WCC member. Read 2026-12-22."
+	},
+	{
+		"id": "wcc-cilicia",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Armenian Apostolic Church (Holy See of Cilicia)",
+		"url": "https://www.oikoumene.org/member-churches/armenian-apostolic-church-holy-see-of-cilicia",
+		"expect": "Cilicia",
+		"note": "The church's own account as a WCC member. Read 2026-12-22."
+	},
+	{
+		"id": "scooch-eritrean",
+		"kind": "online",
+		"who": "Standing Conference of Oriental Orthodox Churches",
+		"title": "The Eritrean Church",
+		"url": "http://www.scooch.org/member-churches/the-eritrean-church/",
+		"expect": "Eritrean",
+		"note": "Joint body of Oriental Orthodox churches in America. Read 2026-12-22."
+	},
+	{
+		"id": "scooch-armenian",
+		"kind": "online",
+		"who": "Standing Conference of Oriental Orthodox Churches",
+		"title": "The Armenian Church",
+		"url": "http://www.scooch.org/member-churches/the-armenian-church/",
+		"expect": "Chalcedon",
+		"note": "Joint body of Oriental Orthodox churches in America. Read 2026-12-22."
+	},
+	{
+		"id": "gedsh-syriac-orthodox",
+		"kind": "online",
+		"who": "Kiraz, George A.",
+		"title": "Syriac Orthodox Church (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Syriac-Orthodox-Church",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "gedsh-armenian",
+		"kind": "online",
+		"who": "Van Rompay, Lucas",
+		"title": "Armenian Christianity, Syriac contacts with (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Armenian-Christianity-Syriac-contacts-with",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
 	}
 ]
