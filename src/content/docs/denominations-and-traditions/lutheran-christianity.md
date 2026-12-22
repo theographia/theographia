@@ -59,7 +59,7 @@ Lutheran worship has kept much of the shape of the medieval Mass, increasingly i
 
 ### Ministry and church order
 
-Lutheran churches have ordained pastors who are called to preach and administer the sacraments. They have different forms of government. In Sweden, Finland, and other Nordic and Baltic countries, the churches kept the office of bishop, and some Lutheran churches elsewhere have bishops, among them the Evangelical Lutheran Church in America, and others are led by presidents and councils, as is the Missouri Synod. Lutherans have held that the ministry of the word is the essential office and that the form of church government is a matter of order that the church may arrange. They have not generally required a succession of bishops going back to the apostles as a mark of the true church, though some Nordic Lutherans value the continuity of their episcopate. The ordination of women has been practiced in many Lutheran churches since the twentieth century and is not accepted in others, among them the Missouri Synod. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^gritsch-lutheranism][^odcc]
+Lutheran churches have ordained pastors who are called to preach and administer the sacraments. They have different forms of government. In Sweden, Finland, and other Nordic and Baltic countries, the churches kept the office of bishop, and some Lutheran churches elsewhere have bishops, among them the Evangelical Lutheran Church in America, and others are led by presidents and councils, as is the Missouri Synod. Lutherans have held that the ministry of the word is the essential office and that the form of church government is a matter of order that the church may arrange. They have not generally required a succession of bishops going back to the apostles as a mark of the true church, though some Nordic Lutherans value the continuity of their episcopate. The ordination of women has been practiced in many Lutheran churches since the twentieth century and is not accepted in others, among them the Missouri Synod. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^gritsch-lutheranism]
 
 ## Historical Context
 
@@ -112,10 +112,6 @@ Lutherans agree that sinners are justified by grace through faith, that God give
 
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 
-**Reference**
-
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
-
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
@@ -131,7 +127,6 @@ Lutherans agree that sinners are justified by grace through faith, that God give
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 [^gritsch-lutheranism]: Gritsch, Eric W. *A History of Lutheranism*. Minneapolis: Fortress Press, 2002.
 [^kolb-luther]: Kolb, Robert. *Martin Luther: Confessor of the Faith*. Oxford: Oxford University Press, 2009.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 [^ccc]: Catholic Church. *Catechism of the Catholic Church*.

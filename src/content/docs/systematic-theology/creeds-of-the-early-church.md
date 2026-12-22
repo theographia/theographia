@@ -50,9 +50,9 @@ Writers of the second and third centuries, among them Irenaeus and Tertullian, d
 
 ### The Apostles' Creed
 
-The Apostles' Creed is the best known of the creeds in the West. Its structure, in three parts for the Father, the Son, and the Holy Spirit, follows the baptismal questions. Its earliest forms come from the church at Rome. Historians call the earlier Roman text the Old Roman Creed, and they generally hold that its core goes back to the second century, though the dating is debated.[^pelikan-creeds][^odcc] The text known to most Western Christians today is a fuller form that is found in the eighth century.
+The Apostles' Creed is the best known of the creeds in the West. Its structure, in three parts for the Father, the Son, and the Holy Spirit, follows the baptismal questions. Its earliest forms come from the church at Rome. Historians call the earlier Roman text the Old Roman Creed, and they generally hold that its core goes back to the second century, though the dating is debated.[^pelikan-creeds] The text known to most Western Christians today is a fuller form that is found in the eighth century.
 
-A tradition recorded by Rufinus about the year 400 held that the apostles themselves composed the creed before they dispersed, each contributing to it. Historians do not accept this account.[^rufinus-creed][^odcc] The creed is called "apostolic" because it summarizes the teaching of the apostles and not because the apostles wrote it. The Eastern churches did not use the Apostles' Creed in their liturgy, and in the East the Nicene-Constantinopolitan Creed is the creed of the baptismal and eucharistic services.
+A tradition recorded by Rufinus about the year 400 held that the apostles themselves composed the creed before they dispersed, each contributing to it. Historians do not accept this account.[^rufinus-creed] The creed is called "apostolic" because it summarizes the teaching of the apostles and not because the apostles wrote it. The Eastern churches did not use the Apostles' Creed in their liturgy, and in the East the Nicene-Constantinopolitan Creed is the creed of the baptismal and eucharistic services.
 
 ### The Creed of Nicaea (325)
 
@@ -66,7 +66,7 @@ The Latin churches added the words *Filioque*, "and the Son," to the statement t
 
 ### The Athanasian Creed and the Definition of Chalcedon
 
-The Athanasian Creed, also called by its opening words *Quicunque vult*, is named after Athanasius of Alexandria, but historians do not think he wrote it. It was composed in Latin, probably in the fifth or sixth century, and it is used in the Western churches.[^odcc] It sets out the doctrine of the Trinity and of the person of Christ in a form that is more detailed than the Nicene Creed.
+The Athanasian Creed, also called by its opening words *Quicunque vult*, is named after Athanasius of Alexandria, but historians do not think he wrote it. It was composed in Latin and used in the Western churches, and theories of its origin and date differ. It is an exposition of the doctrine of the Trinity and of the Incarnation.[^schaff-herzog-athanasian]
 
 The Definition of Chalcedon (451) is a statement of the faith about Christ rather than a creed in the liturgical sense. It confirmed the creeds of Nicaea and Constantinople and taught that Christ is one person in two natures, as discussed in the article on [Christology](/systematic-theology/christology/). The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches did not accept Chalcedon, and the churches therefore differ on how far the list of authoritative statements extends.
 
@@ -132,7 +132,6 @@ The churches agree that the early creeds summarize the faith received from the a
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Cambridge: Cambridge University Press, 2006.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
@@ -141,10 +140,11 @@ The churches agree that the early creeds summarize the faith received from the a
 **Also cited in the notes**
 
 - Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+- ["Athanasian Creed."](https://ccel.org/ccel/schaff/encyc01/encyc01.html?term=Athanasian+Creed) *New Schaff-Herzog Encyclopedia of Religious Knowledge*, vol. I. Christian Classics Ethereal Library.
 
 [^rufinus-creed]: Rufinus of Aquileia. A Commentary on the Apostles' Creed (Nicene and Post-Nicene Fathers, 2nd series, vol. 3; Christian Classics Ethereal Library).
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^schaff-herzog-athanasian]: ["Athanasian Creed."](https://ccel.org/ccel/schaff/encyc01/encyc01.html?term=Athanasian+Creed) *New Schaff-Herzog Encyclopedia of Religious Knowledge*, vol. I. Christian Classics Ethereal Library.

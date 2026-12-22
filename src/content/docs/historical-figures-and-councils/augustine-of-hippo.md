@@ -65,7 +65,7 @@ Augustine's own teaching, in outline, was as follows.
 - **Grace.** Without God's grace the will cannot turn to God or do any saving good. Grace comes first, heals the will, and enables it to love what is good, and it is not given because of merit.
 - **Predestination.** In his later works he taught that God, apart from any foreseen merit, chooses some persons for [salvation](/systematic-theology/salvation-soteriology/) and gives them the gift of perseverance. Whether he also held that God chooses the rest for condemnation is debated. He is usually read as saying that God leaves them in the condemnation they deserve. See [Election and Predestination](/systematic-theology/election-and-predestination/).[^kelly-ecd][^pelikan-ct1]
 
-A council at Carthage in 418, backed by an imperial edict and by Pope Zosimus, condemned Pelagian teaching, and the [Council of Ephesus](/church-history/council-of-ephesus-431/) in 431 confirmed the condemnation of Caelestius and his followers. Later, the local Council of Orange in 529 affirmed the priority and necessity of grace in language drawn largely from Augustine, but it rejected the teaching that anyone is predestined to evil and did not adopt his teaching on predestination. See [Grace](/systematic-theology/grace/) and [Ecumenical Councils](/church-history/ecumenical-councils/).[^odcc]
+A council at Carthage in 418 condemned Pelagian teaching; the emperor Honorius issued edicts against the Pelagians, and Pope Zosimus, who had at first favored Pelagius and Caelestius, then anathematized them and concurred with Carthage. The [Council of Ephesus](/church-history/council-of-ephesus-431/) in 431 condemned Caelestius together with Nestorius in its canons. Later, the local Council of Orange in 529 affirmed the priority and necessity of grace in propositions drawn largely from Augustine, but it rejected the teaching that anyone is predestined to evil. See [Grace](/systematic-theology/grace/) and [Ecumenical Councils](/church-history/ecumenical-councils/).[^schaff-hcc3][^cathen-orange]
 
 ### The church and the sacraments: the Donatist controversy
 
@@ -95,7 +95,7 @@ The work does not simply equate the city of God with the visible church or the e
 
 ### How the traditions have received him
 
-- **Catholic.** The Catholic Church honors him as a saint and a doctor of the church.[^odcc] It has accepted his teaching on grace and original sin in the form that the councils defined, and it has not made his teaching on predestination a rule of faith. The Order of Saint Augustine and other religious communities follow a rule that bears his name.
+- **Catholic.** The Catholic Church honors him as a saint and a doctor of the church. It has accepted his teaching on grace and original sin in the form that the councils defined, and it has not made his teaching on predestination a rule of faith. The Order of Saint Augustine and other religious communities follow a rule that bears his name.
 - **Orthodox.** The Orthodox churches commemorate Augustine, often as "Blessed Augustine," and they have regarded some of his teachings, such as his account of original sin as inherited guilt and the procession of the Spirit from the Father and the Son, which they object to chiefly as an addition to the creed, as not binding or as mistaken. Orthodox writers differ in how strongly they criticize him.[^ware-orthodox]
 - **[Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/).** [Martin Luther](/historical-figures-and-councils/martin-luther/), who had been a friar of the Augustinian order, and [John Calvin](/historical-figures-and-councils/john-calvin/) quoted Augustine constantly and regarded his teaching on sin and grace as close to the teaching of Paul. On predestination the two traditions diverged. The Lutheran confession in the *Formula of Concord* (1577) teaches election to salvation only and does not teach that God predestines anyone to condemnation, while Reformed teachers such as Calvin developed a stricter doctrine of predestination and claimed Augustine's support. Which tradition is closer to Augustine depends partly on how his own teaching on those not chosen is read (see above), and neither followed him on every point (see Martin Luther, [Lutheran Reformation](/church-history/lutheran-reformation/), and [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)).[^lohse-luther][^book-of-concord]
 - **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and others.** Wesleyan and Arminian traditions accepted his teaching on the sinfulness of the human will but rejected his doctrine of unconditional predestination, and spoke instead of a grace that comes first to all people.
@@ -170,12 +170,13 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 
 **Also cited in the notes**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
 - Aquinas, Thomas. [Summa Theologiae II-II, question 40, article 1 (on war), at New Advent](https://www.newadvent.org/summa/3040.htm).
 - Inters.org. [Augustine on interpreting sacred Scripture](https://inters.org/index.php/augustine-interpretating-sacred-scripture).
 - The Catholic Encyclopedia. [Jansenius and Jansenism](https://www.newadvent.org/cathen/08285a.htm).
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [History of the Christian Church, vol. 3: Nicene and Post-Nicene Christianity, A.D. 311-600](https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxxiii.html). Christian Classics Ethereal Library.
+- Weber, N. A. [Councils of Orange](https://ccel.org/ccel/herbermann/cathen11/cathen11.html?term=Councils%20of%20Orange). *The Catholic Encyclopedia*, vol. 11. Christian Classics Ethereal Library.
 
 [^brown-augustine]: Brown, Peter. *Augustine of Hippo: A Biography*. London: Faber and Faber, 2000.
 [^chadwick-augustine]: Chadwick, Henry. *Augustine: A Very Short Introduction*. Oxford: Oxford University Press, 2001.
@@ -185,10 +186,11 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 [^augustine-antipelagian-ccel]: Augustine. *Anti-Pelagian Writings*. Nicene and Post-Nicene Fathers, 1st series, vol. 5. Christian Classics Ethereal Library.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^lohse-luther]: Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
 [^aquinas-summa-war]: Aquinas, Thomas. [Summa Theologiae II-II, question 40, article 1 (on war), at New Advent](https://www.newadvent.org/summa/3040.htm).
 [^inters-augustine-genesis]: Inters.org. [Augustine on interpreting sacred Scripture](https://inters.org/index.php/augustine-interpretating-sacred-scripture).
 [^cathen-jansenius]: The Catholic Encyclopedia. [Jansenius and Jansenism](https://www.newadvent.org/cathen/08285a.htm).
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+[^schaff-hcc3]: Schaff, Philip. [History of the Christian Church, vol. 3: Nicene and Post-Nicene Christianity, A.D. 311-600](https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxxiii.html). Christian Classics Ethereal Library.
+[^cathen-orange]: Weber, N. A. [Councils of Orange](https://ccel.org/ccel/herbermann/cathen11/cathen11.html?term=Councils%20of%20Orange). *The Catholic Encyclopedia*, vol. 11. Christian Classics Ethereal Library.

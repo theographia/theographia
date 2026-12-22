@@ -116,7 +116,7 @@ How early the letters were gathered is debated, and the witnesses must be dated 
 
 In the second century, Marcion (active about AD 144) made Paul the center of his own collection, the *Apostolikon*, ten letters in an order beginning with Galatians, alongside an edited Luke. Use and collection of Paul's letters predate Marcion, so he did not cause the collection; his challenge pressed the churches to articulate which writings they received and in what form, and they affirmed a wider collection. A minority view associated with Matthias Klinghardt argues that Marcion's Luke text preserves an earlier form of the Gospel rather than an edited one, which would reverse the usual account; it has not won general agreement.[^metzger-canon] The process by which the letters became part of the New Testament is described in [Biblical Canon](/biblical-studies/biblical-canon/), and Bruce Metzger's *The Canon of the New Testament* is a standard account.[^metzger-canon]
 
-Interpretation of the letters has shaped Christian history. Augustine's reading of Romans in his dispute with Pelagius influenced the Western doctrine of grace. Eastern writers such as John Chrysostom preached on many of the letters, and Eastern tradition has often stressed Paul's language of participation in Christ. [Martin Luther](/historical-figures-and-councils/martin-luther/)'s lectures on Romans and his commentary on Galatians were central to [the Reformation](/church-history/protestant-reformation/) doctrine of justification by faith, as described in Protestant Reformation, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) answered with its own teaching on justification, as described in Catholic Reformation and Council of Trent. In the twentieth century, Karl Barth's commentary on Romans gave a new impulse to Protestant theology.[^odcc]
+Interpretation of the letters has shaped Christian history. In the twentieth century, Karl Barth's commentary on Romans (1919; rewritten 1922) attacked liberal theology and gained international attention.[^princeton-barth-major-works]
 
 Modern scholarship has also changed the picture. E. P. Sanders, in *Paul and Palestinian Judaism* (1977), argued that Judaism of Paul's time was not a religion of earning salvation by works, as many Protestant readers had assumed, but what he called covenantal nomism: belonging to God's [covenant](/biblical-studies/covenant-in-the-bible/) by grace, with the law as the way of life within it. This was a starting point for the "new perspective on Paul," which James D. G. Dunn and N. T. Wright developed in different ways, with the claim that "works of the law" in Paul refers especially to the practices that marked Jews off from Gentiles; Dunn and Wright differ from each other, and neither simply repeats Sanders. Others have criticized this view and defend the older reading, and the debate continues. A further direction, represented by Paula Fredriksen, stresses that Paul remained a Jew and that his letters are addressed to Gentiles; her Paul-within-Judaism reading is in part opposed to the new perspective rather than a version of it. Apocalyptic readings of Paul, which stress God's invasion of the present age in Christ, form another strand again. James Dunn's *The Theology of Paul the Apostle* is a full-length survey of the main themes of the letters, and N. T. Wright's *Paul: A Biography* sets the letters in the story of Paul's life.[^sanders-ppj][^dunn-paul][^fredriksen-paul][^wright-paul]
 
@@ -165,7 +165,7 @@ Scholars and the churches agree that the letters are real letters addressed to p
 **Reception and reference**
 
 - Hemer, Colin J. *The Book of Acts in the Setting of Hellenistic History*. Tübingen: J. C. B. Mohr (Paul Siebeck), 1989.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Center for Barth Studies, Princeton Theological Seminary. [*Major Works*](https://barth.ptsem.edu/major-works/).
 
 **Translation used**
 
@@ -175,7 +175,7 @@ Scholars and the churches agree that the letters are real letters addressed to p
 [^sanders-ppj]: Sanders, E. P. *Paul and Palestinian Judaism*. 1517 Media, 2017.
 [^fredriksen-paul]: Fredriksen, Paula. *Paul: The Pagans' Apostle*. Yale University Press, 2018.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. Doubleday, 1997.
 [^wright-paul]: Wright, N. T. *Paul: A Biography*. HarperCollins Publishers, 2018.
 [^hemer-acts]: Hemer, Colin J. *The Book of Acts in the Setting of Hellenistic History*. J. C. B. Mohr (Paul Siebeck), 1989.
+[^princeton-barth-major-works]: Center for Barth Studies, Princeton Theological Seminary. *Major Works*. https://barth.ptsem.edu/major-works/

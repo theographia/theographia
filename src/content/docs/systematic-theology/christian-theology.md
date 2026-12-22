@@ -96,11 +96,11 @@ A reader should keep these disagreements in view when using this encyclopedia. T
 
 **The age of the councils.** In the fourth and fifth centuries, disputes about the Trinity and the person of Christ led to the councils of Nicaea (325), Constantinople (381), and [Chalcedon](/church-history/council-of-chalcedon-451/) (451), whose definitions became a shared reference point for most later Christian traditions. The Eastern theologians known as the Cappadocians and the Western theologian [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/) gave much of the vocabulary and the questions that later theology inherited. The councils did not end all disagreement. Several churches in the East did not accept the Chalcedonian definition, which is why the Oriental Orthodox churches are separate from the Eastern Orthodox and Catholic communions.[^kelly-ecd][^pelikan-ct1]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** In the East, theology developed within monastic life and the liturgy, with figures such as Maximus the Confessor, John of Damascus, and, later, Gregory Palamas. In the West, monastic and cathedral schools gave way in the twelfth and thirteenth centuries to the universities, where scholastic method, careful argument with objections and replies, produced works such as Thomas Aquinas's *Summa Theologiae*. Anselm, mentioned above, is often counted among the founders of this style.[^odcc][^ware-orthodox]
+**The [Middle Ages](/church-history/medieval-christianity/).** In the East, theology developed within monastic life and the liturgy, with figures such as Maximus the Confessor, John of Damascus, and, later, Gregory Palamas. In the West, monastic and cathedral schools gave way in the twelfth and thirteenth centuries to the universities, where scholastic method, careful argument with objections and replies, produced works such as Thomas Aquinas's *Summa Theologiae*. Anselm, mentioned above, is often counted among the founders of this style.[^ware-orthodox]
 
-**The Reformation and its aftermath.** In the sixteenth century, [Martin Luther](/historical-figures-and-councils/martin-luther/), John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.[^odcc][^gonzalez-sc2]
+**The Reformation and its aftermath.** In the sixteenth century, [Martin Luther](/historical-figures-and-councils/martin-luther/), John Calvin, and other reformers challenged medieval teaching on salvation, the church, and the authority of Scripture. Calvin's *Institutes*, first published in 1536, became a model of systematic presentation. The Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563). The following century saw detailed confessional statements on every side, among them Lutheran and Reformed confessions, and the formal "scholastic" theology of the post-Reformation churches.[^gonzalez-sc2]
 
-**The modern period.** From the eighteenth century, the Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher in the early nineteenth century reorganized Protestant theology around Christian religious consciousness. Karl Barth's *Church Dogmatics*, written over several decades from the 1930s, argued for a theology grounded in God's Word. The Second Vatican Council (1962-1965) renewed Catholic engagement with Scripture, the Fathers, and other churches. In the late twentieth century, theologies arising from Latin America, Africa, Asia, and from Black and feminist communities widened the field, and Christianity's center of numbers moved toward the global South. Today theology is done in seminaries, universities, monasteries, and congregations on every continent.[^odcc]
+**The modern period.** The physical and human sciences have compelled the rethinking of certain Christian doctrines. Friedrich Schleiermacher was among the theologians who sought to reformulate traditional beliefs so as to connect with modern consciousness, while Karl Barth was among those who defended the traditional formulations; Barth's *Church Dogmatics* (1932–67) rejected the identification of God with religious self-consciousness.[^britannica-christianity-modern][^britannica-barth] Liberation theologians and feminist theologians have also reshaped modern Christian thought.[^britannica-christianity-modern]
 
 ## Key Scripture References
 
@@ -131,7 +131,6 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 
 **Reference and surveys**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
@@ -160,11 +159,17 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 - Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation), 10. [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Encyclopaedia Britannica. ["Christianity: Other Influences."](https://www.britannica.com/topic/Christianity/Other-influences)
+- Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
+
 [^anselm-proslogium]: Anselm of Canterbury. Proslogium (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook).
 [^calvin-inst-ccel]: Calvin, John. *Institutes of the Christian Religion*. Christian Classics Ethereal Library.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
+[^britannica-christianity-modern]: Encyclopaedia Britannica. ["Christianity: Other Influences."](https://www.britannica.com/topic/Christianity/Other-influences)
+[^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)

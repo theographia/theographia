@@ -12,7 +12,7 @@ The Westminster Shorter Catechism begins by asking the purpose of human life and
 
 ### Names and families
 
-The word "Reformed" is used in several ways. In the widest sense, it names the churches that arose from the Swiss, French, Dutch, Scottish, and Rhenish reforms, and that hold some form of the teaching associated with Calvin. In this sense it includes the Presbyterian churches of Scotland and its daughters, the Reformed churches of the Netherlands, Switzerland, Germany, and Hungary, and their descendants in other lands. In a narrower sense, "Reformed" is used for churches of the continental type, and "Presbyterian" for churches of the British type, which take their name from the presbyters (elders) who govern them. "Calvinist" is sometimes used for the tradition, but Reformed Christians often prefer "Reformed," since the tradition drew on many teachers besides Calvin, among them Ulrich Zwingli, Heinrich Bullinger, Martin Bucer, and [John Knox](/historical-figures-and-councils/john-knox/).[^benedict-purely][^odcc] The planned articles on Presbyterian Churches and Continental Reformed Churches describe the two families.
+The word "Reformed" is used in several ways. In the widest sense, it names the churches that arose from the Swiss, French, Dutch, Scottish, and Rhenish reforms, and that hold some form of the teaching associated with Calvin. In this sense it includes the Presbyterian churches of Scotland and its daughters, the Reformed churches of the Netherlands, Switzerland, Germany, and Hungary, and their descendants in other lands. In a narrower sense, "Reformed" is used for churches of the continental type, and "Presbyterian" for churches of the British type, which take their name from the presbyters (elders) who govern them. "Calvinist" is sometimes used for the tradition, but Reformed Christians often prefer "Reformed," since the tradition drew on many teachers besides Calvin, among them Ulrich Zwingli, Heinrich Bullinger, Martin Bucer, and [John Knox](/historical-figures-and-councils/john-knox/).[^benedict-purely] The planned articles on Presbyterian Churches and Continental Reformed Churches describe the two families.
 
 ### The confessions
 
@@ -62,11 +62,11 @@ Reformed churches have two [sacraments](/systematic-theology/sacraments-and-ordi
 
 ### Worship
 
-Reformed worship has centered on the reading and preaching of the Scriptures, with prayer, the singing of psalms and later of hymns, and the sacraments. Reformed reformers in Zurich, Geneva, and elsewhere removed images from the churches, and the simple style of Reformed worship has often been described as a mark of the tradition. Many Reformed churches have held to the "regulative principle," that worship should include only what Scripture commands or warrants, and others have followed a "normative" principle, which permits what Scripture does not forbid. The Reformed have also valued the keeping of the Lord's Day. They have developed varied styles, from the liturgical Reformed worship of the Church of Scotland and its prayer books to the more informal services of many contemporary churches.[^benedict-purely][^odcc]
+Reformed worship has centered on the reading and preaching of the Scriptures, with prayer, the singing of psalms and later of hymns, and the sacraments. Reformed reformers in Zurich, Geneva, and elsewhere removed images from the churches, and the simple style of Reformed worship has often been described as a mark of the tradition. Many Reformed churches have held to the "regulative principle," that worship should include only what Scripture commands or warrants, and others have followed a "normative" principle, which permits what Scripture does not forbid. The Reformed have also valued the keeping of the Lord's Day. They have developed varied styles, from the liturgical Reformed worship of the Church of Scotland and its prayer books to the more informal services of many contemporary churches.[^benedict-purely]
 
 ### Church order
 
-The Reformed churches teach that Christ has appointed the offices in the church. Calvin spoke of four: pastors, teachers (or doctors), elders, and deacons. In Presbyterian government, the local congregation is led by a session or consistory of the pastor and elders, and elders also sit in a higher body, the presbytery or classis, and in a synod or general assembly, which has authority over a region or a whole church. Reformed churches have held that there is no ranking among ministers of the word, that pastors and ruling elders share the government of the church, each with his own duties, and that bishops do not form a separate order. Some Reformed churches, such as that of Hungary, have bishops by name, and others have congregational forms. Many Reformed churches have ordained women as elders and pastors since the twentieth century, while others, among them the Presbyterian Church in America and many conservative churches, hold that the offices of pastor and elder are for men. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^benedict-purely][^odcc]
+The Reformed churches teach that Christ has appointed the offices in the church. Calvin spoke of four: pastors, teachers (or doctors), elders, and deacons. In Presbyterian government, the local congregation is led by a session or consistory of the pastor and elders, and elders also sit in a higher body, the presbytery or classis, and in a synod or general assembly, which has authority over a region or a whole church. Reformed churches have held that there is no ranking among ministers of the word, that pastors and ruling elders share the government of the church, each with his own duties, and that bishops do not form a separate order. Some Reformed churches, such as that of Hungary, have bishops by name, and others have congregational forms. Many Reformed churches have ordained women as elders and pastors since the twentieth century, while others, among them the Presbyterian Church in America and many conservative churches, hold that the offices of pastor and elder are for men. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^benedict-purely]
 
 ## Historical Context
 
@@ -121,10 +121,6 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 - Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library. [ccel.org](https://www.ccel.org/ccel/schaff/creeds3.html).
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 
-**Reference**
-
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
-
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
@@ -142,7 +138,6 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 [^wcc-presbyterian-korea]: World Council of Churches. [Presbyterian Church of Korea](https://www.oikoumene.org/member-churches/presbyterian-church-of-korea).

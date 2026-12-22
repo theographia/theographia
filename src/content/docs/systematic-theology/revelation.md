@@ -89,9 +89,9 @@ Christian traditions differ on how the doctrine of revelation applies to other r
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians in the West discussed the relation between knowledge gained by reason and knowledge given by revelation. Thomas Aquinas, in the opening of the *Summa Theologiae*, argued that sacred teaching based on revelation was needed in addition to the philosophical sciences, since some truths necessary for [salvation](/systematic-theology/salvation-soteriology/) exceed what human reason can find. In the East, writers such as Pseudo-Dionysius and Gregory Palamas developed accounts of the unknowability of God's essence and the knowledge of God's energies in experience.[^aquinas-summa]
 
-**The Reformation and after.** The Reformers insisted on Scripture as the standard of revelation against appeals to church tradition when it contradicted the Bible. [Calvin](/historical-figures-and-councils/john-calvin/) wrote that knowledge of God is given in creation but that, because of sin, human beings need Scripture as spectacles to read it rightly. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) responded by affirming that the gospel is contained in written books and in unwritten traditions. Post-Reformation Protestant and Catholic writers developed fuller doctrines of revelation and inspiration.[^calvin-inst-wjk][^odcc]
+**The Reformation and after.** The Reformers insisted on Scripture as the standard of revelation against appeals to church tradition when it contradicted the Bible. [Calvin](/historical-figures-and-councils/john-calvin/) wrote that knowledge of God is given in creation but that, because of sin, human beings need Scripture as spectacles to read it rightly. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) responded by affirming that the gospel is contained in written books and in unwritten traditions. Post-Reformation Protestant and Catholic writers developed fuller doctrines of revelation and inspiration.[^calvin-inst-wjk]
 
-**The modern period.** The Enlightenment challenged claims about revelation, with some philosophers holding that reason alone should decide religious truth. In reply, theologians such as Schleiermacher placed revelation in religious consciousness, and others defended the rationality of revelation. In the twentieth century, Barth and the movement called neo-orthodoxy stressed the self-revelation of God in Christ, and Catholic and Orthodox theologians recovered the ideas of the Fathers on revelation. The First Vatican Council (1869-1870) and the Second Vatican Council (1962-1965) each taught about revelation. At the second, *Dei Verbum* presented revelation as God's personal self-communication. In recent decades, theologians from Africa, Asia, and Latin America have asked how revelation is received within particular cultures, and others have debated whether revelation can be spoken of in a postmodern setting.[^odcc]
+**The modern period.** In the twentieth century, Karl Barth and the movement called neo-orthodoxy stressed that God reveals himself in Jesus Christ, the Word become flesh, in freedom, love, and forgiveness.[^britannica-neoorthodoxy] Following the Council of Trent and the First Vatican Council, the Second Vatican Council set out the doctrine of divine revelation in *Dei Verbum* (1965): God chose to show forth and communicate himself, and Christ is the mediator and fullness of revelation.[^dei-verbum]
 
 ## Key Scripture References
 
@@ -134,7 +134,6 @@ The traditions agree that God has spoken in Christ, that knowledge of God depend
 
 **Reference and history**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 
 **Primary texts cited**
@@ -147,6 +146,10 @@ The traditions agree that God has spoken in Christ, that knowledge of God depend
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
+
 [^dei-verbum]: Second Vatican Council. Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
@@ -154,4 +157,4 @@ The traditions agree that God has spoken in Christ, that knowledge of God depend
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).

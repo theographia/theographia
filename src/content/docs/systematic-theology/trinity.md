@@ -49,7 +49,7 @@ How best to read these texts is part of what Christians and others discuss. The 
 
 ### Key terms
 
-The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified.[^odcc]
+The doctrine was expressed in Greek and Latin terms whose meaning was gradually clarified: Greek *trias* is first found in Theophilus of Antioch about AD 180 and Latin *trinitas* appears in Tertullian,[^cathen-blessed-trinity] and during the first centuries the Church developed terminology such as "substance," "person" or "hypostasis," and "relation" to articulate the dogma.[^ccc]
 
 - **Substance or essence** (Greek *ousia*, Latin *substantia* or *essentia*): what God is, the one divine being that the three share.
 - **Person** (Greek *hypostasis* or *prosōpon*, Latin *persona*): who the three are, the distinct subjects Father, Son, and Spirit. It is not the same as "person" in modern psychology, and the church has cautioned that the term is used because no human word is adequate.
@@ -79,7 +79,7 @@ The Eastern and Western churches have emphasized different aspects of the doctri
 
 These are tendencies of emphasis, not a strict division. Both traditions confess one divine being in three persons, and the common picture that the East begins with the persons and the West with the unity has been criticized by recent historians of doctrine, who find the Cappadocians and Augustine closer to one another than that picture suggests.
 
-- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The addition appeared in Spain in the later sixth century (the Third Council of Toledo, 589, is the usual reference point), spread through the Frankish lands, and was adopted in the liturgy at Rome only in the early eleventh century, in 1014. It was made by local and regional authority and not by an ecumenical council. The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and the issue has been one of the points of dispute between East and West.[^ware-orthodox][^odcc] It is treated in its own article.
+- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The addition appeared in Spain in the later sixth century (the Third Council of Toledo, 589, is the usual reference point), spread through the Frankish lands, and was adopted in the liturgy at Rome only in the early eleventh century, in 1014. It was made by local and regional authority and not by an ecumenical council. The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and the issue has been one of the points of dispute between East and West.[^ware-orthodox] It is treated in its own article.
 
 ### Modern discussions
 
@@ -102,7 +102,7 @@ The Trinity is a point of difference between historic Christianity and several o
 
 **The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West, though the creed of 381 states the Spirit's place by saying that he is worshiped and glorified with the Father and the Son.[^kelly-ecd]
 
-**The [Middle Ages](/church-history/medieval-christianity/)** (see Medieval Christianity)**.** Augustine's *On the Trinity* shaped Western discussion, and medieval theologians such as Anselm, Richard of St. Victor, and Thomas Aquinas developed it further. In the East, John of Damascus gave it expression, and the Filioque was a matter of dispute that contributed to the separation of East and West.[^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/)** (see Medieval Christianity)**.** In the Western tradition, following Augustine, the Holy Spirit's origin is confessed from the Father *principaliter* and, in the Latin confession, from the Father and the Son.[^pcpcu-filioque-1995] In the East, John of Damascus gave the doctrine expression in his *An Exact Exposition of the Orthodox Faith*, whose first book treats the essence of God and the Trinity.[^cathen-john-damascene] The introduction of the Filioque into the Latin Creed remains a point of disagreement with the Orthodox Churches.[^ccc]
 
 **The Reformation and after** (see [Protestant Reformation](/church-history/protestant-reformation/))**.** The Reformers accepted the early creeds and the doctrine of the Trinity, although some radical groups rejected it. In the following centuries, Unitarian movements arose in several places, and the Enlightenment brought critical questions. In the twentieth century, the doctrine regained a central place in theology.
 
@@ -148,16 +148,24 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 **Systematic treatments and reference**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 - Hurtado, Larry W. *Lord Jesus Christ*. Grand Rapids: Eerdmans, 2005.
 
+**Also cited in the notes**
+
+- [The Blessed Trinity](https://www.newadvent.org/cathen/15047a.htm). *The Catholic Encyclopedia*.
+- [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
+- Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
+
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ*. Grand Rapids: Eerdmans, 2005.
+[^cathen-blessed-trinity]: [The Blessed Trinity](https://www.newadvent.org/cathen/15047a.htm). *The Catholic Encyclopedia*.
+[^cathen-john-damascene]: [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).

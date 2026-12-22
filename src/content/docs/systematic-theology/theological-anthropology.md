@@ -93,11 +93,9 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 
 **The Bible and the early church.** The biblical accounts of creation, the Psalms, the [wisdom literature](/biblical-studies/old-testament-poetry-and-wisdom/), and the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), with his contrast of Adam and Christ, are the main sources. The Fathers gave an account of the human being in dialogue with Greek philosophy. Irenaeus saw human beings as created to grow toward God, Gregory of Nyssa wrote a treatise *On the Making of Man*, and Augustine saw in the human mind an image of the Trinity, in memory, understanding, and will.[^kelly-ecd][^pelikan-ct1]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with Maximus the Confessor and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.[^aquinas-summa][^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with Maximus the Confessor and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.[^aquinas-summa]
 
 **The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between Erasmus and Luther in the 1520s, belong to the history of the doctrine.[^calvin-inst-wjk][^book-of-concord]
-
-**The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as Friedrich Schleiermacher, Karl Barth, Karl Rahner, and Wolfhart Pannenberg gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.[^odcc]
 
 ## Key Scripture References
 
@@ -143,7 +141,6 @@ All the major traditions share the claims that human beings are creatures made b
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, Part I. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
@@ -153,6 +150,5 @@ All the major traditions share the claims that human beings are creatures made b
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.

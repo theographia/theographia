@@ -14,7 +14,7 @@ Jews and Christians read these covenants differently. For Judaism the covenant a
 
 ### The language of covenant
 
-The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people. The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the Latin translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
+The Hebrew *berit* is usually translated ‘covenant.’ It is used of formal agreements and of the relationship that God establishes with people, as with Abraham and at Sinai.[^bibleodyssey-covenant] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
 
 Several features recur in the biblical covenants, though not every covenant has all of them.
 
@@ -168,7 +168,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 - Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah*. Minneapolis: Fortress Press, 2005.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Bible Odyssey (Society of Biblical Literature). [*Covenant in the Hebrew Bible*](https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/).
 
 **Translation used**
 
@@ -184,7 +184,6 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford: Oxford University Press, 2014.
 [^dumbrell-covenant]: Dumbrell, William J. *Covenant and Creation: A Theology of the Old Testament Covenants*. Eugene, OR: Wipf & Stock, 2009.
 [^levenson-sinai]: Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
 [^ska-pentateuch]: Ska, Jean Louis. *Introduction to Reading the Pentateuch*. Winona Lake, IN: Eisenbrauns, 2006.
 [^sweeney-prophetic]: Sweeney, Marvin A. *The Prophetic Literature*. Nashville: Abingdon Press, 2005.
@@ -199,3 +198,4 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^encyclopedia-covenant]: Encyclopedia.com. [Covenant](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant).
 [^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^bibleodyssey-covenant]: Bible Odyssey (Society of Biblical Literature). *Covenant in the Hebrew Bible*. https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/

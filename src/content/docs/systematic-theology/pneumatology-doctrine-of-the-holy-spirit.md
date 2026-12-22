@@ -44,7 +44,7 @@ The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) in its late
 
 ### The Filioque
 
-The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and most [Protestant](/denominations-and-traditions/protestant-christianity/) churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox][^odcc]
+The Latin West came to add the words *Filioque*, "and the Son," to the creed, so that it says the Spirit proceeds from the Father and the Son. The addition was made gradually in the Latin churches, and the church of Rome eventually adopted it. The Eastern churches rejected the addition both because it altered the creed without the agreement of an ecumenical council and because they held that it expresses a mistaken doctrine, which in their view places two sources in the Godhead, where they hold that the Father alone is the source of the Son and the Spirit. Western theologians have defended the Filioque as expressing the truth that the Spirit is the Spirit of the Son as well as of the Father. The question was one of the causes of the separation of East and West, and it remains a point of difference between the Orthodox churches and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and most [Protestant](/denominations-and-traditions/protestant-christianity/) churches. Some Western churches, in ecumenical dialogue, have been willing to speak of the matter with greater flexibility.[^ware-orthodox]
 
 ### The work of the Spirit
 
@@ -65,15 +65,15 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
 
-**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd][^odcc]
+**The fourth century.** The Arian controversy over the Son was followed by controversy over the Spirit, and Athanasius, Basil of Caesarea, Gregory of Nazianzus, and Gregory of Nyssa defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd]
 
 **East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.[^ware-orthodox]
 
 **The Reformation.** The Reformers stressed the Spirit's work through the word, with [Calvin](/historical-figures-and-councils/john-calvin/) giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
 
-**Revival and Pentecostalism.** [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and other revival movements of the eighteenth and nineteenth centuries stressed the experience of the Spirit. Pentecostalism began in the early twentieth century and, with the later charismatic movement, has spread widely, including among Catholics, Orthodox, and mainline Protestants, and it is now a major part of world Christianity.[^odcc]
+**Revival and Pentecostalism.** Pentecostalism has roots in the nineteenth-century Holiness movement and emerged as a distinct movement in the United States in the early twentieth century. The charismatic renewal began among mainline Protestants in the United States in 1960 and had spread to parts of the U.S. Catholic Church by 1967; charismatics are also found in Orthodox and some other Protestant denominations. Pew's analysis of Center for the Study of Global Christianity estimates put Pentecostals and charismatics together at about 27% of all Christians in 2010.[^pew-global-christianity]
 
-**The twentieth century and after.** Catholic and Protestant theologians renewed attention to the Spirit, and ecumenical conversations have returned to the Filioque. Orthodox theology has also given the Spirit a central place in its account of the church and of deification.[^odcc]
+**The twentieth century and after.** Ecumenical conversation returned to the Filioque: in 1995 the Pontifical Council for Promoting Christian Unity issued a clarification on the Greek and Latin traditions regarding the procession of the Holy Spirit as a contribution to Catholic–Orthodox dialogue.[^pcpcu-filioque-1995] Orthodox teaching gives the Spirit a central place in deification and the life of the church: the Holy Spirit is the agent of deification, and participation in the life of the Trinity takes place within the Church.[^goarch-spirituality]
 
 ## Key Scripture References
 
@@ -117,14 +117,21 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).
+- Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
+- Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
+
 [^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^goarch-spirituality]: Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).
+[^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
+[^pew-global-christianity]: Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).

@@ -38,7 +38,7 @@ The [Gospels](/biblical-studies/the-four-gospels/) of Matthew, Mark, and Luke al
 
 ### What a sacrament is
 
-[Augustine](/historical-figures-and-councils/augustine-of-hippo/) described a sacrament as a visible sign of an invisible [grace](/systematic-theology/grace/), and the Western tradition has used a form of this definition ever since. The churches have asked what makes a rite a sacrament. Common questions are whether Christ instituted it, whether it has an outward sign, and whether it conveys the grace that it signifies. Answers to the last question range from the view that the rite effectively gives grace to those who receive it, to the view that it is a sign and seal of a grace that is given by the Spirit through faith, to the view that it is an act of obedience and testimony that does not itself convey grace.[^odcc]
+A definition derived from [Augustine](/historical-figures-and-councils/augustine-of-hippo/) describes a sacrament as an outward sign of inward [grace](/systematic-theology/grace/), instituted by Christ for our sanctification. Peter Lombard's twelfth-century definition likewise called it an outward sign of inward grace that bears its image and is its cause. Catholic teaching holds that the sacraments do not merely signify grace but, by divine institution, cause it; other churches differ over the nature and effect of the signs.[^cathen-sacraments]
 
 ### The number of sacraments
 
@@ -90,13 +90,13 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 ## Historical Context
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^odcc][^gonzalez-sc1]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of Justin Martyr describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^gonzalez-sc1]
 
-**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^odcc][^aquinas-summa]
+**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^aquinas-summa]
 
 **The Reformation.** The Reformers questioned the sacramental system of the medieval church. [Luther](/historical-figures-and-councils/martin-luther/) reduced the number to two or three and taught that the sacraments are signs of God's promise that are received in faith. In 1529, Luther and Zwingli met at Marburg and agreed on most points but could not agree on the presence of Christ in the Supper. Calvin set out a third position. The Anabaptists rejected infant baptism. The Council of Trent restated the Catholic teaching.[^macculloch-history][^calvin-inst-wjk]
 
-**The modern period.** The liturgical movement of the twentieth century encouraged more frequent communion and a renewed interest in baptism. Ecumenical discussion, notably the document *Baptism, Eucharist and Ministry* (1982) of the Faith and Order Commission of the World Council of Churches, has set out wide agreement on some matters, while differences remain on others.[^odcc]
+**The modern period.** Ecumenical discussion included *Baptism, Eucharist and Ministry* (BEM), approved in 1982, which explored common ground on the sacraments and church leadership and was sent to churches and councils worldwide for their responses, as a basis for further dialogue.[^wcc-bem-tanner]
 
 ## Key Scripture References
 
@@ -141,13 +141,16 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 - Thomas Aquinas. *Summa Theologica*, Part III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+**Also cited in the notes**
+
+- [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
+- World Council of Churches. [Faith and Order today: Mary Tanner on miracles of the ecumenical movement](https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement).
+
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
@@ -155,3 +158,5 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 [^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
+[^cathen-sacraments]: [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
+[^wcc-bem-tanner]: World Council of Churches. [Faith and Order today: Mary Tanner on miracles of the ecumenical movement](https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement).

@@ -96,7 +96,7 @@ The Pentateuch was the first part of the Hebrew Bible to be translated. It was t
 
 ## Historical Context
 
-The Pentateuch has been used and interpreted in many ways. In Second Temple Judaism, it was the base of the life of the community and of the temple, and the Jewish writers Philo and Josephus, in the first century, wrote about it for their readers. After the destruction of the temple in AD 70, the rabbis made the study of Torah central to Jewish life. The early church used the books for teaching, preaching, and worship, and the Fathers wrote commentaries and homilies on Genesis and Exodus. In [the Reformation](/church-history/protestant-reformation/), [Luther](/historical-figures-and-councils/martin-luther/) and [Calvin](/historical-figures-and-councils/john-calvin/) both wrote on the books and discussed the use of the law. Since the Enlightenment, historical criticism has been applied to them, and the debate between traditional and critical approaches continues, in a way that is not simply a division between believers and unbelievers, since there are scholars in all traditions who accept critical methods and those who do not. Interpretation is also affected by the questions raised today, among them the ethics of certain commands and stories, the status of women, slavery, and violence in the narratives, which Jews and Christians discuss within their traditions of reading.[^jewish-study-bible][^odcc]
+The Pentateuch has been used and interpreted in many ways. In Second Temple Judaism, it was the base of the life of the community and of the temple, and the Jewish writers Philo and Josephus, in the first century, wrote about it for their readers. After the destruction of the temple in AD 70, the rabbis made the study of Torah central to Jewish life. The early church used the books for teaching, preaching, and worship, and the Fathers wrote commentaries and homilies on Genesis and Exodus. In [the Reformation](/church-history/protestant-reformation/), [Luther](/historical-figures-and-councils/martin-luther/) and [Calvin](/historical-figures-and-councils/john-calvin/) both wrote on the books and discussed the use of the law. Since the Enlightenment, historical criticism has been applied to them, and the debate between traditional and critical approaches continues, in a way that is not simply a division between believers and unbelievers, since there are scholars in all traditions who accept critical methods and those who do not. Interpretation is also affected by the questions raised today, among them the ethics of certain commands and stories, the status of women, slavery, and violence in the narratives, which Jews and Christians discuss within their traditions of reading.[^jewish-study-bible]
 
 ## Key Scripture References
 
@@ -138,7 +138,6 @@ Most critical scholars hold that the Pentateuch is a composite work that reached
 
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
 
 **Translation used**
@@ -149,4 +148,3 @@ Most critical scholars hold that the Pentateuch is a composite work that reached
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford University Press, 2014.
 [^ska-pentateuch]: Ska, Jean Louis. *Introduction to Reading the Pentateuch*. Eisenbrauns, 2006.
 [^baden-composition]: Baden, Joel S. *The Composition of the Pentateuch: Renewing the Documentary Hypothesis*. Yale University Press, 2012.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.

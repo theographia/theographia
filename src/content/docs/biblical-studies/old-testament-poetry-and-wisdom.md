@@ -50,7 +50,7 @@ The most famous psalm in the collection is Psalm 23, a song of trust that uses t
 >
 > Psalm 23:2-3 (BSB)
 
-Scholars have also asked how the five books were arranged, and some have found a progression in the whole collection, from the opening call to obey the law, through lament, toward the praise that fills the last psalms. Whether this arrangement was deliberate is debated.[^odcc]
+Scholars have also asked how the five books were arranged, and some scholars, arguing for a deliberate canonical shape, have found a progression in the whole collection, from the opening call to obey the law, through lament, toward the praise that fills the last psalms. Whether this arrangement was deliberate is debated.[^sbjt-psalter-shape]
 
 ### Wisdom literature
 
@@ -106,7 +106,7 @@ In the [early church](/church-history/early-christianity-first-third-centuries/)
 >
 > Luke 24:44 (BSB)
 
-Monastic communities prayed the whole Psalter on a regular cycle (the Rule of Benedict in the sixth century sets it for each week), and the [Reformers](/church-history/protestant-reformation/) produced commentaries and metrical versions of the Psalms for congregational singing, among them the Genevan Psalter. Wisdom was read in Christian theology with attention to Christ. The portrait of Wisdom in Proverbs 8 became part of the debate about the Son of God in the fourth century, when Arius and his opponents argued about the sense of a verse in the Greek translation of that chapter, and the New Testament writers used the language of wisdom of Jesus. Gregory the Great's commentary on Job, written in the sixth century, was an influential book of the [Middle Ages](/church-history/medieval-christianity/).[^odcc]
+The Reformers produced metrical versions of the Psalms for congregational singing, among them the Genevan Psalter, completed under Calvin's leadership and published in 1562.[^yale-psalm-book-hymnal]
 
 The Old Testaments of Catholic and Orthodox churches also include the wisdom books of Sirach and the Wisdom of Solomon, which [Protestants](/denominations-and-traditions/protestant-christianity/) place among the [Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/). These are described in [Deuterocanonical Books: Individual Texts](/biblical-studies/deuterocanonical-books-individual-texts/) and in Deuterocanonical Books and Apocrypha. The prophets, whose writings are largely poetic, are the subject of Old Testament Prophets.
 
@@ -152,7 +152,8 @@ Readers agree that these books are written largely in poetry built on paired lin
 
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Bradley L. Baugham. [*Hearing the Canonical Voice of the Psalter*](https://cf.sbts.edu/equip/uploads/2022/07/SBJT-25.3-Baugham-Hearing-the-Canonical-Voice-of-the-Psalter.pdf).
+- Yale Divinity Library. [*From Psalm Book to Hymnal*](https://divinity-adhoc.library.yale.edu/Exhibits/hymnexh.htm).
 
 **Translation used**
 
@@ -161,5 +162,6 @@ Readers agree that these books are written largely in poetry built on paired lin
 [^alter-poetry]: Alter, Robert. *The Art of Biblical Poetry*. Basic Books, 2011.
 [^kugel-poetry]: Kugel, James L. *The Idea of Biblical Poetry: Parallelism and Its History*. Johns Hopkins University Press, 1998.
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford University Press, 2014.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^crenshaw-wisdom]: Crenshaw, James L. *Old Testament Wisdom: An Introduction*. Westminster John Knox Press, 1998.
+[^sbjt-psalter-shape]: Bradley L. Baugham. *Hearing the Canonical Voice of the Psalter*. https://cf.sbts.edu/equip/uploads/2022/07/SBJT-25.3-Baugham-Hearing-the-Canonical-Voice-of-the-Psalter.pdf
+[^yale-psalm-book-hymnal]: Yale Divinity Library. *From Psalm Book to Hymnal*. https://divinity-adhoc.library.yale.edu/Exhibits/hymnexh.htm

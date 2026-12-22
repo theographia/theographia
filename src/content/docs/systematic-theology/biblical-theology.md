@@ -83,11 +83,11 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 
 **The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
 
-**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition worked out detailed accounts of the covenants in the Bible.[^odcc]
+**The Reformation and after.** The Reformation brought a reform of covenant theology, and Calvin held a robust covenant theology. In the seventeenth century, Reformed writers such as Cocceius and Witsius gave highly developed accounts of the covenants, organizing redemptive history.[^clark-covenant-history]
 
-**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field was shaped by historical criticism and by studies of the religious development of Israel and the early church.[^odcc]
+**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar Johann Philipp Gabler, who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field moved toward separate Old Testament and New Testament theologies.[^carson-st-bt]
 
-**The twentieth century.** The Dutch American theologian Geerhardus Vos developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the United States, emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined. Brevard Childs and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.[^odcc]
+**The twentieth century.** Geerhardus Vos became the first holder of Princeton's chair of biblical theology in 1894. A mainly United States "Biblical Theology Movement" reached its apogee around 1960 and fell into disarray a decade later. Brevard Childs proposed a canonical approach, canonical criticism.[^bray-biblical-theology]
 
 ## Key Scripture References
 
@@ -124,12 +124,19 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Clark, R. Scott. ["The History of Covenant Theology."](https://learn.ligonier.org/articles/history-covenant-theology) Ligonier.
+- Carson, D. A. ["Systematic Theology and Biblical Theology."](https://media.thegospelcoalition.org/documents/carson/2000_ST_and_BT__reformatted.pdf) In *New Dictionary of Biblical Theology*. IVP, 2000.
+- Bray, Gerald L. ["Biblical Theology and From Where It Came."](https://swbtsv7.s3.amazonaws.com/media/Theology_Journal/55.2/55.2_Bray.pdf) *Southwestern Journal of Theology* 55.2 (Spring 2013).
+
 [^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^clark-covenant-history]: Clark, R. Scott. ["The History of Covenant Theology."](https://learn.ligonier.org/articles/history-covenant-theology) Ligonier.
+[^carson-st-bt]: Carson, D. A. ["Systematic Theology and Biblical Theology."](https://media.thegospelcoalition.org/documents/carson/2000_ST_and_BT__reformatted.pdf) In *New Dictionary of Biblical Theology*. IVP, 2000.
+[^bray-biblical-theology]: Bray, Gerald L. ["Biblical Theology and From Where It Came."](https://swbtsv7.s3.amazonaws.com/media/Theology_Journal/55.2/55.2_Bray.pdf) *Southwestern Journal of Theology* 55.2 (Spring 2013).

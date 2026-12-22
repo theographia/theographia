@@ -25,7 +25,7 @@ Jews and Muslims also have views of Jesus that differ from the Christian view. T
   >
   > 1 Corinthians 15:3-5 (BSB)
 
-- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers. The Roman historian Tacitus, writing about AD 116, says that "Christus" was executed under Tiberius by Pontius Pilate. The Jewish historian Josephus mentions Jesus in two passages of his *Antiquities*, one of which most scholars think contains later Christian additions. Most historians take these writers to confirm that Jesus lived and was crucified under Pilate, while holding that they add little else.[^odcc]
+- **Non-Christian sources.** A small number of Jewish and Roman writers of the late first and early second centuries mention Jesus or his followers, though they add little to the account. That Jesus was crucified is accepted by virtually all scholars.[^bibleinterp-powell-jesus]
 - **Other early Christian writings.** Writings outside the New Testament, such as the Gospel of Thomas, contain sayings and stories attributed to Jesus. Scholars differ on their historical value.
 
 ### His Jewish setting
@@ -78,7 +78,7 @@ Christians hold that God raised Jesus from the dead on the third day and that he
 
 ### The quest for the historical Jesus
 
-Since the eighteenth century, scholars have attempted to recover the "historical Jesus" by critical study of the Gospels, a work often described in "quests." The first quest, in the nineteenth century, produced many portraits and was criticized by Albert Schweitzer for reflecting the writers' own ideals. A second quest began in the middle of the twentieth century, and a "third quest" has put more weight on Jesus's Jewish context. Scholars use criteria such as multiple attestation and embarrassment to judge which sayings and events likely go back to Jesus, and the criteria are themselves debated. The resulting portraits differ: an apocalyptic prophet, a teacher of wisdom, a social reformer, or a combination.[^odcc]
+Since the nineteenth century, scholars have attempted to recover the "historical Jesus" by critical study of the Gospels, a work often described in "quests," though the division into three quests is itself now criticized. The first quest produced many portraits and was dealt a serious blow by Albert Schweitzer, who argued that the liberal lives of Jesus had domesticated him to their writers' own ideology. A "new quest" began in the 1950s, introducing criteria of authenticity to judge which sayings and events likely go back to Jesus; the criteria are themselves debated. A "third quest," the label for research since about the 1970s, has put more weight on Jesus's Jewish context. The resulting portraits differ: an eschatological prophet, a sage, a social reformer, or a combination.[^bibleinterp-myles-quests][^bibleinterp-powell-jesus]
 
 ### Disputed questions
 
@@ -137,13 +137,18 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Powell, Mark Allan. [Issues in Jesus Research and Scholarship](https://bibleinterp.arizona.edu/articles/jesusresearch). *The Bible and Interpretation*.
+- Myles, Robert J. [The Neoliberal Lives of Jesus](https://bibleinterp.arizona.edu/opeds/2016/05/myl408025). *The Bible and Interpretation*.
+
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^bibleinterp-powell-jesus]: Powell, Mark Allan. [Issues in Jesus Research and Scholarship](https://bibleinterp.arizona.edu/articles/jesusresearch). *The Bible and Interpretation*.
+[^bibleinterp-myles-quests]: Myles, Robert J. [The Neoliberal Lives of Jesus](https://bibleinterp.arizona.edu/opeds/2016/05/myl408025). *The Bible and Interpretation*.

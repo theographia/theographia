@@ -30,7 +30,7 @@ Christianity in the period existed in three main regions.
 
 The Western Roman Empire is conventionally said to have ended in 476. The new Germanic kingdoms that took its place became Christian over a period of centuries, in some cases first as Arians and then as Catholics. The Frankish king Clovis, who was baptized about the year 500, is one of the best-known examples. Missionaries such as Patrick in Ireland, [Augustine](/historical-figures-and-councils/augustine-of-hippo/) of Canterbury, who was sent to England by Pope Gregory the Great in 597, and Boniface in Germany in the eighth century, carried the faith to new peoples.[^macculloch-history]
 
-Gregory the Great, pope from 590 to 604, is a leading figure of the age. He was a monk who became a bishop, a writer on pastoral care and on [Scripture](/systematic-theology/scripture-and-its-authority/), and an administrator who took responsibility for the city of Rome in a time of political weakness. His writings were widely read throughout the Middle Ages, and some historians see in his work the beginning of the medieval papacy.[^odcc][^macculloch-history]
+Gregory the Great, pope from 590 to 604, is a leading figure of the age. He was a monk who became a bishop, a writer on pastoral care and on [Scripture](/systematic-theology/scripture-and-its-authority/), and an administrator who took responsibility for the city of Rome in a time of political weakness. His writings were widely read throughout the Middle Ages, and some historians see in his work the beginning of the medieval papacy.[^macculloch-history]
 
 In the late eighth and early ninth centuries, the Frankish king Charlemagne conquered a large part of western Europe and was crowned emperor by Pope Leo III on Christmas Day in the year 800. His court promoted learning, the copying of manuscripts, and church reform, in what is called the Carolingian renaissance. The relation of pope and emperor, and of church and state, remained a central issue for the rest of the Middle Ages.[^macculloch-history]
 
@@ -48,13 +48,13 @@ The [early church](/church-history/early-christianity-first-third-centuries/) in
 >
 > Acts 4:32 (BSB)
 
-Benedict of Nursia wrote a Rule for monks in the sixth century, which became the standard rule in the West. It organized the life of a monastery around common prayer, work, and study, under an abbot. Monasteries were centers of prayer, learning, hospitality, and agriculture, and their libraries and scriptoria preserved and copied the texts of the ancient world. Reform movements arose repeatedly, among them the abbey of Cluny, founded in 910, and the Cistercians, who began at Cîteaux in 1098. In the thirteenth century, the mendicant orders, the Franciscans and the Dominicans, founded by [Francis of Assisi](/historical-figures-and-councils/francis-of-assisi/) and Dominic, took a new form of religious life in the towns, based on poverty, preaching, and study. Religious women also lived in convents, and some, such as Hildegard of Bingen in the twelfth century, were important writers and leaders. The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.[^odcc]
+Reform movements arose repeatedly in Western monasticism, among them the Cistercians, established at Cîteaux in 1098 to restore literal observance of the Rule of St Benedict. The planned articles on Rise of Christian Monasticism and Medieval Monastic Orders describe this in detail.[^cathen-cistercians]
 
 ### The papacy and the reform of the church
 
-The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.[^macculloch-history][^odcc]
+The bishops of Rome claimed a primacy of authority over the whole church, based on the place of Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/) in the city, and their claims were understood differently in East and West. In the eleventh century, a reform movement within the western church attacked the buying of church offices and the control of the church by lay rulers and demanded clerical celibacy. Pope Gregory VII (1073-1085) pressed these claims in a conflict with the German emperor Henry IV over who should appoint bishops, called the Investiture Controversy. In 1077, according to the traditional account, Henry stood in the snow at Canossa to seek the pope's forgiveness, and the dispute was settled in a compromise in 1122. The papacy reached a high point of its power under Innocent III (1198-1216), and the Fourth Lateran Council (1215) set out a program of church reform and teaching.[^macculloch-history]
 
-The church in the West developed a body of law, called canon law, and a large administration. It was a major landowner and its bishops and abbots were often also political rulers. Many in the church criticized its wealth and worldliness, and the demand for reform recurs throughout the period.[^odcc]
+The church in the West developed a body of law, called canon law; Gratian's *Decretum* in the mid-twelfth century was its first scientific treatise, and canon law was taught at Bologna and other universities.[^cathen-canon-law]
 
 ### The Christian East
 
@@ -72,7 +72,7 @@ The Greek and Latin churches had long differed in language, in culture, in the c
 
 ### Scholastic theology and learning
 
-Medieval theology began in the monastic and cathedral schools and was transformed in the twelfth and thirteenth centuries by the rise of the universities, at Paris, Bologna, Oxford, and elsewhere. The method called scholasticism sought to set out the faith in orderly argument, using the logic of Aristotle, whose works became available in Latin in this period. Anselm of Canterbury (died 1109) gave arguments for the existence of God and for the [incarnation](/systematic-theology/incarnation/), as discussed in the article on the Incarnation. Peter Abelard (died 1142) was a brilliant and controversial teacher of logic and theology. Peter Lombard compiled the *Sentences* in the twelfth century, which became the standard textbook for theology for centuries. Thomas Aquinas (died 1274), a Dominican, wrote the *Summa Theologica*, an influential work of medieval theology. Bonaventure, Duns Scotus, and William of Ockham gave other directions to scholastic thought. Scholastic theologians discussed the sacraments, as described in the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/), as well as [grace](/systematic-theology/grace/), the nature of God, and the destiny of the soul, and the church's teaching on purgatory, indulgences (grants of remission of the penalties due for [sins](/systematic-theology/sin/) already forgiven), and penance became more precise in this period. The language of the church and of learning in the West was Latin.[^odcc]
+Medieval theology was transformed in the twelfth and thirteenth centuries by the rise of the universities. Commentary and glosses were central to teaching, Peter Lombard's *Sentences* became a standard theology text, and translations of Aristotle into Latin transformed university syllabuses.[^sep-medieval-philosophy]
 
 The Middle Ages also produced a rich mystical tradition, including Bernard of Clairvaux in the twelfth century, and later Meister Eckhart, Catherine of Siena, and Julian of Norwich, as the planned article on Medieval Mysticism describes. Art and architecture, in the Romanesque and Gothic cathedrals, and in poetry such as Dante's *Divine Comedy*, expressed the Christian vision of the world.
 
@@ -80,7 +80,7 @@ The Middle Ages also produced a rich mystical tradition, including Bernard of Cl
 
 In 1095, Pope Urban II called at Clermont for an expedition to help the Byzantine Empire and to take Jerusalem from Muslim rule, and the First Crusade took Jerusalem in 1099. Later crusades continued until the end of the Middle Ages and extended to wars in Spain, the Baltic, and against heretics. The crusades involved acts of great violence against Muslims, Jews, and also Eastern Christians. In 1096, crusaders and others killed Jewish communities in the Rhineland. Historians study the motives of the crusaders, which included piety, the hope of spiritual reward, loyalty, and the hope of land and wealth, and they note that the crusades left a lasting memory of hostility between Christians and Muslims. The planned article on The Crusades describes them.[^macculloch-history]
 
-The medieval church also faced groups it regarded as heretics, among them the Cathars, a dualist movement in southern France that was the target of a crusade from 1209, and the Waldensians, a lay movement of preaching and poverty. In the 1230s, the papacy began to use inquisitors to investigate heresy, and church courts and the state used execution in some cases. Jews in medieval Europe suffered from restrictions, expulsions, and violence. Church leaders sometimes defended Jewish communities against attack and sometimes encouraged restrictions and accusations against them. Historians have documented this history, and many churches have since acknowledged and repented of it.[^macculloch-history][^odcc]
+The medieval church also faced groups it regarded as heretics, among them the Cathars, a dualist movement in southern France that was the target of a crusade from 1209, and the Waldensians, a lay movement of preaching and poverty. In the 1230s, the papacy began to use inquisitors to investigate heresy, and church courts and the state used execution in some cases. Jews in medieval Europe suffered from restrictions, expulsions, and violence. Church leaders sometimes defended Jewish communities against attack and sometimes encouraged restrictions and accusations against them. Historians have documented this history, and many churches have since acknowledged and repented of it.[^macculloch-history]
 
 ### Late medieval crises and reform
 
@@ -125,7 +125,9 @@ Historians agree that in this period Christianity became the common religion of 
 
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Catholic Encyclopedia. [*Cistercians*](https://www.newadvent.org/cathen/03780c.htm).
+- Catholic Encyclopedia. [*Canon Law*](https://www.newadvent.org/cathen/09056a.htm).
+- Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 
 **The Eastern church and the councils**
 
@@ -144,6 +146,8 @@ Historians agree that in this period Christianity became the common religion of 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
+[^cathen-cistercians]: Catholic Encyclopedia. *Cistercians*. https://www.newadvent.org/cathen/03780c.htm
+[^cathen-canon-law]: Catholic Encyclopedia. *Canon Law*. https://www.newadvent.org/cathen/09056a.htm
+[^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. *Medieval Philosophy*. https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/
