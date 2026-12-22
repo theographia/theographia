@@ -3348,5 +3348,15 @@
 		"url": "https://www.newadvent.org/cathen/13121a.htm",
 		"expect": "Vaughan",
 		"note": "Public-domain encyclopedia of 1907-12; Catholic perspective. Read 2026-12-22."
+	},
+	{
+		"id": "burgess-nidpcm",
+		"kind": "book",
+		"who": "Burgess, Stanley M., and Eduard M. van der Maas, eds.",
+		"title": "The New International Dictionary of Pentecostal and Charismatic Movements",
+		"publisher": "Zondervan",
+		"year": "2002",
+		"isbn": "9780310224815",
+		"note": "Revised and expanded edition. In Jonathan's Calibre library; entries read 2026-12-22."
 	}
 ]

@@ -156,6 +156,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | daniell-tyndale | Daniell, David | *William Tyndale: A Biography* | Yale University Press | 1994 | 9780300183887 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
 | tyndale-obedience | Tyndale, William, and David Daniell, ed. | *The Obedience of a Christian Man* | Penguin Books | 2000 | 9780140434774 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the text was not read here. |
 | hurtado-lord | Hurtado, Larry W. | *Lord Jesus Christ* | Wm. B. Eerdmans Publishing Company | 2005 | 9780802831675 | Cited as the author's own statement of his view; the text was not read. |
+| burgess-nidpcm | Burgess, Stanley M., and Eduard M. van der Maas, eds. | *The New International Dictionary of Pentecostal and Charismatic Movements* | Zondervan | 2002 | 9780310224815 | Revised and expanded edition. In Jonathan's Calibre library; entries read 2026-12-22. |
 
 ## Online texts and documents
 
