@@ -98,7 +98,7 @@ The Trinity is a point of difference between historic Christianity and several o
 
 ## Historical Context
 
-**The New Testament and the second and third centuries.** Many scholars, among them Larry Hurtado, hold that the earliest Christians gave Jesus a devotion that included hymns, prayer, and baptism in his name, and that this arose within Jewish monotheism. Whether and how far to call this "worship", and how it related to the exaltation of a human or angelic agent of God, is debated. The early Christians also prayed to God by the Spirit and used triadic expressions for the faith. Writers of the second and early third centuries, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with a formula of one substance in three persons. His terms did not yet carry the technical meanings they later received: for example, his *persona* is not the later, more developed notion of a person, and the later Nicene vocabulary was worked out after him.[^kelly-ecd][^pelikan-ct1]
+**The New Testament and the second and third centuries.** Many scholars, among them Larry Hurtado, hold that the earliest Christians gave Jesus a devotion that included hymns, prayer, and baptism in his name, and that this arose within Jewish monotheism. Whether and how far to call this "worship", and how it related to the exaltation of a human or angelic agent of God, is debated. The early Christians also prayed to God by the Spirit and used triadic expressions for the faith. Writers of the second and early third centuries, such as Justin Martyr, Irenaeus, and Tertullian, spoke of the Father, Son, and Spirit. Tertullian is credited with using the Latin word *trinitas* and with a formula of one substance in three persons. His terms did not yet carry the technical meanings they later received: for example, his *persona* is not the later, more developed notion of a person, and the later Nicene vocabulary was worked out after him.[^kelly-ecd][^pelikan-ct1][^hurtado-lord]
 
 **The fourth century.** The Arian controversy dominated the century. After the councils of Nicaea (325) and Constantinople (381), the doctrine of the equal divinity of the Father, Son, and Holy Spirit became the standard of the church in the East and West, though the creed of 381 states the Spirit's place by saying that he is worshiped and glorified with the Father and the Son.[^kelly-ecd]
 
@@ -153,9 +153,11 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- Hurtado, Larry W. *Lord Jesus Christ*. Grand Rapids: Eerdmans, 2005.
 
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+[^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ*. Grand Rapids: Eerdmans, 2005.

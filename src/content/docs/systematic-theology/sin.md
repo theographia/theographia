@@ -100,7 +100,7 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 
 **The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther and [Calvin](/historical-figures-and-councils/john-calvin/) taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord]
+**The Reformation.** Luther and [Calvin](/historical-figures-and-councils/john-calvin/) taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord][^schaff-creeds3]
 
 **The modern period.** Enlightenment optimism about human nature challenged the doctrine, and twentieth-century experience of war, genocide, and oppression led many theologians to take it up again. Niebuhr, Barth, Tillich, and others restated it, and Catholic and liberation theologians stressed its social dimension.[^odcc]
 
@@ -154,6 +154,7 @@ The major traditions agree that all human beings sin, that sin has damaged human
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
@@ -164,3 +165,4 @@ The major traditions agree that all human beings sin, that sin has damaged human
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
