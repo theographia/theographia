@@ -79,7 +79,7 @@ Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted i
 
 **The Second Temple period.** A Greek translation, the Septuagint, was begun in Hellenistic Egypt for Greek-speaking Jews, and the writings were commented on at Qumran. The Septuagint became the Old Testament of the Greek-speaking early church.[^bibleodyssey-septuagint][^bibleodyssey-dss-hebrew-bible]
 
-**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on Latin versions, including the Vulgate, which Jerome translated largely from the Hebrew, until [the Reformation](/church-history/protestant-reformation/).[^tov-tc]
+**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on Latin versions, including the Vulgate, which Jerome translated largely from the Hebrew, until [the Reformation](/church-history/protestant-reformation/).[^odcc][^tov-tc]
 
 **The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text. Historical criticism, archaeology, and the discovery of the Dead Sea Scrolls in the twentieth century have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.[^tov-tc]
 
@@ -115,6 +115,7 @@ Jews and Christians share the same writings, and both traditions agree that the 
 - Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
 - Bible Odyssey (Society of Biblical Literature). [*What Is the Septuagint?*](https://www.bibleodyssey.org/articles/what-is-the-septuagint/).
 - Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Reading the Old Testament**
 
@@ -130,3 +131,4 @@ Jews and Christians share the same writings, and both traditions agree that the 
 [^cathen-scripture]: Catholic Encyclopedia. *Scripture*. https://www.newadvent.org/cathen/13635b.htm
 [^bibleodyssey-septuagint]: Bible Odyssey (Society of Biblical Literature). *What Is the Septuagint?*. https://www.bibleodyssey.org/articles/what-is-the-septuagint/
 [^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

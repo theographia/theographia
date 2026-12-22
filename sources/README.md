@@ -23,7 +23,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 
 | ID | Author or editor | Title | Publisher | Year | ISBN | Notes |
 |---|---|---|---|---|---|---|
-| odcc | Cross, F. L., and E. A. Livingstone, eds. | *The Oxford Dictionary of the Christian Church* | Oxford University Press | 2005 | 9780192802903 | Commonly cited as the 3rd edition, revised; the catalog record does not state the edition, so confirm from the title page before citing it. |
+| odcc | Cross, F. L., and E. A. Livingstone, eds. | *The Oxford Dictionary of the Christian Church* | Oxford University Press | 1997 | 9780192116550 | 3rd edition, 1997 (not the 2005 revision): the copy in Jonathan's Google Drive, title page checked. Footnotes were checked against its entries on 2026-12-22. |
 | pelikan-ct1 | Pelikan, Jaroslav | *The Emergence of the Catholic Tradition (100-600)* | University of Chicago Press | 1971 | 9780226653716 | Volume 1 of The Christian Tradition: A History of the Development of Doctrine (5 vols.). Other volumes not yet verified. |
 | pelikan-creeds | Pelikan, Jaroslav, and Valerie Hotchkiss, eds. | *Creeds and Confessions of Faith in the Christian Tradition* | Yale University Press | 2003 | 9780300093919 | Four volumes with CD-ROM. A standard collection of creed and confession texts. |
 | kelly-ecd | Kelly, J. N. D. | *Early Christian Doctrines* | Continuum | 2001 | 9780826452528 | This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. |

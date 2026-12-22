@@ -67,7 +67,7 @@ The council issued a number of canons on church discipline, on monks and clergy,
 
 ### The Oriental Orthodox churches
 
-Many Christians in Egypt and Syria, and later in Armenia and elsewhere, did not accept the Definition. They held to a formula of Cyril of Alexandria that speaks of one nature of God the Word incarnate, and they saw in "two natures" a concession to Nestorius. They are often called "Monophysite" ("one-nature") by their opponents, a name that the Oriental Orthodox themselves do not accept, because it suggests the view of Eutyches that they also reject. They hold that Christ is fully God and fully human, that the divinity and humanity are united without mixture, and that there is one nature of the incarnate Word, a position that scholars often call miaphysite. The Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches belong to this family.[^frend-monophysite]
+Many Christians in Egypt and Syria, and later in Armenia and elsewhere, did not accept the Definition. They held to a formula of Cyril of Alexandria that speaks of one nature of God the Word incarnate, and they saw in "two natures" a concession to Nestorius. They are often called "Monophysite" ("one-nature") by their opponents, a name that the Oriental Orthodox themselves do not accept, because it suggests the view of Eutyches that they also reject. They hold that Christ is fully God and fully human, that the divinity and humanity are united without mixture, and that there is one nature of the incarnate Word, a position that scholars often call miaphysite. The Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara churches belong to this family.[^frend-monophysite][^odcc]
 
 Official dialogues in the twentieth and twenty-first centuries between the Oriental Orthodox churches and the Eastern Orthodox and the Catholic churches have in many cases concluded that the two sides share the same faith in Christ and that the differences are in large part questions of the meaning of words, though the churches have not been reunited and some questions of authority and of the later councils remain.[^orthodox-oriental-1990][^paul-vi-shenouda-1973] See Oriental Orthodox Churches.
 
@@ -118,6 +118,7 @@ The churches that accept the Definition agree on its core: Christ is one person,
 - Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html). (A nineteenth-century translation of the council documents, used for what the council said.)
 - Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
 - Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Doctrine**
 
@@ -143,3 +144,4 @@ The churches that accept the Definition agree on its core: Christ is one person,
 [^meyendorff-imperial]: Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
 [^orthodox-oriental-1990]: Orthodox-Oriental Orthodox Joint Commission. [Second Agreed Statement (1990)](https://www.ecupatria.org/documents/second-agreed-statement-1990/).
 [^paul-vi-shenouda-1973]: Paul VI and Shenouda III. [Common Declaration (1973)](https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -59,7 +59,7 @@ No solution has full agreement, and the choice affects how the agreements and di
 
 ### Authorship, date, and setting
 
-None of the four books names its author in the text itself. The titles "According to Matthew," and so on, are second-century evidence: Irenaeus, writing about AD 180, names all four, and early manuscripts such as P66 (about AD 200) carry titles. Earlier witnesses are indirect. Papias, quoted by the later historian Eusebius, speaks of traditions about Mark and Matthew; Justin Martyr, in the mid-second century, calls the books the "memoirs of the apostles"; Luke's prologue places its author among those who received the account from eyewitnesses, not among the eyewitnesses themselves (Luke 1:1-4); and John 21 speaks of the Beloved Disciple as the witness behind the book. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many critical scholars doubt that Matthew and John were written by apostles and treat the titles as the church's attributions rather than authorial signatures, while traditional and conservative scholarship defends the traditional authors; the attributions to Mark and Luke are more widely regarded as possible. Traditions and scholars therefore state the traditional attribution and the critical assessment separately, and readers should not treat either as settled by the titles alone.[^brown-nt]
+None of the four books names its author in the text itself. The titles "According to Matthew," and so on, are second-century evidence: Irenaeus, writing about AD 180, names all four, and early manuscripts such as P66 (about AD 200) carry titles. Earlier witnesses are indirect. Papias, quoted by the later historian Eusebius, speaks of traditions about Mark and Matthew; Justin Martyr, in the mid-second century, calls the books the "memoirs of the apostles"; Luke's prologue places its author among those who received the account from eyewitnesses, not among the eyewitnesses themselves (Luke 1:1-4); and John 21 speaks of the Beloved Disciple as the witness behind the book. The church has traditionally attributed the Gospels to Matthew the apostle, Mark the companion of Peter, Luke the companion of [Paul](/historical-figures-and-councils/paul-the-apostle/), and John the apostle or a disciple of that name. Many critical scholars doubt that Matthew and John were written by apostles and treat the titles as the church's attributions rather than authorial signatures, while traditional and conservative scholarship defends the traditional authors; the attributions to Mark and Luke are more widely regarded as possible. Traditions and scholars therefore state the traditional attribution and the critical assessment separately, and readers should not treat either as settled by the titles alone.[^brown-nt][^odcc]
 
 Commonly proposed critical date ranges, with the reasoning most often given, are:
 
@@ -136,6 +136,7 @@ All four Gospels are received as Scripture in the canon, even though a harmonize
 - Burridge, Richard A. *What Are the Gospels? A Comparison with Graeco-Roman Biography*. 2nd ed. Grand Rapids: Eerdmans, 2004.
 - Goodacre, Mark. *The Synoptic Problem: A Way Through the Maze*. London: T&T Clark, 2004.
 - Bauckham, Richard. *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony*. Grand Rapids: Eerdmans, 2006.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Text, canon, and history**
 
@@ -154,3 +155,4 @@ All four Gospels are received as Scripture in the canon, even though a harmonize
 [^goodacre-synoptic]: Goodacre, Mark. *The Synoptic Problem: A Way Through the Maze*. T&T Clark, 2004.
 [^bauckham-eyewitnesses]: Bauckham, Richard. *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony*. Eerdmans, 2006.
 [^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

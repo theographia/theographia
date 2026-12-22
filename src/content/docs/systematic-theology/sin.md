@@ -98,7 +98,7 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** Early Christian writers stressed free will and moral responsibility against Gnostic teachers who held that human beings are determined by their nature. Several writers taught that Adam's sin brought death and weakness on the human race. Augustine, in the early fifth century, in his dispute with Pelagius, taught that human beings inherit both the punishment and the guilt of Adam's sin and that the will cannot turn to God without grace. Pelagius was understood to teach that human beings can avoid sin by their own power. The councils and the churches rejected Pelagianism, as described in the article on [Grace](/systematic-theology/grace/). Many of the Eastern Fathers wrote of the effects of the fall as mortality and weakness, and not of inherited guilt.[^kelly-ecd][^pelikan-ct1]
 
-**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa]
+**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa][^odcc]
 
 **The Reformation.** Luther and [Calvin](/historical-figures-and-councils/john-calvin/) taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord][^schaff-creeds3]
 
@@ -134,6 +134,7 @@ The major traditions agree that all human beings sin, that sin has damaged human
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -173,3 +174,4 @@ The major traditions agree that all human beings sin, that sin has damaged human
 [^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
 [^myjewishlearning-good-inclination]: My Jewish Learning. [The Birth of the Good Inclination](https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/).
 [^reconstructing-judaism-sin]: Reconstructing Judaism. [Sin and Forgiveness](https://www.reconstructingjudaism.org/article/sin-and-forgiveness/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

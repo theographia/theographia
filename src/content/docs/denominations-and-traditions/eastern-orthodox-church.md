@@ -6,7 +6,7 @@ id: "THG-0505"
 
 ## Quick Summary
 
-Orthodox worship is a sung liturgy, richly sensory and celebrated in the language of the people, and the Orthodox churches have no single head: each is led by its own bishops, and none holds the universal authority that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven [ecumenical councils](/church-history/ecumenical-councils/) (councils of bishops from the whole church) and share the same doctrine, worship, and sacramental life. It is one of the largest Christian communions, with a membership that is estimated in the hundreds of millions and varies with how members are counted, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox]
+Orthodox worship is a sung liturgy, richly sensory and celebrated in the language of the people, and the Orthodox churches have no single head: each is led by its own bishops, and none holds the universal authority that the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) attributes to the pope. The Eastern Orthodox Church is a communion of self-governing churches that hold the faith of the first seven [ecumenical councils](/church-history/ecumenical-councils/) (councils of bishops from the whole church) and share the same doctrine, worship, and sacramental life. It is one of the largest Christian communions, with a membership that is estimated in the hundreds of millions and varies with how members are counted, and its largest churches are in Russia, Romania, Greece, Ukraine, Serbia, and other lands of eastern and southeastern Europe, the Middle East, and in the diaspora in the Americas, Western Europe, and Australia.[^ware-orthodox][^odcc]
 
 The Orthodox understand themselves as the continuation of the church of the apostles and the councils, and they speak of their faith as Holy Tradition, of which [Scripture](/systematic-theology/scripture-and-its-authority/), the [creeds](/systematic-theology/creeds-of-the-early-church/), the councils, the fathers, the liturgy, and the icons are parts. The bishop of Constantinople, called the Ecumenical Patriarch, is regarded as first in honor, but he does not hold the universal jurisdiction that the Catholic Church attributes to the pope. This article describes the Orthodox churches' self-understanding, structure, teaching, and worship, their history, and their relations with other Christians. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Ecumenical Councils](/church-history/ecumenical-councils/).
 
@@ -66,7 +66,7 @@ The Orthodox speak of the [sacraments](/systematic-theology/sacraments-and-ordin
 
 ### Icons, saints, and Mary
 
-The Orthodox venerate icons, which the Second Council of Nicaea (787) defended on the ground that the incarnation of the Son of God makes it possible to depict Christ, and that the honor paid to an image passes to the person it represents. They honor the saints and especially the Virgin Mary, the *Theotokos* or God-bearer, whom they ask for prayer. The Orthodox celebrate the Dormition of Mary, her falling asleep, as a great feast, and they teach that she was taken into heaven, though they have not defined this by a dogma in the way the Catholic Church has defined the Assumption.[^ware-orthodox]
+The Orthodox venerate icons, which the Second Council of Nicaea (787) defended on the ground that the incarnation of the Son of God makes it possible to depict Christ, and that the honor paid to an image passes to the person it represents. They honor the saints and especially the Virgin Mary, the *Theotokos* or God-bearer, whom they ask for prayer. The Orthodox celebrate the Dormition of Mary, her falling asleep, as a great feast, and they teach that she was taken into heaven, though they have not defined this by a dogma in the way the Catholic Church has defined the Assumption.[^ware-orthodox][^odcc]
 
 ### Ministry and monasticism
 
@@ -121,6 +121,7 @@ The Orthodox churches agree on the faith of the seven councils, on the liturgy, 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
 - Meyendorff, John. *Imperial Unity and Christian Divisions: The Church 450-680 A.D.* Crestwood, NY: St. Vladimir's Seminary Press, 1989.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Councils and history**
 
@@ -150,3 +151,4 @@ The Orthodox churches agree on the faith of the seven councils, on the liturgy, 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 [^cwr-ukraine-2019]: Catholic World Report. [Ecumenical Patriarch recognizes independence of Orthodox Church of Ukraine](https://www.catholicworldreport.com/2019/01/07/ecumenical-patriarch-recognizes-independence-of-orthodox-church-of-ukraine/).
 [^assembly-chambesy]: Assembly of Canonical Orthodox Bishops of the United States of America. [Decision of the Fourth Pre-Conciliar Pan-Orthodox Conference at Chambésy](https://www.assemblyofbishops.org/about/governance/chambesy/decision).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

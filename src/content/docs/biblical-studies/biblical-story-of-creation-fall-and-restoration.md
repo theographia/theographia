@@ -40,7 +40,7 @@ Genesis 3 tells how the first man and woman, tempted by the serpent, disobeyed G
 
 The result in the story is shame, a break in the relationship between the man and woman and God, a curse on the ground, pain in the life of both, and expulsion from the garden. The chapters that follow show the spread of the harm: the murder of Abel by his brother Cain (Genesis 4), the violence that leads to the flood (Genesis 6 to 9), and the pride of Babel (Genesis 11). They are often read as a story of growing alienation between human beings and God, among human beings themselves, and with the earth.
 
-The word "fall" does not occur in Genesis. It is a term of Christian theology. The rest of the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) speaks of human sinfulness often and seldom looks back explicitly to Adam. In the New Testament, [Paul](/historical-figures-and-councils/paul-the-apostle/) draws a parallel between Adam and Christ, writing that through one man [sin](/systematic-theology/sin/) entered the world and death through sin (Romans 5:12-21), and that in Adam all die and in Christ all will be made alive (1 Corinthians 15:21-22, 45-49). The book of Wisdom, which is part of the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox canons and not the [Protestant](/denominations-and-traditions/protestant-christianity/), also connects death with the devil's envy (Wisdom 2:23-24).[^dunn-paul]
+The word "fall" does not occur in Genesis. It is a term of Christian theology. The rest of the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) speaks of human sinfulness often and seldom looks back explicitly to Adam. In the New Testament, [Paul](/historical-figures-and-councils/paul-the-apostle/) draws a parallel between Adam and Christ, writing that through one man [sin](/systematic-theology/sin/) entered the world and death through sin (Romans 5:12-21), and that in Adam all die and in Christ all will be made alive (1 Corinthians 15:21-22, 45-49). The book of Wisdom, which is part of the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox canons and not the [Protestant](/denominations-and-traditions/protestant-christianity/), also connects death with the devil's envy (Wisdom 2:23-24).[^dunn-paul][^odcc]
 
 How the traditions understand the fall differs, and the differences are among the more serious ones in Christian thought.
 
@@ -128,6 +128,7 @@ Jews and Christians share the opening of the story, and Christians broadly agree
 - Ska, Jean Louis. *Introduction to Reading the Pentateuch*. Winona Lake, IN: Eisenbrauns, 2006.
 - Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
 - Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah*. Minneapolis: Fortress Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Doctrine and history**
 
@@ -166,3 +167,4 @@ Jews and Christians share the opening of the story, and Christians broadly agree
 [^levenson-sinai]: Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
 [^nickelsburg-jewish-lit]: Nickelsburg, George W. E. *Jewish Literature between the Bible and the Mishnah*. Minneapolis: Fortress Press, 2005.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

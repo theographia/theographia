@@ -34,13 +34,13 @@ Luther's colleagues, above all Philip Melanchthon, helped to organize the new ch
 
 ### Switzerland and the Reformed tradition
 
-Ulrich Zwingli began reforming the church in Zurich in 1519, preaching through the books of the Bible and abolishing the Mass and the use of images in worship. He and Luther met at Marburg in 1529 and agreed on most points but not on the presence of Christ in the Lord's Supper, as the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/) describes. Zwingli was killed in battle in 1531 and was succeeded in Zurich by Heinrich Bullinger.[^macculloch-reformation]
+Ulrich Zwingli began reforming the church in Zurich in 1519, preaching through the books of the Bible and abolishing the Mass and the use of images in worship. He and Luther met at Marburg in 1529 and agreed on most points but not on the presence of Christ in the Lord's Supper, as the article on [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/) describes. Zwingli was killed in battle in 1531 and was succeeded in Zurich by Heinrich Bullinger.[^macculloch-reformation][^odcc]
 
 [John Calvin](/historical-figures-and-councils/john-calvin/), a French humanist and lawyer who fled France, published the first edition of his *Institutes of the Christian Religion* in 1536 and worked in Geneva, with an interruption of a few years when he was expelled, until his death in 1564. His enlarged *Institutes* became the standard presentation of what came to be called the Reformed tradition. Calvin emphasized the sovereignty of God, the authority of Scripture, and the church ordered by pastors, teachers, elders, and deacons. His teaching on [predestination](/systematic-theology/election-and-predestination/) is discussed in the article on Election and Predestination. Geneva became a center from which pastors were sent to France, the Netherlands, Scotland, and elsewhere. [John Knox](/historical-figures-and-councils/john-knox/) brought the Reformed faith to Scotland, and Reformed churches were established in parts of Germany, Hungary, and Poland. Reformed churches are also called Presbyterian when they are governed by councils of elders.[^calvin-inst-wjk][^macculloch-reformation]
 
 ### The Anabaptists and other radical movements
 
-A group of Zurich reformers broke with Zwingli in 1525, when they concluded that infant baptism had no basis in Scripture and began to baptize adult believers again. Their opponents called them Anabaptists, meaning rebaptizers. The Anabaptists taught that the church is a community of those who have chosen to follow Christ, and many of them refused to swear oaths, to hold office, or to bear the sword. Their confession of 1527, the Schleitheim Articles, set out such convictions. Catholic, Lutheran, and Reformed authorities all persecuted them, and many were executed. The tradition continues among the Mennonites, the Amish, and the Hutterites (see [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)), and it is one root of the later [Baptist](/denominations-and-traditions/baptist-traditions/) churches according to some historians (see Baptist Traditions). Historians often call the Anabaptists and other groups that went beyond the main reformers the [Radical Reformation](/church-history/radical-reformation/), though these groups were very different from one another. Some, such as those who tried to set up a kingdom at Münster in 1534 and 1535, were violent, while most were peaceful.[^macculloch-reformation]
+A group of Zurich reformers broke with Zwingli in 1525, when they concluded that infant baptism had no basis in Scripture and began to baptize adult believers again. Their opponents called them Anabaptists, meaning rebaptizers. The Anabaptists taught that the church is a community of those who have chosen to follow Christ, and many of them refused to swear oaths, to hold office, or to bear the sword. Their confession of 1527, the Schleitheim Articles, set out such convictions. Catholic, Lutheran, and Reformed authorities all persecuted them, and many were executed. The tradition continues among the Mennonites, the Amish, and the Hutterites (see [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)), and it is one root of the later [Baptist](/denominations-and-traditions/baptist-traditions/) churches according to some historians (see Baptist Traditions). Historians often call the Anabaptists and other groups that went beyond the main reformers the [Radical Reformation](/church-history/radical-reformation/), though these groups were very different from one another. Some, such as those who tried to set up a kingdom at Münster in 1534 and 1535, were violent, while most were peaceful.[^macculloch-reformation][^odcc]
 
 ### The English Reformation
 
@@ -70,7 +70,7 @@ Lutheran and Reformed theologians replied that James speaks of the works that sh
 
 - **The church and the ministry.** Most reformers taught that all believers share in the priesthood of Christ, and denied that ordination gives the clergy a spiritual status above the laity, though Lutherans and Anglicans kept an ordained ministry with a distinct office. They rejected the authority of the pope over the whole church, in different degrees of sharpness, and they reduced or reshaped the ministry. Their views of the church differed: Lutherans and Anglicans kept more of the medieval structure, while Reformed churches and Anabaptists reordered the church more thoroughly.[^macculloch-reformation]
 
-- **The sacraments and worship.** Most Protestant churches recognize two sacraments, baptism and the Lord's Supper, and rejected the Catholic teaching of the Mass as a sacrifice. They changed the language and the form of worship and gave a larger place to preaching. Lutherans, Reformed, and Anglicans differed on how Christ is present in the Supper.[^macculloch-reformation]
+- **The sacraments and worship.** Most Protestant churches recognize two sacraments, baptism and the Lord's Supper, and rejected the Catholic teaching of the Mass as a sacrifice. They changed the language and the form of worship and gave a larger place to preaching. Lutherans, Reformed, and Anglicans differed on how Christ is present in the Supper.[^macculloch-reformation][^odcc]
 
 ### The spread, the wars, and the settlements
 
@@ -115,6 +115,7 @@ Historians and the churches agree on the main events, from the challenge of 1517
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Primary texts**
 
@@ -132,3 +133,4 @@ Historians and the churches agree on the main events, from the challenge of 1517
 [^janz-reformation-reader]: Janz, Denis R., ed. *A Reformation Reader: Primary Texts with Introductions*. Fortress Press, 2002.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

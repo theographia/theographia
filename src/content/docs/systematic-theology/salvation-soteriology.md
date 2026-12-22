@@ -108,7 +108,7 @@ Christians differ on questions about the scope of salvation. The main traditions
 
 **The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The New Testament offers many images for salvation. The early church taught that Christ saves by his [incarnation](/systematic-theology/incarnation/), death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by Anselm, Thomas Aquinas, and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.[^aquinas-summa]
+**The [Middle Ages](/church-history/medieval-christianity/).** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by Anselm, Thomas Aquinas, and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.[^aquinas-summa][^odcc]
 
 **The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century [Reformation](/church-history/protestant-reformation/), and Calvin and others developed Reformed teaching on election and perseverance. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the Synod of Dort (1618-1619) gave the Reformed answer.[^book-of-concord][^calvin-inst-wjk][^schaff-creeds3]
 
@@ -145,6 +145,7 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -182,3 +183,4 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 [^methodist-uk-assurance]: The Methodist Church. [Assurance of God's love](https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

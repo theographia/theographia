@@ -50,9 +50,9 @@ Writers of the second and third centuries, among them Irenaeus and Tertullian, d
 
 ### The Apostles' Creed
 
-The Apostles' Creed is the best known of the creeds in the West. Its structure, in three parts for the Father, the Son, and the Holy Spirit, follows the baptismal questions. Its earliest forms come from the church at Rome. Historians call the earlier Roman text the Old Roman Creed, and they generally hold that its core goes back to the second century, though the dating is debated.[^pelikan-creeds] The text known to most Western Christians today is a fuller form that is found in the eighth century.
+The Apostles' Creed is the best known of the creeds in the West. Its structure, in three parts for the Father, the Son, and the Holy Spirit, follows the baptismal questions. Its earliest forms come from the church at Rome. Historians call the earlier Roman text the Old Roman Creed, and they generally hold that its core goes back to the second century, though the dating is debated.[^pelikan-creeds][^odcc] The text known to most Western Christians today is a fuller form that is found in the eighth century.
 
-A tradition recorded by Rufinus about the year 400 held that the apostles themselves composed the creed before they dispersed, each contributing to it. Historians do not accept this account.[^rufinus-creed] The creed is called "apostolic" because it summarizes the teaching of the apostles and not because the apostles wrote it. The Eastern churches did not use the Apostles' Creed in their liturgy, and in the East the Nicene-Constantinopolitan Creed is the creed of the baptismal and eucharistic services.
+A tradition recorded by Rufinus about the year 400 held that the apostles themselves composed the creed before they dispersed, each contributing to it. Historians do not accept this account.[^rufinus-creed][^odcc] The creed is called "apostolic" because it summarizes the teaching of the apostles and not because the apostles wrote it. The Eastern churches did not use the Apostles' Creed in their liturgy, and in the East the Nicene-Constantinopolitan Creed is the creed of the baptismal and eucharistic services.
 
 ### The Creed of Nicaea (325)
 
@@ -124,6 +124,7 @@ The churches agree that the early creeds summarize the faith received from the a
 - Rufinus. *A Commentary on the Apostles' Creed*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf203.vi.html).
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **History and doctrine**
 
@@ -148,3 +149,4 @@ The churches agree that the early creeds summarize the faith received from the a
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^schaff-herzog-athanasian]: ["Athanasian Creed."](https://ccel.org/ccel/schaff/encyc01/encyc01.html?term=Athanasian+Creed) *New Schaff-Herzog Encyclopedia of Religious Knowledge*, vol. I. Christian Classics Ethereal Library.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

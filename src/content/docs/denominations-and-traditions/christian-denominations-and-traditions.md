@@ -60,7 +60,7 @@ See also 1 Corinthians 1:10.
 
 #### The Catholic Church
 
-The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The Second Vatican Council (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the Eastern churches in sections 14-18 and of the churches and communities of the West in sections 19-23.[^ccc]
+The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The Second Vatican Council (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the Eastern churches in sections 14-18 and of the churches and communities of the West in sections 19-23.[^ccc][^odcc]
 
 A fuller account is given in Catholic Church (Catholicism).
 
@@ -72,7 +72,7 @@ A fuller account is given in Eastern Orthodox Church.
 
 #### The Oriental Orthodox churches
 
-The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of the Council of Chalcedon, and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^ware-orthodox] A fuller account is given in Oriental Orthodox Churches.
+The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, Armenian, and Malankara (Indian) churches. They did not accept the Definition of the Council of Chalcedon, and they are separate in communion from the Eastern Orthodox and Catholic churches. Contemporary dialogues between these families have in many cases concluded that the differences are partly differences of wording, though full communion has not been restored. They are sometimes called "non-Chalcedonian," a term many of them do not use of themselves.[^odcc][^ware-orthodox] A fuller account is given in Oriental Orthodox Churches.
 
 #### The Church of the East
 
@@ -137,6 +137,7 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Eastern churches**
 
@@ -170,3 +171,4 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 [^britannica-church]: Encyclopaedia Britannica. [Church](https://www.britannica.com/topic/church-Christianity).
 [^wcc-full-communion-ucc]: World Council of Churches. [United Church of Canada, United Church of Christ formalize full communion](https://www.oikoumene.org/news/united-church-of-canada-united-church-of-christ-formalize-full-communion).
 [^cnewa-assyrian-east]: CNEWA. [The Assyrian Church of the East](https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -58,7 +58,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Adoptionism** (also called dynamic monarchianism). The view, associated with figures such as Theodotus of Byzantium and [Paul](/historical-figures-and-councils/paul-the-apostle/) of Samosata, that Jesus was a man on whom God's power or Spirit came, so that he was in some sense adopted as Son. It is distinct from Ebionism, and from the later Spanish adoptionism of the eighth century, which spoke of Christ as Son of God by adoption in his humanity.
 - **Arianism.** The Son is a creature, though the highest, and was not eternally God.
 - **Apollinarianism.** Christ had a human body and a lower (animal) soul, but the divine Word took the place of the rational human mind.[^kelly-ecd]
-- **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd]
+- **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
 - **Eutychianism.** Eutyches, a monk of Constantinople, was condemned in 448 and 451 for teaching, as his opponents understood him, that after the union Christ has one nature, and that his humanity is not of the same kind as ours, being absorbed into or transformed by the divinity. Scholars debate how far he held what was charged.
 - **Monophysitism** is the label that Chalcedonian writers gave to those who spoke of a single nature in Christ. It should not be applied without qualification to the Oriental Orthodox churches, which prefer the term *miaphysite*. They confess that Christ is fully divine and fully human, with a human nature and soul, united in one incarnate nature without mixture, confusion, or change, and they reject Eutyches.
 
@@ -68,7 +68,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.[^kelly-ecd]
 - **Ephesus (431)** affirmed that Mary can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.[^kelly-ecd][^percival-councils]
 - **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.[^kelly-ecd][^percival-councils]
-- **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.
+- **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.[^odcc]
 
 ### Differences among the churches
 
@@ -94,7 +94,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with Alexandria and Antioch, emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^ware-orthodox]
+**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
 **The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
 
@@ -131,6 +131,7 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). (A nineteenth-century collection, used for the text of the creeds.)
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions**
 
@@ -154,3 +155,4 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 [^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

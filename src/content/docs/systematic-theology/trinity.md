@@ -79,7 +79,7 @@ The Eastern and Western churches have emphasized different aspects of the doctri
 
 These are tendencies of emphasis, not a strict division. Both traditions confess one divine being in three persons, and the common picture that the East begins with the persons and the West with the unity has been criticized by recent historians of doctrine, who find the Cappadocians and Augustine closer to one another than that picture suggests.
 
-- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The addition appeared in Spain in the later sixth century (the Third Council of Toledo, 589, is the usual reference point), spread through the Frankish lands, and was adopted in the liturgy at Rome only in the early eleventh century, in 1014. It was made by local and regional authority and not by an ecumenical council. The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and the issue has been one of the points of dispute between East and West.[^ware-orthodox] It is treated in its own article.
+- **The Filioque.** The Western church added to the creed the statement that the Spirit proceeds from the Father "and the Son" (Latin *filioque*). The addition appeared in Spain in the later sixth century (the Third Council of Toledo, 589, is the usual reference point), spread through the Frankish lands, and was adopted in the liturgy at Rome only in the early eleventh century, in 1014. It was made by local and regional authority and not by an ecumenical council. The Orthodox churches reject the addition, on the grounds of both the wording and the theology, and the issue has been one of the points of dispute between East and West.[^ware-orthodox][^odcc] It is treated in its own article.
 
 ### Modern discussions
 
@@ -138,6 +138,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). (A nineteenth-century collection, used for the text of the creeds.)
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Eastern and Western traditions**
 
@@ -169,3 +170,4 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 [^cathen-john-damascene]: [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -71,7 +71,7 @@ The traditions that hold to unconditional election say that this teaching protec
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The Fathers before Augustine generally stressed human freedom and responsibility, against Gnostic teachers who said that people were saved or lost by nature, and they spoke of God's election in terms of his foreknowledge of faith. The Eastern Fathers continued in this line.[^kelly-ecd][^pelikan-ct1]
 
-**Augustine.** In the early fifth century, in his dispute with Pelagius and in his later works, Augustine taught that God, apart from any merit, chooses some out of the fallen race to be saved and gives them the gift of perseverance. His teaching shaped Western theology. The Council of Orange (529) affirmed that grace is needed from the beginning of faith and rejected the idea that anyone is predestined to evil, and it did not teach the double predestination that some later writers drew from Augustine.[^kelly-ecd]
+**Augustine.** In the early fifth century, in his dispute with Pelagius and in his later works, Augustine taught that God, apart from any merit, chooses some out of the fallen race to be saved and gives them the gift of perseverance. His teaching shaped Western theology. The Council of Orange (529) affirmed that grace is needed from the beginning of faith and rejected the idea that anyone is predestined to evil, and it did not teach the double predestination that some later writers drew from Augustine.[^kelly-ecd][^odcc]
 
 **The [Middle Ages](/church-history/medieval-christianity/).** In the ninth century, the monk Gottschalk taught a twofold predestination and his doctrines were condemned as heretical; the controversy continued, with later synods deciding in different directions.[^schaff-herzog-gottschalk] Thomas Aquinas treated predestination as part of providence: predestination includes the will to confer grace and glory, and reprobation the will to permit a person to fall into sin.[^aquinas-summa]
 
@@ -111,6 +111,7 @@ The traditions agree that salvation begins with God, that no one is saved by his
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Traditions and confessions**
 
@@ -148,3 +149,4 @@ The traditions agree that salvation begins with God, that no one is saved by his
 [^schaff-herzog-gottschalk]: Hauck, A. ["Gottschalk."](https://www.ccel.org/s/schaff/encyc05/htm/iii.iv.lvii.htm) *New Schaff-Herzog Encyclopedia of Religious Knowledge*. Christian Classics Ethereal Library.
 [^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html), Part I, question 23. Christian Classics Ethereal Library.
 [^britannica-synod-dort]: Encyclopaedia Britannica. ["Synod of Dort."](https://www.britannica.com/event/Synod-of-Dort)
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

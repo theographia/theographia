@@ -135,7 +135,7 @@ Historians agree that Christianity began as a Jewish movement, welcomed non-Jews
 **Primary texts and reference**
 
 - Roberts, Alexander, and James Donaldson, eds. *Ante-Nicene Fathers*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/anf01.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
