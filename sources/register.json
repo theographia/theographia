@@ -3656,7 +3656,7 @@
 		"publisher": "HarperCollins",
 		"year": "2007",
 		"isbn": "9780060822132",
-		"note": "Published by HarperOne, an imprint of HarperCollins (the catalog lists HarperCollins). In Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "The book says HarperOne, an imprint of HarperCollins; the catalog lists the parent company. In Jonathan's Calibre library; passages read 2026-12-22."
 	},
 	{
 		"id": "olson-handbook",
@@ -3673,10 +3673,10 @@
 		"kind": "book",
 		"who": "Arand, Charles P., Robert Kolb, and James A. Nestingen",
 		"title": "The Lutheran Confessions: History and Theology of the Book of Concord",
-		"publisher": "1517 Media (Fortress Press)",
+		"publisher": "1517 Media",
 		"year": "2012",
 		"isbn": "9781451410594",
-		"note": "The ISBN is the e-book's: the print ISBN is cataloged under an earlier working title. In Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "The book says Fortress Press; the catalog lists its parent company for this e-book ISBN. The ISBN is the e-book's: the print ISBN is cataloged under an earlier working title. In Jonathan's Calibre library; passages read 2026-12-22."
 	},
 	{
 		"id": "bookofconcord-online",
@@ -3860,5 +3860,14 @@
 		"url": "https://ccel.org/ccel/schaff/anf01.ix.html",
 		"expect": "Irenaeus",
 		"note": "Public-domain English translation (1885). Book 3, chapter 3, secs. 1-2 wording checked with the Christian Open Library on 2026-12-22."
+	},
+	{
+		"id": "pew-christian-traditions",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Global Christianity: Christian Traditions",
+		"url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-traditions/",
+		"expect": "801 million Protestants",
+		"note": "2010 estimates; counts Anglicans and independent churches as Protestants. Read online 2026-12-22."
 	}
 ]
