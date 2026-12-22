@@ -164,6 +164,8 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | hawthorne-dpl | Hawthorne, Gerald F., Ralph P. Martin, and Daniel G. Reid, eds. | *Dictionary of Paul and His Letters* | InterVarsity Press | 1993 | 9780830817788 | First edition. In Jonathan's Calibre library; passages read 2026-12-22. |
 | vanhoozer-dtib | Vanhoozer, Kevin J., ed. | *Dictionary for Theological Interpretation of the Bible* | Baker Academic | 2005 | 9780801026942 | In Jonathan's Calibre library; passages read 2026-12-22. |
 | mcguckin-eastern | McGuckin, John Anthony | *The Eastern Orthodox Church: A New History* | Yale University Press | 2020 | 9780300218763 | In Jonathan's Calibre library; passages read 2026-12-22. |
+| marienberg-catholicism | Marienberg, Evyatar | *Catholicism Today: An Introduction to the Contemporary Catholic Church* | Taylor & Francis Group | 2014 | 9780415719438 | Routledge imprint. In Jonathan's Calibre library; passages read 2026-12-22. |
+| mcgrath-christian-history | McGrath, Alister E. | *Christian History: An Introduction* | Wiley-Blackwell | 2013 | 9781118337806 | In Jonathan's Calibre library; passages read 2026-12-22. |
 
 ## Online texts and documents
 
