@@ -544,5 +544,40 @@
 		"credit": "Raphael",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+	},
+	"THG-0682": {
+		"file": "thg-0682.jpg",
+		"caption": "George Whitefield, mezzotint by John Greenwood after Nathaniel Hone (1769).",
+		"credit": "John Greenwood after Nathaniel Hone; National Portrait Gallery",
+		"license": "CC0",
+		"source": "https://commons.wikimedia.org/wiki/File:George_Whitefield_by_John_Greenwood_after_Nathaniel_Hone,_1769,_mezzotint_on_paper,_from_the_National_Portrait_Gallery_-_NPG-NPG_75_77Whitefield-000001.jpg"
+	},
+	"THG-0684": {
+		"file": "thg-0684.jpg",
+		"caption": "A page of Olney Hymns (1779) showing the first publication of \"Amazing Grace.\"",
+		"credit": "John Newton; Olney Hymns",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Amazing_Grace-Olney_1779.jpg"
+	},
+	"THG-0687": {
+		"file": "thg-0687.jpg",
+		"caption": "William Wilberforce, portrait by Anton Hickel (1794).",
+		"credit": "Anton Hickel",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:William_wilberforce.jpg"
+	},
+	"THG-0692": {
+		"file": "thg-0692.jpg",
+		"caption": "Charles Haddon Spurgeon, photograph by Alexander Melville (1885).",
+		"credit": "Alexander Melville",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg"
+	},
+	"THG-0696": {
+		"file": "thg-0696.jpg",
+		"caption": "Cabinet card of Sojourner Truth (1864-1870).",
+		"credit": "National Museum of African American History and Culture",
+		"license": "CC0",
+		"source": "https://commons.wikimedia.org/wiki/File:Cabinet_Card_of_Sojourner_Truth_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture.jpg"
 	}
 }

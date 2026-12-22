@@ -138,6 +138,16 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | pascal-pensees | Pascal, Blaise | *Pensées* | Penguin Books | 1995 | 9780140446456 |  |
 | kierkegaard-postscript | Kierkegaard, Søren | *Concluding Unscientific Postscript to Philosophical Fragments* | Princeton University Press | 1992 | 9780691020815 |  |
 | plantinga-wcb | Plantinga, Alvin | *Warranted Christian Belief* | Oxford University Press | 2000 | 9780195131932 |  |
+| kidd-whitefield | Kidd, Thomas S. | *George Whitefield: America's Spiritual Founding Father* | Yale University Press | 2014 | 9780300182125 |  |
+| stout-divine-dramatist | Stout, Harry S. | *The Divine Dramatist: George Whitefield and the Rise of Modern Evangelicalism* | W.B. Eerdmans | 1991 | 9780802801548 |  |
+| aitken-newton | Aitken, Jonathan | *John Newton: From Disgrace to Amazing Grace* | Crossway Books | 2007 | 9781433501418 |  |
+| hague-wilberforce | Hague, William | *William Wilberforce: The Life of the Great Anti-Slave Trade Campaigner* | HarperPress | 2007 | 9780007228850 |  |
+| tomkins-wilberforce | Tomkins, Stephen | *William Wilberforce: A Biography* | Wm. B. Eerdmans Publishing Company | 2007 | 9780802825933 |  |
+| dallimore-spurgeon | Dallimore, Arnold A. | *Spurgeon: A New Biography* | Moody Press | 1984 | 9780802404299 |  |
+| drummond-spurgeon | Drummond, Lewis A. | *Spurgeon: Prince of Preachers* | Kregel Publications | 1992 | 9780825424724 |  |
+| painter-truth | Painter, Nell Irvin | *Sojourner Truth: A Life, A Symbol* | W.W. Norton & Company | 1996 | 9780393317084 |  |
+| washington-truth | Washington, Margaret | *Sojourner Truth's America* | University of Illinois Press | 2009 | 9780252034190 |  |
+| mabee-truth | Mabee, Carleton, with Susan Mabee Newhouse | *Sojourner Truth: Slave, Prophet, Legend* | New York University Press | 1993 | 9780814754849 |  |
 
 ## Online texts and documents
 
@@ -238,3 +248,13 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | schaff-herzog-trent | Schaff-Herzog Encyclopedia of Religious Knowledge | Trent, Council of (Christian Classics Ethereal Library) | https://ccel.org/s/schaff/encyc/encyc12/htm/ii.iii.htm | Nineteenth-century reference work; used for the Protestant envoys and the safe-conduct. |
 | fides-et-ratio | John Paul II | Fides et Ratio (encyclical letter, 1998) | https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html |  |
 | newman-grammar | Newman, John Henry | An Essay in Aid of a Grammar of Assent (Newman Reader) | https://www.newmanreader.org/works/grammar/index.html |  |
+| penn-whitefield | Penn & Slavery Project | George Whitefield | https://pennandslaveryproject.archives.upenn.edu/2025/07/10/george-whitefield | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| newton-thoughts | Newton, John | Thoughts upon the African Slave Trade (Project Gutenberg) | https://www.gutenberg.org/cache/epub/68056/pg68056-images.html | Public-domain text of the 1788 pamphlet; quotation checked against this text. |
+| cowper-newton | Cowper & Newton Museum | John Newton (1725 - 1807) | https://cowperandnewtonmuseum.org.uk/john-newton-1725-1807/ | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| bbc-wilberforce | Hochschild, Adam | William Wilberforce: The Real Abolitionist? (BBC History) | https://www.bbc.co.uk/history/british/abolition/william_wilberforce_article_01.shtml | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| english-heritage-wilberforce | English Heritage | William Wilberforce | https://www.english-heritage.org.uk/visit/blue-plaques/wilberforce-william/ | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| historyparl-1833 | Baker, Joe | 1833 Slavery Abolition Act: The Long Road to Emancipation in the British West Indies (History of Parliament) | https://historyofparliament.com/2024/08/28/1833-slavery-abolition-act | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| wilberforce-practical-view | Wilberforce, William | A Practical View of the Prevailing Religious System of Professed Christians (Project Gutenberg) | https://www.gutenberg.org/ebooks/25709 | Public-domain text of the 1797 work; checked that the page loads and contains the expected text. |
+| chi-down-grade | Hopkins, Mark | The Down-Grade Controversy (Christian History Institute) | https://christianhistoryinstitute.org/magazine/article/down-grade-controversy | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| nps-truth | National Park Service | Sojourner Truth | https://www.nps.gov/people/sojourner-truth.htm | Added for the 2026-12-22 batch; checked that the page loads and contains the expected text. |
+| truth-narrative | Truth, Sojourner, and Olive Gilbert | The Narrative of Sojourner Truth (Project Gutenberg) | https://www.gutenberg.org/ebooks/1674 | Public-domain text of the 1850 narrative; checked that the page loads and contains the expected text. |
