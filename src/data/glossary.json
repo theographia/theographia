@@ -5587,5 +5587,42 @@
 			"presbyteries"
 		],
 		"varies": true
+	},
+	{
+		"term": "Illumination",
+		"definition": "The work of the Holy Spirit in enabling readers to understand Scripture. Traditions that use the term generally distinguish it from inspiration, which concerns the writing of the text, and differ on how far illumination adds knowledge and how far it opens the reader to what the text already says.",
+		"article": "Biblical Inspiration",
+		"match": [
+			"illumination"
+		],
+		"varies": true
+	},
+	{
+		"term": "Verbal inspiration",
+		"definition": "The view that the Holy Spirit guided the biblical writers in their choice of words, not only in the ideas they conveyed. Its defenders usually add that the writers' own personalities and styles remained at work; critics ask whether the wording can then be said to be guaranteed.",
+		"article": "Biblical Inspiration",
+		"match": [
+			"verbal inspiration"
+		],
+		"varies": true
+	},
+	{
+		"term": "Dynamic inspiration",
+		"definition": "The view that the Holy Spirit directed the writing of Scripture while leaving the human authors free to express their own personalities, vocabulary and circumstances. Some who favor stricter views say it does not by itself secure inerrancy.",
+		"article": "Biblical Inspiration",
+		"match": [
+			"dynamic inspiration"
+		],
+		"varies": true
+	},
+	{
+		"term": "Deposit of faith",
+		"definition": "In Catholic teaching, the body of revealed truth handed on from the apostles, held in Sacred Scripture and Sacred Tradition together and entrusted to the whole Church. The Magisterium is understood to guard and interpret it, not to add to it.",
+		"article": "Scripture and Tradition",
+		"match": [
+			"deposit of faith",
+			"sacred deposit"
+		],
+		"varies": true
 	}
 ]

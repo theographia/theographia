@@ -76,7 +76,7 @@ The Oriental Orthodox family includes the Coptic, Ethiopian, Eritrean, Syriac, A
 
 #### The Church of the East
 
-The Church of the East grew in the Persian Empire and spread across Asia, as far as India, Tibet, China, and Mongolia. It fell out of communion with the church of the Roman Empire after the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) condemned Nestorian christology, and it accepts only the first two ecumenical councils. It is often labeled "Nestorian," a name its synod has asked not be used. Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in full communion with Rome.[^odcc][^cnewa-assyrian-east]
+The Church of the East grew in the Persian Empire and spread across Asia, as far as India, Tibet, China, and Mongolia. It fell out of communion with the church of the Roman Empire after the [Council of Ephesus (431)](/church-history/council-of-ephesus-431/) condemned Nestorian [christology](/systematic-theology/christology/), and it accepts only the first two ecumenical councils. It is often labeled "Nestorian," a name its synod has asked not be used. Its modern descendants include the Assyrian Church of the East and the Ancient Church of the East, and a related Eastern Catholic church, the Chaldean Catholic Church, is in full communion with Rome.[^odcc][^cnewa-assyrian-east]
 
 A fuller account is given in Church of the East Tradition.
 

@@ -52,7 +52,7 @@ His attitude has divided readers. Admirers see a pastor who gave his life freely
 
 ### Judaism, the Lord's Day, and other disputes
 
-Ignatius also warns the Magnesians and Philadelphians against adopting Jewish practices as required for Christians, describing those who had lived in the "ancient order of things" as having come to a new hope, no longer observing the Sabbath but living by the Lord's Day (Magnesians 9). His sharp language reflects a church still close to the synagogue; the letters do not describe a complete break with Jewish Scripture.[^anf1][^chc1][^brent-ignatius]
+Ignatius also warns the Magnesians and Philadelphians against adopting Jewish practices as required for Christians, describing those who had lived in the "ancient order of things" as having come to a new hope, no longer observing the Sabbath but living by the Lord's Day (Magnesians 9). His sharp language reflects a church still close to the synagogue; the letters do not describe a complete break with Jewish [Scripture](/systematic-theology/scripture-and-its-authority/).[^anf1][^chc1][^brent-ignatius]
 
 His letters show a network of congregations in Asia Minor and Syria, linked by messengers and letters, gathered around a bishop and the Eucharist, and facing disagreement over how to live the faith in a non-Christian empire. He is not a source for a later hierarchy of cardinal, archbishop, and pope.[^chadwick-early]
 
