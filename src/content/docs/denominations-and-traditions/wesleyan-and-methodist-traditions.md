@@ -64,7 +64,7 @@ Methodism came to the world singing. Charles Wesley wrote thousands of hymns, ma
 
 ## Historical Context
 
-**The Wesleys and the revival.** John Wesley (1703-1791) and Charles Wesley (1707-1788) were sons of the rector of Epworth in Lincolnshire, and their mother, Susanna Wesley, was a strong influence on their upbringing. At Oxford they and their friends formed a small group for study, prayer, and works of charity, which was nicknamed "Methodists" for its regular habits. After an unhappy mission to the colony of Georgia in 1735-1737, and the experience of 1738, the Wesleys joined George Whitefield and others in the evangelical revival. In 1739 Wesley began, at first with reluctance, to preach in the open air, as Whitefield had done, writing that "I look upon all the world as my parish," and he and his helpers preached to crowds in fields, markets, and mining villages across Britain and Ireland.[^wesley-journal][^rack-enthusiast] See the planned articles on John Wesley, Charles Wesley, Susanna Wesley, and George Whitefield, and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).
+**The Wesleys and the revival.** John Wesley (1703-1791) and Charles Wesley (1707-1788) were sons of the rector of Epworth in Lincolnshire, and their mother, Susanna Wesley, was a strong influence on their upbringing. At Oxford they and their friends formed a small group for study, prayer, and works of charity, which was nicknamed "Methodists" for its regular habits. After an unhappy mission to the colony of Georgia in 1735-1737, and the experience of 1738, the Wesleys joined George Whitefield and others in the evangelical revival. In 1739 Wesley began, at first with reluctance, to preach in the open air, as Whitefield had done, writing that "I look upon all the world as my parish," and he and his helpers preached to crowds in fields, markets, and mining villages across Britain and Ireland.[^wesley-journal][^rack-enthusiast] See [John Wesley](/historical-figures-and-councils/john-wesley/) and the planned articles on Charles Wesley, Susanna Wesley, and George Whitefield, and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/).
 
 **Methodism as a movement.** Wesley wished the Methodists to remain within the Church of England, and he worked to the end of his life as a priest of that church. But the Church of England did not welcome them in every parish, there were few clergy who would serve their societies, and Wesley took steps, such as the appointment of lay preachers and, in 1784, the ordination of ministers for America, which led in time to separation. In America the separation came in 1784; in Britain it followed his death in 1791 and took shape over the next decades, with the Plan of Pacification of 1795 and a first secession in 1797.[^heitzenrater-wesley][^bebbington-evangelicalism] Methodists took an active part in the humanitarian causes of the period: Wesley wrote against the slave trade, and many Methodists worked for the abolition of slavery, though Methodists did not always take the same position, and in the United States some Methodists defended slavery.[^methodist-uk-slavery]
 
@@ -100,7 +100,7 @@ Wesleyan and Methodist churches agree that God's grace is offered to all, that b
 - [Justification](/systematic-theology/justification/)
 - [Grace](/systematic-theology/grace/)
 - Work of the Holy Spirit in Salvation
-- John Wesley
+- [John Wesley](/historical-figures-and-councils/john-wesley/)
 
 ## Selected Bibliography
 

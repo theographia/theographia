@@ -204,5 +204,10 @@
 	"general revelation": "/systematic-theology/general-and-special-revelation/",
 	"special revelation": "/systematic-theology/general-and-special-revelation/",
 	"systematic theology": "/systematic-theology/systematic-theology/",
-	"historical theology": "/systematic-theology/historical-theology/"
+	"historical theology": "/systematic-theology/historical-theology/",
+	"Wesley": [
+		"/historical-figures-and-councils/john-wesley/",
+		"\\s+(?:Church|Chapel|University|College|Theological)"
+	],
+	"John Wesley": "/historical-figures-and-councils/john-wesley/"
 }
