@@ -43,7 +43,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | chc1 | Mitchell, Margaret M., and Frances M. Young, eds. | *Origins to Constantine* | Cambridge University Press | 2006 | 9780521812399 | Volume 1 of The Cambridge History of Christianity. Other volumes not yet verified. |
 | macculloch-history | MacCulloch, Diarmaid | *A History of Christianity* | Allen Lane | 2009 | 9780713998696 | UK edition. The US edition is titled Christianity: The First Three Thousand Years (Viking). Page numbers differ between editions, so say which one is cited. |
 | gonzalez-sc2 | González, Justo L. | *The Story of Christianity, vol. 2* | HarperOne | 2010 | 9780061855894 | Catalog subtitle: The Reformation to the Present Day. |
-| macculloch-reformation | MacCulloch, Diarmaid | *Reformation: Europe's House Divided, 1490-1700* | Allen Lane | 2003 | 9780713993707 | UK edition. The US edition has a different title (The Reformation: A History, Viking, 2004), and page numbers differ. |
+| macculloch-reformation | MacCulloch, Diarmaid | *Reformation: Europe's House Divided, 1490-1700* | Allen Lane | 2003 | 9780713993707 | UK edition. The US edition has a different title (The Reformation: A History, Viking, 2004), and page numbers differ. Copy in Jonathan's Calibre library; passages read 2026-12-22. |
 | janz-reformation-reader | Janz, Denis R., ed. | *A Reformation Reader: Primary Texts with Introductions* | Fortress Press | 2002 | 9780800634735 | Edition not confirmed by the catalog record; a revised edition appeared later. |
 | bebbington-evangelicalism | Bebbington, D. W. | *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s* | Routledge | 1993 | 9780415104647 | The book first appeared in 1989; the catalog date is a 1993 printing. Source of the four-mark description of evangelicalism often called the Bebbington quadrilateral. |
 | jenkins-next-christendom | Jenkins, Philip | *The Next Christendom: The Coming of Global Christianity* | Oxford University Press | 2011 | 9780199767465 | The 2011 edition is the third; confirm from the title page before citing an edition. |
@@ -160,6 +160,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | mcgrath-christian-theology | McGrath, Alister E. | *Christian Theology: An Introduction* | Wiley-Blackwell | 2017 | 9781118874387 | 6th edition, from the book's own copyright page. In Jonathan's Calibre library; passages read 2026-12-22. |
 | ndt-davie | Davie, Martin, et al., eds. | *New Dictionary of Theology: Historical and Systematic* | IVP Academic | 2016 | 9780830824557 | 2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. |
 | green-djg | Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. | *Dictionary of Jesus and the Gospels* | InterVarsity Press | 1992 | 9780830817771 | First edition. In Jonathan's Calibre library; passages read 2026-12-22. |
+| mcgrath-reformation-thought | McGrath, Alister E. | *Reformation Thought: An Introduction* | Wiley-Blackwell | 2012 | 9780470672815 | 4th edition. In Jonathan's Calibre library; passages read 2026-12-22. |
+| hawthorne-dpl | Hawthorne, Gerald F., Ralph P. Martin, and Daniel G. Reid, eds. | *Dictionary of Paul and His Letters* | InterVarsity Press | 1993 | 9780830817788 | First edition. In Jonathan's Calibre library; passages read 2026-12-22. |
+| vanhoozer-dtib | Vanhoozer, Kevin J., ed. | *Dictionary for Theological Interpretation of the Bible* | Baker Academic | 2005 | 9780801026942 | In Jonathan's Calibre library; passages read 2026-12-22. |
 
 ## Online texts and documents
 
