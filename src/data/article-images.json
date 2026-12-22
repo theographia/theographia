@@ -579,5 +579,40 @@
 		"credit": "National Museum of African American History and Culture",
 		"license": "CC0",
 		"source": "https://commons.wikimedia.org/wiki/File:Cabinet_Card_of_Sojourner_Truth_-_Collection_of_the_National_Museum_of_African_American_History_and_Culture.jpg"
+	},
+	"THG-0610": {
+		"file": "thg-0610.jpg",
+		"caption": "Saint Ignatius of Antioch, mosaic in the south-west chapel of Hosios Loukas monastery, Greece (11th century).",
+		"credit": "Hosios Loukas monastery, Greece",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(south_west_chapel,_south_side)_-_Ignatios.jpg"
+	},
+	"THG-0644": {
+		"file": "thg-0644.jpg",
+		"caption": "Francis of Assisi, fresco in the Sacro Speco monastery at Subiaco, Italy, often called the oldest surviving portrait of him.",
+		"credit": "Sacro Speco monastery, Subiaco",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg"
+	},
+	"THG-0658": {
+		"file": "thg-0658.jpg",
+		"caption": "Jan Hus, woodcut by Christoph Murer in Nicolaus Reusner's Icones (1587), made long after his death.",
+		"credit": "Christoph Murer",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Stimmer_Jan_Hus.jpg"
+	},
+	"THG-0665": {
+		"file": "thg-0665.jpg",
+		"caption": "John Knox, woodcut portrait in Theodor de Bèze's Icones (1580).",
+		"credit": "Theodore Beza, Icones (1580)",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Knoxbezaicones.jpg"
+	},
+	"THG-0667": {
+		"file": "thg-0667.jpg",
+		"caption": "William Tyndale, portrait from Theodor de Bèze's Icones (1580), in a later facsimile reproduction.",
+		"credit": "Theodore Beza, Icones",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Beza%27s_Icones,_contemporary_portraits_of_reformers_of_religion_and_letters_-_William_Tindale_on_Page_58.jpg"
 	}
 }
