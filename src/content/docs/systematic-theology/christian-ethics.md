@@ -76,11 +76,11 @@ The traditions have developed teaching on many areas of life. The most discussed
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** Early Christian writings, such as the *Didache*, and the apologists described a distinct way of life, including care for the poor, the rejection of infanticide, and fidelity in marriage, though historians debate how far Christian practice differed from its surroundings. The church fathers developed teaching on the virtues, wealth, and war.[^chadwick-early]
 
-**Augustine and the [Middle Ages](/church-history/medieval-christianity/).** Augustine shaped Western ethics with his account of love and order, and with his teaching on the just war. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching, and the church developed a system of penance and moral theology.[^odcc]
+**Augustine and the [Middle Ages](/church-history/medieval-christianity/).** Augustine shaped Western ethics with his account of love and order. Medieval theologians, above all Thomas Aquinas, joined Aristotle's thought on virtue to Christian teaching.[^sep-religion-morality]
 
-**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation and Calvin's stress on the law as a guide. Many Anabaptists, for example the Swiss Brethren of the Schleitheim Confession, emphasized discipleship, nonviolence, and the separation of the church from the state.[^odcc]
+**The Reformation.** The Reformers rejected the idea that works earn merit and affirmed that ordinary work and family life are callings from God, with Luther's teaching on vocation; Calvin and the Puritans adapted vocation to workplace callings.[^veith-vocation]
 
-**The modern period.** The Enlightenment challenged the authority of tradition, and Christian ethics responded in several ways. The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Twentieth-century figures include Reinhold Niebuhr, who spoke of Christian realism, Dietrich Bonhoeffer, and Martin Luther King Jr., who drew on Christian teaching for the civil rights movement. Catholic social teaching developed through papal encyclicals from the late nineteenth century. Contemporary ethics deals with new questions raised by medicine, technology, and global economic life.[^odcc]
+**The modern period.** The Social Gospel movement of the late nineteenth and early twentieth century sought to apply Christian teaching to social conditions. Reinhold Niebuhr took a realistic approach to social justice and ethics, and Martin Luther King Jr. drew on Christian teaching for the civil rights movement. Catholic social teaching has a foundation in Leo XIII's 1891 encyclical *Rerum Novarum*.[^pluralism-social-gospel]
 
 ## Key Scripture References
 
@@ -124,15 +124,22 @@ The major traditions agree that the moral life answers what God has done in Chri
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Hare, John, and Jennifer Herdt. ["Religion and Morality in Western Philosophy."](https://plato.stanford.edu/entries/religion-morality/) *Stanford Encyclopedia of Philosophy*.
+- Veith, Gene Edward. ["How Vocation Transformed Society."](https://learn.ligonier.org/articles/how-vocation-transformed-society) Ligonier.
+- Harvard Pluralism Project. ["The Social Gospel."](https://pluralism.org/the-social-gospel) Pluralism Project, Harvard University.
+
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^sep-religion-morality]: Hare, John, and Jennifer Herdt. ["Religion and Morality in Western Philosophy."](https://plato.stanford.edu/entries/religion-morality/) *Stanford Encyclopedia of Philosophy*.
+[^veith-vocation]: Veith, Gene Edward. ["How Vocation Transformed Society."](https://learn.ligonier.org/articles/how-vocation-transformed-society) Ligonier.
+[^pluralism-social-gospel]: Harvard Pluralism Project. ["The Social Gospel."](https://pluralism.org/the-social-gospel) Pluralism Project, Harvard University.

@@ -73,7 +73,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 ## Historical Context
 
-**The ancient world.** Greek philosophy spoke of *pronoia*, the forethought of the divine mind that orders the world. The Stoics taught that a rational providence governs all things, and the Epicureans denied that the gods are concerned with the world. Early Christian writers took over the language of providence and set it within the biblical account of a personal Creator. They defended it against views that the world is ruled by fate or by the stars, and against the view of some Gnostic teachers that the material world is the work of a lesser power.[^odcc]
+**The ancient world.** Greek philosophy used *pronoia* for providence or foresight. The Epicureans explicitly denied providence, while the Stoics opposed them and argued for providence from the adaptation of means to ends in nature, though they did not clearly distinguish God, nature, force, and fate. In Gnostic theories, by contrast, the world was shut off from the supreme god, who had nothing directly to do with human affairs.[^cathen-divine-providence]
 
 **The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the [Middle Ages](/church-history/medieval-christianity/).[^kelly-ecd][^cathen-boethius]
 
@@ -81,7 +81,7 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk][^erickson-ct]
 
-**The modern period.** The Enlightenment brought a view, called deism, that God made the world and does not intervene in it. The earthquake of Lisbon in 1755 raised in an acute form the question of how a good God could govern a world with such disasters. The rise of modern science, and in particular the theory of evolution, prompted new discussion of how God acts in nature. In the twentieth century, the events of the two world wars and the Holocaust led many theologians to rethink the doctrine. Karl Barth treated providence within his doctrine of creation, as God's faithful accompaniment of creatures in the light of Christ. Process, open, and liberation theologies offered new accounts, which the traditions have criticized and discussed.[^odcc]
+**The modern period.** Deism stressed natural religion and knowledge of God by reason, rejecting knowledge through revelation; later theologians often represented it as belief in a creator who then withdrew from the world, though few historical Deists accepted so stark a view.[^britannica-deism] On 1 November 1755, with Lisbon's churches crowded for All Saints' Day, an earthquake devastated the city and about 60,000 lives were lost; the shock left its mark on the thinking of generations to come.[^britannica-lisbon] The problem of evil remains a central question for the doctrine: if all things occur under God's providential guidance, what good could justify such suffering as the Holocaust?[^sep-divine-providence]
 
 ## Key Scripture References
 
@@ -126,19 +126,28 @@ All the major traditions confess that God sustains the world and guides it towar
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, Part I. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 - [Boethius](https://www.newadvent.org/cathen/02610b.htm). *The Catholic Encyclopedia*.
 
+**Also cited in the notes**
+
+- Encyclopaedia Britannica. [Deism](https://www.britannica.com/topic/Deism).
+- Encyclopaedia Britannica. [Lisbon](https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city).
+- [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
+- McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.
+
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^cathen-boethius]: [Boethius](https://www.newadvent.org/cathen/02610b.htm). *The Catholic Encyclopedia*.
+[^britannica-deism]: Encyclopaedia Britannica. [Deism](https://www.britannica.com/topic/Deism).
+[^britannica-lisbon]: Encyclopaedia Britannica. [Lisbon](https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city).
+[^cathen-divine-providence]: [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
+[^sep-divine-providence]: McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.

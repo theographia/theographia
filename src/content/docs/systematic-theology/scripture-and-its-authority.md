@@ -98,11 +98,11 @@ The modern study of the Bible raised new questions about authority. Some scholar
 
 **The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the Jewish Scriptures, as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.[^metzger-canon]
 
-**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** Writers in the East and West treated Scripture as the source of doctrine and gave it a central place in liturgy, preaching, and monastic life. The medieval West saw Scripture and the church's tradition as complementary, and theologians debated the relation between them. Scholastic theologians such as Thomas Aquinas treated sacred doctrine as based on revelation contained in Scripture.[^odcc]
+**Scripture and tradition.** Catholic teaching, as restated by the Second Vatican Council, holds that sacred tradition and sacred Scripture form one sacred deposit of the word of God, that the sayings of the holy Fathers witness to the living tradition, and that the Church's canon of sacred books is known through that same tradition. Authentic interpretation is entrusted to the Church's living teaching office, which serves the word of God.[^dei-verbum]
 
 **The Reformation.** In the sixteenth century, [Martin Luther](/historical-figures-and-councils/martin-luther/) and other [Reformers](/church-history/protestant-reformation/) appealed to Scripture against what they saw as errors of doctrine and practice in the church, and they spoke of Scripture as the final authority. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) responded by teaching that the gospel is contained in written books and unwritten traditions and by affirming the church's role in interpretation. In the following period, Protestant and Catholic theologians worked out the doctrines of inspiration, authority, and interpretation in greater detail, and the Protestant confessions set out the doctrine of Scripture at length.[^book-of-concord]
 
-**The modern period.** The Enlightenment and the rise of historical criticism led to new debates. Conservative Protestants in the nineteenth and twentieth centuries developed defenses of the Bible's truth and reliability, including the doctrine of inerrancy, and liberal Protestants emphasized religious experience and historical study. Barth and other neo-orthodox theologians reasserted the centrality of the Word of God while accepting critical study. The First Vatican Council (1869-1870) taught that the books of the Old and New Testaments are inspired by God, and the Second Vatican Council's *Dei Verbum* (1965) set out a fuller account of Scripture, tradition, and the Magisterium and encouraged Catholic study of Scripture. Today, the doctrine is discussed across traditions in ecumenical dialogue and in new contexts around the world.[^odcc]
+**The modern period.** Barth and other neo-orthodox theologians accepted modern critical methods of studying the Bible and rejected biblical literalism, while stressing Jesus Christ, the Word become flesh, as the miracle of the Christian faith.[^britannica-neoorthodoxy] The Second Vatican Council's *Dei Verbum* (1965), following the First Vatican Council, taught that the books of the Old and New Testaments are sacred and canonical because, written under the inspiration of the Holy Spirit, they have God as their author, and that Scripture teaches without error the truth God wanted put into the sacred writings for the sake of salvation. It directed interpreters to investigate the sacred writers' intended meaning and literary forms, taking account of the living tradition of the whole Church.[^dei-verbum]
 
 ## Key Scripture References
 
@@ -146,7 +146,6 @@ Most Christian traditions confess that the Bible is God's word in some real sens
 
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Canon and interpretation**
 
@@ -157,10 +156,14 @@ Most Christian traditions confess that the Bible is God's word in some real sens
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
+
 [^dei-verbum]: Second Vatican Council. Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).

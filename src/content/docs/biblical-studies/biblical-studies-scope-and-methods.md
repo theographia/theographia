@@ -64,13 +64,13 @@ An encyclopedia article cannot settle these disputes. Theographia aims to state 
 
 ## Historical Context
 
-**Interpretation within the Bible and in Second Temple Judaism.** The Bible contains the earliest examples of its own interpretation. Later biblical writers reuse and reinterpret earlier texts, as when prophets draw on the exodus or when Chronicles retells material from Samuel and Kings. In the Second Temple period (roughly the sixth century BC to the first century AD), Jewish communities produced translations, paraphrases, and commentaries. The community at Qumran, known from the Dead Sea Scrolls, wrote commentaries that read [the prophets](/biblical-studies/old-testament-prophets/) as speaking of its own time.[^odcc]
+**Interpretation in Second Temple Judaism.** The community at Qumran, known from the Dead Sea Scrolls, wrote commentaries (*pesharim*) that read the prophets as speaking of its own time, and works such as the Temple Scroll recast biblical law.[^bibleodyssey-dss-hebrew-bible]
 
-**The early church.** The first Christians read the Jewish Scriptures in Greek and Hebrew and read them in light of Jesus. Writers such as Origen in the third century produced textual and interpretive work on a large scale, and Jerome in the late fourth and early fifth centuries produced a Latin version of most of the Old Testament from the Hebrew and revised the Latin Gospels against the Greek. In the same period, [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) debated which books belonged in the Old Testament and which Christian writings should be received as the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^odcc]
+**The early church.** Greek translations of the Jewish Scriptures circulated widely, and Origen's *Hexapla* preserved several Greek versions side by side. Jerome revised the Latin Gospels against Greek manuscripts and translated most of the Old Testament from the Hebrew. Which books belonged in the Old and New Testaments was debated in the same period, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^cathen-versions]
 
 **Medieval interpretation.** In the Latin West, interpreters commonly distinguished a literal or historical sense from spiritual senses. In Jewish communities, rabbinic commentators such as Rashi gave close attention to language and plain meaning (*peshat*) alongside homiletic readings. In the East, interpretation continued within the liturgical and patristic tradition.
 
-**The Renaissance and [Reformation](/church-history/protestant-reformation/).** Renaissance humanists returned to the original languages. Erasmus published a printed Greek New Testament early in the sixteenth century, and the Reformers placed fresh emphasis on the literal sense as against the fourfold scheme of the text and on translation into the languages of ordinary people. Roman Catholic, [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), and Radical writers disagreed sharply about interpretation and authority, which shaped the later history of the field.[^odcc]
+**The Renaissance and [Reformation](/church-history/protestant-reformation/).** Renaissance humanists returned to the original languages. Erasmus published a printed Greek New Testament early in the sixteenth century.[^ucla-erasmus-novum] Reformed confessions such as Westminster affirmed the Hebrew and Greek originals and required translation into the languages of ordinary people. Roman Catholic, [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), and Radical writers disagreed sharply about interpretation and authority.[^westminster-confession-ccel]
 
 **The modern era.** From the eighteenth century, European scholars developed historical criticism, and by the nineteenth century critical study of the Bible was established in many universities. Manuscript discoveries, notably the Dead Sea Scrolls in the middle of the twentieth century, added greatly to the evidence for the text. Over the twentieth century, new methods of literary, social-scientific, and contextual reading were added, and Catholic scholarship formally embraced critical study in the middle of the century. Since then the field has become global, with scholars from every continent and every religious tradition, and with continuing discussion of how critical, confessional, and theological readings relate.[^thiselton-hermeneutics]
 
@@ -112,7 +112,10 @@ Scholars and traditions agree that the Bible is a collection of writings in many
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
+- UCLA Clark Library. [*Erasmus, Novum Instrumentum omne (1516)*](https://clarklibrary.ucla.edu/collections/tudor/chrzanowski/title-list/1516b/).
+- Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm).
+- Catholic Encyclopedia. [*Versions of the Bible*](https://www.newadvent.org/cathen/15367a.htm).
 
 **Translation used**
 
@@ -123,4 +126,7 @@ Scholars and traditions agree that the Bible is a collection of writings in many
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
 [^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/
+[^cathen-versions]: Catholic Encyclopedia. *Versions of the Bible*. https://www.newadvent.org/cathen/15367a.htm
+[^ucla-erasmus-novum]: UCLA Clark Library. *Erasmus, Novum Instrumentum omne (1516)*. https://clarklibrary.ucla.edu/collections/tudor/chrzanowski/title-list/1516b/
+[^westminster-confession-ccel]: Westminster Assembly. *Westminster Confession of Faith*. https://www.ccel.org/creeds/westminster.htm

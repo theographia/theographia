@@ -86,9 +86,9 @@ Beyond the millennium, Christians disagree about how Daniel and Revelation relat
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christians expected the return of Christ and lived in hope. Writers of the second and third centuries, among them Irenaeus, held a hope of an earthly kingdom, and by the fourth and fifth centuries, with the influence of [Augustine](/historical-figures-and-councils/augustine-of-hippo/), the amillennial reading became general in the West.[^kelly-ecd]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc]
+**Purgatory and judgment.** The belief in purgatory presupposes a special judgment for each individual at once after death, and purgatory ceases with the Last Judgment, at which the resurrected are assigned either to eternal life or to eternal damnation.[^britannica-christianity-afterlife]
 
-**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^book-of-concord]
+**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^book-of-concord]
 
 **The modern period.** Modern biblical scholars, among them Albert Schweitzer, argued that the preaching of Jesus was thoroughly eschatological, which led to a lasting discussion of how far Jesus expected an imminent end. Theologians in the twentieth century, such as Jürgen Moltmann, renewed attention to hope as central to Christian faith. Christians continue to debate how to read prophecy and what the hope means for the care of the earth and the pursuit of justice.
 
@@ -132,7 +132,6 @@ All the major traditions confess that Christ will return, that the dead will be 
 
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
@@ -140,11 +139,15 @@ All the major traditions confess that Christ will return, that the dead will be 
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 - Catholic Church. Catechism of the Catholic Church.
 
+**Also cited in the notes**
+
+- Encyclopaedia Britannica. ["Christianity: Concepts of Life After Death."](https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death)
+
 [^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^britannica-christianity-afterlife]: Encyclopaedia Britannica. ["Christianity: Concepts of Life After Death."](https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death)

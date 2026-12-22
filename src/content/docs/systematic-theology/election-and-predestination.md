@@ -71,13 +71,13 @@ The traditions that hold to unconditional election say that this teaching protec
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The Fathers before Augustine generally stressed human freedom and responsibility, against Gnostic teachers who said that people were saved or lost by nature, and they spoke of God's election in terms of his foreknowledge of faith. The Eastern Fathers continued in this line.[^kelly-ecd][^pelikan-ct1]
 
-**Augustine.** In the early fifth century, in his dispute with Pelagius and in his later works, Augustine taught that God, apart from any merit, chooses some out of the fallen race to be saved and gives them the gift of perseverance. His teaching shaped Western theology. The Council of Orange (529) affirmed that grace is needed from the beginning of faith and rejected the idea that anyone is predestined to evil, and it did not teach the double predestination that some later writers drew from Augustine.[^kelly-ecd][^odcc]
+**Augustine.** In the early fifth century, in his dispute with Pelagius and in his later works, Augustine taught that God, apart from any merit, chooses some out of the fallen race to be saved and gives them the gift of perseverance. His teaching shaped Western theology. The Council of Orange (529) affirmed that grace is needed from the beginning of faith and rejected the idea that anyone is predestined to evil, and it did not teach the double predestination that some later writers drew from Augustine.[^kelly-ecd]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** In the ninth century, the monk Gottschalk taught a double predestination and was condemned by church authorities. Thomas Aquinas treated predestination as part of providence and said that God wills the salvation of the elect and permits the failure of the reprobate. Medieval theologians disagreed over the role of merit and foreknowledge.[^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/).** In the ninth century, the monk Gottschalk taught a twofold predestination and his doctrines were condemned as heretical; the controversy continued, with later synods deciding in different directions.[^schaff-herzog-gottschalk] Thomas Aquinas treated predestination as part of providence: predestination includes the will to confer grace and glory, and reprobation the will to permit a person to fall into sin.[^aquinas-summa]
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/), in *The Bondage of the Will* (1525), argued against Erasmus that the human will is not free to turn to God. Calvin gave a large place to election in his *Institutes*, and the doctrine had a central role in Reformed theology. The Council of Trent, in its decree on [justification](/systematic-theology/justification/), rejected the teaching that only the predestined are justified and that anyone can be certain of being among the elect without a [special revelation](/systematic-theology/general-and-special-revelation/).[^calvin-inst-wjk][^book-of-concord]
 
-**Calvinists and Arminians.** Arminius, a professor at Leiden who died in 1609, questioned the teaching of the Reformed churches on predestination. After his death, his followers, the Remonstrants, set out their views in 1610, and the Synod of Dort, which met in the Netherlands in 1618-1619 with delegates from several Reformed churches, rejected them and issued the Canons of Dort. In England, the Wesleyan revival of the eighteenth century divided evangelicals into Calvinist and Arminian camps, a division that has continued.[^odcc]
+**Calvinists and Arminians.** In 1610 the Dutch followers of Jacobus Arminius, the Remonstrants, set out their views, rejecting the strict Calvinist doctrine of predestination. The Synod of Dort, which met in the Netherlands in 1618–1619 with delegates from Reformed churches in Germany, Switzerland, and England, declared their theology contrary to Scripture and issued the Canons of Dort.[^britannica-synod-dort]
 
 **The modern period.** Barth's doctrine of election in the twentieth century led to a large discussion. Recent theology has also taken up the corporate reading of election, and the dialogue between the traditions has attempted to state what is held in common.[^erickson-ct]
 
@@ -126,12 +126,16 @@ The traditions agree that salvation begins with God, that no one is saved by his
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+
+**Also cited in the notes**
+
+- Hauck, A. ["Gottschalk."](https://www.ccel.org/s/schaff/encyc05/htm/iii.iv.lvii.htm) *New Schaff-Herzog Encyclopedia of Religious Knowledge*. Christian Classics Ethereal Library.
+- Encyclopaedia Britannica. ["Synod of Dort."](https://www.britannica.com/event/Synod-of-Dort)
 
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
@@ -139,6 +143,8 @@ The traditions agree that salvation begins with God, that no one is saved by his
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+[^schaff-herzog-gottschalk]: Hauck, A. ["Gottschalk."](https://www.ccel.org/s/schaff/encyc05/htm/iii.iv.lvii.htm) *New Schaff-Herzog Encyclopedia of Religious Knowledge*. Christian Classics Ethereal Library.
+[^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html), Part I, question 23. Christian Classics Ethereal Library.
+[^britannica-synod-dort]: Encyclopaedia Britannica. ["Synod of Dort."](https://www.britannica.com/event/Synod-of-Dort)

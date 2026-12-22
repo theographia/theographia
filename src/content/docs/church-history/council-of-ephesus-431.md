@@ -60,7 +60,7 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 
 ### Reception in the churches
 
-- **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox][^odcc]
+- **Catholic and Eastern Orthodox churches.** They count Ephesus as the third ecumenical council, and the title *Theotokos* is of great importance in their liturgy and devotion. The Orthodox sing it in many hymns.[^ware-orthodox]
 - **Oriental Orthodox churches.** They accept Ephesus, and they hold the formulas of Cyril as the standard of their faith (see [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)).
 - **Church of the East.** It did not accept the condemnation of Nestorius, and it honors the theologians of the Antiochene tradition. In 1994 the Catholic pope and the head of the Assyrian Church of the East signed a Common Christological Declaration confessing the same faith in the Son of God who became man.[^vatican-christological-1994] See [Church of the East Tradition](/denominations-and-traditions/church-of-the-east-tradition/).
 - **[Protestant](/denominations-and-traditions/protestant-christianity/) churches.** The [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions in general accept the teaching of the early councils about the Trinity and Christ, while holding that councils may err and are subject to [Scripture](/systematic-theology/scripture-and-its-authority/). Many Protestants use the title *Theotokos* as a way of safeguarding the doctrine of the incarnation, and some prefer to avoid it because of its associations with devotion to Mary.[^pelikan-creeds]
@@ -120,7 +120,6 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
@@ -135,7 +134,6 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 [^percival-councils]: Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. Christian Classics Ethereal Library.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 [^moffett-asia1]: Moffett, Samuel Hugh. *A History of Christianity in Asia*, vol. 1: *Beginnings to 1500*. Maryknoll, NY: Orbis Books, 1998.
 [^frend-monophysite]: Frend, W. H. C. *The Rise of the Monophysite Movement*. Cambridge: Cambridge University Press, 1979.

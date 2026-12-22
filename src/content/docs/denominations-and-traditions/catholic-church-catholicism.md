@@ -6,7 +6,7 @@ id: "THG-0504"
 
 ## Quick Summary
 
-The Catholic Church, the largest Christian communion, understands itself as [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) founded on the apostles, yet since the Second Vatican Council it has also taught that many elements of sanctification and truth are found outside its visible structure, and it speaks of other Christians as brothers and sisters in a real though imperfect communion with it.[^lumen-gentium][^unitatis-redintegratio] By its own count it has well over a billion baptized members, and it is governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc][^odcc]
+The Catholic Church, the largest Christian communion, understands itself as [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) founded on the apostles, yet since the Second Vatican Council it has also taught that many elements of sanctification and truth are found outside its visible structure, and it speaks of other Christians as brothers and sisters in a real though imperfect communion with it.[^lumen-gentium][^unitatis-redintegratio] By its own count it has well over a billion baptized members, and it is governed today by the bishops, the successors of the apostles, in communion with the bishop of Rome, the pope, who is regarded as the successor of the apostle Peter and the visible head of the whole church. It consists of the Latin (Roman) Church and twenty-three Eastern Catholic churches, which have their own liturgical and legal traditions and are in full communion with Rome.[^ccc]
 
 Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-and-ordinances/), above all the Eucharist, which is celebrated at Mass. Its teaching is drawn from [Scripture](/systematic-theology/scripture-and-its-authority/) and from apostolic tradition, as interpreted by the teaching office of the church, called the Magisterium, and it is set out in the *Catechism of the Catholic Church*. This article describes how the Catholic Church understands itself, its main teachings and practices, its structure, and its history, and it notes the points on which other Christians differ. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on [Early Christianity (First-Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -14,7 +14,7 @@ Catholic life centers on the seven [sacraments](/systematic-theology/sacraments-
 
 ### Names
 
-The church usually calls itself the Catholic Church. The word *catholic* comes from a Greek word meaning "according to the whole," and it was used in the early church for the church spread through the world. "Roman Catholic" is the name often used by others, and especially in ecumenical settings (meetings and dialogues between different churches) and in English-speaking countries, to distinguish this communion from other churches that use the word catholic of themselves, such as many [Anglicans](/denominations-and-traditions/anglican-communion/) and Orthodox. Some Catholics prefer not to use it, because the church includes Eastern churches that are not Roman in rite.[^odcc]
+The church usually calls itself the Catholic Church. The word *catholic* means "universal," in the sense of "according to the totality" or "in keeping with the whole."[^ccc] "Roman Catholic" is a common but imprecise name for the Latin Church: the Catholic Church also includes Eastern Catholic churches with their own liturgical and legal traditions, which are not Roman in rite.[^usccb-ecclesial-terms]
 
 ### How the church understands itself
 
@@ -66,7 +66,7 @@ The church's moral teaching is set out in the Catechism and in its body of socia
 
 ### Structure and life
 
-- **The pope** is the bishop of Rome and head of the college of bishops. He is assisted by the Roman Curia, and the Holy See is based in Vatican City, an independent state established by the Lateran Treaty of 1929.[^odcc]
+- **The pope** is the bishop of Rome and head of the college of bishops. He is assisted by the Roman Curia. The Holy See and the State of Vatican City are distinct sovereign subjects of international law, united in the person of the pope; Vatican City came into existence with the Lateran Treaty of 1929.[^vatican-holy-see-general]
 - **Bishops** lead dioceses, and groups of dioceses are joined in provinces and in national and regional conferences of bishops. Priests serve in parishes, and deacons assist in the church's ministry.
 - **Celibacy.** In the Latin Church, priests are usually celibate, and this is a discipline of the church that is not a doctrine. In the Eastern Catholic churches, married men may be ordained, though bishops are chosen from celibate clergy.
 - **Religious life.** Monks, nuns, and members of religious orders and congregations, such as the Benedictines, Franciscans, Dominicans, and Jesuits, have had a large role in worship, education, mission, and charity.
@@ -139,7 +139,6 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 
 **Reference and other traditions**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 
@@ -150,9 +149,10 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 **Also cited in the notes**
 
 - Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
+- United States Conference of Catholic Bishops. [Ecclesial Terms (glossary for journalists)](https://www.usccb.org/resources/ecclesialTermsJune.pdf).
+- Holy See. [Holy See — State of Vatican City: General Information](https://www.vatican.va/roman_curia/secretariat_state/documents/informazione_generale/sp_ss_scv_info-generale_en.html).
 
 [^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^lumen-gentium]: Second Vatican Council. *Lumen gentium* (Dogmatic Constitution on the Church, 1964). Online at the Vatican website.
 [^unitatis-redintegratio]: Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). Online at the Vatican website.
 [^dei-verbum]: Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). Online at the Vatican website.
@@ -166,3 +166,5 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 [^jddj-pccu]: Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
+[^usccb-ecclesial-terms]: United States Conference of Catholic Bishops. [Ecclesial Terms (glossary for journalists)](https://www.usccb.org/resources/ecclesialTermsJune.pdf).
+[^vatican-holy-see-general]: Holy See. [Holy See — State of Vatican City: General Information](https://www.vatican.va/roman_curia/secretariat_state/documents/informazione_generale/sp_ss_scv_info-generale_en.html).

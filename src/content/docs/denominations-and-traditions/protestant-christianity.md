@@ -6,7 +6,7 @@ id: "THG-0524"
 
 ## Quick Summary
 
-The word *Protestant* comes from a protest made in 1529 by a group of German princes and cities at the Diet of Speyer, and it now names a family of churches so varied that its members differ on the [sacraments](/systematic-theology/sacraments-and-ordinances/), the structure of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the nature of [salvation](/systematic-theology/salvation-soteriology/), while sharing the conviction that the Bible is the supreme authority.[^odcc] Protestant Christianity is the family of churches that came out of the sixteenth-century [Reformation](/church-history/protestant-reformation/) in Western Europe, together with the churches and movements that later arose from them. It is not one church but a great variety of churches and movements, which include the [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/) and Presbyterian, [Anglican](/denominations-and-traditions/anglican-communion/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), [Baptist](/denominations-and-traditions/baptist-traditions/), [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/), [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and many evangelical and independent churches. Estimates of the number of Protestants depend on what is counted, and they run to several hundred million, a large part of them in Africa, Latin America, and Asia.[^macculloch-reformation][^jenkins-next-christendom]
+The word *Protestant* comes from a protest made in 1529 by a group of German princes and cities at the Diet of Speyer, and it now names a family of churches so varied that its members differ on the [sacraments](/systematic-theology/sacraments-and-ordinances/), the structure of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the nature of [salvation](/systematic-theology/salvation-soteriology/), while sharing the conviction that the Bible is the supreme authority. Protestant Christianity is the family of churches that came out of the sixteenth-century [Reformation](/church-history/protestant-reformation/) in Western Europe, together with the churches and movements that later arose from them. It is not one church but a great variety of churches and movements, which include the [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/) and Presbyterian, [Anglican](/denominations-and-traditions/anglican-communion/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), [Baptist](/denominations-and-traditions/baptist-traditions/), [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/), [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and many evangelical and independent churches. Estimates of the number of Protestants depend on what is counted, and they run to several hundred million, a large part of them in Africa, Latin America, and Asia.[^macculloch-reformation][^jenkins-next-christendom]
 
 Protestants share certain convictions. They hold that the Bible is the supreme authority for faith and life, that human beings are saved by God's [grace](/systematic-theology/grace/) received through faith, and that all Christians share in the priesthood of Christ. They differ among themselves on the sacraments, the structure of the church, the nature of salvation, and many other matters. This article describes what Protestants share, the main traditions, and the questions that are discussed, and it presents each tradition as it would describe itself. It builds on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) and on the [Protestant Reformation](/church-history/protestant-reformation/).
 
@@ -14,7 +14,7 @@ Protestants share certain convictions. They hold that the Bible is the supreme a
 
 ### The name
 
-The word "Protestant" comes from the protest made in 1529 by a group of German princes and cities at the Diet of Speyer against a decision to limit the spread of the Lutheran reform. It was first used of the supporters of [Luther](/historical-figures-and-councils/martin-luther/), and then of the churches of the Reformation in general. Many Protestants have preferred other names, such as "evangelical," "Reformed," or "Christian," and some groups, such as many Anglicans, understand themselves as both [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Reformed. The term is widely used in scholarship and in everyday speech for the family as a whole.[^odcc]
+The word "Protestant" comes from the protest made in 1529 by a group of German princes and cities at the Diet of Speyer, against the decision to withdraw the earlier Speyer decree and require Lutherans and other religious dissenters to end their separation. The name attached first to the followers of [Luther](/historical-figures-and-councils/martin-luther/) and other Reformation theologians, and then to the churches of the Reformation in general.[^britannica-germany-speyer]
 
 ### Common convictions
 
@@ -62,7 +62,7 @@ The Reformers and the churches that followed them are often described as holding
 
 ### Church order
 
-Protestant churches have three main patterns of government. **Episcopal** churches, such as the Anglican and Lutheran churches in many countries, are led by bishops. **Presbyterian** churches are governed by assemblies of elders. **Congregational** churches, including Baptist and many independent churches, hold that each local congregation governs itself. Some Protestant groups have no formal clergy. The question of who may be ordained, and especially of the ordination of women, is answered differently: many Protestant churches have ordained women since the twentieth century, and others do not.[^odcc]
+Protestant churches have several patterns of government. **Episcopal** churches, such as the Anglican churches and the Lutheran church in Sweden, are led by bishops. **Presbyterian** churches are governed by assemblies of elders (presbyters). **Congregational** churches hold that each local congregation has the autonomous right to order its own life. Other forms exist, among them the association polity of the Society of Friends.[^britannica-church-polity] The question of who may be ordained, and especially of the ordination of women, is answered differently: in the United States, many denominations began ordaining women in the decades after the Second World War, while others, among them the Southern Baptists, do not ordain women.[^pew-ordaining-women]
 
 ### Disputed questions
 
@@ -123,10 +123,6 @@ Protestants agree that the Bible is the supreme authority, that people are saved
 - Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 
-**Reference**
-
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
-
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
@@ -134,10 +130,12 @@ Protestants agree that the Bible is the supreme authority, that people are saved
 **Also cited in the notes**
 
 - Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
+- Encyclopaedia Britannica. [Germany: Lutheranism, Confessionalization, Reformation](https://www.britannica.com/place/Germany/Lutheran-church-organization-and-confessionalization).
+- Encyclopaedia Britannica. [Christianity: Church Polity](https://www.britannica.com/topic/Christianity/Church-polity).
+- Masci, David. [The divide over ordaining women](https://www.pewresearch.org/short-reads/2014/09/09/the-divide-over-ordaining-women/). Pew Research Center.
 
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^jenkins-next-christendom]: Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
@@ -146,3 +144,6 @@ Protestants agree that the Bible is the supreme authority, that people are saved
 [^janz-reformation-reader]: Janz, Denis R., ed. *A Reformation Reader: Primary Texts with Introductions*. Minneapolis: Fortress Press, 2002.
 [^sanneh-disciples]: Sanneh, Lamin. *Disciples of All Nations: Pillars of World Christianity*. Oxford: Oxford University Press, 2007.
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
+[^britannica-germany-speyer]: Encyclopaedia Britannica. [Germany: Lutheranism, Confessionalization, Reformation](https://www.britannica.com/place/Germany/Lutheran-church-organization-and-confessionalization).
+[^britannica-church-polity]: Encyclopaedia Britannica. [Christianity: Church Polity](https://www.britannica.com/topic/Christianity/Church-polity).
+[^pew-ordaining-women]: Masci, David. [The divide over ordaining women](https://www.pewresearch.org/short-reads/2014/09/09/the-divide-over-ordaining-women/). Pew Research Center.

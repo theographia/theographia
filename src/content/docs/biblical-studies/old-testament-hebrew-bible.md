@@ -16,9 +16,9 @@ Jews and Christians share the same writings and read them differently. For Jews 
 
 ### Names and divisions
 
-- **Tanakh.** The Jewish name, from the initial letters of *Torah*, *Nevi'im*, and *Ketuvim*. The **Torah** is the five books of Moses: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. The **Nevi'im** are the Former Prophets (Joshua, Judges, Samuel, and Kings) and the Latter Prophets (Isaiah, Jeremiah, Ezekiel, and the Book of the Twelve). The **Ketuvim** include the Psalms, Proverbs, Job, the five scrolls (Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther), Daniel, Ezra and Nehemiah, and Chronicles.[^odcc]
+- **Tanakh.** The Jewish name for the three divisions *Torah*, *Nevi'im*, and *Ketuvim*. The **Torah** is the five books of Moses: Genesis, Exodus, Leviticus, Numbers, and Deuteronomy. The **Nevi'im** are the Former Prophets (Joshua, Judges, Samuel, and Kings) and the Latter Prophets (Isaiah, Jeremiah, Ezekiel, and the Book of the Twelve). The **Ketuvim** include the Psalms, Proverbs, Job, the five scrolls (Song of Songs, Ruth, Lamentations, Ecclesiastes, and Esther), Daniel, Ezra and Nehemiah, and Chronicles.[^bibleodyssey-three-canons][^cathen-scripture]
 - **Christian arrangement.** Christian Bibles usually arrange the books by type: the Pentateuch (the five books of the Torah), the historical books, the poetry and wisdom books, and [the prophets](/biblical-studies/old-testament-prophets/). In this arrangement, the prophets come last, leading into the New Testament.
-- **Number of books.** The books in the [Protestant](/denominations-and-traditions/protestant-christianity/) Old Testament are the same writings as the Tanakh, counted and divided differently. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox Old Testaments include additional books and parts of books, discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^odcc]
+- **Number of books.** The books in the [Protestant](/denominations-and-traditions/protestant-christianity/) Old Testament correspond to the writings of the Tanakh, counted and divided differently. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox Old Testaments include additional books and parts of books, discussed in the article on [Biblical Canon](/biblical-studies/biblical-canon/).[^bibleodyssey-three-canons][^cathen-scripture]
 
 The New Testament refers to the divisions of the Hebrew Scriptures in words of Jesus after the resurrection:
 
@@ -77,9 +77,9 @@ Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted i
 
 **Exile and return.** The destruction of Jerusalem and the exile to Babylon in the sixth century BC was a crisis that shaped the collection. The books record reflection on the loss and a return in the following decades, and many scholars hold that much of the collection was edited and gathered in the exilic and post-exilic periods.
 
-**The Second Temple period.** From the return until the first century AD, Jewish communities in the land of Israel and in the Diaspora read, copied, and interpreted the writings. A Greek translation, the Septuagint, was begun in the Hellenistic period for Greek-speaking Jews, and the writings were commented on at Qumran and elsewhere. The Greek-speaking early church received the Old Testament largely in this form.[^odcc]
+**The Second Temple period.** A Greek translation, the Septuagint, was begun in Hellenistic Egypt for Greek-speaking Jews, and the writings were commented on at Qumran. The Septuagint became the Old Testament of the Greek-speaking early church.[^bibleodyssey-septuagint][^bibleodyssey-dss-hebrew-bible]
 
-**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on Latin versions, including the Vulgate, which Jerome translated largely from the Hebrew, until [the Reformation](/church-history/protestant-reformation/).[^odcc][^tov-tc]
+**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on Latin versions, including the Vulgate, which Jerome translated largely from the Hebrew, until [the Reformation](/church-history/protestant-reformation/).[^tov-tc]
 
 **The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text. Historical criticism, archaeology, and the discovery of the Dead Sea Scrolls in the twentieth century have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.[^tov-tc]
 
@@ -111,7 +111,10 @@ Jews and Christians share the same writings, and both traditions agree that the 
 **Text and history**
 
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Bible Odyssey (Society of Biblical Literature). [*Three Biblical Canons*](https://www.bibleodyssey.org/articles/three-biblical-canons/).
+- Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
+- Bible Odyssey (Society of Biblical Literature). [*What Is the Septuagint?*](https://www.bibleodyssey.org/articles/what-is-the-septuagint/).
+- Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
 
 **Reading the Old Testament**
 
@@ -122,5 +125,8 @@ Jews and Christians share the same writings, and both traditions agree that the 
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
+[^bibleodyssey-three-canons]: Bible Odyssey (Society of Biblical Literature). *Three Biblical Canons*. https://www.bibleodyssey.org/articles/three-biblical-canons/
+[^cathen-scripture]: Catholic Encyclopedia. *Scripture*. https://www.newadvent.org/cathen/13635b.htm
+[^bibleodyssey-septuagint]: Bible Odyssey (Society of Biblical Literature). *What Is the Septuagint?*. https://www.bibleodyssey.org/articles/what-is-the-septuagint/
+[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/

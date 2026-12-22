@@ -2402,5 +2402,603 @@
 		"url": "https://www.newadvent.org/cathen/07644a.htm",
 		"expect": "Smyrna",
 		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "sep-faith",
+		"kind": "online",
+		"who": "Stanford Encyclopedia of Philosophy",
+		"title": "Faith",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/faith/",
+		"expect": "Faith"
+	},
+	{
+		"id": "sep-natural-theology",
+		"kind": "online",
+		"who": "Stanford Encyclopedia of Philosophy",
+		"title": "Natural Theology and Natural Religion",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/natural-theology/",
+		"expect": "Natural Theology"
+	},
+	{
+		"id": "augustine-sermon76",
+		"kind": "online",
+		"who": "Augustine of Hippo",
+		"title": "Sermon 76 on the New Testament",
+		"url": "https://www.newadvent.org/fathers/160376.htm",
+		"expect": "faith is understanding's step"
+	},
+	{
+		"id": "cathen-scripture",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Scripture",
+		"url": "https://www.newadvent.org/cathen/13635b.htm",
+		"expect": "Protocanonical and deuterocanonical"
+	},
+	{
+		"id": "schaff-creeds2-trent",
+		"kind": "online",
+		"who": "Philip Schaff, ed.",
+		"title": "Creeds of Christendom, vol. 2: Council of Trent, Fourth Session",
+		"url": "https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html",
+		"expect": "Fourth Session"
+	},
+	{
+		"id": "westminster-confession-ccel",
+		"kind": "online",
+		"who": "Westminster Assembly",
+		"title": "Westminster Confession of Faith",
+		"url": "https://www.ccel.org/creeds/westminster.htm",
+		"expect": "Apocrypha"
+	},
+	{
+		"id": "schaff-hcc7-luther-bible",
+		"kind": "online",
+		"who": "Philip Schaff",
+		"title": "History of the Christian Church, vol. 7: Luther's Translation of the Bible",
+		"url": "https://www.ccel.org/ccel/schaff/hcc7.ii.iv.iii.html",
+		"expect": "not equal to the Holy Scriptures"
+	},
+	{
+		"id": "cofe-articles-religion",
+		"kind": "online",
+		"who": "Church of England",
+		"title": "Articles of Religion",
+		"url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
+		"expect": "example of life and instruction of manners"
+	},
+	{
+		"id": "ucla-erasmus-novum",
+		"kind": "online",
+		"who": "UCLA Clark Library",
+		"title": "Erasmus, Novum Instrumentum omne (1516)",
+		"url": "https://clarklibrary.ucla.edu/collections/tudor/chrzanowski/title-list/1516b/",
+		"expect": "Novum Instrumentum"
+	},
+	{
+		"id": "biologos-darwin-responses",
+		"kind": "online",
+		"who": "BioLogos",
+		"title": "How have Christians responded to Darwin's Origin of Species?",
+		"url": "https://biologos.org/common-questions/how-have-christians-responded-to-darwins-origin-of-species",
+		"expect": "Origin of Species"
+	},
+	{
+		"id": "bibleodyssey-three-canons",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "Three Biblical Canons",
+		"url": "https://www.bibleodyssey.org/articles/three-biblical-canons/",
+		"expect": "Three Biblical Canons"
+	},
+	{
+		"id": "bibleodyssey-covenant",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "Covenant in the Hebrew Bible",
+		"url": "https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/",
+		"expect": "Covenant in the Hebrew Bible"
+	},
+	{
+		"id": "bibleodyssey-daniel-additions",
+		"kind": "online",
+		"who": "HarperCollins Bible Dictionary (via Bible Odyssey)",
+		"title": "Daniel, Additions to",
+		"url": "https://www.bibleodyssey.org/dictionary/daniel-additions-to/",
+		"expect": "Daniel, Additions to"
+	},
+	{
+		"id": "bibleodyssey-synoptic",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "Did the Authors of the Canonical Gospels Know Each Other?",
+		"url": "https://www.bibleodyssey.org/articles/did-the-authors-of-the-canonical-gospels-know-each-other/",
+		"expect": "Synoptic"
+	},
+	{
+		"id": "bibleodyssey-nt-religious-text",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "In What Ways Is the New Testament a \"Religious Text\"?",
+		"url": "https://www.bibleodyssey.org/articles/in-what-ways-is-the-new-testament-a-religious-text/",
+		"expect": "New Testament"
+	},
+	{
+		"id": "bibleodyssey-rabbis",
+		"kind": "online",
+		"who": "Krista Dalton (Bible Odyssey)",
+		"title": "The Rabbis",
+		"url": "https://www.bibleodyssey.org/articles/the-rabbis/",
+		"expect": "midrash"
+	},
+	{
+		"id": "bibleodyssey-dss-hebrew-bible",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "The Dead Sea Scrolls and the Hebrew Bible",
+		"url": "https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/",
+		"expect": "pesharim"
+	},
+	{
+		"id": "bibleodyssey-septuagint",
+		"kind": "online",
+		"who": "Bible Odyssey (Society of Biblical Literature)",
+		"title": "What Is the Septuagint?",
+		"url": "https://www.bibleodyssey.org/articles/what-is-the-septuagint/",
+		"expect": "Septuagint"
+	},
+	{
+		"id": "sep-medieval-philosophy",
+		"kind": "online",
+		"who": "Stanford Encyclopedia of Philosophy",
+		"title": "Medieval Philosophy",
+		"url": "https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/",
+		"expect": "Medieval Philosophy"
+	},
+	{
+		"id": "anglican-communion-history",
+		"kind": "online",
+		"who": "Anglican Communion",
+		"title": "History of Anglicanism",
+		"url": "https://www.anglicancommunion.org/history-of-anglicanism/",
+		"expect": "History of Anglicanism"
+	},
+	{
+		"id": "sbjt-psalter-shape",
+		"kind": "online",
+		"who": "Bradley L. Baugham",
+		"title": "Hearing the Canonical Voice of the Psalter",
+		"url": "https://cf.sbts.edu/equip/uploads/2022/07/SBJT-25.3-Baugham-Hearing-the-Canonical-Voice-of-the-Psalter.pdf",
+		"expect": "Psalter"
+	},
+	{
+		"id": "cathen-cistercians",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Cistercians",
+		"url": "https://www.newadvent.org/cathen/03780c.htm",
+		"expect": "established at Cîteaux in 1098"
+	},
+	{
+		"id": "cathen-canon-law",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Canon Law",
+		"url": "https://www.newadvent.org/cathen/09056a.htm",
+		"expect": "Canon Law"
+	},
+	{
+		"id": "cathen-pius-ix",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Pope Pius IX",
+		"url": "https://www.newadvent.org/cathen/12134b.htm",
+		"expect": "Pius IX"
+	},
+	{
+		"id": "vatican-rerum-novarum",
+		"kind": "online",
+		"who": "Leo XIII",
+		"title": "Rerum Novarum",
+		"url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
+		"expect": "Rerum Novarum"
+	},
+	{
+		"id": "goarch-teachings",
+		"kind": "online",
+		"who": "Greek Orthodox Archdiocese of America",
+		"title": "Teachings of the Orthodox Church",
+		"url": "https://www.goarch.org/-/teachings-of-the-orthodox-church",
+		"expect": "forty-nine books"
+	},
+	{
+		"id": "yale-psalm-book-hymnal",
+		"kind": "online",
+		"who": "Yale Divinity Library",
+		"title": "From Psalm Book to Hymnal",
+		"url": "https://divinity-adhoc.library.yale.edu/Exhibits/hymnexh.htm",
+		"expect": "Genevan"
+	},
+	{
+		"id": "princeton-barth-major-works",
+		"kind": "online",
+		"who": "Center for Barth Studies, Princeton Theological Seminary",
+		"title": "Major Works",
+		"url": "https://barth.ptsem.edu/major-works/",
+		"expect": "The Epistle to the Romans"
+	},
+	{
+		"id": "vatican-nostra-aetate-note",
+		"kind": "online",
+		"who": "Dicastery for the Doctrine of the Faith",
+		"title": "A Journey of Hope: Sixty Years of Nostra Aetate",
+		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html",
+		"expect": "Nostra Aetate"
+	},
+	{
+		"id": "usccb-ecclesial-terms",
+		"kind": "online",
+		"who": "United States Conference of Catholic Bishops",
+		"title": "Ecclesial Terms (glossary for journalists)",
+		"url": "https://www.usccb.org/resources/ecclesialTermsJune.pdf",
+		"expect": "imprecisely, called the Roman Catholic Church"
+	},
+	{
+		"id": "vatican-holy-see-general",
+		"kind": "online",
+		"who": "Holy See",
+		"title": "Holy See — State of Vatican City: General Information",
+		"url": "https://www.vatican.va/roman_curia/secretariat_state/documents/informazione_generale/sp_ss_scv_info-generale_en.html",
+		"expect": "Lateran Treaty"
+	},
+	{
+		"id": "britannica-church",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Church",
+		"url": "https://www.britannica.com/topic/church-Christianity",
+		"expect": "one true church"
+	},
+	{
+		"id": "wcc-full-communion-ucc",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "United Church of Canada, United Church of Christ formalize full communion",
+		"url": "https://www.oikoumene.org/news/united-church-of-canada-united-church-of-christ-formalize-full-communion",
+		"expect": "recognize each other's sacraments"
+	},
+	{
+		"id": "cnewa-assyrian-east",
+		"kind": "online",
+		"who": "CNEWA",
+		"title": "The Assyrian Church of the East",
+		"url": "https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/",
+		"expect": "Church of the East"
+	},
+	{
+		"id": "britannica-germany-speyer",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Germany: Lutheranism, Confessionalization, Reformation",
+		"url": "https://www.britannica.com/place/Germany/Lutheran-church-organization-and-confessionalization",
+		"expect": "Diet of Speyer"
+	},
+	{
+		"id": "britannica-church-polity",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Christianity: Church Polity",
+		"url": "https://www.britannica.com/topic/Christianity/Church-polity",
+		"expect": "Presbyterian polity"
+	},
+	{
+		"id": "pew-ordaining-women",
+		"kind": "online",
+		"who": "Masci, David (Pew Research Center)",
+		"title": "The divide over ordaining women",
+		"url": "https://www.pewresearch.org/short-reads/2014/09/09/the-divide-over-ordaining-women/",
+		"expect": "ordaining women"
+	},
+	{
+		"id": "schaff-hcc3",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 3: Nicene and Post-Nicene Christianity, A.D. 311-600 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxxiii.html",
+		"expect": "Condemnation of Pelagianism"
+	},
+	{
+		"id": "cathen-orange",
+		"kind": "online",
+		"who": "Weber, N. A.",
+		"title": "Councils of Orange (The Catholic Encyclopedia, vol. 11; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/herbermann/cathen11/cathen11.html?term=Councils%20of%20Orange",
+		"expect": "Councils of Orange"
+	},
+	{
+		"id": "bibleinterp-myles-quests",
+		"kind": "online",
+		"who": "Myles, Robert J.",
+		"title": "The Neoliberal Lives of Jesus (The Bible and Interpretation)",
+		"url": "https://bibleinterp.arizona.edu/opeds/2016/05/myl408025",
+		"expect": "Third Quest"
+	},
+	{
+		"id": "bibleinterp-powell-jesus",
+		"kind": "online",
+		"who": "Powell, Mark Allan",
+		"title": "Issues in Jesus Research and Scholarship (The Bible and Interpretation)",
+		"url": "https://bibleinterp.arizona.edu/articles/jesusresearch",
+		"expect": "third quest"
+	},
+	{
+		"id": "clark-covenant-history",
+		"kind": "online",
+		"who": "Clark, R. Scott",
+		"title": "The History of Covenant Theology (Ligonier)",
+		"url": "https://learn.ligonier.org/articles/history-covenant-theology",
+		"expect": "History of Covenant Theology",
+		"note": "Confessional Reformed source; read 2026-12-22. Supports Reformation reform of covenant theology, Calvin, and seventeenth-century Cocceius/Witsius."
+	},
+	{
+		"id": "carson-st-bt",
+		"kind": "online",
+		"who": "Carson, D. A.",
+		"title": "Systematic Theology and Biblical Theology, in New Dictionary of Biblical Theology (IVP, 2000), PDF at The Gospel Coalition",
+		"url": "https://media.thegospelcoalition.org/documents/carson/2000_ST_and_BT__reformatted.pdf",
+		"expect": "Systematic Theology and Biblical Theology",
+		"note": "Read 2026-12-22. Supports Gabler 1787 and the nineteenth-century move to separate Testament theologies."
+	},
+	{
+		"id": "bray-biblical-theology",
+		"kind": "online",
+		"who": "Bray, Gerald L.",
+		"title": "Biblical Theology and From Where It Came, Southwestern Journal of Theology 55.2 (Spring 2013)",
+		"url": "https://swbtsv7.s3.amazonaws.com/media/Theology_Journal/55.2/55.2_Bray.pdf",
+		"expect": "Biblical Theology",
+		"note": "Journal article read 2026-12-22. Supports Vos's 1894 Princeton chair, the U.S. movement's apogee c. 1960 and disarray a decade later, and Childs's canonical criticism."
+	},
+	{
+		"id": "sep-religion-morality",
+		"kind": "online",
+		"who": "Hare, John, and Jennifer Herdt",
+		"title": "Religion and Morality in Western Philosophy, Stanford Encyclopedia of Philosophy",
+		"url": "https://plato.stanford.edu/entries/religion-morality/",
+		"expect": "Religion and Morality",
+		"note": "Read 2026-12-22. Supports Augustine on love/order and Aquinas's Aristotle-Christianity synthesis on virtue; does not cover just war or penance."
+	},
+	{
+		"id": "veith-vocation",
+		"kind": "online",
+		"who": "Veith, Gene Edward",
+		"title": "How Vocation Transformed Society (Ligonier)",
+		"url": "https://learn.ligonier.org/articles/how-vocation-transformed-society",
+		"expect": "How Vocation Transformed Society",
+		"note": "Confessional source; read 2026-12-22. Supports Luther on vocation, ordinary callings, rejection of merit-seeking, Calvin/Puritans on workplace callings."
+	},
+	{
+		"id": "pluralism-social-gospel",
+		"kind": "online",
+		"who": "Harvard Pluralism Project",
+		"title": "The Social Gospel (Pluralism Project, Harvard University)",
+		"url": "https://pluralism.org/the-social-gospel",
+		"expect": "Social Gospel",
+		"note": "Read 2026-12-22; no individual author shown on page. Supports Social Gospel dates, Niebuhr's realistic approach, Rerum Novarum (1891), King/civil rights."
+	},
+	{
+		"id": "britannica-christianity-modern",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Christianity: Other Influences (Britannica)",
+		"url": "https://www.britannica.com/topic/Christianity/Other-influences",
+		"expect": "liberation theologians",
+		"note": "Read 2026-12-22. Supports sciences compelling rethinking, Schleiermacher as reformulator, Barth as defender of traditional formulations, liberation/feminist theologians."
+	},
+	{
+		"id": "britannica-barth",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Karl Barth: Church Dogmatics (Britannica)",
+		"url": "https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics",
+		"expect": "Church Dogmatics",
+		"note": "Read 2026-12-22. Supports Church Dogmatics 1932-67 and Barth's rejection of identifying God with religious self-consciousness; also his 'unconditional freedom and grace' summary used in grace.md."
+	},
+	{
+		"id": "sep-religion-science",
+		"kind": "online",
+		"who": "De Cruz, Helen",
+		"title": "Religion and Science, Stanford Encyclopedia of Philosophy (Summer 2022 Edition)",
+		"url": "https://plato.stanford.edu/archives/sum2022/entries/religion-science/",
+		"expect": "Religion and Science",
+		"note": "Read 2026-12-22 (Summer 2022 archive). Supports Harrison on Protestant conceptions and seventeenth-century science, geology/evolution challenges to creation accounts, Darwin 1859, creationists vs theistic evolutionists, science-and-religion field since the 1960s. No support for ecology claim."
+	},
+	{
+		"id": "schaff-herzog-athanasian",
+		"kind": "online",
+		"who": "Schaff-Herzog Encyclopedia of Religious Knowledge",
+		"title": "Athanasian Creed, New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. I (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/encyc01/encyc01.html?term=Athanasian+Creed",
+		"expect": "Athanasian Creed",
+		"note": "Public-domain older encyclopedia; read 2026-12-22. Supports non-Athanasian authorship, Latin composition, Western use, Trinity/Incarnation exposition. Dating theories vary; do not use for a settled fifth/sixth-century date."
+	},
+	{
+		"id": "lindsay-early-church",
+		"kind": "online",
+		"who": "Lindsay, Thomas M.",
+		"title": "Church and the Ministry in the Early Centuries, appendix (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/lindsay/early_church/early_church.xiii.html",
+		"expect": "Church and the Ministry",
+		"note": "Public-domain older work; read 2026-12-22. Supports bishop/presbyter identity, scholarly debate, gradual development, one bishop with presbyters and deacons by end of second century. Dated; not for current consensus or present-day patterns."
+	},
+	{
+		"id": "schaff-herzog-gottschalk",
+		"kind": "online",
+		"who": "Hauck, A.",
+		"title": "Gottschalk, New Schaff-Herzog Encyclopedia of Religious Knowledge (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/s/schaff/encyc05/htm/iii.iv.lvii.htm",
+		"expect": "Gottschalk",
+		"note": "Public-domain older encyclopedia article, signed A. Hauck; read 2026-12-22. Supports ninth-century twofold predestination, condemnation in 848, and continuing controversy with differing synods."
+	},
+	{
+		"id": "britannica-synod-dort",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Synod of Dort (Britannica)",
+		"url": "https://www.britannica.com/event/Synod-of-Dort",
+		"expect": "Synod of Dort",
+		"note": "Read 2026-12-22. Supports 1610 Remonstrance, Dort 1618-1619, German/Swiss/English delegates, rejection, Canons of Dort."
+	},
+	{
+		"id": "britannica-christianity-afterlife",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Christianity: Concepts of Life After Death (Britannica)",
+		"url": "https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death",
+		"expect": "purgatory",
+		"note": "Read 2026-12-22. Supports individual/special judgment after death, purgatory presupposing it and ceasing at the Last Judgment. Does not support medieval dating, art/liturgy/literature, or imminent-end movements."
+	},
+	{
+		"id": "sep-divine-revelation",
+		"kind": "online",
+		"who": "Wahlberg, Mats",
+		"title": "Divine Revelation, Stanford Encyclopedia of Philosophy (Fall 2024 Edition)",
+		"url": "https://plato.stanford.edu/archives/fall2024/entries/divine-revelation/",
+		"expect": "Divine Revelation",
+		"note": "Read 2026-12-22, section 1.1. Supports general/special as audience distinction, natural/supernatural as means distinction, interchangeable use. Does not support Protestant/Catholic attribution of the terms."
+	},
+	{
+		"id": "cathen-vincent-lerins",
+		"kind": "online",
+		"who": "de Ghellinck, J.",
+		"title": "Vincent of Lerins, Saint, Catholic Encyclopedia (Catholic Answers)",
+		"url": "https://www.catholic.com/encyclopedia/vincent-of-lerins-saint",
+		"expect": "Vincent of Lerins",
+		"note": "Older encyclopedia article reprinted by Catholic Answers; read 2026-12-22. Supports fifth-century monk of Lerins, Commonitorium (434), the everywhere/always/by all principle, and much discussion of its application."
+	},
+	{
+		"id": "pcpcu-filioque-1995",
+		"kind": "online",
+		"who": "Pontifical Council for Promoting Christian Unity",
+		"title": "The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)",
+		"url": "https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259",
+		"expect": "Filioque",
+		"note": "Official PCPCU clarification of 1995, reproduced at EWTN; read 2026-12-22. Prefer the official christianunity.va host if verified."
+	},
+	{
+		"id": "goarch-spirituality",
+		"kind": "online",
+		"who": "Greek Orthodox Archdiocese of America",
+		"title": "Spirituality",
+		"url": "https://www.goarch.org/-/spirituality",
+		"expect": "theosis",
+		"note": "Official GOARCH page; pamphlets by Fr. Thomas Fitzgerald as stated on page; read 2026-12-22."
+	},
+	{
+		"id": "cathen-divine-providence",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Divine Providence",
+		"url": "https://www.newadvent.org/cathen/12510a.htm",
+		"expect": "pronoia",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "britannica-deism",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Deism",
+		"url": "https://www.britannica.com/topic/Deism",
+		"expect": "natural religion",
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary."
+	},
+	{
+		"id": "britannica-lisbon",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Lisbon",
+		"url": "https://www.britannica.com/place/Lisbon/Evolution-of-the-modern-city",
+		"expect": "All Saints",
+		"note": "Disaster and reconstruction section read 2026-12-22 (1755 earthquake)."
+	},
+	{
+		"id": "sep-divine-providence",
+		"kind": "online",
+		"who": "McCann, Hugh J., and Daniel M. Johnson",
+		"title": "Divine Providence (Stanford Encyclopedia of Philosophy, Winter 2022 Edition)",
+		"url": "https://plato.stanford.edu/archives/win2022/entries/providence-divine/",
+		"expect": "Divine Providence",
+		"note": "Archived Winter 2022 edition read 2026-12-22."
+	},
+	{
+		"id": "britannica-neoorthodoxy",
+		"kind": "online",
+		"who": "Encyclopaedia Britannica",
+		"title": "Neoorthodoxy",
+		"url": "https://www.britannica.com/topic/neoorthodoxy",
+		"expect": "neoorthodoxy",
+		"note": "Article body read 2026-12-22; do not rely on the AI-generated Top Questions summary."
+	},
+	{
+		"id": "cathen-sacraments",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Sacraments",
+		"url": "https://www.newadvent.org/cathen/13295a.htm",
+		"expect": "outward signs of inward",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "wcc-bem-tanner",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "Faith and Order today: Mary Tanner on miracles of the ecumenical movement",
+		"url": "https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement",
+		"expect": "Baptism, Eucharist, Ministry",
+		"note": "Official WCC page on BEM (1982); read 2026-12-22."
+	},
+	{
+		"id": "methodist-uk-assurance",
+		"kind": "online",
+		"who": "The Methodist Church",
+		"title": "Assurance of God's love",
+		"url": "https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/",
+		"expect": "assurance",
+		"note": "Official Methodist Church (Britain) page; Wesley 24 May 1738; read 2026-12-22."
+	},
+	{
+		"id": "myjewishlearning-good-inclination",
+		"kind": "online",
+		"who": "My Jewish Learning",
+		"title": "The Birth of the Good Inclination",
+		"url": "https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/",
+		"expect": "yetzer hatov",
+		"note": "Read 2026-12-22; page metadata: published 2003-03-27, updated 2018-01-09."
+	},
+	{
+		"id": "reconstructing-judaism-sin",
+		"kind": "online",
+		"who": "Reconstructing Judaism",
+		"title": "Sin and Forgiveness",
+		"url": "https://www.reconstructingjudaism.org/article/sin-and-forgiveness/",
+		"expect": "yetzer hara",
+		"note": "Explicitly Reconstructionist standpoint; excerpt from The Guide to Jewish Practice, vol. 2, section by Rabbi Yael Ridberg; read 2026-12-22. Attribute claims accordingly."
+	},
+	{
+		"id": "cathen-john-damascene",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Saint John Damascene",
+		"url": "https://www.newadvent.org/cathen/08459b.htm",
+		"expect": "Burgundio",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-blessed-trinity",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "The Blessed Trinity",
+		"url": "https://www.newadvent.org/cathen/15047a.htm",
+		"expect": "trias",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
 	}
 ]

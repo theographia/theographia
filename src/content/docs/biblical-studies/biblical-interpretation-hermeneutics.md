@@ -43,9 +43,9 @@ A well-known New Testament passage shows the difficulty of understanding the tex
 
 Jewish and Christian interpreters have often spoken of more than one sense in a text.
 
-- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense. In Jewish interpretation, the closest term is *peshat*, though the two are not identical.[^odcc]
-- **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the [Middle Ages](/church-history/medieval-christianity/) names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).[^odcc]
-- **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) are seen as foreshadowing something in Christ and the church. Typology is generally distinguished from allegory in that it rests on real historical correspondences.[^odcc]
+- **Literal or historical sense.** What the words say in their ordinary meaning in context. Some traditions call it the plain sense.
+- **Spiritual senses.** Many early and medieval Christian writers also looked for a deeper meaning. A frequently used scheme from the [Middle Ages](/church-history/medieval-christianity/) names four senses: the *literal*, the *allegorical* (what the text teaches about what is to be believed, especially about Christ and the church), the *moral* or *tropological* (what it teaches about how to live), and the *anagogical* (what it shows about the final fulfillment).[^ccc]
+- **Typology.** A form of reading, found in the New Testament, in which persons, events, or institutions of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) are seen as foreshadowing something in Christ and the church. In Catholic teaching, the allegorical sense recognizes the significance of events in Christ, as the Red Sea is a sign or type of Christ's victory.[^ccc]
 
 The New Testament itself uses several of these. In the letter to the Galatians, Paul describes the stories of Hagar and Sarah in a way that many scholars call an allegory. A [covenant](/biblical-studies/covenant-in-the-bible/), in the Bible, is a binding agreement between God and a people:
 
@@ -63,7 +63,7 @@ In the Gospel of Luke, the risen [Jesus](/historical-figures-and-councils/jesus-
 
 Different traditions have given rules of interpretation. A few appear in many of them.
 
-- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. This is a principle of [the Reformation](/church-history/protestant-reformation/), but it also appears in earlier writers.[^odcc]
+- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. The Westminster Confession states the principle: Scripture's sense is known by other places that speak more clearly.[^westminster-confession-ccel]
 - **The rule of faith.** Early Christian writers such as Irenaeus appealed to the church's received teaching about God and Christ as a guide to reading Scripture as a whole. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox traditions continue to emphasize the role of the church's tradition.
 - **Attention to the human author and original setting.** This is stressed by historical, grammatical, and literary study, and by many [Protestants](/denominations-and-traditions/protestant-christianity/).
 - **Humility and prayer.** Many traditions add that interpretation is a spiritual task for which the reader needs to be open to correction, and that it is done within a community.
@@ -91,13 +91,13 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 ## Historical Context
 
-**Within the Bible and early Judaism.** Biblical writers interpret earlier texts. Prophets recall the exodus, and later books reuse and recast earlier narratives and laws. In Second Temple Judaism, interpretation took the form of translation, paraphrase, and commentary, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^odcc]
+**Within the Bible and early Judaism.** In Second Temple Judaism, communities at Qumran wrote commentaries (*pesharim*) that read prophecy as speaking to their own time, and in the following centuries the rabbis developed *midrash* and the traditions recorded in the Mishnah and Talmud.[^bibleodyssey-rabbis][^bibleodyssey-dss-hebrew-bible]
 
 **The New Testament and the early church.** The New Testament writers read the Old Testament in light of Jesus, using typology and other methods. In the early church, the school of Alexandria, associated with Origen, favored allegorical interpretation, and the school of Antioch gave more weight to the literal and historical sense, though the difference should not be exaggerated. [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/), in his work on Christian teaching, set out principles that shaped Western interpretation, including that interpretation should serve the love of God and neighbor.
 
-**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary took the form of glosses collected in standard compilations. Jewish interpreters such as Rashi produced detailed commentaries attentive to the plain sense. In the twelfth and thirteenth centuries, interpretation was taught in the schools and universities.[^odcc]
+**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary and glosses were central to teaching. In the twelfth and thirteenth centuries, interpretation was taught in the universities.[^ccc][^sep-medieval-philosophy]
 
-**The Reformation.** Reformers such as [Martin Luther](/historical-figures-and-councils/martin-luther/) and [John Calvin](/historical-figures-and-councils/john-calvin/) criticized the use of allegory when it was used to support teaching not found in the plain sense, and they stressed the grammatical and historical reading of the text and its clarity on matters of [salvation](/systematic-theology/salvation-soteriology/). They did not discard all spiritual or Christological reading. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) declared that, in matters of faith and morals, no one should interpret Scripture contrary to the sense held by the church or the unanimous consent of the Fathers.[^odcc]
+**The Reformation.** Reformation confessions stressed Scripture's clarity on matters of salvation: the Westminster Confession holds that things necessary for salvation are clearly propounded somewhere in Scripture.[^westminster-confession-ccel] The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) declared that, in matters of faith and morals, no one should interpret Scripture contrary to the sense held by the church or the unanimous consent of the Fathers.[^schaff-creeds2-trent]
 
 **The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics. Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on [revelation](/systematic-theology/revelation/). Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.[^thiselton-hermeneutics]
 
@@ -137,7 +137,12 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 - Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm).
+- Krista Dalton (Bible Odyssey). [*The Rabbis*](https://www.bibleodyssey.org/articles/the-rabbis/).
+- Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
+- Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
+- Philip Schaff, ed. [*Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*](https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html).
+- Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iii_the_holy_spirit,_interpreter_of_scripture.html).
 
 **Church teaching**
 
@@ -149,5 +154,10 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
 [^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^dei-verbum]: Second Vatican Council. Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965).
+[^ccc]: Catholic Church. *Catechism of the Catholic Church*. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iii_the_holy_spirit,_interpreter_of_scripture.html
+[^westminster-confession-ccel]: Westminster Assembly. *Westminster Confession of Faith*. https://www.ccel.org/creeds/westminster.htm
+[^bibleodyssey-rabbis]: Krista Dalton (Bible Odyssey). *The Rabbis*. https://www.bibleodyssey.org/articles/the-rabbis/
+[^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/
+[^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. *Medieval Philosophy*. https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/
+[^schaff-creeds2-trent]: Philip Schaff, ed. *Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*. https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html

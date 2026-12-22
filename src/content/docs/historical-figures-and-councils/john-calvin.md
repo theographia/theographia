@@ -82,7 +82,7 @@ Modern historians do not agree with the older picture of Geneva as a "theocracy"
 - **Lutherans** have respected him as a fellow reformer and agree with him on justification by faith alone, but the Lutheran confessions of the sixteenth century reject his teaching on the Lord's Supper, the person of Christ, and predestination. See [Lutheran Reformation](/church-history/lutheran-reformation/).
 - **[Anglicans](/denominations-and-traditions/anglican-communion/), [Baptists](/denominations-and-traditions/baptist-traditions/), and other Protestants** have drawn on his work in various ways. Many Particular Baptists shared his view of election and rejected his view of infant baptism, and the Puritans of England and New England drew widely on his work.
 - **The Catholic Church** in his own time judged his teaching to be heresy, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) condemned teachings on justification and the sacraments that Reformed theologians held, though it named no Reformer. Catholic scholars today study him as a major figure in the history of Christian thought.
-- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches** did not take part in the Reformation, though one Patriarch of Constantinople, Cyril Lucaris, issued a confession in 1629 that was close to Reformed teaching on several points, and synods of the Greek church condemned its teaching in the following decades.[^odcc]
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches** did not take part in the Reformation, though one Patriarch of Constantinople, Cyril Lucaris, embraced the Reformed faith, and a confession in his name, published in 1629, taught Reformed doctrine on several points. Synods of the Greek church condemned its teaching in the following decades, though some later synods denied that Lucaris had written it.[^schaff-creeds]
 - **Other voices** include people who have criticized the discipline of Geneva and the death of Servetus, and defenders who point to the legal and religious standards of his time.
 
 ### Disputed questions
@@ -156,8 +156,8 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 
 **Also cited in the notes**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 - Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/creeds1/creeds1.v.v.html).
 
 [^gordon-calvin]: Gordon, Bruce. *Calvin*. New Haven: Yale University Press, 2009.
 [^mcgrath-calvin-life]: McGrath, Alister E. *A Life of John Calvin: A Study in the Shaping of Western Culture*. Oxford: Blackwell, 1990.
@@ -170,5 +170,5 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 [^calvin-inst-ccel]: Calvin, John. *Institutes of the Christian Religion*, trans. Henry Beveridge. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html). The two phrases quoted were checked against the Christian Open Library's copy of the 1845 Beveridge edition.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^books-culture-calvinism]: Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
+[^schaff-creeds]: Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/creeds1/creeds1.v.v.html).

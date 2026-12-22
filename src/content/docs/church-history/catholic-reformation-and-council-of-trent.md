@@ -22,7 +22,7 @@ Calls to reform the whole church, its head and its members, were old. In the dec
 
 ### New and renewed religious orders
 
-Religious communities were a main instrument of renewal. The Society of Jesus, or Jesuits, was founded by Ignatius of Loyola, a Basque soldier who had a religious conversion after he was wounded, and was approved by Pope Paul III in 1540. The Jesuits took a vow of special obedience to the pope in matters of mission, were trained to a high standard, and were not bound to the common prayer of the older orders, so that they could go where they were needed. They founded schools and colleges across Europe, acted as confessors and advisers, and became missionaries to Asia, Africa, and the Americas. Ignatius's *Spiritual Exercises* became a widely used guide to prayer. Other communities included the Capuchins, a reform of the Franciscans, and the Ursulines, founded by Angela Merici for the education of girls. The Spanish Carmelites Teresa of Ávila and John of the Cross reformed their order and wrote classics of the spiritual life. Philip Neri in Rome, Charles Borromeo in Milan, and, in France in the seventeenth century, Francis de Sales and Vincent de [Paul](/historical-figures-and-councils/paul-the-apostle/) were leaders in the pastoral and charitable work of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Many of these are venerated as saints.[^odcc][^macculloch-reformation]
+Religious communities were a main instrument of renewal. The Society of Jesus, or Jesuits, was founded by Ignatius of Loyola, a Basque soldier who had a religious conversion after he was wounded, and was approved by Pope Paul III in 1540. The Jesuits took a vow of special obedience to the pope in matters of mission, were trained to a high standard, and were not bound to the common prayer of the older orders, so that they could go where they were needed. They founded schools and colleges across Europe, acted as confessors and advisers, and became missionaries to Asia, Africa, and the Americas. Ignatius's *Spiritual Exercises* became a widely used guide to prayer. Other communities included the Capuchins, a reform of the Franciscans, and the Ursulines, founded by Angela Merici for the education of girls. The Spanish Carmelites Teresa of Ávila and John of the Cross reformed their order and wrote classics of the spiritual life. Philip Neri in Rome, Charles Borromeo in Milan, and, in France in the seventeenth century, Francis de Sales and Vincent de [Paul](/historical-figures-and-councils/paul-the-apostle/) were leaders in the pastoral and charitable work of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Many of these are venerated as saints.[^macculloch-reformation]
 
 ### The Council of Trent
 
@@ -95,7 +95,6 @@ Catholics and Protestants agree that Trent shaped Catholic teaching and discipli
 
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Primary texts**
 
@@ -117,7 +116,6 @@ Catholics and Protestants agree that Trent shaped Catholic teaching and discipli
 - Second Vatican Council. Unitatis Redintegratio (Decree on Ecumenism, 1964).
 
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. Allen Lane, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^trent-waterworth]: Council of Trent. The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive).
 [^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
 [^cathen-tametsi]: Meehan, Andrew. [Tametsi](https://www.newadvent.org/cathen/14441b.htm). *The Catholic Encyclopedia*, vol. 14. New York: Robert Appleton, 1912.

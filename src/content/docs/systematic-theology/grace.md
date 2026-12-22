@@ -36,7 +36,7 @@ The tradition has developed a number of terms, which different churches use in d
 
 - **Common grace and saving grace.** Some traditions, especially the [Reformed](/denominations-and-traditions/reformed-christianity/), distinguish the grace by which God gives good gifts to all people, such as rain, order, and conscience, from the grace that saves.
 - **Prevenient grace.** Grace that comes before and prepares the human will for faith. It is taught in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) theology and in other traditions, though the term is used differently. In Wesleyan thought, prevenient grace is given to everyone and enables a free response, while in Reformed thought a similar idea is expressed by effectual calling.
-- **Operating and cooperating grace.** Augustine distinguished the grace that works to heal and move the will from the grace that works with the willing person. The distinction passed into medieval Western theology.[^odcc]
+- **Operating and cooperating grace.** Augustine distinguished the grace by which God operates that we may will from the grace by which, when we will, he cooperates with the willing person. Aquinas took up the distinction, dividing grace into operating and cooperating.[^aquinas-summa]
 - **Actual and habitual (sanctifying) grace.** Catholic theology distinguishes God's help in particular acts from the abiding gift of grace in the soul that makes the person holy and pleasing to God.
 - **Irresistible, resistible, and sufficient grace.** These terms are used in debates over whether human beings can reject the grace that God gives.
 - **Means of grace.** The channels God uses to give grace, such as the word, prayer, baptism, and the Lord's Supper. Traditions differ on how many there are and how they work.
@@ -73,13 +73,13 @@ Most traditions teach that grace is given through the life of the church, in the
 
 **The Bible and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles (non-Jews). The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and Latin writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
 
-**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd][^odcc]
+**The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa][^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, among them Anselm, Peter Lombard, Thomas Aquinas, and Duns Scotus, discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa]
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord][^erickson-ct]
 
-**The modern period.** Karl Barth treated grace as the free act of God in Christ, and Karl Rahner as God's self-communication. In the twentieth century, ecumenical dialogues, notably on justification, have brought the churches closer on many points. Pentecostal and global Christianity have expanded the understanding of grace in experience and community.[^odcc]
+**The modern period.** Karl Barth affirmed that God gives himself to humankind in unconditional freedom and grace.[^britannica-barth] In the twentieth century, ecumenical dialogue on justification, notably between Lutherans and Catholics, reached a consensus in basic truths of the doctrine of justification.[^jddj-pccu]
 
 ## Key Scripture References
 
@@ -123,7 +123,6 @@ All the major traditions agree that salvation and everything good in the Christi
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
@@ -134,8 +133,8 @@ All the major traditions agree that salvation and everything good in the Christi
 - Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 - Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+- Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
@@ -146,3 +145,4 @@ All the major traditions agree that salvation and everything good in the Christi
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)

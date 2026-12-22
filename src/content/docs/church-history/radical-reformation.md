@@ -22,7 +22,7 @@ Williams distinguished three main groups.[^williams-radical]
 
 **Spiritualists.** These writers stressed the inward work of the Holy Spirit in the believer over the authority of outward forms, whether of the church, its sacraments, or even the written text of [Scripture](/systematic-theology/scripture-and-its-authority/). Among them were Andreas Bodenstein von Karlstadt, an early colleague and later opponent of Luther at Wittenberg, Caspar Schwenckfeld, a nobleman of Silesia, and Sebastian Franck. They did not all separate from the existing churches, and followers of Schwenckfeld formed small groups that lasted for generations.[^williams-radical][^goertz-anabaptists] Their emphasis on the Spirit is one root of later movements that speak of an "inner light" or of a direct guidance of the Spirit, such as the Quakers, a connection that historians treat with caution.[^williams-radical]
 
-**Evangelical rationalists.** Williams used this term for thinkers who applied reason to the Bible and arrived at views that the main churches regarded as heretical, above all the denial of the doctrine of the [Trinity](/systematic-theology/trinity/) and of the full divinity of Christ. They include Michael Servetus, who was burned at Geneva in 1553, as told in [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/), and the Italian-born Fausto Sozzini (Faustus Socinus), whose followers in Poland, the Polish Brethren, issued the Racovian Catechism in 1605. The Polish Brethren were driven from Poland in the middle of the seventeenth century, and their ideas passed to later Unitarian thought.[^williams-radical][^odcc] Historians today often say that these thinkers belong in a history of anti-Trinitarianism more than in a history of the Anabaptists, and most Anabaptists affirmed the doctrine of the Trinity and the creeds of the early church, though some, notably the followers of Melchior Hoffman, held views of Christ's flesh that departed from them; see Creeds of the Early Church.[^goertz-anabaptists]
+**Evangelical rationalists.** Williams used this term for thinkers who applied reason to the Bible and arrived at views that the main churches regarded as heretical, above all the denial of the doctrine of the [Trinity](/systematic-theology/trinity/) and of the full divinity of Christ. They include Michael Servetus, who was burned at Geneva in 1553, as told in [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/), and the Italian-born Fausto Sozzini (Faustus Socinus), whose followers in Poland, the Polish Brethren, issued the Racovian Catechism in 1605. The Polish Brethren were driven from Poland in the middle of the seventeenth century, and their ideas passed to later Unitarian thought.[^williams-radical] Historians today often say that these thinkers belong in a history of anti-Trinitarianism more than in a history of the Anabaptists, and most Anabaptists affirmed the doctrine of the Trinity and the creeds of the early church, though some, notably the followers of Melchior Hoffman, held views of Christ's flesh that departed from them; see Creeds of the Early Church.[^goertz-anabaptists]
 
 ### Shared convictions
 
@@ -114,7 +114,6 @@ Historians agree that these movements wanted a more thorough reform than the mai
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
@@ -133,6 +132,5 @@ Historians agree that these movements wanted a more thorough reform than the mai
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^gordon-swiss]: Gordon, Bruce. *The Swiss Reformation*. Manchester: Manchester University Press, 2002.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^lwf-mennonite-dialogue]: Lutheran World Federation. [Lutheran-Mennonite dialogue](https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue).
 [^anabaptistworld-swiss]: Anabaptist World. [Swiss forgive, don't forget](https://anabaptistworld.org/swiss-forgive-dont-forget/).

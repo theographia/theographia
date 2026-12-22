@@ -94,15 +94,15 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 
 ## Historical Context
 
-**The Bible and Judaism.** The Hebrew Bible knows the seriousness of sin and the possibility of forgiveness through repentance and sacrifice, and it uses the account of Genesis 3 in a limited way. Jewish thought developed the idea of two impulses in the human heart, the inclination to good and the inclination to evil, which a person must master, and it does not teach that guilt is inherited from Adam. The New Testament proclaims that in Christ God has dealt with sin, and [Paul's letters](/biblical-studies/pauline-letters/) connect sin with Adam and Christ with the new humanity.[^odcc]
+**Judaism.** Rabbinic thought speaks of two inclinations in the human being: *yetzer hara*, the inclination to evil, and *yetzer hatov*, the inclination to good; the evil inclination, a drive toward pleasure, property, and security, must be controlled and channelled by the good inclination.[^myjewishlearning-good-inclination] A Reconstructionist presentation of Jewish teaching states that the tradition does not understand human imperfection as the result of an original sin of Adam and Eve, and it stresses repentance and atonement.[^reconstructing-judaism-sin]
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** Early Christian writers stressed free will and moral responsibility against Gnostic teachers who held that human beings are determined by their nature. Several writers taught that Adam's sin brought death and weakness on the human race. Augustine, in the early fifth century, in his dispute with Pelagius, taught that human beings inherit both the punishment and the guilt of Adam's sin and that the will cannot turn to God without grace. Pelagius was understood to teach that human beings can avoid sin by their own power. The councils and the churches rejected Pelagianism, as described in the article on [Grace](/systematic-theology/grace/). Many of the Eastern Fathers wrote of the effects of the fall as mortality and weakness, and not of inherited guilt.[^kelly-ecd][^pelikan-ct1]
 
-**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa][^odcc]
+**The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The Fourth Lateran Council (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa]
 
 **The Reformation.** Luther and [Calvin](/historical-figures-and-councils/john-calvin/) taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed Synod of Dort (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord][^schaff-creeds3]
 
-**The modern period.** Enlightenment optimism about human nature challenged the doctrine, and twentieth-century experience of war, genocide, and oppression led many theologians to take it up again. Niebuhr, Barth, Tillich, and others restated it, and Catholic and liberation theologians stressed its social dimension.[^odcc]
+**The modern period.** Neo-orthodoxy arose when the carnage of the First World War belied the exuberant optimism of liberal Christianity. Its leaders, including Karl Barth, Reinhold Niebuhr, and Paul Tillich, wrote again of the Fall of humanity and original sin, describing sin as the violation of persons in contrast to God's love in Jesus for sinners; Niebuhr and other North American neo-orthodox theologians examined political and economic institutions from a Christian viewpoint.[^britannica-neoorthodoxy]
 
 ## Key Scripture References
 
@@ -149,20 +149,27 @@ The major traditions agree that all human beings sin, that sin has damaged human
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 
+**Also cited in the notes**
+
+- Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
+- My Jewish Learning. [The Birth of the Good Inclination](https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/).
+- Reconstructing Judaism. [Sin and Forgiveness](https://www.reconstructingjudaism.org/article/sin-and-forgiveness/).
+
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+[^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
+[^myjewishlearning-good-inclination]: My Jewish Learning. [The Birth of the Good Inclination](https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/).
+[^reconstructing-judaism-sin]: Reconstructing Judaism. [Sin and Forgiveness](https://www.reconstructingjudaism.org/article/sin-and-forgiveness/).

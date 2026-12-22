@@ -50,9 +50,9 @@ The American and French revolutions changed the relation of church and state. Th
 
 ### Catholic developments
 
-The Catholic Church lost much of its political power in Europe in the age of revolution. Pope Pius IX lost the Papal States to the new Italian kingdom in 1870, and the First Vatican Council, held in 1869 and 1870, defined the authority of the pope, including the teaching that the pope is infallible when he speaks ex cathedra, that is, when he defines a doctrine of faith or morals for the whole church under certain conditions. The nineteenth century also saw a Catholic revival of devotion and the founding of many new missionary and teaching orders. Catholic social teaching began with Pope Leo XIII's encyclical *Rerum Novarum* (1891), on the condition of workers.[^odcc]
+Pope Pius IX lost Rome and the remaining Papal States to the Italian kingdom in 1870.[^cathen-pius-ix] Pope Leo XIII's encyclical *Rerum Novarum* (1891) addressed the condition of workers and the rights and duties of capital and labor.[^vatican-rerum-novarum]
 
-The Second Vatican Council (1962-1965), called by Pope John XXIII, was a major event of Catholic life in the twentieth century. It allowed the Mass to be celebrated in the local languages, encouraged the reading of Scripture, as in the Constitution on Divine Revelation, *Dei Verbum*, and the active part of the laity in the church, and affirmed religious liberty. Its Decree on Ecumenism, *Unitatis Redintegratio*, encouraged dialogue with other Christians, and the council's declaration *Nostra Aetate* changed the church's way of speaking about the Jews and other religions. The interpretation of the council, and the pace of change after it, has been a subject of continuing debate among Catholics.[^odcc]
+The Second Vatican Council (1962-1965), opened by Pope John XXIII, was a major event of Catholic life in the twentieth century. Its Constitution on Divine Revelation, *Dei Verbum*, treated Scripture and tradition;[^dei-verbum] its Decree on Ecumenism, *Unitatis Redintegratio*, encouraged dialogue with other Christians;[^unitatis-redintegratio] *Dignitatis Humanae* affirmed the right to religious freedom; and *Nostra Aetate* changed the church's way of speaking about the Jews and other religions.[^vatican-nostra-aetate-note]
 
 ### The Orthodox churches
 
@@ -112,7 +112,9 @@ Historians agree that the period brought the loss of Christianity's legal domina
 
 - González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Catholic Encyclopedia. [*Pope Pius IX*](https://www.newadvent.org/cathen/12134b.htm).
+- Leo XIII. [*Rerum Novarum*](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html).
+- Dicastery for the Doctrine of the Faith. [*A Journey of Hope: Sixty Years of Nostra Aetate*](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html).
 
 **Evangelicalism, missions, and world Christianity**
 
@@ -131,4 +133,8 @@ Historians agree that the period brought the loss of Christianity's legal domina
 
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^bebbington-evangelicalism]: Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. Routledge, 1993.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^cathen-pius-ix]: Catholic Encyclopedia. *Pope Pius IX*. https://www.newadvent.org/cathen/12134b.htm
+[^vatican-rerum-novarum]: Leo XIII. *Rerum Novarum*. https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html
+[^dei-verbum]: Second Vatican Council. *Dei Verbum*. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
+[^unitatis-redintegratio]: Second Vatican Council. *Unitatis Redintegratio*. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html
+[^vatican-nostra-aetate-note]: Dicastery for the Doctrine of the Faith. *A Journey of Hope: Sixty Years of Nostra Aetate*. https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html

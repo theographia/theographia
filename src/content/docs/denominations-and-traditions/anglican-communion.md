@@ -12,7 +12,7 @@ The Anglican Communion holds [Catholic](/denominations-and-traditions/catholic-c
 
 ### What the communion is
 
-The Anglican Communion is not one church under one governing body. It is a fellowship of autonomous churches, called provinces, each governing itself, which are in "communion" with one another and with the see of Canterbury, which has traditionally meant that they recognize one another's baptisms, ordained ministers, and members, though in recent decades that recognition has been strained or withdrawn in some cases. The provinces include the Church of England, the Episcopal Church in the United States, the Anglican Church of Canada, and large churches in Africa, Asia, Latin America, and the Pacific. The word "Anglican" comes from the medieval Latin name for the English church, and the Anglican churches outside England use other names, among them "Episcopal" in the United States and Scotland.[^odcc][^sykes-anglicanism]
+The Anglican Communion is not one church under one governing body. It is a fellowship of autonomous churches, called provinces, each governing itself, which are in "communion" with one another and with the see of Canterbury, which has traditionally meant that they recognize one another's baptisms, ordained ministers, and members, though in recent decades that recognition has been strained or withdrawn in some cases. The provinces include the Church of England, the Episcopal Church in the United States, the Anglican Church of Canada, and large churches in Africa, Asia, Latin America, and the Pacific. The word "Anglican" comes from the medieval Latin name for the English church, and the Anglican churches outside England use other names, among them "Episcopal" in the United States and Scotland.[^sykes-anglicanism]
 
 The Archbishop of Canterbury is the senior bishop of the Church of England and, by custom, the first among the bishops of the communion. The office carries no jurisdiction in the other provinces. The communion has been held together by what Anglicans call the "instruments of communion": the Archbishop of Canterbury, the Lambeth Conference of bishops, which has met roughly every ten years since 1867, the Anglican Consultative Council, which includes bishops, clergy, and lay members, and the Primates' Meeting of the senior bishop of each province. These bodies advise and persuade, and they cannot make laws for the provinces.[^sykes-anglicanism]
 
@@ -50,7 +50,7 @@ Anglican churches are governed by bishops, with priests (also called presbyters)
 >
 > Titus 1:5 (BSB)
 
-The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it. The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^odcc][^unitatis-redintegratio]
+The Catholic Church has judged Anglican ordinations to be invalid, a judgment stated by Pope Leo XIII in 1896, and Anglicans have not accepted it. The Orthodox churches have not been of one mind. Since the Second Vatican Council the Catholic Church has spoken of the Anglican Communion as holding a special place among the communities that arose in the West.[^unitatis-redintegratio]
 
 ## Historical Context
 
@@ -113,10 +113,6 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 - Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 - Hastings, Adrian. *The Church in Africa, 1450-1950*. Oxford: Clarendon Press, 1996.
 
-**Reference**
-
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
-
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
@@ -136,7 +132,6 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 [^cummings-bcp]: Cummings, Brian, ed. *The Book of Common Prayer: The Texts of 1549, 1559, and 1662*. Oxford: Oxford University Press, 2011.
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
 [^unitatis-redintegratio]: *Unitatis Redintegratio* (Decree on Ecumenism), Second Vatican Council, 1964.
 [^haigh-english]: Haigh, Christopher. *English Reformations: Religion, Politics, and Society under the Tudors*. Oxford: Clarendon Press, 1993.
 [^duffy-altars]: Duffy, Eamon. *The Stripping of the Altars: Traditional Religion in England, c. 1400-c. 1580*. New Haven: Yale University Press, 1992.

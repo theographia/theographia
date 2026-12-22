@@ -18,8 +18,8 @@ This article gives an overview of the books, the history of their reception, and
 
 Three terms are used, and they do not mean the same thing to everyone.
 
-- **Deuterocanonical** is the Catholic term. It does not mean "less inspired." It records that these books were questioned in some places before [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a whole settled the matter, and it is used in contrast with the **protocanonical** books, which are those accepted from the beginning by Jews and Christians alike.[^odcc]
-- **Apocrypha** is the term used in most Protestant churches for the same books. In early Christian use the word could mean books that were hidden, secret, or spurious, and it was applied to heretical writings. In Protestant usage it generally refers to the books of the Greek and Latin Old Testaments that are not in the Hebrew Bible, and carries the sense of books that are good to read but not Scripture. The Reformers did not give the books the dismissive sense that the word has acquired.[^odcc]
+- **Deuterocanonical** is the Catholic term. It does not mean "less inspired." It records that these books were questioned in some places before [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a whole settled the matter, and it is used in contrast with the **protocanonical** books, the books whose place was not similarly questioned.[^cathen-scripture]
+- **Apocrypha** is the term used in most Protestant churches for the same books.[^cathen-scripture]
 - **Pseudepigrapha** is a different category. It names a large body of Jewish writings, such as 1 Enoch and Jubilees, that were attributed to ancient figures and that are not in any of the standard canons, except that the Ethiopian Orthodox Tewahedo Church receives Enoch and Jubilees. The Orthodox churches also use the term *anagignoskomena*, "things read," for some of the books discussed here.
 
 ### What the books are
@@ -74,13 +74,13 @@ Augustine and the church of North Africa took a different course. Augustine coun
 
 ### The sixteenth century and after
 
-The question became a point of dispute in [the Reformation](/church-history/protestant-reformation/). [Martin Luther](/historical-figures-and-councils/martin-luther/) placed the books in a separate section of his German Bible, described as not equal to Holy Scripture but good and useful to read. [Reformed](/denominations-and-traditions/reformed-christianity/) and [Anglican](/denominations-and-traditions/anglican-communion/) churches followed a similar course, and the Anglican Articles of Religion and the Westminster Confession state the position in their own words: the Anglican Articles say that the church reads these books for example of life and instruction of manners but does not use them to establish doctrine, a thought that echoes Jerome, and the Westminster Confession holds that they are not of divine inspiration, are not part of the canon, and have no authority in the church other than that of human writings. Protestant Bibles in English usually printed the Apocrypha, in a separate section, for several centuries, and in the early nineteenth century Bible societies stopped printing them in most editions. The Catholic Church answered at the Council of Trent, in the fourth session of 8 April 1546, which listed the books it received as sacred and canonical, including the deuterocanonical books, and pronounced a penalty on those who did not accept them. The decree is described in [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/), and the Protestant side in Protestant Reformation. The First Vatican Council in 1870 repeated the list.[^trent-waterworth][^odcc]
+The question became a point of dispute in [the Reformation](/church-history/protestant-reformation/). [Martin Luther](/historical-figures-and-councils/martin-luther/) placed the books in a separate section of his German Bible, described as not equal to Holy Scripture but good and useful to read. [Reformed](/denominations-and-traditions/reformed-christianity/) and [Anglican](/denominations-and-traditions/anglican-communion/) churches followed a similar course, and the Anglican Articles of Religion and the Westminster Confession state the position in their own words: the Anglican Articles say that the church reads these books for example of life and instruction of manners but does not use them to establish doctrine, a thought that echoes Jerome, and the Westminster Confession holds that they are not of divine inspiration, are not part of the canon, and have no authority in the church other than that of human writings. Protestant Bibles in English usually printed the Apocrypha, in a separate section, for several centuries, and in the early nineteenth century Bible societies stopped printing them in most editions. The Catholic Church answered at the Council of Trent, in the fourth session of 8 April 1546, which listed the books it received as sacred and canonical, including the deuterocanonical books, and pronounced a penalty on those who did not accept them. The decree is described in [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/), and the Protestant side in Protestant Reformation. The First Vatican Council in 1870 repeated the list.[^trent-waterworth]
 
 ### The churches today
 
 - **Catholic Church.** The forty-six books of the Old Testament, including the deuterocanonical books, are received as inspired and are read in the liturgy. Catholics teach that the church defined the canon, as stated at Trent.
-- **Orthodox churches.** The books are received in the Greek Old Testament and used in worship. The lists vary, and Orthodox writers have differed on whether the books stand in all respects on the same level as the rest of the Old Testament.[^odcc]
-- **Anglican and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches.** The books are set apart from the canon but are read, and Anglican lectionaries have included readings from them.[^odcc]
+- **Orthodox churches.** The Greek Orthodox Archdiocese counts forty-nine Old Testament books, and Scripture is read at every service of worship.[^goarch-teachings]
+- **Anglican churches.** The Articles of Religion set these books apart from the canonical books while providing that the church reads them for example of life and instruction of manners, not to establish doctrine.[^cofe-articles-religion]
 - **Reformed, [Baptist](/denominations-and-traditions/baptist-traditions/), and most other Protestant churches.** The books are not Scripture and are not used for doctrine. Some Protestants read them for historical and devotional value and others do not read them at all.
 - **Ecumenical and scholarly use.** Many Bibles for general use, among them the New Revised Standard Version and its successors, are published in editions that include the books, and scholars of every tradition use them as evidence for the history of Judaism and the background of the New Testament.
 
@@ -140,7 +140,9 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 
 **Reference**
 
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
+- Greek Orthodox Archdiocese of America. [*Teachings of the Orthodox Church*](https://www.goarch.org/-/teachings-of-the-orthodox-church).
+- Church of England. [*Articles of Religion*](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
 - Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
 
 **Translation used**
@@ -152,7 +154,6 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
 - Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
 
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^harrington-apocrypha]: Harrington, Daniel J. *Invitation to the Apocrypha*. Eerdmans, 1999.
 [^desilva-apocrypha]: deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. Baker Academic, 2018.
 [^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
@@ -161,3 +162,6 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 [^athanasius-letter39]: Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
 [^jerome-prefaces]: Jerome. Prefaces to the books of the Vulgate (Nicene and Post-Nicene Fathers, 2nd series, vol. 6; Christian Classics Ethereal Library).
 [^trent-waterworth]: Council of Trent. The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive).
+[^cathen-scripture]: Catholic Encyclopedia. *Scripture*. https://www.newadvent.org/cathen/13635b.htm
+[^goarch-teachings]: Greek Orthodox Archdiocese of America. *Teachings of the Orthodox Church*. https://www.goarch.org/-/teachings-of-the-orthodox-church
+[^cofe-articles-religion]: Church of England. *Articles of Religion*. https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion
