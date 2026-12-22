@@ -6,7 +6,7 @@ id: "THG-0610"
 
 ## Quick Summary
 
-Imagine a condemned prisoner writing seven short letters while soldiers march him across Asia Minor toward Rome. The letters urge Christians to hold together, warn against teachers who deny that Christ truly suffered, and beg the churches not to rescue him from the death he expects. Ignatius of Antioch (died about 107-110, by traditional dating) was a bishop of Antioch in Syria and one of the earliest Christian writers after the [New Testament](/biblical-studies/new-testament/). His seven letters, written on his journey to Roman execution, are the main evidence for his life and thought.
+Imagine a condemned prisoner writing seven short letters while soldiers march him across Asia Minor toward Rome. The letters urge Christians to hold together, warn against teachers who deny that Christ truly suffered, and one begs the Roman church not to rescue him from the death he expects. Ignatius of Antioch (died about 107-110, by traditional dating) was a bishop of Antioch in Syria and one of the earliest Christian writers after the [New Testament](/biblical-studies/new-testament/). His seven letters, written on his journey to Roman execution, are the main evidence for his life and thought.
 
 Ignatius is the earliest Christian writer to use the phrase "the Catholic Church," and his letters are a central witness to early Christian teaching on bishops, the [Eucharist](/systematic-theology/sacraments-and-ordinances/), and martyrdom. [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox Christians honor him as a bishop and martyr; [Protestants](/denominations-and-traditions/protestant-christianity/) value him as an early witness, while historians debate the date and authenticity of the letters and how far they describe the churches of his time. This article builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) and presents his letters, their setting, and their reception.[^anf1][^odcc][^brent-ignatius]
 
@@ -28,7 +28,7 @@ This is the earliest clear evidence for a single bishop presiding over a city ch
 >
 > 1 Corinthians 1:10 (BSB)
 
-The Catholic Church (Catholicism), the Orthodox churches, and other episcopal churches have appealed to Ignatius in support of the office of bishop and of apostolic succession, while many Protestants read him as evidence for early oversight without treating his model as binding. His phrase "the Catholic Church" means the whole church gathered around Christ, not the later institutional papacy, and it should not be read anachronistically.[^anf1][^odcc][^chadwick-early][^brent-ignatius]
+The Catholic Church (Catholicism), the Orthodox churches, and other episcopal churches have appealed to Ignatius in support of the office of bishop and of apostolic succession, while many Protestants read him as evidence for early oversight without treating his model as binding. His phrase "the Catholic Church" means the whole church gathered around Christ, not the later institutional papacy, and it should not be read anachronistically. Catholics also cite his greeting to the Roman church as one that "presides" in love; others read this as honor or charity rather than jurisdiction.[^anf1][^odcc][^chadwick-early][^brent-ignatius]
 
 ### The Eucharist, the flesh of Christ, and docetism
 
@@ -44,7 +44,7 @@ Historians are careful not to read later medieval or [Reformation](/church-histo
 
 ### Martyrdom and the imitation of Christ
 
-Ignatius understood his coming death as a share in Christ's passion and a way of becoming fully a disciple. He asks the Roman Christians not to intervene, and he uses striking images of his own body as grain that must be ground so that it may become pure bread. His language expresses intense desire for martyrdom, though he does not court death for its own sake; he sees it as the completion of his witness to Christ. The image echoes Jesus's saying that a grain of wheat must fall into the ground and die:
+Ignatius understood his coming death as a share in Christ's passion and a way of becoming fully a disciple. He asks the Roman Christians not to intervene, and he uses striking images of his own body as grain that must be ground so that it may become pure bread. His language expresses intense desire for martyrdom, though he does not court death for its own sake; he sees it as the completion of his witness to Christ. Readers may compare Jesus's saying that a grain of wheat must fall into the ground and die:
 
 "Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit" (John 12:24, BSB). Ignatius expects to be thrown to wild beasts in Rome, and he writes that he is "the wheat of God, and let me be ground by the teeth of the wild beasts, that I may be found the pure bread of Christ" (Romans 4).[^anf1]
 
@@ -52,7 +52,7 @@ His attitude has divided readers. Admirers see a pastor who gave his life freely
 
 ### Judaism, the Lord's Day, and other disputes
 
-Ignatius also warns the Magnesians and Philadelphians against adopting Jewish practices as required for Christians, describing those who had lived in the "ancient order of things" as having come to a new hope. His sharp language reflects a church still close to the synagogue; the letters do not describe a complete break with Jewish Scripture.[^anf1][^chc1][^brent-ignatius]
+Ignatius also warns the Magnesians and Philadelphians against adopting Jewish practices as required for Christians, describing those who had lived in the "ancient order of things" as having come to a new hope, no longer observing the Sabbath but living by the Lord's Day (Magnesians 9). His sharp language reflects a church still close to the synagogue; the letters do not describe a complete break with Jewish Scripture.[^anf1][^chc1][^brent-ignatius]
 
 His letters show a network of congregations in Asia Minor and Syria, linked by messengers and letters, gathered around a bishop and the Eucharist, and facing disagreement over how to live the faith in a non-Christian empire. He is not a source for a later hierarchy of cardinal, archbishop, and pope.[^odcc][^chadwick-early]
 
@@ -66,7 +66,7 @@ Persecution in this period was local and sporadic rather than a sustained empire
 
 ### The journey and the letters
 
-Under a guard of soldiers, Ignatius traveled overland through Asia Minor. He passed through Philadelphia and reached Smyrna, where the bishop Polycarp received him. There he wrote to the churches of Ephesus, Magnesia, and Tralles, and to the church at Rome, to which he was being taken. From Troas he wrote to the churches of Philadelphia and Smyrna and to Polycarp personally. He then sailed to Neapolis and passed through Philippi; Polycarp's later letter to the Philippians mentions Ignatius and asks for copies of his letters.[^anf1][^odcc][^chadwick-early]
+Under a guard of soldiers, Ignatius traveled overland through Asia Minor. He passed through Philadelphia and reached Smyrna, where the bishop Polycarp received him. There he wrote to the churches of Ephesus, Magnesia, and Tralles, and to the church at Rome, to which he was being taken. From Troas he wrote to the churches of Philadelphia and Smyrna and to Polycarp personally. He then sailed to Neapolis and passed through Philippi; Polycarp's later letter to the Philippians mentions Ignatius and says that it sends the Philippians the copies of his letters they had requested.[^anf1][^odcc][^chadwick-early]
 
 The chronology is not fixed. Most scholars place the letters in the reign of Trajan, around 107-110, while some prefer another date in the first two decades of the second century; a minority argues for a much later date, even the 140s, and a few question the authenticity of the collection. The traditional date rests on Eusebius and on the fit with the period, not on a dated record of his death.[^odcc][^brent-ignatius][^chc1]
 
@@ -81,7 +81,7 @@ In the sixteenth century the authenticity of the letters became part of Reformat
 The passages below are central to the themes of Ignatius's letters.
 
 - **John 6:53-56.** The eating of the Son of Man's flesh and blood, which Ignatius connects with the Eucharist.
-- **John 12:24.** The grain of wheat that dies and bears fruit, echoed in Ignatius's image of himself as wheat ground by beasts.
+- **John 12:24.** The grain of wheat that dies and bears fruit, comparable to Ignatius's image of himself as wheat ground by beasts.
 - **1 Corinthians 1:10.** Paul's appeal for unity, which Ignatius echoes when urging the Ephesians to be united with their bishop.
 - **1 John 4:2-3.** The test of spirits by confessing that Jesus Christ has come in the flesh, a text often cited alongside Ignatius's anti-docetic teaching.
 
