@@ -3607,5 +3607,25 @@
 		"url": "https://gedsh.bethmardutho.org/Armenian-Christianity-Syriac-contacts-with",
 		"expect": "Gorgias Encyclopedic Dictionary",
 		"note": "Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22."
+	},
+	{
+		"id": "mcguckin-eastern",
+		"kind": "book",
+		"who": "McGuckin, John Anthony",
+		"title": "The Eastern Orthodox Church: A New History",
+		"publisher": "Yale University Press",
+		"year": "2020",
+		"isbn": "9780300218763",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "denysenko-orthodox",
+		"kind": "online",
+		"who": "Denysenko, Nicholas",
+		"title": "Orthodox Christianity: The Basics (Routledge, 2026)",
+		"url": "https://doi.org/10.4324/9781003433217",
+		"expect": "",
+		"skipUrlCheck": true,
+		"note": "A book, ISBN 9781032559780; not in Open Library, so entered by its DOI, which Crossref lists. In Jonathan's Calibre library; passages read 2026-12-22."
 	}
 ]

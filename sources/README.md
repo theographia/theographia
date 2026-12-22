@@ -163,6 +163,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | mcgrath-reformation-thought | McGrath, Alister E. | *Reformation Thought: An Introduction* | Wiley-Blackwell | 2012 | 9780470672815 | 4th edition. In Jonathan's Calibre library; passages read 2026-12-22. |
 | hawthorne-dpl | Hawthorne, Gerald F., Ralph P. Martin, and Daniel G. Reid, eds. | *Dictionary of Paul and His Letters* | InterVarsity Press | 1993 | 9780830817788 | First edition. In Jonathan's Calibre library; passages read 2026-12-22. |
 | vanhoozer-dtib | Vanhoozer, Kevin J., ed. | *Dictionary for Theological Interpretation of the Bible* | Baker Academic | 2005 | 9780801026942 | In Jonathan's Calibre library; passages read 2026-12-22. |
+| mcguckin-eastern | McGuckin, John Anthony | *The Eastern Orthodox Church: A New History* | Yale University Press | 2020 | 9780300218763 | In Jonathan's Calibre library; passages read 2026-12-22. |
 
 ## Online texts and documents
 
@@ -418,3 +419,4 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | scooch-armenian | Standing Conference of Oriental Orthodox Churches | The Armenian Church | http://www.scooch.org/member-churches/the-armenian-church/ | Joint body of Oriental Orthodox churches in America. Read 2026-12-22. |
 | gedsh-syriac-orthodox | Kiraz, George A. | Syriac Orthodox Church (Gorgias Encyclopedic Dictionary of the Syriac Heritage) | https://gedsh.bethmardutho.org/Syriac-Orthodox-Church | Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22. |
 | gedsh-armenian | Van Rompay, Lucas | Armenian Christianity, Syriac contacts with (Gorgias Encyclopedic Dictionary of the Syriac Heritage) | https://gedsh.bethmardutho.org/Armenian-Christianity-Syriac-contacts-with | Peer-edited reference work published by Beth Mardutho. Entry read 2026-12-22. |
+| denysenko-orthodox | Denysenko, Nicholas | Orthodox Christianity: The Basics (Routledge, 2026) | https://doi.org/10.4324/9781003433217 | A book, ISBN 9781032559780; not in Open Library, so entered by its DOI, which Crossref lists. In Jonathan's Calibre library; passages read 2026-12-22. |
