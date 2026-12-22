@@ -81,6 +81,14 @@ The last chapter of the Bible includes a warning against adding to or taking fro
 
 Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Scholars generally observe that similar warnings appear elsewhere in ancient literature, including in the Old Testament.
 
+### Disputed questions
+
+1. **When were the limits of the Hebrew canon settled?** Some scholars hold that they were settled before the time of Jesus, and others hold that the process continued into the first and second centuries AD; an older view that a council at Jamnia around AD 90 closed the canon is now widely doubted.
+2. **Did the church recognize the canon or give it its authority?** Many Protestants hold that the books are Scripture because they are God's word and that the church recognized them, while Catholic and Orthodox teaching holds that the church, guided by the Holy Spirit, discerned and defined which books are Scripture.
+3. **Which books belong in the Old Testament?** Protestants adopted the Hebrew canon, the Council of Trent listed the deuterocanonical books among the canonical books, Orthodox churches have a broader Old Testament whose extent varies, and the Ethiopian Orthodox Church has a larger canon still; the traditions differ, and this article does not call any of them correct or incorrect.
+4. **Why were some New Testament books disputed for a time?** Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation were disputed in some regions, and historians discuss how consistently the criteria of apostolic connection, agreement with the rule of faith, widespread use, and age were applied.
+5. **Does Revelation 22 close the canon?** Many readers take its warning to refer to the book of Revelation itself, while others see in it a principle that applies to the whole Bible.
+
 ## Historical Context
 
 **Second Temple Judaism.** By the first century, Jewish communities treated the Law and the Prophets and a number of other writings as sacred, though the exact boundaries were not fixed for all. The Dead Sea Scrolls include copies of many books later in the Hebrew Bible and other works such as 1 Enoch, and scholars debate how far this shows that different groups held different sets of Scripture.[^tov-tc]
