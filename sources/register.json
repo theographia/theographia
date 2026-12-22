@@ -2109,14 +2109,32 @@
 		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
 	},
 	{
-		"id": "bbc-wilberforce",
+		"id": "coffey-slave-trade",
 		"kind": "online",
-		"who": "Hochschild, Adam",
-		"title": "William Wilberforce: The Real Abolitionist? (BBC History)",
-		"url": "https://www.bbc.co.uk/history/british/abolition/william_wilberforce_article_01.shtml",
-		"expect": "A clumsy strategist",
-		"note": "Page text confirmed by script when added; the site now refuses scripted requests (HTTP 403), so the link is not checked automatically. Used only for his parliamentary tactics.",
-		"skipUrlCheck": true
+		"who": "Coffey, John",
+		"title": "Evangelicals, Slavery and the Slave Trade: From Whitefield to Wilberforce (Anvil 24.2, 2007)",
+		"url": "https://biblicalstudies.org.uk/pdf/anvil/24-2_097.pdf",
+		"note": "PDF; the relevant sections were read 2026-12-22."
+	},
+	{
+		"id": "parliament-abolishes",
+		"kind": "online",
+		"who": "UK Parliament",
+		"title": "Parliament abolishes the slave trade",
+		"url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/parliament-abolishes-the-slave-trade/",
+		"expect": "Grenville",
+		"skipUrlCheck": true,
+		"note": "Contents confirmed 2026-12-22. Site refuses the checking script (HTTP 403), so the link is not checked automatically."
+	},
+	{
+		"id": "parliament-wilberforce-case",
+		"kind": "online",
+		"who": "UK Parliament",
+		"title": "Wilberforce makes the case",
+		"url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/slavetrade/overview/wilberforce-makes-the-case/",
+		"expect": "1792",
+		"skipUrlCheck": true,
+		"note": "Only a search excerpt was seen (2026-12-22), covering the sentence about 1792. Site refuses the checking script (HTTP 403)."
 	},
 	{
 		"id": "hull-wilberforce",
