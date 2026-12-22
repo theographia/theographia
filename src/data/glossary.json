@@ -5332,5 +5332,40 @@
 		"match": [
 			"Andrew Walls"
 		]
+	},
+	{
+		"term": "Class meeting",
+		"definition": "In Methodism, a small group, traditionally of about a dozen people, that met weekly under a class leader for prayer, mutual support, and an account of each member's spiritual life.",
+		"article": "John Wesley",
+		"match": [
+			"class meeting",
+			"class meetings"
+		]
+	},
+	{
+		"term": "Christian perfection",
+		"definition": "John Wesley's teaching that God's grace can bring a believer in this life to perfect love of God and neighbour, excluding deliberate sin but not mistakes, ignorance, or temptation. Traditions differ on whether it is reached in a moment, by growth, or both.",
+		"article": "John Wesley",
+		"varies": true,
+		"match": [
+			"christian perfection",
+			"perfect love"
+		]
+	},
+	{
+		"term": "Field preaching",
+		"definition": "Preaching outdoors, in fields, streets, or marketplaces, rather than in a church building. George Whitefield and John Wesley made it the characteristic method of the eighteenth-century evangelical revival.",
+		"article": "John Wesley",
+		"match": [
+			"field preaching"
+		]
+	},
+	{
+		"term": "Connexion",
+		"definition": "In British Methodism, the whole network of Methodist societies, circuits, and preachers under the annual Conference; the spelling with an x is the traditional Methodist one.",
+		"article": "Wesleyan and Methodist Traditions",
+		"match": [
+			"connexion"
+		]
 	}
 ]

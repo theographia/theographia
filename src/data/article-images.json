@@ -530,5 +530,12 @@
 		"credit": "Thomas Cole; Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/90048"
+	},
+	"THG-0680": {
+		"file": "thg-0550.jpg",
+		"caption": "John Wesley, portrait after George Romney.",
+		"credit": "After George Romney",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:John_Wesley_by_George_Romney.jpg"
 	}
 }
