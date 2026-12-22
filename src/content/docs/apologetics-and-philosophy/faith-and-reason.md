@@ -1,0 +1,175 @@
+---
+title: Faith and Reason
+description: An introduction to faith and reason in Christian thought, covering what faith and reason mean, the biblical texts, the legacy of Augustine, Anselm, and Aquinas, the place of reason in Catholic, Orthodox, Protestant, and other traditions, and the debates over natural theology, sin, and modern science and criticism.
+id: "THG-0009"
+---
+
+## Quick Summary
+
+At the end of the Gospel of John, Thomas says that he will not believe unless he sees, and Jesus answers that those who have not seen and yet believe are blessed (John 20:29). The scene sets a question that every Christian tradition has faced: if faith trusts what is not seen, what work can reason do, and what does faith add that reason cannot supply?
+
+Faith and reason is the part of Christian thought that asks how the trust and beliefs of Christian faith relate to human reasoning, philosophy, evidence, and the sciences. "Faith" in Christian use means both trust in God and the content that is believed, and "reason" means both the human power to infer and judge and the disciplined work of philosophy and science. The questions debated include whether reason can know God apart from revelation, what faith adds to reason, how [sin](/systematic-theology/sin/) affects the mind, and how theology should use philosophy.
+
+Most Christian traditions hold that reason is a gift of God and that faith is not a blind leap. They differ on how far human reason can reach on its own and on whether philosophy is a help or a danger to theology. This article builds on [Christian Theology](/systematic-theology/christian-theology/) and [Natural Theology](/apologetics-and-philosophy/natural-theology/), and it is related to [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+
+## Core Concepts
+
+### What the question asks
+
+"Faith" and "reason" are used in more than one sense, and many disputes turn on which sense is meant.
+
+- **Faith as trust and as belief.** Christians use the word for personal trust in God and in Christ, for the belief that certain things are true, and for the teaching handed on in the church. Most traditions hold that these belong together: saving faith is not only agreement with statements but reliance on God, yet it is not without content.[^odcc]
+- **Reason as capacity and as method.** Reason is the human power to draw conclusions, weigh evidence, and judge arguments. It is also used for the disciplined use of that power in philosophy, the sciences, and historical study.
+
+The central issue is therefore not usually reason against faith. Most Christian thinkers treat reason as a gift of God and faith as a reasonable response to what God has made known. The dispute is about the order and reach of the two: what reason can know before faith, how faith and reason cooperate in theology, and whether reason has an independent authority by which revelation may be judged.
+
+### Biblical texts
+
+Two passages are commonly cited for the nature of faith. The letter to the Hebrews describes it as assurance and conviction:
+
+> Now faith is the assurance of what we hope for and the certainty of what we do not see.
+>
+> Hebrews 11:1 (BSB)
+
+The Gospel of John records the word of Jesus to the disciple who demanded sight:
+
+> Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.”
+>
+> John 20:29 (BSB)
+
+Other passages set faith and human wisdom in tension. Paul tells the Corinthians that he preached so that their faith would rest on God's power, and he warns them against the wisdom of this age:
+
+> so that your faith would not rest on men’s wisdom, but on God’s power.
+>
+> 1 Corinthians 2:5 (BSB)
+
+The letter to the Colossians contains a warning that is often cited in discussions of philosophy:
+
+> See to it that no one takes you captive through philosophy and empty deception, which are based on human tradition and the spiritual forces of the world rather than on Christ.
+>
+> Colossians 2:8 (BSB)
+
+Christians read these texts in different ways. Paul also reasoned in the synagogue and the marketplace with Jews and Greeks (Acts 17:2-4, 17:17), and the first letter of Peter tells believers to be ready to give a defense for their hope (1 Peter 3:15). Some readers take the warning in Colossians to target a particular deceptive philosophy, while others hear a general caution about fitting the faith to human systems. Passages such as Psalm 19 and Romans 1:19-20 are central to what can be known of God from creation. The Bible does not set out a single theory of faith and reason; the doctrine developed through later reflection.
+
+### Faith seeking understanding
+
+A phrase long used to sum up the task is "faith seeking understanding." It is associated with Anselm of Canterbury (eleventh century), who records in the preface to his *Proslogium* that he first gave the work the title *Faith Seeking Understanding* and wrote it as one who seeks to understand what he believes.[^anselm-proslogium] The work is a prayer as much as an argument and contains the argument later called the ontological argument. Some readers, among them Karl Barth, have held that the *Proslogium* is an act of faith seeking understanding and not natural theology from neutral ground.
+
+The idea is that faith is not the end of thinking but its beginning. The believer trusts God and what God has revealed, and then seeks a deeper grasp of it: what it means, how it fits together, and why it is true. [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/) had described understanding as sought within faith, and medieval teachers after Anselm made argument central to theology.[^odcc]
+
+### Reason in the traditions
+
+The main traditions agree that reason is a good gift of God and that faith and reason are not enemies by definition. They are not agreed on how the two are related.
+
+- **Catholic teaching.** Catholic theology gives reason a settled and positive place. Reason can know that God exists and something of his nature from created things, truths often called preambles to faith; revelation is still needed for the mysteries that reason cannot reach and so that the truths of reason can be known by all with certainty.[^ccc][^dei-verbum] Thomas Aquinas distinguished truths that reason can establish from truths known only by revelation, and held that sacred doctrine is needed even for the truths reason can reach, since few would reach them without error. Faith and reason are distinct, but both come from God, and truth cannot contradict truth.[^aquinas-summa][^odcc]
+- **Eastern Orthodox teaching.** Orthodox theologians teach that creation reveals God, but they are generally cautious about rational proofs of God's existence and give more weight to knowledge of God in prayer, worship, and the life of the church. The Eastern tradition stresses the apophatic approach: God in his essence is beyond all concepts and arguments, and he is known in his energies and in communion with him.[^ware-orthodox][^louth-eo] Orthodox writers have often used the philosophy of the Greek Fathers, so this caution is not a rejection of reason.
+- **Protestant teaching.** Protestant churches hold that Scripture is the final authority for faith and life and that reason is a good creature of God, but fallen and not an independent judge over Scripture.[^book-of-concord][^calvin-inst-wjk] [Martin Luther](/historical-figures-and-councils/martin-luther/) and [John Calvin](/historical-figures-and-councils/john-calvin/) used reason in their theology and valued it for ordinary life, while insisting that the knowledge of God and of salvation comes from God's Word. Many conservative [evangelicals](/denominations-and-traditions/protestant-christianity/) use arguments for God's existence in apologetics, while some Reformed and Lutheran theologians influenced by Barth are wary of natural theology.[^lohse-luther][^bavinck-rd1][^erickson-ct][^brunner-barth-nt]
+- **Anglican and Wesleyan traditions.** Anglican writers commonly name Scripture, tradition, and reason together as sources of authority, though they weight the three differently.[^sykes-anglicanism] John Wesley taught that Scripture is the supreme authority, read in the company of the church's teaching, reason, and experience; the phrase "Wesleyan quadrilateral" for these four was coined in the twentieth century, and Wesley himself gave Scripture the first place.[^collins-wesley]
+- **Other traditions.** [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic Christians share the affirmation of Scripture and add a strong emphasis on the guidance and experience of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). [Anabaptist](/denominations-and-traditions/anabaptist-traditions/) and other free-church traditions have stressed the practical following of Christ and the reading of Scripture in the community.
+
+### Models of the relation
+
+Several broad patterns recur in Christian and non-Christian discussions.
+
+- **Conflict.** Some critics hold that reason and science have made faith unnecessary, and some Christians have treated philosophy as a danger to the gospel. Most theologians regard this as a false picture of the whole relation, because each tradition also holds that faith seeks understanding and that reason is God's gift.
+- **Independence.** Some modern thinkers assign science and reason to questions of fact and religion to questions of value or meaning. Critics reply that Christianity makes claims about creation, history, and the resurrection, so it cannot be wholly separated from truth.
+- **Dialogue and integration.** Many Catholic, Orthodox, and Protestant theologians hold that faith and reason are distinct but work together: reason clarifies faith, answers objections, and helps to state doctrine, while faith heals and directs reason and opens it to truths beyond its natural reach. This has been the dominant pattern in Christian theology.[^odcc]
+
+### Disputed questions
+
+1. **Can reason establish that God exists?** Catholic teaching holds that reason can know God with certainty from created things, while Reformed and Orthodox thinkers are more cautious about what arguments can deliver. Philosophers, including Christian philosophers, disagree about whether the classical arguments are sound.[^ccc][^aquinas-summa]
+2. **Is faith a kind of knowledge?** Some traditions stress faith as trust and relationship, others stress the content that is believed and defend it rationally, and most hold that both belong together.
+3. **What does sin do to reason?** Catholic teaching commonly says that reason is wounded but not destroyed, while Reformed theology speaks more strongly of a darkened understanding that needs Scripture and grace.[^odcc]
+4. **What is the place of philosophy in theology?** Aquinas used the philosophy of Aristotle to state Christian doctrine, and many Catholic and Orthodox theologians have followed the Fathers in using Greek philosophy. Other theologians, among them Tertullian in the early church and Barth in the twentieth century, have been deeply wary of fitting the faith to an alien system.[^odcc][^brunner-barth-nt]
+5. **Can faith be reconciled with modern science and historical criticism?** Some see conflict, many Catholic and Protestant scholars accept the natural sciences and historical study while holding to the faith, and conservative Protestants have defended biblical inerrancy as a barrier to some critical conclusions.[^erickson-ct]
+6. **Should theology begin from faith or from ground shared with non-believers?** Anselm described theology as faith seeking understanding, while other thinkers begin from questions that believers and non-believers share. Both approaches claim support in the tradition, and the choice shapes how theology is written and taught.[^anselm-proslogium]
+
+### Where things stand
+
+Christians agree that reason is a gift of God, that faith is not a blind leap, and that faith seeks understanding, and the main traditions all make use of reason in theology and apologetics. They differ on how far unaided reason can reach toward God, on how faith and reason are ordered, on whether the classical arguments are sound, and on how sin affects the mind and will. The differences matter because they shape how each tradition reads Scripture, meets modern science and criticism, and speaks of God to a world that does not share its faith.
+
+## Historical Context
+
+**Greek philosophy and the early church.** Greek philosophers, among them Plato, Aristotle, and the Stoics, reasoned about the divine and the order of the world, and Christians met their work as the gospel spread through Greek-speaking cities. Some early writers, such as Justin Martyr, held that truth among the philosophers was a partial sharing in the divine Word, while others, such as Tertullian, were more wary. The [early church](/church-history/early-christianity-first-third-centuries/) nevertheless used philosophical language in its creeds and councils, and Augustine gave the West a lasting pattern of faith seeking understanding.[^kelly-ecd][^chadwick-early][^pelikan-ct1]
+
+**The [Middle Ages](/church-history/medieval-christianity/).** In the Latin West, monastic and cathedral schools gave way to universities in the twelfth and thirteenth centuries, and scholastic theology made reason a central tool of the discipline. Anselm and Aquinas are its best-known figures. In the Greek East, theology developed in monasteries and the liturgy, with writers such as Maximus the Confessor and John of Damascus, and later Gregory Palamas; the East kept its emphasis on the mystery of God and on knowledge through participation rather than proof.[^odcc][^ware-orthodox]
+
+**The Reformation and the early modern period.** In the sixteenth century, [Luther](/historical-figures-and-councils/martin-luther/) and Calvin challenged medieval teaching on salvation, the church, and the authority of Scripture, and the Protestant confessions placed reason under the authority of the Word. The Catholic Church answered at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/), and detailed confessional statements followed on all sides. In the seventeenth and eighteenth centuries many scientists and clergy saw the order of nature as evidence of a Creator, and natural theology flourished. It was also criticized: David Hume's *Dialogues Concerning Natural Religion* (1779) questioned the design argument and others, and Immanuel Kant's *Critique of Pure Reason* (1781) argued that the traditional arguments, including the ontological argument, cannot succeed.[^odcc]
+
+**The modern period.** The Enlightenment, historical criticism of the Bible, and the natural sciences raised new questions about revelation and authority. Friedrich Schleiermacher reorganized Protestant theology around Christian religious consciousness, and after Charles Darwin's *Origin of Species* (1859) the argument from adaptation was debated afresh.[^odcc][^macculloch-history] Conservative Protestants in the nineteenth and twentieth centuries developed defenses of the Bible's truth and reliability, including the doctrine of inerrancy, while liberal Protestants emphasized religious experience and historical study.[^erickson-ct] The First Vatican Council (1869-1870) taught that God can be known with certainty by the natural light of human reason from created things, and the Second Vatican Council's *Dei Verbum* (1965) set out the Catholic account of Scripture, tradition, and the teaching office and encouraged Catholic study of Scripture.[^dei-verbum][^ccc]
+
+**The twentieth century and after.** A notable Protestant rejection of natural theology came from Karl Barth. In 1934 Emil Brunner argued that there is a point of contact in human beings for God's word, and Barth replied in a pamphlet entitled *No!*, holding that natural theology puts human reason beside Christ as a source of the knowledge of God. The Barmen Declaration of the German Confessing Church, which Barth helped to draft that year, rejected the claim that there are other sources of God's revelation beside Jesus Christ.[^brunner-barth-nt][^odcc] Barth's *Church Dogmatics* nevertheless argued for a theology grounded in God's Word and reasoned at length within that confession. In the late twentieth century philosophy of religion and analytic philosophy became important fields for discussing arguments for and against belief in God.[^odcc][^macculloch-history]
+
+## Key Scripture References
+
+The passages below are among those most often cited in discussions of faith and reason.
+
+- **Hebrews 11:1.** Faith as the assurance of what is hoped for and the certainty of what is not seen.
+- **John 20:29.** Blessed are those who have not seen and yet believe.
+- **1 Corinthians 2:5.** Faith resting on God's power and not on human wisdom.
+- **Colossians 2:8.** A warning against philosophy and empty deception.
+- **1 Peter 3:15.** Readiness to give a defense for the hope that is in believers.
+- **Acts 17:16-34.** Paul reasons in Athens and speaks to philosophers.
+- **Romans 1:19-20.** What may be known of God from creation.
+
+## Related Articles
+
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Natural Theology](/apologetics-and-philosophy/natural-theology/)
+- [General and Special Revelation](/systematic-theology/general-and-special-revelation/)
+- [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+- [History of Christianity](/church-history/history-of-christianity/)
+
+## Selected Bibliography
+
+**Primary texts and Catholic and Orthodox teaching**
+
+- Anselm of Canterbury. *Proslogium*. Translated by Sidney Norton Deane. [Fordham University Internet Medieval Sourcebook](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp).
+- Thomas Aquinas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
+- Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
+- Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
+
+**History and reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. rev. Oxford: Oxford University Press, 2005.
+- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
+- MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
+
+**Systematic treatments**
+
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
+- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Minneapolis: Fortress Press, 1999.
+- Sykes, Stephen, John Booty, and Jonathan Knight, eds. *The Study of Anglicanism*, rev. ed. London: SPCK; Minneapolis: Fortress Press, 1998.
+- Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Nashville: Abingdon Press, 2007.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
+[^anselm-proslogium]: Anselm of Canterbury. *Proslogium*, preface. Translated by Sidney Norton Deane. Fordham University Internet Medieval Sourcebook.
+[^aquinas-summa]: Aquinas, Thomas. *Summa Theologica* (Christian Classics Ethereal Library).
+[^ccc]: Catholic Church. *Catechism of the Catholic Church* (Vatican website).
+[^dei-verbum]: Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965), section 6.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
+[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^lohse-luther]: Lohse, Bernhard. *Martin Luther's Theology: Its Historical and Systematic Development*. Fortress Press, 1999.
+[^bavinck-rd1]: Bavinck, Herman. *Reformed Dogmatics*, vol. 1: *Prolegomena*. Baker Academic, 2003.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^brunner-barth-nt]: Brunner, Emil, and Karl Barth. *Natural Theology: Comprising "Nature and Grace" by Emil Brunner and the Reply "No!" by Karl Barth*. Wipf & Stock, 2002.
+[^sykes-anglicanism]: Sykes, Stephen, John Booty, and Jonathan Knight, eds. *The Study of Anglicanism*, rev. ed. SPCK/Fortress Press, 1998.
+[^collins-wesley]: Collins, Kenneth J. *The Theology of John Wesley: Holy Love and the Way of Salvation*. Abingdon Press, 2007.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
