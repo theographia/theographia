@@ -117,7 +117,7 @@ The churches have organized the biblical covenants in several ways.
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christians were Jews who believed that Jesus was the Messiah. They understood his death and resurrection in the light of the covenants. As Gentiles (non-Jews) joined the church, the question of how they were related to the covenant with Abraham and the law of Moses became a pressing one, and [Paul's letters](/biblical-studies/pauline-letters/) are the main witness to it (see Pauline Letters).[^dunn-paul]
 
-**Later Judaism and Christianity.** Rabbinic Judaism, whose literature includes the Mishnah and the Talmud, understood the life of the Torah as the response to the covenant of Sinai, and circumcision and the Sabbath remain signs of the covenant.[^levenson-sinai] Christian writers of the second century and later, such as Justin Martyr and Irenaeus, wrote of the old and new covenants and of how they are related. In [the Reformation](/church-history/protestant-reformation/) and after, covenant became a central category in Reformed theology.
+**Later Judaism and Christianity.** Rabbinic Judaism, whose literature includes the Mishnah and the Talmud, understood the life of the Torah as the response to the covenant of Sinai, and circumcision and the Sabbath remain signs of the covenant.[^levenson-sinai] Christian writers of the second century and later, such as Justin Martyr and Irenaeus, wrote of the old and new covenants and of how they are related. In [the Reformation](/church-history/protestant-reformation/) and after, covenant became a central category in Reformed theology.[^anf1][^macculloch-reformation]
 
 ## Key Scripture References
 
@@ -178,6 +178,8 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 
 - Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
+- Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 
 [^jewish-study-bible]: Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. Oxford: Oxford University Press, 2014.
 [^dumbrell-covenant]: Dumbrell, William J. *Covenant and Creation: A Theology of the Old Testament Covenants*. Eugene, OR: Wipf & Stock, 2009.
@@ -195,3 +197,5 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^blenkinsopp-prophecy]: Blenkinsopp, Joseph. *A History of Prophecy in Israel*. Louisville: Westminster John Knox Press, 1996.
 [^bibleinterp-hittite]: The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
 [^encyclopedia-covenant]: Encyclopedia.com. [Covenant](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant).
+[^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.

@@ -2338,5 +2338,51 @@
 		"url": "https://archive.org/details/answertosirthoma00tynduoft",
 		"expect": "Thomas More",
 		"note": "The editor's introduction gives the dates of the exchange with More. Read 2026-12-22."
+	},
+	{
+		"id": "cathen-boethius",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Boethius",
+		"url": "https://www.newadvent.org/cathen/02610b.htm",
+		"expect": "Consolation",
+		"note": "Read 2026-12-22; added when footnotes were checked against the cited books."
+	},
+	{
+		"id": "sbc-bfm2000",
+		"kind": "online",
+		"who": "Southern Baptist Convention",
+		"title": "Baptist Faith and Message 2000",
+		"url": "https://bfm.sbc.net/bfm2000/",
+		"expect": "Baptist Faith and Message",
+		"note": "Read 2026-12-22; added when footnotes were checked against the cited books."
+	},
+	{
+		"id": "francis-media-2013",
+		"kind": "online",
+		"who": "Francis, Pope",
+		"title": "Audience with the Representatives of the Communications Media (16 March 2013)",
+		"url": "https://www.vatican.va/content/francesco/en/speeches/2013/march/documents/papa-francesco_20130316_rappresentanti-media.html",
+		"expect": "Francis of Assisi",
+		"note": "Read 2026-12-22; added when footnotes were checked against the cited books."
+	},
+	{
+		"id": "lwf-lund-2016",
+		"kind": "online",
+		"who": "The Lutheran World Federation",
+		"title": "Joint Statement on the Joint Catholic-Lutheran Commemoration of the Reformation (Lund, 31 October 2016)",
+		"url": "https://lutheranworld.org/resources/document-joint-statement-occasion-joint-catholic-lutheran-commemoration-reformation",
+		"expect": "Lund",
+		"note": "Read 2026-12-22; added when footnotes were checked against the cited books."
+	},
+	{
+		"id": "hurtado-lord",
+		"kind": "book",
+		"who": "Hurtado, Larry W.",
+		"title": "Lord Jesus Christ",
+		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"year": "2005",
+		"isbn": "9780802831675",
+		"note": "Cited as the author's own statement of his view; the text was not read."
 	}
 ]

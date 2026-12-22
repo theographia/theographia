@@ -52,7 +52,7 @@ The earliest lives are not neutral. Thomas of Celano wrote a *Life* soon after F
 
 ### Assessments and disputed questions
 
-The Catholic Church (Catholicism) venerates Francis as a saint and model of evangelical poverty; his feast is 4 October, and Pope Francis chose his name in 2013 after him. Many Protestants and modern admirers see a critic of wealth and ecclesiastical power, a peacemaker, and a forerunner of concern for nature. Critics of later Franciscan wealth invoke his *Testament*, though historians note that Francis remained loyal to the church and did not seek social revolution. The disputed questions are the reliability of the early biographies, the exact sequence of his conversion, the meaning of the stigmata, which sources are earliest, and whether the order's later divisions were faithful to his intentions.[^thompson-francis][^vauchez-francis][^odcc]
+The Catholic Church (Catholicism) venerates Francis as a saint and model of evangelical poverty; his feast is 4 October, and Pope Francis chose his name in 2013 after him. Many Protestants and modern admirers see a critic of wealth and ecclesiastical power, a peacemaker, and a forerunner of concern for nature. Critics of later Franciscan wealth invoke his *Testament*, though historians note that Francis remained loyal to the church and did not seek social revolution. The disputed questions are the reliability of the early biographies, the exact sequence of his conversion, the meaning of the stigmata, which sources are earliest, and whether the order's later divisions were faithful to his intentions.[^thompson-francis][^vauchez-francis][^odcc][^francis-media-2013]
 
 ## Historical Context
 
@@ -115,9 +115,11 @@ Catholics, other Christians, and historians agree that Francis founded a movemen
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- Francis, Pope. [Audience with the Representatives of the Communications Media (16 March 2013)](https://www.vatican.va/content/francesco/en/speeches/2013/march/documents/papa-francesco_20130316_rappresentanti-media.html).
 
 [^francis-testament]: Francis of Assisi. [The Testament of St. Francis](https://sourcebooks.fordham.edu/source/stfran-test.asp). Translated by David Burr. Fordham University, Internet Medieval Sourcebook.
 [^thompson-francis]: Thompson, Augustine. *Francis of Assisi: A New Biography*. Ithaca: Cornell University Press, 2012.
 [^vauchez-francis]: Vauchez, André. *Francis of Assisi: The Life and Afterlife of a Medieval Saint*. New Haven: Yale University Press, 2012.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+[^francis-media-2013]: Francis, Pope. [Audience with the Representatives of the Communications Media (16 March 2013)](https://www.vatican.va/content/francesco/en/speeches/2013/march/documents/papa-francesco_20130316_rappresentanti-media.html).

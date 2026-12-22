@@ -155,6 +155,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | dawson-knox | Dawson, Jane | *John Knox* | Yale University Press | 2015 | 9780300214185 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
 | daniell-tyndale | Daniell, David | *William Tyndale: A Biography* | Yale University Press | 1994 | 9780300183887 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the contents were not read here. |
 | tyndale-obedience | Tyndale, William, and David Daniell, ed. | *The Obedience of a Christian Man* | Penguin Books | 2000 | 9780140434774 | Added for the 2026-12-22 batch; ISBN verified in Open Library, but the text was not read here. |
+| hurtado-lord | Hurtado, Larry W. | *Lord Jesus Christ* | Wm. B. Eerdmans Publishing Company | 2005 | 9780802831675 | Cited as the author's own statement of his view; the text was not read. |
 
 ## Online texts and documents
 
@@ -276,3 +277,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | cathen-versions | The Catholic Encyclopedia | Versions of the Bible | https://www.newadvent.org/cathen/15367a.htm | Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22. |
 | schaff-hcc6 | Schaff, Philip, and David S. Schaff | History of the Christian Church, vol. 6 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/hcc6.html | Public-domain history of the early 1900s; dated, so use it for dates and events. Sections on Hus read 2026-12-22. |
 | parker-tyndale-answer | Tyndale, William | An Answer to Sir Thomas More's Dialogue (Parker Society edition, 1850; Internet Archive) | https://archive.org/details/answertosirthoma00tynduoft | The editor's introduction gives the dates of the exchange with More. Read 2026-12-22. |
+| cathen-boethius | The Catholic Encyclopedia | Boethius | https://www.newadvent.org/cathen/02610b.htm | Read 2026-12-22; added when footnotes were checked against the cited books. |
+| sbc-bfm2000 | Southern Baptist Convention | Baptist Faith and Message 2000 | https://bfm.sbc.net/bfm2000/ | Read 2026-12-22; added when footnotes were checked against the cited books. |
+| francis-media-2013 | Francis, Pope | Audience with the Representatives of the Communications Media (16 March 2013) | https://www.vatican.va/content/francesco/en/speeches/2013/march/documents/papa-francesco_20130316_rappresentanti-media.html | Read 2026-12-22; added when footnotes were checked against the cited books. |
+| lwf-lund-2016 | The Lutheran World Federation | Joint Statement on the Joint Catholic-Lutheran Commemoration of the Reformation (Lund, 31 October 2016) | https://lutheranworld.org/resources/document-joint-statement-occasion-joint-catholic-lutheran-commemoration-reformation | Read 2026-12-22; added when footnotes were checked against the cited books. |

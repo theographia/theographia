@@ -75,11 +75,11 @@ Christians pray because they hold that God cares for them and acts in answer. Th
 
 **The ancient world.** Greek philosophy spoke of *pronoia*, the forethought of the divine mind that orders the world. The Stoics taught that a rational providence governs all things, and the Epicureans denied that the gods are concerned with the world. Early Christian writers took over the language of providence and set it within the biblical account of a personal Creator. They defended it against views that the world is ruled by fate or by the stars, and against the view of some Gnostic teachers that the material world is the work of a lesser power.[^odcc]
 
-**The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the [Middle Ages](/church-history/medieval-christianity/).[^kelly-ecd]
+**The Fathers.** Writers such as Irenaeus and Origen taught that God cares for the world, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote on providence in his *Confessions* and *City of God*, where he describes history as under God's rule. In the early sixth century Boethius, in his *Consolation of Philosophy*, discussed the relation between providence and fate and between God's eternal knowledge and human freedom, and his account was influential throughout the [Middle Ages](/church-history/medieval-christianity/).[^kelly-ecd][^cathen-boethius]
 
 **The Middle Ages.** Thomas Aquinas treated providence in the first part of the *Summa Theologica*, discussing God's plan for all things and the government of the world through created causes. Medieval writers developed the distinction of primary and secondary causes and the account of how God can act in an event that is also the act of a creature.[^aquinas-summa]
 
-**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk]
+**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) and Calvin both stressed God's rule over all things, and Calvin gave a large place to providence in his account of the believer's trust in God. The Reformed confessions treat it as a distinct subject. The later dispute between Calvinists and Arminians over predestination and freedom shaped Protestant discussion for centuries.[^calvin-inst-wjk][^erickson-ct]
 
 **The modern period.** The Enlightenment brought a view, called deism, that God made the world and does not intervene in it. The earthquake of Lisbon in 1755 raised in an acute form the question of how a good God could govern a world with such disasters. The rise of modern science, and in particular the theory of evolution, prompted new discussion of how God acts in nature. In the twentieth century, the events of the two world wars and the Holocaust led many theologians to rethink the doctrine. Karl Barth treated providence within his doctrine of creation, as God's faithful accompaniment of creatures in the light of Christ. Process, open, and liberation theologies offered new accounts, which the traditions have criticized and discussed.[^odcc]
 
@@ -131,6 +131,7 @@ All the major traditions confess that God sustains the world and guides it towar
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- [Boethius](https://www.newadvent.org/cathen/02610b.htm). *The Catholic Encyclopedia*.
 
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
@@ -139,3 +140,5 @@ All the major traditions confess that God sustains the world and guides it towar
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^cathen-boethius]: [Boethius](https://www.newadvent.org/cathen/02610b.htm). *The Catholic Encyclopedia*.

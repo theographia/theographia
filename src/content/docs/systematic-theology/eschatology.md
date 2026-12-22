@@ -68,7 +68,7 @@ The traditions agree that the final hope is life with God. Many understand it as
 
 The book of Revelation speaks of a reign of Christ for a thousand years. Christians have interpreted this in several ways, and the views are usually grouped as follows.
 
-- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. It is the reading most often assumed in Catholic and Orthodox teaching, which have not defined a doctrine of the millennium; the Catechism of the Catholic Church (section 676) rejects forms of millenarianism. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions, such as the Augsburg Confession (article 17) and the Second Helvetic Confession (chapter 11), reject expectations of an earthly kingdom before the final resurrection.[^erickson-ct]
+- **Amillennialism.** The thousand years is a symbol of the present age, in which Christ reigns with his people, and it is followed by his return, the resurrection, and the judgment. It is the reading most often assumed in Catholic and Orthodox teaching, which have not defined a doctrine of the millennium; the Catechism of the Catholic Church (section 676) rejects forms of millenarianism. The [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) confessions, such as the Augsburg Confession (article 17) and the Second Helvetic Confession (chapter 11), reject expectations of an earthly kingdom before the final resurrection.[^erickson-ct][^schaff-creeds3][^ccc]
 - **Postmillennialism.** The gospel will bring a period of blessing on earth, and Christ will return after it.
 - **Premillennialism.** Christ will return before a literal or long millennial reign. Some premillennialists, often called historic premillennialists, hold that the church will pass through a period of tribulation before his return. Dispensational premillennialists, a system developed in the nineteenth century, teach that the church will be taken up before a period of tribulation, an event they call the rapture, and distinguish between Israel and the church in God's plan. This system became popular in some American evangelical circles in the twentieth century.[^erickson-ct]
 
@@ -137,6 +137,8 @@ All the major traditions confess that Christ will return, that the dead will be 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+- Catholic Church. Catechism of the Catholic Church.
 
 [^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
 [^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
@@ -144,3 +146,5 @@ All the major traditions confess that Christ will return, that the dead will be 
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford University Press, 2005.
 [^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
