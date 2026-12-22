@@ -34,7 +34,7 @@ Pew Research Center estimated that in 1910 about two-thirds of the world's Chris
 >
 > Revelation 7:9 (BSB)
 
-Africa has seen very large growth. Pew estimated that Christians were about 9 percent of the population of sub-Saharan Africa in 1910 and about 63 percent in 2010, and they are a majority in many of its countries.[^pew-exec-2011] [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) historian Adrian Hastings, in his study of the Church in Africa, argues that growth came through the work of African catechists, evangelists, and church founders at least as much as through foreign missionaries. Many African Christians belong to Catholic and mainline Protestant churches, to [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) churches, and to the African Initiated Churches, which were founded by Africans, often as a response to the experience of colonial rule, and which have their own forms of worship and prophecy.[^hastings-africa][^jenkins-next-christendom]
+Africa has seen very large growth. Pew estimated that Christians were about 9 percent of the population of sub-Saharan Africa in 1910 and about 63 percent in 2010, and they are a majority in many of its countries.[^pew-exec-2011] [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) historian Adrian Hastings, in his study of the Church in Africa, argues that growth came through the work of African catechists, evangelists, and church founders at least as much as through foreign missionaries. Many African Christians belong to Catholic and mainline Protestant churches, to [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) churches, and to the African Initiated Churches, which were founded by Africans, often as a response to the experience of colonial rule, and which have their own forms of worship and prophecy.[^burgess-nidpcm][^hastings-africa][^jenkins-next-christendom]
 
 Latin America has been predominantly Catholic since the Spanish and Portuguese conquest and colonization of the sixteenth century. In the second half of the twentieth century, Protestant and especially Pentecostal churches grew rapidly in many countries, and the Catholic Church responded with its own forms of renewal, including lay movements and the base communities associated with liberation theology. Brazil, Mexico, Colombia, and Argentina have very large Christian populations.[^macculloch-history]
 
@@ -107,6 +107,7 @@ The few figures given in the text are Pew Research Center estimates for 2010 and
 - Jenkins, Philip. *The Next Christendom: The Coming of Global Christianity*. Oxford: Oxford University Press, 2011.
 - Sanneh, Lamin. *Disciples of All Nations: Pillars of World Christianity*. New York: Oxford University Press, 2007.
 - Hastings, Adrian. *The Church in Africa, 1450-1950*. Oxford: Oxford University Press, 1996.
+- Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 
 **General histories**
 
@@ -129,3 +130,4 @@ The few figures given in the text are Pew Research Center estimates for 2010 and
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^sanneh-disciples]: Sanneh, Lamin. *Disciples of All Nations: Pillars of World Christianity*. Oxford University Press, 2007.
 [^pew-exec-2011]: Pew Research Center. [Global Christianity: a report on the size and distribution of the world's Christian population (executive summary)](https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/). 2011.
+[^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
