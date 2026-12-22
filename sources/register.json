@@ -1886,8 +1886,9 @@
 		"who": "Watch Tower Bible and Tract Society (jw.org)",
 		"title": "Who really is the faithful and discreet slave? (The Watchtower, 15 July 2013)",
 		"url": "https://www.jw.org/en/library/magazines/w20130715/who-is-faithful-discreet-slave/",
-		"expect": "faithful and discreet",
-		"note": "Jehovah's Witnesses' own statement of current teaching."
+		"expect": "Faithful and Discreet",
+		"skipUrlCheck": true,
+		"note": "Jehovah's Witnesses' own statement of current teaching. Read 2026-12-22 (1919 appointment and Governing Body confirmed). Site returns an empty page to the checking script (HTTP 202), so the link is not checked automatically."
 	},
 	{
 		"id": "cathen-tametsi",
@@ -1922,7 +1923,7 @@
 		"kind": "book",
 		"who": "Burridge, Richard A.",
 		"title": "What Are the Gospels? A Comparison with Graeco-Roman Biography",
-		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"publisher": "William B. Eerdmans",
 		"year": "2004",
 		"isbn": "9780802809711",
 		"note": "Second edition; ISBN verified in Open Library (OL7903047M). First published 1992."
@@ -2114,7 +2115,17 @@
 		"title": "William Wilberforce: The Real Abolitionist? (BBC History)",
 		"url": "https://www.bbc.co.uk/history/british/abolition/william_wilberforce_article_01.shtml",
 		"expect": "A clumsy strategist",
-		"note": "Added for the 2026-12-22 batch; checked that the page loads and contains the expected text."
+		"note": "Page text confirmed by script when added; the site now refuses scripted requests (HTTP 403), so the link is not checked automatically. Used only for his parliamentary tactics.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "hull-wilberforce",
+		"kind": "online",
+		"who": "Hull History Centre",
+		"title": "William Wilberforce",
+		"url": "https://www.hullhistorycentre.org.uk/research/research-guides/william-wilberforce.aspx",
+		"expect": "Clapham Sect",
+		"note": "Read 2026-12-22."
 	},
 	{
 		"id": "english-heritage-wilberforce",

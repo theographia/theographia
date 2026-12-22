@@ -22,15 +22,15 @@ He became a leading figure in the circle of evangelical Anglicans known as the C
 
 ### The campaign against the slave trade
 
-Wilberforce first took up the slavery question in 1787, after meeting the abolitionist Thomas Clarkson and other campaigners. He became the parliamentary spokesman for the cause, working with the Committee for the Abolition of the Slave Trade, while Clarkson and a network of local committees organized petitions and evidence outside Parliament. Wilberforce made his first major speech on the trade in 1789, and for more than a decade he introduced or supported abolition bills that were repeatedly defeated or delayed. He was not a master of parliamentary tactics, and critics have noted that he sometimes brought measures forward at unhelpful times and failed to prepare the House of Lords for the debate. Yet he persisted, and his speeches, evidence, and personal reputation kept the issue alive.[^hague-wilberforce][^bbc-wilberforce]
+Wilberforce first took up the slavery question in 1787, after meeting the abolitionist Thomas Clarkson and other campaigners. He became the parliamentary spokesman for the cause, working with the Committee for the Abolition of the Slave Trade, while Clarkson and a network of local committees organized petitions and evidence outside Parliament. Wilberforce made his first major speech on the trade in 1789, and for more than a decade he introduced or supported abolition bills that were repeatedly defeated or delayed.[^english-heritage-wilberforce][^odcc] He was not a master of parliamentary tactics, and critics have noted that he sometimes brought measures forward at unhelpful times and failed to prepare the House of Lords for the debate.[^bbc-wilberforce] Yet he persisted, and his speeches, evidence, and personal reputation kept the issue alive.[^hague-wilberforce]
 
-The campaign also owed much to others. Quakers had opposed the trade for years, Clarkson traveled the country gathering testimony, and James Stephen and others supplied legal and strategic arguments. The 1807 Slave Trade Act passed both Houses and received royal assent on 25 March 1807. It prohibited British subjects from engaging in the slave trade and marked a decisive victory for the campaign. It did not abolish slavery itself: people already enslaved in British colonies remained in bondage, and the trade continued in other hands. The distinction between the two measures is essential to understanding both Wilberforce's achievement and its limits.[^hague-wilberforce][^historyparl-1833][^bbc-wilberforce]
+The campaign also owed much to others. Quakers had opposed the trade for years, Clarkson traveled the country gathering testimony, and James Stephen and others supplied legal and strategic arguments. The 1807 Slave Trade Act passed both Houses and received royal assent on 25 March 1807. It prohibited British subjects from engaging in the slave trade and marked a decisive victory for the campaign. It did not abolish slavery itself: people already enslaved in British colonies remained in bondage, and the trade continued in other hands. The distinction between the two measures is essential to understanding both Wilberforce's achievement and its limits.[^hague-wilberforce][^historyparl-1833][^odcc][^hull-wilberforce]
 
 ### Slavery itself and the 1833 Act
 
 After 1807 Wilberforce continued to work against slavery itself. He supported the Society for the Mitigation and Gradual Abolition of Slavery, formed in 1823, and he helped to keep the question before Parliament as Thomas Fowell Buxton took over the leadership of the abolitionists in the Commons. Wilberforce retired from Parliament in 1825 because of ill health, but he continued to support the cause from outside the House. The Slavery Abolition Act passed its third reading in the Commons on 26 July 1833, three days before Wilberforce died on 29 July 1833. It received royal assent on 28 August 1833 and took effect on 1 August 1834.[^english-heritage-wilberforce][^historyparl-1833]
 
-The 1833 settlement was a compromise. It abolished slavery in most British colonies, but it provided £20 million in compensation to slave owners and introduced a system of apprenticeship for most formerly enslaved people, which lasted until 1838 in the British West Indies. The formerly enslaved received no compensation. Wilberforce did not live to see the act implemented, and his own long preference for gradual emancipation belonged to the strategy that produced this settlement. He had opposed slavery for decades, but the law that ended it bore the marks of the propertied interests he had spent his life trying not to alarm.[^historyparl-1833][^hague-wilberforce][^bbc-wilberforce]
+The 1833 settlement was a compromise. It abolished slavery in most British colonies, but it provided £20 million in compensation to slave owners and introduced a system of apprenticeship for most formerly enslaved people, which lasted until 1838 in the British West Indies. The formerly enslaved received no compensation. Wilberforce did not live to see the act implemented, and his own long preference for gradual emancipation belonged to the strategy that produced this settlement. He had opposed slavery for decades, but the law that ended it bore the marks of the propertied interests he had spent his life trying not to alarm.[^historyparl-1833][^hague-wilberforce]
 
 ### Reform at home and criticisms
 
@@ -40,9 +40,9 @@ Wilberforce's politics at home drew sharp criticism in his own time and since. H
 >
 > Proverbs 31:9 (BSB)
 
-His contemporary critics William Cobbett and William Hazlitt accused him of hypocrisy for fighting slavery abroad while neglecting the condition of laborers at home.[^english-heritage-wilberforce][^bbc-wilberforce]
+His contemporary critics William Cobbett and William Hazlitt accused him of hypocrisy for fighting slavery abroad while neglecting the condition of laborers at home.[^english-heritage-wilberforce][^hull-wilberforce]
 
-Historians also criticize his legislative record. He introduced abolition bills repeatedly without securing the votes needed, and he sometimes relied on the moral force of the cause rather than on careful parliamentary management. The final victory of 1807 depended on Clarkson's organizing, the Quaker network, popular petitions, and a sympathetic government as well as on Wilberforce's speeches. His caution on slavery itself, and his acceptance of gradual emancipation, disappointed abolitionists who wanted immediate freedom. At the same time, his charm, integrity, and standing among MPs gave the cause a voice it might not otherwise have had, and his deep conservatism made abolition respectable in a Parliament that feared radical change. The same qualities that limited his domestic politics helped him advance the cause he made his own.[^bbc-wilberforce][^hague-wilberforce][^tomkins-wilberforce]
+Historians also criticize his legislative record. He introduced abolition bills repeatedly without securing the votes needed, and he sometimes relied on the moral force of the cause rather than on careful parliamentary management. The final victory of 1807 depended on Clarkson's organizing, the Quaker network, popular petitions, and a sympathetic government as well as on Wilberforce's speeches. His caution on slavery itself, and his acceptance of gradual emancipation, disappointed abolitionists who wanted immediate freedom. At the same time, his charm, integrity, and standing among MPs gave the cause a voice it might not otherwise have had, and his deep conservatism made abolition respectable in a Parliament that feared radical change. The same qualities that limited his domestic politics helped him advance the cause he made his own.[^bbc-wilberforce][^hague-wilberforce][^tomkins-wilberforce][^odcc]
 
 ### Assessments and disputed questions
 
@@ -57,13 +57,13 @@ Evangelical Anglicans and many British Christians honor Wilberforce as a model o
 
 ### Britain, empire, and slavery
 
-Wilberforce entered Parliament at a time when Britain was the leading participant in the Atlantic slave trade and when enslaved people worked on plantations across the Caribbean and the American colonies. The trade was bound up with shipping, finance, and the consumer economy, and the West India interest defended it as a matter of property and national wealth. Opposition to the trade grew in the 1780s from Quaker networks, antislavery writers, and local committees, and it became one of the first mass reform movements in British politics. Wilberforce's campaign belonged to that wider movement, and its success in 1807 was a turning point in the history of [modern Christianity](/church-history/modern-christianity-1700-present/) and of the British Empire.[^historyparl-1833][^bbc-wilberforce][^macculloch-history]
+Wilberforce entered Parliament at a time when Britain was the leading participant in the Atlantic slave trade and when enslaved people worked on plantations across the Caribbean and the American colonies. The trade was bound up with shipping, finance, and the consumer economy, and the West India interest defended it as a matter of property and national wealth. Opposition to the trade grew in the 1780s from Quaker networks, antislavery writers, and local committees, and it became one of the first mass reform movements in British politics. Wilberforce's campaign belonged to that wider movement, and its success in 1807 was a turning point in the history of [modern Christianity](/church-history/modern-christianity-1700-present/) and of the British Empire.[^historyparl-1833][^hull-wilberforce][^macculloch-history]
 
 The fight against slavery itself continued for another generation. The 1831-32 rebellion of enslaved people in Jamaica, known as the [Baptist](/denominations-and-traditions/baptist-traditions/) War, and the growth of immediate-abolition sentiment put pressure on Parliament. The 1833 Act was shaped by a reformed Parliament and a Whig government, but it still protected owners with compensation and delayed full freedom through apprenticeship. Wilberforce died before that settlement was complete, and his legacy is inseparable from both its achievement and its compromises.[^historyparl-1833][^hague-wilberforce]
 
 ### Faith, politics, and memory
 
-Wilberforce's career raises a question that later Christians have often debated: how should faith shape political action? He believed that the gospel should reform manners and laws, and he worked for abolition, missions, education, and moral discipline. His evangelical opponents and allies both appealed to [Scripture](/systematic-theology/scripture-and-its-authority/), and Christians in Britain and the colonies defended slavery as well as attacked it. His story therefore does not show a simple triumph of Christianity over slavery; it shows Christians struggling with the Bible and with their own interests, and it shows how a reformer's faith can be both courageous and culturally limited.[^bebbington-evangelicalism][^bbc-wilberforce]
+Wilberforce's career raises a question that later Christians have often debated: how should faith shape political action? He believed that the gospel should reform manners and laws, and he worked for abolition, missions, education, and moral discipline. His evangelical opponents and allies both appealed to [Scripture](/systematic-theology/scripture-and-its-authority/), and Christians in Britain and the colonies defended slavery as well as attacked it. His story therefore does not show a simple triumph of Christianity over slavery; it shows Christians struggling with the Bible and with their own interests, and it shows how a reformer's faith can be both courageous and culturally limited.[^bebbington-evangelicalism][^odcc]
 
 His memory has been used in many ways. Abolitionists and evangelical groups have held him up as a hero, while historians have recovered the contributions of Thomas Clarkson, Quakers, women abolitionists, and enslaved people. Modern debates about public statues and national history have made his domestic politics and his gradualist strategy part of the conversation. The parable of the sheep and the goats is often read as a call to active love:
 
@@ -71,7 +71,7 @@ His memory has been used in many ways. Abolitionists and evangelical groups have
 >
 > Matthew 25:40 (BSB)
 
-He remains a central figure in the history of [Christian ethics](/systematic-theology/christian-ethics/) and public life, and the ledger of his career is still being read.[^bbc-wilberforce][^english-heritage-wilberforce][^hague-wilberforce]
+He remains a central figure in the history of [Christian ethics](/systematic-theology/christian-ethics/) and public life, and the ledger of his career is still being read.[^odcc][^english-heritage-wilberforce][^hague-wilberforce]
 
 ## Key Scripture References
 
@@ -87,7 +87,7 @@ The passages below bear on the questions of duty, justice, and slavery raised by
 
 ## Where Things Stand
 
-Historians and churches agree that Wilberforce was a central figure in the abolition of the British slave trade and a significant campaigner against slavery itself. They disagree about how much credit he deserves beside the wider movement, whether his gradualism was wise or damaging, and how his conservative domestic politics should affect his reputation. His case matters because it shows how religious faith can sustain long public work and how the same faith can be shaped by class, empire, and the limits of its time.[^bbc-wilberforce][^historyparl-1833]
+Historians and churches agree that Wilberforce was a central figure in the abolition of the British slave trade and a significant campaigner against slavery itself. They disagree about how much credit he deserves beside the wider movement, whether his gradualism was wise or damaging, and how his conservative domestic politics should affect his reputation. His case matters because it shows how religious faith can sustain long public work and how the same faith can be shaped by class, empire, and the limits of its time.[^english-heritage-wilberforce][^historyparl-1833]
 
 ## Related Articles
 
@@ -105,6 +105,8 @@ Historians and churches agree that Wilberforce was a central figure in the aboli
 
 - Hague, William. *William Wilberforce: The Life of the Great Anti-Slave Trade Campaigner*. London: HarperPress, 2007.
 - Tomkins, Stephen. *William Wilberforce: A Biography*. Grand Rapids: Wm. B. Eerdmans Publishing Company, 2007.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Hull History Centre. [William Wilberforce](https://www.hullhistorycentre.org.uk/research/research-guides/william-wilberforce.aspx).
 
 **Wilberforce's writings**
 
@@ -128,3 +130,5 @@ Historians and churches agree that Wilberforce was a central figure in the aboli
 [^historyparl-1833]: Baker, Joe. [1833 Slavery Abolition Act: The Long Road to Emancipation in the British West Indies](https://historyofparliament.com/2024/08/28/1833-slavery-abolition-act). History of Parliament, 2024.
 [^bebbington-evangelicalism]: Bebbington, D. W. *Evangelicalism in Modern Britain: A History from the 1730s to the 1980s*. London: Routledge, 1993.
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^hull-wilberforce]: Hull History Centre. [William Wilberforce](https://www.hullhistorycentre.org.uk/research/research-guides/william-wilberforce.aspx).
