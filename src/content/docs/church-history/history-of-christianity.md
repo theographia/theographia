@@ -44,11 +44,11 @@ Several questions run through the whole history.
 
 ### Disputed questions
 
-1. **Was the Reformation a recovery of the gospel or a break in the church's unity?** Protestant accounts often stress the recovery of the apostolic message after periods of error, while Catholic and Orthodox accounts stress the continuity of teaching and succession.
+1. **How should the Reformation be judged?** Protestant accounts often stress the recovery of the apostolic message after periods of error, while Catholic accounts stress the continuity of teaching and succession.
 2. **When did the Eastern and Western churches separate?** The separation is often dated by a mutual excommunication in 1054, but it developed over a long period through disputes over papal authority, the wording of the creed, and other matters.
 3. **How extensive was persecution in the early centuries?** Christians were sometimes persecuted by local action and at times by imperial order, and historians debate the extent and frequency of persecution.
-4. **How should the conversion of Constantine be judged?** Churches and historians describe it in sharply contrasting ways, depending on the author's tradition and commitments.
-5. **Is the history of Christianity a story of progress or decline?** Some historians prefer to avoid a single line of progress or decline and to write instead about many Christianities that developed in different places at the same time, an emphasis that brings in communities such as the Church of the East and Ethiopian Christianity.
+4. **How should the conversion of Constantine be judged?** Churches describe it in sharply contrasting ways depending on the author's tradition. Catholic and Orthodox accounts stress the continuity of the church, Protestant accounts stress recovery of the apostolic message, and historians who write without such commitments use evidence and argument.
+5. **Should the history of Christianity be told as a single story of progress or decline?** Some historians prefer to avoid a single line of progress or decline and to write instead about many Christianities that developed in different places at the same time. That emphasis brings in communities such as the Church of the East and Ethiopian Christianity, which are often left out of accounts centered on Rome and Western Europe.
 
 ## Historical Context
 

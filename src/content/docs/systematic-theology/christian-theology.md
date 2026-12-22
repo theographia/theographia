@@ -92,12 +92,12 @@ A reader should keep these disagreements in view when using this encyclopedia. T
 
 ### Disputed questions
 
-1. **How are Scripture, tradition, and the church's teaching authority related?** Catholic theology holds that the Magisterium interprets Scripture and tradition together, Orthodox theology locates authority in the whole church, above all in the ecumenical councils and the Fathers, and many Protestant traditions hold that Scripture is the final authority with creeds and confessions subordinate to it.
+1. **How are Scripture, tradition, and the church's teaching authority related?** Catholic theology holds that the Magisterium interprets Scripture and tradition together. Orthodox theology locates authority in the whole church, above all in the ecumenical councils and the Fathers, and many Protestant traditions hold that Scripture is the final authority with creeds and confessions subordinate to it.
 2. **Which councils and creeds are binding?** Churches that accept the first seven ecumenical councils, the first three, or only the early creeds give different weights to later developments.
-3. **How much can reason and philosophy contribute?** Some theologians draw heavily on philosophical categories, as Aquinas did with Aristotle, while others, among them Karl Barth, argue that theology should take its form chiefly from God's self-revelation in Christ and be wary of fitting it into an independent philosophical system.
-4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that social location shapes the questions asked and should be acknowledged openly, while other theologians worry that this lets a particular context control the message.
-5. **Is theology chiefly prayer or academic study?** In the Eastern Christian tradition the word has often meant participation in the knowledge of God through prayer and worship, in the Latin West it came to mean an organized body of teaching studied in the universities, and modern universities add a third sense: an academic field studied by believers and non-believers alike.
-6. **Is faith the starting point of theology?** Anselm described theology as faith seeking understanding, while other thinkers begin from questions that believers and non-believers share.
+3. **How much can reason and philosophy contribute?** Some theologians draw heavily on philosophical categories, as Aquinas did with Aristotle. Others, among them Karl Barth, argue that theology should take its form chiefly from God's self-revelation in Christ and be wary of fitting it into an independent philosophical system.
+4. **Whose experience counts?** Contextual theologies, including liberation, Black, feminist, and African and Asian theologies, hold that social location shapes the questions asked and should be acknowledged openly. Other theologians worry that this lets a particular context control the message.
+5. **How should theology be understood?** In the Eastern Christian tradition the word has often meant participation in the knowledge of God through prayer and worship. In the Latin West it came to mean an organized body of teaching studied in the universities, and modern universities add a third sense: an academic field studied by believers and non-believers alike.
+6. **Is faith the starting point of theology?** Anselm described theology as faith seeking understanding. Other thinkers begin from questions that believers and non-believers share.
 
 ## Historical Context
 
