@@ -3647,5 +3647,25 @@
 		"year": "2013",
 		"isbn": "9781118337806",
 		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "mcgrath-dangerous-idea",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Christianity's Dangerous Idea: The Protestant Revolution",
+		"publisher": "HarperOne",
+		"year": "2007",
+		"isbn": "9780060822132",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
+	},
+	{
+		"id": "olson-handbook",
+		"kind": "book",
+		"who": "Olson, Roger E., et al.",
+		"title": "Handbook of Denominations in the United States",
+		"publisher": "Abingdon Press",
+		"year": "2018",
+		"isbn": "9781501822513",
+		"note": "14th edition. In Jonathan's Calibre library; passages read 2026-12-22."
 	}
 ]
