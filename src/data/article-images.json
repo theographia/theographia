@@ -614,5 +614,40 @@
 		"credit": "Theodore Beza, Icones",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Beza%27s_Icones,_contemporary_portraits_of_reformers_of_religion_and_letters_-_William_Tindale_on_Page_58.jpg"
+	},
+	"THG-0010": {
+		"file": "thg-0010.jpg",
+		"caption": "The Council of Trent, painting by Pasquale Cati da Iesi.",
+		"credit": "Pasquale Cati da Iesi",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Pasquale_Cati_Da_Iesi_-_The_Council_of_Trent_-_WGA04574.jpg"
+	},
+	"THG-0011": {
+		"file": "thg-0011.jpg",
+		"caption": "The Evangelist Matthew and the Angel, painting by Rembrandt (1661).",
+		"credit": "Rembrandt",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Evangelist_Matthew_and_the_Angel_-_WGA19119.jpg"
+	},
+	"THG-0012": {
+		"file": "thg-0012.jpg",
+		"caption": "A page of Codex Vaticanus, a fourth-century Greek Bible manuscript, with the end of 2 Thessalonians and the opening of Hebrews.",
+		"credit": "Codex Vaticanus (Vatican Library)",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Codex_Vaticanus_B,_2Thess._3,11-18,_Hebr._1,1-2,2.jpg"
+	},
+	"THG-0013": {
+		"file": "thg-0013.jpg",
+		"caption": "Title page of Luther's German Bible, the first edition of the whole Bible in his translation (Wittenberg, 1534).",
+		"credit": "Printed by Hans Lufft, Wittenberg",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Title_page_of_Luther%27s_first_edition_of_the_entire_Bible_Wittenberg,_1534.png"
+	},
+	"THG-0014": {
+		"file": "thg-0014.jpg",
+		"caption": "Martin Luther at the Diet of Worms in 1521, in an 1877 painting by Anton von Werner.",
+		"credit": "Anton von Werner",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Luther_at_the_Diet_of_Worms.jpg"
 	}
 }
