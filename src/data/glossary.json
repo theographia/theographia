@@ -5344,12 +5344,11 @@
 	},
 	{
 		"term": "Christian perfection",
-		"definition": "John Wesley's teaching that God's grace can bring a believer in this life to perfect love of God and neighbour, excluding deliberate sin but not mistakes, ignorance, or temptation. Traditions differ on whether it is reached in a moment, by growth, or both.",
+		"definition": "John Wesley's teaching that God's grace can bring a believer in this life to perfect love of God and neighbour, excluding deliberate sin but not mistakes, ignorance, or temptation. Christians dispute whether it can be reached in this life at all, and Methodists and holiness churches differ on whether it comes in a moment, by growth, or both.",
 		"article": "John Wesley",
 		"varies": true,
 		"match": [
-			"christian perfection",
-			"perfect love"
+			"christian perfection"
 		]
 	},
 	{
