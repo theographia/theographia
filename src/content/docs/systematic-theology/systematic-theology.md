@@ -8,7 +8,7 @@ id: "THG-0005"
 
 Some biblical scholars and theologians hold that the Bible is largely story, poetry, law, and letters, and that arranging it under topical headings distorts it, while defenders reply that every reader organizes what he reads and that the [creeds](/systematic-theology/creeds-of-the-early-church/) themselves are a kind of summary that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has found necessary.
 
-Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that sets out what Christians believe as a connected whole. It takes the topics of Christian teaching one by one, such as God, [creation](/systematic-theology/creation/), human beings and [sin](/systematic-theology/sin/), Christ, [salvation](/systematic-theology/salvation-soteriology/), the church, and the [last things](/systematic-theology/eschatology/), and asks what the church teaches about each, on what grounds, and how the topics fit together without contradiction. It is sometimes called dogmatic theology, especially in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and continental European usage.[^erickson-ct]
+Systematic theology, the subject of that dispute, is the branch of [Christian theology](/systematic-theology/christian-theology/) that develops the church's teaching as a whole (dogmatics, or the doctrine of faith) and relates it to Christian life and to the defence of the faith.[^britannica-theology]
 
 The work it names is much older than the label. Christian teachers from the second century on have written summaries and larger treatments of the faith, and the form took shape in the medieval universities and in the confessional writing of [the Reformation](/church-history/protestant-reformation/). Traditions differ on its sources and norms, on whether the word "system" is apt, and on how far it should be shaped by present-day questions. This article describes the discipline, its method, its history, and its critics. It builds on [Christian Theology](/systematic-theology/christian-theology/).
 
@@ -16,7 +16,7 @@ The work it names is much older than the label. Christian teachers from the seco
 
 ### What systematic theology does
 
-Systematic theology is the discipline that arranges and explains Christian doctrine. Its work can be described as three tasks.[^erickson-ct][^mcgrath-historical-theology]
+Systematic theology is the discipline that arranges and explains Christian doctrine. Its work can be described as three tasks.
 
 - **Gathering.** It draws on the sources of the faith, above all the Bible, and on the church's earlier reflection on it.
 - **Ordering.** It arranges what it finds by topic and shows how one teaching bears on another. For example, what is said about the person of Christ affects what is said about [atonement](/systematic-theology/atonement/), and what is said about sin affects what is said about [grace](/systematic-theology/grace/).
@@ -26,7 +26,7 @@ The aim is not only to inform. Christians have usually described theology as a s
 
 ### The topics, or loci
 
-Systematic theology usually proceeds by topics, called in Latin *loci*, "places." The order differs from author to author, but the main topics are these.[^erickson-ct]
+Systematic theology usually proceeds by topics, called in Latin *loci*, "places." The order differs from author to author, but the main topics are these.
 
 - **Foundations (prolegomena).** What theology is, and how God is known: [revelation](/systematic-theology/revelation/), [Scripture and its authority](/systematic-theology/scripture-and-its-authority/), the roles of tradition and reason, and the questions treated in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 - **God.** The nature and [attributes of God](/systematic-theology/doctrine-of-god/), and the [Trinity](/systematic-theology/trinity/). See Doctrine of God.
@@ -54,18 +54,18 @@ In practice, the branches cannot be fully separated, and many writers work in mo
 
 Systematic theologians draw on several sources, and traditions give them different weights.
 
-- **Scripture** is for most Christians the primary source and, for [Protestants](/denominations-and-traditions/protestant-christianity/), the final norm of doctrine. For Catholic and Orthodox theology, Scripture and the church's living tradition are received together.
+- **Scripture** is for most Christians the primary source and, for [Protestants](/denominations-and-traditions/protestant-christianity/), the final norm of doctrine. For Catholic and Orthodox theology, Scripture is received within the church's living tradition.
 - **Tradition** includes the creeds, the decisions of councils, the liturgy, and the writings of the fathers and later teachers. See [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).
 - **Reason** is used to clarify concepts, to test arguments, and, in some traditions, to show what can be known of God apart from revelation.
-- **Experience** is given a larger role in some Protestant, [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and modern liberal theology, and in the contextual theologies that begin from a particular community's situation.
+- **Experience** is appealed to more openly in some Protestant, [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) (usually as the Spirit's present work, tested by Scripture), and modern liberal theology, and in the contextual theologies that begin from a particular community's situation.
 
-The traditions differ on how these sources relate. They also differ on who has the authority to state doctrine for the church, and on whether theology is chiefly an academic work, the work of the teaching office of the church, or a task of every believer.[^erickson-ct]
+The traditions differ on how these sources relate. They also differ on who has the authority to state doctrine for the church, and on whether theology is chiefly an academic work, the work of the teaching office of the church, or a task of every believer.
 
 ### Approaches in the traditions
 
-- **Catholic.** Catholic theologians distinguish theology from the teaching office of the church, the magisterium, which states doctrine authoritatively. The *Catechism of the Catholic Church*, promulgated in 1992, is a systematic summary of the faith in four parts: the profession of faith, the celebration of the Christian mystery (liturgy and the sacraments), life in Christ, and prayer. Medieval scholastic theology, the carefully argued method of the Western schools and universities, above all that of Thomas Aquinas, is a major source of Catholic method, and Catholic theology was renewed in the twentieth century through study of the Bible and the fathers and through the Second Vatican Council.[^ccc]
-- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theologians have commonly stressed that theology is rooted in worship, prayer, and the experience of God in the life of the church, and that it is guided by the Scriptures, the fathers, and the councils. Many are wary of treating theology as a closed system, and they place weight on what cannot be fully put into words. There are Orthodox summaries of the faith, but the typical Orthodox presentation is less often a single comprehensive work than a study of the fathers and the liturgy.[^ware-orthodox][^louth-eo]
-- **Protestant.** The Reformation churches wrote confessions and catechisms and produced large works of theology in which Scripture is the supreme authority ([Anglicans](/denominations-and-traditions/anglican-communion/) and [Methodists](/denominations-and-traditions/wesleyan-and-methodist-traditions/) also give tradition and reason a secondary place). [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), Anglican, [Baptist](/denominations-and-traditions/baptist-traditions/), Wesleyan, and Pentecostal writers have each produced their own systematic works, and evangelical theology has stressed the authority and sufficiency of Scripture.[^erickson-ct]
+- **Catholic.** The *Catechism of the Catholic Church* is a systematic summary of the faith in four parts: the profession of faith, the celebration of the Christian mystery (liturgy and the sacraments), life in Christ, and prayer.[^ccc] It was formally approved in 1992.[^vatican-ccc-dossier]
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** Orthodox theology is commonly presented through Scripture read within Holy Tradition, the fathers, the councils, and the liturgy, with a strong reserve about defining God exhaustively.[^oca-brochure][^ware-orthodox] Ware stresses that faith is expressed in prayer (*lex orandi, lex credendi*), that Tradition includes the Bible, the Creed, the decrees of the ecumenical councils, and the writings of the fathers, and that, in the apophatic approach, God cannot be properly comprehended by the human mind, so language about him is inevitably inexact.[^ware-orthodox]
+- **Protestant.** The Reformation churches wrote confessions and catechisms and produced large works of theology in which Scripture is the supreme authority ([Anglican](/denominations-and-traditions/anglican-communion/) and [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/) accounts also give tradition and reason a subordinate place, and Methodist accounts commonly add experience). [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), Anglican, [Baptist](/denominations-and-traditions/baptist-traditions/), Wesleyan, and Pentecostal writers have each produced their own systematic works, and evangelical theology has stressed the authority and sufficiency of Scripture.
 - **Modern and contextual.** From the nineteenth century some theologians have rebuilt systematic theology around religious experience, history, or the questions of modern culture. In the twentieth century, liberation, Black, feminist, and other contextual theologians argued that all theology is shaped by the situation of those who write it, and they wrote systematic theology from the standpoint of the poor, the oppressed, and the churches of Africa, Asia, and Latin America.
 
 ### Criticisms and disputes
@@ -73,7 +73,7 @@ The traditions differ on how these sources relate. They also differ on who has t
 Some of these criticisms come from within the church and some from outside it.
 
 - **Does system fit the Bible?** Some biblical scholars and theologians hold that the Bible is largely story, poetry, law, and letters, and that forcing it into topical headings distorts it. Defenders reply that every reader organizes what he reads, and that the creeds themselves are a kind of summary that the church has found necessary.
-- **Is the system closed?** Critics say that a system can claim too much knowledge of God, whom Scripture itself describes as beyond human understanding, and defenders reply that systematic theology can acknowledge mystery, as in the doctrine of the Trinity. The text most often quoted for the limits of knowledge is Romans 11:33-36, below.
+- **Is the system closed?** Critics say that a system can claim too much knowledge of God, whom Scripture itself describes as beyond human understanding, and defenders reply that systematic theology can acknowledge mystery, as in the doctrine of the Trinity. A text often quoted for the limits of knowledge is Romans 11:33-36, below.
 - **Whose theology?** Contextual theologians observe that much of what has been called universal theology came from Europe and North America and from men in universities, and they argue for a plurality of voices. Others hold that the central teachings of the faith are shared across contexts and that the task is to state them well in each place.
 - **What is the starting point?** Some theologians begin with revelation and the church's confession, others with human questions and experience, and still others with the biblical narrative.
 
@@ -99,15 +99,15 @@ These texts do not describe a discipline of systematic theology, and the New Tes
 
 ## Historical Context
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** The first attempts at an ordered statement of the faith were the "rules of faith" of writers such as Irenaeus and the creeds that grew out of baptismal teaching. Origen's *On First Principles*, written in the early third century, is often described as the first systematic work of Christian theology, though some of its teaching was later judged unorthodox. In the fourth and fifth centuries the councils fixed the language for the doctrines of the Trinity and of Christ, and [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/) wrote on almost every subject of doctrine.[^kelly-ecd][^pelikan-ct1]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** The first attempts at an ordered statement of the faith were the "rules of faith" of writers such as Irenaeus and the creeds that developed in connection with baptismal confession. Origen's *On First Principles*, written before 231, was an ordered statement of Christian doctrine based on the rule of faith laid down by the apostles.[^britannica-de-principiis] In the fourth and fifth centuries the councils fixed the language for the doctrines of the Trinity and of Christ, and [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/) wrote extensively across the range of doctrine.
 
 **The Eastern fathers.** In the eighth century John of Damascus collected and systematized the teaching of earlier writers in his *An Exact Exposition of the Orthodox Faith*. The work's authority was great among theologians of East and West; rendered into Latin by Burgundio of Pisa in 1150, the translation was used by Peter Lombard and Thomas Aquinas.[^cathen-john-damascene]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** In the twelfth century Peter Lombard compiled the *Sentences*, a collection of the opinions of the fathers arranged by topic, which became the standard textbook of the universities and was the subject of commentaries by almost every major medieval theologian. In the thirteenth century, Thomas Aquinas wrote the *Summa Theologiae*, a systematic exposition organized as a series of questions, each worked through by objections and replies, that he left unfinished at his death in 1274 and that remains a major work of Catholic theology.[^aquinas-summa]
+**The [Middle Ages](/church-history/medieval-christianity/).** In the twelfth century Peter Lombard compiled the *Sentences*, a collection of patristic and contemporary theological opinions in four books, which became the standard theology textbook of the medieval universities and the subject of commentaries by almost every major medieval theologian. In the thirteenth century, Thomas Aquinas wrote the *Summa Theologiae*, a systematic exposition of sacred doctrine that he left unfinished at his death in 1274.[^aquinas-summa]
 
-**The Reformation.** In 1521 Philip Melanchthon published his *Loci Communes*, the "common topics" of Christian teaching, often called the first systematic statement of Reformation theology, and John Calvin's *Institutes of the Christian Religion*, first published in 1536 and enlarged until 1559, became a model of the form. See [John Calvin](/historical-figures-and-councils/john-calvin/) and [Martin Luther](/historical-figures-and-councils/martin-luther/). In the following century, Lutheran and Reformed writers produced very large systematic works, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563) stated Catholic teaching on many disputed doctrines.[^calvin-inst-wjk]
+**The Reformation.** In 1521 Philip Melanchthon published his *Loci Communes*, the "common topics" of Christian teaching, often called the first systematic statement of Protestant theology, and John Calvin's *Institutes of the Christian Religion*, first published in 1536 and enlarged until 1559, became a model of the form. See [John Calvin](/historical-figures-and-councils/john-calvin/) and [Martin Luther](/historical-figures-and-councils/martin-luther/). In the following century, Lutheran and Reformed writers produced very large systematic works, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563) stated Catholic teaching on many disputed doctrines.
 
-**The modern period.** In the early nineteenth century Friedrich Schleiermacher's *The Christian Faith* made religious consciousness the starting point of dogmatics. Charles Hodge's *Systematic Theology* (1871-1873) stated Reformed doctrine for American Presbyterians and other evangelicals, and Herman Bavinck's *Reformed Dogmatics* did so in the Netherlands. In the twentieth century Karl Barth's *Church Dogmatics*, begun in the 1930s and left unfinished at his death, organized dogmatics around the Word of God in Jesus Christ, Paul Tillich's *Systematic Theology* arranged it as a correlation of human questions and the answers of the Christian message, and Karl Rahner's *Foundations of Christian Faith* (German original 1976) was a Catholic introduction to the faith as a whole. Since the 1960s the field has widened to include the contextual and global theologies named above.[^bavinck-rd1][^erickson-ct]
+**The modern period.** In the early nineteenth century Friedrich Schleiermacher's *The Christian Faith* made religious consciousness the starting point of dogmatics. Charles Hodge's *Systematic Theology* (1871-1873) was a major statement of Reformed doctrine in America, and Herman Bavinck's *Reformed Dogmatics* was its counterpart in the Netherlands. In the twentieth century Karl Barth's *Church Dogmatics*, begun in the 1930s and left unfinished at his death, organized dogmatics around the Word of God in Jesus Christ, Paul Tillich's *Systematic Theology* arranged it as a correlation of human questions and the answers of the Christian message, and Karl Rahner's *Foundations of Christian Faith* (German original 1976) was a Catholic introduction to the faith as a whole. Since the 1960s the field has widened to include the contextual and global theologies named above.
 
 ## Key Scripture References
 
@@ -137,27 +137,11 @@ The traditions agree that systematic theology serves the church by gathering, or
 
 ## Selected Bibliography
 
-**Introductions and reference**
-
-- Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
-- McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
-
-**Reformed and other systematic works**
-
-- Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003-2008. (Volume 1 is the one examined for this site.)
-- Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
-
 **Catholic and Orthodox**
 
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
-- Aquinas, Thomas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
+- Aquinas, Thomas. *Summa Theologiae* (CCEL edition titled *Summa Theologica*). [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-
-**Early doctrine**
-
-- Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 
 **Translation used**
 
@@ -165,16 +149,17 @@ The traditions agree that systematic theology serves the church by gathering, or
 
 **Also cited in the notes**
 
+- Encyclopaedia Britannica. [Theology: Functions of theology](https://www.britannica.com/topic/theology/Functions-of-theology).
+- Encyclopaedia Britannica. [De principiis](https://www.britannica.com/topic/De-principiis).
+- Orthodox Church in America. [The Orthodox Church: A Parish Brochure (Part II)](https://www.oca.org/reflections/fr.-john-breck/the-orthodox-church-a-parish-brochure-part-ii).
+- Vatican. [Informative Dossier on the *Catechism of the Catholic Church*](https://www.vatican.va/roman_curia/congregations/cfaith/ccc_documents/rc_con_cfaith_doc_19920625_informative-ccc_en.html).
 - [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
 
-[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Grand Rapids: Baker Academic, 2013.
-[^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. Chichester: Wiley-Blackwell, 2012.
+[^britannica-theology]: Encyclopaedia Britannica. [Theology: Functions of theology](https://www.britannica.com/topic/theology/Functions-of-theology).
 [^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website.
+[^vatican-ccc-dossier]: Vatican. [Informative Dossier on the *Catechism of the Catholic Church*](https://www.vatican.va/roman_curia/congregations/cfaith/ccc_documents/rc_con_cfaith_doc_19920625_informative-ccc_en.html).
+[^oca-brochure]: Orthodox Church in America. [The Orthodox Church: A Parish Brochure (Part II)](https://www.oca.org/reflections/fr.-john-breck/the-orthodox-church-a-parish-brochure-part-ii).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-[^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
-[^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html). Christian Classics Ethereal Library.
-[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
-[^bavinck-rd1]: Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003.
+[^britannica-de-principiis]: Encyclopaedia Britannica. [De principiis](https://www.britannica.com/topic/De-principiis).
 [^cathen-john-damascene]: [Saint John Damascene](https://www.newadvent.org/cathen/08459b.htm). *The Catholic Encyclopedia*.
+[^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html). Christian Classics Ethereal Library.

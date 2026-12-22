@@ -19,8 +19,8 @@ This article describes the main principles and approaches and explains why tradi
 - **Hermeneutics** is the theory of interpretation. The word comes from the Greek *hermēneuein*, "to interpret" or "to explain."
 - **Exegesis** is the careful interpretation of a text, drawing out its meaning from the words, grammar, and setting. It is often contrasted with *eisegesis*, reading one's own ideas into a text.
 - **Genre** is the kind of writing a passage is, such as narrative, law, poetry, proverb, prophecy, parable, letter, or apocalypse. The conventions of each kind affect how it should be read.
-- **Context** includes the literary context of a passage within its book, the historical and cultural setting, and, for many traditions, the context of the whole canon.[^fee-stuart]
-- **The hermeneutical circle** is the idea that the parts of a text are understood in light of the whole and the whole in light of the parts. Many writers apply the idea to the reader as well, who brings questions and assumptions to the text and may have them reshaped by it.[^thiselton-hermeneutics]
+- **Context** includes the passage's place within its book, the historical and cultural setting, and, for many traditions, the whole of Scripture.[^ccc]
+- **The hermeneutical circle** is the idea that the parts of a text are understood in light of the whole and the whole in light of the parts. Many writers apply the idea to the reader as well, who brings questions and assumptions to the text and may have them re-examined in light of it.[^sep-hermeneutics]
 
 ### What interpretation involves
 
@@ -29,7 +29,7 @@ Most accounts of interpretation include several steps, though writers divide the
 1. **Establishing the text.** Because the Bible survives in many manuscripts and ancient versions, the first step is to decide what the text says. Textual criticism addresses this question.
 2. **Understanding the language.** Interpreters study the vocabulary, grammar, and idiom of the original Hebrew, Aramaic, and Greek, or rely on translations made by those who have. Translations differ in their aims, from close adherence to the form of the original to a freer rendering of its sense, and no translation can reproduce every feature of the original.
 3. **Placing the passage in context.** This means reading it within its paragraph, its book, and its historical and cultural setting.
-4. **Recognizing the genre.** A parable is read differently from a law code, and a psalm differently from a historical narrative.[^fee-stuart]
+4. **Recognizing the genre.** A parable is read differently from a law code, and a psalm differently from a historical narrative.[^dei-verbum]
 5. **Relating the passage to the wider canon.** (The canon is the list of books a tradition accepts as Scripture.) Traditions that treat the Bible as one book read each passage in relation to the rest of Scripture.
 6. **Applying the text.** Interpreters in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), as a rule, ask what the text means for faith and life, though traditions differ about how application relates to interpretation.
 
@@ -82,9 +82,9 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 ### Disputed questions
 
-1. **Authority and the church.** Catholic teaching holds that the task of authentically interpreting the word of God has been entrusted to the church's teaching office, the Magisterium. Orthodox churches emphasize interpretation within the church's tradition and the writings of the Fathers. Many Protestant traditions hold that Scripture is clear on essential matters and that individual believers, guided by the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and aided by the church, can read it for themselves, though they also have confessions and teachers.[^dei-verbum]
+1. **Authority and the church.** Catholic teaching holds that the task of authentically interpreting the word of God has been entrusted to the church's teaching office, the Magisterium.[^dei-verbum] Orthodox churches emphasize interpretation within the church's tradition and the writings of the Fathers. Many Protestant traditions hold that Scripture is clear on essential matters and that individual believers, guided by the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and aided by the church, can read it for themselves, though they also have confessions and teachers.
 2. **One meaning or many.** Some interpreters hold that a text has one determinate meaning, usually that of its human author. Others hold that texts can have a "fuller" sense, unknown to the human author but intended by God, within the context of the whole Bible.
-3. **The role of the reader.** Twentieth-century philosophers of interpretation, such as Hans-Georg Gadamer and Paul Ricoeur, argued that every reader brings a horizon of understanding to the text. Anthony Thiselton has applied this work to biblical interpretation. Some scholars infer that no reading is neutral. Others warn that this can leave a text with no meaning of its own.
+3. **The role of the reader.** Twentieth-century philosophers of interpretation, such as Hans-Georg Gadamer and Paul Ricoeur, argued that every reader brings a horizon of understanding to the text. Some scholars infer that no reading is neutral. Others warn that this can leave a text with no meaning of its own.
 4. **Historical criticism and faith.** Some scholars hold that historical-critical study is a necessary and beneficial servant of interpretation in the church. Others say it has been taken as a replacement for reading the Bible as Scripture. Many hold that critical study and faithful reading can be combined.
 5. **Contextual readings.** Liberation, feminist, womanist, postcolonial, and other approaches argue that readers' social location affects interpretation and that the Bible should be read with attention to the poor and the marginalized. Their critics ask how such readings are tested against the text. The debate continues and is not settled by this article.
 6. **Applying ancient texts.** Traditions differ about how commands given to Israel or to the [early church](/church-history/early-christianity-first-third-centuries/) apply to later believers, and about which instructions are bound to their time and which are lasting. The discussion of the law of Moses, of the role of women in ministry, and of war and violence are well-known examples, and each has its own article.
@@ -95,11 +95,11 @@ The letter to Timothy urges care in the teaching of Scripture:
 
 **The New Testament and the early church.** The New Testament writers read the Old Testament in light of Jesus, using typology and other methods. In the early church, the school of Alexandria, associated with Origen, favored allegorical interpretation, and the school of Antioch gave more weight to the literal and historical sense, though the difference should not be exaggerated. [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/), in his work on Christian teaching, set out principles that shaped Western interpretation, including that interpretation should serve the love of God and neighbor.
 
-**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary and glosses were central to teaching. In the twelfth and thirteenth centuries, interpretation was taught in the universities.[^ccc][^sep-medieval-philosophy]
+**The Middle Ages.** In the Latin West, interpreters used the fourfold scheme of senses, and commentary — including glosses — was a central form of medieval writing; the Bible was one of the two set texts in the university theology faculties.[^ccc][^sep-medieval-philosophy]
 
 **The Reformation.** Reformation confessions stressed Scripture's clarity on matters of salvation: the Westminster Confession holds that things necessary for salvation are clearly propounded somewhere in Scripture.[^westminster-confession-ccel] The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) declared that, in matters of faith and morals, no one should interpret Scripture contrary to the sense held by the church or the unanimous consent of the Fathers.[^schaff-creeds2-trent]
 
-**The modern period.** From the eighteenth century, historical-critical methods developed in European universities and changed the study of the Bible. In the nineteenth century, the philosopher Friedrich Schleiermacher is often credited with advancing a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences. In the twentieth century, Rudolf Bultmann argued for existential interpretation of the New Testament, Karl Barth called for theological interpretation, and Gadamer and Ricoeur developed philosophical hermeneutics. Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on [revelation](/systematic-theology/revelation/). Late twentieth-century and later scholarship added literary, social-scientific, and contextual approaches, and a movement for the theological interpretation of Scripture that seeks to recover older practices alongside critical study.[^thiselton-hermeneutics]
+**The modern period.** In the nineteenth century, Friedrich Schleiermacher developed a universal hermeneutics, a general theory of interpretation, and Wilhelm Dilthey extended it to the human sciences; in the twentieth century, Hans-Georg Gadamer and Paul Ricoeur developed philosophical hermeneutics.[^sep-hermeneutics] Catholic teaching on interpretation was restated in the twentieth century, including in the Second Vatican Council's constitution on [revelation](/systematic-theology/revelation/).[^dei-verbum]
 
 ## Key Scripture References
 
@@ -130,8 +130,7 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 **Interpretation and method**
 
-- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
-- Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
+- Stanford Encyclopedia of Philosophy. [*Hermeneutics*](https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/).
 
 **Text and history**
 
@@ -152,10 +151,9 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
-[^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
-[^dei-verbum]: Second Vatican Council. Dei Verbum (Dogmatic Constitution on Divine Revelation, 1965).
-[^ccc]: Catholic Church. *Catechism of the Catholic Church*. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iii_the_holy_spirit,_interpreter_of_scripture.html
+[^sep-hermeneutics]: Stanford Encyclopedia of Philosophy. *Hermeneutics* (Winter 2022), §§1.3, 2–2.2. https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/
+[^dei-verbum]: Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965), §§10, 12. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html
+[^ccc]: Catholic Church. *Catechism of the Catholic Church*, §§110, 112, 115–118. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iii_the_holy_spirit,_interpreter_of_scripture.html
 [^westminster-confession-ccel]: Westminster Assembly. *Westminster Confession of Faith*. https://www.ccel.org/creeds/westminster.htm
 [^bibleodyssey-rabbis]: Krista Dalton (Bible Odyssey). *The Rabbis*. https://www.bibleodyssey.org/articles/the-rabbis/
 [^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). *The Dead Sea Scrolls and the Hebrew Bible*. https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/
