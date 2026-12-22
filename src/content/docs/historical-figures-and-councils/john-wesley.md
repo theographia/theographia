@@ -6,7 +6,7 @@ id: "THG-0680"
 
 ## Quick Summary
 
-John Wesley (1703-1791) insisted to the end that he belonged to the Church of England, yet the movement he organized became a family of churches of its own. An Anglican priest who preached in fields and mining villages, he built a network of societies, classes, and travelling preachers that outgrew the [Church of England](/denominations-and-traditions/anglican-communion/). His teaching held together things his critics thought could not be held together — [salvation](/systematic-theology/salvation-soteriology/) by faith alone and a life of disciplined holiness, [grace](/systematic-theology/grace/) offered to every person and an urgent call to respond, assurance of forgiveness and a lifelong growth in love.[^heitzenrater-wesley][^rack-enthusiast][^collins-wesley]
+John Wesley (1703-1791) insisted to the end that he belonged to the [Church of England](/denominations-and-traditions/anglican-communion/), yet the movement he organized became a family of churches of its own. An Anglican priest who preached in fields and mining villages, he built a network of societies, classes, and travelling preachers that outgrew the Church of England. His teaching held together things his critics thought could not be held together — [salvation](/systematic-theology/salvation-soteriology/) by faith alone and a life of disciplined holiness, [grace](/systematic-theology/grace/) offered to every person and an urgent call to respond, assurance of forgiveness and a lifelong growth in love.[^heitzenrater-wesley][^rack-enthusiast][^collins-wesley]
 
 ## Core Concepts
 
