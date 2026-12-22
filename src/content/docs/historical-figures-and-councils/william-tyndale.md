@@ -34,7 +34,7 @@ Tyndale's most important original work, *The Obedience of a Christian Man* (1528
 >
 > 2 Timothy 3:16-17 (BSB)
 
-The example of the Bereans, who tested teaching against Scripture, became a favorite text for reformers:
+The example of the Bereans, who tested teaching against Scripture, is a text often cited in support of testing teaching by Scripture:
 
 “Now the Bereans were more noble-minded than the Thessalonians, for they received the message with great eagerness and examined the Scriptures every day to see if these teachings were true.” (Acts 17:11, BSB)
 
@@ -46,7 +46,7 @@ Jesus's answer to the tempter likewise speaks of life sustained by God's word:
 
 Tyndale's translation and treatises drew a sustained attack from Thomas More, the humanist and (from 1529) lord chancellor. More's *Dialogue Concerning Heresies* (1529) defended the church's authority and accused Tyndale of corrupting the text and importing [Lutheran](/denominations-and-traditions/lutheran-christianity/) doctrine; Tyndale replied in *An Answer unto Sir Thomas More's Dialogue* (1531), and More continued the attack in *The Confutation of Tyndale's Answer* (1532-33). The exchange was bitter on both sides. More argued that Scripture belonged within the church's tradition and that Tyndale's renderings were tendentious; Tyndale argued that Rome had obscured the gospel and that the pope was the Antichrist. Modern scholarship notes that both men shared humanist philological methods even as they reached opposite conclusions.[^daniell-tyndale][^odcc][^macculloch-reformation]
 
-Catholic authorities did not object simply to an English Bible. They objected to his glosses, treatises, and suspect renderings, which they regarded as vehicles of heresy. In 1526 Bishop Cuthbert Tunstall of London denounced the New Testament at St Paul's Cross and had copies burned, and Archbishop William Warham bought up copies abroad for destruction. Tyndale's *The Practice of Prelates* (1530) attacked Cardinal Wolsey and the papal system, and its defense of Catherine of Aragon also ended any hope of royal favor when Henry VIII sought a divorce. Protected in Antwerp by English merchants, Tyndale continued revising and writing until he was betrayed.[^daniell-tyndale][^odcc][^haigh-english]
+English church law (the Oxford Constitutions of 1409) forbade new translations of Scripture without church approval, which Tyndale did not have. Authorities also objected to his renderings, treatises, and glosses, which they regarded as vehicles of heresy. In 1526 Bishop Cuthbert Tunstall of London denounced the New Testament at St Paul's Cross and had copies burned, and Archbishop William Warham bought up copies abroad for destruction. Tyndale's *The Practice of Prelates* (1530) attacked Cardinal Wolsey and the papal system, and its defense of Catherine of Aragon also ended any hope of royal favor when Henry VIII sought a divorce. Protected in Antwerp by English merchants, Tyndale continued revising and writing until he was betrayed.[^daniell-tyndale][^odcc][^haigh-english]
 
 ### Arrest, execution, and assessments
 
@@ -66,11 +66,11 @@ After Oxford, Tyndale became tutor at Little Sodbury and then went to London in 
 
 ### Antwerp, the English Reformation, and death
 
-Tyndale settled in Antwerp, then a center of English trade and exile, and worked on revisions and Old Testament translation. Meanwhile, Henry VIII's break with Rome between 1529 and 1534 did not bring Tyndale safety, because the king had no interest in the reformer's frontal attacks on the papacy and his opposition to the divorce. In 1535 Tyndale was betrayed in Antwerp and arrested by imperial officers; Thomas Cromwell did not obtain his release. He was condemned and executed at Vilvoorde in 1536. The same period saw Miles Coverdale's complete English Bible (1535), which used Tyndale's New Testament and Pentateuch; Matthew's Bible (1537), which combined Tyndale's work with Coverdale's; and the Great Bible (1539), authorized by Henry VIII for use in parish churches. The [English Reformation](/church-history/english-reformation/) thus came to adopt, after Tyndale's death, a Bible that owed him an immense debt. The [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) later defined Catholic teaching on Scripture and tradition against the Protestant principle of Scripture alone, and the [History of Christianity](/church-history/history-of-christianity/) traces the long afterlife of Tyndale's text.[^daniell-tyndale][^haigh-english][^duffy-altars][^macculloch-reformation]
+Tyndale settled in Antwerp, then a center of English trade and exile, and worked on revisions and Old Testament translation. Meanwhile, Henry VIII's break with Rome between 1529 and 1534 did not bring Tyndale safety, because Henry rejected his Protestant theology and resented his opposition to the annulment of the royal marriage. In 1535 Tyndale was betrayed in Antwerp and arrested by imperial officers; Thomas Cromwell did not obtain his release. He was condemned and executed at Vilvoorde in 1536. The same period saw Miles Coverdale's complete English Bible (1535), which used Tyndale's New Testament and Pentateuch; Matthew's Bible (1537), which combined Tyndale's work with Coverdale's; and the Great Bible (1539), authorized by Henry VIII for use in parish churches. The [English Reformation](/church-history/english-reformation/) thus came to adopt, after Tyndale's death, a Bible that owed him an immense debt. The [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) later defined Catholic teaching on Scripture and tradition against the Protestant principle of Scripture alone, and the [History of Christianity](/church-history/history-of-christianity/) traces the long afterlife of Tyndale's text.[^daniell-tyndale][^haigh-english][^duffy-altars][^macculloch-reformation]
 
 ## Key Scripture References
 
-The passages below are central to Tyndale's translation and theology.
+The passages below are that illustrate themes in Tyndale's translation and theology.
 
 - **2 Timothy 3:16-17.** The inspiration and usefulness of Scripture.
 - **Acts 17:11.** The Bereans, who searched the Scriptures daily.
@@ -96,7 +96,7 @@ Historians and churches agree that Tyndale produced the first printed English Ne
 **Primary sources**
 
 - Tyndale, William. *The Obedience of a Christian Man*. Edited by David Daniell. London: Penguin Books, 2000.
-- Foxe, John. [The Acts and Monuments: William Tyndale](https://www.ccel.org/f/foxe/martyrs/fox112.htm). Christian Classics Ethereal Library.
+- Foxe, John. [Fox's Book of Martyrs, chapter XII: William Tyndale (abridged edition)](https://www.ccel.org/f/foxe/martyrs/fox112.htm). Christian Classics Ethereal Library.
 
 **Biography and scholarship**
 
@@ -110,7 +110,7 @@ Historians and churches agree that Tyndale produced the first printed English Ne
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^foxe-tyndale]: Foxe, John. [The Acts and Monuments: William Tyndale](https://www.ccel.org/f/foxe/martyrs/fox112.htm). Christian Classics Ethereal Library.
+[^foxe-tyndale]: Foxe, John. [Fox's Book of Martyrs, chapter XII: William Tyndale (abridged edition)](https://www.ccel.org/f/foxe/martyrs/fox112.htm). Christian Classics Ethereal Library.
 [^daniell-tyndale]: Daniell, David. *William Tyndale: A Biography*. New Haven: Yale University Press, 1994.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. Oxford: Oxford University Press, 2005.
 [^tyndale-obedience]: Tyndale, William. *The Obedience of a Christian Man*. Edited by David Daniell. London: Penguin Books, 2000.
