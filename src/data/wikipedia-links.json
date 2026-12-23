@@ -4660,7 +4660,7 @@
  "Pseudo-Dionysius": {
   "title": "Pseudo-Dionysius the Areopagite",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "psychology": {
   "title": "Psychology",
@@ -9649,6 +9649,128 @@
  },
  "Harvard University": {
   "title": "Harvard University",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Michael Heiser": {
+  "title": "Michael S. Heiser",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dionysius the Areopagite": {
+  "title": "Pseudo-Dionysius the Areopagite",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Zoroastrian": {
+  "title": "Zoroastrianism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Zoroastrianism": {
+  "title": "Zoroastrianism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Michael": {
+  "title": "Michael (archangel)",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Gabriel": {
+  "title": "Gabriel",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Raphael": {
+  "title": "Raphael (archangel)",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Balaam": {
+  "title": "Balaam",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mastema": {
+  "title": "Mastema",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lot": {
+  "title": "Lot (biblical person)",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Seth": {
+  "title": "Seth",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "C. Peter Wagner": {
+  "title": "C. Peter Wagner",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Iblis": {
+  "title": "Iblis",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Joshua the high priest": {
+  "title": "Joshua the High Priest",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Judas": {
+  "title": "Judas Iscariot",
+  "priority": 2,
+  "after": "(?:\\s+(?:[A-Z]|son))",
+  "checked": "2026-12-23"
+ },
+ "Eden": {
+  "title": "Garden of Eden",
+  "priority": 2,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "garden of Eden": {
+  "title": "Garden of Eden",
+  "priority": 2,
+  "checked": "2026-12-23"
+ },
+ "Samael": {
+  "title": "Samael",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "witchcraft": {
+  "title": "Witch trials in the early modern period",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Witchcraft": {
+  "title": "Witch trials in the early modern period",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "morning star": {
+  "title": "Venus",
+  "priority": 2,
+  "checked": "2026-12-23"
+ },
+ "Persian religion": {
+  "title": "Zoroastrianism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Persian rule": {
+  "title": "Yehud (Persian province)",
   "priority": 1,
   "checked": "2026-12-23"
  }

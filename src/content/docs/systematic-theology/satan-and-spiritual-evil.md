@@ -6,7 +6,7 @@ id: "THG-0077"
 
 ## Quick Summary
 
-Satan makes only a few appearances in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and in most of them he does not even have a name. The Hebrew word *satan* means "adversary" or "accuser." It can be used of a human enemy, and once it is used of the angel of the LORD.[^ddd] By the time of the [New Testament](/biblical-studies/new-testament/) the word had become the name of one great enemy, also called the devil, who tempts people, opposes [God](/systematic-theology/doctrine-of-god/), and rules the forces of evil.[^ddd]
+Satan makes only a few appearances in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and in most of them he does not even have a name. The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") word *satan* means "adversary" or "accuser." It can be used of a human enemy, and once it is used of the angel of the LORD.[^ddd] By the time of the [New Testament](/biblical-studies/new-testament/) the word had become the name of one great enemy, also called the devil, who tempts people, opposes [God](/systematic-theology/doctrine-of-god/), and rules the forces of evil.[^ddd]
 
 Christians have usually taught that Satan is a fallen angel. God made him good, and he turned to evil by his own choice.[^ccc-fall] He is not a second god. His power has limits, and Christ has broken it. How this belief grew is one of the most discussed questions in the study of [the Bible](/systematic-theology/scripture-and-its-authority/). This article describes the biblical passages, the teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the debates among scholars. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/), and a companion article covers [Angels and Demons](/systematic-theology/angels-and-demons/).
 
@@ -16,43 +16,43 @@ Christians have usually taught that Satan is a fallen angel. God made him good, 
 
 Four passages use *satan* of a heavenly being.[^ddd]
 
-- **Numbers 22.** The angel of the LORD blocks the road of the prophet Balaam "as a satan," that is, as an opponent. Here the adversary is God's own servant.
-- **Job 1-2.** Among the "sons of God" who gather before the LORD is one called "the satan." He questions whether Job serves God for nothing, and he receives permission to test him.
-- **Zechariah 3.** The satan stands ready to accuse Joshua the high priest, and the LORD rebukes him.
-- **1 Chronicles 21:1.** A satan moves King David to count the people. The older account in 2 Samuel 24 says that the anger of the LORD moved him.
+- **Numbers 22.** The angel of the LORD blocks the road of the prophet [Balaam](https://en.wikipedia.org/wiki/Balaam "Balaam on Wikipedia") "as a satan," that is, as an opponent. Here the adversary is God's own servant.
+- **Job 1-2.** Among the "sons of God" who gather before the LORD is one called "the satan." He questions whether [Job](https://en.wikipedia.org/wiki/Book_of_Job "Job on Wikipedia") serves God for nothing, and he receives permission to test him.
+- **Zechariah 3.** The satan stands ready to accuse [Joshua the high priest](https://en.wikipedia.org/wiki/Joshua_the_High_Priest "Joshua the high priest on Wikipedia"), and the LORD rebukes him.
+- **1 Chronicles 21:1.** A satan moves King [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") to count the people. The older account in 2 Samuel 24 says that the anger of the LORD moved him.
 
-In Job and Zechariah the Hebrew has the word "the" before *satan*. Hebrew does not put "the" before a personal name, so most scholars think that these passages describe a role, something like "the Accuser."[^ddd][^walton-demons] English Bibles usually print "Satan" all the same. The verse in Chronicles has no "the," and many take it as the first use of the name. Others doubt it.[^ddd]
+In Job and [Zechariah](https://en.wikipedia.org/wiki/Book_of_Zechariah "Zechariah on Wikipedia") the Hebrew has the word "the" before *satan*. Hebrew does not put "the" before a personal name, so most scholars think that these passages describe a role, something like "the Accuser."[^ddd][^walton-demons] English Bibles usually print "Satan" all the same. The verse in [Chronicles](https://en.wikipedia.org/wiki/Books_of_Chronicles "Chronicles on Wikipedia") has no "the," and many take it as the first use of the name. Others doubt it.[^ddd]
 
-Michael Heiser, an evangelical scholar who wrote widely on the unseen world, agrees that the figure in Job is not the devil of the New Testament. He describes him as an officer of God's court who reports on human beings.[^heiser-demons] G. J. Riley, writing in the *Dictionary of Deities and Demons*, disagrees. He notes that a mere prosecutor does not destroy a man's children and health, and he sees in Job a real enemy who competes with God for Job's loyalty.[^ddd]
+[Michael Heiser](https://en.wikipedia.org/wiki/Michael_S._Heiser "Michael Heiser on Wikipedia"), an evangelical scholar who wrote widely on the unseen world, agrees that the figure in Job is not the devil of the New Testament. He describes him as an officer of God's court who reports on human beings.[^heiser-demons] G. J. Riley, writing in the *Dictionary of Deities and Demons*, disagrees. He notes that a mere prosecutor does not destroy a man's children and health, and he sees in Job a real enemy who competes with God for Job's loyalty.[^ddd]
 
 ### The serpent
 
-Genesis 3 tells how a serpent led the first woman and man to disobey God. Genesis never calls it Satan. That link appears in later writings, and the New Testament makes it plain:
+Genesis 3 tells how a serpent led the first woman and man to disobey God. [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") never calls it Satan. That link appears in later writings, and the New Testament makes it plain:
 
 > And the great dragon was hurled down — that ancient serpent called the devil and Satan, the deceiver of the whole world. He was hurled to the earth, and his angels with him.
 >
 > Revelation 12:9 (BSB)
 
-Most Christians have therefore read the serpent as Satan. Heiser argues that the serpent of Genesis was already meant to be a rebel from among the heavenly beings, and that the name Satan was attached to him later.[^heiser-demons] John Walton and J. Harvey Walton argue that the serpent and the devil were at first unrelated, and that Genesis should be read without the later idea.[^walton-demons]
+Most Christians have therefore read the serpent as Satan. Heiser argues that the serpent of Genesis was already meant to be a rebel from among the heavenly beings, and that the name Satan was attached to him later.[^heiser-demons] [John Walton](https://en.wikipedia.org/wiki/John_H._Walton "John Walton on Wikipedia") and J. Harvey Walton argue that the serpent and the devil were at first unrelated, and that Genesis should be read without the later idea.[^walton-demons]
 
 ### Lucifer and the fall
 
 Many people know the story of Lucifer, the brightest of the angels, who rebelled out of pride and was thrown out of heaven with a third of the angels. No single passage of the Bible tells it. It was put together from several.
 
-- **Isaiah 14:12-15** mocks the king of Babylon as a "day star" who has fallen from heaven. The Latin Bible translated the Hebrew word as *lucifer*, "light-bearer," a name for the morning star.[^wright-satan]
-- **Ezekiel 28:11-19** mourns the king of Tyre as one who was once perfect in Eden.
+- **[Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") 14:12-15** mocks the king of Babylon as a "day star" who has fallen from heaven. The [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") translated the Hebrew word as *lucifer*, "light-bearer," a name for the [morning star](https://en.wikipedia.org/wiki/Venus "morning star on Wikipedia").[^wright-satan]
+- **Ezekiel 28:11-19** mourns the king of [Tyre](https://en.wikipedia.org/wiki/Tyre,_Lebanon "Tyre on Wikipedia") as one who was once perfect in [Eden](https://en.wikipedia.org/wiki/Garden_of_Eden "Eden on Wikipedia").
 - **Luke 10:18.** Jesus says, "I saw Satan fall like lightning from heaven" (BSB).
 - **Revelation 12:4** speaks of a dragon whose tail sweeps away a third of the stars.
 
-In the third century [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah and Ezekiel as accounts of Satan's fall, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and most later teachers followed him.[^ndt-davie][^origen-principles-1b] [Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
+In the third century [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah and [Ezekiel](https://en.wikipedia.org/wiki/Book_of_Ezekiel "Ezekiel on Wikipedia") as accounts of Satan's fall, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and most later teachers followed him.[^ndt-davie][^origen-principles-1b] [Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
 
 Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that [the prophets](/biblical-studies/old-testament-prophets/) compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons think that the passages concern only the kings.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the [creation](/systematic-theology/creation/) of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
 
 ### The devil in the New Testament
 
-The Greek word *diabolos*, "slanderer," became our word *devil*. The New Testament uses it and *Satan* for the same being.[^ddd] He is also called the evil one, the tempter, Beelzebul, and the ruler of this world.
+The [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") word *diabolos*, "slanderer," became our word *devil*. The New Testament uses it and *Satan* for the same being.[^ddd] He is also called the evil one, the tempter, Beelzebul, and the ruler of this world.
 
-- **He tempts.** He tries to turn [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) from his path in the desert (Matthew 4:1-11). He enters Judas (Luke 22:3), and he "masquerades as an angel of light" (2 Corinthians 11:14, BSB).
+- **He tempts.** He tries to turn [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) from his path in the desert (Matthew 4:1-11). He enters [Judas](https://en.wikipedia.org/wiki/Judas_Iscariot "Judas on Wikipedia") (Luke 22:3), and he "masquerades as an angel of light" (2 Corinthians 11:14, BSB).
 - **He harms.** Some illness is traced to him (Luke 13:16), and so is the persecution of Christians.
 - **He is beaten.** Jesus describes his own work as entering a strong man's house and tying him up (Mark 3:27).
 
@@ -66,7 +66,7 @@ The New Testament says that Christ disarmed the evil powers by his cross (Coloss
 
 Paul's circle told Christians that their struggle is not "against flesh and blood" but against spiritual powers (Ephesians 6:12, BSB). The weapons listed are truth, righteousness, faith, the word of God, and prayer. Peter's letter says to resist the devil by "standing firm in your faith" (1 Peter 5:9, BSB).
 
-Christians apply this in different ways. Some stress daily resistance to temptation. Some practice prayer for deliverance from evil spirits. Some mission writers, such as C. Peter Wagner, speak of battle with spirits who rule over territories.[^ndt-davie] Heiser believes that such powers are real, but he does not think that power encounters are the main form of spiritual warfare.[^heiser-demons]
+Christians apply this in different ways. Some stress daily resistance to temptation. Some practice prayer for deliverance from evil spirits. Some mission writers, such as [C. Peter Wagner](https://en.wikipedia.org/wiki/C._Peter_Wagner "C. Peter Wagner on Wikipedia"), speak of battle with spirits who rule over territories.[^ndt-davie] Heiser believes that such powers are real, but he does not think that power encounters are the main form of spiritual warfare.[^heiser-demons]
 
 The Waltons object to the whole picture of a war between God and spirits, which they call "conflict theology."[^walton-demons]
 
@@ -74,25 +74,25 @@ The Waltons object to the whole picture of a war between God and spirits, which 
 
 ### How did the idea grow?
 
-Many scholars trace a development. In the older books of the Bible good and bad events both come from God. After the Babylonian exile, Jews lived under Persian rule and met the Zoroastrian religion, which described a war between a good and an evil spirit. In the following centuries Jewish writers named leaders of the evil spirits, such as Mastema, Belial, and Satan.[^ddd] Wright concludes that Israel came to separate God from evil, and that a personal figure of evil emerged in this way.[^wright-satan]
+Many scholars trace a development. In the older books of the Bible good and bad events both come from God. After the [Babylonian exile](https://en.wikipedia.org/wiki/Babylonian_captivity "Babylonian exile on Wikipedia"), [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia") lived under [Persian rule](https://en.wikipedia.org/wiki/Yehud_%28Persian_province%29 "Persian rule on Wikipedia") and met the [Zoroastrian](https://en.wikipedia.org/wiki/Zoroastrianism "Zoroastrian on Wikipedia") religion, which described a war between a good and an evil spirit. In the following centuries Jewish writers named leaders of the evil spirits, such as [Mastema](https://en.wikipedia.org/wiki/Mastema "Mastema on Wikipedia"), Belial, and Satan.[^ddd] Wright concludes that [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") came to separate God from evil, and that a personal figure of evil emerged in this way.[^wright-satan]
 
-Some of this is disputed. P. L. Day finds no clear development of Satan inside the Hebrew Bible, because its passages do not all concern the same being.[^ddd] Heiser grants some Persian influence and argues that the main ideas have roots in Israel's own Scriptures.[^heiser-demons] 
+Some of this is disputed. P. L. Day finds no clear development of Satan inside the Hebrew Bible, because its passages do not all concern the same being.[^ddd] Heiser grants some [Persian](https://en.wikipedia.org/wiki/Achaemenid_Empire "Persian on Wikipedia") influence and argues that the main ideas have roots in Israel's own Scriptures.[^heiser-demons] 
 
 ### Judaism and Islam
 
 In rabbinic writings Satan tempts, accuses, and brings death. One saying identifies him with the evil impulse in the human heart. He remains a servant of God and is not the ruler of a rival kingdom.[^jewish-enc-satan]
 
-In the Qur'an, Iblis refuses to bow before Adam when God commands the angels to do so. God sends him away, and he is given time until the day of judgment.[^rodwell-koran]
+In the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia"), [Iblis](https://en.wikipedia.org/wiki/Iblis "Iblis on Wikipedia") refuses to bow before [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") when God commands the angels to do so. God sends him away, and he is given time until the day of judgment.[^rodwell-koran]
 
 ### The early and medieval church
 
-Early Christians believed that Christ had freed them from the devil's rule. [Tertullian](/historical-figures-and-councils/tertullian/), about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The Fourth Lateran Council stated this in 1215.[^lateran4]
+Early Christians believed that Christ had freed them from the devil's rule. [Tertullian](/historical-figures-and-councils/tertullian/), about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") stated this in 1215.[^lateran4]
 
-Fear of the devil had terrible results. Witchcraft was treated as a pact with him, and about fifty thousand people were probably executed for it. The trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
+Fear of the devil had terrible results. [Witchcraft](https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period "Witchcraft on Wikipedia") was treated as a pact with him, and about fifty thousand people were probably executed for it. The trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
 
 ### Modern times
 
-Friedrich Schleiermacher held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. [Karl Barth](/historical-figures-and-councils/karl-barth/) spoke of evil as a real and destructive power, but refused to give the devil a proper place in God's creation. After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
+[Friedrich Schleiermacher](https://en.wikipedia.org/wiki/Friedrich_Schleiermacher "Friedrich Schleiermacher on Wikipedia") held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. [Karl Barth](/historical-figures-and-councils/karl-barth/) spoke of evil as a real and destructive power, but refused to give the devil a proper place in God's creation. After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
 
 ## Key Scripture References
 
