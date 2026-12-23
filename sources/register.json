@@ -127,7 +127,7 @@
 		"publisher": "Baker Academic",
 		"year": "2013",
 		"isbn": "9780801036439",
-		"note": "Edition statement not confirmed by the catalog record. 3rd edition, 2013: copy in Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "Edition statement not confirmed by the catalog record. 3rd edition, 2013: copy in Jonathan's Calibre library; passages read 2026-12-22. Passages on the terms for sin, Niebuhr and Tillich read 2026-12-23."
 	},
 	{
 		"id": "book-of-concord",
@@ -1205,7 +1205,7 @@
 		"publisher": "Holman Reference",
 		"year": "2011",
 		"isbn": "9780805495485",
-		"note": "Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference. Project copy; entries Revelation of God and Revelation of Jesus Christ read 2026-12-23."
+		"note": "Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference. Project copy; entries Revelation of God and Revelation of Jesus Christ read 2026-12-23. Entries Pentateuch and Exodus read in part 2026-12-23."
 	},
 	{
 		"id": "hahn-catholic-dict",
@@ -1215,7 +1215,7 @@
 		"publisher": "Doubleday",
 		"year": "2009",
 		"isbn": "9780385512299",
-		"note": "Used to check glossary definitions. Project copy; entries Revelation (Book of), Biblical Criticism and Divino Afflante Spiritu read 2026-12-23. Entry Covenant read 2026-12-23."
+		"note": "Used to check glossary definitions. Project copy; entries Revelation (Book of), Biblical Criticism and Divino Afflante Spiritu read 2026-12-23. Entry Covenant read 2026-12-23. Entries Pentateuch, Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Sin and Luke read in part 2026-12-23."
 	},
 	{
 		"id": "jddj-pccu",
@@ -1831,7 +1831,7 @@
 		"publisher": "Wiley-Blackwell",
 		"year": "2012",
 		"isbn": "9780470672853",
-		"note": "2nd edition, dated 2012 in its own list of works and in the catalog, copyright 2013 John Wiley & Sons (copyright page of the copy in Jonathan's Calibre library; ISBN 978-0-470-67285-3). Passages read 2026-12-23: the introduction on the discipline and its history, Augustine, Peter Lombard, and ressourcement."
+		"note": "2nd edition, dated 2012 in its own list of works and in the catalog, copyright 2013 John Wiley & Sons (copyright page of the copy in Jonathan's Calibre library; ISBN 978-0-470-67285-3). Passages read 2026-12-23: the introduction on the discipline and its history, Augustine, Peter Lombard, and ressourcement. Passage on Valerie Saiving read 2026-12-23."
 	},
 	{
 		"id": "mcgrath-open-secret",
@@ -6448,5 +6448,68 @@
 		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html",
 		"expect": "right to religious freedom",
 		"note": "Section 2 read 2026-12-23."
+	},
+	{
+		"id": "augustine-city-14",
+		"kind": "online",
+		"who": "Augustine",
+		"title": "City of God, book 14 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/120114.htm",
+		"expect": "undue exaltation",
+		"note": "Chapter 13 read; also book 11, chapter 9. Read 2026-12-23."
+	},
+	{
+		"id": "aquinas-st1-48",
+		"kind": "online",
+		"who": "Aquinas, Thomas",
+		"title": "Summa Theologiae I, question 48 (evil), at New Advent",
+		"url": "https://www.newadvent.org/summa/1048.htm",
+		"expect": "absence of good",
+		"note": "Articles 1 and 3 read. Read 2026-12-23."
+	},
+	{
+		"id": "aquinas-st12-99",
+		"kind": "online",
+		"who": "Aquinas, Thomas",
+		"title": "Summa Theologiae I-II, question 99 (precepts of the Old Law), at New Advent",
+		"url": "https://www.newadvent.org/summa/2099.htm",
+		"expect": "judicial precepts",
+		"note": "Articles 2 to 4 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "luther-romans-preface",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Preface to the Letter of St. Paul to the Romans (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/l/luther/romans/pref_romans.html",
+		"expect": "only unbelief",
+		"note": "Passage on sin and unbelief read. Read 2026-12-23."
+	},
+	{
+		"id": "jp2-sollicitudo",
+		"kind": "online",
+		"who": "John Paul II",
+		"title": "Sollicitudo rei socialis (1987)",
+		"url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html",
+		"expect": "structures of sin",
+		"note": "Section 36 read. Read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-egypt",
+		"kind": "online",
+		"who": "Kaltner, John",
+		"title": "Egypt (Bible Odyssey, Society of Biblical Literature)",
+		"url": "https://www.bibleodyssey.org/articles/egypt/",
+		"expect": "not mentioned in written records",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nova-meyers",
+		"kind": "online",
+		"who": "Meyers, Carol",
+		"title": "Moses and the Exodus (interview, NOVA, PBS, 2008)",
+		"url": "https://www.pbs.org/wgbh/nova/article/moses-exodus/",
+		"expect": "mnemohistory",
+		"note": "Interview read in part: Canaanites in Egypt, no direct evidence, collective memory. Read 2026-12-23."
 	}
 ]

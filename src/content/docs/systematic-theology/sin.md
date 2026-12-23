@@ -6,9 +6,9 @@ id: "THG-0114"
 
 ## Quick Summary
 
-Christians agree that all human beings sin and that [God](/systematic-theology/doctrine-of-god/) forgives sin in Christ, but the churches differ on whether human beings inherit the guilt of Adam's sin or only its effects. The discussion has long turned on the last words of Romans 5:12, which the [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") that [Augustine](/historical-figures-and-councils/augustine-of-hippo/) read rendered in a way that he understood as saying that all sinned "in" [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia"), while the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") is now generally translated as "because all sinned" (Romans 5:12, BSB).
+Christians agree that all human beings sin and that [God](/systematic-theology/doctrine-of-god/) forgives sin in Christ, but the churches differ on whether human beings inherit the guilt of Adam's sin or only its effects. The discussion has long turned on the last words of Romans 5:12, which the [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") that [Augustine](/historical-figures-and-councils/augustine-of-hippo/) read rendered in a way that he understood as saying that all sinned "in" [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia"), while the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") is now generally translated as "because all sinned" (Romans 5:12, BSB).[^kelly-ecd]
 
-In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some [New Testament](/biblical-studies/new-testament/) writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people, against oneself, and against [creation](/systematic-theology/creation/).
+In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some [New Testament](/biblical-studies/new-testament/) writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people and against oneself,[^hahn-catholic-dict][^ccc] and many Christians add that it is a wrong against [creation](/systematic-theology/creation/).
 
 The major traditions also agree that sin has damaged human life and is the root of death and alienation. They differ on how sin is passed on from Adam, on how far it damages the human will, on how to classify the gravity of sins, and on how forgiveness is received. [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") and [Muslim](https://en.wikipedia.org/wiki/Islam "Muslim on Wikipedia") teaching also treats sin as a serious matter, and Jewish tradition does not teach that sin is inherited in the way that most Christian churches have taught.
 
@@ -18,7 +18,7 @@ This article describes the biblical language, the main concepts, the history, an
 
 ### The language of sin in the Bible
 
-[The Bible](/systematic-theology/scripture-and-its-authority/) uses many words for sin, and they bring out different aspects of it. In the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), the commonest root, *chata'*, is used for missing a mark or a way, and by extension for wrongdoing. Another word, *pesha'*, means a transgression or a rebellion, and *'avon* means iniquity or guilt and its consequences. Wrongdoing is also described as uncleanness, as idolatry, and as breaking the [covenant](/biblical-studies/covenant-in-the-bible/). In the New Testament, the commonest Greek word is *hamartia*, which is often explained as "missing the mark," and others include *parabasis* (transgression), *anomia* (lawlessness), and *adikia* (unrighteousness). Scholars caution that the meaning of a word is set by how it is used and not only by its root, and so these meanings should be treated as aids to understanding and not as definitions.
+[The Bible](/systematic-theology/scripture-and-its-authority/) uses many words for sin, and they bring out different aspects of it. In the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), the commonest root, *chata'*, is used for missing a mark or a way, and by extension for wrongdoing. Another word, *pesha'*, means a transgression or a rebellion, and *'avon* means iniquity or guilt and its consequences.[^hahn-catholic-dict][^erickson-ct] Wrongdoing is also described as uncleanness, as idolatry, and as breaking the [covenant](/biblical-studies/covenant-in-the-bible/). In the New Testament, the commonest Greek word is *hamartia*, which is often explained as "missing the mark," and others include *parabasis* (transgression), *anomia* (lawlessness), and *adikia* (unrighteousness). Scholars caution that the meaning of a word is set by how it is used and not only by its root, and so these meanings should be treated as aids to understanding and not as definitions. "Missing the mark," for example, can sound like an honest mistake, but Erickson notes that in the Bible the word points to a chosen and culpable failure.[^erickson-ct]
 
 The Bible presents sin in several ways. It is disobedience to a command, as in the account of the first human beings (Genesis 3:6). It is universal (Romans 3:23). It is a matter of the heart, as [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) teaches in the [Gospel of Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Gospel of Mark on Wikipedia") when he says that evil comes from within a person, and a matter of the whole of life. It is, above all, an offense against God, as the penitent speaker in the [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") confesses:
 
@@ -26,7 +26,7 @@ The Bible presents sin in several ways. It is disobedience to a command, as in t
 >
 > Psalm 51:3-5 (BSB)
 
-The last line of this passage has been read in several ways. Augustine and many later theologians took it as a reference to the sinfulness that every human being has from the beginning of life. Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. The passage is not a settled proof for either side.
+The last line of this passage has been read in several ways. [Origen](https://en.wikipedia.org/wiki/Origen "Origen on Wikipedia"), [Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on Wikipedia"), and Augustine took it as evidence of a sinfulness that every human being has from the beginning of life, though Origen explained it by a fall of souls before this world and not by descent from Adam.[^kelly-ecd] Many modern commentators read it as the penitent's way of saying that he has been sinful for as long as he can remember, and they do not take it as a statement about conception or about inherited sin. Erickson reads it as saying that the speaker was sinful from the very beginning of life, but not that the act of conception is sinful.[^erickson-ct] The passage is not a settled proof for either side.
 
 In the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), sin is also described as a power that enters the world and rules over human beings:
 
@@ -40,8 +40,8 @@ Paul's account of sin, death, and the law in Romans 5 to 8 has had more influenc
 
 Christian [theology](/systematic-theology/christian-theology/) distinguishes several senses of the word.
 
-- **Actual sins.** Particular thoughts, words, deeds, and omissions that are contrary to God's will. The tradition speaks of sins of commission and of omission.
-- **Sinfulness, or the sinful condition.** The disordered state of the human heart from which actual sins arise, which many traditions call original sin.
+- **Actual sins.** Particular thoughts, words, deeds, and omissions that are contrary to God's will. The tradition speaks of sins of commission and of omission.[^ccc]
+- **Sinfulness, or the sinful condition.** The disordered state of the human heart from which actual sins arise, which many traditions call original sin.[^ccc][^westminster-confession-ccel]
 - **Sin as a power.** In Paul, sin is almost a personified force that enslaves human beings and from which Christ sets them free. This sense is prominent in [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) accounts and in many modern studies of Paul.
 - **Sin as relational.** Sin damages four relations: to God, to other people, to oneself, and to the created world. Some theologians stress this more than the language of law and guilt.
 
@@ -49,12 +49,12 @@ Christian [theology](/systematic-theology/christian-theology/) distinguishes sev
 
 Theologians have offered several accounts of what is basic in sin.
 
-- **Pride and the turning from God.** Augustine taught that sin begins with pride, the turning of the will from God, who is the highest good, to lesser goods. He and, after him, [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) described evil as a privation, a lack of the good that ought to be, and not a thing with its own being. This has been the main line of Western thought, and it makes sense of the claim that sin is real and harmful, while God is not its creator.
-- **Unbelief and distrust.** [Luther](/historical-figures-and-councils/martin-luther/) described the root of sin as unbelief, the failure to trust God, from which the works of sin follow.
-- **Pride and sensuality.** The American theologian [Reinhold Niebuhr](https://en.wikipedia.org/wiki/Reinhold_Niebuhr "Reinhold Niebuhr on Wikipedia"), in the twentieth century, described sin as arising from human anxiety, which leads either to pride, in which a person puts himself in the place of God, or to sensuality, which is flight from freedom into lesser things.
-- **Pride, sloth, and falsehood.** [Karl Barth](/historical-figures-and-councils/karl-barth/) described sin as pride, sloth (a refusal of the call to act), and falsehood, in his doctrine of reconciliation.
-- **Self-denial.** Some feminist theologians, beginning with Valerie Saiving in 1960, have said that an account of sin as pride does not fit the experience of many women, for whom the temptation may be the loss of self, and they have urged that sin includes a refusal to be the person God has made.
-- **Estrangement.** The twentieth-century theologian [Paul Tillich](https://en.wikipedia.org/wiki/Paul_Tillich "Paul Tillich on Wikipedia") described sin as estrangement from God, from others, and from oneself.
+- **Pride and the turning from God.** Augustine taught that sin begins with pride, the turning of the will from God, who is the highest good, to lesser goods. He and, after him, [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) described evil as a privation, a lack of the good that ought to be, and not a thing with its own being. This has been the main line of Western thought, and it makes sense of the claim that sin is real and harmful, while God is not its creator.[^augustine-city-14][^aquinas-st1-48]
+- **Unbelief and distrust.** [Luther](/historical-figures-and-councils/martin-luther/) described the root of sin as unbelief, the failure to trust God, from which the works of sin follow.[^luther-romans-preface]
+- **Pride and sensuality.** The American theologian [Reinhold Niebuhr](https://en.wikipedia.org/wiki/Reinhold_Niebuhr "Reinhold Niebuhr on Wikipedia"), in the twentieth century, described sin as arising from human anxiety, which leads either to pride, in which a person puts himself in the place of God, or to sensuality, which is flight from freedom into lesser things.[^erickson-ct]
+- **Pride, sloth, and falsehood.** [Karl Barth](/historical-figures-and-councils/karl-barth/) described sin as pride, sloth (a refusal of the call to act), and falsehood, in his doctrine of reconciliation.[^barth-essential]
+- **Self-denial.** Some feminist theologians, beginning with Valerie Saiving in 1960, have said that an account of sin as pride does not fit the experience of many women, for whom the temptation may be the loss of self, and they have urged that sin can also take the form of neglecting or losing the self.[^mcgrath-historical-theology]
+- **Estrangement.** The twentieth-century theologian [Paul Tillich](https://en.wikipedia.org/wiki/Paul_Tillich "Paul Tillich on Wikipedia") described sin as estrangement from God, from others, and from oneself.[^erickson-ct]
 
 These descriptions are not exclusive, and many theologians use several of them.
 
@@ -67,11 +67,11 @@ These descriptions are not exclusive, and many theologians use several of them.
 
 ### Social and structural sin
 
-Christians have long held that sin is more than a private matter. In the twentieth century, the teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the work of theologians gave more attention to the ways in which sin is built into the structures of society, such as laws, economic systems, and cultures that damage people. The Social Gospel movement, led by [Walter Rauschenbusch](https://en.wikipedia.org/wiki/Walter_Rauschenbusch "Walter Rauschenbusch on Wikipedia"), and the liberation theologies of [Latin America](https://en.wikipedia.org/wiki/Latin_America "Latin America on Wikipedia") and elsewhere made this a major theme, and [Pope John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II "Pope John Paul II on Wikipedia") used the phrase "structures of sin" in his 1987 encyclical *Sollicitudo rei socialis*. Theologians differ on how this language should be used, and some warn that it can reduce the responsibility of individuals. Others hold that without it much of the Bible's concern with injustice cannot be understood.
+Christians have long held that sin is more than a private matter. In the twentieth century, the teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the work of theologians gave more attention to the ways in which sin is built into the structures of society, such as laws, economic systems, and cultures that damage people. The Social Gospel movement, led by [Walter Rauschenbusch](https://en.wikipedia.org/wiki/Walter_Rauschenbusch "Walter Rauschenbusch on Wikipedia"), and the liberation theologies of [Latin America](https://en.wikipedia.org/wiki/Latin_America "Latin America on Wikipedia") and elsewhere made this a major theme, and [Pope John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II "Pope John Paul II on Wikipedia") used the phrase "structures of sin" in his 1987 encyclical *Sollicitudo rei socialis*.[^jp2-sollicitudo][^dyrness-gdt][^ndt-davie] Theologians differ on how this language should be used, and some warn that it can reduce the responsibility of individuals. The Catechism ties the two together, calling structures of sin "the expression and effect of personal sins."[^ccc] Others hold that without it much of the Bible's concern with injustice cannot be understood.
 
 ### The consequences of sin and its forgiveness
 
-The Christian tradition describes the consequences of sin in several ways: as guilt, which is the liability to judgment, as corruption, which is damage to the person, as bondage, and as death, physical and spiritual. Paul connects sin and death in Romans 5 and 6, and the tradition has taken death as both a consequence of sin and a sign of it.
+The Christian tradition describes the consequences of sin in several ways: as guilt, which is the liability to judgment, as corruption, which is damage to the person, as bondage, and as death, physical and spiritual. Paul connects sin and death in Romans 5 and 6, and the tradition has taken death as a consequence of sin.[^ccc][^kelly-ecd]
 
 The Christian message is that sin is forgiven and its power broken through Christ, whose death and resurrection are the subject of the article on the [Atonement](/systematic-theology/atonement/). The practice of repentance and confession has had a central place in worship:
 
@@ -79,11 +79,11 @@ The Christian message is that sin is forgiven and its power broken through Chris
 >
 > 1 John 1:8-9 (BSB)
 
-The churches differ on the form of confession. The Catholic Church teaches that sins committed after [baptism](/systematic-theology/sacraments-and-ordinances/) are forgiven in the sacrament of penance, in which a priest pronounces absolution. The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, though it is less common in practice. Many other Protestant churches stress confession to God, common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
+The churches differ on the form of confession. The Catholic Church teaches that sins committed after [baptism](/systematic-theology/sacraments-and-ordinances/) are forgiven in the sacrament of penance, which is meant above all for grave sins, in which a priest pronounces absolution.[^ccc] The Orthodox churches also practice confession to a priest, who is understood as a witness and a minister of God's forgiveness. Lutheran churches teach private confession and absolution, which the [Augsburg Confession](https://en.wikipedia.org/wiki/Augsburg_Confession "Augsburg Confession on Wikipedia") says should be kept, though without requiring a list of every sin;[^schaff-creeds3] it is less common in practice. Many other Protestant churches stress confession to God,[^westminster-confession-ccel] common confession in worship, and the encouragement of fellow believers. All teach that forgiveness is given by God on account of Christ and not earned by the penitent.
 
 ### Sin and responsibility
 
-Christian teaching distinguishes sin from temptation, from the limits of being a creature, from suffering, and from sickness. The New Testament says that Jesus was tempted and did not sin, a point discussed in the article on [Christology](/systematic-theology/christology/). The churches teach that human beings are responsible for their sins, and they also recognize that guilt can be lessened by ignorance, by compulsion, or by illness, and that sin is often shaped by forces which the person did not choose. How freedom, responsibility, and the effects of sin on the will are related is the question of the traditions' differences on grace and freedom.
+Christian teaching distinguishes sin from temptation, from the limits of being a creature, from suffering, and from sickness. The New Testament says that Jesus was tempted and did not sin, a point discussed in the article on [Christology](/systematic-theology/christology/). The churches teach that human beings are responsible for their sins, and they also recognize that guilt can be lessened by ignorance, by compulsion, or by illness, and that sin is often shaped by forces which the person did not choose.[^ccc] How freedom, responsibility, and the effects of sin on the will are related is the question of the traditions' differences on grace and freedom.
 
 ### Disputed questions
 
@@ -150,6 +150,18 @@ The major traditions agree that all human beings sin, that sin has damaged human
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 
+**Also used in the notes**
+
+- Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
+- Augustine. [*City of God*, book 14](https://www.newadvent.org/fathers/120114.htm). New Advent.
+- Luther, Martin. [Preface to the Letter of St. Paul to the Romans](https://www.ccel.org/l/luther/romans/pref_romans.html). Christian Classics Ethereal Library.
+- Johnson, Keith L. *The Essential Karl Barth: A Reader and Commentary*. Grand Rapids: Baker Academic, 2019.
+- McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012.
+- John Paul II. [*Sollicitudo rei socialis*](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html). 1987. Vatican website.
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm). Christian Classics Ethereal Library.
+
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
@@ -161,7 +173,7 @@ The major traditions agree that all human beings sin, that sin has damaged human
 - My Jewish Learning. [The Birth of the Good Inclination](https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/).
 - Reconstructing Judaism. [Sin and Forgiveness](https://www.reconstructingjudaism.org/article/sin-and-forgiveness/).
 
-[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website. Cited here for paragraphs 402 to 405 (original sin, and sin and death), 1446 to 1449 (penance), 1735 (what lessens responsibility), 1853 to 1860 (kinds of sin), and 1869 (structures of sin).
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
@@ -174,3 +186,14 @@ The major traditions agree that all human beings sin, that sin has damaged human
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
+[^hahn-catholic-dict]: Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009. Entry "Sin."
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013. Chapters on the nature, source, and extent of sin.
+[^westminster-confession-ccel]: Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm), 6.4 (original corruption and actual sins); 15.6 (confession of sins to God). Christian Classics Ethereal Library.
+[^augustine-city-14]: Augustine. [*City of God*, book 14](https://www.newadvent.org/fathers/120114.htm), chapter 13. New Advent. On evil as the loss of good, see also [book 11](https://www.newadvent.org/fathers/120111.htm), chapter 9.
+[^aquinas-st1-48]: Thomas Aquinas. [*Summa Theologiae* I, question 48](https://www.newadvent.org/summa/1048.htm), articles 1 and 3. New Advent.
+[^luther-romans-preface]: Luther, Martin. [Preface to the Letter of St. Paul to the Romans](https://www.ccel.org/l/luther/romans/pref_romans.html). Christian Classics Ethereal Library.
+[^barth-essential]: Johnson, Keith L. *The Essential Karl Barth: A Reader and Commentary*. Grand Rapids: Baker Academic, 2019. Selections from the doctrine of reconciliation.
+[^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012. The discussion of Valerie Saiving.
+[^jp2-sollicitudo]: John Paul II. [*Sollicitudo rei socialis*](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html) (1987), section 36. Vatican website.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008. On structural sin in liberation theology and Catholic social teaching.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. On Walter Rauschenbusch and the social gospel.
