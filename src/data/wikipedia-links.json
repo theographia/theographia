@@ -104,7 +104,10 @@
   "title": "Africa",
   "priority": 1,
   "checked": "2026-12-22",
-  "before": "(?:South|North|West|East|Saharan|Roman) $"
+  "before": "(?:South|North|West|East|Saharan|Roman) $",
+  "by_article": {
+   "tertullian": ""
+  }
  },
  "African Methodist Episcopal Church": {
   "title": "African Methodist Episcopal Church",
@@ -934,7 +937,10 @@
  "Carthage": {
   "title": "Ancient Carthage",
   "priority": 2,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "tertullian": ""
+  }
  },
  "Caspar Schwenckfeld": {
   "title": "Caspar Schwenckfeld",
@@ -4104,7 +4110,12 @@
  "Oxford": {
   "title": "Oxford",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "thirty-nine-articles-of-religion": "",
+   "tertullian": "",
+   "gospel-of-luke": ""
+  }
  },
  "Oxford Movement": {
   "title": "Oxford Movement",
@@ -6012,7 +6023,10 @@
   "priority": 1,
   "planned": "THG-0412",
   "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "gospel-of-luke": ""
+  }
  },
  "Zephaniah": {
   "title": "Book of Zephaniah",
@@ -8082,7 +8096,8 @@
    "john-newton": "",
    "jesus-of-nazareth": "",
    "christian-ethics": "",
-   "restorationist-christianity": ""
+   "restorationist-christianity": "",
+   "gospel-of-luke": ""
   },
   "checked": "2026-12-23"
  },
@@ -8221,7 +8236,10 @@
  "Lazarus": {
   "title": "Lazarus of Bethany",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "gospel-of-luke": ""
+  }
  },
  "Bethlehem": {
   "title": "Bethlehem",
@@ -8806,7 +8824,8 @@
    "westminster-assembly-1643-1653": "Parliament of England",
    "anglican-communion": "Parliament of England",
    "jan-hus": "Parliament of England",
-   "john-knox": "Parliament of Scotland"
+   "john-knox": "Parliament of Scotland",
+   "thirty-nine-articles-of-religion": "Parliament of England"
   },
   "before": "(?:Acts? of|World\\'s) $",
   "checked": "2026-12-23"

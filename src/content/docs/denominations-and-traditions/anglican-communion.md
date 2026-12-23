@@ -20,7 +20,7 @@ The Archbishop of Canterbury is the senior bishop of the Church of England and, 
 
 Anglicans have long described their church as standing in the historic Catholic tradition and as reformed by [Scripture](/systematic-theology/scripture-and-its-authority/). The Church of England in the sixteenth century rejected the authority of the pope and a number of medieval teachings and practices, while keeping the creeds, the bishops, and much of the shape of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) year and its worship. This position has been read in different ways. Some Anglicans stress the continuity with the church of the early centuries and of the [Middle Ages](/church-history/medieval-christianity/) and prefer to be called Catholic. Others stress the Reformation and the authority of Scripture and are called Evangelical or Protestant. A third strand has stressed the use of reason and an openness to learning, and is often called "broad church" or liberal. All three are found within the communion as a whole, and often within a single province, and many Anglicans regard the holding of them together as characteristic of their tradition, while others regard it as a source of weakness.[^odcc]
 
-The teaching of the Church of England was set out in the [Thirty-Nine Articles](https://en.wikipedia.org/wiki/Thirty-nine_Articles "Thirty-Nine Articles on Wikipedia") of Religion, which took their final form in 1571, and in the *Book of Common Prayer*. The Articles affirm the [Trinity](/systematic-theology/trinity/) and the [person of Christ](/systematic-theology/christology/) in the language of the early councils, teach [justification](/systematic-theology/justification/) by faith, and say that Scripture contains all things necessary for [salvation](/systematic-theology/salvation-soteriology/), and they reject certain Roman Catholic teachings, among them the doctrine of [purgatory](/systematic-theology/purgatory/) and the sacrifice of the Mass as then practiced. The weight given to the Articles differs among Anglican provinces, and some no longer require clergy to affirm them.[^schaff-creeds3][^odcc]
+The teaching of the Church of England was set out in the [Thirty-Nine Articles](/systematic-theology/thirty-nine-articles-of-religion/) of Religion, which took their final form in 1571, and in the *Book of Common Prayer*. The Articles affirm the [Trinity](/systematic-theology/trinity/) and the [person of Christ](/systematic-theology/christology/) in the language of the early councils, teach [justification](/systematic-theology/justification/) by faith, and say that Scripture contains all things necessary for [salvation](/systematic-theology/salvation-soteriology/), and they reject certain Roman Catholic teachings, among them the doctrine of [purgatory](/systematic-theology/purgatory/) and the sacrifice of the Mass as then practiced. The weight given to the Articles differs among Anglican provinces, and some no longer require clergy to affirm them.[^schaff-creeds3][^odcc]
 
 ### Authority: Scripture, tradition, and reason
 
@@ -89,7 +89,7 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
 - Creeds and Confessions
-- Thirty-Nine Articles of Religion
+- [Thirty-Nine Articles of Religion](/systematic-theology/thirty-nine-articles-of-religion/)
 
 ## Selected Bibliography
 

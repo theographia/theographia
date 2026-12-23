@@ -6946,5 +6946,167 @@
 		"year": "2008",
 		"isbn": "9780718025533",
 		"note": "Updated 3rd edition. Chapters 43 (American evangelicals) and 45 (Vatican II) read 2026-12-23. In Jonathan's Calibre library."
+	},
+	{
+		"id": "articles-1801",
+		"kind": "online",
+		"who": "Episcopal Church",
+		"title": "The Thirty-Nine Articles (American text of 1801, with the English text of 1571 where it differs; Anglicans Online)",
+		"url": "https://anglicansonline.org/basics/thirty-nine_articles.html",
+		"expect": "containeth all things necessary to salvation",
+		"note": "Read in full. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-creeds1-edwardine",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1, section 79: The Edwardine Articles (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/creeds1.ix.vi.iv.html",
+		"expect": "Forty-two Articles of Religion",
+		"note": "Public-domain work of 1877. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-creeds1-elizabethan",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1, section 80: The Elizabethan Articles (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/creeds1.ix.vi.v.html",
+		"expect": "taken in part from those of 1553",
+		"note": "Public-domain work of 1877. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-creeds1-interpretation",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1, section 81: The Interpretation of the Articles (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/creeds1.ix.vi.vi.html",
+		"expect": "Anglo-Catholics and Tractarians",
+		"note": "Public-domain work of 1877. Section read in part. Read 2026-12-23."
+	},
+	{
+		"id": "newman-tract90",
+		"kind": "online",
+		"who": "Newman, John Henry",
+		"title": "Tract 90: Remarks on Certain Passages in the Thirty-Nine Articles (1841; Project Canterbury)",
+		"url": "https://anglicanhistory.org/tracts/tract90/introduction.html",
+		"expect": "catholic in heart and doctrine",
+		"note": "Introduction and conclusion read in part. Read 2026-12-23."
+	},
+	{
+		"id": "gafcon-jerusalem",
+		"kind": "online",
+		"who": "Global Anglican Future Conference",
+		"title": "The Jerusalem Statement, with the Jerusalem Declaration (2008)",
+		"url": "https://gafcon.org/about/the-jerusalem-statement/",
+		"expect": "We uphold the Thirty-nine Articles",
+		"note": "Section 4 of the declaration read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-praxeas",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "Against Praxeas (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0317.htm",
+		"expect": "portion of the whole",
+		"note": "Chapters 1, 2, 8 and 9 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-scapula",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "To Scapula (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0305.htm",
+		"expect": "it is a fundamental",
+		"note": "Chapter 2 read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-flesh",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On the Flesh of Christ (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0315.htm",
+		"expect": "the fact is certain, because it is impossible",
+		"note": "Chapter 5 read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-marcion4",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "Against Marcion, book 4 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/03124.htm",
+		"expect": "Tertullian Pursues His Argument",
+		"note": "Opening summary and first chapters read in part. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-baptism",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On Baptism (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0321.htm",
+		"expect": "little fishes",
+		"note": "Chapter 18 read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-modesty",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On Modesty (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0407.htm",
+		"expect": "a peremptory one too",
+		"note": "Chapters 1 and 21 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-apparel",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On the Apparel of Women (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0402.htm",
+		"expect": "gateway",
+		"note": "Book 1, chapter 1 read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-illustrious",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "On Illustrious Men (New Advent)",
+		"url": "https://www.newadvent.org/fathers/2708.htm",
+		"expect": "Give me the master",
+		"note": "Chapters 7 and 53 read. Read 2026-12-23."
+	},
+	{
+		"id": "benedict-tertullian",
+		"kind": "online",
+		"who": "Benedict XVI",
+		"title": "General Audience: Tertullian (30 May 2007)",
+		"url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070530.html",
+		"expect": "lacked the simplicity",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-ah1-27",
+		"kind": "online",
+		"who": "Irenaeus of Lyon",
+		"title": "Against Heresies, book 1, chapter 27 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103127.htm",
+		"expect": "he mutilates the",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-chaplet-na",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "The Chaplet, or De Corona (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0304.htm",
+		"expect": "we trace upon the forehead the sign",
+		"note": "Chapters 3 and 4 read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-monogamy-na",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On Monogamy (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0406.htm",
+		"expect": "second marriage",
+		"note": "Read in part. Read 2026-12-23."
 	}
 ]

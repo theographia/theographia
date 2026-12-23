@@ -817,5 +817,26 @@
 		"credit": "Jacques Gérard Milbert, engraved by M. Dubourg; Library of Congress",
 		"license": "Public domain",
 		"source": "https://www.loc.gov/item/98508274/"
+	},
+	"THG-0037": {
+		"file": "thg-0037.jpg",
+		"caption": "Matthew Parker, Archbishop of Canterbury, who led the revision that produced the Thirty-Nine Articles. Print of about 1769 after an older portrait.",
+		"credit": "Michael Tyson; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200265477"
+	},
+	"THG-0614": {
+		"file": "thg-0614.jpg",
+		"caption": "Tertullian writing at his desk, from a Dutch print of 1698.",
+		"credit": "After Jan Goeree; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200435766"
+	},
+	"THG-0433": {
+		"file": "thg-0433.jpg",
+		"caption": "Luke writing his Gospel, with the ox that is his symbol, from a Latin Bible made about 1100.",
+		"credit": "Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1968.190"
 	}
 }

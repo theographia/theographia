@@ -53,7 +53,7 @@ The New Testament itself uses several of these. In the letter to the [Galatians]
 >
 > Galatians 4:24 (BSB)
 
-In the [Gospel of Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Gospel of Luke on Wikipedia"), the risen [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) is said to have read the whole of the Old Testament as pointing to himself, a pattern that the church has followed in many of its readings:
+In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), the risen [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) is said to have read the whole of the Old Testament as pointing to himself, a pattern that the church has followed in many of its readings:
 
 > And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.
 >

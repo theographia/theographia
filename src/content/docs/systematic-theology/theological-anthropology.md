@@ -68,7 +68,7 @@ The Bible uses a range of words for human beings, such as the Hebrew *nephesh* (
 
 The early church was influenced in different ways by Platonic philosophy, which stressed the separation of the soul from the body.[^karkkainen-humanity] Christian teaching differed from it in holding that the body is part of God's good creation, that the human being is not complete without it, and that the end of the Christian hope is the resurrection of the body and not only the immortality of the soul. These topics are discussed in the planned articles on Soul, Spirit, and Body and on Humanity as Embodied Persons, and the hope of resurrection in the article on [Eschatology](/systematic-theology/eschatology/).
 
-On the origin of each soul, Christian writers have taken different views. In the creationist view, God creates each soul directly, and this is the teaching of the Catholic Church[^ccc] and of many Reformed theologians. In the traducian view, which [Tertullian](https://en.wikipedia.org/wiki/Tertullian "Tertullian on Wikipedia") held,[^kelly-ecd] the soul is passed on from parents along with the body.
+On the origin of each soul, Christian writers have taken different views. In the creationist view, God creates each soul directly, and this is the teaching of the Catholic Church[^ccc] and of many Reformed theologians. In the traducian view, which [Tertullian](/historical-figures-and-councils/tertullian/) held,[^kelly-ecd] the soul is passed on from parents along with the body.
 
 ### Male and female
 
