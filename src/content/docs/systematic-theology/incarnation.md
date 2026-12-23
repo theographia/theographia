@@ -61,7 +61,7 @@ Medieval theologians also asked whether the Son would have become human if human
 
 ### Kenosis
 
-The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippians 2:7, names the question of what the Son gave up in becoming human. The traditional answer is that the Son did not give up his divine nature or its attributes but took on the humble condition of a servant. In the nineteenth century, some theologians, such as Gottfried Thomasius, proposed that the Son set aside some divine attributes, such as omnipotence or omniscience, during his earthly life. Many other theologians have criticized this view, because it seems to make the Son something less than God, while others have defended modified forms. The discussion remains open in Protestant and Catholic [theology](/systematic-theology/christian-theology/).
+The word *kenosis*, from the Greek verb translated "emptied Himself" in Philippians 2:7, names the question of what the Son gave up in becoming human. The traditional answer is that the Son did not give up his divine nature or its attributes but took on the humble condition of a servant. In the nineteenth century, some theologians, such as Gottfried Thomasius, proposed that the Son set aside some divine attributes, such as omnipotence or [omniscience](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/), during his earthly life. Many other theologians have criticized this view, because it seems to make the Son something less than God, while others have defended modified forms. The discussion remains open in Protestant and Catholic [theology](/systematic-theology/christian-theology/).
 
 ### The traditions
 

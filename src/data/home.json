@@ -14,7 +14,11 @@
 		{ "q": "How do scholars recover the early wording of the Bible?", "title": "Textual Criticism of the Bible" },
 		{ "q": "Does God choose who will be saved?", "title": "Election and Predestination" },
 		{ "q": "Why did Martin Luther refuse to recant?", "title": "Martin Luther" },
-		{ "q": "Why do churches differ over bread and wine?", "title": "Sacraments and Ordinances" }
+		{ "q": "Why do churches differ over bread and wine?", "title": "Sacraments and Ordinances" },
+		{ "q": "If God is good, why is there evil?", "title": "The Problem of Evil and Theodicy" },
+		{ "q": "If God knows what I will do, am I free?", "title": "Divine Omniscience and Foreknowledge" },
+		{ "q": "Can a Christian accept evolution?", "title": "Creation and Evolution" },
+		{ "q": "What about people who never heard of Jesus?", "title": "Religious Pluralism, Exclusivism, and Inclusivism" }
 	],
 	"facts": [
 		{ "text": "The “Nicene Creed” recited in churches is not the text drafted at Nicaea in 325.", "title": "Creeds of the Early Church" },

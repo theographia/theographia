@@ -5427,5 +5427,291 @@
 		"url": "https://www.gutenberg.org/ebooks/53346",
 		"expect": "Analogy of Religion",
 		"note": "Introduction read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "beilby-foreknowledge",
+		"kind": "book",
+		"who": "Beilby, James K., and Paul R. Eddy, eds.",
+		"title": "Divine Foreknowledge: Four Views",
+		"publisher": "InterVarsity Press",
+		"year": "2001",
+		"isbn": "9780830826520",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "laing-middle-knowledge",
+		"kind": "book",
+		"who": "Laing, John D.",
+		"title": "Middle Knowledge: Human Freedom in Divine Sovereignty",
+		"publisher": "Kregel Academic",
+		"year": "2018",
+		"isbn": "9780825443305",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "stump-four-views",
+		"kind": "book",
+		"who": "Stump, J. B., ed.",
+		"title": "Four Views on Creation, Evolution, and Intelligent Design",
+		"publisher": "Zondervan",
+		"year": "2017",
+		"isbn": "9780310080985",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "barrett-historical-adam",
+		"kind": "book",
+		"who": "Barrett, Matthew, and Ardel B. Caneday, eds.",
+		"title": "Four Views on the Historical Adam",
+		"publisher": "Zondervan",
+		"year": "2013",
+		"isbn": "9780310499275",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "mcgrath-science-religion",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Science and Religion: A New Introduction",
+		"publisher": "Wiley-Blackwell",
+		"year": "2010",
+		"isbn": "9781405187916",
+		"note": "2nd edition. In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "johnson-biblical-knowing",
+		"kind": "book",
+		"who": "Johnson, Dru",
+		"title": "Biblical Knowing: A Scriptural Epistemology of Error",
+		"publisher": "Cascade Books",
+		"year": "2013",
+		"isbn": "9781610977265",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "okholm-salvation",
+		"kind": "book",
+		"who": "Okholm, Dennis L., and Timothy R. Phillips, eds.",
+		"title": "Four Views on Salvation in a Pluralistic World",
+		"publisher": "Zondervan",
+		"year": "1996",
+		"isbn": "9780310212768",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "sep-omniscience",
+		"kind": "online",
+		"who": "Wierenga, Edward",
+		"title": "Omniscience (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/omniscience/",
+		"expect": "Omniscience",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "sep-foreknowledge",
+		"kind": "online",
+		"who": "Zagzebski, Linda, and David Hunt",
+		"title": "Foreknowledge and Free Will (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/free-will-foreknowledge/",
+		"expect": "Foreknowledge and Free Will",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "sep-creationism",
+		"kind": "online",
+		"who": "Ruse, Michael",
+		"title": "Creationism (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/creationism/",
+		"expect": "Creationism",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "sep-epistemology-religion",
+		"kind": "online",
+		"who": "Forrest, Peter",
+		"title": "The Epistemology of Religion (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/religion-epistemology/",
+		"expect": "Epistemology of Religion",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "iep-middle-knowledge",
+		"kind": "online",
+		"who": "Laing, John D.",
+		"title": "Middle Knowledge (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/middlekn/",
+		"expect": "Middle Knowledge",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "iep-religious-epistemology",
+		"kind": "online",
+		"who": "Clark, Kelly James",
+		"title": "Religious Epistemology (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/relig-ep/",
+		"expect": "Religious Epistemology",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "iep-reformed-epistemology",
+		"kind": "online",
+		"who": "Bolos, Anthony, and Kyle Scott",
+		"title": "Reformed Epistemology (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/ref-epis/",
+		"expect": "Reformed Epistemology",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "iep-religious-pluralism",
+		"kind": "online",
+		"who": "Tuggy, Dale",
+		"title": "Theories of Religious Diversity (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/reli-div/",
+		"expect": "Religious Diversity",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "iep-hick",
+		"kind": "online",
+		"who": "Cramer, David C.",
+		"title": "John Hick (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/hick/",
+		"expect": "John Hick",
+		"note": "Relevant sections read 2026-12-23."
+	},
+	{
+		"id": "boethius-consolation",
+		"kind": "online",
+		"who": "Boethius",
+		"title": "The Consolation of Philosophy (trans. H. R. James; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/14328",
+		"expect": "Consolation of Philosophy",
+		"note": "Book 5 read 2026-12-23."
+	},
+	{
+		"id": "cathen-molinism",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Molinism",
+		"url": "https://www.newadvent.org/cathen/10437a.htm",
+		"expect": "Molinism",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "cathen-congregatio",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Congregatio de Auxiliis",
+		"url": "https://www.newadvent.org/cathen/04238a.htm",
+		"expect": "Auxiliis",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "damascene-orthodox-faith",
+		"kind": "online",
+		"who": "John of Damascus",
+		"title": "An Exact Exposition of the Orthodox Faith (Nicene and Post-Nicene Fathers, 2nd series, vol. 9; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf209.iii.html",
+		"expect": "Exposition of the Orthodox",
+		"note": "Book 2, chapter 30 read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "wesley-works-2",
+		"kind": "online",
+		"who": "Wesley, John",
+		"title": "The Works of the Rev. John Wesley, vol. 2 (Emory edition; Internet Archive)",
+		"url": "https://archive.org/details/worksofrevjohnwe0002wesl",
+		"expect": "Wesley",
+		"note": "Sermons \"On Predestination\" and \"On Charity\" read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "arminius-works1",
+		"kind": "online",
+		"who": "Arminius, James",
+		"title": "The Works of James Arminius, vol. 1 (1853; Internet Archive)",
+		"url": "https://archive.org/details/worksofjamesarmi01armi",
+		"expect": "Arminius",
+		"note": "Passage on middle knowledge read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "horton-romans8",
+		"kind": "online",
+		"who": "Horton, Thomas",
+		"title": "Forty Six Sermons upon the Whole Eighth Chapter of the Epistle of the Apostle Paul to the Romans (1674; Internet Archive)",
+		"url": "https://archive.org/details/bim_early-english-books-1641-1700_forty-six-sermons-upon-t_horton-thomas_1674",
+		"expect": "Horton",
+		"note": "Page 478 read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "humani-generis",
+		"kind": "online",
+		"who": "Pius XII",
+		"title": "Humani Generis (1950)",
+		"url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html",
+		"expect": "Humani Generis",
+		"note": "Sections 36 and 37 read 2026-12-23."
+	},
+	{
+		"id": "jp2-evolution",
+		"kind": "online",
+		"who": "John Paul II",
+		"title": "Message to the Pontifical Academy of Sciences on Evolution (1996; EWTN)",
+		"url": "https://www.ewtn.com/catholicism/library/theories-of-evolution-8825",
+		"expect": "Pontifical Academy",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "pew-evolution",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Religious Groups' Views on Evolution (2009)",
+		"url": "https://www.pewresearch.org/religion/2009/02/04/religious-groups-views-on-evolution/",
+		"expect": "Views on Evolution",
+		"note": "Read 2026-12-23. Summaries by Pew, dated 2009."
+	},
+	{
+		"id": "hodge-darwinism",
+		"kind": "online",
+		"who": "Hodge, Charles",
+		"title": "What Is Darwinism? (1874; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/hodge/darwinism",
+		"expect": "Darwinism",
+		"note": "Closing pages read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "clifford-ethics-belief",
+		"kind": "online",
+		"who": "Clifford, William Kingdon",
+		"title": "The Scientific Basis of Morals, and Other Essays (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/50189",
+		"expect": "Scientific Basis of Morals",
+		"note": "\"The Ethics of Belief\" read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "molloy-geology",
+		"kind": "online",
+		"who": "Molloy, Gerald",
+		"title": "Geology and Revelation (1870; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/52973",
+		"expect": "Geology and Revelation",
+		"note": "Quotes Augustine, Literal Meaning of Genesis 1.19. Passage read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "vatican-nostra-aetate",
+		"kind": "online",
+		"who": "Second Vatican Council",
+		"title": "Nostra Aetate (1965)",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html",
+		"expect": "Nostra",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "dominus-iesus",
+		"kind": "online",
+		"who": "Congregation for the Doctrine of the Faith",
+		"title": "Dominus Iesus (2000)",
+		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000806_dominus-iesus_en.html",
+		"expect": "Dominus",
+		"note": "Section 22 read 2026-12-23."
 	}
 ]
