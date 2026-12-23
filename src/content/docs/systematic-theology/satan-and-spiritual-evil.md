@@ -44,9 +44,9 @@ Many people know the story of Lucifer, the brightest of the angels, who rebelled
 - **Luke 10:18.** Jesus says, "I saw Satan fall like lightning from heaven" (BSB).
 - **Revelation 12:4** speaks of a dragon whose tail sweeps away a third of the stars.
 
-In the third century [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah and [Ezekiel](https://en.wikipedia.org/wiki/Book_of_Ezekiel "Ezekiel on Wikipedia") as accounts of Satan's fall, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and most later teachers followed him.[^ndt-davie][^origen-principles-1b] [Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
+Early in the third century [Tertullian](/historical-figures-and-councils/tertullian/) used both passages when he wrote about the devil.[^wright-satan] [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah's words as an account of Satan's fall, and thought that Ezekiel's described another angel, who had charge of Tyre.[^origen-principles-1b] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and most later teachers agreed that Lucifer was Satan.[^ndt-davie] [Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
 
-Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that [the prophets](/biblical-studies/old-testament-prophets/) compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons think that the passages concern only the kings.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the [creation](/systematic-theology/creation/) of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
+Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that [the prophets](/biblical-studies/old-testament-prophets/) compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons allow that the prophets may borrow from old myths, but they think that the passages are about human kings and tell us nothing about Satan.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the [creation](/systematic-theology/creation/) of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
 
 ### The devil in the New Testament
 
@@ -64,7 +64,7 @@ The New Testament says that Christ disarmed the evil powers by his cross (Coloss
 
 ### Spiritual warfare
 
-Paul's circle told Christians that their struggle is not "against flesh and blood" but against spiritual powers (Ephesians 6:12, BSB). The weapons listed are truth, righteousness, faith, the word of God, and prayer. Peter's letter says to resist the devil by "standing firm in your faith" (1 Peter 5:9, BSB).
+The letter to the [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia") says that the struggle of Christians is not "against flesh and blood" but against spiritual powers (Ephesians 6:12, BSB). The armor of God includes truth, righteousness, faith, and the word of God, along with prayer. The first letter of [Peter](/historical-figures-and-councils/peter-the-apostle/) says to resist the devil by "standing firm in your faith" (1 Peter 5:9, BSB).
 
 Christians apply this in different ways. Some stress daily resistance to temptation. Some practice prayer for deliverance from evil spirits. Some mission writers, such as [C. Peter Wagner](https://en.wikipedia.org/wiki/C._Peter_Wagner "C. Peter Wagner on Wikipedia"), speak of battle with spirits who rule over territories.[^ndt-davie] Heiser believes that such powers are real, but he does not think that power encounters are the main form of spiritual warfare.[^heiser-demons]
 
@@ -80,19 +80,19 @@ Some of this is disputed. P. L. Day finds no clear development of Satan inside t
 
 ### Judaism and Islam
 
-In rabbinic writings Satan tempts, accuses, and brings death. One saying identifies him with the evil impulse in the human heart. He remains a servant of God and is not the ruler of a rival kingdom.[^jewish-enc-satan]
+In rabbinic writings Satan tempts, accuses, and brings death. One saying identifies him with the evil impulse in the human heart. He acts by God's commission, although some texts also make him the great enemy of the Messiah.[^jewish-enc-satan]
 
-In the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia"), [Iblis](https://en.wikipedia.org/wiki/Iblis "Iblis on Wikipedia") refuses to bow before [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") when God commands the angels to do so. God sends him away, and he is given time until the day of judgment.[^rodwell-koran]
+In the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia"), [Iblis](https://en.wikipedia.org/wiki/Iblis "Iblis on Wikipedia") refuses to bow before [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") when God commands the angels to do so. God sends him away, and he is given time until the day of judgment. Another passage says that he was one of the jinn.[^rodwell-koran]
 
 ### The early and medieval church
 
-Early Christians believed that Christ had freed them from the devil's rule. [Tertullian](/historical-figures-and-councils/tertullian/), about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") stated this in 1215.[^lateran4]
+Early Christians believed that Christ had freed them from the devil's rule. Tertullian, about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") stated this in 1215.[^lateran4]
 
-Fear of the devil had terrible results. [Witchcraft](https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period "Witchcraft on Wikipedia") was treated as a pact with him, and about fifty thousand people were probably executed for it. The trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
+Fear of the devil had terrible results. [Witchcraft](https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period "Witchcraft on Wikipedia") was treated as a pact with him, and about fifty thousand people were probably executed for it. In most places the trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
 
 ### Modern times
 
-[Friedrich Schleiermacher](https://en.wikipedia.org/wiki/Friedrich_Schleiermacher "Friedrich Schleiermacher on Wikipedia") held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. [Karl Barth](/historical-figures-and-councils/karl-barth/) spoke of evil as a real and destructive power, but refused to give the devil a proper place in God's creation. After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
+[Friedrich Schleiermacher](https://en.wikipedia.org/wiki/Friedrich_Schleiermacher "Friedrich Schleiermacher on Wikipedia") held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. [Karl Barth](/historical-figures-and-councils/karl-barth/) spoke of evil as "nothingness," a real and threatening power that God did not create.[^ndt-davie] After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
 
 ## Key Scripture References
 
@@ -113,7 +113,7 @@ Fear of the devil had terrible results. [Witchcraft](https://en.wikipedia.org/wi
 ### What the churches teach
 
 - **Catholics** teach that Satan is a fallen angel whose choice cannot be undone, and whose power is "not infinite."[^ccc-fall]
-- **Orthodox** Christians teach that the devil is a fallen bodiless spirit, and they give much attention to the inner struggle against evil thoughts.[^oca-devil]
+- **Orthodox** Christians teach that the devil is a fallen bodiless spirit, and that overcoming his temptations is the goal of the spiritual life.[^oca-devil]
 - **Evangelical and Pentecostal** Protestants generally hold that Satan is a real, personal being.
 - **Many mainline Protestants** take Satan as a symbol of evil that is larger than any one person.
 
@@ -121,7 +121,7 @@ Almost all agree on two points. Satan is not God's equal. And no one may excuse 
 
 ### Questions still debated
 
-1. **Is Satan a person?** An evangelical dictionary notes a difficulty. If being a person means being made in God's image, the devil is personal only in a very different sense.[^ndt-davie] Some theologians speak of evil as an emptiness, a lack of good, that still has terrible effects.
+1. **Is Satan a person?** An evangelical dictionary notes a difficulty. If being a person means being made in God's image, the devil is personal only in a very different sense.[^ndt-davie] Some theologians speak of evil as an emptiness, a lack of good, that still has terrible effects.[^ndt-davie]
 2. **When did he fall?** Christians have placed it before the creation of the world, on the first days of creation, or at the time of Genesis 3. The Bible gives no date.
 3. **Why does God allow him to act?** This is part of the wider problem of evil. Most Christian teachers answer that God permits evil without causing it, and will bring it to an end.
 
@@ -153,7 +153,7 @@ Almost all agree on two points. Satan is not God's equal. And no one may excuse 
 - Fourth Lateran Council. [Constitutions](https://www.papalencyclicals.net/councils/ecum12-2.htm) (1215), constitution 1. Papal Encyclicals Online.
 - Hopko, Thomas. [The Devil](https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/orthodox-spirituality/the-devil). In *The Orthodox Faith*. Orthodox Church in America.
 - Origen. [*On First Principles*, book 1](https://www.newadvent.org/fathers/04121.htm), chapter 5. New Advent.
-- Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 15 and 20.
+- Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 15, 18 and 20.
 - Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.
 - Thomas Aquinas. [*Summa Theologiae* I, question 63](https://www.newadvent.org/summa/1063.htm), article 2. New Advent.
 
@@ -170,7 +170,7 @@ Almost all agree on two points. Satan is not God's equal. And no one may excuse 
 [^origen-principles-1b]: Origen. [*On First Principles*, book 1](https://www.newadvent.org/fathers/04121.htm), chapter 5. New Advent.
 [^aquinas-st1-63]: Thomas Aquinas. [*Summa Theologiae* I, question 63](https://www.newadvent.org/summa/1063.htm), article 2. New Advent.
 [^jewish-enc-satan]: [Satan](https://www.jewishencyclopedia.com/articles/13219-satan). *The Jewish Encyclopedia*, 1906.
-[^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 15 and 20.
+[^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 15, 18 and 20.
 [^lateran4]: Fourth Lateran Council. [Constitutions](https://www.papalencyclicals.net/councils/ecum12-2.htm) (1215), constitution 1. Papal Encyclicals Online.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^vatican-nostra-aetate]: Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.

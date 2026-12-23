@@ -8,7 +8,7 @@ id: "THG-0067"
 
 The angels of [Christmas](https://en.wikipedia.org/wiki/Christmas "Christmas on Wikipedia") cards have wings, but no messenger angel in [the Bible](/systematic-theology/scripture-and-its-authority/) is described that way. The Bible has a great deal to say about unseen beings, and much of it is not what people expect. The word *angel* simply means "messenger."[^ddd] In the Bible, angels bring news from [God](/systematic-theology/doctrine-of-god/), protect his people, praise him, and carry out his judgments. Demons are spirits that harm human beings. They are seldom named in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and appear often in the [Gospels](/biblical-studies/the-four-gospels/), where [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) drives them out.[^ddd]
 
-The older churches teach that angels are real, that God created them, and that some of them rebelled.[^ccc-angels][^oca-angels] Many modern readers doubt this or take the language as a picture of forces in human life.[^ndt-davie] This article describes the biblical words and beings, the main Christian teachings, and the arguments among scholars. A companion article treats [Satan and Spiritual Evil](/systematic-theology/satan-and-spiritual-evil/). This one builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
+The older churches teach that angels are real, that God created them, and that some of them rebelled.[^ccc-angels][^ccc-fall][^oca-angels] Many modern readers doubt this or take the language as a picture of forces in human life.[^ndt-davie] This article describes the biblical words and beings, the main Christian teachings, and the arguments among scholars. A companion article treats [Satan and Spiritual Evil](/systematic-theology/satan-and-spiritual-evil/). This one builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
 
 ## Core Concepts
 
@@ -20,13 +20,13 @@ Angels in the Old Testament usually look like ordinary people. [Abraham](https:/
 
 ### Kinds of heavenly beings
 
-- **Cherubim** guard the [garden of Eden](https://en.wikipedia.org/wiki/Garden_of_Eden "garden of Eden on Wikipedia") and support the throne of God. They were not chubby children. Many scholars compare them to the winged lions with human heads that flank thrones in ancient art from [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia").[^ddd]
+- **Cherubim** guard the [garden of Eden](https://en.wikipedia.org/wiki/Garden_of_Eden "garden of Eden on Wikipedia") and support the throne of God. They were not chubby children. Many scholars compare them to the winged lions with human heads that form part of thrones in ancient art from [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia").[^ddd]
 - **Seraphim** appear as heavenly beings only in Isaiah's vision of God's throne ([Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") 6). They have six wings and are now usually pictured as winged serpents with some human features.[^ddd]
 - **Archangels** are chief angels. The word is used in the [New Testament](/biblical-studies/new-testament/) of [Michael](https://en.wikipedia.org/wiki/Michael_%28archangel%29 "Michael on Wikipedia") (Jude 9). Later [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") writings speak of groups of four or seven leading angels.[^ddd]
 - **Named angels.** In the Hebrew Bible and the New Testament, the angels of God who are given names are Michael and [Gabriel](https://en.wikipedia.org/wiki/Gabriel "Gabriel on Wikipedia"). [Raphael](https://en.wikipedia.org/wiki/Raphael_%28archangel%29 "Raphael on Wikipedia") appears in the book of [Tobit](https://en.wikipedia.org/wiki/Book_of_Tobit "Tobit on Wikipedia"), which [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox Christians](/denominations-and-traditions/eastern-orthodox-church/) receive as Scripture.[^ddd]
-- **The angel of the LORD** is a puzzle. He speaks as God himself, which no ordinary messenger does.[^ddd] Heiser takes him to be God appearing in human form.[^heiser-angels] Many Christians have seen in him the Son of God before the [incarnation](/systematic-theology/incarnation/). Others think that the word "angel" was added to older stories to avoid saying that God himself was seen.[^ddd]
+- **The angel of the LORD** is a puzzle. In several stories he speaks as God himself, which no ordinary messenger does. In others he is clearly a separate servant whom God sends.[^ddd] Heiser takes him to be God appearing in human form.[^heiser-angels] Many Christians have seen in him the Son of God before the [incarnation](/systematic-theology/incarnation/). Others think that the word "angel" was added to older stories to avoid saying that God himself was seen.[^ddd]
 
-Because cherubim and seraphim are never sent with messages, Heiser argues that they should not be called angels at all, and that angels proper have no wings.[^heiser-angels]
+Heiser argues that cherubim and seraphim are never sent to people with messages, so they should not be called angels at all, and that angels proper have no wings.[^heiser-angels]
 
 ### The divine council
 
@@ -68,10 +68,10 @@ The Gospels often set demon possession beside ordinary sickness as something dif
 
 ### Where did demons come from?
 
-The Bible does not say. Four answers have been given.
+The Bible gives no direct account. Four main answers have been given, some about demons themselves and some about how the belief arose.
 
 1. **Spirits of dead giants.** Genesis 6:1-4 tells how the "sons of God" had children with human women. The Jewish book of [1 Enoch](https://en.wikipedia.org/wiki/Book_of_Enoch "1 Enoch on Wikipedia") says that these children were giants, and that evil spirits came out of their bodies when they died.[^enoch-1] Many early Christians agreed in some form. [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia") wrote that demons were the children of angels and women.[^justin-apology2] Heiser holds that this Jewish tradition stands behind the unclean spirits of the Gospels.[^heiser-demons]
-2. **Fallen angels.** [Origen](/historical-figures-and-councils/origen-of-alexandria/) reported that many Christians held this view, and that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) had no settled teaching on the matter.[^ddd] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) rejected the idea that angels fathered children, and took the "sons of God" to be the descendants of [Seth](https://en.wikipedia.org/wiki/Seth "Seth on Wikipedia").[^augustine-city-15] The view that demons are angels who sinned became the usual one in both [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"). The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") said in 1215 that they were created good and "became evil by their own doing."[^lateran4]
+2. **Fallen angels.** [Origen](/historical-figures-and-councils/origen-of-alexandria/) reported that most Christians held this view, but that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) had not clearly explained what these beings are.[^origen-principles-1] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) rejected the idea that angels fathered children, and took the "sons of God" to be the descendants of [Seth](https://en.wikipedia.org/wiki/Seth "Seth on Wikipedia").[^augustine-city-15] The view that demons are angels who sinned became the usual one.[^ndt-davie] The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") said in 1215 that they were created good and "became evil by their own doing."[^lateran4]
 3. **Ideas borrowed from neighbors.** Many historians hold that contact with [Persian religion](https://en.wikipedia.org/wiki/Zoroastrianism "Persian religion on Wikipedia") after the exile helped to turn older beliefs about harmful spirits into an army of evil opposed to God.[^ddd] Heiser accepts that there was some influence but thinks that it has been overstated.[^heiser-demons]
 4. **A question the Bible does not answer.** [John Walton](https://en.wikipedia.org/wiki/John_H._Walton "John Walton on Wikipedia") and J. Harvey Walton argue that the biblical writers used the ideas of their time about spirits without meaning to teach a doctrine of demons.[^walton-demons]
 
@@ -83,7 +83,7 @@ From the third century BC, Jewish writings say much more about angels. They rece
 
 ### The nine choirs
 
-About the year 500 an unknown writer who used the name of [Dionysius the Areopagite](https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite "Dionysius the Areopagite on Wikipedia") arranged the angels in nine orders: seraphim, cherubim, and thrones; dominions, powers, and authorities; principalities, archangels, and angels.[^ddd][^odcc] His scheme shaped medieval thought in East and West. [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) discussed the orders at length and taught that angels are pure minds without bodies.[^aquinas-st1-108][^aquinas-st1-50] The Orthodox Church still speaks of nine ranks of bodiless powers.[^oca-angels]
+About the year 500 an unknown writer who used the name of [Dionysius the Areopagite](https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite "Dionysius the Areopagite on Wikipedia") arranged the angels in nine orders: seraphim, cherubim, and thrones; dominions, virtues, and powers; principalities, archangels, and angels.[^ddd][^aquinas-st1-108] His scheme shaped medieval thought in [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"). [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) discussed the orders at length and taught that angels are pure minds without bodies.[^aquinas-st1-108][^aquinas-st1-50] The Orthodox Church still speaks of nine ranks of bodiless powers.[^oca-angels]
 
 ### Reformation and Enlightenment
 
@@ -112,7 +112,7 @@ Christians have prayed for the driving out of evil spirits from the beginning. P
 ### What the churches teach
 
 - **Catholics** hold the existence of angels as a truth of faith. They keep feasts of the archangels and of guardian angels.[^ccc-angels]
-- **Orthodox** Christians teach much the same, and honor the bodiless powers in worship and icons.[^oca-angels]
+- **Orthodox** Christians also teach that angels are real, and speak of them as the bodiless powers.[^oca-angels]
 - **Protestants** differ. Evangelicals and Pentecostals generally hold that angels and demons are real. Many mainline theologians treat them as symbols.
 - **Jews and Muslims** also believe in angels, in many forms. Belief in angels is one of the six articles of faith in Islam.[^bennett-quran]
 
@@ -152,10 +152,12 @@ Heiser's books brought the divine council to a wide readership, especially among
 
 - Augustine of Hippo. [*The City of God*, book 15](https://www.newadvent.org/fathers/120115.htm), chapter 23. New Advent.
 - Catholic Church. [*Catechism of the Catholic Church*, nos. 328–336](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.html). Vatican website.
+- Catholic Church. [*Catechism of the Catholic Church*, nos. 391–395](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html). Vatican website.
 - Charles, R. H., trans.. [*The Book of Enoch*](https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM), chapters 6 and 15. Christian Classics Ethereal Library.
 - Fourth Lateran Council. [Constitutions](https://www.papalencyclicals.net/councils/ecum12-2.htm) (1215), constitution 1. Papal Encyclicals Online.
 - Hopko, Thomas. [Angels and Evil Spirits](https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/angels-and-evil-spirits). In *The Orthodox Faith*. Orthodox Church in America.
 - Justin Martyr. [*Second Apology*](https://www.newadvent.org/fathers/0127.htm), chapter 5. New Advent.
+- Origen. [*On First Principles*, preface](https://www.newadvent.org/fathers/04120.htm), section 6. New Advent.
 - Thomas Aquinas. [*Summa Theologiae* I, question 108](https://www.newadvent.org/summa/1108.htm). New Advent.
 - Thomas Aquinas. [*Summa Theologiae* I, question 50](https://www.newadvent.org/summa/1050.htm). New Advent.
 
@@ -179,3 +181,5 @@ Heiser's books brought the divine council to a wide readership, especially among
 [^aquinas-st1-108]: Thomas Aquinas. [*Summa Theologiae* I, question 108](https://www.newadvent.org/summa/1108.htm). New Advent.
 [^aquinas-st1-50]: Thomas Aquinas. [*Summa Theologiae* I, question 50](https://www.newadvent.org/summa/1050.htm). New Advent.
 [^bennett-quran]: Bennett, Matthew Aaron. *The Qur'an and the Christian*. Grand Rapids: Kregel Academic, 2022.
+[^ccc-fall]: Catholic Church. [*Catechism of the Catholic Church*, nos. 391–395](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html). Vatican website.
+[^origen-principles-1]: Origen. [*On First Principles*, preface](https://www.newadvent.org/fathers/04120.htm), section 6. New Advent.
