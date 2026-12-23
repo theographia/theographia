@@ -29,7 +29,7 @@ One common way to divide them is this:[^ndt-davie]
 
 ### God and Christ
 
-The first five articles repeat the faith of the early councils. There is one God in three persons. The Son of God took [human nature](/systematic-theology/theological-anthropology/) from [Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Mary on Wikipedia"), so that two whole natures are joined in one person. He died, rose with his body, and will return as judge. The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father and the Son.[^articles-1801] Here the Articles agree with [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and with other [Protestants](/denominations-and-traditions/protestant-christianity/).
+The first five articles repeat the faith of the early councils. There is one God in three persons. The Son of God took [human nature](/systematic-theology/theological-anthropology/) from [Mary](/historical-figures-and-councils/mary-mother-of-jesus/), so that two whole natures are joined in one person. He died, rose with his body, and will return as judge. The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father and the Son.[^articles-1801] Here the Articles agree with [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and with other [Protestants](/denominations-and-traditions/protestant-christianity/).
 
 ### Scripture and the creeds
 
@@ -49,7 +49,7 @@ The visible church is a congregation of faithful people in which the word of God
 
 The Articles call the sacraments "effectual signs of grace." Two were ordained by Christ in the gospel: baptism and the Lord's Supper. The other five rites that Catholics count as sacraments are placed in a different class (Article 25). The baptism of young children is to be kept (Article 27).[^articles-1801]
 
-Article 28 rejects transubstantiation. It says that the body of Christ is given and eaten "only after an heavenly and spiritual manner," and that it is received by faith. Article 29 adds that people without a living faith do not partake of Christ, although they eat the sign.[^articles-1801] The Oxford dictionary notes that Article 28 also shuts out the view, linked with [Zwingli](https://en.wikipedia.org/wiki/Huldrych_Zwingli "Zwingli on Wikipedia"), that the Supper is only a sign. It can be read in terms of a real presence or of a presence known only to the one who receives it.[^odcc]
+Article 28 rejects transubstantiation. It says that the body of Christ is given and eaten "only after an heavenly and spiritual manner," and that it is received by faith. Article 29 adds that people without a living faith do not partake of Christ, although they eat the sign.[^articles-1801] The Oxford dictionary notes that Article 28 also shuts out the view, linked with [Zwingli](/historical-figures-and-councils/huldrych-zwingli/), that the Supper is only a sign. It can be read in terms of a real presence or of a presence known only to the one who receives it.[^odcc]
 
 ### Ministers and worship
 

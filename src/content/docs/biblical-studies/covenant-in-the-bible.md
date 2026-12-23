@@ -46,7 +46,7 @@ The covenant with Abraham is often described as a covenant of promise. In Judais
 
 ### The covenant at Sinai
 
-At [Mount Sinai](https://en.wikipedia.org/wiki/Mount_Sinai "Mount Sinai on Wikipedia"), after the exodus from [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), God makes a covenant with the whole people of Israel through [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"):
+At [Mount Sinai](https://en.wikipedia.org/wiki/Mount_Sinai "Mount Sinai on Wikipedia"), after the exodus from [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), God makes a covenant with the whole people of Israel through [Moses](/historical-figures-and-councils/moses/):
 
 > Now if you will indeed obey My voice and keep My covenant, you will be My treasured possession out of all the nations — for the whole earth is Mine. And unto Me you shall be a kingdom of priests and a holy nation.’ These are the words that you are to speak to the Israelites.”
 >

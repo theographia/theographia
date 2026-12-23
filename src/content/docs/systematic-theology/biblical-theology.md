@@ -60,7 +60,7 @@ Christian biblical theology must say how the two Testaments are related. Several
 >
 > Matthew 5:17 (BSB)
 
-Christians differ on what this fulfillment means for the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"), for Israel, and for the church, and [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") readers do not read the Hebrew Scriptures in this way. Some Christian scholars, among them [Craig Bartholomew](https://en.wikipedia.org/wiki/Craig_Bartholomew "Craig Bartholomew on Wikipedia"), warn against imposing Christ on the Old Testament in a way that keeps it from being heard on its own terms.[^bartholomew-hermeneutics]
+Christians differ on what this fulfillment means for the law of [Moses](/historical-figures-and-councils/moses/), for Israel, and for the church, and [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") readers do not read the Hebrew Scriptures in this way. Some Christian scholars, among them [Craig Bartholomew](https://en.wikipedia.org/wiki/Craig_Bartholomew "Craig Bartholomew on Wikipedia"), warn against imposing Christ on the Old Testament in a way that keeps it from being heard on its own terms.[^bartholomew-hermeneutics]
 
 ### Relation to other fields
 

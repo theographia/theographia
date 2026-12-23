@@ -450,5 +450,24 @@
   "/biblical-studies/gospel-of-luke/",
   "\\s+\\d|\\s+(?:the|Timothy)\\b|\\s+[A-Z]\\w+|\\.",
   "(?:Saint|St\\.?|and|Mark,|Matthew,|by) $"
- ]
+ ],
+ "Mary": [
+  "/historical-figures-and-councils/mary-mother-of-jesus/",
+  "\\s+(?:I\\b|of|II\\b|[A-Z]\\w+)",
+  "(?:(?:Queen|Hail|Bloody|Martha and|as) |[Uu]nder |[Aa]ssumption of )$"
+ ],
+ "Virgin Mary": "/historical-figures-and-councils/mary-mother-of-jesus/",
+ "Blessed Virgin Mary": "/historical-figures-and-councils/mary-mother-of-jesus/",
+ "Moses": [
+  "/historical-figures-and-councils/moses/",
+  "\\s+(?:Maimonides|[A-Z]\\w+)",
+  "(?:Assumption|Song|Life) of $"
+ ],
+ "Zwingli": "/historical-figures-and-councils/huldrych-zwingli/",
+ "Ulrich Zwingli": "/historical-figures-and-councils/huldrych-zwingli/",
+ "Huldrych Zwingli": "/historical-figures-and-councils/huldrych-zwingli/",
+ "Puritan": "/church-history/puritanism/",
+ "Puritans": "/church-history/puritanism/",
+ "Vatican I": "/church-history/first-vatican-council-1869-1870/",
+ "First Vatican Council": "/church-history/first-vatican-council-1869-1870/"
 }

@@ -642,7 +642,7 @@
 	{
 		"term": "Immaculate Conception",
 		"definition": "The Catholic dogma, defined in 1854, that Mary was preserved from original sin from the first moment of her conception. The Orthodox and Protestant churches do not accept it.",
-		"article": "Catholic Church (Catholicism)",
+		"article": "Mary, Mother of Jesus",
 		"varies": true
 	},
 	{
@@ -725,7 +725,7 @@
 	{
 		"term": "Mary",
 		"definition": "The mother of Jesus. Catholic and Orthodox churches give her a place of special honor, and Protestant churches generally honor her but give her no devotion of her own.",
-		"article": "Catholic Church (Catholicism)",
+		"article": "Mary, Mother of Jesus",
 		"varies": true,
 		"hover": false
 	},
@@ -1125,7 +1125,7 @@
 	{
 		"term": "Puritan",
 		"definition": "A member of the movement in sixteenth- and seventeenth-century England that sought to purify the Church of England further along Reformed lines. Some Puritans settled in New England.",
-		"article": "English Reformation",
+		"article": "Puritanism",
 		"match": [
 			"Puritan",
 			"Puritans",
@@ -1466,7 +1466,7 @@
 	{
 		"term": "Assumption of Mary",
 		"definition": "The Catholic teaching, defined as dogma in 1950, that Mary was taken body and soul into heaven at the end of her life. Orthodox churches keep the feast of the Dormition, which celebrates her falling asleep, without a formal definition.",
-		"article": "Catholic Church (Catholicism)",
+		"article": "Mary, Mother of Jesus",
 		"varies": true,
 		"match": [
 			"Assumption"
@@ -3145,7 +3145,7 @@
 	{
 		"term": "Memorialism",
 		"definition": "A view of the Lord's Supper in which the bread and cup chiefly commemorate Christ's death and stir faith, without a special presence of Christ in the elements. It is associated with Zwingli and many Baptist churches.",
-		"article": "Sacraments and Ordinances",
+		"article": "Huldrych Zwingli",
 		"varies": true,
 		"match": [
 			"memorialism",
@@ -7103,7 +7103,7 @@
 	{
 		"term": "Papal infallibility",
 		"definition": "The Catholic teaching, defined in 1870, that the pope is kept from error when he solemnly defines a doctrine of faith or morals for the whole church.",
-		"article": "Catholic Church (Catholicism)",
+		"article": "First Vatican Council (1869–1870)",
 		"varies": true,
 		"match": [
 			"papal infallibility",
@@ -7232,7 +7232,8 @@
 		"definition": "The angel Gabriel's announcement to Mary that she would bear Jesus.",
 		"match": [
 			"Annunciation"
-		]
+		],
+		"article": "Mary, Mother of Jesus"
 	},
 	{
 		"term": "Almsgiving",
@@ -7617,7 +7618,8 @@
 			"Dissenter",
 			"Dissenters"
 		],
-		"cs": true
+		"cs": true,
+		"article": "Puritanism"
 	},
 	{
 		"term": "Sola gratia",
@@ -8893,5 +8895,72 @@
 			"Convocation"
 		],
 		"cs": true
+	},
+	{
+		"term": "Ultramontanism",
+		"definition": "The movement in the Catholic Church that favored strong central authority for the pope, from Latin words meaning \"beyond the mountains,\" that is, looking across the Alps to Rome.",
+		"article": "First Vatican Council (1869–1870)",
+		"match": [
+			"Ultramontanism",
+			"ultramontanism",
+			"Ultramontane",
+			"ultramontane",
+			"Ultramontanes"
+		]
+	},
+	{
+		"term": "Gallicanism",
+		"definition": "A set of views, strong in France, that limited the pope's power in favor of national churches, their bishops and rulers, and general councils.",
+		"article": "First Vatican Council (1869–1870)",
+		"match": [
+			"Gallicanism",
+			"Gallican",
+			"Gallicans"
+		]
+	},
+	{
+		"term": "Old Catholics",
+		"definition": "A group of churches that separated from Rome, some in the eighteenth-century Netherlands and others after the First Vatican Council, whose teaching on the pope they rejected.",
+		"article": "First Vatican Council (1869–1870)",
+		"match": [
+			"Old Catholics",
+			"Old Catholic"
+		]
+	},
+	{
+		"term": "Hyperdulia",
+		"definition": "In Catholic teaching, the special honor given to Mary. It is higher than the honor given to other saints and far below the worship given to God alone.",
+		"article": "Mary, Mother of Jesus",
+		"match": [
+			"hyperdulia",
+			"Hyperdulia"
+		]
+	},
+	{
+		"term": "Latria",
+		"definition": "The worship that belongs to God alone, as distinct from the honor given to Mary and the saints.",
+		"article": "Mary, Mother of Jesus",
+		"match": [
+			"latria",
+			"Latria"
+		]
+	},
+	{
+		"term": "Perpetual virginity",
+		"definition": "The belief that Mary remained a virgin all her life. Catholic and Orthodox churches teach it, and most Protestants do not.",
+		"article": "Mary, Mother of Jesus",
+		"match": [
+			"perpetual virginity",
+			"ever-virgin"
+		]
+	},
+	{
+		"term": "Separatist",
+		"definition": "An English Protestant of the sixteenth or seventeenth century who left the Church of England to form an independent congregation.",
+		"article": "Puritanism",
+		"match": [
+			"Separatist",
+			"Separatists"
+		]
 	}
 ]

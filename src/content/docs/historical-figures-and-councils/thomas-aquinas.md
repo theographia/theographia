@@ -68,7 +68,7 @@ In the Eucharist, Thomas taught, the whole substance of the bread and wine becom
 
 Few Christians would now defend everything that Thomas taught. He argued that a heretic who persisted after two warnings should be excommunicated and handed to the civil power to be put to death.[^aquinas-st22-11] The Catholic Church now teaches that every person has a right to religious freedom, and that no one may be forced to act against conscience in matters of faith.[^dignitatis-humanae]
 
-On another point his church decided against him. He held that [Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Mary on Wikipedia") was made holy in the womb but only after she had come under original sin, since otherwise she would not have needed redemption.[^aquinas-st3-27] The Catholic Church has since defined that she was preserved from original sin from the first moment of her conception.[^ccc]
+On another point his church decided against him. He held that [Mary](/historical-figures-and-councils/mary-mother-of-jesus/) was made holy in the womb but only after she had come under original sin, since otherwise she would not have needed redemption.[^aquinas-st3-27] The Catholic Church has since defined that she was preserved from original sin from the first moment of her conception.[^ccc]
 
 ## Historical Context
 

@@ -73,7 +73,7 @@ Christians hold that God raised Jesus from the dead on the third day and that he
 ### How others understand Jesus
 
 - **Judaism.** Jewish tradition does not regard Jesus as the Messiah or as divine.[^mjl-jesus] Some Jews today see Jesus as a Jewish teacher,[^mjl-jesus] and the relation of Jesus to the Judaism of his time is an area of active scholarship.
-- **[Islam](https://en.wikipedia.org/wiki/Islam "Islam on Wikipedia").** Muslims honor Jesus (Isa) as a prophet and messenger of God, born of the virgin [Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Mary on Wikipedia"), and they do not hold that he is the Son of God.[^bennett-quran] Most Muslims also believe that he was not crucified, on the basis of a verse of the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") (4:157) that some readers interpret differently.[^bennett-quran]
+- **[Islam](https://en.wikipedia.org/wiki/Islam "Islam on Wikipedia").** Muslims honor Jesus (Isa) as a prophet and messenger of God, born of the virgin [Mary](/historical-figures-and-councils/mary-mother-of-jesus/), and they do not hold that he is the Son of God.[^bennett-quran] Most Muslims also believe that he was not crucified, on the basis of a verse of the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") (4:157) that some readers interpret differently.[^bennett-quran]
 - **Other views.** Many writers, religious and nonreligious, have admired Jesus as a moral teacher, or a reformer, while rejecting traditional Christian claims about him.[^sanders-historical]
 
 ### The quest for the historical Jesus
