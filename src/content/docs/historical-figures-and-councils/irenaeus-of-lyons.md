@@ -37,7 +37,7 @@ Irenaeus wrote mainly against the followers of [Valentinus](https://en.wikipedia
 
 ### One God, Creator and Savior
 
-Against all this Irenaeus insisted that there is one God, who made the world out of nothing and called it good. The God who made human beings is the God who saves them.[^ndt-davie] He used a striking picture. God did not need [angels](https://en.wikipedia.org/wiki/Angels_in_Christianity "angels on Wikipedia") or lesser powers to help him create, because he had his own two "hands," the Word and Wisdom, that is, the Son and [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).[^irenaeus-ah4-20]
+Against all this Irenaeus insisted that there is one God, who made the world out of nothing and called it good. The God who made human beings is the God who saves them.[^ndt-davie] He used a striking picture. God did not need [angels](/systematic-theology/angels-and-demons/) or lesser powers to help him create, because he had his own two "hands," the Word and Wisdom, that is, the Son and [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).[^irenaeus-ah4-20]
 
 Historians see here an important step toward the doctrine of the [Trinity](/systematic-theology/trinity/). Irenaeus gave a fuller place to the Holy Spirit than Christian writers before him, and he taught that the Word had always been with the Father. [J. N. D. Kelly](https://en.wikipedia.org/wiki/John_Norman_Davidson_Kelly "J. N. D. Kelly on Wikipedia") warns against reading later doctrine into his words: Irenaeus does not speak clearly of an eternal begetting of the Son, and he discouraged attempts to explain it.[^kelly-ecd]
 

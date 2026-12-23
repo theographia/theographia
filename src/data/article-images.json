@@ -873,5 +873,19 @@
 		"credit": "Edouard Taurel; Rijksmuseum, Amsterdam",
 		"license": "Public domain",
 		"source": "https://id.rijksmuseum.nl/200434359"
+	},
+	"THG-0067": {
+		"file": "thg-0067.jpg",
+		"caption": "Jacob's dream of angels on a ladder to heaven (Genesis 28), in a hand-colored woodcut of 1523 to 1526.",
+		"credit": "Lucas Cranach the Elder; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200121018"
+	},
+	"THG-0077": {
+		"file": "thg-0077.jpg",
+		"caption": "Michael fights the dragon (Revelation 12), in a woodcut from 1511.",
+		"credit": "Albrecht Dürer; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1922.94.13"
 	}
 }

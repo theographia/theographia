@@ -6288,8 +6288,8 @@
 	},
 	{
 		"term": "Satan",
-		"definition": "The adversary of God and of God's people in the Bible, also called the devil. Most traditions describe him as a fallen angel.",
-		"article": "Sin",
+		"definition": "The great enemy of God and of people in the New Testament, also called the devil. The Hebrew word means 'adversary' or 'accuser', and in Job and Zechariah it is a title, not a name. Most Christian traditions describe him as a fallen angel.",
+		"article": "Satan and Spiritual Evil",
 		"match": [
 			"Satan",
 			"devil"
@@ -6297,20 +6297,22 @@
 	},
 	{
 		"term": "Demon",
-		"definition": "An evil spirit. The Gospels describe Jesus casting out demons.",
+		"definition": "An evil spirit that harms people. The Gospels describe Jesus casting out demons.",
 		"match": [
 			"demon",
 			"demons",
 			"evil spirits"
-		]
+		],
+		"article": "Angels and Demons"
 	},
 	{
 		"term": "Angel",
-		"definition": "A heavenly messenger or servant of God.",
+		"definition": "A heavenly servant of God. The Hebrew and Greek words mean 'messenger'.",
 		"match": [
 			"angel",
 			"angels"
-		]
+		],
+		"article": "Angels and Demons"
 	},
 	{
 		"term": "Exorcism",
@@ -6319,7 +6321,8 @@
 			"exorcism",
 			"exorcisms",
 			"exorcist"
-		]
+		],
+		"article": "Angels and Demons"
 	},
 	{
 		"term": "Rabbi",
@@ -8961,6 +8964,93 @@
 		"match": [
 			"Separatist",
 			"Separatists"
+		]
+	},
+	{
+		"term": "Archangel",
+		"definition": "A chief or leading angel. The New Testament uses the word of Michael.",
+		"article": "Angels and Demons",
+		"match": [
+			"archangel",
+			"archangels"
+		]
+	},
+	{
+		"term": "Cherubim",
+		"definition": "Winged heavenly beings who guard the garden of Eden and support God's throne. Many scholars compare them to the winged lions with human heads in ancient Near Eastern art. The singular is 'cherub'.",
+		"article": "Angels and Demons",
+		"match": [
+			"cherubim",
+			"cherub",
+			"Cherubim"
+		]
+	},
+	{
+		"term": "Seraphim",
+		"definition": "Six-winged heavenly beings who praise God in Isaiah 6. The Hebrew word is linked with burning and is also used of serpents.",
+		"article": "Angels and Demons",
+		"match": [
+			"seraphim",
+			"seraph",
+			"Seraphim"
+		]
+	},
+	{
+		"term": "Divine council",
+		"definition": "The heavenly court in which God is pictured as a king surrounded by other heavenly beings, as in Job 1 and Psalm 82.",
+		"article": "Angels and Demons",
+		"match": [
+			"divine council"
+		]
+	},
+	{
+		"term": "Nephilim",
+		"definition": "Beings mentioned in Genesis 6:4 and Numbers 13:33, often understood as giants. In Genesis they appear beside the story of the sons of God who took human wives.",
+		"article": "Angels and Demons",
+		"match": [
+			"Nephilim"
+		]
+	},
+	{
+		"term": "Guardian angel",
+		"definition": "An angel believed to be given by God to watch over a particular person.",
+		"article": "Angels and Demons",
+		"match": [
+			"guardian angel",
+			"guardian angels"
+		]
+	},
+	{
+		"term": "Beelzebul",
+		"definition": "A name for the prince of demons in the Gospels, spelled Beelzebub in some Bibles. It goes back to a title of the god Baal.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"Beelzebul",
+			"Beelzebub"
+		]
+	},
+	{
+		"term": "Belial",
+		"definition": "A Hebrew word for wickedness or worthlessness that became a name for the leader of evil in later Jewish writings. Paul uses it once, in 2 Corinthians 6:15.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"Belial"
+		]
+	},
+	{
+		"term": "Lucifer",
+		"definition": "Latin for 'light-bearer', a name for the morning star. The Latin Bible uses it in Isaiah 14:12 of the king of Babylon, and Christians later applied it to Satan.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"Lucifer"
+		]
+	},
+	{
+		"term": "Spiritual warfare",
+		"definition": "The struggle of Christians against evil powers, described in Ephesians 6. Christians differ over what it involves.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"spiritual warfare"
 		]
 	}
 ]

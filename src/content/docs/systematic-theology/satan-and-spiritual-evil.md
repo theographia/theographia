@@ -1,0 +1,177 @@
+---
+title: Satan and Spiritual Evil
+description: "An introduction to Satan and spiritual evil in the Bible and Christian teaching, covering the meaning of the name, the accuser in Job and Zechariah, the serpent, Lucifer and the fall of the angels, the devil in the New Testament, his defeat by Christ, spiritual warfare, and the views of the churches and scholars."
+id: "THG-0077"
+---
+
+## Quick Summary
+
+Satan makes only a few appearances in the Old Testament, and in most of them he does not even have a name. The Hebrew word *satan* means "adversary" or "accuser." It can be used of a human enemy, and once it is used of the angel of the LORD.[^ddd] By the time of the New Testament the word had become the name of one great enemy, also called the devil, who tempts people, opposes God, and rules the forces of evil.[^ddd]
+
+Christians have usually taught that Satan is a fallen angel. God made him good, and he turned to evil by his own choice.[^ccc-fall] He is not a second god. His power has limits, and Christ has broken it. How this belief grew is one of the most discussed questions in the study of the Bible. This article describes the biblical passages, the teaching of the church, and the debates among scholars. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/), and a companion article covers [Angels and Demons](/systematic-theology/angels-and-demons/).
+
+## Core Concepts
+
+### The accuser in the Old Testament
+
+Four passages use *satan* of a heavenly being.[^ddd]
+
+- **Numbers 22.** The angel of the LORD blocks the road of the prophet Balaam "as a satan," that is, as an opponent. Here the adversary is God's own servant.
+- **Job 1-2.** Among the "sons of God" who gather before the LORD is one called "the satan." He questions whether Job serves God for nothing, and he receives permission to test him.
+- **Zechariah 3.** The satan stands ready to accuse Joshua the high priest, and the LORD rebukes him.
+- **1 Chronicles 21:1.** A satan moves King David to count the people. The older account in 2 Samuel 24 says that the anger of the LORD moved him.
+
+In Job and Zechariah the Hebrew has the word "the" before *satan*. Hebrew does not put "the" before a personal name, so most scholars think that these passages describe a role, something like "the Accuser."[^ddd][^walton-demons] English Bibles usually print "Satan" all the same. The verse in Chronicles has no "the," and many take it as the first use of the name. Others doubt it.[^ddd]
+
+Michael Heiser, an evangelical scholar who wrote widely on the unseen world, agrees that the figure in Job is not the devil of the New Testament. He describes him as an officer of God's court who reports on human beings.[^heiser-demons] G. J. Riley, writing in the *Dictionary of Deities and Demons*, disagrees. He notes that a mere prosecutor does not destroy a man's children and health, and he sees in Job a real enemy who competes with God for Job's loyalty.[^ddd]
+
+### The serpent
+
+Genesis 3 tells how a serpent led the first woman and man to disobey God. Genesis never calls it Satan. That link appears in later writings, and the New Testament makes it plain:
+
+> And the great dragon was hurled down — that ancient serpent called the devil and Satan, the deceiver of the whole world. He was hurled to the earth, and his angels with him.
+>
+> Revelation 12:9 (BSB)
+
+Most Christians have therefore read the serpent as Satan. Heiser argues that the serpent of Genesis was already meant to be a rebel from among the heavenly beings, and that the name Satan was attached to him later.[^heiser-demons] John Walton and J. Harvey Walton argue that the serpent and the devil were at first unrelated, and that Genesis should be read without the later idea.[^walton-demons]
+
+### Lucifer and the fall
+
+Many people know the story of Lucifer, the brightest of the angels, who rebelled out of pride and was thrown out of heaven with a third of the angels. No single passage of the Bible tells it. It was put together from several.
+
+- **Isaiah 14:12-15** mocks the king of Babylon as a "day star" who has fallen from heaven. The Latin Bible translated the Hebrew word as *lucifer*, "light-bearer," a name for the morning star.[^wright-satan]
+- **Ezekiel 28:11-19** mourns the king of Tyre as one who was once perfect in Eden.
+- **Luke 10:18.** Jesus says, "I saw Satan fall like lightning from heaven" (BSB).
+- **Revelation 12:4** speaks of a dragon whose tail sweeps away a third of the stars.
+
+In the third century Origen read Isaiah and Ezekiel as accounts of Satan's fall, and Augustine and most later teachers followed him.[^ndt-davie][^origen-principles-1b] Aquinas taught that the first sin of the devil was pride.[^aquinas-st1-63]
+
+Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that the prophets compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons think that the passages concern only the kings.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the creation of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
+
+### The devil in the New Testament
+
+The Greek word *diabolos*, "slanderer," became our word *devil*. The New Testament uses it and *Satan* for the same being.[^ddd] He is also called the evil one, the tempter, Beelzebul, and the ruler of this world.
+
+- **He tempts.** He tries to turn Jesus from his path in the desert (Matthew 4:1-11). He enters Judas (Luke 22:3), and he "masquerades as an angel of light" (2 Corinthians 11:14, BSB).
+- **He harms.** Some illness is traced to him (Luke 13:16), and so is the persecution of Christians.
+- **He is beaten.** Jesus describes his own work as entering a strong man's house and tying him up (Mark 3:27).
+
+> The one who practices sin is of the devil, because the devil has been sinning from the very start. This is why the Son of God was revealed, to destroy the works of the devil.
+>
+> 1 John 3:8 (BSB)
+
+The New Testament says that Christ disarmed the evil powers by his cross (Colossians 2:15). It looks ahead to the day when the devil will be thrown into a lake of fire (Revelation 20:10). Some early writers built their whole account of salvation around this victory.
+
+### Spiritual warfare
+
+Paul's circle told Christians that their struggle is not "against flesh and blood" but against spiritual powers (Ephesians 6:12, BSB). The weapons listed are truth, righteousness, faith, the word of God, and prayer. Peter's letter says to resist the devil by "standing firm in your faith" (1 Peter 5:9, BSB).
+
+Christians apply this in different ways. Some stress daily resistance to temptation. Some practice prayer for deliverance from evil spirits. Some mission writers, such as C. Peter Wagner, speak of battle with spirits who rule over territories.[^ndt-davie] Heiser believes that such powers are real, but he does not think that power encounters are the main form of spiritual warfare.[^heiser-demons]
+
+The Waltons object to the whole picture of a war between God and spirits, which they call "conflict theology."[^walton-demons]
+
+## Historical Context
+
+### How did the idea grow?
+
+Many scholars trace a development. In the older books of the Bible good and bad events both come from God. After the Babylonian exile, Jews lived under Persian rule and met the Zoroastrian religion, which described a war between a good and an evil spirit. In the following centuries Jewish writers named leaders of the evil spirits, such as Mastema, Belial, and Satan.[^ddd] Wright concludes that Israel came to separate God from evil, and that a personal figure of evil emerged in this way.[^wright-satan]
+
+Some of this is disputed. P. L. Day finds no clear development of Satan inside the Hebrew Bible, because its passages do not all concern the same being.[^ddd] Heiser grants some Persian influence and argues that the main ideas have roots in Israel's own Scriptures.[^heiser-demons] 
+
+### Judaism and Islam
+
+In rabbinic writings Satan tempts, accuses, and brings death. One saying identifies him with the evil impulse in the human heart. He remains a servant of God and is not the ruler of a rival kingdom.[^jewish-enc-satan]
+
+In the Qur'an, Iblis refuses to bow before Adam when God commands the angels to do so. God sends him away, and he is given time until the day of judgment.[^rodwell-koran]
+
+### The early and medieval church
+
+Early Christians believed that Christ had freed them from the devil's rule. Tertullian, about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The Fourth Lateran Council stated this in 1215.[^lateran4]
+
+Fear of the devil had terrible results. Witchcraft was treated as a pact with him, and about fifty thousand people were probably executed for it. The trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the Second Vatican Council said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
+
+### Modern times
+
+Friedrich Schleiermacher held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. Karl Barth spoke of evil as a real and destructive power, but refused to give the devil a proper place in God's creation. After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
+
+## Key Scripture References
+
+- **Genesis 3.** The serpent in the garden.
+- **Job 1-2.** The accuser among the sons of God.
+- **Zechariah 3:1-2.** The accuser and the high priest.
+- **Isaiah 14:12-15 and Ezekiel 28:11-19.** The fall of two proud kings, long read as the fall of Satan.
+- **Matthew 4:1-11.** Jesus is tempted in the desert.
+- **Matthew 6:13.** The prayer for deliverance from evil, or from the evil one.
+- **John 8:44.** The devil as a murderer and a liar from the beginning.
+- **Ephesians 6:10-18.** The armor of God.
+- **James 4:7.** "Resist the devil, and he will flee from you" (BSB).
+- **1 Peter 5:8-9.** The devil as a roaring lion.
+- **Revelation 12 and 20.** The dragon's defeat and end.
+
+## Where Things Stand
+
+### What the churches teach
+
+- **Catholics** teach that Satan is a fallen angel whose choice cannot be undone, and whose power is "not infinite."[^ccc-fall]
+- **Orthodox** Christians teach that the devil is a fallen bodiless spirit, and they give much attention to the inner struggle against evil thoughts.[^oca-devil]
+- **Evangelical and Pentecostal** Protestants generally hold that Satan is a real, personal being.
+- **Many mainline Protestants** take Satan as a symbol of evil that is larger than any one person.
+
+Almost all agree on two points. Satan is not God's equal. And no one may excuse a sin by saying that the devil caused it.
+
+### Questions still debated
+
+1. **Is Satan a person?** An evangelical dictionary notes a difficulty. If being a person means being made in God's image, the devil is personal only in a very different sense.[^ndt-davie] Some theologians speak of evil as an emptiness, a lack of good, that still has terrible effects.
+2. **When did he fall?** Christians have placed it before the creation of the world, on the first days of creation, or at the time of Genesis 3. The Bible gives no date.
+3. **Why does God allow him to act?** This is part of the wider problem of evil. Most Christian teachers answer that God permits evil without causing it, and will bring it to an end.
+
+## Related Articles
+
+- [Doctrine of God](/systematic-theology/doctrine-of-god/)
+- [Christian Theology](/systematic-theology/christian-theology/)
+- [Biblical Story of Creation, Fall, and Restoration](/biblical-studies/biblical-story-of-creation-fall-and-restoration/)
+- [Angels and Demons](/systematic-theology/angels-and-demons/)
+- [The Problem of Evil and Theodicy](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/)
+- [Sin](/systematic-theology/sin/)
+- [Atonement](/systematic-theology/atonement/)
+
+## Selected Bibliography
+
+**Studies and reference**
+
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Heiser, Michael S. *Demons: What the Bible Really Says About the Powers of Darkness*. Bellingham, WA: Lexham Press, 2020.
+- Walton, John H., and J. Harvey Walton. *Demons and Spirits in Biblical Theology: Reading the Biblical Text in Its Cultural and Literary Context*. Eugene, OR: Cascade Books, 2019.
+- Wright, Archie T. *Satan and the Problem of Evil: From the Bible to the Early Church Fathers*. Minneapolis: Fortress Press, 2022.
+- [Satan](https://www.jewishencyclopedia.com/articles/13219-satan). *The Jewish Encyclopedia*, 1906.
+- van der Toorn, Karel, Bob Becking, and Pieter W. van der Horst, eds. *Dictionary of Deities and Demons in the Bible*. 2nd ed. Leiden: Brill; Grand Rapids: Eerdmans, 1999.
+
+**Early texts and church documents**
+
+- Catholic Church. [*Catechism of the Catholic Church*, nos. 391–395](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html). Vatican website.
+- Fourth Lateran Council. [Constitutions](https://www.papalencyclicals.net/councils/ecum12-2.htm) (1215), constitution 1. Papal Encyclicals Online.
+- Hopko, Thomas. [The Devil](https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/orthodox-spirituality/the-devil). In *The Orthodox Faith*. Orthodox Church in America.
+- Origen. [*On First Principles*, book 1](https://www.newadvent.org/fathers/04121.htm), chapter 5. New Advent.
+- Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 15 and 20.
+- Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.
+- Thomas Aquinas. [*Summa Theologiae* I, question 63](https://www.newadvent.org/summa/1063.htm), article 2. New Advent.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^ddd]: van der Toorn, Karel, Bob Becking, and Pieter W. van der Horst, eds. *Dictionary of Deities and Demons in the Bible*. 2nd ed. Leiden: Brill; Grand Rapids: Eerdmans, 1999.
+[^ccc-fall]: Catholic Church. [*Catechism of the Catholic Church*, nos. 391–395](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html). Vatican website.
+[^walton-demons]: Walton, John H., and J. Harvey Walton. *Demons and Spirits in Biblical Theology: Reading the Biblical Text in Its Cultural and Literary Context*. Eugene, OR: Cascade Books, 2019.
+[^heiser-demons]: Heiser, Michael S. *Demons: What the Bible Really Says About the Powers of Darkness*. Bellingham, WA: Lexham Press, 2020.
+[^wright-satan]: Wright, Archie T. *Satan and the Problem of Evil: From the Bible to the Early Church Fathers*. Minneapolis: Fortress Press, 2022.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^origen-principles-1b]: Origen. [*On First Principles*, book 1](https://www.newadvent.org/fathers/04121.htm), chapter 5. New Advent.
+[^aquinas-st1-63]: Thomas Aquinas. [*Summa Theologiae* I, question 63](https://www.newadvent.org/summa/1063.htm), article 2. New Advent.
+[^jewish-enc-satan]: [Satan](https://www.jewishencyclopedia.com/articles/13219-satan). *The Jewish Encyclopedia*, 1906.
+[^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 15 and 20.
+[^lateran4]: Fourth Lateran Council. [Constitutions](https://www.papalencyclicals.net/councils/ecum12-2.htm) (1215), constitution 1. Papal Encyclicals Online.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^vatican-nostra-aetate]: Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.
+[^oca-devil]: Hopko, Thomas. [The Devil](https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/orthodox-spirituality/the-devil). In *The Orthodox Faith*. Orthodox Church in America.
