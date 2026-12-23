@@ -16,7 +16,7 @@ The New Testament is studied as a theological witness and as a body of ancient l
 
 ### Language and text
 
-The New Testament was written in [Koine Greek](https://en.wikipedia.org/wiki/Koine_Greek "Koine Greek on Wikipedia"), the common Greek of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.[^metzger-text]
+The New Testament was written in Koine Greek, the common Greek of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.[^metzger-text]
 
 ### Contents
 
