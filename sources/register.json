@@ -4652,5 +4652,44 @@
 		"url": "https://www.cnb.cz/en/public/media-service/schedules-and-other-info/bank-holidays-in-the-czech-republic/",
 		"expect": "Hus",
 		"note": "Page read 2026-12-23: 2026 list includes 6 July, Burning at Stake of Jan Hus."
+	},
+	{
+		"id": "keener-acts3",
+		"kind": "book",
+		"who": "Keener, Craig S.",
+		"title": "Acts: An Exegetical Commentary, vol. 3: 15:1-23:35",
+		"publisher": "Baker Academic",
+		"year": "2014",
+		"isbn": "9781441246332",
+		"note": "E-book edition (ISBN 978-1-4412-4633-2; Open Library lists it as 'Acts: an exegetical commentary: 15:1-23:35', Baker Academic, 2014) read from Jonathan's Calibre library via Drive; title and volume confirmed in the file metadata. Passages read 2026-12-23: Gallio inscription and chronology (Acts 18:12), the decree and its backgrounds (15:20, 29), Galatians 2 and Acts 15."
+	},
+	{
+		"id": "fredriksen-paul-2017",
+		"kind": "book",
+		"who": "Fredriksen, Paula",
+		"title": "Paul: The Pagans' Apostle",
+		"publisher": "Yale University Press",
+		"year": "2017",
+		"isbn": "9780300225884",
+		"note": "Hardcover first edition (ISBN 978-0-300-22588-4, copyright 2017), read as the Calibre epub via Google Drive; passages read 2026-12-23 (introduction and notes on Paul within Judaism and the anti-Jewish reading of Paul). The existing fredriksen-paul entry is the 2018 paperback."
+	},
+	{
+		"id": "zac-marcion-gospel",
+		"kind": "online",
+		"who": "Zeitschrift für Antikes Christentum / Journal of Ancient Christianity",
+		"title": "Volume 21, Issue 1 (2017)",
+		"url": "https://www.degruyterbrill.com/journal/key/zach/21/1/html",
+		"expect": "Klinghardt",
+		"note": "Issue contents page with abstracts (Bauer, Schmid, Smith, Klinghardt reply) on Marcion's Gospel and Luke; read 2026-12-23. Used only for the statement that Klinghardt argues canonical Luke revises Marcion's Gospel and that one contributor calls the evidence 'admittedly not conclusive'. Not script-checked: the checker gets HTTP 405 from this site; the page returns 200 to a browser-style request and contains \"Klinghardt\" (checked 2026-12-23). Only the issue contents page and abstracts were read.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "goodacre-monopoly",
+		"kind": "online",
+		"who": "Goodacre, Mark",
+		"title": "A Monopoly on Marcan Priority? Fallacies at the Heart of Q (The Case Against Q, author's website)",
+		"url": "https://www.markgoodacre.org/Q/monopoly.htm",
+		"expect": "Marcan Priority",
+		"note": "Read in full-text search 2026-12-23: states that Marcan Priority alongside Luke's use of Matthew originated with Farrer's 1955 article 'On Dispensing with Q', that Goodacre argues Q can be dispensed with, and that Goulder emphasised the Minor Agreements. Author's own site; page returns 200 to curl."
 	}
 ]

@@ -28,7 +28,7 @@ He also understood preaching as a commission from God, in which the preacher spe
 >
 > 2 Corinthians 5:20 (BSB)
 
-That combination of free invitation and divine urgency marked the evangelical revival as Whitefield preached it. He insisted that every hearer needed a personal new birth, and he made justification by faith and the new birth the constant themes of his sermons.[^tyerman-whitefield]
+That combination of free invitation and divine urgency marked the evangelical revival as Whitefield preached it. He insisted that every hearer needed a personal new birth, and he made [justification](/systematic-theology/justification/) by faith and the new birth the constant themes of his sermons.[^tyerman-whitefield]
 
 ### Calvinism and the split with Wesley
 

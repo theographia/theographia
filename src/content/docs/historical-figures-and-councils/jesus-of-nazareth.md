@@ -18,7 +18,7 @@ Jews and [Muslims](https://en.wikipedia.org/wiki/Muslims "Muslims on Wikipedia")
 
 ### Sources
 
-- **The Gospels.** [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Luke on Wikipedia"), and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and scholars differ on how to use them as history.[^fee-stuart]
+- **The Gospels.** [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Luke on Wikipedia"), and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and Fee and Stuart note that scholarship has judged their historical reliability in very different ways.[^fee-stuart]
 - **Other New Testament writings.** [Paul's letters](/biblical-studies/pauline-letters/), written within a few decades of the crucifixion, refer to Jesus's teaching, death, and resurrection, and give early summaries of the Christian message, such as the one [Paul](/historical-figures-and-councils/paul-the-apostle/) says he passed on:
 
   > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.
@@ -92,9 +92,9 @@ Since the nineteenth century, scholars have attempted to recover the "historical
 
 **Roman Judea and Galilee.** Jesus lived under the rule of [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), in territories governed by local rulers and Roman officials. The time was one of political tension and of hope among many Jews for God's deliverance. The temple in Jerusalem was the center of worship.
 
-**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The Christian Scriptures, [creeds](/systematic-theology/creeds-of-the-early-church/), and worship grew out of this proclamation, as described in the article on Early Christianity (First–Third Centuries).[^chadwick-early]
+**The first Christians.** After his death, Jesus's followers proclaimed that he had risen, and the movement spread within and beyond Judaism. The [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/) presents the preaching of Jesus's resurrection as the burden of the apostles' message, and the Christian Scriptures grew out of this proclamation.[^schaff-hcc] The [creeds](/systematic-theology/creeds-of-the-early-church/) and worship of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) also developed from it, as described in the article on Early Christianity (First–Third Centuries).
 
-**Later reflection.** The church's reflection on the person of Jesus led to the confession that he is both God and human, as expressed in the councils of the fourth and fifth centuries and in the creeds. In art, music, and literature, Jesus has been represented in countless ways across cultures, and he has been understood and used in many different ways in history, sometimes for ends that his followers have since regretted.[^kelly-ecd][^chadwick-early]
+**Later reflection.** The church's reflection on the person of Jesus led to the confession that he is both God and human, as expressed in the councils of the fourth and fifth centuries and in the creeds. In art, music, and literature, Jesus has been represented in countless ways across cultures, and he has been understood and used in many different ways in history.[^kelly-ecd]
 
 ## Key Scripture References
 
@@ -136,7 +136,7 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 
 **History and doctrine**
 
-- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
+- Schaff, Philip. *History of the Christian Church*. Vol. 1, *Apostolic Christianity, A.D. 1-100*. 1882. Christian Classics Ethereal Library.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 
 **Translation used**
@@ -149,7 +149,7 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 - Myles, Robert J. [The Neoliberal Lives of Jesus](https://bibleinterp.arizona.edu/opeds/2016/05/myl408025). *The Bible and Interpretation*.
 
 [^fee-stuart]: Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. Zondervan, 2014.
-[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^schaff-hcc]: Schaff, Philip. [History of the Christian Church, vol. 1](https://www.ccel.org/ccel/schaff/hcc1.html). Christian Classics Ethereal Library.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^bibleinterp-powell-jesus]: Powell, Mark Allan. [Issues in Jesus Research and Scholarship](https://bibleinterp.arizona.edu/articles/jesusresearch). *The Bible and Interpretation*.
 [^bibleinterp-myles-quests]: Myles, Robert J. [The Neoliberal Lives of Jesus](https://bibleinterp.arizona.edu/opeds/2016/05/myl408025). *The Bible and Interpretation*.
