@@ -10,9 +10,9 @@ Christians agree that God made the world and that what God made is good, but the
 
 The doctrine of creation is the Christian teaching that the world and everything in it exist because God made them. It says that God alone is uncreated, that all else depends on God for its existence, that what God made is good, and that human beings, made in God's image, have a particular place and calling within creation. Christians also speak of a "new creation," in which God renews all things.
 
-Christians differ on how the Genesis accounts should be read, on how the doctrine relates to the findings of the natural sciences, and on some questions of philosophy and theology. The scientific consensus is that the universe is about 13.8 billion years old, that the earth is about 4.5 billion years old, and that life has developed through evolution over a long period. Christians who accept this consensus, and those who do not, hold different views of how it relates to [Scripture](/systematic-theology/scripture-and-its-authority/).
+Christians differ on how the Genesis accounts should be read, on how the doctrine relates to the findings of the natural sciences, and on some questions of philosophy and [theology](/systematic-theology/christian-theology/). The scientific consensus is that the universe is about 13.8 billion years old, that the earth is about 4.5 billion years old, and that life has developed through [evolution](https://en.wikipedia.org/wiki/Evolution "evolution on Wikipedia") over a long period. Christians who accept this consensus, and those who do not, hold different views of how it relates to [Scripture](/systematic-theology/scripture-and-its-authority/).
 
-This article builds on [Doctrine of God](/systematic-theology/doctrine-of-god/) and [Christian Theology](/systematic-theology/christian-theology/).
+This article builds on [Doctrine of God](/systematic-theology/doctrine-of-god/) and Christian Theology.
 
 ## Core Concepts
 
@@ -66,7 +66,7 @@ On this view, the final hope of Christians is the renewal of creation and not si
 
 Christians interpret the Genesis accounts in different ways. The following positions are described as their adherents would state them.
 
-- **Young-earth creationism** holds that the Genesis account is a historical record that the world was created in six ordinary days, a few thousand years ago, and that the findings of modern geology and biology that point to a much older earth and to common descent are mistaken. It is held by many conservative [Protestants](/denominations-and-traditions/protestant-christianity/).
+- **Young-earth creationism** holds that the Genesis account is a historical record that the world was created in six ordinary days, a few thousand years ago, and that the findings of modern [geology](https://en.wikipedia.org/wiki/Geology "geology on Wikipedia") and biology that point to a much older earth and to common descent are mistaken. It is held by many conservative [Protestants](/denominations-and-traditions/protestant-christianity/).
 - **Old-earth creationism** accepts that the earth and universe are billions of years old but holds that God acted directly in creating the major kinds of living things. Its proponents read the "days" of Genesis as long periods or as a literary framework.
 - **Evolutionary creation** (also called theistic evolution) holds that God created through the processes that science describes, including evolution, and that the Genesis accounts convey theological truth about God, humanity, and the world without being a scientific account. It is held by many [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and Protestant theologians and scientists, and is compatible with the teaching of several churches.
 - **Intelligent design** holds that some features of the natural world are best explained by the action of an intelligent cause. It is controversial; most scientific bodies do not regard it as science, and some Christians also reject it on theological or scientific grounds.
@@ -78,17 +78,17 @@ Christians who hold these views are in dialogue within and among the churches. T
 
 1. **How to read Genesis 1-3.** The positions above differ on genre, on historical claims, and on how to relate the text to science.
 2. **Creation from nothing.** Whether it is taught in Scripture directly or is a development, and how it is related to modern cosmology, is discussed.
-3. **Human origins.** How to understand the first human beings, the fall, and original sin in light of the evidence of human evolution is discussed in several traditions.
+3. **Human origins.** How to understand the first human beings, [the fall](/biblical-studies/biblical-story-of-creation-fall-and-restoration/), and original sin in light of the evidence of human evolution is discussed in several traditions.
 
 ## Historical Context
 
-**The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and Judaism.** The Old Testament speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
+**The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia").** The Old Testament speaks of God as the sovereign creator, in contrast to the creation stories of neighboring cultures. Jewish writers also reflected on creation through wisdom and the word of God.
 
 **The [early church](/church-history/early-christianity-first-third-centuries/).** [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) affirmed that the one God created all things, against those who divided the creator from the redeemer. Writers such as Irenaeus insisted on the goodness of matter, and the doctrine of creation from nothing took clear shape in the second century. Basil of Caesarea and Ambrose wrote commentaries on the six days of creation, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote extensively on Genesis, including on the idea that God created all things at once and that time came into being with creation.[^kelly-ecd]
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Thomas Aquinas set out the doctrine of creation as the dependence of all that exists on God, and he held that the world's dependence on God can be shown by reason, but that the world had a beginning in time is known by faith and cannot be demonstrated. Medieval theology also discussed [providence](/systematic-theology/providence/) and the order of the world.[^aquinas-summa]
 
-**The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations, and the historian Peter Harrison has argued that Protestant conceptions of nature and humanity helped to give rise to science in the seventeenth century.[^sep-religion-science] Many early students of nature saw their work in religious terms: for Isaac Newton, belief in God rested chiefly on the admirable order of the universe.[^odcc]
+**The Reformation and the rise of modern science.** The Reformers stressed the goodness of creation and of ordinary vocations, and the historian Peter Harrison has argued that Protestant conceptions of nature and humanity helped to give rise to science in the seventeenth century.[^sep-religion-science] Many early students of nature saw their work in religious terms: for [Isaac Newton](https://en.wikipedia.org/wiki/Isaac_Newton "Isaac Newton on Wikipedia"), belief in God rested chiefly on the admirable order of the universe.[^odcc]
 
 **The modern period.** Geology and evolutionary theory challenged biblical accounts of creation; Charles Darwin's *On the Origin of Species* (1859) led to a wide debate about creation and evolution, and the doctrine of creation has continued to be reinterpreted. Creationists deny that natural selection has a role in the origin of species, while theistic evolutionists hold that God creates through natural processes. Since the 1960s, the relationship between science and religion has been a systematic field of study and dialogue.[^sep-religion-science]
 

@@ -16,7 +16,7 @@ The New Testament is studied as a theological witness and as a body of ancient l
 
 ### Language and text
 
-The New Testament was written in Koine Greek, the common Greek of the eastern Mediterranean in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into Latin, Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.[^metzger-text]
+The New Testament was written in [Koine Greek](https://en.wikipedia.org/wiki/Koine_Greek "Koine Greek on Wikipedia"), the common Greek of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.[^metzger-text]
 
 ### Contents
 
@@ -30,9 +30,9 @@ The New Testament was written in Koine Greek, the common Greek of the eastern Me
   >
   > John 20:30-31 (BSB)
 
-- **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the [early church](/church-history/early-christianity-first-third-centuries/) from Jerusalem into the wider Roman world, with a focus on the apostles Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/).
-- **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). See [Pauline Letters](/biblical-studies/pauline-letters/).
-- **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in Asia Minor. It uses symbolic imagery and has been read in many ways.
+- **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the [early church](/church-history/early-christianity-first-third-centuries/) from [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") into the wider Roman world, with a focus on the apostles Peter and [Paul](/historical-figures-and-councils/paul-the-apostle/).
+- **The letters.** Thirteen letters bear the name of Paul: Romans, 1 and 2 Corinthians, [Galatians](/biblical-studies/letter-to-the-galatians/), Ephesians, Philippians, Colossians, 1 and 2 Thessalonians, 1 and 2 Timothy, Titus, and Philemon. Hebrews is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). See [Pauline Letters](/biblical-studies/pauline-letters/).
+- **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia"). It uses symbolic imagery and has been read in many ways.
 
 The letters were written to be read aloud in congregations and passed from church to church, as one letter of Paul states:
 
@@ -53,7 +53,7 @@ Christian traditions hold that the books were written under the Spirit's inspira
 
 ### Major themes
 
-- **Jesus Christ.** The New Testament presents Jesus as the Messiah, the Son of God, and Lord, who died and rose again for the [salvation](/systematic-theology/salvation-soteriology/) of the world. Later doctrine of the person of Christ is built on this witness.
+- **Jesus Christ.** The New Testament presents Jesus as the Messiah, the Son of God, and Lord, who died and rose again for the [salvation](/systematic-theology/salvation-soteriology/) of the world. Later doctrine of the [person of Christ](/systematic-theology/christology/) is built on this witness.
 - **The kingdom of God.** The Gospels present the announcement of God's reign as central to Jesus's message.
 - **Salvation, [grace](/systematic-theology/grace/), and faith.** The letters, especially those of Paul, speak of salvation as God's gift and of the response of faith.
 - **The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and the church.** Acts and the letters describe the Spirit's work in the community of believers, and the nature of the church as the body of Christ.
@@ -73,7 +73,7 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 
 ## Historical Context
 
-**The world of the New Testament.** The writings arose in the Roman Empire, in the Jewish communities of Judea and Galilee and in cities of the Mediterranean world where Jews and gentiles (non-Jews) lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.[^chadwick-early]
+**The world of the New Testament.** The writings arose in the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia"), in the Jewish communities of [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia") and [Galilee](https://en.wikipedia.org/wiki/Galilee "Galilee on Wikipedia") and in cities of the Mediterranean world where Jews and gentiles (non-Jews) lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.[^chadwick-early]
 
 **Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were circulated widely early, as the letter of Paul to the Colossians shows.[^chadwick-early][^metzger-canon]
 
@@ -83,7 +83,7 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 >
 > 2 Peter 3:15-16 (BSB)
 
-**Transmission and study.** The books were copied by hand for centuries and translated into many languages. Since the Renaissance, printed editions, critical study, and the discovery of early manuscripts have changed the way the text is established and read.[^metzger-text]
+**Transmission and study.** The books were copied by hand for centuries and translated into many languages. Since the [Renaissance](https://en.wikipedia.org/wiki/Renaissance "Renaissance on Wikipedia"), printed editions, critical study, and the discovery of early manuscripts have changed the way the text is established and read.[^metzger-text]
 
 ## Key Scripture References
 

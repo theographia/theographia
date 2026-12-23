@@ -8,11 +8,11 @@ id: "THG-0045"
 
 Christians agree on the basic claims about God, yet they still dispute whether God is changeless, whether God can suffer, and how God's knowledge of the future relates to human freedom.
 
-The doctrine of God, sometimes called *theology proper*, is the part of Christian theology that treats who God is. It asks what the Bible and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The last question has its own article, [Trinity](/systematic-theology/trinity/).
+The doctrine of God, sometimes called *theology proper*, is the part of Christian [theology](/systematic-theology/christian-theology/) that treats who God is. It asks what [the Bible](/systematic-theology/scripture-and-its-authority/) and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) say about God's being and character, how God can be spoken of in human language, what God is like in himself and in relation to the world, and how the one God is Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The last question has its own article, [Trinity](/systematic-theology/trinity/).
 
 Christians confess one God, the creator and sustainer of all things, who is holy, loving, just, and merciful, and who has made himself known to Israel and in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). They agree on these basic claims and differ about how they are to be analyzed and arranged. The traditions have developed lists of divine attributes, such as eternity, power, knowledge, and goodness, and they have debated how these are to be understood, including how God's transcendence relates to God's presence in the world.
 
-This article describes the main elements of the doctrine and the principal disagreements. It builds on [Christian Theology](/systematic-theology/christian-theology/) and, for how God is known at all, on [Revelation](/systematic-theology/revelation/).
+This article describes the main elements of the doctrine and the principal disagreements. It builds on Christian Theology and, for how God is known at all, on [Revelation](/systematic-theology/revelation/).
 
 ## Core Concepts
 
@@ -65,7 +65,7 @@ Classical theism, the main line of thought in early and [medieval Christianity](
 
 ### Eastern and Western emphases
 
-- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining [Scripture](/systematic-theology/scripture-and-its-authority/) and philosophy. The First Vatican Council taught that God is one, eternal, immense, and without change, creator of all.
+- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The First Vatican Council taught that God is one, eternal, immense, and without change, creator of all.
 - **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with Gregory Palamas in the fourteenth century.
 - **[Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology** stress the sovereignty and majesty of God, and God's righteousness and [grace](/systematic-theology/grace/). The Reformed tradition has developed detailed accounts of God's decrees and [providence](/systematic-theology/providence/), and Lutheran theology has stressed the hidden and the revealed God and the cross as the place where God is known.
 - **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.

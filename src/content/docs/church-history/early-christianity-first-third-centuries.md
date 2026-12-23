@@ -8,29 +8,29 @@ id: "THG-0229"
 
 The first Christians were Jews who believed that God had raised [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) from the dead, and they soon welcomed non-Jews into a movement that was regarded with suspicion because its members would not take part in the worship of the gods and the emperor. Some were killed for it and were honored as martyrs.
 
-In its first three centuries, Christianity grew from a small Jewish movement around Jesus of Nazareth into a network of churches across the Roman Empire and beyond. The period begins with the first followers of Jesus in Jerusalem, includes the mission to non-Jews and the writing of the [New Testament](/biblical-studies/new-testament/), and continues through two centuries in which Christians organized their communities, worshiped, argued over the true teaching, and lived as a minority religion that was sometimes tolerated and sometimes persecuted.
+In its first three centuries, [Christianity](/church-history/history-of-christianity/) grew from a small Jewish movement around Jesus of Nazareth into a network of churches across the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia") and beyond. The period begins with the first followers of Jesus in Jerusalem, includes the mission to non-Jews and the writing of the [New Testament](/biblical-studies/new-testament/), and continues through two centuries in which Christians organized their communities, worshiped, argued over the true teaching, and lived as a minority religion that was sometimes tolerated and sometimes persecuted.
 
 Our knowledge of this period rests on the New Testament, on the writings of early Christian authors, on the reports of non-Christian writers, and on inscriptions, buildings, and other physical remains. The evidence is uneven, and many questions about the earliest decades are debated. Historians also differ about how much diversity there was in the early church and how the church's later teaching relates to it.
 
-This article gives an outline of the period and notes the main points of discussion. It builds on [History of Christianity](/church-history/history-of-christianity/), and it is followed by further articles on later periods of church history, which are planned.
+This article gives an outline of the period and notes the main points of discussion. It builds on History of Christianity, and it is followed by further articles on later periods of church history, which are planned.
 
 ## Core Concepts
 
 ### Sources
 
 - **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the [book of Acts](/biblical-studies/acts-of-the-apostles/), which tells of the church's early spread.
-- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as Clement of Rome and [Ignatius of Antioch](/historical-figures-and-councils/ignatius-of-antioch/), are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
+- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as [Clement of Rome](https://en.wikipedia.org/wiki/Clement_of_Rome "Clement of Rome on Wikipedia") and [Ignatius of Antioch](/historical-figures-and-councils/ignatius-of-antioch/), are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
 - **Outside sources.** A few Roman and Jewish writers refer to Christians, and inscriptions and archaeological remains give further evidence of Christian life.
 
 ### The Jerusalem church and the Jewish setting
 
-The first Christians were Jews who believed that Jesus was the Messiah and that God had raised him from the dead. Acts presents their community in Jerusalem as one of shared devotion:
+The first Christians were Jews who believed that Jesus was the Messiah and that God had raised him from the dead. Acts presents their community in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") as one of shared devotion:
 
 > They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.
 >
 > Acts 2:42 (BSB)
 
-The first believers continued to take part in the life of Judaism, and the relationship between the followers of Jesus and other Jews was close, and at times strained. How and when Christianity and Judaism came to be distinct religions is a subject of active scholarly discussion, and most historians describe it as a gradual process that took place at different rates in different places.[^chc1]
+The first believers continued to take part in the life of [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"), and the relationship between the followers of Jesus and other Jews was close, and at times strained. How and when Christianity and Judaism came to be distinct religions is a subject of active scholarly discussion, and most historians describe it as a gradual process that took place at different rates in different places.[^chc1]
 
 ### The mission to the gentiles
 
@@ -72,7 +72,7 @@ From the beginning, Christians disagreed about the right understanding of Jesus 
 
 ### Writers and thinkers
 
-Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of [salvation](/systematic-theology/salvation-soteriology/) from [creation](/systematic-theology/creation/) to redemption. Tertullian of Carthage wrote in Latin on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later theology.[^chadwick-early]
+Christian writers in this period addressed both the church and the wider world. The *apologists*, such as Justin Martyr, defended Christianity against charges and sought to show its reasonableness. Irenaeus of Lyon wrote against Gnostic teaching and set out a unified account of [salvation](/systematic-theology/salvation-soteriology/) from [creation](/systematic-theology/creation/) to redemption. Tertullian of Carthage wrote in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") on many topics, and Clement and Origen of Alexandria combined Christian teaching with philosophy and careful study of Scripture. Cyprian of Carthage wrote on the unity of the church and the role of bishops. Their works are among the foundations of later [theology](/systematic-theology/christian-theology/).[^chadwick-early]
 
 ### Scripture and canon
 
@@ -88,11 +88,11 @@ During these centuries, Christians read the Jewish Scriptures in Greek and gathe
 
 ## Historical Context
 
-**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to Judea, Samaria, Syria, Asia Minor, Greece, and Rome. Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^gonzalez-sc1][^chc1]
+**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia"), [Samaria](https://en.wikipedia.org/wiki/Samaria "Samaria on Wikipedia"), [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia"), [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia"), [Greece](https://en.wikipedia.org/wiki/Greece "Greece on Wikipedia"), and [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^gonzalez-sc1][^chc1]
 
-**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and Polycarp gave guidance on unity and teaching, and Christianity spread into Egypt, North Africa, Gaul, and the East.[^chadwick-early][^gonzalez-sc1]
+**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and Polycarp gave guidance on unity and teaching, and Christianity spread into [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), [North Africa](https://en.wikipedia.org/wiki/North_Africa "North Africa on Wikipedia"), [Gaul](https://en.wikipedia.org/wiki/Gaul "Gaul on Wikipedia"), and the East.[^chadwick-early][^gonzalez-sc1]
 
-**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced empire-wide persecution under emperors such as Decius and Valerian, which was followed by a period of relative peace. The Christian community entered the fourth century as a significant presence in the Roman world.[^chadwick-early][^gonzalez-sc1]
+**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced empire-wide persecution under emperors such as [Decius](https://en.wikipedia.org/wiki/Decius "Decius on Wikipedia") and [Valerian](https://en.wikipedia.org/wiki/Valerian_%28emperor%29 "Valerian on Wikipedia"), which was followed by a period of relative peace. The Christian community entered the fourth century as a significant presence in the Roman world.[^chadwick-early][^gonzalez-sc1]
 
 ## Key Scripture References
 
