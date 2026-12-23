@@ -263,6 +263,14 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | oswalt-isaiah | Oswalt, John N. | *The Book of Isaiah, Chapters 1-39* | Eerdmans | 1986 | 9780802825292 | In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. Introduction read in part. Read 2026-12-23. |
 | hahn-isaiah | Hahn, Scott; Mitch, Curtis | *Isaiah* | Ignatius Press | 2019 | 9781621641070 | In Jonathan's Calibre library (epub). Ignatius Catholic Study Bible. Introduction read in part. Read 2026-12-23. |
 | witherington-isaiah | Witherington, Ben, III | *Isaiah Old and New* | Fortress Press | 2017 | 9781506420554 | In Jonathan's Calibre library (epub). Comment on Isaiah 7 read in part. Read 2026-12-23. |
+| longman-psalms | Longman, Tremper, III | *Psalms: An Introduction and Commentary* | InterVarsity Press | 2014 | 9781783591633 | In Jonathan's Calibre library (epub). Tyndale commentary; read as an epub. Introduction read; parts of the commentary. Read 2026-12-23. |
+| declaisse-psalms | deClaissé-Walford, Nancy; Jacobson, Rolf A.; Tanner, Beth LaNeel | *The Book of Psalms* | Eerdmans | 2014 | 9780802824936 | In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. The file name in the library wrongly calls it Introduction to the Psalms. Introduction read in part. Read 2026-12-23. |
+| alter-psalms | Alter, Robert | *The Book of Psalms: A Translation with Commentary* | W. W. Norton | 2009 | 9780393337044 | In Jonathan's Calibre library (epub). First published 2007. Introduction read in part. Read 2026-12-23. |
+| goldingay-psalms | Goldingay, John | *Psalms, Volume 1: Psalms 1-41* | Baker Academic | 2006 | 9781441205315 | In Jonathan's Calibre library (epub). ISBN of the epub. Introduction read in part. Read 2026-12-23. |
+| abernethy-isaiah | Abernethy, Andrew T. | *The Book of Isaiah and God's Kingdom* | InterVarsity Press | 2016 | 9780830894499 | In Jonathan's Calibre library (epub). ISBN of the epub. Introduction and chapter 4 read in part. Read 2026-12-23. |
+| oswalt-isaiah-2 | Oswalt, John N. | *The Book of Isaiah, Chapters 40-66* | Eerdmans | 1998 | 9780802825346 | In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. Introduction and comments on the servant read in part. Read 2026-12-23. |
+| olson-journey | Olson, Roger E. | *The Journey of Modern Theology: From Reconstruction to Deconstruction* | IVP Academic | 2013 | 9780830840212 | In Jonathan's Calibre library (epub). Section on Schleiermacher read. Read 2026-12-23. |
+| schleiermacher-faith | Schleiermacher, Friedrich | *Christian Faith: A New Translation and Critical Edition* | Westminster John Knox Press | 2016 | 9780664226206 | In Jonathan's Calibre library (epub). Translated by Tice, Kelsey and Lawler from the second edition of 1830-31. Propositions 3, 4, 11, 45, 94, 97, 99, 132, 163 and 170 and some notes read in part. Read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -885,3 +893,5 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | justin-dialogue-9 | Justin Martyr | Dialogue with Trypho, chapters 125-142 (New Advent) | https://www.newadvent.org/fathers/01289.htm | Passages cited read. Read 2026-12-23. |
 | justin-martyrdom | Anonymous | The Martyrdom of Justin (New Advent) | https://www.newadvent.org/fathers/0133.htm | Read. Read 2026-12-23. |
 | jewish-enc-isaiah | Hirsch, Emil G.; Cheyne, Thomas Kelly; and others | Isaiah (The Jewish Encyclopedia) | https://www.jewishencyclopedia.com/articles/8235-isaiah | Read in part. Read 2026-12-23. |
+| schleiermacher-religion | Schleiermacher, Friedrich | On Religion: Speeches to Its Cultured Despisers, second speech (Christian Classics Ethereal Library) | https://ccel.org/ccel/schleiermach/religion/religion.iii.ii.html | Read in part; Oman translation of 1893 from the third edition. Read 2026-12-23. |
+| benedict-rule | Benedict of Nursia | The Rule of St. Benedict, chapter 18 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/benedict/rule.xx.html | Chapter 18 read. Read 2026-12-23. |

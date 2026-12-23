@@ -37,7 +37,7 @@ He was baptized by Ambrose at Easter in 387. His mother died soon afterward at [
 - ***On the [Trinity](/systematic-theology/trinity/)*** (about 399 to 419). A long treatise on the doctrine of God.[^ndt-davie]
 - ***[The City of God](https://en.wikipedia.org/wiki/The_City_of_God "The City of God on Wikipedia")*** (413 to about 426). A reply to the charge that Christianity caused the fall of Rome, and a history of the two "cities," the one formed by the love of God and the other by the love of self.[^ndt-davie][^cathen-augustine-works]
 - **Writings against the Manichaeans, the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), and the Pelagians.** Many treatises and letters in the controversies described below.[^ndt-davie][^cathen-augustine-works]
-- ***Enchiridion*, *Retractations*, letters, and sermons.** A handbook of faith, hope, and love, a review of his work, and a large body of pastoral writing, including commentaries on the [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") and the [Gospel of John](/biblical-studies/gospel-of-john/).[^cathen-augustine-works]
+- ***Enchiridion*, *Retractations*, letters, and sermons.** A handbook of faith, hope, and love, a review of his work, and a large body of pastoral writing, including commentaries on the [Psalms](/biblical-studies/book-of-psalms/) and the [Gospel of John](/biblical-studies/gospel-of-john/).[^cathen-augustine-works]
 
 Translations of many of these works into English are available in the public-domain series of the Nicene and Post-Nicene Fathers.[^augustine-confessions-ccel][^augustine-cityofgod-ccel][^augustine-antipelagian-ccel]
 

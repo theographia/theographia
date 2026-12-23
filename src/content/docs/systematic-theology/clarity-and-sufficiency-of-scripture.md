@@ -30,7 +30,7 @@ So sufficiency is about necessary doctrine and the limit of binding [revelation]
 
 ### The texts defenders cite
 
-Those who hold the doctrines point to a number of passages. A writer of Psalm 119 praises God's word for the light it gives:
+Those who hold the doctrines point to a number of passages. A writer of [Psalm 119](https://en.wikipedia.org/wiki/Psalm_119 "Psalm 119 on Wikipedia") praises God's word for the light it gives:
 
 > The unfolding of Your words gives light; it informs the simple.
 >

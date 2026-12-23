@@ -1854,7 +1854,7 @@
 	{
 		"term": "Liberal theology",
 		"definition": "A modern approach, tracing back to Friedrich Schleiermacher, that restates Christian teaching in light of modern knowledge and stresses experience and ethics. Critics say it gives up essentials of the faith.",
-		"article": "Modern Christianity (1700–Present)",
+		"article": "Friedrich Schleiermacher",
 		"varies": true,
 		"match": [
 			"liberal theology",
@@ -6597,7 +6597,7 @@
 	{
 		"term": "Psalter",
 		"definition": "The book of Psalms, or a collection of psalms arranged for worship.",
-		"article": "Old Testament Poetry and Wisdom",
+		"article": "Book of Psalms",
 		"match": [
 			"psalter",
 			"psalters"
@@ -6606,7 +6606,7 @@
 	{
 		"term": "Psalm",
 		"definition": "A sacred song or prayer, especially one of the 150 in the book of Psalms.",
-		"article": "Old Testament Poetry and Wisdom",
+		"article": "Book of Psalms",
 		"match": [
 			"psalm",
 			"psalms",
@@ -6626,7 +6626,7 @@
 	{
 		"term": "Lament",
 		"definition": "A prayer or poem that brings grief and complaint to God.",
-		"article": "Old Testament Poetry and Wisdom",
+		"article": "Book of Psalms",
 		"match": [
 			"lament",
 			"laments",
@@ -9187,7 +9187,7 @@
 	{
 		"term": "Holy One of Israel",
 		"definition": "A title for God that is used often in the book of Isaiah and rarely elsewhere in the Bible.",
-		"article": "Isaiah",
+		"article": "Book of Isaiah",
 		"match": [
 			"Holy One of Israel"
 		]
@@ -9195,7 +9195,7 @@
 	{
 		"term": "Second Isaiah",
 		"definition": "The name that many scholars give to the unknown prophet of the exile who, in their view, composed Isaiah 40-55. He is also called Deutero-Isaiah.",
-		"article": "Isaiah",
+		"article": "Book of Isaiah",
 		"match": [
 			"Second Isaiah",
 			"Deutero-Isaiah"
@@ -9217,6 +9217,97 @@
 		"article": "Justin Martyr",
 		"match": [
 			"memoirs of the apostles"
+		]
+	},
+	{
+		"term": "Imprecatory psalms",
+		"definition": "Psalms, or parts of psalms, that ask God to punish enemies, such as Psalm 109 and the end of Psalm 137.",
+		"article": "Book of Psalms",
+		"match": [
+			"imprecatory psalms",
+			"imprecatory psalm",
+			"imprecations"
+		]
+	},
+	{
+		"term": "Royal psalms",
+		"definition": "Psalms about the king of Israel, such as Psalms 2, 45 and 72. Christians have often read them as pictures of Christ.",
+		"article": "Book of Psalms",
+		"match": [
+			"royal psalms",
+			"Royal psalms"
+		]
+	},
+	{
+		"term": "Penitential psalms",
+		"definition": "Seven psalms that ask God for forgiveness: Psalms 6, 32, 38, 51, 102, 130 and 143. The Western church has used them as a group since early times.",
+		"article": "Book of Psalms",
+		"match": [
+			"penitential psalms",
+			"Penitential psalms"
+		]
+	},
+	{
+		"term": "Hallel",
+		"definition": "Psalms 113-118, praises that Jews sing or say at Passover and other festivals. The word is Hebrew for \"praise.\"",
+		"article": "Book of Psalms",
+		"match": [
+			"Hallel"
+		]
+	},
+	{
+		"term": "Selah",
+		"definition": "A Hebrew word that stands at the end of some lines in the Psalms and in Habakkuk 3. Its meaning is unknown; it may mark a pause.",
+		"article": "Book of Psalms",
+		"match": [
+			"selah",
+			"Selah"
+		]
+	},
+	{
+		"term": "Suffering servant",
+		"definition": "The figure in Isaiah 53 who suffers for the sins of others. Christians have seen Jesus in him; Jewish readers have more often seen the people of Israel.",
+		"article": "Book of Isaiah",
+		"match": [
+			"suffering servant",
+			"Suffering Servant",
+			"servant who suffers"
+		]
+	},
+	{
+		"term": "Servant of the Lord",
+		"definition": "A figure in Isaiah 40-55 whom God chooses to bring justice and light to the nations. Sometimes the servant is Israel, and sometimes he seems to be one person.",
+		"article": "Book of Isaiah",
+		"match": [
+			"servant of the Lord"
+		]
+	},
+	{
+		"term": "God-consciousness",
+		"definition": "Schleiermacher's name for the awareness of God that he believed to be present in every person, and to be perfect in Jesus.",
+		"article": "Friedrich Schleiermacher",
+		"match": [
+			"God-consciousness"
+		]
+	},
+	{
+		"term": "Absolute dependence",
+		"definition": "Schleiermacher's description of piety: the awareness that our whole existence comes from beyond ourselves. For him this is the same as being aware of a relation with God.",
+		"article": "Friedrich Schleiermacher",
+		"match": [
+			"absolute dependence",
+			"Absolute dependence",
+			"absolutely dependent"
+		]
+	},
+	{
+		"term": "Romanticism",
+		"definition": "A movement in art and thought about 1800 that valued feeling, imagination and nature, partly in reaction to the cool reason of the Enlightenment.",
+		"article": "Friedrich Schleiermacher",
+		"match": [
+			"Romanticism",
+			"Romantics",
+			"Romantic writers"
 		]
 	}
 ]

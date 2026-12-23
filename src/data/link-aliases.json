@@ -523,5 +523,11 @@
    "divine-omniscience-and-foreknowledge",
    "biblical-studies-scope-and-methods"
   ]
- ]
+ ],
+ "Psalms": [
+  "/biblical-studies/book-of-psalms/",
+  "\\s+\\d|\\s+of\\s+Solomon|\\s+Scroll",
+  "(?:these|two|few|many|royal) $"
+ ],
+ "Schleiermacher": "/historical-figures-and-councils/friedrich-schleiermacher/"
 }

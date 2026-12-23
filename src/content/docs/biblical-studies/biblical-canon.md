@@ -24,7 +24,7 @@ The terms *canonical* and *apocryphal* are also used differently. Protestants of
 
 The history of the Old Testament canon before the first century is uncertain. The following points are widely discussed.
 
-- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the [Torah](/biblical-studies/pentateuch-torah/) and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia"), appear in Jewish and Christian sources. In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) refers to the Law, the Prophets, and the Psalms, which many take as a reference to a threefold collection:
+- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the [Torah](/biblical-studies/pentateuch-torah/) and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the [Psalms](/biblical-studies/book-of-psalms/), appear in Jewish and Christian sources. In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) refers to the Law, the Prophets, and the Psalms, which many take as a reference to a threefold collection:
 
   > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
   >
