@@ -8,45 +8,24 @@ next: false
 
 import HomeShowcase from '../../components/HomeShowcase.astro';
 
-<div class="theo-welcome">
-  <p class="theo-welcome-title">Welcome to Theographia</p>
-  <p>A scholarly Christian encyclopedia: biblical studies, theology, church history, and the people and councils that shaped them, written to be read slowly and checked carefully.</p>
-  <HomeShowcase part="top" />
-</div>
+<HomeShowcase part="hero" />
 
-<figure class="theo-banner">
-  <img src="/images/home-banner.jpg" alt="A page of Codex Sinaiticus, a fourth-century Greek Bible manuscript, in large capital letters." />
-  <figcaption>A page of Codex Sinaiticus (Matthew 6), a fourth-century Greek Bible manuscript. <span class="theo-credit">(Codex Sinaiticus, <a href="https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus_Matthew_6,4-32.JPG">Public domain</a>)</span></figcaption>
-</figure>
+<HomeShowcase part="questions" />
 
-<div class="theo-main-grid">
-
-<div class="theo-box">
-
-## Start reading
-
-<HomeShowcase part="start" />
-
-</div>
+<div class="theo-main-grid theo-home-split">
 
 <HomeShowcase part="featured" />
 
+<HomeShowcase part="today" />
+
 </div>
 
-<div class="theo-box theo-box-wide">
+<HomeShowcase part="paths" />
 
-## The six divisions
+<HomeShowcase part="timeline" />
 
 <HomeShowcase part="divisions" />
 
-</div>
-
-<div class="theo-main-grid">
-
-<HomeShowcase part="also" />
-
 <HomeShowcase part="recent" />
-
-</div>
 
 <HomeShowcase part="bottom" />

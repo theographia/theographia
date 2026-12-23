@@ -1,38 +1,79 @@
 ---
-// Home page extras: picture ribbon, division pictures, featured article, Did you know, dates.
-// Every picture comes from src/data/article-images.json (public domain, already checked).
+// The title page. Its words (questions, facts, reading paths, dates) are in src/data/home.json.
+// Rules for that file: every question must be answered in the article it names, and every fact must be stated there.
+// Things that change daily are all in the page; a short script shows the ones for today.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { getCollection } from 'astro:content';
+import sharp from 'sharp';
 import { verses } from '../lib/verses';
 import { DIVISIONS, getPublished, loadImages, loadIndex } from '../lib/encyclopedia';
 
-const part = Astro.props.part as 'ribbon' | 'divisions' | 'featured' | 'dates' | 'top' | 'recent' | 'start' | 'bottom';
+const part = Astro.props.part as 'hero' | 'questions' | 'featured' | 'today' | 'paths' | 'timeline' | 'divisions' | 'recent' | 'bottom';
+const read = (f: string) => JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', f), 'utf-8'));
+const home = read('home.json') as {
+	questions: { q: string; title: string }[];
+	facts: { text: string; title: string }[];
+	paths: { name: string; text: string; titles: string[] }[];
+	timeline: { year: number; text: string }[];
+};
 const images = loadImages();
 const index = loadIndex();
 const published = await getPublished();
-const idOf = (title: string) => index.find((r) => r.title === title)?.id;
-const withPictures = published
-	.map((p) => {
-		const id = idOf(p.title);
-		const img = id ? images[id] : undefined;
-		return img ? { ...p, id, img } : null;
-	})
-	.filter((x): x is NonNullable<typeof x> => x !== null);
+const pageOf = (title: string) => {
+	const p = published.find((x) => x.title === title);
+	if (!p) throw new Error(`Title page: no published article is called "${title}" (src/data/home.json)`);
+	const id = index.find((r) => r.title === title)?.id;
+	return { ...p, img: id ? images[id] : undefined };
+};
 const src = (f: string) => `/images/articles/${f}`;
 
-const ribbonIds = ['THG-0430', 'THG-0338', 'THG-0046', 'THG-0246', 'THG-0003', 'THG-0191'];
-const ribbon = ribbonIds.map((id) => ({ id, img: images[id], p: withPictures.find((w) => w.id === id) })).filter((r) => r.img);
+// The featured article opens with its own first two sentences, which are written as an invitation.
+const docs = part === 'featured' ? await getCollection('docs') : [];
+const plain = (s: string) =>
+	s
+		.replace(/\[\^[^\]]+\]/g, '')
+		.replace(/\[([^\]]*)\]\((?:[^()"]|"[^"]*"|\([^)]*\))*\)/g, '$1')
+		.replace(/\*+/g, '')
+		.replace(/\s+/g, ' ')
+		.trim();
+const opening = (url: string) => {
+	const body = docs.find((d) => `/${d.id}/` === url)?.body ?? '';
+	const first = plain(body.split('## Quick Summary')[1]?.trim().split(/\n\s*\n/)[0] ?? '');
+	const sentences = first.split(/(?<=[a-z0-9)”"?’'][.?!]["”]?)(?<!\b(?:c|St|d|Dr|vol|ed)\.)\s+(?=[A-Z"“])/);
+	const two = sentences.slice(0, 2).join(' ');
+	return two.length <= 420 ? two : sentences[0];
+};
+// Small pictures look blurred at this size, so those articles are not featured.
+const widths = new Map<string, number>();
+if (part === 'featured')
+	for (const i of Object.values(images)) widths.set(i.file, (await sharp(join(process.cwd(), 'public', 'images', 'articles', i.file)).metadata()).width ?? 0);
+const featured = part === 'featured'
+	? published
+			.map((p) => ({ ...pageOf(p.title), text: opening(p.url) }))
+			.filter((p) => p.img && p.text && (widths.get(p.img.file) ?? 0) >= 600)
+			.map((p) => ({ title: p.title, url: p.url, text: p.text, file: p.img!.file, caption: p.img!.caption }))
+	: [];
+
+// Terms of the day: definitions long enough to teach something and short enough to read at a glance.
+type Term = { term: string; definition: string; article?: string; hover?: boolean; varies?: boolean };
+const terms = part === 'today'
+	? (read('glossary.json') as Term[])
+			.filter((t) => t.hover !== false && t.article && t.definition.length > 90 && t.definition.length < 230)
+			.map((t, i) => ({ t: t.term, d: t.definition, a: t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-'), k: (i * 7919) % 10007 }))
+			.sort((a, b) => a.k - b.k)
+			.slice(0, 120)
+			.map(({ t, d, a }) => ({ t, d, a }))
+	: [];
 
 const divisionPictures: Record<string, string> = {
 	'biblical-studies': 'THG-0338',
 	'systematic-theology': 'THG-0046',
 	'church-history': 'THG-0246',
 	'historical-figures-and-councils': 'THG-0436',
-	'apologetics-and-philosophy': 'THG-0001',
+	'apologetics-and-philosophy': 'THG-0009',
 	'denominations-and-traditions': 'THG-0503',
 };
-const divisionCount: Record<string, number> = {};
-for (const d of DIVISIONS) divisionCount[d.slug] = published.filter((p) => p.division === d.slug).length;
 const divisionText: Record<string, string> = {
 	'biblical-studies': 'The texts, their languages, and the methods used to read them.',
 	'systematic-theology': 'The doctrines of the church, set out in order.',
@@ -41,162 +82,54 @@ const divisionText: Record<string, string> = {
 	'apologetics-and-philosophy': 'Reasoned questions about faith, evil, and knowledge of God.',
 	'denominations-and-traditions': 'The major churches and traditions, described fairly in their own terms.',
 };
+const countOf = (slug: string) => published.filter((p) => p.division === slug).length;
 
-// Dates that the published articles themselves state (checked against the article text).
-const dates = [
-	{ m: 10, d: 31, label: '31 October 1517', text: 'Martin Luther’s ninety-five propositions on indulgences, traditionally dated to this day.', title: 'Protestant Reformation' },
-	{ m: 4, d: 8, label: '8 April 1546', text: 'The Council of Trent’s fourth session lists the books it receives as sacred and canonical.', title: 'Catholic Reformation and Council of Trent' },
-	{ m: 12, d: 4, label: '4 December 1563', text: 'The Council of Trent closes.', title: 'Catholic Reformation and Council of Trent' },
-].map((x) => ({ ...x, url: published.find((p) => p.title === x.title)?.url }));
+const timelineRows = read('timeline.json') as { year: number; title: string }[];
+const dates = home.timeline.map((x) => {
+	const row = timelineRows.find((r) => r.year === x.year);
+	if (!row) throw new Error(`Title page: ${x.year} is not on the timeline (src/data/home.json)`);
+	return { ...x, url: pageOf(row.title.replace(/–/g, '–')).url };
+});
 
-const total = index.length;
-let recentList: { title: string; url: string; added: string; id?: string }[] = [];
-try {
-	const rows: { file: string; added: string }[] = JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', 'recent.json'), 'utf-8'));
-	for (const r of rows) {
-		const url = '/' + r.file.replace('src/content/docs/', '').replace(/\.md$/, '') + '/';
-		const hit = published.find((p) => p.url === url);
-		if (hit) recentList.push({ title: hit.title, url, added: r.added.slice(0, 10), id: idOf(hit.title) });
-		if (recentList.length === 6) break;
-	}
-} catch (e) {}
-const thumbFor = (title: string) => {
-	const id = idOf(title);
-	return id ? images[id] : undefined;
-};
-const startLinks = [
-	{ title: 'Christian Theology', url: '/systematic-theology/christian-theology/', text: 'a first overview of the whole field' },
-	{ title: 'History of Christianity', url: '/church-history/history-of-christianity/', text: 'the story in outline' },
-	{ title: 'Biblical Studies: Scope and Methods', url: '/biblical-studies/biblical-studies-scope-and-methods/', text: 'how the Bible is studied' },
-	{ title: 'Textual Criticism of the Bible', url: '/biblical-studies/textual-criticism-of-the-bible/', text: 'how we know what the manuscripts say' },
-	{ title: 'Acts of the Apostles', url: '/biblical-studies/acts-of-the-apostles/', text: 'the first generation of the church' },
-	{ title: 'Christian Denominations and Traditions', url: '/denominations-and-traditions/christian-denominations-and-traditions/', text: 'the major churches' },
-];
+let recent: { title: string; url: string; added: string; file?: string }[] = [];
+if (part === 'recent') {
+	try {
+		for (const r of read('recent.json') as { file: string; added: string }[]) {
+			const url = '/' + r.file.replace('src/content/docs/', '').replace(/\.md$/, '') + '/';
+			const hit = published.find((p) => p.url === url);
+			if (hit) recent.push({ title: hit.title, url, added: r.added.slice(0, 10), file: pageOf(hit.title).img?.file });
+			if (recent.length === 4) break;
+		}
+	} catch {}
+}
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-
-const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, description: w.description, file: w.img.file, caption: w.img.caption }));
 ---
 
-{part === 'ribbon' && (
-	<div class="theo-ribbon" role="group" aria-label="Pictures from the articles">
-		{ribbon.map((r) => (
-			<a href={r.p?.url ?? '/all-articles/'} title={r.img.caption}>
-				<img src={src(r.img.file)} alt={r.img.caption} loading="eager" />
-			</a>
-		))}
-	</div>
-)}
-
-{part === 'divisions' && (
-	<div class="theo-div-grid">
-		{DIVISIONS.map((d, i) => {
-			const img = images[divisionPictures[d.slug]];
-			return (
-				<a class={`theo-div-card theo-div-${d.slug}`} href={`/${d.slug}/`}>
-					{img && <img src={src(img.file)} alt={img.caption} loading="lazy" />}
-					<span class="theo-div-text">
-						<strong>{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}. {d.label}</strong>
-						<span>{divisionText[d.slug]}</span>
-						<span class="theo-div-count">{divisionCount[d.slug]} {divisionCount[d.slug] === 1 ? 'article' : 'articles'}</span>
-					</span>
-				</a>
-			);
-		})}
-	</div>
-)}
-
-{part === 'featured' && (
-	<div class="theo-box" id="theo-featured-box">
-		<h2>Featured article</h2>
-		<div id="theo-featured" class="theo-featured">
-			{candidates[0] && (
-				<>
-					<a href={candidates[0].url}><img src={src(candidates[0].file)} alt={candidates[0].caption} /></a>
-					<div>
-						<p><strong><a href={candidates[0].url}>{candidates[0].title}</a></strong></p>
-						<p>{candidates[0].description}</p>
-						<p class="theo-small"><a href={candidates[0].url}>Read the article</a></p>
-					</div>
-				</>
-			)}
+{part === 'hero' && (
+	<div class="theo-hero not-content">
+		<div class="theo-hero-words">
+			<p class="theo-hero-title" aria-hidden="true">Theographia</p>
+			<p class="theo-hero-line">An encyclopedia of Christianity that presents each tradition in its own terms and shows its sources.</p>
+			<button type="button" class="theo-bigsearch" id="theo-bigsearch">
+				<span>Search the articles</span><kbd>Ctrl K</kbd>
+			</button>
+			<p class="theo-quick">
+				<a href="/all-articles/">All articles</a> <a href="/category/theology-and-doctrine/">By category</a> <a href="/timeline/">Timeline</a> <a href="/glossary/">Glossary</a> <a href="/random/">Random article</a>
+			</p>
 		</div>
-		<script type="application/json" id="theo-candidates" set:html={JSON.stringify(candidates)} />
+		<figure class="theo-verse" id="theo-verse">
+			<blockquote>{verses[0].text}</blockquote>
+			<figcaption>{verses[0].ref} (BSB)</figcaption>
+		</figure>
+		<p class="theo-hero-credit">Rembrandt van Rijn, <cite>Student at a Table by Candlelight</cite>, about 1642. <a href="https://www.artic.edu/artworks/49088/student-at-a-table-by-candlelight">Art Institute of Chicago</a>, public domain.</p>
+		<script type="application/json" id="theo-verses" set:html={JSON.stringify(verses)} />
 		<script is:inline>
 			(function () {
 				try {
-					var c = JSON.parse(document.getElementById('theo-candidates').textContent);
-					if (c.length < 2) return;
-					var day = Math.floor(Date.now() / 86400000);
-					var fi = day % c.length;
-					var f = c[fi];
-					var esc = function (s) { return String(s).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); };
-					document.getElementById('theo-featured').innerHTML =
-						'<a href="' + esc(f.url) + '"><img src="/images/articles/' + esc(f.file) + '" alt="' + esc(f.caption) + '"></a>' +
-						'<div><p><strong><a href="' + esc(f.url) + '">' + esc(f.title) + '</a></strong></p><p>' + esc(f.description) +
-						'</p><p class="theo-small"><a href="' + esc(f.url) + '">Read the article</a></p></div>';
-					var also = document.getElementById('theo-also');
-					if (also) {
-						var html = '';
-						for (var i = 1; i <= 4; i++) {
-							var x = c[(fi + i * 7) % c.length];
-							if (x === f) continue;
-							html += '<li><a href="' + esc(x.url) + '">' + esc(x.title) + '</a></li>';
-						}
-						also.innerHTML = html;
-					}
-				} catch (e) {}
-			})();
-		</script>
-	</div>
-)}
-
-{part === 'also' && (
-	<div class="theo-box">
-		<h2>Also worth reading</h2>
-		<ul id="theo-also">
-			{candidates.slice(1).filter((_, i) => i % 7 === 0).slice(0, 4).map((c) => (
-				<li><a href={c.url}>{c.title}</a></li>
-			))}
-		</ul>
-	</div>
-)}
-
-{part === 'dates' && (
-	<div class="theo-box theo-box-wide">
-		<h2>On this day in church history</h2>
-		<ul id="theo-dates">
-			{dates.map((x) => (
-				<li data-m={x.m} data-d={x.d}>
-					<strong>{x.label}.</strong> {x.text} {x.url && <a href={x.url}>{x.title}</a>}
-				</li>
-			))}
-		</ul>
-		<p class="theo-small" id="theo-dates-note">Dates are those stated in the published articles. The entry for today’s date, if there is one, is highlighted.</p>
-		<script is:inline>
-			(function () {
-				try {
-					var n = new Date();
-					document.querySelectorAll('#theo-dates li').forEach(function (li) {
-						if (+li.dataset.m === n.getMonth() + 1 && +li.dataset.d === n.getDate()) li.classList.add('theo-today');
-					});
-				} catch (e) {}
-			})();
-		</script>
-	</div>
-)}
-
-{part === 'top' && (
-	<div class="theo-top">
-		<p class="theo-promise">Each article presents the major Christian traditions in their own terms, keeps what a church teaches apart from what historians can show, cites its sources, and says what remains uncertain.</p>
-		<button type="button" class="theo-bigsearch" id="theo-bigsearch">
-			<span>Search Theographia</span><kbd>Ctrl K</kbd>
-		</button>
-		<p class="theo-quick">
-			<a href="/all-articles/">All articles</a> · <a href="/category/theology-and-doctrine/">By category</a> · <a href="/timeline/">Timeline</a> · <a href="/glossary/">Glossary</a> · <a href="/random/">Random article</a>
-		</p>
-		<script is:inline>
-			(function () {
-				try {
+					var v = JSON.parse(document.getElementById('theo-verses').textContent);
+					var x = v[Math.floor(Date.now() / 86400000) % v.length];
+					document.querySelector('#theo-verse blockquote').textContent = x.text;
+					document.querySelector('#theo-verse figcaption').textContent = x.ref + ' (BSB)';
 					document.getElementById('theo-bigsearch').addEventListener('click', function (e) {
 						e.stopPropagation();
 						var b = document.querySelector('button[data-open-modal]');
@@ -208,39 +141,161 @@ const candidates = withPictures.map((w) => ({ title: w.title, url: w.url, descri
 	</div>
 )}
 
-{part === 'recent' && recentList.length > 0 && (
-	<div class="theo-box" id="theo-recent">
-		<h2>Recently added</h2>
-		<ul class="theo-thumblist">
-			{recentList.map((r) => {
-				const im = r.id ? images[r.id] : undefined;
+{part === 'questions' && (
+	<section class="theo-home-part not-content" aria-labelledby="h-questions">
+		<h2 id="h-questions">Begin with a question</h2>
+		<div class="theo-questions" id="theo-questions">
+			{home.questions.map((x, i) => {
+				const p = pageOf(x.title);
 				return (
-					<li>
-						{im ? <img src={src(im.file)} alt="" loading="lazy" /> : <span class="theo-thumb-empty" aria-hidden="true"></span>}
-						<span><a href={r.url}>{r.title}</a> <span class="theo-small">({fmt(r.added)})</span></span>
-					</li>
+					<a class="theo-question" href={p.url} hidden={i > 5}>
+						{p.img && <img src={src(p.img.file)} alt="" loading="lazy" />}
+						<span><strong>{x.q}</strong><span class="theo-question-title">{p.title}</span></span>
+					</a>
 				);
 			})}
-		</ul>
+		</div>
+		<script is:inline>
+			(function () {
+				try {
+					var a = document.querySelectorAll('#theo-questions > a');
+					var start = (Math.floor(Date.now() / 86400000) * 6) % a.length;
+					a.forEach(function (el, i) { el.hidden = (i - start + a.length) % a.length > 5; });
+				} catch (e) {}
+			})();
+		</script>
+	</section>
+)}
+
+{part === 'featured' && (
+	<section class="theo-home-part theo-feature not-content" aria-labelledby="h-featured">
+		<h2 id="h-featured">Featured article</h2>
+		<a class="theo-feature-card" id="theo-feature" href={featured[0].url}>
+			<img src={src(featured[0].file)} alt={featured[0].caption} />
+			<span class="theo-feature-title">{featured[0].title}</span>
+			<span class="theo-feature-text">{featured[0].text}</span>
+			<span class="theo-feature-more">Read the article</span>
+		</a>
+		<script type="application/json" id="theo-candidates" set:html={JSON.stringify(featured).replace(/</g, '\\u003c')} />
+		<script is:inline>
+			(function () {
+				try {
+					var c = JSON.parse(document.getElementById('theo-candidates').textContent);
+					var f = c[(Math.floor(Date.now() / 86400000) * 37) % c.length];
+					var el = document.getElementById('theo-feature');
+					el.href = f.url;
+					el.querySelector('img').src = '/images/articles/' + f.file;
+					el.querySelector('img').alt = f.caption;
+					el.querySelector('.theo-feature-title').textContent = f.title;
+					el.querySelector('.theo-feature-text').textContent = f.text;
+				} catch (e) {}
+			})();
+		</script>
+	</section>
+)}
+
+{part === 'today' && (
+	<div class="theo-today-col not-content">
+		<section class="theo-home-part" aria-labelledby="h-term">
+			<h2 id="h-term">Term of the day</h2>
+			<div class="theo-panel" id="theo-term-day">
+				<p class="theo-term-name">{terms[0].t}</p>
+				<p class="theo-term-def">{terms[0].d}</p>
+				<p><a href={`/glossary/#${terms[0].a}`}>See it in the glossary</a></p>
+			</div>
+			<script type="application/json" id="theo-terms" set:html={JSON.stringify(terms).replace(/</g, '\\u003c')} />
+		</section>
+		<section class="theo-home-part" aria-labelledby="h-fact">
+			<h2 id="h-fact">Did you know?</h2>
+			<div class="theo-panel" id="theo-facts">
+				{home.facts.map((x, i) => (
+					<p hidden={i > 1}>{x.text} <a href={pageOf(x.title).url}>{x.title}</a></p>
+				))}
+			</div>
+		</section>
+		<script is:inline>
+			(function () {
+				try {
+					var day = Math.floor(Date.now() / 86400000);
+					var t = JSON.parse(document.getElementById('theo-terms').textContent);
+					var x = t[day % t.length];
+					var box = document.getElementById('theo-term-day');
+					box.querySelector('.theo-term-name').textContent = x.t;
+					box.querySelector('.theo-term-def').textContent = x.d;
+					box.querySelector('a').href = '/glossary/#' + x.a;
+					var f = document.querySelectorAll('#theo-facts > p');
+					f.forEach(function (el, i) { el.hidden = i !== day % f.length && i !== (day + f.length / 2) % f.length; });
+				} catch (e) {}
+			})();
+		</script>
 	</div>
 )}
 
-{part === 'start' && (
-	<ul class="theo-thumblist">
-		{startLinks.map((l) => {
-			const im = thumbFor(l.title);
-			return (
-				<li>
-					{im ? <img src={src(im.file)} alt="" loading="lazy" /> : <span class="theo-thumb-empty" aria-hidden="true"></span>}
-					<span><a href={l.url}>{l.title}</a>: {l.text}</span>
-				</li>
-			);
-		})}
-	</ul>
+{part === 'paths' && (
+	<section class="theo-home-part not-content" aria-labelledby="h-paths">
+		<h2 id="h-paths">Where to start</h2>
+		<div class="theo-paths">
+			{home.paths.map((x) => (
+				<div class="theo-panel">
+					<h3>{x.name}</h3>
+					<p>{x.text}</p>
+					<ol>{x.titles.map((t) => <li><a href={pageOf(t).url}>{t}</a></li>)}</ol>
+				</div>
+			))}
+		</div>
+	</section>
+)}
+
+{part === 'timeline' && (
+	<section class="theo-home-part not-content" aria-labelledby="h-timeline">
+		<h2 id="h-timeline">Two thousand years</h2>
+		<ol class="theo-years">
+			{dates.map((x) => (
+				<li><a href={x.url}><strong>{x.year}</strong><span>{x.text}</span></a></li>
+			))}
+		</ol>
+		<p class="theo-more"><a href="/timeline/">See the full timeline</a></p>
+	</section>
+)}
+
+{part === 'divisions' && (
+	<section class="theo-home-part not-content" aria-labelledby="h-divisions">
+		<h2 id="h-divisions">The six divisions</h2>
+		<div class="theo-div-grid">
+			{DIVISIONS.map((d) => {
+				const img = images[divisionPictures[d.slug]];
+				const n = countOf(d.slug);
+				return (
+					<a class={`theo-div-card theo-div-${d.slug}`} href={`/${d.slug}/`}>
+						{img && <img src={src(img.file)} alt="" loading="lazy" />}
+						<span class="theo-div-text">
+							<strong>{d.label}</strong>
+							<span>{divisionText[d.slug]}</span>
+							<span class="theo-div-count">{n} {n === 1 ? 'article' : 'articles'}</span>
+						</span>
+					</a>
+				);
+			})}
+		</div>
+	</section>
+)}
+
+{part === 'recent' && recent.length > 0 && (
+	<section class="theo-home-part not-content" aria-labelledby="h-recent">
+		<h2 id="h-recent">Recently added</h2>
+		<div class="theo-questions theo-recent">
+			{recent.map((r) => (
+				<a class="theo-question" href={r.url}>
+					{r.file && <img src={src(r.file)} alt="" loading="lazy" />}
+					<span><strong>{r.title}</strong><span class="theo-question-title">{fmt(r.added)}</span></span>
+				</a>
+			))}
+		</div>
+	</section>
 )}
 
 {part === 'bottom' && (
 	<div class="theo-bottom">
-		<p class="theo-count"><strong>{published.length}</strong> of {total} planned articles are published, and more are added regularly. <a href="/how-we-work/">How we work</a> · <a href="mailto:jmcgill56@gmail.com?subject=Theographia%20error%20report">Report an error</a></p>
+		<p class="theo-count"><strong>{published.length}</strong> of {index.length} planned articles are published, and more are added regularly. <a href="/how-we-work/">How we work</a> · <a href="mailto:jmcgill56@gmail.com?subject=Theographia%20error%20report">Report an error</a></p>
 	</div>
 )}

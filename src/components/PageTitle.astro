@@ -1,7 +1,6 @@
 ---
 import Default from '@astrojs/starlight/components/PageTitle.astro';
 import { isDivisionIndex, loadIndex } from '../lib/encyclopedia';
-import { verses } from '../lib/verses';
 
 const entry = Astro.locals.starlightRoute?.entry;
 const id: string = entry?.id ?? '';
@@ -23,21 +22,6 @@ const isArticle = id.includes('/') && !isDivisionIndex(id) && loadIndex().some((
 {isHome ? (
 	<div class="theo-home-title">
 		<Default {...Astro.props}><slot /></Default>
-		<figure class="theo-verse" id="theo-verse">
-			<blockquote>{verses[0].text}</blockquote>
-			<figcaption>{verses[0].ref} (BSB)</figcaption>
-		</figure>
-		<script type="application/json" id="theo-verses" set:html={JSON.stringify(verses)} />
-		<script is:inline>
-			(function () {
-				try {
-					var v = JSON.parse(document.getElementById('theo-verses').textContent);
-					var x = v[Math.floor(Date.now() / 86400000) % v.length];
-					document.querySelector('#theo-verse blockquote').textContent = x.text;
-					document.querySelector('#theo-verse figcaption').textContent = x.ref + ' (BSB)';
-				} catch (e) {}
-			})();
-		</script>
 	</div>
 ) : (
 	<Default {...Astro.props}><slot /></Default>

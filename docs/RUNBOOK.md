@@ -105,3 +105,6 @@ Fix what you find, then re-run section 4. Check that every note id used has a de
 - Quote Scripture or a source from memory.
 - Cite a work that is not in the register or add a page/chapter you have not read.
 - Disable or filter a check so it passes.
+
+## Title page
+Its questions, facts, reading paths and dates are in `src/data/home.json`. A question must be answered in the article it names, and a fact must be stated there; if an article's text changes, check its entries. The build stops if a title in that file is not a published article. The featured article shows the first two sentences of its Quick Summary, so those must make sense on their own.

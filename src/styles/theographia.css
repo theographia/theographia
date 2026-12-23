@@ -1235,3 +1235,469 @@ h4,
 .theo-gloss-group[hidden] {
 	display: none;
 }
+
+/* ---------- Title page ---------- */
+/* The page title is kept for screen readers; the picture carries the visible one. */
+.content-panel:has(.theo-home-title) {
+	padding: 0;
+	border: 0;
+	height: 0;
+}
+
+.content-panel:has(.theo-home-title) + .content-panel {
+	border-top: 0;
+	padding-top: 1.25rem;
+}
+
+/* Dark in both themes: it is a picture of a dark room. */
+.theo-hero {
+	position: relative;
+	overflow: hidden;
+	background: #14120d;
+	color: #efe6d0;
+	border: 1px solid #3a3222;
+}
+
+.theo-hero::before {
+	content: '';
+	position: absolute;
+	inset: 0 0 0 auto;
+	width: 68%;
+	background: url('/images/home-candle.jpg') 50% 42% / cover no-repeat;
+	filter: sepia(0.45) brightness(1.35) contrast(1.08);
+	-webkit-mask-image: linear-gradient(to right, transparent, #000 38%);
+	mask-image: linear-gradient(to right, transparent, #000 38%);
+}
+
+/* The glow of the candle. */
+.theo-hero::after {
+	content: '';
+	position: absolute;
+	right: 0;
+	top: 0;
+	width: 68%;
+	height: 100%;
+	background: radial-gradient(circle at 66% 40%, rgb(255 190 90 / 0.3), transparent 42%);
+	pointer-events: none;
+}
+
+.theo-hero > * {
+	position: relative;
+	z-index: 1;
+}
+
+.theo-hero-words {
+	max-width: 27rem;
+	padding: 3.2rem 0 1.4rem 2rem;
+}
+
+.theo-hero-title {
+	margin: 0;
+	font-family: var(--theo-heading-font);
+	font-size: clamp(2.3rem, 5.2vw, 3.3rem);
+	line-height: 1.1;
+	letter-spacing: 0.04em;
+	color: #f0cf86;
+}
+
+.theo-hero-line {
+	margin: 0.7rem 0 0;
+	font-size: 1.22rem;
+	line-height: 1.45;
+}
+
+.theo-hero .theo-bigsearch {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	min-height: 3rem;
+	margin: 1.3rem 0 0;
+	padding: 0.5rem 0.9rem;
+	font: inherit;
+	font-size: 1.05rem;
+	color: #efe6d0;
+	background: rgb(20 18 13 / 0.82);
+	border: 1px solid #b9975a;
+	border-radius: 0.3rem;
+	cursor: pointer;
+}
+
+.theo-hero .theo-bigsearch:hover,
+.theo-hero .theo-bigsearch:focus-visible {
+	border-color: #f0cf86;
+	background: #14120d;
+}
+
+.theo-hero .theo-bigsearch kbd {
+	border-color: #6b5a38;
+	color: #cfc3a6;
+}
+
+.theo-hero .theo-quick {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.2rem 0.95rem;
+	margin: 0.8rem -2rem 0 0;
+	font-size: 0.98rem;
+}
+
+.theo-hero a {
+	color: #f0cf86;
+	text-underline-offset: 3px;
+}
+
+.theo-hero .theo-verse {
+	max-width: none;
+	margin: 1rem 0 0;
+	padding: 0.9rem 2rem 0;
+	border-top: 1px solid rgb(185 151 90 / 0.35);
+	background: rgb(20 18 13 / 0.72);
+}
+
+.theo-hero .theo-verse blockquote {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-style: italic;
+	font-size: 1.08rem;
+	line-height: 1.45;
+	color: #efe6d0;
+}
+
+.theo-hero .theo-verse figcaption {
+	margin: 0.1rem 0 0;
+	font-size: 0.9rem;
+	color: #cfc3a6;
+}
+
+.theo-hero-credit {
+	margin: 0;
+	padding: 0.5rem 2rem 0.7rem;
+	font-size: 0.8rem;
+	color: #b8ad92;
+	background: rgb(20 18 13 / 0.72);
+}
+
+.theo-hero-credit a {
+	color: inherit;
+}
+
+.theo-home-part {
+	margin-top: 2.4rem;
+}
+
+.theo-home-part > h2 {
+	margin: 0 0 0.9rem;
+	padding: 0 0 0.35rem;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+	font-family: var(--theo-heading-font);
+	font-size: 1.45rem;
+	line-height: 1.25;
+	color: var(--theo-gold-bright);
+}
+
+.theo-home-part p {
+	margin: 0;
+}
+
+.theo-home-part a {
+	color: var(--sl-color-text-accent);
+}
+
+.theo-panel {
+	padding: 1rem 1.1rem;
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-gray-5);
+}
+
+.theo-questions {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-auto-rows: 1fr;
+	gap: 0.9rem;
+}
+
+.theo-question {
+	display: grid;
+	grid-template-columns: 6rem minmax(0, 1fr);
+	min-height: 6rem;
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-gray-5);
+	text-decoration: none;
+}
+
+.theo-question[hidden] {
+	display: none;
+}
+
+.theo-question:hover,
+.theo-feature-card:hover,
+.theo-years a:hover {
+	border-color: var(--theo-gold);
+}
+
+.theo-question img {
+	width: 6rem;
+	height: 0;
+	min-height: 100%;
+	object-fit: cover;
+	object-position: center 25%;
+}
+
+.theo-question > span {
+	align-self: center;
+	padding: 0.6rem 0.9rem;
+}
+
+.theo-question strong {
+	display: block;
+	font-size: 1.15rem;
+	font-weight: 600;
+	line-height: 1.3;
+	color: var(--sl-color-white);
+}
+
+.theo-question-title {
+	display: block;
+	margin-top: 0.2rem;
+	font-size: 0.95rem;
+	color: var(--sl-color-text-accent);
+}
+
+.theo-home-split {
+	grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	align-items: stretch;
+	gap: 1.4rem;
+}
+
+.theo-home-split > * {
+	margin-top: 2.4rem !important;
+}
+
+.theo-feature {
+	display: flex;
+	flex-direction: column;
+}
+
+.theo-feature-card {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-gray-5);
+	text-decoration: none;
+}
+
+.theo-feature-card img {
+	width: 100%;
+	height: 17rem;
+	object-fit: cover;
+	object-position: center 25%;
+}
+
+.theo-feature-title {
+	padding: 0.9rem 1.1rem 0;
+	font-family: var(--theo-heading-font);
+	font-size: 1.35rem;
+	line-height: 1.25;
+	color: var(--theo-gold-bright);
+}
+
+.theo-feature-text {
+	padding: 0.5rem 1.1rem 0;
+	line-height: 1.55;
+	color: var(--sl-color-white);
+}
+
+.theo-feature-more {
+	margin-top: auto;
+	padding: 0.7rem 1.1rem 1rem;
+	color: var(--sl-color-text-accent);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.theo-today-col {
+	display: flex;
+	flex-direction: column;
+	gap: 1.6rem;
+}
+
+.theo-today-col .theo-home-part {
+	margin-top: 0;
+}
+
+.theo-term-name {
+	font-family: var(--theo-heading-font);
+	font-size: 1.3rem;
+	line-height: 1.25;
+	color: var(--sl-color-white);
+}
+
+.theo-term-def {
+	margin: 0.4rem 0 0.7rem !important;
+}
+
+#theo-facts > p:not([hidden]) ~ p:not([hidden]) {
+	margin-top: 0.8rem;
+	padding-top: 0.8rem;
+	border-top: 1px solid var(--sl-color-gray-5);
+}
+
+.theo-paths {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 0.9rem;
+}
+
+.theo-paths h3 {
+	margin: 0;
+	font-family: var(--theo-heading-font);
+	font-size: 1.1rem;
+	line-height: 1.3;
+	color: var(--sl-color-white);
+}
+
+.theo-paths p {
+	margin: 0.25rem 0 0;
+	color: var(--sl-color-gray-2);
+}
+
+.theo-paths ol {
+	margin: 0.7rem 0 0;
+	padding-left: 1.3rem;
+}
+
+.theo-paths li {
+	padding: 0.2rem 0;
+	line-height: 1.35;
+}
+
+.theo-years {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 2px solid var(--theo-gold);
+}
+
+.theo-years a {
+	position: relative;
+	display: block;
+	height: 100%;
+	padding: 1rem 0.7rem 0.4rem 0;
+	text-decoration: none;
+}
+
+.theo-years a::before {
+	content: '';
+	position: absolute;
+	top: -0.45rem;
+	left: 0;
+	width: 0.75rem;
+	height: 0.75rem;
+	border-radius: 50%;
+	background: var(--theo-gold);
+	border: 2px solid var(--sl-color-bg);
+}
+
+.theo-years strong {
+	display: block;
+	font-family: var(--theo-heading-font);
+	font-size: 1.45rem;
+	line-height: 1.2;
+	color: var(--sl-color-text-accent);
+}
+
+.theo-years span {
+	display: block;
+	margin-top: 0.15rem;
+	line-height: 1.35;
+	color: var(--sl-color-white);
+}
+
+.theo-years a:hover span {
+	text-decoration: underline;
+}
+
+.theo-more {
+	margin-top: 0.8rem !important;
+}
+
+@media (max-width: 50rem) {
+	.theo-home-split,
+	.theo-paths {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.theo-home-split {
+		gap: 0;
+	}
+
+	.theo-hero::before {
+		inset: 0 0 auto 0;
+		width: 100%;
+		height: 17rem;
+		background-position: 50% 45%;
+		-webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent);
+		mask-image: linear-gradient(to bottom, #000 62%, transparent);
+	}
+
+	.theo-hero::after {
+		width: 100%;
+		height: 17rem;
+	}
+
+	.theo-hero-words {
+		max-width: none;
+		padding: 14rem 1.1rem 1.1rem;
+	}
+
+	.theo-hero .theo-bigsearch kbd {
+		display: none;
+	}
+
+	.theo-hero .theo-quick {
+		margin-right: 0;
+	}
+
+	.theo-hero .theo-quick a {
+		padding: 0.35rem 0;
+	}
+
+	.theo-hero .theo-verse,
+	.theo-hero-credit {
+		padding-left: 1.1rem;
+		padding-right: 1.1rem;
+	}
+
+	.theo-years {
+		grid-template-columns: minmax(0, 1fr);
+		border-top: 0;
+		border-left: 2px solid var(--theo-gold);
+	}
+
+	.theo-years a {
+		display: grid;
+		grid-template-columns: 4.2rem minmax(0, 1fr);
+		align-items: baseline;
+		padding: 0.55rem 0 0.55rem 1.1rem;
+	}
+
+	.theo-years a::before {
+		top: 1rem;
+		left: -0.45rem;
+	}
+}
+
+@media (max-width: 40rem) {
+	.theo-questions {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.theo-feature-card img {
+		height: 13rem;
+	}
+}
