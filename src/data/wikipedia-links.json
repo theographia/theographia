@@ -1396,7 +1396,7 @@
  "Cyrus the Great": {
   "title": "Cyrus the Great",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Czech Lands": {
   "title": "Czech lands",
@@ -1761,7 +1761,7 @@
  "Epicureans": {
   "title": "Epicureanism",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Episcopal Church": {
   "title": "Episcopal Church (United States)",
@@ -2191,7 +2191,7 @@
   "title": "Gnosticism",
   "priority": 1,
   "planned": "THG-0238",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Golgotha": {
   "title": "Calvary",
@@ -6954,6 +6954,249 @@
  },
  "Diet of Transylvania": {
   "title": "Transylvanian Diet",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Richard Swinburne": {
+  "title": "Richard Swinburne",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nicholas Wolterstorff": {
+  "title": "Nicholas Wolterstorff",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Voltaire": {
+  "title": "Voltaire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Epicurus": {
+  "title": "Epicurus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Epicurean": {
+  "title": "Epicureanism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gottfried Wilhelm Leibniz": {
+  "title": "Gottfried Wilhelm Leibniz",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Avicenna": {
+  "title": "Avicenna",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Averroes": {
+  "title": "Averroes",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Auschwitz": {
+  "title": "Auschwitz concentration camp",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Elie Wiesel": {
+  "title": "Elie Wiesel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cyrus": {
+  "title": "Cyrus the Great",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Celsus": {
+  "title": "Celsus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Joseph Butler": {
+  "title": "Joseph Butler",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Polkinghorne": {
+  "title": "John Polkinghorne",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cornelius Van Til": {
+  "title": "Cornelius Van Til",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mere Christianity": {
+  "title": "Mere Christianity",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hans Küng": {
+  "title": "Hans Küng",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Lane Craig": {
+  "title": "William Lane Craig",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "R. C. Sproul": {
+  "title": "R. C. Sproul",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Norman Geisler": {
+  "title": "Norman Geisler",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Basil Mitchell": {
+  "title": "Basil Mitchell (academic)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Frame": {
+  "title": "John Frame (theologian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "James Orr": {
+  "title": "James Orr (theologian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Barlaam": {
+  "title": "Barlaam of Seminara",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "al-Mahdi": {
+  "title": "al-Mahdi",
+  "priority": 1
+ },
+ "J. L. Mackie": {
+  "title": "J. L. Mackie",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Rowe": {
+  "title": "William L. Rowe",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "J. L. Schellenberg": {
+  "title": "J. L. Schellenberg",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Marilyn McCord Adams": {
+  "title": "Marilyn McCord Adams",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Michael Rea": {
+  "title": "Michael C. Rea",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Oliver Crisp": {
+  "title": "Oliver D. Crisp",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Alston": {
+  "title": "William Alston",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nancey Murphy": {
+  "title": "Nancey Murphy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Robert Russell": {
+  "title": "Robert John Russell",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Richard Whately": {
+  "title": "Richard Whately",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Napoleon": {
+  "title": "Napoleon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Craig Keener": {
+  "title": "Craig S. Keener",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "David Friedrich Strauss": {
+  "title": "David Strauss",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Vatican Observatory": {
+  "title": "Vatican Observatory",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Thomas Hopko": {
+  "title": "Thomas Hopko",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Thomas Watson": {
+  "title": "Thomas Watson (Puritan)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aristides": {
+  "title": "Aristides of Athens",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Athenagoras": {
+  "title": "Athenagoras of Athens",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Heidelberg Disputation": {
+  "title": "Heidelberg Disputation",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Theodore Drange": {
+  "title": "Theodore Drange",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "analytic philosophy": {
+  "title": "analytic philosophy",
+  "priority": 1
+ },
+ "Summa Contra Gentiles": {
+  "title": "Summa contra Gentiles",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Fides et Ratio": {
+  "title": "Fides et ratio",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "process thought": {
+  "title": "Process philosophy",
   "priority": 1,
   "checked": "2026-12-23"
  }

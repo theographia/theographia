@@ -21,7 +21,7 @@ The phrase has been used in several senses, and writers do not always say which 
 - **A preparation for faith.** The view, strong in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) thought, that some truths about God can be known by reason and that they prepare for what is known by revelation.
 - **A way of seeing nature.** A more recent proposal that natural theology is less a proof from neutral ground than an exploration of how the natural world looks when seen in the light of Christian faith.[^mcgrath-open-secret]
 
-It is distinct from **apologetics**, the defense of the Christian faith against objections, though the two overlap, and from the **philosophy of religion**, which examines religious claims and arguments from any standpoint. It is also distinct from *general revelation*, the doctrine that God makes himself known through creation, which natural theology presupposes and which is discussed in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Revelation](/systematic-theology/revelation/).
+It is distinct from **[apologetics](/apologetics-and-philosophy/apologetics/)**, the defense of the Christian faith against objections, though the two overlap, and from the **philosophy of religion**, which examines religious claims and arguments from any standpoint. It is also distinct from *general revelation*, the doctrine that God makes himself known through creation, which natural theology presupposes and which is discussed in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Revelation](/systematic-theology/revelation/).
 
 ### Biblical texts
 

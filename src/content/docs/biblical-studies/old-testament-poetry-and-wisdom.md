@@ -74,7 +74,7 @@ Job is a long poem with a prose frame. The prose opening and ending tell of a ma
 >
 > Job 38:4 (BSB)
 
-Readers have taken Job in different ways: as a challenge to the doctrine that suffering is always deserved, as a lesson in trust when no answer is given, or as a study of the limits of human understanding. The book is a major source for later reflection on the problem of evil, which the planned article on The Problem of Evil and Theodicy takes up. Its unity and background are debated. Alter reports fairly general agreement among scholars that the speeches of Elihu (chapters 32 to 37) and the hymn to wisdom in chapter 28 were added to the poem later, and that the prose frame is distinct from the poetic argument, though he argues that the poem's final speech from the whirlwind is closely bound to the earlier dialogue.[^alter-poetry]
+Readers have taken Job in different ways: as a challenge to the doctrine that suffering is always deserved, as a lesson in trust when no answer is given, or as a study of the limits of human understanding. The book is a major source for later reflection on the [problem of evil](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/). Its unity and background are debated. Alter reports fairly general agreement among scholars that the speeches of Elihu (chapters 32 to 37) and the hymn to wisdom in chapter 28 were added to the poem later, and that the prose frame is distinct from the poetic argument, though he argues that the poem's final speech from the whirlwind is closely bound to the earlier dialogue.[^alter-poetry]
 
 ### Ecclesiastes
 

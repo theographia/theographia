@@ -85,7 +85,7 @@ Since the nineteenth century, scholars have attempted to recover the "historical
 1. **Reliability of the Gospels.** Scholars range from those who regard the Gospels as reliable historical accounts to those who regard them as largely shaped by later faith.
 2. **Jesus's self-understanding.** Whether Jesus claimed to be the Messiah or divine, and in what sense, is debated.
 3. **Date and details.** The year of his birth and the year of his death are estimated by scholars, and the estimates vary by a few years.
-4. **Miracles and the resurrection.** Whether these can be treated as historical events depends partly on one's view of the possibility of divine action, and scholars of different convictions disagree.
+4. **Miracles and the resurrection.** Whether these can be treated as historical events depends partly on one's view of the possibility of [divine action](/apologetics-and-philosophy/miracles-and-divine-action/), and scholars of different convictions disagree.
 5. **Relation to Judaism.** The degree to which Jesus's teaching was in continuity with or critical of the Judaism of his time is discussed.
 
 ## Historical Context
