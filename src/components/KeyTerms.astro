@@ -7,7 +7,8 @@ const { inline = false } = Astro.props;
 ---
 
 <aside class:list={['theo-infobox', 'theo-keyterms', { 'theo-infobox-inline': inline }]} aria-label="Key terms" data-keyterms hidden>
-	<div class="theo-infobox-title">Key terms</div>
+	<div class="theo-infobox-title">Key terms <span data-keyterms-count></span></div>
 	<ul class="theo-keyterms-list"></ul>
+	<button type="button" class="theo-keyterms-all" aria-expanded="false" data-keyterms-all hidden></button>
 	<p class="theo-keyterms-more"><a href="/glossary/">Full glossary</a></p>
 </aside>
