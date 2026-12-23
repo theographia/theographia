@@ -18,7 +18,7 @@ This article describes the biblical teaching, the main terms and positions, the 
 
 ### Creatures of God
 
-The Bible begins by describing human beings as creatures made by God, and it does so in two accounts, in the first and second chapters of Genesis, which complement one another. In the first, human beings are created last, as the high point of creation, and are given a place within the created order:
+The Bible begins by describing human beings as creatures made by God, and it does so in two accounts, in the first and second chapters of [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia"), which complement one another. In the first, human beings are created last, as the high point of creation, and are given a place within the created order:
 
 > Then God said, “Let Us make man in Our image, after Our likeness, to rule over the fish of the sea and the birds of the air, over the livestock, and over all the earth itself and every creature that crawls upon it.” So God created man in His own image; in the image of God He created him; male and female He created them.
 >
@@ -30,22 +30,22 @@ In the second, the human being is formed from the earth and given life by God:
 >
 > Genesis 2:7 (BSB)
 
-Together, these texts say that human beings belong to the creation, since they are made of the earth and share in its life, and that they are also set apart by their relation to God. The Psalms reflect on this, with wonder at the small place of human beings in the cosmos and at their high calling (Psalm 8:3-5).
+Together, these texts say that human beings belong to the creation, since they are made of the earth and share in its life, and that they are also set apart by their relation to God. The [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") reflect on this, with wonder at the small place of human beings in the cosmos and at their high calling (Psalm 8:3-5).
 
 ### The image of God
 
 The meaning of the "image of God" has been discussed from the early church to the present. The [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) says little about it directly, and the interpretations have developed in several directions, which are not mutually exclusive.
 
-- **Structural or substantive views.** The image is a quality or capacity in human beings, such as reason, will, or the ability to love. Many of the Fathers and medieval theologians, including [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and Aquinas, held a view of this kind, and located the image chiefly in the human mind, which can know and love God.
+- **Structural or substantive views.** The image is a quality or capacity in human beings, such as reason, will, or the ability to love. Many of the Fathers and medieval theologians, including [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and [Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Aquinas on Wikipedia"), held a view of this kind, and located the image chiefly in the human mind, which can know and love God.
 - **Functional views.** The image is the role of ruling and caring for creation on God's behalf, as the context of Genesis 1:26 suggests. Many modern Old Testament scholars favor this, drawing on the ancient Near Eastern background in which a king was called the image of a god.
-- **Relational views.** The image is the relationship of human beings to God and to each other. Karl Barth and [Emil Brunner](https://en.wikipedia.org/wiki/Emil_Brunner "Emil Brunner on Wikipedia"), in different ways, argued that the image is found in the relation between persons, with Barth drawing attention to the words "male and female He created them."
+- **Relational views.** The image is the relationship of human beings to God and to each other. [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia") and [Emil Brunner](https://en.wikipedia.org/wiki/Emil_Brunner "Emil Brunner on Wikipedia"), in different ways, argued that the image is found in the relation between persons, with Barth drawing attention to the words "male and female He created them."
 - **Christological views.** Christ is the true image of God, and human beings are being renewed in his image. The [New Testament](/biblical-studies/new-testament/) speaks of this in a passage about the new self:
 
 > Do not lie to one another, since you have taken off the old self with its practices, and have put on the new self, which is being renewed in knowledge in the image of its Creator.
 >
 > Colossians 3:9-10 (BSB)
 
-Some of the Fathers, beginning with Irenaeus, distinguished the "image" from the "likeness" in Genesis 1:26, taking the image as a given capacity and the likeness as the goal toward which human beings grow in God. This reading is common in Eastern Christianity. Many modern scholars hold that the two Hebrew words are used together without a sharp distinction.[^kelly-ecd]
+Some of the Fathers, beginning with [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia"), distinguished the "image" from the "likeness" in Genesis 1:26, taking the image as a given capacity and the likeness as the goal toward which human beings grow in God. This reading is common in Eastern Christianity. Many modern scholars hold that the two Hebrew words are used together without a sharp distinction.[^kelly-ecd]
 
 The traditions differ on the effect of sin on the image. The medieval [Catholic](/denominations-and-traditions/catholic-church-catholicism/) tradition distinguished human nature, which keeps the image, from the supernatural gift of grace that was lost in the fall and restored in Christ. [Luther](/historical-figures-and-councils/martin-luther/) and many [Lutherans](/denominations-and-traditions/lutheran-christianity/) spoke of the image as lost in the fall, and [Calvin](/historical-figures-and-councils/john-calvin/) and the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition spoke of it as marred and defaced but not wholly destroyed. In many accounts, a distinction is drawn between a broad sense of the image, which every human being keeps, and a narrower sense of a right relation to God, which is restored in Christ.
 
@@ -68,7 +68,7 @@ The Bible uses a range of words for human beings, such as the Hebrew *nephesh* (
 
 The early church was influenced in different ways by Platonic philosophy, which stressed the separation of the soul from the body. Christian teaching differed from it in holding that the body is part of God's good creation, that the human being is not complete without it, and that the end of the Christian hope is the resurrection of the body and not only the immortality of the soul. These topics are discussed in the planned articles on Soul, Spirit, and Body and on Humanity as Embodied Persons, and the hope of resurrection in the article on [Eschatology](/systematic-theology/eschatology/).
 
-On the origin of each soul, Christian writers have taken different views. In the creationist view, God creates each soul directly, and this is the teaching of the Catholic Church and of most Reformed theologians. In the traducian view, which Tertullian held and which has had Lutheran support, the soul is passed on from parents along with the body.
+On the origin of each soul, Christian writers have taken different views. In the creationist view, God creates each soul directly, and this is the teaching of the Catholic Church and of most Reformed theologians. In the traducian view, which [Tertullian](https://en.wikipedia.org/wiki/Tertullian "Tertullian on Wikipedia") held and which has had Lutheran support, the soul is passed on from parents along with the body.
 
 ### Male and female
 
@@ -91,11 +91,11 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 
 ## Historical Context
 
-**The Bible and the early church.** The biblical accounts of creation, the Psalms, the [wisdom literature](/biblical-studies/old-testament-poetry-and-wisdom/), and the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), with his contrast of Adam and Christ, are the main sources. The Fathers gave an account of the human being in dialogue with Greek philosophy. Irenaeus saw human beings as created to grow toward God, Gregory of Nyssa wrote a treatise *On the Making of Man*, and Augustine saw in the human mind an image of the Trinity, in memory, understanding, and will.[^kelly-ecd][^pelikan-ct1]
+**The Bible and the early church.** The biblical accounts of creation, the Psalms, the [wisdom literature](/biblical-studies/old-testament-poetry-and-wisdom/), and the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), with his contrast of Adam and Christ, are the main sources. The Fathers gave an account of the human being in dialogue with Greek philosophy. Irenaeus saw human beings as created to grow toward God, [Gregory of Nyssa](https://en.wikipedia.org/wiki/Gregory_of_Nyssa "Gregory of Nyssa on Wikipedia") wrote a treatise *On the Making of Man*, and Augustine saw in the human mind an image of the Trinity, in memory, understanding, and will.[^kelly-ecd][^pelikan-ct1]
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with Maximus the Confessor and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.[^aquinas-summa][^odcc]
+**The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, above all Thomas Aquinas, gave a systematic account of human nature, with an analysis of the powers of the soul, of freedom, and of the relation of nature to grace. The Eastern tradition developed in parallel, with [Maximus the Confessor](https://en.wikipedia.org/wiki/Maximus_the_Confessor "Maximus the Confessor on Wikipedia") and later writers who described human beings as a meeting point of the material and spiritual worlds, called to be united with God.[^aquinas-summa][^odcc]
 
-**The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as Friedrich Schleiermacher, Karl Barth, Karl Rahner, and Wolfhart Pannenberg gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.
+**The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as [Friedrich Schleiermacher](https://en.wikipedia.org/wiki/Friedrich_Schleiermacher "Friedrich Schleiermacher on Wikipedia"), Karl Barth, [Karl Rahner](https://en.wikipedia.org/wiki/Karl_Rahner "Karl Rahner on Wikipedia"), and [Wolfhart Pannenberg](https://en.wikipedia.org/wiki/Wolfhart_Pannenberg "Wolfhart Pannenberg on Wikipedia") gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.
 
 **The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between [Erasmus](https://en.wikipedia.org/wiki/Erasmus "Erasmus on Wikipedia") and Luther in the 1520s, belong to the history of the doctrine.[^calvin-inst-wjk][^book-of-concord]
 

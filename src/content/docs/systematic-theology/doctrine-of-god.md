@@ -18,13 +18,13 @@ This article describes the main elements of the doctrine and the principal disag
 
 ### Naming and speaking of God
 
-The Bible uses many names and images for God. The name given to Moses at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the [early church](/church-history/early-christianity-first-third-centuries/) and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures, and the traditions describe this in different terms.
+The Bible uses many names and images for God. The name given to [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia") at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the [early church](/church-history/early-christianity-first-third-centuries/) and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures, and the traditions describe this in different terms.
 
-- **Analogy.** Western writers, especially Thomas Aquinas, taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
+- **Analogy.** Western writers, especially [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia"), taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
 - **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
 - **Metaphor and revealed names.** Many writers hold that God's self-revelation, especially in naming himself and in Christ, authorizes the use of certain names and images.
 
-The prophet Isaiah gives an expression of the difference between God and human beings:
+The prophet [Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") gives an expression of the difference between God and human beings:
 
 > “For My thoughts are not your thoughts, neither are your ways My ways,” declares the LORD. “For as the heavens are higher than the earth, so My ways are higher than your ways and My thoughts than your thoughts.
 >
@@ -65,8 +65,8 @@ Classical theism, the main line of thought in early and [medieval Christianity](
 
 ### Eastern and Western emphases
 
-- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The First Vatican Council taught that God is one, eternal, immense, and without change, creator of all.
-- **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with Gregory Palamas in the fourteenth century.
+- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The [First Vatican Council](https://en.wikipedia.org/wiki/First_Vatican_Council "First Vatican Council on Wikipedia") taught that God is one, eternal, immense, and without change, creator of all.
+- **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with [Gregory Palamas](https://en.wikipedia.org/wiki/Gregory_Palamas "Gregory Palamas on Wikipedia") in the fourteenth century.
 - **[Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology** stress the sovereignty and majesty of God, and God's righteousness and [grace](/systematic-theology/grace/). The Reformed tradition has developed detailed accounts of God's decrees and [providence](/systematic-theology/providence/), and Lutheran theology has stressed the hidden and the revealed God and the cross as the place where God is known.
 - **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.
 
@@ -88,7 +88,7 @@ Twentieth-century and more recent theologians have debated whether the classical
 
 **The early church.** Christian writers of the second and third centuries presented the God of the Bible as the one creator, against those who said that the creator was lower than the true God, and they used the language of Greek philosophy, with care, to speak of God's nature. The fourth-century councils addressed the doctrine of the Trinity and the identity of the Son, which also shaped how the attributes were understood.
 
-**The Middle Ages.** In the West, Anselm, Thomas Aquinas, Bonaventure, and others gave systematic treatments of God's existence and attributes. In the East, John of Damascus, Maximus the Confessor, and Gregory Palamas gave the tradition its characteristic emphases.
+**The Middle Ages.** In the West, [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia"), Thomas Aquinas, [Bonaventure](https://en.wikipedia.org/wiki/Bonaventure "Bonaventure on Wikipedia"), and others gave systematic treatments of God's existence and attributes. In the East, [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia"), [Maximus the Confessor](https://en.wikipedia.org/wiki/Maximus_the_Confessor "Maximus the Confessor on Wikipedia"), and Gregory Palamas gave the tradition its characteristic emphases.
 
 **The Reformation and after.** The Reformers drew on the tradition and stressed God's grace and Scripture. In the following centuries, Protestant scholastic writers gave detailed accounts of the divine attributes. The Enlightenment brought challenges to traditional claims about God, and in response, thinkers such as Schleiermacher and later Barth gave new accounts of God and Scripture.
 

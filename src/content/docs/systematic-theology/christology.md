@@ -20,23 +20,23 @@ This article describes the biblical basis, the terms and councils, the positions
 
 The New Testament presents Jesus as human and as having a unique relationship with God. Christians point to several kinds of text.
 
-- **His divinity.** The opening of the Gospel of John says of the Word:
+- **His divinity.** The opening of the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") says of the Word:
 
   > In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through Him all things were made, and without Him nothing was made that has been made.
   >
   > John 1:1-3 (BSB)
 
-  The Gospel also records the confession of Thomas (John 20:28), and the letter to the Colossians calls Christ the [image of God](/systematic-theology/theological-anthropology/) and the firstborn over all [creation](/systematic-theology/creation/) (Colossians 1:15).
+  The Gospel also records the confession of Thomas (John 20:28), and the letter to the [Colossians](https://en.wikipedia.org/wiki/Epistle_to_the_Colossians "Colossians on Wikipedia") calls Christ the [image of God](/systematic-theology/theological-anthropology/) and the firstborn over all [creation](/systematic-theology/creation/) (Colossians 1:15).
 
 - **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died. The letter to the Hebrews stresses that he shares human weakness, though he was without [sin](/systematic-theology/sin/). See Hebrews 4:15.
 
-- **Both together.** Several texts speak of the Son's descent and humiliation, and of his lineage and resurrection, as in the letter to the Philippians and the letter to the Romans. The Philippians passage reads:
+- **Both together.** Several texts speak of the Son's descent and humiliation, and of his lineage and resurrection, as in the letter to the [Philippians](https://en.wikipedia.org/wiki/Epistle_to_the_Philippians "Philippians on Wikipedia") and the letter to the Romans. The Philippians passage reads:
 
   > Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death — even death on a cross.
   >
   > Philippians 2:5-8 (BSB)
 
-  The Romans passage speaks of the Son as a descendant of David according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead. See Romans 1:3-4.
+  The [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") passage speaks of the Son as a descendant of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead. See Romans 1:3-4.
 
 Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. Christians commonly hold that the later doctrine expresses what the earlier witness implied.
 
@@ -58,28 +58,28 @@ In the first centuries, various proposals were judged to fail to hold together t
 - **Adoptionism** (also called dynamic monarchianism). The view, associated with figures such as Theodotus of Byzantium and [Paul](/historical-figures-and-councils/paul-the-apostle/) of [Samosata](https://en.wikipedia.org/wiki/Samsat "Samosata on Wikipedia"), that Jesus was a man on whom God's power or Spirit came, so that he was in some sense adopted as Son. It is distinct from Ebionism, and from the later Spanish adoptionism of the eighth century, which spoke of Christ as Son of God by adoption in his humanity.
 - **[Arianism](/church-history/arian-controversy/).** The Son is a creature, though the highest, and was not eternally God.
 - **Apollinarianism.** Christ had a human body and a lower (animal) soul, but the divine Word took the place of the rational human mind.[^kelly-ecd]
-- **Nestorianism.** Christ is two persons, one divine and one human, joined together. Nestorius, Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
+- **Nestorianism.** Christ is two persons, one divine and one human, joined together. [Nestorius](https://en.wikipedia.org/wiki/Nestorius "Nestorius on Wikipedia"), Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
 - **Eutychianism.** Eutyches, a monk of [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), was condemned in 448 and 451 for teaching, as his opponents understood him, that after the union Christ has one nature, and that his humanity is not of the same kind as ours, being absorbed into or transformed by the divinity. Scholars debate how far he held what was charged.
 - **Monophysitism** is the label that Chalcedonian writers gave to those who spoke of a single nature in Christ. It should not be applied without qualification to the Oriental Orthodox churches, which prefer the term *miaphysite*. They confess that Christ is fully divine and fully human, with a human nature and soul, united in one incarnate nature without mixture, confusion, or change, and they reject Eutyches.
 
 ### The councils
 
 - **Nicaea (325)** responded to Arius by affirming that the Son is *homoousios* (of one substance) with the Father.
-- **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.[^kelly-ecd]
-- **Ephesus (431)** affirmed that Mary can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.[^kelly-ecd][^percival-councils]
+- **Constantinople (381)** reaffirmed [Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea "Nicaea on Wikipedia") and rejected Apollinarianism.[^kelly-ecd]
+- **Ephesus (431)** affirmed that [Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Mary on Wikipedia") can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.[^kelly-ecd][^percival-councils]
 - **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.[^kelly-ecd][^percival-councils]
 - **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.[^odcc]
 
 ### Differences among the churches
 
 - **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.
-- **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with Cyril of Alexandria, and they reject the teaching of Eutyches. Dialogues with the Catholic and Eastern Orthodox churches in recent decades have concluded in many cases that the churches hold the same faith in different terms, though official reunions have not followed.
+- **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with [Cyril of Alexandria](https://en.wikipedia.org/wiki/Cyril_of_Alexandria "Cyril of Alexandria on Wikipedia"), and they reject the teaching of Eutyches. Dialogues with the Catholic and Eastern Orthodox churches in recent decades have concluded in many cases that the churches hold the same faith in different terms, though official reunions have not followed.
 - **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms, and modern dialogues have made declarations with the Catholic Church that recognize a shared faith.
-- **Protestant churches.** The Reformers accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). Some groups that arose from the Protestant era, such as historic Unitarians, reject the incarnation, and the historic churches do not generally count them as holding the same teaching on this point.
+- **Protestant churches.** The Reformers accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). Some groups that arose from the Protestant era, such as historic [Unitarians](https://en.wikipedia.org/wiki/Unitarianism "Unitarians on Wikipedia"), reject the incarnation, and the historic churches do not generally count them as holding the same teaching on this point.
 
 ### Modern discussions
 
-In the modern period, Christology has been shaped by historical study of Jesus and by new philosophical questions. Some theologians proposed a Christology "from below," beginning with the human Jesus of history, and others a Christology "from above," beginning with the eternal Son. Many theologians combine the two. Modern discussions include the meaning of kenosis, the question of how Christ could be fully human and know and act as God, the relevance of Christ's maleness, the contributions of liberation, feminist, Black, and Asian theologies, which have asked how Christ is understood in different contexts, and the relation of Christ to other religions. Karl Barth made Christ central to all of theology, and theologians such as Wolfhart Pannenberg and Jürgen Moltmann emphasized the resurrection and the cross.
+In the modern period, Christology has been shaped by historical study of Jesus and by new philosophical questions. Some theologians proposed a Christology "from below," beginning with the human Jesus of history, and others a Christology "from above," beginning with the eternal Son. Many theologians combine the two. Modern discussions include the meaning of kenosis, the question of how Christ could be fully human and know and act as God, the relevance of Christ's maleness, the contributions of liberation, feminist, Black, and Asian theologies, which have asked how Christ is understood in different contexts, and the relation of Christ to other religions. [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia") made Christ central to all of theology, and theologians such as [Wolfhart Pannenberg](https://en.wikipedia.org/wiki/Wolfhart_Pannenberg "Wolfhart Pannenberg on Wikipedia") and [Jürgen Moltmann](https://en.wikipedia.org/wiki/J%C3%BCrgen_Moltmann "Jürgen Moltmann on Wikipedia") emphasized the resurrection and the cross.
 
 ### Disputed questions
 
@@ -90,11 +90,11 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 ## Historical Context
 
-**The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as [Ignatius](/historical-figures-and-councils/ignatius-of-antioch/) and Irenaeus, stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
+**The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as [Ignatius](/historical-figures-and-councils/ignatius-of-antioch/) and [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia"), stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") and [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia"), emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the West, such as Anselm and Thomas Aquinas, treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of John of Damascus and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
+**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the West, such as [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia") and [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia"), treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia") and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
 **The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
 
