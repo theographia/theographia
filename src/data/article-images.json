@@ -649,5 +649,40 @@
 		"credit": "Anton von Werner",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Luther_at_the_Diet_of_Worms.jpg"
+	},
+	"THG-0255": {
+		"file": "thg-0255.jpg",
+		"caption": "Gold coin (solidus) of Emperor Constantine I, issued at Antioch in late 324 or early 325.",
+		"credit": "Roman imperial mint, Antioch; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/96052"
+	},
+	"THG-0298": {
+		"file": "thg-0298.jpg",
+		"caption": "London seen from the Thames, etching by Wenceslaus Hollar (1643/44), made in the years the Westminster Assembly began to meet.",
+		"credit": "Wenceslaus Hollar; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/18609"
+	},
+	"THG-0440": {
+		"file": "thg-0440.jpg",
+		"caption": "Saint Paul, woodcut by Lucas Cranach the Elder (c. 1512).",
+		"credit": "Lucas Cranach the Elder; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/45791"
+	},
+	"THG-0458": {
+		"file": "thg-0458.jpg",
+		"caption": "The Four Horsemen of the Apocalypse, woodcut by Albrecht Dürer (c. 1497/98).",
+		"credit": "Albrecht Dürer; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/55330"
+	},
+	"THG-0204": {
+		"file": "thg-0204.jpg",
+		"caption": "Souls in Purgatory, relief etching by José Guadalupe Posada (Mexico, undated).",
+		"credit": "José Guadalupe Posada; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/39916"
 	}
 }

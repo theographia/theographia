@@ -5624,5 +5624,34 @@
 			"sacred deposit"
 		],
 		"varies": true
+	},
+	{
+		"term": "Apocalyptic",
+		"definition": "A kind of writing, found in Daniel, parts of Ezekiel and Zechariah, and Revelation and in many Jewish writings outside the Bible, that describes visions of hidden realities and of the coming struggle between good and evil, usually to give hope to people under pressure. The name comes from the Greek word for an unveiling.",
+		"article": "Book of Revelation",
+		"match": [
+			"apocalyptic",
+			"apocalypse"
+		],
+		"varies": false
+	},
+	{
+		"term": "Judaizers",
+		"definition": "The name often given to Paul's opponents in Galatia, who insisted that non-Jewish believers be circumcised and keep the law of Moses to belong fully to the people of God. Some scholars prefer other labels, because the name comes from Paul's side of the argument.",
+		"article": "Letter to the Galatians",
+		"match": [
+			"judaizers",
+			"judaizer"
+		],
+		"varies": true
+	},
+	{
+		"term": "Temporal punishment",
+		"definition": "In Catholic teaching, the consequences of sin that remain after the guilt has been forgiven, which a believer may undergo in this life or after death. Catholic doctrine connects it with purgatory and indulgences; Protestant churches generally reject the idea.",
+		"article": "Purgatory",
+		"match": [
+			"temporal punishment"
+		],
+		"varies": true
 	}
 ]
