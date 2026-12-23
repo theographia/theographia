@@ -4119,5 +4119,104 @@
 		"year": "2012",
 		"isbn": "9780199206834",
 		"note": "Five volumes. Read 2026-12-22 in a reading-edition PDF of the Oxford text supplied by Jonathan, with the printed page numbers marked; editorial footnotes and apparatus are mostly missing, and Sessions 1-44 and 120-154 do not survive in the manuscript. Passages checked: Introduction chapters 1 and 5, the member biographies, and Session 522 (22 Oct. 1645)."
+	},
+	{
+		"id": "fee-1corinthians",
+		"kind": "book",
+		"who": "Fee, Gordon D.",
+		"title": "The First Epistle to the Corinthians",
+		"edition": "Revised ed. (New International Commentary on the New Testament)",
+		"publisher": "Eerdmans",
+		"year": "2014",
+		"isbn": "9780802871367",
+		"note": "Read 2026-12-22 in the e-book in Jonathan's Calibre library (first edition 1987, revised 2014). Passage checked: the comment on 1 Corinthians 3:15 and its note on purgatory. No page numbers cited."
+	},
+	{
+		"id": "thiselton-1corinthians",
+		"kind": "book",
+		"who": "Thiselton, Anthony C.",
+		"title": "The First Epistle to the Corinthians: A Commentary on the Greek Text",
+		"edition": "New International Greek Testament Commentary",
+		"publisher": "Eerdmans",
+		"year": "2000",
+		"isbn": "9780802824493",
+		"note": "Read 2026-12-22 in the e-book in Jonathan's Calibre library (co-published with Paternoster). Passages checked: the comment on 1 Corinthians 3:15 and the history of interpretation of 3:5-17 (Ambrose, Chrysostom, Augustine, Luther, Calvin). No page numbers cited."
+	},
+	{
+		"id": "garland-1corinthians",
+		"kind": "book",
+		"who": "Garland, David E.",
+		"title": "1 Corinthians",
+		"edition": "Baker Exegetical Commentary on the New Testament",
+		"publisher": "Baker Academic",
+		"year": "2003",
+		"isbn": "9781585583225",
+		"note": "Read 2026-12-22 in the 2013 e-book edition in Jonathan's Calibre library (the ISBN is that of the e-book; the print volume is ISBN 9780801026300). Passage checked: the comment on 1 Corinthians 3:10-15 and its note 19. No page numbers cited."
+	},
+	{
+		"id": "newman-apologia",
+		"kind": "online",
+		"who": "Newman, John Henry",
+		"title": "Apologia Pro Vita Sua (1890 edition; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/22088",
+		"expect": "Apologia",
+		"note": "Public-domain text. Newman's account of his 1841 reading of the Thirty-Nine Articles (Tract 90), read 2026-12-22 through the Christian Open Library copy; it is his own account, written as a Catholic."
+	},
+	{
+		"id": "browne-articles",
+		"kind": "online",
+		"who": "Browne, Edward Harold",
+		"title": "An Exposition of the Thirty-Nine Articles, Historical and Doctrinal (1883; Internet Archive)",
+		"url": "https://archive.org/details/expositionofthi00brow",
+		"expect": "Thirty-Nine Articles",
+		"skipUrlCheck": true,
+		"note": "Anglican bishop's standard nineteenth-century commentary; the section on Article XXII (Of Purgatory) read 2026-12-22 through the Christian Open Library copy (OCR). Use it for what one Anglican scholar said, not for current scholarship."
+	},
+	{
+		"id": "accs-galatians",
+		"kind": "book",
+		"who": "Edwards, Mark J., ed.",
+		"title": "Ancient Christian Commentary on Scripture: New Testament VIII, Galatians, Ephesians, Philippians",
+		"edition": "General editor Thomas C. Oden",
+		"publisher": "InterVarsity Press",
+		"year": "1998",
+		"isbn": "9780830814916",
+		"note": "Read 2026-12-22 in the e-book in Jonathan's Calibre library; the catalog (Open Library) dates the volume 1998, while the e-book's copyright page says 1999, and its ISBNs are not this volume's. Passages checked: the section on Galatians 2:11-14, the confrontation at Antioch. An anthology of ancient excerpts in translation; cite for what the fathers said, not for current scholarship. No page numbers cited."
+	},
+	{
+		"id": "chrysostom-galatians-ccel",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "Nicene and Post-Nicene Fathers, series 1, vol. 13: Chrysostom, Commentary on Galatians and Homilies on Ephesians, Philippians, Colossians and others (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/npnf113.html",
+		"expect": "Galatians",
+		"note": "Public-domain English translation. Chrysostom's comment on Galatians 2:11-14 read 2026-12-22 through the Christian Open Library copy of CCEL; also checked against the 1840 Oxford translation in Jonathan's library."
+	},
+	{
+		"id": "augustine-lying-ccel",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "Nicene and Post-Nicene Fathers, series 1, vol. 3: Augustine, On Lying (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/npnf103.html",
+		"expect": "Augustine",
+		"note": "Public-domain English translation (H. Browne). On Lying section 43, on Galatians 2:14, read 2026-12-22 through the Christian Open Library copy of CCEL."
+	},
+	{
+		"id": "eusebius-life-constantine",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Life of Constantine (Nicene and Post-Nicene Fathers, series 2, vol. 1; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iv.html",
+		"expect": "Constantine",
+		"note": "Public-domain English translation (1890). Book 4 chapters 61-63, on Constantine's last illness and baptism near Nicomedia, read 2026-12-22 through the Christian Open Library copy of CCEL. Eusebius is a panegyrist; use it for what he reports."
+	},
+	{
+		"id": "socrates-history",
+		"kind": "online",
+		"who": "Socrates Scholasticus",
+		"title": "Ecclesiastical History (Nicene and Post-Nicene Fathers, series 2, vol. 2; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf202.ii.html",
+		"expect": "Socrates",
+		"note": "Public-domain English translation (1886). Book 1 chapter 39, on Constantine's baptism and will, read 2026-12-22 through the Christian Open Library copy of CCEL; the translators' footnotes are nineteenth-century opinion."
 	}
 ]
