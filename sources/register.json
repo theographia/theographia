@@ -7931,5 +7931,103 @@
 		"year": "2017",
 		"isbn": "9781506420554",
 		"note": "In Jonathan's Calibre library (epub). Comment on Isaiah 7 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "schleiermacher-religion",
+		"kind": "online",
+		"who": "Schleiermacher, Friedrich",
+		"title": "On Religion: Speeches to Its Cultured Despisers, second speech (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schleiermach/religion/religion.iii.ii.html",
+		"expect": "sense and taste for the Infinite",
+		"note": "Read in part; Oman translation of 1893 from the third edition. Read 2026-12-23."
+	},
+	{
+		"id": "benedict-rule",
+		"kind": "online",
+		"who": "Benedict of Nursia",
+		"title": "The Rule of St. Benedict, chapter 18 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/benedict/rule.xx.html",
+		"expect": "every week",
+		"note": "Chapter 18 read. Read 2026-12-23."
+	},
+	{
+		"id": "longman-psalms",
+		"kind": "book",
+		"who": "Longman, Tremper, III",
+		"title": "Psalms: An Introduction and Commentary",
+		"publisher": "InterVarsity Press",
+		"year": "2014",
+		"isbn": "9781783591633",
+		"note": "In Jonathan's Calibre library (epub). Tyndale commentary; read as an epub. Introduction read; parts of the commentary. Read 2026-12-23."
+	},
+	{
+		"id": "declaisse-psalms",
+		"kind": "book",
+		"who": "deClaissé-Walford, Nancy; Jacobson, Rolf A.; Tanner, Beth LaNeel",
+		"title": "The Book of Psalms",
+		"publisher": "Eerdmans",
+		"year": "2014",
+		"isbn": "9780802824936",
+		"note": "In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. The file name in the library wrongly calls it Introduction to the Psalms. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "alter-psalms",
+		"kind": "book",
+		"who": "Alter, Robert",
+		"title": "The Book of Psalms: A Translation with Commentary",
+		"publisher": "W. W. Norton",
+		"year": "2009",
+		"isbn": "9780393337044",
+		"note": "In Jonathan's Calibre library (epub). First published 2007. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "goldingay-psalms",
+		"kind": "book",
+		"who": "Goldingay, John",
+		"title": "Psalms, Volume 1: Psalms 1-41",
+		"publisher": "Baker Academic",
+		"year": "2006",
+		"isbn": "9781441205315",
+		"note": "In Jonathan's Calibre library (epub). ISBN of the epub. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "abernethy-isaiah",
+		"kind": "book",
+		"who": "Abernethy, Andrew T.",
+		"title": "The Book of Isaiah and God's Kingdom",
+		"publisher": "InterVarsity Press",
+		"year": "2016",
+		"isbn": "9780830894499",
+		"note": "In Jonathan's Calibre library (epub). ISBN of the epub. Introduction and chapter 4 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "oswalt-isaiah-2",
+		"kind": "book",
+		"who": "Oswalt, John N.",
+		"title": "The Book of Isaiah, Chapters 40-66",
+		"publisher": "Eerdmans",
+		"year": "1998",
+		"isbn": "9780802825346",
+		"note": "In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. Introduction and comments on the servant read in part. Read 2026-12-23."
+	},
+	{
+		"id": "olson-journey",
+		"kind": "book",
+		"who": "Olson, Roger E.",
+		"title": "The Journey of Modern Theology: From Reconstruction to Deconstruction",
+		"publisher": "IVP Academic",
+		"year": "2013",
+		"isbn": "9780830840212",
+		"note": "In Jonathan's Calibre library (epub). Section on Schleiermacher read. Read 2026-12-23."
+	},
+	{
+		"id": "schleiermacher-faith",
+		"kind": "book",
+		"who": "Schleiermacher, Friedrich",
+		"title": "Christian Faith: A New Translation and Critical Edition",
+		"publisher": "Westminster John Knox Press",
+		"year": "2016",
+		"isbn": "9780664226206",
+		"note": "In Jonathan's Calibre library (epub). Translated by Tice, Kelsey and Lawler from the second edition of 1830-31. Propositions 3, 4, 11, 45, 94, 97, 99, 132, 163 and 170 and some notes read in part. Read 2026-12-23."
 	}
 ]

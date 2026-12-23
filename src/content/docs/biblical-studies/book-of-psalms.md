@@ -1,0 +1,159 @@
+---
+title: Book of Psalms
+description: "A guide to the Book of Psalms, the 150 songs and prayers of ancient Israel, covering their kinds and poetry, their titles and authors, how the book was put together, the psalms that curse enemies, their use in the New Testament, and their place in Jewish and Christian worship."
+id: "THG-0393"
+---
+
+## Quick Summary
+
+"How long, O LORD? Will You forget me forever?" (Psalm 13:1, BSB). "The LORD is my shepherd; I shall not want" (Psalm 23:1, BSB). Both lines come from the same book of the Bible. The Book of Psalms holds 150 songs and prayers, and there is hardly a human feeling that does not appear somewhere in it. John Calvin called it an anatomy of all the parts of the soul.[^calvin-psalms-preface]
+
+Most of the Bible is presented as God's word to people. Most of the psalms are people speaking to God. Jews and Christians have used them in worship ever since. This article describes what the psalms are, who may have written them, how the book took shape, and how it has been read. It builds on [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/).
+
+## Core Concepts
+
+### The name
+
+The English word comes from Greek *psalmos*, a translation of the Hebrew *mizmor*, a song set to music. In Hebrew the book is called *Tehillim*, "Praises."[^longman-psalms] The name is a little surprising, because there are more laments in it than hymns. But the laments are thickest near the beginning and the praises near the end. Tremper Longman suggests that this movement is the reason for the title.[^longman-psalms]
+
+### Kinds of psalms
+
+Early in the twentieth century the German scholar Hermann Gunkel sorted the psalms by type. He thought that each type had grown out of a particular occasion in Israel's worship.[^declaisse-psalms] Scholars still use lists based on his.
+
+- **Prayers for help, or laments.** Someone in trouble calls on God, describes the pain, and asks for rescue. Nearly all of them turn to trust or praise before the end. Psalm 88 is a famous exception.[^longman-psalms]
+- **Hymns of praise.** These honor God as creator, as Israel's rescuer, or as king. "The heavens declare the glory of God" (Psalm 19:1, BSB).
+- **Songs of thanksgiving.** The trouble is over, and the singer keeps a promise to thank God.
+- **Songs of trust.** Psalm 23 is the best known.
+- **Royal psalms.** These are about the king, such as Psalm 2 or the wedding song in Psalm 45.
+- **Wisdom psalms.** These teach how to live. Psalm 1 sets the good person beside the wicked.
+- **Penitential psalms.** These ask for forgiveness. Psalm 51 is the great example, and the church later chose a group of seven.
+
+### Poetry
+
+Hebrew poetry seldom rhymes. Its chief feature is parallelism: a second line repeats, sharpens, or answers the first. Some psalms are acrostics. Psalm 119, the longest, has twenty-two sections, one for each letter of the Hebrew alphabet, and every line in a section begins with its letter.[^odcc]
+
+Israel's neighbors wrote psalms too. Texts from the city of Ugarit, older than most of the Bible, share images and even whole phrases with the psalms. Robert Alter thinks that Israel's poets took over this older art and turned it to the worship of one God.[^alter-psalms]
+
+### Titles, music, and *Selah*
+
+A total of 116 psalms have a title.[^longman-psalms] In most Hebrew Bibles it is counted as part of the text, and so verse numbers there often differ from those in English Bibles. Titles may name a person, a tune, an instrument, or an occasion. Some of the words were already a puzzle when the book was put into Greek, before the time of Christ.[^longman-psalms] So is *selah*, which stands more than seventy times at the end of a line. It may mark a pause.[^longman-psalms]
+
+### Five books
+
+The Psalter is divided into five parts: Psalms 1-41, 42-72, 73-89, 90-106, and 107-150. Each ends with words of praise. Many think that the five parts were meant to match the five books of the Torah.[^odcc][^goldingay-psalms] Psalms 1 and 2 open the whole, with a blessing on the one who loves God's law and a song about God's anointed king. Psalms 146-150 close it with one hallelujah after another.
+
+> Let everything that has breath praise the LORD! Hallelujah!
+>
+> Psalm 150:6 (BSB)
+
+### Two ways of counting
+
+The Greek Old Testament joins and divides a few psalms differently from the Hebrew. For most of the book its numbers are therefore one lower.[^odcc] The Lord is "my shepherd" in Psalm 23 in Hebrew and in most modern Bibles, but in Psalm 22 in the Greek and the older Latin. Orthodox Bibles, and older Catholic ones, follow the Greek numbers. The Greek also has a Psalm 151, which calls itself "outside the number."[^declaisse-psalms]
+
+## Historical Context
+
+### Did David write the psalms?
+
+Almost half the psalms have David's name in the title. Others name Asaph, the sons of Korah, Solomon, and Moses.[^longman-psalms] The Bible remembers David as a musician, and for many centuries most Jews and Christians spoke of him as the author of the book. Jerome was already opposed to the idea that he wrote all of it.[^odcc]
+
+The Hebrew phrase in the titles, *ledavid*, can mean "by David." It can also mean "for David," "about David," or "in the tradition of David."[^longman-psalms]
+
+- **Real memory.** Longman argues that the editors meant "by David," and that there are good reasons to think that he had a leading part in Israel's songs.[^longman-psalms]
+- **Honored name.** Alter holds that there is no reliable historical basis for David's authorship. In the ancient world it was usual to connect new works with famous names of the past.[^alter-psalms]
+- **Open question.** N. T. Wright, whom Longman quotes, says that one can prove neither that any psalm comes from David nor that none does.[^longman-psalms]
+
+Christians have often pointed to the words of Jesus, who speaks of David as the author of Psalm 110 (Mark 12:35-37). John Goldingay, an evangelical scholar, answers that Jesus was speaking as people commonly spoke, and that he names David as author of only that one psalm.[^goldingay-psalms]
+
+### How old are they?
+
+They were written over many centuries.[^alter-psalms] Some may go back to the first kings, about 1000 BC. Psalm 137 looks back on the exile in Babylon in the sixth century BC, and others were written after the return.
+
+The book grew from smaller collections. One of them once ended at Psalm 72: "Thus conclude the prayers of David son of Jesse" (Psalm 72:20, BSB). But more psalms with David's name come later. The whole was put together after the exile.[^longman-psalms] The Dead Sea Scrolls include more than thirty copies of psalms. In some of them the order after Psalm 90 is different, and extra songs are mixed in. This suggests that the last part of the book was settled late.[^declaisse-psalms]
+
+Since the 1980s many scholars have looked for a plan in the order of the psalms. Gerald Wilson proposed that the book moves from the failure of David's line of kings to God himself as king. Longman doubts that so exact a plan can be shown.[^longman-psalms]
+
+### In the Temple and the synagogue
+
+Many psalms were made for worship. They mention processions, sacrifices, choirs, and pilgrims climbing to Jerusalem. The book has been called the hymnbook of the Second Temple.[^odcc] Others may have been private poems first.[^alter-psalms]
+
+After the Temple was destroyed in AD 70 the psalms remained at the center of Jewish prayer. The Mishnah lists the psalm that the Levites sang in the Temple on each day of the week, and the same seven are still said.[^je-psalms] Psalms 113-118, the *Hallel*, are said on the great festivals.
+
+### In the New Testament and the church
+
+The New Testament quotes the Psalms again and again. On the cross Jesus cries out in the words of Psalm 22, "My God, my God, why have You forsaken me?" (Psalm 22:1, BSB). The first Christians read Psalm 110 as a prophecy of his place at God's side: "The LORD said to my Lord: 'Sit at My right hand'" (Psalm 110:1, BSB).
+
+Christians went on to pray the whole book. The Rule of Benedict, in the sixth century, told monks to say all 150 psalms every week.[^benedict-rule] In Orthodox monasteries too the Psalter is read through each week. At the Reformation, Calvin's Geneva sang the psalms in verse, and Reformed churches carried them to Scotland and New England. Luther turned Psalm 46 into the hymn "A Mighty Fortress Is Our God." For a long time many of these churches sang nothing else.
+
+## Key Scripture References
+
+- **Psalm 1.** The two ways.
+- **Psalm 2.** The Lord's anointed.
+- **Psalm 8.** The greatness of God and the place of people.
+- **Psalm 19.** The heavens and the law.
+- **Psalm 22.** From being forsaken to praise.
+- **Psalm 23.** The shepherd.
+- **Psalm 51.** A prayer for mercy.
+- **Psalm 90.** Human life is short.
+- **Psalm 103.** God's kindness.
+- **Psalm 110.** The king at God's right hand.
+- **Psalm 119.** In praise of God's law.
+- **Psalm 137.** By the rivers of Babylon.
+- **Luke 24:44.** Jesus on "the Psalms."
+
+## Where Things Stand
+
+### Do the psalms speak of Christ?
+
+- **Jewish readers** take the royal psalms to be about David and his line, or about a Messiah still to come.
+- **The traditional Christian reading** hears Christ all through the book. He is the king, the sufferer, and even the one who prays.
+- **Many scholars today** begin with what a psalm meant in Israel. Christians among them may then ask how it finds a fuller meaning in Jesus. Longman reads the book in this way.[^longman-psalms]
+
+### The psalms that curse
+
+Some psalms ask God to strike down enemies. The end of Psalm 137, about the children of Babylon, is the most shocking. They are called imprecatory psalms.
+
+- **Some churches leave these lines out** of public worship. Several modern Anglican prayer books put them in brackets.[^odcc]
+- **Others keep them as honest prayer.** Longman argues that the psalmists hand their anger over to God and do not take revenge themselves, which is what Paul advises in Romans 12.[^longman-psalms]
+- **Others read them as pictures.** Many early Christian writers took the enemies to be sin and the powers of evil.
+
+### Widely agreed
+
+Whatever their view of the authors, scholars agree that the psalms come from many hands and many times, that worship shaped the book, and that no other book of the Old Testament has been prayed so much.
+
+## Related Articles
+
+- [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/)
+- [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/)
+- [Isaiah](/historical-figures-and-councils/isaiah/)
+- [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/)
+- [Gospel of Matthew](/biblical-studies/gospel-of-matthew/)
+- [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
+
+## Selected Bibliography
+
+**Studies and reference**
+
+- Alter, Robert. *The Book of Psalms: A Translation with Commentary*. New York: W. W. Norton, 2009. First published 2007.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Goldingay, John. *Psalms, Volume 1: Psalms 1-41*. Baker Commentary on the Old Testament Wisdom and Psalms. Grand Rapids: Baker Academic, 2006.
+- Longman, Tremper, III. *Psalms: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Nottingham: Inter-Varsity Press, 2014.
+- deClaissé-Walford, Nancy, Rolf A. Jacobson, and Beth LaNeel Tanner. *The Book of Psalms*. New International Commentary on the Old Testament. Grand Rapids: Eerdmans, 2014.
+
+**Texts and documents**
+
+- Benedict of Nursia. [*The Holy Rule of St. Benedict*, chapter 18](https://www.ccel.org/ccel/benedict/rule.xx.html). Christian Classics Ethereal Library.
+- Calvin, John. Preface to the *Commentary on the Psalms* (Geneva, 22 July 1557), in the English translation of 1845. [Christian Classics Ethereal Library](https://ccel.org/ccel/calvin/calcom08).
+- Hirsch, Emil G. ["Psalms."](https://jewishencyclopedia.com/articles/12409-psalms) *The Jewish Encyclopedia*, 1906.
+
+**Translation used**
+
+- *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
+
+[^calvin-psalms-preface]: Calvin, John. Preface to the *Commentary on the Psalms* (Geneva, 22 July 1557), in the English translation of 1845. [Christian Classics Ethereal Library](https://ccel.org/ccel/calvin/calcom08).
+[^longman-psalms]: Longman, Tremper, III. *Psalms: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Nottingham: Inter-Varsity Press, 2014.
+[^declaisse-psalms]: deClaissé-Walford, Nancy, Rolf A. Jacobson, and Beth LaNeel Tanner. *The Book of Psalms*. New International Commentary on the Old Testament. Grand Rapids: Eerdmans, 2014.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^alter-psalms]: Alter, Robert. *The Book of Psalms: A Translation with Commentary*. New York: W. W. Norton, 2009. First published 2007.
+[^goldingay-psalms]: Goldingay, John. *Psalms, Volume 1: Psalms 1-41*. Baker Commentary on the Old Testament Wisdom and Psalms. Grand Rapids: Baker Academic, 2006.
+[^je-psalms]: Hirsch, Emil G. ["Psalms."](https://jewishencyclopedia.com/articles/12409-psalms) *The Jewish Encyclopedia*, 1906.
+[^benedict-rule]: Benedict of Nursia. [*The Holy Rule of St. Benedict*, chapter 18](https://www.ccel.org/ccel/benedict/rule.xx.html). Christian Classics Ethereal Library.

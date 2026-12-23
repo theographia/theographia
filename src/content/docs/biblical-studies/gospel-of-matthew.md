@@ -60,7 +60,7 @@ Matthew is the only one of the four Gospels that uses the word *church*.[^odcc] 
 - **[Orthodox](/denominations-and-traditions/eastern-orthodox-church/)** Christians honor Peter as a leader of the apostles. They differ from Catholics over what place this gives to [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^ravenna-2007]
 - **[Protestants](/denominations-and-traditions/protestant-christianity/)** have often said that the rock is Peter's faith, or Christ himself. Many Protestant scholars now agree that the rock is Peter, and deny that the verse says anything about successors. France is one of them.[^france-matthew]
 
-Brown, a Catholic scholar, compares the keys to those given to a royal steward in [Isaiah](https://en.wikipedia.org/wiki/Book_of_Isaiah "Isaiah on Wikipedia") 22. He asks whether "binding and loosing" means forgiving [sins](/systematic-theology/sin/) or deciding what must be observed, and leans a little toward the second.[^brown-nt]
+Brown, a Catholic scholar, compares the keys to those given to a royal steward in [Isaiah](/biblical-studies/book-of-isaiah/) 22. He asks whether "binding and loosing" means forgiving [sins](/systematic-theology/sin/) or deciding what must be observed, and leans a little toward the second.[^brown-nt]
 
 ### Judgment and mercy
 

@@ -929,5 +929,26 @@
 		"credit": "After Jan Goeree; Rijksmuseum",
 		"license": "Public domain",
 		"source": "https://data.rijksmuseum.nl/200224044"
+	},
+	"THG-0393": {
+		"file": "thg-0393.jpg",
+		"caption": "The first page of a psalter made in Florence about 1450. King David prays inside the letter B, the first letter of Psalm 1 in Latin.",
+		"credit": "Unknown artist; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1964.149"
+	},
+	"THG-0397": {
+		"file": "thg-0397.jpg",
+		"caption": "The Tree of Jesse, a picture of the family line of Christ drawn from Isaiah 11, in a German manuscript of about 1115-25.",
+		"credit": "Unknown artist; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1949.202"
+	},
+	"THG-0690": {
+		"file": "thg-0690.jpg",
+		"caption": "The university in Berlin, which Schleiermacher helped to found, in a nineteenth-century engraving.",
+		"credit": "Unknown engraver; Wellcome Collection",
+		"license": "Public domain",
+		"source": "https://wellcomecollection.org/works/bcqjak9q"
 	}
 }

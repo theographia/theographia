@@ -42,7 +42,7 @@ The text itself shows that reading with guidance and with care is an old concern
 >
 > Nehemiah 8:8 (BSB)
 
-The New Testament also shows readers asking for help, as when Philip meets an official reading [Isaiah](https://en.wikipedia.org/wiki/Book_of_Isaiah "Isaiah on Wikipedia"):
+The New Testament also shows readers asking for help, as when Philip meets an official reading [Isaiah](/biblical-studies/book-of-isaiah/):
 
 > So Philip ran up and heard the man reading Isaiah the prophet. “Do you understand what you are reading?” Philip asked. “How can I,” he said, “unless someone guides me?” And he invited Philip to come up and sit with him.
 >
