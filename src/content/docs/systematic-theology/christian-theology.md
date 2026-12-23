@@ -133,7 +133,6 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
-- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
@@ -144,12 +143,11 @@ Christians agree that theology begins from God's self-disclosure, with the Bible
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Grand Rapids: Baker Academic, 2003-.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 3. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds3.html). A nineteenth-century collection of Protestant confessions.
 
 **Method and interpretation**
 
-- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+- Bartholomew, Craig G. *Introducing Biblical Hermeneutics: A Comprehensive Framework for Hearing God in Scripture*. Grand Rapids: Baker Academic, 2015.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
 
 **Primary texts quoted or cited**

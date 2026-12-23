@@ -130,7 +130,7 @@ Historians of many convictions agree that Jesus lived, was baptized by John, tau
 **Gospels and New Testament**
 
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
-- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 

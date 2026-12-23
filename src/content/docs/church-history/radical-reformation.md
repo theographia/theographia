@@ -115,9 +115,6 @@ Historians agree that these movements wanted a more thorough reform than the mai
 - [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/). Book of Concord online.
 - Van Braght, Thieleman J. [*Martyrs Mirror*](https://www.gutenberg.org/ebooks/65855) (Dutch original 1660; English translation by Joseph F. Sohm, 1886). Project Gutenberg.
 
-**Reference**
-
-
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).

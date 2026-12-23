@@ -116,7 +116,6 @@ All the major traditions agree that salvation and everything good in the Christi
 - Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **History and primary texts**

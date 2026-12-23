@@ -18,13 +18,13 @@ This article gives an outline of the period and notes the main points of discuss
 
 ### Sources
 
-- **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the [book of Acts](/biblical-studies/acts-of-the-apostles/), which tells of the church's early spread.
-- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as [Clement of Rome](https://en.wikipedia.org/wiki/Clement_of_Rome "Clement of Rome on Wikipedia") and [Ignatius of Antioch](/historical-figures-and-councils/ignatius-of-antioch/), are known as the apostolic fathers, and they and others are collected in series such as the *Ante-Nicene Fathers*.
-- **Outside sources.** A few Roman and Jewish writers refer to Christians, and inscriptions and archaeological remains give further evidence of Christian life.
+- **The New Testament.** The earliest and most important Christian sources are the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) and other writers, the [Gospels](/biblical-studies/the-four-gospels/), and the [book of Acts](/biblical-studies/acts-of-the-apostles/), which tells of the church's early spread.[^chc1]
+- **Early Christian writers.** Letters, sermons, apologies, treatises, and accounts of martyrdom survive from the second and third centuries. Some writers, such as [Clement of Rome](https://en.wikipedia.org/wiki/Clement_of_Rome "Clement of Rome on Wikipedia") and [Ignatius of Antioch](/historical-figures-and-councils/ignatius-of-antioch/), are known as the apostolic fathers,[^odcc] and they and others are collected in series such as the *Ante-Nicene Fathers*.
+- **Outside sources.** A few Roman and Jewish writers refer to Christians. Around 112 the governor Pliny reported to the emperor [Trajan](https://en.wikipedia.org/wiki/Trajan "Trajan on Wikipedia") on Christians in Bithynia. Inscriptions and archaeological remains give further evidence of Christian life.[^chc1]
 
 ### The Jerusalem church and the Jewish setting
 
-The first Christians were Jews who believed that Jesus was the Messiah and that God had raised him from the dead. Acts presents their community in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") as one of shared devotion:
+The first Christians were Jews who believed that Jesus was the Messiah and that God had raised him from the dead.[^ndt-davie] Acts presents their community in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") as one of shared devotion:
 
 > They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer.
 >
@@ -34,7 +34,7 @@ The first believers continued to take part in the life of [Judaism](https://en.w
 
 ### The mission to the gentiles
 
-[The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"):
+[The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"):[^chc1]
 
 > It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: You must abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality. You will do well to avoid these things. Farewell.
 >
@@ -48,11 +48,11 @@ Paul's own account in Galatians 2 shows that tension over the law continued, for
 >
 > Galatians 3:28 (BSB)
 
-Christians differ in how they interpret these texts for questions of church life and society.
+Christians differ in how they interpret these texts for questions of church life and society.[^brown-nt]
 
 ### Worship and community
 
-Early Christians met in homes and later in buildings set aside for worship. Their gatherings included the reading of [Scripture](/systematic-theology/scripture-and-its-authority/), teaching, prayer, singing, [baptism](/systematic-theology/sacraments-and-ordinances/), and the Lord's Supper. Paul recalls the tradition that he received about the meal:
+Early Christians met in homes and later in buildings set aside for worship, some of them converted houses.[^chc1] Their gatherings included the reading of [Scripture](/systematic-theology/scripture-and-its-authority/), teaching, prayer, singing, [baptism](/systematic-theology/sacraments-and-ordinances/), and the Lord's Supper.[^chc1] Paul recalls the tradition that he received about the meal:
 
 > For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.” For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.
 >
@@ -62,7 +62,7 @@ Traditions differ about how the Lord's Supper was understood and celebrated in t
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons. The letters of Ignatius are the earliest clear evidence for this pattern, and it had become very widespread by the end of the second century. Historians differ about how quickly and uniformly this development occurred in different regions.[^chc1][^macculloch-history] [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons. The letters of Ignatius are the earliest clear evidence for this pattern, and it had become very widespread by the end of the second century. Historians differ about how quickly and uniformly this development occurred in different regions.[^chc1][^macculloch-history] [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government.[^dyrness-gdt][^ndt-davie] The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.
 
 ### Christians and the Roman Empire
 
@@ -82,11 +82,11 @@ During these centuries, Christians read the Jewish Scriptures in Greek and gathe
 
 ### Disputed questions
 
-1. **Continuity and diversity.** Whether early Christianity was a single movement with varied expressions or a group of different movements is debated.
-2. **Jewish Christianity.** The place of Jewish followers of Jesus who continued to observe the law, and their fate, are discussed.
-3. **Origins of church offices.** The development of the offices of bishop and elder is debated, with different traditions drawing different conclusions.
-4. **Extent of persecution.** Historians disagree about how systematic and widespread persecution was.
-5. **Numbers.** The size of the early Christian population and the rate of its growth are estimated in various ways, and the estimates are uncertain.
+1. **Continuity and diversity.** Whether early Christianity was a single movement with varied expressions or a group of different movements is debated.[^chc1]
+2. **Jewish Christianity.** The place of Jewish followers of Jesus who continued to observe the law, and their fate, are discussed.[^chc1]
+3. **Origins of church offices.** The development of the offices of bishop and elder is debated, with different traditions drawing different conclusions.[^chc1][^ndt-davie][^dyrness-gdt]
+4. **Extent of persecution.** Historians disagree about how systematic and widespread persecution was. Even an edict for the whole empire might be enforced harshly in one place and hardly at all in another.[^chc1]
+5. **Numbers.** The size of the early Christian population and the rate of its growth are estimated in various ways, and the estimates are uncertain. Rodney Stark put Christians at about 2 percent of the empire around 250 and about 10 percent around 300, which is higher than older estimates.[^chc1]
 
 ## Historical Context
 
@@ -136,6 +136,9 @@ Historians agree that Christianity began as a Jewish movement, welcomed non-Jews
 
 - Roberts, Alexander, and James Donaldson, eds. *Ante-Nicene Fathers*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/anf01.html).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 
 **Translation used**
 
@@ -146,3 +149,7 @@ Historians agree that Christianity began as a Jewish movement, welcomed non-Jews
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.

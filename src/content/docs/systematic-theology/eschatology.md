@@ -125,7 +125,6 @@ All the major traditions confess that Christ will return, that the dead will be 
 **Traditions and confessions**
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **History and primary texts**

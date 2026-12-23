@@ -80,7 +80,7 @@ The prophets of the books are placed by the books themselves in particular reign
 
 **The Babylonian period (late seventh to sixth century BC).** After Assyria weakened, Babylon became the dominant power. Nahum speaks of the fall of [Nineveh](https://en.wikipedia.org/wiki/Nineveh "Nineveh on Wikipedia"), and Habakkuk and Zephaniah belong to this time of upheaval.[^bo-nahum][^je-prophets] Jeremiah and Ezekiel speak in the crisis that led to Jerusalem's destruction in 586 BC and the exile of part of its population.[^bo-jeremiah]
 
-**The exile and return (sixth to fifth century BC).** The Persian ruler Cyrus conquered Babylon in 539 BC and allowed exiled peoples to return.[^bo-how-many-isaiahs] Haggai and Zechariah encouraged the rebuilding of the temple (Ezra 5:1), and Malachi is also postexilic, though its exact setting cannot be fixed with certainty.[^bo-haggai][^bo-malachi] The rabbinic tradition holds that prophecy ceased with the last of these prophets, and it spoke of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) as having ceased to manifest itself in Israel with their deaths.[^je-holy-spirit]
+**The exile and return (sixth to fifth century BC).** The Persian ruler [Cyrus](https://en.wikipedia.org/wiki/Cyrus_the_Great "Cyrus on Wikipedia") conquered Babylon in 539 BC and allowed exiled peoples to return.[^bo-how-many-isaiahs] Haggai and Zechariah encouraged the rebuilding of the temple (Ezra 5:1), and Malachi is also postexilic, though its exact setting cannot be fixed with certainty.[^bo-haggai][^bo-malachi] The rabbinic tradition holds that prophecy ceased with the last of these prophets, and it spoke of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) as having ceased to manifest itself in Israel with their deaths.[^je-holy-spirit]
 
 Because the books preserve the words of prophets over several centuries, and because they were edited and arranged by later hands, scholars study both the prophets as historical persons and the books as the shaped works that the communities of faith received. The *Jewish Encyclopedia* article on prophets and prophecy traces how prophecy developed from the seers and prophetic guilds of Samuel's time to the written prophecy of the Assyrian age, and the Society of Biblical Literature's Bible Odyssey articles on Isaiah and on the book's authorship show how current scholars approach these questions.
 
@@ -134,8 +134,7 @@ Jews and Christians agree that the prophets spoke in the name of the LORD to the
 
 **Reference and reading**
 
-- Berlin, Adele, and Marc Zvi Brettler, eds. *The Jewish Study Bible*. 2nd ed. New York: Oxford University Press, 2014.
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
+- Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Second Vatican Council. *Dei Verbum* (Dogmatic Constitution on Divine Revelation, 1965). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html).
