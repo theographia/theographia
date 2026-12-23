@@ -14,7 +14,7 @@ Jews and Christians read these covenants differently. For [Judaism](https://en.w
 
 ### The language of covenant
 
-The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people.[^bibleodyssey-covenant] The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") translations used *testamentum*. This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
+The Hebrew *berit* is usually translated "covenant." It is used of agreements between people, such as treaties and pledges of friendship, and of the relationship that God establishes with people.[^bibleodyssey-covenant] The common idiom is "to cut a covenant," which seems to refer to a ritual of sacrifice at the making of an agreement, as in the ceremony in Genesis 15. When the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/) was translated into Greek, *berit* was usually rendered *diathēkē*, a word that in ordinary Greek often meant a will or testament, and the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") translations used *testamentum*.[^hahn-catholic-dict] This is the origin of the names "Old Testament" and "New Testament," which mean, in effect, the old and the new covenant.[^odcc] The article on the Old Testament (Hebrew Bible) describes the names used for the two parts of the Christian Bible, and the article on the [New Testament](/biblical-studies/new-testament/) describes the second.
 
 Several features recur in the biblical covenants, though not every covenant has all of them.
 
@@ -152,6 +152,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 
 - Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 
 **The New Testament and later history**
 
@@ -184,3 +185,4 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
+[^hahn-catholic-dict]: Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009. See the entry "Covenant."
