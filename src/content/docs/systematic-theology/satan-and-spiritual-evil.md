@@ -39,7 +39,7 @@ Most Christians have therefore read the serpent as Satan. Heiser argues that the
 
 Many people know the story of Lucifer, the brightest of the angels, who rebelled out of pride and was thrown out of heaven with a third of the angels. No single passage of the Bible tells it. It was put together from several.
 
-- **[Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") 14:12-15** mocks the king of Babylon as a "day star" who has fallen from heaven. The [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") translated the Hebrew word as *lucifer*, "light-bearer," a name for the [morning star](https://en.wikipedia.org/wiki/Venus "morning star on Wikipedia").[^wright-satan]
+- **[Isaiah](/historical-figures-and-councils/isaiah/) 14:12-15** mocks the king of Babylon as a "day star" who has fallen from heaven. The [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") translated the Hebrew word as *lucifer*, "light-bearer," a name for the [morning star](https://en.wikipedia.org/wiki/Venus "morning star on Wikipedia").[^wright-satan]
 - **Ezekiel 28:11-19** mourns the king of [Tyre](https://en.wikipedia.org/wiki/Tyre,_Lebanon "Tyre on Wikipedia") as one who was once perfect in [Eden](https://en.wikipedia.org/wiki/Garden_of_Eden "Eden on Wikipedia").
 - **Luke 10:18.** Jesus says, "I saw Satan fall like lightning from heaven" (BSB).
 - **Revelation 12:4** speaks of a dragon whose tail sweeps away a third of the stars.

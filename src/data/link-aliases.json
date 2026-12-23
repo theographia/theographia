@@ -497,5 +497,10 @@
   "/historical-figures-and-councils/jerome/",
   "\\s+of\\b|\\s+[A-Z]\\w+",
   "(?:Saint|St\\.?) $"
+ ],
+ "Justin": [
+  "/historical-figures-and-councils/justin-martyr/",
+  "\\s+(?:I|II|the|[A-Z]\\w+)\\b",
+  "(?:Emperor|St\\.?|Saint) $"
  ]
 }

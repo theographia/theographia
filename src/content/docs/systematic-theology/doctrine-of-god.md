@@ -24,7 +24,7 @@ The Bible uses many names and images for God. The name given to [Moses](/histori
 - **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
 - **Metaphor and revealed names.** Many writers hold that God's self-revelation, especially in naming himself and in Christ, authorizes the use of certain names and images.
 
-The prophet [Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") gives an expression of the difference between God and human beings:
+The prophet [Isaiah](/historical-figures-and-councils/isaiah/) gives an expression of the difference between God and human beings:
 
 > “For My thoughts are not your thoughts, neither are your ways My ways,” declares the LORD. “For as the heavens are higher than the earth, so My ways are higher than your ways and My thoughts than your thoughts.
 >

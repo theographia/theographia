@@ -28,7 +28,7 @@ This outline follows [Raymond Brown](https://en.wikipedia.org/wiki/Raymond_E._Br
 
 ### Jesus, the fulfillment of Scripture
 
-Matthew opens by calling Jesus the son of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") and the son of [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia"). Some ten to fourteen times he stops to say that an event took place to fulfill what a prophet had spoken.[^brown-nt] The first of these comes at the birth of Jesus:
+Matthew opens by calling Jesus the son of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") and the son of [Abraham](/historical-figures-and-councils/abraham/). Some ten to fourteen times he stops to say that an event took place to fulfill what a prophet had spoken.[^brown-nt] The first of these comes at the birth of Jesus:
 
 > All this took place to fulfill what the Lord had said through the prophet: “Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”).
 >

@@ -29,7 +29,7 @@ Writers use the term in several ways, and readers should notice which sense is i
 
 Many whole-Bible approaches present the Bible as a story in several stages, such as creation, fall, the calling of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), the coming of Christ, the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the new creation. The themes below are widely traced, though scholars differ on which are central and on how they are related.
 
-- **Promise and covenant.** God's promise to [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia") is a recurring reference point, and later biblical writers see it as the setting for what follows:
+- **Promise and covenant.** God's promise to [Abraham](/historical-figures-and-councils/abraham/) is a recurring reference point, and later biblical writers see it as the setting for what follows:
 
   > Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”
   >
