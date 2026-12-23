@@ -26,7 +26,7 @@ The [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") speak o
 >
 > Psalm 139:4 (BSB)
 
-In the second half of [Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia"), knowledge of the future marks the God of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") off from the idols, and it is joined to his power to do what he intends:
+In the second half of [Isaiah](https://en.wikipedia.org/wiki/Book_of_Isaiah "Isaiah on Wikipedia"), knowledge of the future marks the God of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") off from the idols, and it is joined to his power to do what he intends:
 
 > I declare the end from the beginning, and from ancient times what is still to come. I say, ‘My purpose will stand, and all My good pleasure I will accomplish.’
 >
@@ -38,7 +38,7 @@ Peter's sermon at Pentecost sets divine foreknowledge and human guilt side by si
 >
 > Acts 2:23 (BSB)
 
-Other passages speak as if God came to know something or changed his mind. When [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia") is ready to sacrifice [Isaac](https://en.wikipedia.org/wiki/Isaac "Isaac on Wikipedia"), he is told:
+Other passages speak as if God came to know something or changed his mind. When [Abraham](/historical-figures-and-councils/abraham/) is ready to sacrifice [Isaac](https://en.wikipedia.org/wiki/Isaac "Isaac on Wikipedia"), he is told:
 
 > “Do not lay a hand on the boy or do anything to him,” said the angel, “for now I know that you fear God, since you have not withheld your only son from me.”
 >

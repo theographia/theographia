@@ -908,5 +908,26 @@
 		"credit": "Tilman Riemenschneider; Cleveland Museum of Art",
 		"license": "CC0",
 		"source": "https://clevelandart.org/art/1946.82"
+	},
+	"THG-0588": {
+		"file": "thg-0588.jpg",
+		"caption": "Abraham welcomes the three visitors, painted in Venice in the 1750s.",
+		"credit": "Francesco Guardi; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1952.235.4"
+	},
+	"THG-0594": {
+		"file": "thg-0594.jpg",
+		"caption": "Isaiah with a scroll that bears his name, in copper and enamel, made for a shrine in northern Germany about 1170-80.",
+		"credit": "Unknown artist, Hildesheim; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1950.574.a"
+	},
+	"THG-0612": {
+		"file": "thg-0612.jpg",
+		"caption": "Justin as imagined in a Dutch print of the early eighteenth century, with an angel holding his First Apology. No likeness from his own time is known.",
+		"credit": "After Jan Goeree; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200224044"
 	}
 }

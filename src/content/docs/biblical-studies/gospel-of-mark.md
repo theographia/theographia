@@ -67,7 +67,7 @@ For Mark, no one can understand Jesus apart from his death.[^brown-nt] Each time
 >
 > Mark 10:45 (BSB)
 
-On the cross Jesus cries out in the words of Psalm 22, "My God, My God, why have You forsaken Me?" (Mark 15:34, BSB). After another loud cry he dies, and the curtain of the Temple is torn in two (15:37-38).
+On the cross Jesus cries out in the words of [Psalm 22](https://en.wikipedia.org/wiki/Psalm_22 "Psalm 22 on Wikipedia"), "My God, My God, why have You forsaken Me?" (Mark 15:34, BSB). After another loud cry he dies, and the curtain of the Temple is torn in two (15:37-38).
 
 ## Historical Context
 

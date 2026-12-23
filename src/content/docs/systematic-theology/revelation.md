@@ -46,7 +46,7 @@ Traditions interpret these passages differently. [Catholic](/denominations-and-t
 
 ### Special revelation
 
-Special revelation is God's self-disclosure to particular people at particular times, and it is the center of Christian teaching about how God is known. It includes events, such as the calling of [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia"), the exodus, and the exile; words spoken through prophets and teachers; and, above all, the person and work of Jesus Christ. The letter to the Hebrews presents the history of revelation as a movement from many partial communications to one given in the Son:
+Special revelation is God's self-disclosure to particular people at particular times, and it is the center of Christian teaching about how God is known. It includes events, such as the calling of [Abraham](/historical-figures-and-councils/abraham/), the exodus, and the exile; words spoken through prophets and teachers; and, above all, the person and work of Jesus Christ. The letter to the Hebrews presents the history of revelation as a movement from many partial communications to one given in the Son:
 
 > On many past occasions and in many different ways, God spoke to our fathers through the prophets. But in these last days He has spoken to us by His Son, whom He appointed heir of all things, and through whom He made the universe.
 >

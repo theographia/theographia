@@ -497,5 +497,31 @@
   "/historical-figures-and-councils/jerome/",
   "\\s+of\\b|\\s+[A-Z]\\w+",
   "(?:Saint|St\\.?) $"
+ ],
+ "Justin": [
+  "/historical-figures-and-councils/justin-martyr/",
+  "\\s+(?:I|II|the|[A-Z]\\w+)\\b",
+  "(?:Emperor|St\\.?|Saint) $"
+ ],
+ "Isaiah": [
+  "/historical-figures-and-councils/isaiah/",
+  "\\s+\\(?\\d|\\s+and\\s+[A-Z]\\w+\\s+\\d",
+  "(?:from|of) $",
+  [
+   "john-knox",
+   "arian-controversy",
+   "biblical-story-of-creation-fall-and-restoration",
+   "covenant-in-the-bible",
+   "old-testament-prophets",
+   "old-testament-hebrew-bible",
+   "gospel-of-luke",
+   "mary-mother-of-jesus",
+   "atonement",
+   "gospel-of-matthew",
+   "angels-and-demons",
+   "satan-and-spiritual-evil",
+   "divine-omniscience-and-foreknowledge",
+   "biblical-studies-scope-and-methods"
+  ]
  ]
 }

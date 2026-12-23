@@ -60,7 +60,7 @@ Christians have long discussed what the law of Moses means for them. Many [Prote
 
 ### Moses in Islam
 
-The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") tells the story of Moses many times. It says that God spoke with him directly, and it treats him as a prophet who was given a book.[^rodwell-koran] He is one of the messengers who, in [Muslim](https://en.wikipedia.org/wiki/Islam "Muslim on Wikipedia") belief, came before Muhammad.
+The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") tells the story of Moses many times. It says that God spoke with him directly, and it treats him as a prophet who was given a book.[^rodwell-koran] He is one of the messengers who, in [Muslim](https://en.wikipedia.org/wiki/Islam "Muslim on Wikipedia") belief, came before [Muhammad](https://en.wikipedia.org/wiki/Muhammad "Muhammad on Wikipedia").
 
 ## Historical Context
 

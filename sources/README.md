@@ -255,6 +255,14 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | hurtado-mark | Hurtado, Larry W. | *Mark* | Baker Books | 2011 | 9781441236586 | In Jonathan's Calibre library (epub). First published 1983, revised 1989. Introduction read in part. Read 2026-12-23. |
 | gallagher-canon-lists | Gallagher, Edmon L.; Meade, John D. | *The Biblical Canon Lists from Early Christianity: Texts and Analysis* | Oxford University Press | 2018 | 9780198792499 | In Jonathan's Calibre library (epub). Copyright page says 2017; the catalog date is January 2018. Section on Jerome read. Read 2026-12-23. |
 | fredriksen-augustine-jews | Fredriksen, Paula | *Augustine and the Jews* | Yale University Press | 2010 | 9780300166286 | In Jonathan's Calibre library (epub). First published 2008 by Doubleday. Passages on Jerome read. Read 2026-12-23. |
+| levenson-abraham | Levenson, Jon D. | *Inheriting Abraham* | Princeton University Press | 2012 | 9780691155692 | In Jonathan's Calibre library (epub). Introduction and chapters on the Aqedah, Paul and James, Islam and the Abrahamic idea read in part. Read 2026-12-23. |
+| middleton-abraham | Middleton, J. Richard | *Abraham's Silence* | Baker Academic | 2021 | 9780801098017 | In Jonathan's Calibre library (epub). Introduction and chapters on Genesis 18 and 22 read in part. Read 2026-12-23. |
+| sarna-genesis | Sarna, Nahum M. | *Genesis* | Jewish Publication Society | 1989 | 9780827603264 | In Jonathan's Calibre library (epub). JPS Torah Commentary. Comments on Genesis 11-22 read in part. Read 2026-12-23. |
+| longman-genesis | Longman, Tremper, III | *Genesis* | Zondervan | 2016 | 9780310496083 | In Jonathan's Calibre library (epub). Story of God commentary; ISBN of the epub. Passages on the date of Abraham read. Read 2026-12-23. |
+| mcconville-isaiah | McConville, J. Gordon | *Isaiah* | Baker Academic | 2023 | 9781493436767 | In Jonathan's Calibre library (epub). Baker Commentary on the Old Testament; ISBN of the epub. Introduction and notes on chapters 22 and 36 read in part. Read 2026-12-23. |
+| oswalt-isaiah | Oswalt, John N. | *The Book of Isaiah, Chapters 1-39* | Eerdmans | 1986 | 9780802825292 | In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. Introduction read in part. Read 2026-12-23. |
+| hahn-isaiah | Hahn, Scott; Mitch, Curtis | *Isaiah* | Ignatius Press | 2019 | 9781621641070 | In Jonathan's Calibre library (epub). Ignatius Catholic Study Bible. Introduction read in part. Read 2026-12-23. |
+| witherington-isaiah | Witherington, Ben, III | *Isaiah Old and New* | Fortress Press | 2017 | 9781506420554 | In Jonathan's Calibre library (epub). Comment on Isaiah 7 read in part. Read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -868,3 +876,12 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | jerome-vigilantius | Jerome | Against Vigilantius (New Advent) | https://www.newadvent.org/fathers/3010.htm | Read in part. Read 2026-12-23. |
 | augustine-letter-71 | Augustine of Hippo | Letter 71, to Jerome (New Advent) | https://www.newadvent.org/fathers/1102071.htm | Read. Read 2026-12-23. |
 | cathen-jerome | Saltet, Louis | St. Jerome (The Catholic Encyclopedia, vol. 8, 1910; New Advent) | https://www.newadvent.org/cathen/08341a.htm | Early twentieth-century Catholic account; read. Read 2026-12-23. |
+| justin-dialogue-1 | Justin Martyr | Dialogue with Trypho, chapters 1-9 (New Advent) | https://www.newadvent.org/fathers/01281.htm | Passages cited read. Read 2026-12-23. |
+| justin-dialogue-2 | Justin Martyr | Dialogue with Trypho, chapters 10-30 (New Advent) | https://www.newadvent.org/fathers/01282.htm | Passages cited read. Read 2026-12-23. |
+| justin-dialogue-3 | Justin Martyr | Dialogue with Trypho, chapters 31-47 (New Advent) | https://www.newadvent.org/fathers/01283.htm | Passages cited read. Read 2026-12-23. |
+| justin-dialogue-5 | Justin Martyr | Dialogue with Trypho, chapters 55-68 (New Advent) | https://www.newadvent.org/fathers/01285.htm | Passages cited read. Read 2026-12-23. |
+| justin-dialogue-6 | Justin Martyr | Dialogue with Trypho, chapters 69-88 (New Advent) | https://www.newadvent.org/fathers/01286.htm | Passages cited read. Read 2026-12-23. |
+| justin-dialogue-7 | Justin Martyr | Dialogue with Trypho, chapters 89-108 (New Advent) | https://www.newadvent.org/fathers/01287.htm | Passages cited read. Read 2026-12-23. |
+| justin-dialogue-9 | Justin Martyr | Dialogue with Trypho, chapters 125-142 (New Advent) | https://www.newadvent.org/fathers/01289.htm | Passages cited read. Read 2026-12-23. |
+| justin-martyrdom | Anonymous | The Martyrdom of Justin (New Advent) | https://www.newadvent.org/fathers/0133.htm | Read. Read 2026-12-23. |
+| jewish-enc-isaiah | Hirsch, Emil G.; Cheyne, Thomas Kelly; and others | Isaiah (The Jewish Encyclopedia) | https://www.jewishencyclopedia.com/articles/8235-isaiah | Read in part. Read 2026-12-23. |

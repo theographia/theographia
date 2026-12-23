@@ -7770,5 +7770,166 @@
 		"year": "2010",
 		"isbn": "9780300166286",
 		"note": "In Jonathan's Calibre library (epub). First published 2008 by Doubleday. Passages on Jerome read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-1",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 1-9 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01281.htm",
+		"expect": "Corinthus the Socratic",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-2",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 10-30 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01282.htm",
+		"expect": "separated from other nations",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-3",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 31-47 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01283.htm",
+		"expect": "Malachi",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-5",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 55-68 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01285.htm",
+		"expect": "from the bush",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-6",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 69-88 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01286.htm",
+		"expect": "thousand years",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-7",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 89-108 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01287.htm",
+		"expect": "They pierced my hands and my feet",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-dialogue-9",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Dialogue with Trypho, chapters 125-142 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/01289.htm",
+		"expect": "Trypho",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "justin-martyrdom",
+		"kind": "online",
+		"who": "Anonymous",
+		"title": "The Martyrdom of Justin (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0133.htm",
+		"expect": "Timiotinian",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "jewish-enc-isaiah",
+		"kind": "online",
+		"who": "Hirsch, Emil G.; Cheyne, Thomas Kelly; and others",
+		"title": "Isaiah (The Jewish Encyclopedia)",
+		"url": "https://www.jewishencyclopedia.com/articles/8235-isaiah",
+		"expect": "Amaziah",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "levenson-abraham",
+		"kind": "book",
+		"who": "Levenson, Jon D.",
+		"title": "Inheriting Abraham",
+		"publisher": "Princeton University Press",
+		"year": "2012",
+		"isbn": "9780691155692",
+		"note": "In Jonathan's Calibre library (epub). Introduction and chapters on the Aqedah, Paul and James, Islam and the Abrahamic idea read in part. Read 2026-12-23."
+	},
+	{
+		"id": "middleton-abraham",
+		"kind": "book",
+		"who": "Middleton, J. Richard",
+		"title": "Abraham's Silence",
+		"publisher": "Baker Academic",
+		"year": "2021",
+		"isbn": "9780801098017",
+		"note": "In Jonathan's Calibre library (epub). Introduction and chapters on Genesis 18 and 22 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "sarna-genesis",
+		"kind": "book",
+		"who": "Sarna, Nahum M.",
+		"title": "Genesis",
+		"publisher": "Jewish Publication Society",
+		"year": "1989",
+		"isbn": "9780827603264",
+		"note": "In Jonathan's Calibre library (epub). JPS Torah Commentary. Comments on Genesis 11-22 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "longman-genesis",
+		"kind": "book",
+		"who": "Longman, Tremper, III",
+		"title": "Genesis",
+		"publisher": "Zondervan",
+		"year": "2016",
+		"isbn": "9780310496083",
+		"note": "In Jonathan's Calibre library (epub). Story of God commentary; ISBN of the epub. Passages on the date of Abraham read. Read 2026-12-23."
+	},
+	{
+		"id": "mcconville-isaiah",
+		"kind": "book",
+		"who": "McConville, J. Gordon",
+		"title": "Isaiah",
+		"publisher": "Baker Academic",
+		"year": "2023",
+		"isbn": "9781493436767",
+		"note": "In Jonathan's Calibre library (epub). Baker Commentary on the Old Testament; ISBN of the epub. Introduction and notes on chapters 22 and 36 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "oswalt-isaiah",
+		"kind": "book",
+		"who": "Oswalt, John N.",
+		"title": "The Book of Isaiah, Chapters 1-39",
+		"publisher": "Eerdmans",
+		"year": "1986",
+		"isbn": "9780802825292",
+		"note": "In Jonathan's Calibre library (epub). New International Commentary on the Old Testament. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "hahn-isaiah",
+		"kind": "book",
+		"who": "Hahn, Scott; Mitch, Curtis",
+		"title": "Isaiah",
+		"publisher": "Ignatius Press",
+		"year": "2019",
+		"isbn": "9781621641070",
+		"note": "In Jonathan's Calibre library (epub). Ignatius Catholic Study Bible. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "witherington-isaiah",
+		"kind": "book",
+		"who": "Witherington, Ben, III",
+		"title": "Isaiah Old and New",
+		"publisher": "Fortress Press",
+		"year": "2017",
+		"isbn": "9781506420554",
+		"note": "In Jonathan's Calibre library (epub). Comment on Isaiah 7 read in part. Read 2026-12-23."
 	}
 ]

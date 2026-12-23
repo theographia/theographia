@@ -4465,7 +4465,7 @@
 	{
 		"term": "Patriarchs (Genesis)",
 		"definition": "Abraham, Isaac and Jacob, the ancestors of Israel in Genesis, together with their families. The word is also used, in a different sense, for senior bishops in some churches.",
-		"article": "Old Testament (Hebrew Bible)",
+		"article": "Abraham",
 		"match": [
 			"the patriarchs"
 		]
@@ -6877,7 +6877,7 @@
 	{
 		"term": "Remnant",
 		"definition": "The faithful few who remain after judgment or exile, a frequent theme in the prophets.",
-		"article": "Old Testament Prophets",
+		"article": "Isaiah",
 		"match": [
 			"remnant"
 		]
@@ -6994,7 +6994,7 @@
 	{
 		"term": "Apologist",
 		"definition": "A writer who defends the faith, especially one of the Christians of the second and early third centuries who explained their faith to outsiders.",
-		"article": "Early Christianity (First–Third Centuries)",
+		"article": "Justin Martyr",
 		"match": [
 			"apologist",
 			"apologists"
@@ -9154,6 +9154,69 @@
 		"match": [
 			"fallen angel",
 			"fallen angels"
+		]
+	},
+	{
+		"term": "Binding of Isaac",
+		"definition": "The story in Genesis 22, in which God tests Abraham by telling him to sacrifice his son and then stops him. In Hebrew it is called the Akedah.",
+		"article": "Abraham",
+		"match": [
+			"binding of Isaac",
+			"Akedah",
+			"Aqedah"
+		]
+	},
+	{
+		"term": "Abrahamic religions",
+		"definition": "A modern name for Judaism, Christianity and Islam, which all look back to Abraham. Some smaller faiths are often included.",
+		"article": "Abraham",
+		"match": [
+			"Abrahamic religions",
+			"Abrahamic faiths"
+		]
+	},
+	{
+		"term": "Immanuel",
+		"definition": "A Hebrew name that means \"God with us,\" given to a child in Isaiah 7:14. The Gospel of Matthew applies it to Jesus.",
+		"article": "Isaiah",
+		"match": [
+			"Immanuel",
+			"Emmanuel"
+		]
+	},
+	{
+		"term": "Holy One of Israel",
+		"definition": "A title for God that is used often in the book of Isaiah and rarely elsewhere in the Bible.",
+		"article": "Isaiah",
+		"match": [
+			"Holy One of Israel"
+		]
+	},
+	{
+		"term": "Second Isaiah",
+		"definition": "The name that many scholars give to the unknown prophet of the exile who, in their view, composed Isaiah 40-55. He is also called Deutero-Isaiah.",
+		"article": "Isaiah",
+		"match": [
+			"Second Isaiah",
+			"Deutero-Isaiah"
+		]
+	},
+	{
+		"term": "Seed of the Word",
+		"definition": "Justin Martyr's idea that every person has a share in the Word (Logos), so that truth can be found among people who never heard of Christ. The Greek phrase is logos spermatikos.",
+		"article": "Justin Martyr",
+		"match": [
+			"seed of the Word",
+			"seeds of the Word",
+			"logos spermatikos"
+		]
+	},
+	{
+		"term": "Memoirs of the apostles",
+		"definition": "Justin Martyr's name for the writings about Jesus that were read in Sunday worship. He says that they were also called Gospels.",
+		"article": "Justin Martyr",
+		"match": [
+			"memoirs of the apostles"
 		]
 	}
 ]
