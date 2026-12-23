@@ -240,7 +240,7 @@
  "Andreas Karlstadt": {
   "title": "Andreas Karlstadt",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Andrew Fuller": {
   "title": "Andrew Fuller",
@@ -525,7 +525,7 @@
   "title": "B. B. Warfield",
   "priority": 1,
   "planned": "THG-0708",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Babai the Great": {
   "title": "Babai the Great",
@@ -591,7 +591,7 @@
   "title": "Bartolomé de las Casas",
   "priority": 1,
   "planned": "THG-0679",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Barton W. Stone": {
   "title": "Barton W. Stone",
@@ -664,7 +664,7 @@
   "title": "B. B. Warfield",
   "priority": 1,
   "planned": "THG-0708",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Berea": {
   "title": "Veria",
@@ -908,7 +908,7 @@
  "Cardinal Cajetan": {
   "title": "Thomas Cajetan",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Cardinal Humbert": {
   "title": "Humbert of Silva Candida",
@@ -933,7 +933,7 @@
  "Caspar Schwenckfeld": {
   "title": "Caspar Schwenckfeld",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Catechism of the Catholic Church": {
   "title": "Catechism of the Catholic Church",
@@ -1254,7 +1254,10 @@
   "title": "Constantinople",
   "priority": 2,
   "checked": "2026-12-22",
-  "before": "Nicaea(?:,| and|, and) $"
+  "before": "Nicaea(?:,| and|, and) $",
+  "by_article": {
+   "oriental-orthodox-churches": ""
+  }
  },
  "Constantius": {
   "title": "Constantius II",
@@ -1265,7 +1268,7 @@
   "title": "Coptic Orthodox Church",
   "priority": 1,
   "planned": "THG-0513",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Copts": {
   "title": "Copts",
@@ -1911,15 +1914,10 @@
  "Faustus Socinus": {
   "title": "Fausto Sozzini",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Felix Manz": {
   "title": "Felix Manz",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "feminism": {
-  "title": "Feminism",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -1996,7 +1994,7 @@
  "Forty-Two Articles": {
   "title": "Thirty-nine Articles",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Fourth Crusade": {
   "title": "Fourth Crusade",
@@ -2753,7 +2751,7 @@
  "James Ussher": {
   "title": "James Ussher",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "James VI": {
   "title": "James VI and I",
@@ -2768,12 +2766,12 @@
  "Jan Matthys": {
   "title": "Jan Matthys",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Jan van Leiden": {
   "title": "John of Leiden",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Japan": {
   "title": "Japan",
@@ -2866,7 +2864,7 @@
  "Johannes Oecolampadius": {
   "title": "Johannes Oecolampadius",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "John Barclay": {
   "title": "John M. G. Barclay",
@@ -3135,7 +3133,7 @@
  "Karlstadt": {
   "title": "Andreas Karlstadt",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Katharina von Bora": {
   "title": "Katharina von Bora",
@@ -3174,16 +3172,6 @@
  },
  "Kingdom of Judah": {
   "title": "Kingdom of Judah",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "Koine": {
-  "title": "Koine Greek",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "Koine Greek": {
-  "title": "Koine Greek",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -3318,7 +3306,7 @@
  "Limmat": {
   "title": "Limmat",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Lincoln College": {
   "title": "Lincoln College, Oxford",
@@ -4056,7 +4044,7 @@
  "Oliver Cromwell": {
   "title": "Oliver Cromwell",
   "priority": 2,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Olney": {
   "title": "Olney, Buckinghamshire",
@@ -4688,7 +4676,7 @@
   "title": "Quakers",
   "priority": 1,
   "planned": "THG-0544",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Rabbula": {
   "title": "Rabbula",
@@ -4697,11 +4685,6 @@
  },
  "Racovian Catechism": {
   "title": "Racovian Catechism",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "rationalism": {
-  "title": "Rationalism",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -4840,7 +4823,7 @@
  "Robert Bellarmine": {
   "title": "Robert Bellarmine",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Robert Lowth": {
   "title": "Robert Lowth",
@@ -4919,7 +4902,7 @@
   "title": "Russian Orthodox Church",
   "priority": 1,
   "planned": "THG-0511",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Russian Revolution": {
   "title": "Russian Revolution",
@@ -4998,7 +4981,7 @@
  "Saxony": {
   "title": "Electorate of Saxony",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Scandinavia": {
   "title": "Scandinavia",
@@ -5019,7 +5002,7 @@
   "title": "Scholasticism",
   "priority": 1,
   "planned": "THG-0273",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Scofield Reference Bible": {
   "title": "Scofield Reference Bible",
@@ -5082,7 +5065,7 @@
  "Second Helvetic Confession": {
   "title": "Helvetic Confessions",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Second Temple Judaism": {
   "title": "Second Temple Judaism",
@@ -5222,11 +5205,6 @@
  },
  "Sirmium": {
   "title": "Sirmium",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "slave trade": {
-  "title": "Atlantic slave trade",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -5563,7 +5541,7 @@
   "title": "Thirty-nine Articles",
   "priority": 1,
   "planned": "THG-0037",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Thomas Aquinas": {
   "title": "Thomas Aquinas",
@@ -5585,7 +5563,7 @@
   "title": "Thomas Cranmer",
   "priority": 1,
   "planned": "THG-0666",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Thomas Cromwell": {
   "title": "Thomas Cromwell",
@@ -5615,7 +5593,7 @@
  "Thomas Müntzer": {
   "title": "Thomas Müntzer",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Thrace": {
   "title": "Thrace",
@@ -5660,7 +5638,7 @@
  "Toleration Act": {
   "title": "Toleration Act 1688",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Topeka": {
   "title": "Topeka, Kansas",
@@ -6053,5 +6031,930 @@
   "priority": 1,
   "planned": "THG-0662",
   "checked": "2026-12-22"
+ },
+ "Albrecht of Mainz": {
+  "title": "Albert of Brandenburg",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Acacius of Caesarea": {
+  "title": "Acacius of Caesarea",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Act of Toleration": {
+  "title": "Toleration Act 1688",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Acts of Union": {
+  "title": "Acts of Union 1800",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "by_article": {
+   "english-reformation": "Laws in Wales Acts 1535 and 1542"
+  }
+ },
+ "Aberdeen": {
+  "title": "Aberdeen",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Adrianople": {
+  "title": "Edirne",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "African Methodist Episcopal Zion Church": {
+  "title": "African Methodist Episcopal Zion Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Alexander Mack": {
+  "title": "Alexander Mack",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Alogi": {
+  "title": "Alogi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Alopen": {
+  "title": "Alopen",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "American Lutheran Church": {
+  "title": "American Lutheran Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Andreas Bodenstein": {
+  "title": "Andreas Karlstadt",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Anglican Consultative Council": {
+  "title": "Anglican Consultative Council",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Anglican Church of Canada": {
+  "title": "Anglican Church of Canada",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ann Judson": {
+  "title": "Ann Hasseltine Judson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Archbishop of Canterbury": {
+  "title": "Archbishop of Canterbury",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Armagh": {
+  "title": "Armagh",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Association of Evangelical Lutheran Churches": {
+  "title": "Association of Evangelical Lutheran Churches",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Baptist Missionary Society": {
+  "title": "BMS World Mission",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Beachy Amish": {
+  "title": "Beachy Amish",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Belhar Confession": {
+  "title": "Belhar Confession",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bellarmine": {
+  "title": "Robert Bellarmine",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bernd Rothmann": {
+  "title": "Bernhard Rothmann",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Book of Confessions": {
+  "title": "Book of Confessions",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Brescia": {
+  "title": "Brescia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "British Isles": {
+  "title": "British Isles",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "British Orthodox Church": {
+  "title": "British Orthodox Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cajetan": {
+  "title": "Thomas Cajetan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cane Ridge": {
+  "title": "Cane Ridge Revival",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Francisco Jiménez de Cisneros": {
+  "title": "Francisco Jiménez de Cisneros",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jacopo Sadoleto": {
+  "title": "Jacopo Sadoleto",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Chaldean Catholic Church": {
+  "title": "Chaldean Catholic Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Chicago Statement": {
+  "title": "Chicago Statement on Biblical Inerrancy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Christian Methodist Episcopal Church": {
+  "title": "Christian Methodist Episcopal Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Colenso": {
+  "title": "John Colenso",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Colored Methodist Episcopal Church": {
+  "title": "Christian Methodist Episcopal Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Common Christological Declaration": {
+  "title": "Common Christological Declaration Between the Catholic Church and the Assyrian Church of the East",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Company of Pastors": {
+  "title": "Company of Pastors",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Confucius": {
+  "title": "Confucius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cooperative Baptist Fellowship": {
+  "title": "Cooperative Baptist Fellowship",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Coptic Orthodox Church of Alexandria": {
+  "title": "Coptic Orthodox Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Coverdale's Bible": {
+  "title": "Coverdale Bible",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Daniel Featley": {
+  "title": "Daniel Featley",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cromwell": {
+  "title": "Oliver Cromwell",
+  "priority": 1,
+  "by_article": {
+   "english-reformation": ""
+  },
+  "before": "Thomas $",
+  "checked": "2026-12-23"
+ },
+ "Cranmer": {
+  "title": "Thomas Cranmer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Denmark-Norway": {
+  "title": "Denmark–Norway",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Directory for Public Worship": {
+  "title": "Directory for Public Worship",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dordrecht Confession": {
+  "title": "Dordrecht Confession of Faith",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dormition of Mary": {
+  "title": "Dormition of the Mother of God",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dositheus of Jerusalem": {
+  "title": "Dositheus II of Jerusalem",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dutch Reformed Church": {
+  "title": "Dutch Reformed Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dutch Reformed Mission Church": {
+  "title": "Uniting Reformed Church in Southern Africa",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "East Indies": {
+  "title": "East Indies",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ecumenical Patriarchate of Constantinople": {
+  "title": "Ecumenical Patriarchate of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ecumenical Patriarchate": {
+  "title": "Ecumenical Patriarchate of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Edmund Campion": {
+  "title": "Edmund Campion",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Edward Harold Browne": {
+  "title": "Harold Browne",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Edward Reynolds": {
+  "title": "Edward Reynolds",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Electoral Saxony": {
+  "title": "Electorate of Saxony",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eudoxius of Antioch": {
+  "title": "Eudoxius of Antioch",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eunomius": {
+  "title": "Eunomius of Cyzicus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Evangelical United Brethren": {
+  "title": "Evangelical United Brethren Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "First Helvetic Confession": {
+  "title": "Helvetic Confessions",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "First London Confession": {
+  "title": "Confession of Faith (1644)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Francis Bacon": {
+  "title": "Francis Bacon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Franz von Waldeck": {
+  "title": "Franz von Waldeck",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Fausto Sozzini": {
+  "title": "Fausto Sozzini",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Free Methodist Church": {
+  "title": "Free Methodist Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "French Confession": {
+  "title": "French Confession of Faith",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "GAFCON": {
+  "title": "Global Anglican Communion",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gasparo Contarini": {
+  "title": "Gasparo Contarini",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Genevan Academy": {
+  "title": "University of Geneva",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Genevan Psalter": {
+  "title": "Genevan Psalter",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Georg Blaurock": {
+  "title": "George Blaurock",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "George Huntston Williams": {
+  "title": "George Huntston Williams",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Germantown": {
+  "title": "Germantown, Philadelphia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gian Pietro Carafa": {
+  "title": "Pope Paul IV",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Global Anglican Future Conference": {
+  "title": "Global Anglican Communion",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Great Minster": {
+  "title": "Grossmünster",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hampton Court": {
+  "title": "Hampton Court Conference",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hans Denck": {
+  "title": "Hans Denck",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hutterites": {
+  "title": "Hutterites",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hutterite": {
+  "title": "Hutterites",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Idelette de Bure": {
+  "title": "Idelette Calvin",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Innsbruck": {
+  "title": "Innsbruck",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "J. J. Scarisbrick": {
+  "title": "Jack Scarisbrick",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "James Stayer": {
+  "title": "James M. Stayer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jan Matthijszoon": {
+  "title": "Jan Matthys",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jan Beukels": {
+  "title": "John of Leiden",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jeremias II": {
+  "title": "Jeremias II of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jérôme Bolsec": {
+  "title": "Jérôme-Hermès Bolsec",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jerusalem Chamber": {
+  "title": "Jerusalem Chamber",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Clarke": {
+  "title": "John Clarke (Baptist minister)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John of Leiden": {
+  "title": "John of Leiden",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Krefeld": {
+  "title": "Krefeld",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lancashire": {
+  "title": "Lancashire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Las Casas": {
+  "title": "Bartolomé de las Casas",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Leon Morris": {
+  "title": "Leon Morris",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lexington": {
+  "title": "Lexington, Kentucky",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Leuenberg Agreement": {
+  "title": "Communion of Protestant Churches in Europe",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Limmat River": {
+  "title": "Limmat",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ludwig Hätzer": {
+  "title": "Ludwig Haetzer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lund": {
+  "title": "Lund",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Maronite Church": {
+  "title": "Maronite Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Martyrs Mirror": {
+  "title": "Martyrs Mirror",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mennonite Central Committee": {
+  "title": "Mennonite Central Committee",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Methodist Protestant Church": {
+  "title": "Methodist Protestant Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Moscow Patriarchate": {
+  "title": "Russian Orthodox Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Müntzer": {
+  "title": "Thomas Müntzer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "National Baptist Convention": {
+  "title": "National Baptist Convention, USA",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ne Temere": {
+  "title": "Ne Temere",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Newport": {
+  "title": "Newport, Rhode Island",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nicholas Bacon": {
+  "title": "Nicholas Bacon (Lord Keeper)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Oecolampadius": {
+  "title": "Johannes Oecolampadius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Old Lutherans": {
+  "title": "Old Lutherans",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "New Order Amish": {
+  "title": "New Order Amish",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Oratory of Divine Love": {
+  "title": "Oratory of Divine Love",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Orthodox Church of Ukraine": {
+  "title": "Orthodox Church of Ukraine",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Orthodox Presbyterian Church": {
+  "title": "Orthodox Presbyterian Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Oswald Bayer": {
+  "title": "Oswald Bayer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pamplona": {
+  "title": "Pamplona",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Peter Moghila": {
+  "title": "Petro Mohyla",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pilgrimage of Grace": {
+  "title": "Pilgrimage of Grace",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Poland-Lithuania": {
+  "title": "Polish–Lithuanian Commonwealth",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Polish Brethren": {
+  "title": "Polish Brethren",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Primates' Meeting": {
+  "title": "Primates in the Anglican Communion",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Primitive Baptists": {
+  "title": "Primitive Baptists",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Progressive National Baptist Convention": {
+  "title": "Progressive National Baptist Convention",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "R. H. Tawney": {
+  "title": "R. H. Tawney",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ranters": {
+  "title": "Ranters",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Regnans in Excelsis": {
+  "title": "Regnans in Excelsis",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Richard Muller": {
+  "title": "Richard Muller (theologian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rottenburg": {
+  "title": "Rottenburg am Neckar",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rotterdam": {
+  "title": "Rotterdam",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Russian Mennonites": {
+  "title": "Russian Mennonites",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sabellius": {
+  "title": "Sabellius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Saint Thomas Christians": {
+  "title": "Saint Thomas Christians",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Schleitheim Confession": {
+  "title": "Schleitheim Confession",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Schleitheim Articles": {
+  "title": "Schleitheim Confession",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Savoy Declaration": {
+  "title": "Savoy Declaration",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Schaffhausen": {
+  "title": "Schaffhausen",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Schwenckfeld": {
+  "title": "Caspar Schwenckfeld",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Scottish Episcopal Church": {
+  "title": "Scottish Episcopal Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Second Council of Lyons": {
+  "title": "Second Council of Lyon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Second London Confession": {
+  "title": "Confession of Faith (1689)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Secundus of Ptolemais": {
+  "title": "Secundus of Ptolemais",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Seleucia": {
+  "title": "Seleucia",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "by_article": {
+   "arian-controversy": "Council of Seleucia"
+  }
+ },
+ "Simele": {
+  "title": "Simele massacre",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Smectymnuus": {
+  "title": "Smectymnuus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Southern Baptist Theological Seminary": {
+  "title": "Southern Baptist Theological Seminary",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Springfield Presbytery": {
+  "title": "Springfield Presbytery",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "St Margaret's Church": {
+  "title": "St Margaret's, Westminster",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Stuttgart Declaration of Guilt": {
+  "title": "Stuttgart Declaration of Guilt",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Society of Friends": {
+  "title": "Quakers",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Swiss Brethren": {
+  "title": "Swiss Brethren",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Synod of Laodicea": {
+  "title": "Council of Laodicea",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syro-Malabar Catholic Church": {
+  "title": "Syro-Malabar Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syro-Malabar Church": {
+  "title": "Syro-Malabar Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tametsi": {
+  "title": "Tametsi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ten Articles": {
+  "title": "Thirty-nine Articles",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "The Watchtower": {
+  "title": "The Watchtower",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Theognis": {
+  "title": "Theognis of Nicaea",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Third Council of Toledo": {
+  "title": "Third Council of Toledo",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Three Forms of Unity": {
+  "title": "Three Forms of Unity",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Timothy I": {
+  "title": "Timothy I of Seleucia-Ctesiphon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Triumph of Orthodoxy": {
+  "title": "Feast of Orthodoxy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tuomo Mannermaa": {
+  "title": "Tuomo Mannermaa",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ukrainian Greek Catholic Church": {
+  "title": "Ukrainian Greek Catholic Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ussher": {
+  "title": "James Ussher",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Vincent of Lerins": {
+  "title": "Vincent of Lérins",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Vincent of Lérins": {
+  "title": "Vincent of Lérins",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Warfield": {
+  "title": "B. B. Warfield",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Welsh Bible": {
+  "title": "Bible translations into Welsh",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wesleyan Methodist Connection": {
+  "title": "Wesleyan Methodist Church (United States)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "West Friesland": {
+  "title": "West Friesland (region)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wilhelm Lütgert": {
+  "title": "Wilhelm Lütgert",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Allen": {
+  "title": "William Allen (cardinal)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Cecil": {
+  "title": "William Cecil, 1st Baron Burghley",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Windsor Report": {
+  "title": "Windsor Report",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "World Alliance of Reformed Churches": {
+  "title": "World Alliance of Reformed Churches",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Yahbalaha III": {
+  "title": "Yahballaha III",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Council of Tyre": {
+  "title": "First Synod of Tyre",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Diet of Transylvania": {
+  "title": "Transylvanian Diet",
+  "priority": 1,
+  "checked": "2026-12-23"
  }
 }

@@ -6,7 +6,7 @@ If anything below cannot be done, STOP, leave the repo untouched on `main`, and 
 
 ## 0. Start
 1. Attach the repo with push access (`add_repo`, owner `theographia`, repo `theographia`, access `push`), clone it, register it.
-2. Read the project doc `claude/theographia-status-and-plan.md` (Projects tool) for the current state and decisions. Read the project instructions too.
+2. Read the project doc `claude/current-status.md` (Projects tool) for the current state and decisions. Read the project instructions too.
 3. `git checkout main`, sync, then `git checkout -b batch-NN-short-name`.
 4. Confirm the Bible connector works (fetch John 3:16 with `get_verse`, translation BSB). If it does not, STOP: never quote Scripture from memory.
 5. Make a task list. Say in one line which reading you took if anything was ambiguous.
@@ -17,7 +17,7 @@ If anything below cannot be done, STOP, leave the repo untouched on `main`, and 
 Folder: the script prints it. Theology & Doctrine goes to `systematic-theology`, except apologetics, philosophy of religion, natural theology, faith and reason and the problem of evil, which go to `apologetics-and-philosophy`.
 
 ## 2. Research (Gate B)
-- **Source rule (Jonathan, 2026-12-22; applies to every new footnote and overrides anything below that conflicts):** cite only (a) anything whose supporting text you can open and verify yourself from an official or authoritative source (public-domain works, official church and institution pages, publisher or journal pages), or (b) books in Jonathan's own libraries (Calibre, Google Drive, Logos, or files he attaches), and then only after reading the relevant passage there. Do not add any other copyrighted book, even if it is already in the register. His Calibre library is readable in any session, scheduled runs included, through the Google Drive connector (folder "Calibre Library"; the folder id and search tips are in `claude/theographia-status-and-plan.md`). If Drive is unavailable, use only (a) and say so in the PR.
+- **Source rule (Jonathan, 2026-12-22; applies to every new footnote and overrides anything below that conflicts):** cite only (a) anything whose supporting text you can open and verify yourself from an official or authoritative source (public-domain works, official church and institution pages, publisher or journal pages), or (b) books in Jonathan's own libraries (Calibre, Google Drive, Logos, or files he attaches), and then only after reading the relevant passage there. Do not add any other copyrighted book, even if it is already in the register. His Calibre library is readable in any session, scheduled runs included, through the Google Drive connector (folder "Calibre Library"; the folder id and search tips are in `claude/current-status.md`). If Drive is unavailable, use only (a) and say so in the PR.
 - Cite ONLY works in `sources/register.json` (see `sources/README.md`). To add a work: verify the ISBN in Open Library (title, publisher, year must match), add it to `register.json`, run `node scripts/check-citations.mjs`, regenerate the table with `--table`. Never guess a year, edition, publisher or locator. Cite works, not chapters or pages.
 - Online primary texts: CCEL, Vatican, Fordham. The Christian Open Library connector's `check_quote` can verify a quotation word for word. Quote a non-Scripture source only if verified that way (or from the text itself); otherwise paraphrase.
 - Keep claims at the level of the sources. Consensus claims plainly; contested claims tied to a named scholar or tradition.
@@ -97,7 +97,7 @@ Fix what you find, then re-run section 4. Check that every note id used has a de
 4. Merge only if all of section 4 and 5 passed: `gh api -X PUT repos/theographia/theographia/pulls/N/merge -f merge_method=merge -f commit_title="Merge pull request #N from theographia/<branch>"`. If anything failed and cannot be fixed, do NOT merge; leave the PR open and say why.
 
 ## 7. Finish
-- Update `claude/theographia-status-and-plan.md` (Projects tool, `edits`): batch merged, PR number, articles, how many are live, anything flagged as sensitive or unverified. Keep it short.
+- Update `claude/current-status.md` (Projects tool, `edits`): batch merged, PR number, articles, how many are live, anything flagged as sensitive or unverified. Keep it short.
 - Final message: the 5 titles, PR number and merged or not, anything that needs Jonathan's attention. Two or three plain sentences.
 
 ## Never
