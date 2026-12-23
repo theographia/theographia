@@ -47,7 +47,7 @@
 		"publisher": "Oxford University Press",
 		"year": "1997",
 		"isbn": "9780198269540",
-		"note": "The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987."
+		"note": "The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987. In Jonathan's Calibre library ((c) 1987 text); passages read 2026-12-23: Justin, Gaius and the Alogi, Irenaeus, Eusebius, Athanasius 367, Laodicea, the Peshitta, the Trullan Synod, Luther's prefaces, criteria of canonicity."
 	},
 	{
 		"id": "metzger-text",
@@ -77,7 +77,8 @@
 		"edition": "4th ed.",
 		"publisher": "Zondervan",
 		"year": "2014",
-		"isbn": "9780310517832"
+		"isbn": "9780310517832",
+		"note": "In Jonathan's Calibre library (4th ed. ebook); passages on exegesis and the author's original intent read 2026-12-23."
 	},
 	{
 		"id": "thiselton-hermeneutics",
@@ -116,7 +117,7 @@
 		"publisher": "Baker Academic",
 		"year": "2003",
 		"isbn": "9780801026553",
-		"note": "Four volumes, edited by John Bolt, volume 1 shown (Prolegomena). Other volumes not yet verified."
+		"note": "Four volumes, edited by John Bolt, volume 1 shown (Prolegomena). Other volumes not yet verified. In Jonathan's Calibre library (ebook 2015); chapter on general revelation read in part 2026-12-23."
 	},
 	{
 		"id": "erickson-ct",
@@ -1193,7 +1194,7 @@
 		"publisher": "Baker Books",
 		"year": "2016",
 		"isbn": "9781493404858",
-		"note": "Used to check glossary definitions. Used in the Atonement article 2026-12-22."
+		"note": "Used to check glossary definitions. Used in the Atonement article 2026-12-22. Project copy; entries on general and special revelation, common grace, biblical, systematic and historical theology, exegesis and hermeneutics read 2026-12-23."
 	},
 	{
 		"id": "holman-concise-dict",
@@ -1203,7 +1204,7 @@
 		"publisher": "Holman Reference",
 		"year": "2011",
 		"isbn": "9780805495485",
-		"note": "Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference."
+		"note": "Used to check glossary definitions. The book states copyright dates of 1997, 2001, and 2010 and B&H Publishing Group; the catalog record for this printing names Holman Reference. Project copy; entries Revelation of God and Revelation of Jesus Christ read 2026-12-23."
 	},
 	{
 		"id": "hahn-catholic-dict",
@@ -1213,7 +1214,7 @@
 		"publisher": "Doubleday",
 		"year": "2009",
 		"isbn": "9780385512299",
-		"note": "Used to check glossary definitions."
+		"note": "Used to check glossary definitions. Project copy; entries Revelation (Book of), Biblical Criticism and Divino Afflante Spiritu read 2026-12-23."
 	},
 	{
 		"id": "jddj-pccu",
@@ -1916,7 +1917,7 @@
 		"publisher": "Doubleday",
 		"year": "1997",
 		"isbn": "9780385247672",
-		"note": "Anchor Bible Reference Library; ISBN verified in Open Library (OL998953M)."
+		"note": "Anchor Bible Reference Library; ISBN verified in Open Library (OL998953M). In Jonathan's Calibre library (ebook with a Yale University Press ISBN); passages read 2026-12-23: kinds of criticism, Greek manuscripts, history from the Ptolemies to Herod."
 	},
 	{
 		"id": "burridge-gospels",
@@ -5713,5 +5714,54 @@
 		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000806_dominus-iesus_en.html",
 		"expect": "Dominus",
 		"note": "Section 22 read 2026-12-23."
+	},
+	{
+		"id": "wills-apocrypha",
+		"kind": "book",
+		"who": "Wills, Lawrence M.",
+		"title": "Introduction to the Apocrypha: Jewish Books in Christian Bibles",
+		"publisher": "Yale University Press",
+		"year": "2021",
+		"isbn": "9780300248791",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23: introduction (canon, Septuagint, codices), Tobit, Judith, 1 and 2 Maccabees, Ben Sira, Wisdom, Baruch, Letter of Jeremiah."
+	},
+	{
+		"id": "bruce-canon",
+		"kind": "book",
+		"who": "Bruce, F. F.",
+		"title": "The Canon of Scripture",
+		"publisher": "InterVarsity Press",
+		"year": "1988",
+		"isbn": "9780830812585",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23: Jamnia, the Alexandrian canon, the early uncials, Jerome on Maccabees."
+	},
+	{
+		"id": "bartholomew-hermeneutics",
+		"kind": "book",
+		"who": "Bartholomew, Craig G.",
+		"title": "Introducing Biblical Hermeneutics: A Comprehensive Framework for Hearing God in Scripture",
+		"publisher": "Baker Academic",
+		"year": "2015",
+		"isbn": "9780801039775",
+		"note": "In Jonathan's Calibre library (ebook ISBN 9781441227751); passages read 2026-12-23: biblical theology, medieval fourfold sense, Dead Sea Scrolls, rise of historical criticism. An evangelical work."
+	},
+	{
+		"id": "dyrness-gdt",
+		"kind": "book",
+		"who": "Dyrness, William A., and Veli-Matti Kärkkäinen, eds.",
+		"title": "Global Dictionary of Theology",
+		"publisher": "IVP Academic",
+		"year": "2008",
+		"isbn": "9780830824540",
+		"note": "In Jonathan's Calibre library; entry Revelation and Scripture (Dulles's models of revelation) read 2026-12-23."
+	},
+	{
+		"id": "cathen-ecclesiasticus",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Ecclesiasticus",
+		"url": "https://www.newadvent.org/cathen/05263a.htm",
+		"expect": "Ecclesiasticus",
+		"note": "Read 2026-12-23 (via page fetch): prologue, 132 BC, Hebrew fragments."
 	}
 ]

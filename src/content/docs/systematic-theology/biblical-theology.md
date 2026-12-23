@@ -21,9 +21,9 @@ Biblical theology stands between the study of the biblical texts, described in [
 Writers use the term in several ways, and readers should notice which sense is intended.
 
 - **Historical-descriptive.** The study of the theology found in the biblical writings, arranged by author, book, or period, using historical methods. The aim is to say what these writers taught and meant, without imposing later categories.
-- **Whole-Bible or canonical.** The study of the theology of the whole Bible as a unified collection, tracing themes and the development of the story from [creation](/systematic-theology/creation/) to new creation. This is the more common sense among many Christian scholars and pastors.
+- **Whole-Bible or canonical.** The study of the theology of the whole Bible as a unified collection, tracing themes and the development of the story from [creation](/systematic-theology/creation/) to new creation. This sense is common among Christian scholars and pastors.
 - **Thematic.** The study of a single theme, such as covenant, kingdom, or temple, through the Bible.
-- **Distinguished from other fields.** It differs from *exegesis*, which interprets a particular passage, and from *systematic theology*, which organizes teaching by topic, such as the doctrine of God or the doctrine of [salvation](/systematic-theology/salvation-soteriology/), and states it for the present. It differs also from *historical theology*, which follows how doctrines developed after the Bible. The boundaries between these fields are not sharp, and each depends on the others.[^thiselton-hermeneutics]
+- **Distinguished from other fields.** It differs from *exegesis*, which interprets a particular passage, and from *systematic theology*, which organizes teaching by topic, such as the doctrine of God or the doctrine of [salvation](/systematic-theology/salvation-soteriology/), and states it for the present. It differs also from *historical theology*, which follows how doctrines developed after the Bible. These fields work together, and none stands alone.[^allison-baker-dict]
 
 ### The story and its themes
 
@@ -60,11 +60,11 @@ Christian biblical theology must say how the two Testaments are related. Several
 >
 > Matthew 5:17 (BSB)
 
-Christians differ on what this fulfillment means for the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"), for Israel, and for the church, and Jewish readers do not read the Hebrew Scriptures in this way. A responsible biblical theology states that the Old Testament has its own integrity and does not simply serve the New.
+Christians differ on what this fulfillment means for the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"), for Israel, and for the church, and Jewish readers do not read the Hebrew Scriptures in this way. Some Christian scholars, among them Craig Bartholomew, warn against imposing Christ on the Old Testament in a way that keeps it from being heard on its own terms.[^bartholomew-hermeneutics]
 
 ### Relation to other fields
 
-- **Hermeneutics.** Biblical theology depends on the principles of interpretation and, in turn, shapes them, since reading a passage in its place in the whole Bible is itself a hermeneutical decision.[^thiselton-hermeneutics]
+- **Hermeneutics.** Biblical theology depends on the principles of interpretation and, in turn, shapes them, since reading a passage in its place in the whole Bible is itself a hermeneutical decision.[^allison-baker-dict][^bartholomew-hermeneutics]
 - **Systematic theology.** Systematic theology draws on biblical theology and tests its own claims against it. Biblical theology, in turn, is criticized when its own work is seen to be shaped by assumptions that come from later doctrine.[^erickson-ct]
 - **Historical theology.** The history of how the church has read the Bible can correct and enlarge biblical theology.
 
@@ -81,13 +81,13 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 
 ## Historical Context
 
-**The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") described the unity of the Scriptures in terms of one divine plan running through history.
+**The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") described the unity of the Scriptures in terms of one divine plan running through history.[^bartholomew-hermeneutics]
 
 **The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition, such as Cocceius and Witsius, worked out detailed accounts of the covenants in the Bible.[^clark-covenant-history]
 
-**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar [Johann Philipp Gabler](https://en.wikipedia.org/wiki/Johann_Philipp_Gabler "Johann Philipp Gabler on Wikipedia"), who argued that the historical study of the Bible's teaching should be separated from the dogmatic theology of the church. In the nineteenth century, the field moved toward separate Old Testament and New Testament theologies.[^carson-st-bt]
+**The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar [Johann Philipp Gabler](https://en.wikipedia.org/wiki/Johann_Philipp_Gabler "Johann Philipp Gabler on Wikipedia"), who argued that the historical study of the Bible's teaching should be kept distinct from the dogmatic theology of the church, so that dogmatic theology could then be built on its results. From the 1790s the field moved toward separate Old Testament and New Testament theologies, though works on the whole Bible continued to appear.[^carson-st-bt][^bartholomew-hermeneutics]
 
-**The twentieth century.** The Dutch American theologian [Geerhardus Vos](https://en.wikipedia.org/wiki/Geerhardus_Vos "Geerhardus Vos on Wikipedia"), first holder of the chair of biblical theology at Princeton (1894), developed an influential account of biblical theology as the history of the progress of revelation. In the middle of the twentieth century, a "Biblical Theology Movement," especially in the [United States](https://en.wikipedia.org/wiki/United_States "United States on Wikipedia"), emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined.[^odcc][^bray-biblical-theology] [Brevard Childs](https://en.wikipedia.org/wiki/Brevard_Childs "Brevard Childs on Wikipedia") and others proposed a canonical approach, reading the Bible in its final form as a whole. More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.
+**The twentieth century.** The Dutch American theologian [Geerhardus Vos](https://en.wikipedia.org/wiki/Geerhardus_Vos "Geerhardus Vos on Wikipedia"), first holder of the chair of biblical theology at Princeton (1894), treated biblical theology as the study of how God's revelation unfolded in history.[^bray-biblical-theology][^ndt-davie] In the middle of the twentieth century, a "Biblical Theology Movement," especially in the [United States](https://en.wikipedia.org/wiki/United_States "United States on Wikipedia"), emphasized God's acts in history as the center of the Bible, and it was criticized in the 1960s, and its influence declined, as Brevard Childs told the story; others questioned whether it had been a single movement at all.[^bray-biblical-theology][^bartholomew-hermeneutics] [Brevard Childs](https://en.wikipedia.org/wiki/Brevard_Childs "Brevard Childs on Wikipedia") himself proposed a canonical approach, reading the Bible in its final form as a whole.[^bartholomew-hermeneutics] More recent work has emphasized narrative, the history of interpretation, and the contributions of Jewish scholars and of readers from many parts of the world.
 
 ## Key Scripture References
 
@@ -101,7 +101,7 @@ The passages below are among those most often cited in biblical theology.
 
 ## Where Things Stand
 
-Scholars agree that the Bible's writers are many and that themes such as covenant, kingdom, and temple run through it, and that the field must be distinguished from exegesis, systematic theology, and [historical theology](/systematic-theology/historical-theology/). They disagree on whether one theology of the whole Bible can be stated, on whether it has a center, and on whether the work is historical description or theological reading. The disagreement matters because the answer shapes how the Old Testament is read beside the New and how systematic theology draws on Scripture.
+Scholars agree that the Bible's writers are many and that themes such as covenant, kingdom, and temple run through it, and most distinguish the field from exegesis, systematic theology, and [historical theology](/systematic-theology/historical-theology/). They disagree on whether one theology of the whole Bible can be stated, on whether it has a center, and on whether the work is historical description or theological reading. The disagreement matters because the answer shapes how the Old Testament is read beside the New and how systematic theology draws on Scripture.
 
 ## Related Articles
 
@@ -117,7 +117,9 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 
 **Method and interpretation**
 
-- Thiselton, Anthony C. *Hermeneutics: An Introduction*. Grand Rapids: Eerdmans, 2009.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Bartholomew, Craig G. *Introducing Biblical Hermeneutics: A Comprehensive Framework for Hearing God in Scripture*. Grand Rapids: Baker Academic, 2015.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
@@ -136,9 +138,10 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 - Carson, D. A. ["Systematic Theology and Biblical Theology."](https://media.thegospelcoalition.org/documents/carson/2000_ST_and_BT__reformatted.pdf) In *New Dictionary of Biblical Theology*. IVP, 2000.
 - Bray, Gerald L. ["Biblical Theology and From Where It Came."](https://swbtsv7.s3.amazonaws.com/media/Theology_Journal/55.2/55.2_Bray.pdf) *Southwestern Journal of Theology* 55.2 (Spring 2013).
 
-[^thiselton-hermeneutics]: Thiselton, Anthony C. *Hermeneutics: An Introduction*. Eerdmans, 2009.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Baker Books, 2016.
+[^bartholomew-hermeneutics]: Bartholomew, Craig G. *Introducing Biblical Hermeneutics: A Comprehensive Framework for Hearing God in Scripture*. Baker Academic, 2015.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^clark-covenant-history]: Clark, R. Scott. ["The History of Covenant Theology."](https://learn.ligonier.org/articles/history-covenant-theology) Ligonier.
 [^carson-st-bt]: Carson, D. A. ["Systematic Theology and Biblical Theology."](https://media.thegospelcoalition.org/documents/carson/2000_ST_and_BT__reformatted.pdf) In *New Dictionary of Biblical Theology*. IVP, 2000.
 [^bray-biblical-theology]: Bray, Gerald L. ["Biblical Theology and From Where It Came."](https://swbtsv7.s3.amazonaws.com/media/Theology_Journal/55.2/55.2_Bray.pdf) *Southwestern Journal of Theology* 55.2 (Spring 2013).
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. IVP Academic, 2016.
