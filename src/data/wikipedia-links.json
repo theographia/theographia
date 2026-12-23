@@ -4114,7 +4114,8 @@
   "by_article": {
    "thirty-nine-articles-of-religion": "",
    "tertullian": "",
-   "gospel-of-luke": ""
+   "gospel-of-luke": "",
+   "first-vatican-council-1869-1870": ""
   }
  },
  "Oxford Movement": {
@@ -7616,7 +7617,8 @@
   "by_article": {
    "christian-denominations-and-traditions": "Greek Orthodox Church",
    "oriental-orthodox-churches": "Greek Orthodox Church",
-   "purgatory": ""
+   "purgatory": "",
+   "anselm-of-canterbury": ""
   },
   "checked": "2026-12-23"
  },
@@ -7639,7 +7641,10 @@
   "title": "Hebrew language",
   "priority": 1,
   "after": " (?:prophets|people|names)",
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "moses": "Hebrews"
+  }
  },
  "Syriac": {
   "title": "Syriac language",
@@ -8097,7 +8102,8 @@
    "jesus-of-nazareth": "",
    "christian-ethics": "",
    "restorationist-christianity": "",
-   "gospel-of-luke": ""
+   "gospel-of-luke": "",
+   "mary-mother-of-jesus": "Saint Joseph"
   },
   "checked": "2026-12-23"
  },
@@ -8825,7 +8831,8 @@
    "anglican-communion": "Parliament of England",
    "jan-hus": "Parliament of England",
    "john-knox": "Parliament of Scotland",
-   "thirty-nine-articles-of-religion": "Parliament of England"
+   "thirty-nine-articles-of-religion": "Parliament of England",
+   "puritanism": "Parliament of England"
   },
   "before": "(?:Acts? of|World\\'s) $",
   "checked": "2026-12-23"
@@ -9114,7 +9121,10 @@
   "title": "Pope Victor I",
   "priority": 1,
   "after": "'s",
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "trinity": ""
+  }
  },
  "Valentinus": {
   "title": "Valentinus (Gnostic)",

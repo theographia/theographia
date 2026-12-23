@@ -453,7 +453,7 @@
  ],
  "Mary": [
   "/historical-figures-and-councils/mary-mother-of-jesus/",
-  "\\s+(?:I\\b|of|II\\b|[A-Z]\\w+)",
+  "\\s+(?:I\\b|of|II\\b|[A-Z]\\w+)|\\s+and\\s+the\\s+French",
   "(?:(?:Queen|Hail|Bloody|Martha and|as) |[Uu]nder |[Aa]ssumption of )$"
  ],
  "Virgin Mary": "/historical-figures-and-councils/mary-mother-of-jesus/",

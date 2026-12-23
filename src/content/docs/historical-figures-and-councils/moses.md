@@ -6,7 +6,7 @@ id: "THG-0590"
 
 ## Quick Summary
 
-A Hebrew baby hidden in a basket on the Nile grows up in the palace of the king who wanted him dead. So begins the story of Moses, the most important human figure in the Old Testament. He led Israel out of slavery in Egypt, received the law of God at Mount Sinai, and brought the people to the edge of the land they had been promised, which he saw but did not enter.[^odcc] The Bible calls him a prophet, a servant of God, and a very humble man. Jews know him above all as the giver of the Torah, and Christians and Muslims honor him too.[^hahn-catholic-dict]
+A [Hebrew](https://en.wikipedia.org/wiki/Hebrews "Hebrew on Wikipedia") baby hidden in a basket on the Nile grows up in the palace of the king who wanted him dead. So begins the story of Moses, the most important human figure in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/). He led [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") out of slavery in [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), received the law of God at Mount Sinai, and brought the people to the edge of the land they had been promised, which he saw but did not enter.[^odcc] [The Bible](/systematic-theology/scripture-and-its-authority/) calls him a prophet, a servant of God, and a very humble man. [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia") know him above all as the giver of the [Torah](/biblical-studies/pentateuch-torah/), and Christians and [Muslims](https://en.wikipedia.org/wiki/Muslims "Muslims on Wikipedia") honor him too.[^hahn-catholic-dict]
 
 Outside the Bible, no ancient source confirms that he lived.[^bibleodyssey-moses] Scholars disagree about how much history lies behind the story, and that question is treated below. This article describes the biblical account first, then the ways in which Moses has been understood. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/).
 
@@ -14,9 +14,9 @@ Outside the Bible, no ancient source confirms that he lived.[^bibleodyssey-moses
 
 ### The life of Moses in the Bible
 
-**Birth and flight.** Exodus opens with the people of Israel enslaved in Egypt, and with an order that their newborn sons be killed. Moses, of the tribe of Levi, was hidden by his mother and found by Pharaoh's daughter, who raised him (Exodus 1-2). As a man he killed an Egyptian who was beating a Hebrew. He fled to Midian, where he married Zipporah, the daughter of a priest, and kept sheep.[^hahn-catholic-dict]
+**Birth and flight.** [Exodus](https://en.wikipedia.org/wiki/Book_of_Exodus "Exodus on Wikipedia") opens with the people of Israel enslaved in Egypt, and with an order that their newborn sons be killed. Moses, of the tribe of Levi, was hidden by his mother and found by Pharaoh's daughter, who raised him (Exodus 1-2). As a man he killed an Egyptian who was beating a Hebrew. He fled to [Midian](https://en.wikipedia.org/wiki/Midian "Midian on Wikipedia"), where he married [Zipporah](https://en.wikipedia.org/wiki/Zipporah "Zipporah on Wikipedia"), the daughter of a priest, and kept sheep.[^hahn-catholic-dict]
 
-**The burning bush.** At Mount Horeb, Moses saw a bush that burned and was not consumed. God spoke to him from it and sent him to bring Israel out of Egypt. Moses raised one objection after another: he was nobody, the people would not believe him, and he was a poor speaker (Exodus 3-4). God gave him signs, the help of his brother Aaron, and a name:
+**The burning bush.** At [Mount Horeb](https://en.wikipedia.org/wiki/Mount_Horeb "Mount Horeb on Wikipedia"), Moses saw a bush that burned and was not consumed. [God](/systematic-theology/doctrine-of-god/) spoke to him from it and sent him to bring Israel out of Egypt. Moses raised one objection after another: he was nobody, the people would not believe him, and he was a poor speaker (Exodus 3-4). God gave him signs, the help of his brother [Aaron](https://en.wikipedia.org/wiki/Aaron "Aaron on Wikipedia"), and a name:
 
 > God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”
 >
@@ -24,21 +24,21 @@ Outside the Bible, no ancient source confirms that he lived.[^bibleodyssey-moses
 
 The words can also be translated "I will be who I will be." They explain the personal name of God, written with the four Hebrew letters YHWH.[^macculloch-history]
 
-**The exodus.** Pharaoh refused to let the people go, and ten plagues struck Egypt. On the night of the last, when the firstborn of Egypt died, the Israelites marked their doors with the blood of a lamb. This is the origin the Bible gives for the feast of Passover. The people left, and they were saved when the sea was opened before them (Exodus 7-14).[^holman-concise-dict]
+**The exodus.** [Pharaoh](https://en.wikipedia.org/wiki/Pharaoh "Pharaoh on Wikipedia") refused to let the people go, and ten plagues struck Egypt. On the night of the last, when the firstborn of Egypt died, the Israelites marked their doors with the blood of a lamb. This is the origin the Bible gives for the feast of [Passover](https://en.wikipedia.org/wiki/Passover "Passover on Wikipedia"). The people left, and they were saved when the sea was opened before them (Exodus 7-14).[^holman-concise-dict]
 
-**Sinai.** At Mount Sinai God made a covenant with Israel, and Moses acted as the go-between. He received the Ten Commandments and many other laws, and he oversaw the making of the tabernacle, the tent in which Israel worshiped.[^hahn-catholic-dict] While he was on the mountain, the people made a golden calf and worshiped it. Moses broke the tablets of the law in anger. Then he pleaded for the people, and asked that he himself be blotted out of God's book if they could not be forgiven (Exodus 32).
+**[Sinai](https://en.wikipedia.org/wiki/Mount_Sinai "Sinai on Wikipedia").** At Mount Sinai God made a [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and Moses acted as the go-between. He received the Ten Commandments and many other laws, and he oversaw the making of the tabernacle, the tent in which Israel worshiped.[^hahn-catholic-dict] While he was on the mountain, the people made a golden calf and worshiped it. Moses broke the tablets of the law in anger. Then he pleaded for the people, and asked that he himself be blotted out of God's book if they could not be forgiven (Exodus 32).
 
-**The wilderness and death.** Israel remained in the desert for forty years, after losing the courage to enter the land. The people complained often, and even Moses' brother and sister spoke against him (Numbers 12). Because of a failure of faith at Meribah, he was told that he would not enter the land himself (Numbers 20:1-13). Deuteronomy presents his last speeches. He died in Moab at the age of 120, after seeing the land from a mountain, and "no one to this day knows the location of his grave" (Deuteronomy 34:6, BSB).
+**The wilderness and death.** Israel remained in the desert for forty years, after losing the courage to enter the land. The people complained often, and even Moses' brother and sister spoke against him (Numbers 12). Because of a failure of faith at Meribah, he was told that he would not enter the land himself (Numbers 20:1-13). [Deuteronomy](https://en.wikipedia.org/wiki/Book_of_Deuteronomy "Deuteronomy on Wikipedia") presents his last speeches. He died in [Moab](https://en.wikipedia.org/wiki/Moab "Moab on Wikipedia") at the age of 120, after seeing the land from a mountain, and "no one to this day knows the location of his grave" (Deuteronomy 34:6, BSB).
 
 ### Lawgiver and mediator
 
-Moses is tied so closely to the law that the first five books of the Bible are called the Law of Moses. The laws cover worship, justice, food, property, and the care of the poor. The Bible does not present them as his own ideas. He passes on what he has been told. In this he differs from the lawgivers of Greek cities such as Solon of Athens, whose laws were regarded as the work of human beings.[^macculloch-history]
+Moses is tied so closely to the law that the first five books of the Bible are called the Law of Moses. The laws cover worship, justice, food, property, and the care of the poor. The Bible does not present them as his own ideas. He passes on what he has been told. In this he differs from the lawgivers of Greek cities such as [Solon](https://en.wikipedia.org/wiki/Solon "Solon on Wikipedia") of Athens, whose laws were regarded as the work of human beings.[^macculloch-history]
 
 He is also the people's defender before God. Several times in the story God is ready to destroy Israel and Moses pleads for mercy (Exodus 32; Numbers 14). Later writers made him a model of prayer for others.
 
 ### Prophet and servant
 
-The Bible presents Moses as the greatest of the prophets. Others receive visions and dreams, but with Moses God speaks "face to face, clearly and not in riddles" (Numbers 12:8, BSB). Deuteronomy looks forward to a prophet like him whom God will raise up (Deuteronomy 18:15). The same book ends by saying that no prophet like him had since appeared:
+The Bible presents Moses as the greatest of [the prophets](/biblical-studies/old-testament-prophets/). Others receive visions and dreams, but with Moses God speaks "face to face, clearly and not in riddles" (Numbers 12:8, BSB). Deuteronomy looks forward to a prophet like him whom God will raise up (Deuteronomy 18:15). The same book ends by saying that no prophet like him had since appeared:
 
 > Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face—
 >
@@ -52,15 +52,15 @@ Jews call him *Moshe Rabbenu*, "Moses our teacher." In rabbinic tradition he rec
 
 No other person from the Old Testament is mentioned as often in the New.[^hahn-catholic-dict] Christians read him in several ways.
 
-- **A witness to Christ.** At the Transfiguration Moses and Elijah appear beside Jesus (Matthew 17:1-8). In Acts, Peter applies the promise of a prophet like Moses to Jesus (Acts 3:22).
-- **A type, or foreshadowing, of Christ.** Christian writers have compared the two as deliverers, lawgivers, and mediators.[^hahn-catholic-dict] Paul treats the crossing of the sea as a picture of baptism (1 Corinthians 10:1-2).
-- **A contrast.** "For the law was given through Moses; grace and truth came through Jesus Christ" (John 1:17, BSB). Hebrews says that Moses was faithful as a servant in God's house, and Christ as the Son over it (Hebrews 3:5-6).
+- **A witness to Christ.** At the Transfiguration Moses and [Elijah](https://en.wikipedia.org/wiki/Elijah "Elijah on Wikipedia") appear beside [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) (Matthew 17:1-8). In [Acts](/biblical-studies/acts-of-the-apostles/), [Peter](/historical-figures-and-councils/peter-the-apostle/) applies the promise of a prophet like Moses to Jesus (Acts 3:22).
+- **A type, or foreshadowing, of Christ.** Christian writers have compared the two as deliverers, lawgivers, and mediators.[^hahn-catholic-dict] [Paul](/historical-figures-and-councils/paul-the-apostle/) treats the crossing of the sea as a picture of [baptism](/systematic-theology/sacraments-and-ordinances/) (1 Corinthians 10:1-2).
+- **A contrast.** "For the law was given through Moses; grace and truth came through Jesus Christ" (John 1:17, BSB). [Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia") says that Moses was faithful as a servant in God's house, and Christ as the Son over it (Hebrews 3:5-6).
 
-Christians have long discussed what the law of Moses means for them. Many Protestant and Catholic teachers have divided it into moral, civil, and ceremonial laws, and have said that only the moral law still binds Christians. The Church of England's Thirty-Nine Articles take this view.[^articles-1801] The contrast between law and grace has sometimes been used to belittle Judaism. Many scholars now stress that Jews understood the law as a gift, given to a people whom God had already rescued.
+Christians have long discussed what the law of Moses means for them. Many [Protestant](/denominations-and-traditions/protestant-christianity/) and [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teachers have divided it into moral, civil, and ceremonial laws, and have said that only the moral law still binds Christians. The Church of England's [Thirty-Nine Articles](/systematic-theology/thirty-nine-articles-of-religion/) take this view.[^articles-1801] The contrast between law and [grace](/systematic-theology/grace/) has sometimes been used to belittle [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"). Many scholars now stress that Jews understood the law as a gift, given to a people whom God had already rescued.
 
 ### Moses in Islam
 
-The Qur'an tells the story of Moses many times. It says that God spoke with him directly, and it treats him as a prophet who was given a book.[^rodwell-koran] He is one of the messengers who, in Muslim belief, came before Muhammad.
+The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") tells the story of Moses many times. It says that God spoke with him directly, and it treats him as a prophet who was given a book.[^rodwell-koran] He is one of the messengers who, in [Muslim](https://en.wikipedia.org/wiki/Islam "Muslim on Wikipedia") belief, came before Muhammad.
 
 ## Historical Context
 
@@ -75,10 +75,10 @@ Most critical scholars think that the books were put together from older sources
 There are three broad answers.
 
 1. **The account is reliable history.** Many traditional Jews and Christians accept the biblical story as it stands.
-2. **There is a real person or event behind it.** Carol Meyers, an archaeologist, says that there is no direct evidence for the exodus, and that no one person could have done everything the Bible credits to Moses. She thinks it possible that a leader like him brought a small group out of Egypt around 1200 BC, and that their story became the story of all Israel.[^nova-meyers] MacCulloch finds a clue in the name. *Moses* is Egyptian, and an Israelite writer would hardly have invented an Egyptian name for the national hero.[^macculloch-history]
+2. **There is a real person or event behind it.** [Carol Meyers](https://en.wikipedia.org/wiki/Carol_Meyers "Carol Meyers on Wikipedia"), an archaeologist, says that there is no direct evidence for the exodus, and that no one person could have done everything the Bible credits to Moses. She thinks it possible that a leader like him brought a small group out of Egypt around 1200 BC, and that their story became the story of all Israel.[^nova-meyers] MacCulloch finds a clue in the name. *Moses* is Egyptian, and an Israelite writer would hardly have invented an Egyptian name for the national hero.[^macculloch-history]
 3. **He cannot be recovered by historians.** Others stress that the texts were written hundreds of years after the time they describe, and that nothing outside the Bible confirms them.[^bibleodyssey-moses]
 
-Scott Hahn, a Catholic scholar, says that most scholars now accept Moses as a figure of history.[^hahn-catholic-dict] The contributor to *Bible Odyssey*, a website of the Society of Biblical Literature, is more cautious.[^bibleodyssey-moses] The oldest known mention of Israel outside the Bible is on an Egyptian monument of the pharaoh Merneptah, from the late thirteenth century BC. It places a people called Israel in Canaan and does not mention Moses or an escape from Egypt.[^macculloch-history]
+[Scott Hahn](https://en.wikipedia.org/wiki/Scott_Hahn "Scott Hahn on Wikipedia"), a Catholic scholar, says that most scholars now accept Moses as a figure of history.[^hahn-catholic-dict] The contributor to *Bible Odyssey*, a website of the [Society of Biblical Literature](https://en.wikipedia.org/wiki/Society_of_Biblical_Literature "Society of Biblical Literature on Wikipedia"), is more cautious.[^bibleodyssey-moses] The oldest known mention of Israel outside the Bible is on an Egyptian monument of the pharaoh [Merneptah](https://en.wikipedia.org/wiki/Merneptah "Merneptah on Wikipedia"), from the late thirteenth century BC. It places a people called Israel in Canaan and does not mention Moses or an escape from Egypt.[^macculloch-history]
 
 ### Hard passages
 
@@ -86,7 +86,7 @@ Some parts of the story trouble modern readers. The firstborn of Egypt die, and 
 
 ### Later influence
 
-The story has often given words to people who were oppressed. Enslaved African Americans sang of Moses and Pharaoh. In the seventeenth century the Puritan leader John Winthrop closed his famous address to the settlers of Massachusetts with the farewell of Moses in Deuteronomy 30.[^winthrop-charity]
+The story has often given words to people who were oppressed. Enslaved [African Americans](https://en.wikipedia.org/wiki/African_Americans "African Americans on Wikipedia") sang of Moses and Pharaoh. In the seventeenth century the [Puritan](/church-history/puritanism/) leader [John Winthrop](https://en.wikipedia.org/wiki/John_Winthrop "John Winthrop on Wikipedia") closed his famous address to the settlers of [Massachusetts](https://en.wikipedia.org/wiki/Massachusetts "Massachusetts on Wikipedia") with the farewell of Moses in Deuteronomy 30.[^winthrop-charity]
 
 ## Key Scripture References
 
