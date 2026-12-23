@@ -42,7 +42,7 @@ His longest work is *Against Marcion*, in five books. [Marcion](https://en.wikip
 
 ### The Trinity
 
-Around 213 he wrote against a man he calls Praxeas, who taught that Father and Son were one and the same person. On that view it was the Father who was born and who suffered.[^kelly-ecd] Tertullian's reply is one of the first careful statements of the doctrine of the Trinity. Praxeas, he jokes, did the devil two services at Rome: he drove out the Spirit and "crucified the Father."[^tertullian-praxeas]
+Around 213 he wrote against a man he calls Praxeas, who taught that Father and Son were one and the same person. On that view it was the Father who was born and who suffered.[^kelly-ecd] Tertullian's reply is one of the first careful statements of the doctrine of the Trinity. Praxeas, he jokes, did [the devil](/systematic-theology/satan-and-spiritual-evil/) two services at Rome: he drove out the Spirit and "crucified the Father."[^tertullian-praxeas]
 
 His terms became standard in the West. God is one *substantia* (substance) in three *personae* (persons), and he uses the word *trinitas* for the three together.[^karkkainen-god] His is the earliest surviving use of that word for God, though he probably did not invent it.[^macculloch-history] Father, Son, and Spirit are three "not in substance, but in form," and yet "of one substance."[^tertullian-praxeas] He pictures them as root, tree, and fruit, or as spring, river, and stream.[^tertullian-praxeas]
 

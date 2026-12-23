@@ -6,9 +6,9 @@ id: "THG-0077"
 
 ## Quick Summary
 
-Satan makes only a few appearances in the Old Testament, and in most of them he does not even have a name. The Hebrew word *satan* means "adversary" or "accuser." It can be used of a human enemy, and once it is used of the angel of the LORD.[^ddd] By the time of the New Testament the word had become the name of one great enemy, also called the devil, who tempts people, opposes God, and rules the forces of evil.[^ddd]
+Satan makes only a few appearances in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and in most of them he does not even have a name. The Hebrew word *satan* means "adversary" or "accuser." It can be used of a human enemy, and once it is used of the angel of the LORD.[^ddd] By the time of the [New Testament](/biblical-studies/new-testament/) the word had become the name of one great enemy, also called the devil, who tempts people, opposes [God](/systematic-theology/doctrine-of-god/), and rules the forces of evil.[^ddd]
 
-Christians have usually taught that Satan is a fallen angel. God made him good, and he turned to evil by his own choice.[^ccc-fall] He is not a second god. His power has limits, and Christ has broken it. How this belief grew is one of the most discussed questions in the study of the Bible. This article describes the biblical passages, the teaching of the church, and the debates among scholars. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/), and a companion article covers [Angels and Demons](/systematic-theology/angels-and-demons/).
+Christians have usually taught that Satan is a fallen angel. God made him good, and he turned to evil by his own choice.[^ccc-fall] He is not a second god. His power has limits, and Christ has broken it. How this belief grew is one of the most discussed questions in the study of [the Bible](/systematic-theology/scripture-and-its-authority/). This article describes the biblical passages, the teaching of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the debates among scholars. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/), and a companion article covers [Angels and Demons](/systematic-theology/angels-and-demons/).
 
 ## Core Concepts
 
@@ -44,15 +44,15 @@ Many people know the story of Lucifer, the brightest of the angels, who rebelled
 - **Luke 10:18.** Jesus says, "I saw Satan fall like lightning from heaven" (BSB).
 - **Revelation 12:4** speaks of a dragon whose tail sweeps away a third of the stars.
 
-In the third century Origen read Isaiah and Ezekiel as accounts of Satan's fall, and Augustine and most later teachers followed him.[^ndt-davie][^origen-principles-1b] Aquinas taught that the first sin of the devil was pride.[^aquinas-st1-63]
+In the third century [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah and Ezekiel as accounts of Satan's fall, and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and most later teachers followed him.[^ndt-davie][^origen-principles-1b] [Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
 
-Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that the prophets compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons think that the passages concern only the kings.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the creation of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
+Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that [the prophets](/biblical-studies/old-testament-prophets/) compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons think that the passages concern only the kings.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the [creation](/systematic-theology/creation/) of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
 
 ### The devil in the New Testament
 
 The Greek word *diabolos*, "slanderer," became our word *devil*. The New Testament uses it and *Satan* for the same being.[^ddd] He is also called the evil one, the tempter, Beelzebul, and the ruler of this world.
 
-- **He tempts.** He tries to turn Jesus from his path in the desert (Matthew 4:1-11). He enters Judas (Luke 22:3), and he "masquerades as an angel of light" (2 Corinthians 11:14, BSB).
+- **He tempts.** He tries to turn [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) from his path in the desert (Matthew 4:1-11). He enters Judas (Luke 22:3), and he "masquerades as an angel of light" (2 Corinthians 11:14, BSB).
 - **He harms.** Some illness is traced to him (Luke 13:16), and so is the persecution of Christians.
 - **He is beaten.** Jesus describes his own work as entering a strong man's house and tying him up (Mark 3:27).
 
@@ -60,7 +60,7 @@ The Greek word *diabolos*, "slanderer," became our word *devil*. The New Testame
 >
 > 1 John 3:8 (BSB)
 
-The New Testament says that Christ disarmed the evil powers by his cross (Colossians 2:15). It looks ahead to the day when the devil will be thrown into a lake of fire (Revelation 20:10). Some early writers built their whole account of salvation around this victory.
+The New Testament says that Christ disarmed the evil powers by his cross (Colossians 2:15). It looks ahead to the day when the devil will be thrown into a lake of fire (Revelation 20:10). Some early writers built their whole account of [salvation](/systematic-theology/salvation-soteriology/) around this victory.
 
 ### Spiritual warfare
 
@@ -86,13 +86,13 @@ In the Qur'an, Iblis refuses to bow before Adam when God commands the angels to 
 
 ### The early and medieval church
 
-Early Christians believed that Christ had freed them from the devil's rule. Tertullian, about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The Fourth Lateran Council stated this in 1215.[^lateran4]
+Early Christians believed that Christ had freed them from the devil's rule. [Tertullian](/historical-figures-and-councils/tertullian/), about the year 200, describes how people renounced the devil before they were baptized.[^wright-satan] Against groups who taught that evil is an eternal power, or that the maker of the world was evil, church teachers insisted that the devil is a creature who became bad. The Fourth Lateran Council stated this in 1215.[^lateran4]
 
-Fear of the devil had terrible results. Witchcraft was treated as a pact with him, and about fifty thousand people were probably executed for it. The trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the Second Vatican Council said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
+Fear of the devil had terrible results. Witchcraft was treated as a pact with him, and about fifty thousand people were probably executed for it. The trials were at their height between 1580 and 1630.[^odcc] From the second century on, Christian writers also called Jews children of the devil.[^odcc] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) said that Jews should not be presented as rejected or accursed by God.[^vatican-nostra-aetate]
 
 ### Modern times
 
-Friedrich Schleiermacher held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. Karl Barth spoke of evil as a real and destructive power, but refused to give the devil a proper place in God's creation. After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
+Friedrich Schleiermacher held that belief in the devil was part of the common thinking of Jesus' time and not a lasting part of Christian teaching. [Karl Barth](/historical-figures-and-councils/karl-barth/) spoke of evil as a real and destructive power, but refused to give the devil a proper place in God's creation. After the horrors of the twentieth century, some theologians found new use for the Bible's language of evil powers.[^ndt-davie]
 
 ## Key Scripture References
 

@@ -6,7 +6,7 @@ id: "THG-0067"
 
 ## Quick Summary
 
-The angels of Christmas cards have wings, but no messenger angel in the Bible is described that way. The Bible has a great deal to say about unseen beings, and much of it is not what people expect. The word *angel* simply means "messenger."[^ddd] In the Bible, angels bring news from God, protect his people, praise him, and carry out his judgments. Demons are spirits that harm human beings. They are seldom named in the Old Testament and appear often in the Gospels, where Jesus drives them out.[^ddd]
+The angels of Christmas cards have wings, but no messenger angel in [the Bible](/systematic-theology/scripture-and-its-authority/) is described that way. The Bible has a great deal to say about unseen beings, and much of it is not what people expect. The word *angel* simply means "messenger."[^ddd] In the Bible, angels bring news from [God](/systematic-theology/doctrine-of-god/), protect his people, praise him, and carry out his judgments. Demons are spirits that harm human beings. They are seldom named in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and appear often in the [Gospels](/biblical-studies/the-four-gospels/), where [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) drives them out.[^ddd]
 
 The older churches teach that angels are real, that God created them, and that some of them rebelled.[^ccc-angels][^oca-angels] Many modern readers doubt this or take the language as a picture of forces in human life.[^ndt-davie] This article describes the biblical words and beings, the main Christian teachings, and the arguments among scholars. A companion article treats [Satan and Spiritual Evil](/systematic-theology/satan-and-spiritual-evil/). This one builds on [Doctrine of God](/systematic-theology/doctrine-of-god/).
 
@@ -22,9 +22,9 @@ Angels in the Old Testament usually look like ordinary people. Abraham and Lot g
 
 - **Cherubim** guard the garden of Eden and support the throne of God. They were not chubby children. Many scholars compare them to the winged lions with human heads that flank thrones in ancient art from Syria.[^ddd]
 - **Seraphim** appear as heavenly beings only in Isaiah's vision of God's throne (Isaiah 6). They have six wings and are now usually pictured as winged serpents with some human features.[^ddd]
-- **Archangels** are chief angels. The word is used in the New Testament of Michael (Jude 9). Later Jewish writings speak of groups of four or seven leading angels.[^ddd]
-- **Named angels.** In the Hebrew Bible and the New Testament, the angels of God who are given names are Michael and Gabriel. Raphael appears in the book of Tobit, which Catholic and Orthodox Christians receive as Scripture.[^ddd]
-- **The angel of the LORD** is a puzzle. He speaks as God himself, which no ordinary messenger does.[^ddd] Heiser takes him to be God appearing in human form.[^heiser-angels] Many Christians have seen in him the Son of God before the incarnation. Others think that the word "angel" was added to older stories to avoid saying that God himself was seen.[^ddd]
+- **Archangels** are chief angels. The word is used in the [New Testament](/biblical-studies/new-testament/) of Michael (Jude 9). Later Jewish writings speak of groups of four or seven leading angels.[^ddd]
+- **Named angels.** In the Hebrew Bible and the New Testament, the angels of God who are given names are Michael and Gabriel. Raphael appears in the book of Tobit, which [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox Christians](/denominations-and-traditions/eastern-orthodox-church/) receive as Scripture.[^ddd]
+- **The angel of the LORD** is a puzzle. He speaks as God himself, which no ordinary messenger does.[^ddd] Heiser takes him to be God appearing in human form.[^heiser-angels] Many Christians have seen in him the Son of God before the [incarnation](/systematic-theology/incarnation/). Others think that the word "angel" was added to older stories to avoid saying that God himself was seen.[^ddd]
 
 Because cherubim and seraphim are never sent with messages, Heiser argues that they should not be called angels at all, and that angels proper have no wings.[^heiser-angels]
 
@@ -44,13 +44,13 @@ Scholars call this court the divine council. The peoples around Israel told stor
 
 ### What angels do
 
-A psalm sums up their work: they are "mighty in strength who carry out His word" (Psalm 103:20, BSB). In the Bible they announce births, explain visions, guard travelers, fight for God's people, and take part in the last judgment.[^ddd] The New Testament describes their purpose in one line:
+A psalm sums up their work: they are "mighty in strength who carry out His word" (Psalm 103:20, BSB). In the Bible they announce births, explain visions, guard travelers, fight for God's people, and take part in the [last judgment](/systematic-theology/eschatology/).[^ddd] The New Testament describes their purpose in one line:
 
 > Are not the angels ministering spirits sent to serve those who will inherit salvation?
 >
 > Hebrews 1:14 (BSB)
 
-**Guardian angels.** The idea that each person has an angel is found among Jews and pagans in the ancient world. The Old Testament does not state it clearly. In the New Testament, Jesus says of children that "their angels in heaven always see the face of My Father" (Matthew 18:10, BSB). The church fathers disagreed about the details.[^odcc] The Catholic Church teaches that every believer has an angel as "protector and shepherd."[^ccc-angels] Many Protestants think that the Bible says too little to be sure.
+**Guardian angels.** The idea that each person has an angel is found among Jews and pagans in the ancient world. The Old Testament does not state it clearly. In the New Testament, Jesus says of children that "their angels in heaven always see the face of My Father" (Matthew 18:10, BSB). The church fathers disagreed about the details.[^odcc] The Catholic Church teaches that every believer has an angel as "protector and shepherd."[^ccc-angels] Many [Protestants](/denominations-and-traditions/protestant-christianity/) think that the Bible says too little to be sure.
 
 **The worship of angels** is forbidden. Colossians 2:18 warns against it, and in Revelation an angel twice refuses John's worship. Catholics and Orthodox ask angels to pray for them, and they distinguish this from worship. Most Protestants do not address angels in prayer.
 
@@ -71,7 +71,7 @@ The Gospels often set demon possession beside ordinary sickness as something dif
 The Bible does not say. Four answers have been given.
 
 1. **Spirits of dead giants.** Genesis 6:1-4 tells how the "sons of God" had children with human women. The Jewish book of 1 Enoch says that these children were giants, and that evil spirits came out of their bodies when they died.[^enoch-1] Many early Christians agreed in some form. Justin Martyr wrote that demons were the children of angels and women.[^justin-apology2] Heiser holds that this Jewish tradition stands behind the unclean spirits of the Gospels.[^heiser-demons]
-2. **Fallen angels.** Origen reported that many Christians held this view, and that the church had no settled teaching on the matter.[^ddd] Augustine rejected the idea that angels fathered children, and took the "sons of God" to be the descendants of Seth.[^augustine-city-15] The view that demons are angels who sinned became the usual one in both East and West. The Fourth Lateran Council said in 1215 that they were created good and "became evil by their own doing."[^lateran4]
+2. **Fallen angels.** [Origen](/historical-figures-and-councils/origen-of-alexandria/) reported that many Christians held this view, and that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) had no settled teaching on the matter.[^ddd] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) rejected the idea that angels fathered children, and took the "sons of God" to be the descendants of Seth.[^augustine-city-15] The view that demons are angels who sinned became the usual one in both East and West. The Fourth Lateran Council said in 1215 that they were created good and "became evil by their own doing."[^lateran4]
 3. **Ideas borrowed from neighbors.** Many historians hold that contact with Persian religion after the exile helped to turn older beliefs about harmful spirits into an army of evil opposed to God.[^ddd] Heiser accepts that there was some influence but thinks that it has been overstated.[^heiser-demons]
 4. **A question the Bible does not answer.** John Walton and J. Harvey Walton argue that the biblical writers used the ideas of their time about spirits without meaning to teach a doctrine of demons.[^walton-demons]
 
@@ -83,15 +83,15 @@ From the third century BC, Jewish writings say much more about angels. They rece
 
 ### The nine choirs
 
-About the year 500 an unknown writer who used the name of Dionysius the Areopagite arranged the angels in nine orders: seraphim, cherubim, and thrones; dominions, powers, and authorities; principalities, archangels, and angels.[^ddd][^odcc] His scheme shaped medieval thought in East and West. Thomas Aquinas discussed the orders at length and taught that angels are pure minds without bodies.[^aquinas-st1-108][^aquinas-st1-50] The Orthodox Church still speaks of nine ranks of bodiless powers.[^oca-angels]
+About the year 500 an unknown writer who used the name of Dionysius the Areopagite arranged the angels in nine orders: seraphim, cherubim, and thrones; dominions, powers, and authorities; principalities, archangels, and angels.[^ddd][^odcc] His scheme shaped medieval thought in East and West. [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) discussed the orders at length and taught that angels are pure minds without bodies.[^aquinas-st1-108][^aquinas-st1-50] The Orthodox Church still speaks of nine ranks of bodiless powers.[^oca-angels]
 
 ### Reformation and Enlightenment
 
-John Calvin accepted that angels exist and warned against curious questions that Scripture does not answer.[^ndt-davie] In the eighteenth and nineteenth centuries many thinkers doubted that there were such beings at all. Rudolf Bultmann wrote in the twentieth century that people who use electric light and modern medicine cannot also believe in the New Testament's world of spirits.[^ndt-davie] Others replied that science cannot settle whether unseen beings exist.[^ndt-davie]
+[John Calvin](/historical-figures-and-councils/john-calvin/) accepted that angels exist and warned against curious questions that Scripture does not answer.[^ndt-davie] In the eighteenth and nineteenth centuries many thinkers doubted that there were such beings at all. Rudolf Bultmann wrote in the twentieth century that people who use electric light and modern medicine cannot also believe in the New Testament's world of spirits.[^ndt-davie] Others replied that science cannot settle whether unseen beings exist.[^ndt-davie]
 
 ### Exorcism
 
-Christians have prayed for the driving out of evil spirits from the beginning. Prayers of exorcism became part of preparing people for baptism, and they do not mean that the person is possessed. In the Catholic Church the solemn rite may be used only by a priest with his bishop's permission.[^odcc] Pentecostal and charismatic churches, and many churches in the global South, practice prayer for deliverance more freely.[^ndt-davie] In 1975 the bishops of the Church of England said that exorcism must be done with the help of medicine, with little publicity, and only by experienced people whom the bishop has authorized.[^ndt-davie]
+Christians have prayed for the driving out of evil spirits from the beginning. Prayers of exorcism became part of preparing people for [baptism](/systematic-theology/sacraments-and-ordinances/), and they do not mean that the person is possessed. In the Catholic Church the solemn rite may be used only by a priest with his bishop's permission.[^odcc] [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches, and many churches in the global South, practice prayer for deliverance more freely.[^ndt-davie] In 1975 the bishops of the [Church of England](/denominations-and-traditions/anglican-communion/) said that exorcism must be done with the help of medicine, with little publicity, and only by experienced people whom the bishop has authorized.[^ndt-davie]
 
 ## Key Scripture References
 

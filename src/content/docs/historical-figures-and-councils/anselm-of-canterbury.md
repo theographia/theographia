@@ -26,7 +26,7 @@ This article describes his life, his way of thinking, his two best-known argumen
 
 - ***Monologion*** (about 1076). A meditation on the being of God, written at the request of his monks. They asked him to rest nothing on the authority of [Scripture](/systematic-theology/scripture-and-its-authority/), but to argue by reason alone.[^anselm-monologium]
 - ***Proslogion*** (1077-1078). An address to God, containing his most famous argument.[^sep-anselm]
-- **Three dialogues** on truth, free choice, and the fall of the devil (1080-1086). He defines freedom as the power to keep an upright will for its own sake.[^sep-anselm][^ndt-davie]
+- **Three dialogues** on truth, free choice, and the fall of [the devil](/systematic-theology/satan-and-spiritual-evil/) (1080-1086). He defines freedom as the power to keep an upright will for its own sake.[^sep-anselm][^ndt-davie]
 - ***Cur Deus Homo*** ("Why God Became Man," 1095-1098). A dialogue with Boso, one of his monks. He began it in England, "under great anguish of heart," and finished it in exile in Italy.[^anselm-cur-deus-homo]
 - **On the procession of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)** (1102). It grew out of his defense of the Western view before Greek bishops at the [Council of Bari](https://en.wikipedia.org/wiki/Council_of_Bari "Council of Bari on Wikipedia") in 1098.[^odcc]
 
