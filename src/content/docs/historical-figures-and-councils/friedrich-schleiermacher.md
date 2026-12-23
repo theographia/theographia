@@ -32,18 +32,18 @@ This does not mean that each believer makes up a private religion. Schleiermache
 
 What makes [Christianity](/church-history/history-of-christianity/) different from other faiths? Schleiermacher's answer is that in it "everything is referred to the redemption accomplished through Jesus of Nazareth."[^schleiermacher-faith]
 
-[Sin](/systematic-theology/sin/), for him, is whatever holds back our awareness of God. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) was a human being like us in every way but one. His God-consciousness was always strong and never clouded, and this "was an actual being of God in him."[^schleiermacher-faith] He redeems people by drawing them into it, through the life of the church. MacCulloch sums up the point: the special gift of Christianity is the person of Jesus.[^macculloch-history]
+[Sin](/systematic-theology/sin/), for him, is whatever holds back our awareness of God. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) was a human being like us in every way but one. His God-consciousness was always strong and never clouded, and this "was an actual being of God in him."[^schleiermacher-faith] He redeems people by drawing them into it, through the life of the church. MacCulloch sums up the point: the special gift of Christianity is the person of Jesus.[^macculloch-history] A redeemer, on this view, has to be truly human, and yet free from the need that he meets in others and able to meet it.[^marina-schleiermacher]
 
 Schleiermacher rejected the older language of two natures in one person as confused.[^olson-journey] He wrote that the resurrection and ascension are not proper parts of the doctrine of Christ's person, because the disciples had come to faith in him without them.[^schleiermacher-faith] He also thought that people could believe in Christ as Redeemer without accepting the virgin birth.[^schleiermacher-faith]
 
 ### Rethinking other doctrines
 
 - **Miracles.** An event that broke the order of nature would set God against his own world. He wished to leave behind the idea of the absolutely supernatural, and he thought that science and faith would then have no quarrel.[^olson-journey]
-- **The [Trinity](/systematic-theology/trinity/).** He placed it at the end of his great book. He called it the "copestone" of Christian teaching, but he did not think that the church's formula expresses Christian experience directly.[^schleiermacher-faith] Some read the placing as a demotion. Others see it as a summing up.
+- **The [Trinity](/systematic-theology/trinity/).** He placed it at the end of his great book. He called it the "copestone" of Christian teaching, but he did not think that the church's formula expresses Christian experience directly.[^schleiermacher-faith] Some read the placing as a demotion. Others see it as a summing up. [Francis Schüssler Fiorenza](https://en.wikipedia.org/wiki/Francis_Sch%C3%BCssler_Fiorenza "Francis Schüssler Fiorenza on Wikipedia") defends him against the charge that he dropped the doctrine. In his account, Schleiermacher saw it as what believers arrive at when they reflect on being redeemed by Christ and on [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) they share in the church. What he denied was that this experience shows us eternal distinctions within God.[^marina-schleiermacher]
 - **[The Bible](/systematic-theology/scripture-and-its-authority/).** The [New Testament](/biblical-studies/new-testament/) preserves the first and purest witness to Christ. The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) does not have the same authority.[^schleiermacher-faith] This view has been strongly criticized, both for its effect on Christian teaching and for its attitude to [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia").
 - **The devil.** Belief in him belonged to the ideas of Jesus' time, and is no part of Christian faith.[^schleiermacher-faith]
 - **Prayer.** The best prayer is thanks and trust. Asking does not change what God has planned, but it may bring us into line with it.[^olson-journey]
-- **The [last things](/systematic-theology/eschatology/).** He argued that the blessed could not be fully happy while others were lost. The hope that all souls will one day be restored should have, he said, at least an equal right in the church.[^schleiermacher-faith]
+- **The [last things](/systematic-theology/eschatology/).** He argued that the blessed could not be fully happy while others were lost. The hope that all souls will one day be restored should have, he said, at least an equal right in the church.[^schleiermacher-faith] Dawn DeVries and B. A. Gerrish add that he saw the line between [the elect](/systematic-theology/election-and-predestination/) and everyone else as a passing one. Those who do not respond to the gospel now have simply not yet reached their time.[^marina-schleiermacher]
 
 ### The art of understanding
 
@@ -63,7 +63,7 @@ There he learned a warm love of Christ, and there he also began to doubt. He wro
 
 He was ordained in 1794, and soon became Reformed preacher at the [Charité](https://en.wikipedia.org/wiki/Charit%C3%A9 "Charité on Wikipedia"), a hospital in Berlin. In the city he joined a circle of Romantic writers, among them [Friedrich Schlegel](https://en.wikipedia.org/wiki/Friedrich_Schlegel "Friedrich Schlegel on Wikipedia").[^odcc] The Romantics were tired of cold reason. They valued imagination, nature, and feeling. *On Religion: Speeches to Its Cultured Despisers* was written for them.
 
-He also began to translate Plato into German, a work that is still admired.
+He also began to translate Plato into German. The translation is still in use, and Julia Lamm sees in this work one of the roots of his theory of interpretation.[^marina-schleiermacher]
 
 ### Professor, preacher, patriot
 
@@ -71,7 +71,7 @@ He taught at [Halle](https://en.wikipedia.org/wiki/Halle_%28Saale%29 "Halle on W
 
 [Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel "Hegel on Wikipedia"), the philosopher, became his colleague in Berlin. The two did not get on. Hegel looked for God in reason and history, and Schleiermacher in piety.[^macculloch-history][^olson-journey]
 
-From about 1809 until his death Schleiermacher preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia.
+From about 1809 until his death Schleiermacher preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia. When the king wrote an order of worship in the 1820s and tried to impose it, Schleiermacher objected publicly that worship was for congregations to decide.[^marina-schleiermacher]
 
 *The Christian Faith* came out in 1821–22, and in a revised form in 1830–31. One standard dictionary ranks it, together with [Karl Barth](/historical-figures-and-councils/karl-barth/)'s *Church Dogmatics*, as the most important Protestant work of theology since Calvin's *Institutes*.[^ndt-davie]
 
@@ -95,12 +95,15 @@ He founded no school, but he set a direction. [Albrecht Ritschl](https://en.wiki
 
 Karl Barth was his most powerful critic. He charged that Schleiermacher tried to speak of God by speaking of human beings in a loud voice.[^olson-journey] If theology starts from us, Barth argued, it may never get beyond us. Emil Brunner made a similar case.[^odcc] The philosopher Ludwig Feuerbach had already drawn the conclusion that "God" is only a name for what is human.
 
+He was attacked from the other side as well. D. F. Strauss thought that a sinless, ideal Christ was no easier to believe in than the Christ of the old creeds.[^marina-schleiermacher]
+
 Conservative Protestants, Catholics, and Orthodox add that he gave up too much. Roger Olson, an evangelical historian, writes that the Jesus of Schleiermacher is a perfect man but only a man.[^olson-journey]
 
 ### The case for him
 
 - His "feeling" is not turned in on itself. It is an awareness of One on whom we depend, and so it points beyond the self.[^ndt-davie]
-- He put Christ and redemption at the center of the whole system. He held that God was present in Christ as in no other human being.[^schleiermacher-faith]
+- He put Christ and redemption at the center of the whole system. He held that God was present in Christ as in no other human being.[^schleiermacher-faith] 
+- The name "father of liberal theology" does not match his own view of himself. Walter Wyman notes that he saw himself in the center, between rationalism and supernaturalism.[^marina-schleiermacher]
 - He wanted a faith that need not fear honest study.
 - Barth himself kept returning to him with great respect.[^ndt-davie]
 
@@ -128,6 +131,7 @@ Scholars have come back to him since the late twentieth century, helped by a new
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Grand Rapids: Baker Academic, 2003.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Mariña, Jacqueline, ed. *The Cambridge Companion to Friedrich Schleiermacher*. Cambridge: Cambridge University Press, 2005.
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 - Olson, Roger E. *The Journey of Modern Theology: From Reconstruction to Deconstruction*. Downers Grove, IL: IVP Academic, 2013.
 
@@ -148,3 +152,4 @@ Scholars have come back to him since the late twentieth century, helped by a new
 [^karkkainen-christology]: Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Grand Rapids: Baker Academic, 2003.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+[^marina-schleiermacher]: Mariña, Jacqueline, ed. *The Cambridge Companion to Friedrich Schleiermacher*. Cambridge: Cambridge University Press, 2005.

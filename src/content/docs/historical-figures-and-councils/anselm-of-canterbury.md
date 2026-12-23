@@ -18,19 +18,19 @@ This article describes his life, his way of thinking, his two best-known argumen
 
 **Archbishop.** Lanfranc had become archbishop of Canterbury, and he died in 1089. King [William II](https://en.wikipedia.org/wiki/William_II_of_England "William II on Wikipedia"), called Rufus, kept the post empty and took its income.[^sep-anselm] Only when he fell seriously ill in 1093 did he agree to an appointment, and he chose Anselm. The king recovered, and the quarrels began. They concerned church lands, which of two rival popes to recognize, and Anselm's wish to go to [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). In 1097 he left the country, and William did not let him return.[^odcc][^sep-anselm]
 
-**The quarrel over investiture.** William was killed in 1100, and his brother [Henry I](https://en.wikipedia.org/wiki/Henry_I_of_England "Henry I on Wikipedia") called Anselm home. By then the pope had forbidden rulers to invest bishops, that is, to give them the signs of their office. Anselm obeyed the pope and refused to consecrate the bishops whom Henry had invested. A second exile followed, from 1103 to 1107. In the end the king gave up investiture, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) allowed bishops to do homage to him for their lands.[^odcc][^schaff-history5]
+**The quarrel over investiture.** William was killed in 1100, and his brother [Henry I](https://en.wikipedia.org/wiki/Henry_I_of_England "Henry I on Wikipedia") called Anselm home. By then the pope had forbidden rulers to invest bishops, that is, to give them the signs of their office. Anselm obeyed the pope and refused to consecrate the bishops whom Henry had invested. He had received his own staff from William. According to [Thomas Williams](https://en.wikipedia.org/wiki/Thomas_Williams_%28philosopher%29 "Thomas Williams on Wikipedia"), he learned of the ban only at a synod in Rome in 1099 and was shocked by it. He obeyed it as a matter of conscience, though he never wrote in defense of the rule. He even supported Henry's request for an exception, but the pope refused. A second exile followed. It began in 1103 and ended in 1106 or 1107; the sources differ.[^williams-anselm-vsi] In the end the king gave up investiture, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) allowed bishops to do homage to him for their lands.[^odcc][^schaff-history5]
 
 **Character and death.** He was remembered for his gentleness. One story tells how he saved a hare that had run for shelter under his horse while hunters chased it.[^schaff-history5] He died on April 21, 1109, which is still his feast day.[^cathen-anselm] He was named a Doctor of the Church, a title for outstanding teachers, in 1720.[^sep-anselm]
 
 ### Writings
 
 - ***Monologion*** (about 1076). A meditation on the being of God, written at the request of his monks. They asked him to rest nothing on the authority of [Scripture](/systematic-theology/scripture-and-its-authority/), but to argue by reason alone.[^anselm-monologium]
-- ***Proslogion*** (1077-1078). An address to God, containing his most famous argument.[^sep-anselm]
+- ***Proslogion*** (1077-1078). An address to God, containing his most famous argument.[^sep-anselm] Prayer and close reasoning take turns in it, and the last chapters look forward to the joys of heaven.[^anselm-major-works]
 - **Three dialogues** on truth, free choice, and the fall of [the devil](/systematic-theology/satan-and-spiritual-evil/) (1080-1086). He defines freedom as the power to keep an upright will for its own sake.[^sep-anselm][^ndt-davie]
 - ***Cur Deus Homo*** ("Why God Became Man," 1095-1098). A dialogue with Boso, one of his monks. He began it in England, "under great anguish of heart," and finished it in exile in Italy.[^anselm-cur-deus-homo]
 - **On the procession of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/)** (1102). It grew out of his defense of the Western view before Greek bishops at the [Council of Bari](https://en.wikipedia.org/wiki/Council_of_Bari "Council of Bari on Wikipedia") in 1098.[^odcc]
 
-He also left letters, prayers, and meditations.[^schaff-history5] He is one of the medieval writers who speak of Christ as a mother.[^karkkainen-christology]
+He also left letters, prayers, and meditations.[^schaff-history5] Those he wrote as a monk at Bec speak warmly to his friends.[^anselm-major-works] He is one of the medieval writers who speak of Christ as a mother.[^karkkainen-christology]
 
 ### Faith seeking understanding
 
@@ -50,7 +50,9 @@ Anselm wanted a single argument that would need nothing outside itself.[^anselm-
 
 In the next chapter he goes further. This being cannot even be thought not to exist.[^anselm-proslogium]
 
-A monk named [Gaunilo](https://en.wikipedia.org/wiki/Gaunilo_of_Marmoutiers "Gaunilo on Wikipedia") replied "on behalf of the fool." By the same reasoning, he said, one could prove that a perfect island exists, because an island that is real is better than one that is only imagined.[^sep-anselm] Anselm answered that his reasoning holds only for this one case.[^odcc] Scholars disagree about whether he met the island example directly.[^sep-anselm]
+A monk named [Gaunilo](https://en.wikipedia.org/wiki/Gaunilo_of_Marmoutiers "Gaunilo on Wikipedia") replied "on behalf of the fool." By the same reasoning, he said, one could prove that a perfect island exists, because an island that is real is better than one that is only imagined.[^sep-anselm] Anselm answered that his reasoning holds only for this one case.[^odcc] Scholars disagree about whether he met the island example directly.[^sep-anselm] 
+
+Williams questions the usual reading itself. In his reply Anselm denied that he had relied on step 3, the claim that real existence is greater than existence in the mind. Williams takes the argument to be a different one. A being than which nothing greater can be thought could not be the kind of thing that might fail to exist. If it can be thought of at all, then it is real.[^williams-anselm-vsi]
 
 The debate has never stopped. [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) criticized an argument of this kind. [René Descartes](https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes "René Descartes on Wikipedia") offered a version of his own in the seventeenth century. [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant "Immanuel Kant on Wikipedia") objected that existence is not a quality that can be added to a thing to make it greater. In the twentieth century [Charles Hartshorne](https://en.wikipedia.org/wiki/Charles_Hartshorne "Charles Hartshorne on Wikipedia"), [Norman Malcolm](https://en.wikipedia.org/wiki/Norman_Malcolm "Norman Malcolm on Wikipedia"), and [Alvin Plantinga](https://en.wikipedia.org/wiki/Alvin_Plantinga "Alvin Plantinga on Wikipedia") worked out new forms.[^sep-ontological] The name *ontological argument* comes from later writers and not from Anselm. See [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 
@@ -65,7 +67,7 @@ He first turned away from an old explanation, in which the devil had gained righ
 - Human beings owe the payment but cannot make it, because everything they have is already owed to God. Only God is able to make it.
 - So the one who makes it must be both God and man. Christ, who had no sin and did not have to die, freely gave his life, and its worth outweighs all sins.
 
-Where did Anselm find the idea of satisfaction? Some have pointed to Germanic law or to the feudal lord's concern for his honor. [Alister McGrath](https://en.wikipedia.org/wiki/Alister_McGrath "Alister McGrath on Wikipedia") reports that most scholars look to the church's practice of penance, in which a sinner performed some act to make amends.[^mcgrath-historical-theology]
+Where did Anselm find the idea of satisfaction? Some have pointed to Germanic law or to the feudal lord's concern for his honor. [Alister McGrath](https://en.wikipedia.org/wiki/Alister_McGrath "Alister McGrath on Wikipedia") reports that most scholars look to the church's practice of penance, in which a sinner performed some act to make amends.[^mcgrath-historical-theology] Williams warns against pressing the picture of a debt or of a lord's honor too far. Anselm's [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") verb for "owe" also means "ought," and to honor God, for him, is simply to will what God wills.[^williams-anselm-vsi]
 
 ## Historical Context
 
@@ -110,16 +112,18 @@ Anselm is widely regarded as the most important theologian in the West between A
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
-- Kent, William. [St. Anselm](https://www.newadvent.org/cathen/01546a.htm). *The Catholic Encyclopedia*, vol. 1. 1907. New Advent.
 - Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Grand Rapids: Baker Academic, 2003.
+- Kent, William. [St. Anselm](https://www.newadvent.org/cathen/01546a.htm). *The Catholic Encyclopedia*, vol. 1. 1907. New Advent.
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012.
 - Oppy, Graham, et al. [Ontological Arguments](https://plato.stanford.edu/entries/ontological-arguments/). *Stanford Encyclopedia of Philosophy*.
 - Pelikan, Jaroslav. *The Growth of Medieval Theology (600-1300)*. Chicago: University of Chicago Press, 1978.
 - Schaff, Philip, and David S. Schaff. [*History of the Christian Church*, vol. 5](https://www.ccel.org/ccel/schaff/hcc5.html). Christian Classics Ethereal Library.
+- Williams, Thomas. *Anselm: A Very Short Introduction*. Oxford: Oxford University Press, 2022.
 - Williams, Thomas. [Anselm of Canterbury](https://plato.stanford.edu/entries/anselm/). *Stanford Encyclopedia of Philosophy*.
 
 **Works of Anselm**
 
+- Anselm of Canterbury. *The Major Works*. Edited by Brian Davies and G. R. Evans. Oxford World's Classics. Oxford: Oxford University Press, 1998.
 - Anselm of Canterbury. [*Cur Deus Homo*](https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp). Trans. Sidney Norton Deane. Fordham Internet Medieval Sourcebook.
 - Anselm of Canterbury. [*Monologium*](https://sourcebooks.fordham.edu/basis/anselm-monologium.asp). Trans. Sidney Norton Deane. Fordham Internet Medieval Sourcebook.
 - Anselm of Canterbury. [*Proslogium*](https://www.fordham.edu/halsall/basis/anselm-proslogium.asp). Trans. Sidney Norton Deane. Fordham Internet Medieval Sourcebook.
@@ -141,3 +145,5 @@ Anselm is widely regarded as the most important theologian in the West between A
 [^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012.
 [^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
 [^pelikan-ct3]: Pelikan, Jaroslav. *The Growth of Medieval Theology (600-1300)*. Chicago: University of Chicago Press, 1978.
+[^williams-anselm-vsi]: Williams, Thomas. *Anselm: A Very Short Introduction*. Oxford: Oxford University Press, 2022.
+[^anselm-major-works]: Anselm of Canterbury. *The Major Works*. Edited by Brian Davies and G. R. Evans. Oxford World's Classics. Oxford: Oxford University Press, 1998.
