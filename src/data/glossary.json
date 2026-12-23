@@ -6693,7 +6693,9 @@
 		"article": "Doctrine of God",
 		"varies": true,
 		"match": [
-			"divine simplicity"
+			"divine simplicity",
+			"God is simple",
+			"simplicity of God"
 		]
 	},
 	{
@@ -8740,6 +8742,34 @@
 		"varies": true,
 		"match": [
 			"Corpus Christi"
+		]
+	},
+	{
+		"term": "Abbey",
+		"definition": "A self-governing house of monks or nuns, led by an abbot or abbess. The name is also used for its church and buildings.",
+		"article": "Medieval Christianity",
+		"match": [
+			"abbey",
+			"abbeys",
+			"abbot",
+			"abbots",
+			"abbess"
+		]
+	},
+	{
+		"term": "Five Ways",
+		"definition": "The five arguments for the existence of God that Thomas Aquinas gives near the start of his Summa Theologiae: from change, from causes, from things that need not exist, from degrees of perfection, and from the order of nature.",
+		"article": "Thomas Aquinas",
+		"match": [
+			"five ways"
+		]
+	},
+	{
+		"term": "Gnosis",
+		"definition": "The Greek word for \"knowledge.\" In Gnosticism it means the secret, revealed knowledge that was thought to bring salvation to those who received it.",
+		"article": "Irenaeus of Lyons",
+		"match": [
+			"gnosis"
 		]
 	}
 ]
