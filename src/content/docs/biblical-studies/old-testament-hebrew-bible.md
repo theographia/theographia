@@ -28,7 +28,7 @@ The New Testament refers to the divisions of the Hebrew Scriptures in words of J
 
 ### Language and text
 
-Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The standard Hebrew text is the [Masoretic Text](https://en.wikipedia.org/wiki/Masoretic_Text "Masoretic Text on Wikipedia"), preserved and vocalized by the Masoretes; its oldest complete manuscript is the [Leningrad Codex](https://en.wikipedia.org/wiki/Leningrad_Codex "Leningrad Codex on Wikipedia") (early eleventh century), preserved and vocalized by Jewish scribes known as the Masoretes. Other important witnesses include the Greek translation called the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), the [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea "Dead Sea on Wikipedia") Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).[^tov-tc]
+Most of the Old Testament is written in Hebrew. Some parts, in Ezra and Daniel, and a few other verses, are in Aramaic. The standard Hebrew text is the [Masoretic Text](https://en.wikipedia.org/wiki/Masoretic_Text "Masoretic Text on Wikipedia"), preserved and vocalized by Jewish scribes known as the Masoretes; its oldest complete manuscript is the [Leningrad Codex](https://en.wikipedia.org/wiki/Leningrad_Codex "Leningrad Codex on Wikipedia") (early eleventh century). Other important witnesses include the Greek translation called the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), the [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea "Dead Sea on Wikipedia") Scrolls, and the Samaritan Pentateuch. The study of these witnesses is the subject of the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).[^brotzman-otc]
 
 ### Contents
 
@@ -79,9 +79,9 @@ Jews read the Tanakh as the Scripture of the covenant with Israel, interpreted i
 
 **The Second Temple period.** A Greek translation, the Septuagint, was begun in Hellenistic Egypt for Greek-speaking Jews, and the writings were commented on at Qumran. The Septuagint became the Old Testament of the Greek-speaking early church.[^bibleodyssey-septuagint][^bibleodyssey-dss-hebrew-bible]
 
-**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") versions, including the Vulgate, which [Jerome](https://en.wikipedia.org/wiki/Jerome "Jerome on Wikipedia") translated largely from the Hebrew, until [the Reformation](/church-history/protestant-reformation/).[^odcc][^tov-tc]
+**Judaism after 70 AD and the early church.** After the destruction of the Second Temple in AD 70, rabbinic Judaism gave the Hebrew Scriptures a central place, and the early church read the same writings as testifying to Christ. The two communities developed distinct interpretations. The Masoretic Text was later standardized in the Jewish tradition, and Christian Bibles in the East were based on the Septuagint, and in the West on [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") versions, including the Vulgate, which [Jerome](https://en.wikipedia.org/wiki/Jerome "Jerome on Wikipedia") translated largely from the Hebrew, until [the Reformation](/church-history/protestant-reformation/).[^odcc][^brotzman-otc]
 
-**The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text. Historical criticism, archaeology, and the discovery of the [Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls "Dead Sea Scrolls on Wikipedia") in the twentieth century have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.[^tov-tc]
+**The modern period.** Since the Reformation, Protestant translations have generally followed the Hebrew text, while the Catholic Church kept the Latin Vulgate as its official text, a status confirmed at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) in 1546. Historical criticism, archaeology, and the discovery of the [Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls "Dead Sea Scrolls on Wikipedia") in the twentieth century (the Qumran finds began in 1947) have changed the study of the Old Testament, and Jewish and Christian scholars now work side by side in many fields.[^brotzman-otc]
 
 ## Key Scripture References
 
@@ -110,7 +110,7 @@ Jews and Christians share the same writings, and both traditions agree that the 
 
 **Text and history**
 
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
+- Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism*. 2nd ed. Grand Rapids: Baker Academic, 2016.
 - Bible Odyssey (Society of Biblical Literature). [*Three Biblical Canons*](https://www.bibleodyssey.org/articles/three-biblical-canons/).
 - Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
 - Bible Odyssey (Society of Biblical Literature). [*What Is the Septuagint?*](https://www.bibleodyssey.org/articles/what-is-the-septuagint/).
@@ -126,7 +126,7 @@ Jews and Christians share the same writings, and both traditions agree that the 
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^tov-tc]: Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Fortress Press, 2011.
+[^brotzman-otc]: Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism*. 2nd ed. Baker Academic, 2016.
 [^bibleodyssey-three-canons]: Bible Odyssey (Society of Biblical Literature). [*Three Biblical Canons*](https://www.bibleodyssey.org/articles/three-biblical-canons/).
 [^cathen-scripture]: Catholic Encyclopedia. [*Scripture*](https://www.newadvent.org/cathen/13635b.htm).
 [^bibleodyssey-septuagint]: Bible Odyssey (Society of Biblical Literature). [*What Is the Septuagint?*](https://www.bibleodyssey.org/articles/what-is-the-septuagint/).
