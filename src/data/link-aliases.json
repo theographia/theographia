@@ -406,5 +406,13 @@
  "the Supper": "/systematic-theology/sacraments-and-ordinances/",
  "The Supper": "/systematic-theology/sacraments-and-ordinances/",
  "Radical Reformers": "/church-history/radical-reformation/",
- "radical Reformers": "/church-history/radical-reformation/"
+ "radical Reformers": "/church-history/radical-reformation/",
+ "Aquinas": "/historical-figures-and-councils/thomas-aquinas/",
+ "Thomas Aquinas": "/historical-figures-and-councils/thomas-aquinas/",
+ "Irenaeus": "/historical-figures-and-councils/irenaeus-of-lyons/",
+ "Barth": [
+  "/historical-figures-and-councils/karl-barth/",
+  "\\s+(?:Ehrman)"
+ ],
+ "Karl Barth": "/historical-figures-and-councils/karl-barth/"
 }

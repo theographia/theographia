@@ -2909,7 +2909,8 @@
 		"article": "Creeds of the Early Church",
 		"varies": true,
 		"match": [
-			"rule of faith"
+			"rule of faith",
+			"rule of truth"
 		]
 	},
 	{
@@ -3402,7 +3403,7 @@
 	{
 		"term": "Irenaeus",
 		"definition": "Bishop of Lyons in the late second century, author of Against Heresies, an early defender of the fourfold Gospel and the rule of faith.",
-		"article": "Early Christianity (First–Third Centuries)",
+		"article": "Irenaeus of Lyons",
 		"match": [
 			"Irenaeus"
 		]
@@ -4276,7 +4277,7 @@
 	{
 		"term": "Karl Barth",
 		"definition": "Swiss Reformed theologian (1886-1968) whose commentary on Romans and vast Church Dogmatics reshaped Protestant theology in the twentieth century, stressing God's self-revelation in Christ.",
-		"article": "Modern Christianity (1700–Present)",
+		"article": "Karl Barth",
 		"varies": true,
 		"match": [
 			"Karl Barth"
@@ -8655,6 +8656,90 @@
 		"match": [
 			"archetype",
 			"archetypes"
+		]
+	},
+	{
+		"term": "Thomism",
+		"definition": "The school of theology and philosophy that follows Thomas Aquinas. It has been especially strong among the Dominicans and in Catholic teaching.",
+		"article": "Thomas Aquinas",
+		"match": [
+			"Thomism",
+			"Thomist",
+			"Thomists",
+			"Thomistic"
+		]
+	},
+	{
+		"term": "Neo-Thomism",
+		"definition": "The revival of the thought of Thomas Aquinas in Catholic teaching during the nineteenth and twentieth centuries, encouraged by Pope Leo XIII in 1879.",
+		"article": "Thomas Aquinas",
+		"match": [
+			"Neo-Thomism",
+			"Neo-Thomist"
+		]
+	},
+	{
+		"term": "Beatific vision",
+		"definition": "The direct sight of God that is hoped for in heaven, in which the saved know God as he is. It has a central place in Catholic teaching, and some Protestants also speak of it.",
+		"article": "Thomas Aquinas",
+		"varies": true,
+		"match": [
+			"beatific vision"
+		]
+	},
+	{
+		"term": "Eternal law",
+		"definition": "In the thought of Thomas Aquinas, God's own plan by which he governs all of creation. Natural law is the share that rational creatures have in it.",
+		"article": "Thomas Aquinas",
+		"match": [
+			"eternal law"
+		]
+	},
+	{
+		"term": "Analogy of being",
+		"definition": "The idea that creatures, because God made them, are in some way like him, so that words drawn from them can truly be used of God. Many Catholic thinkers have defended it, and Karl Barth rejected it.",
+		"article": "Karl Barth",
+		"varies": true,
+		"match": [
+			"analogy of being",
+			"analogia entis"
+		]
+	},
+	{
+		"term": "Analogy of faith",
+		"definition": "For Karl Barth, the likeness between human words and God that comes only through God's revelation and is received in faith. Older writers use the phrase for reading each part of Scripture in harmony with the whole of Christian teaching.",
+		"article": "Karl Barth",
+		"varies": true,
+		"match": [
+			"analogy of faith",
+			"analogia fidei"
+		]
+	},
+	{
+		"term": "Dialectical theology",
+		"definition": "A Protestant movement of the 1920s, led by Karl Barth and others, which stressed the difference between God and human beings and held that truths such as judgment and grace must be stated together, without being smoothed into one system.",
+		"article": "Karl Barth",
+		"match": [
+			"dialectical theology",
+			"theology of crisis"
+		]
+	},
+	{
+		"term": "Quartodeciman",
+		"definition": "A name, from the Latin for \"fourteenth,\" for early Christians, chiefly in Asia Minor, who kept Easter on the date of the Jewish Passover whatever the day of the week.",
+		"article": "Irenaeus of Lyons",
+		"match": [
+			"Quartodeciman",
+			"Quartodecimans"
+		]
+	},
+	{
+		"term": "Corpus Christi",
+		"definition": "A Catholic feast in honor of the presence of Christ in the Eucharist, established in the thirteenth century. The name is Latin for \"body of Christ.\"",
+		"article": "Thomas Aquinas",
+		"varies": true,
+		"match": [
+			"Corpus Christi"
 		]
 	}
 ]

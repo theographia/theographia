@@ -754,5 +754,26 @@
 		"credit": "Perugino (Pietro di Cristoforo Vannucci); Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/16200"
+	},
+	"THG-0646": {
+		"file": "thg-0646.jpg",
+		"caption": "Saint Thomas Aquinas at prayer before a crucifix, oil painting by an unknown artist.",
+		"credit": "Wellcome Collection",
+		"license": "Public domain",
+		"source": "https://wellcomecollection.org/works/rmtgpkg8"
+	},
+	"THG-0613": {
+		"file": "thg-0613.jpg",
+		"caption": "Irenaeus of Lyons with an open book, detail of a Dutch etching after Jan Goeree (1698).",
+		"credit": "After Jan Goeree, published by François Halma; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200224046"
+	},
+	"THG-0701": {
+		"file": "thg-0701.jpg",
+		"caption": "The cathedral of Basel, the city where Karl Barth was born and later taught, lithograph by Domenico Quaglio (1823).",
+		"credit": "Domenico Quaglio II; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/121571"
 	}
 }

@@ -36,7 +36,7 @@ The tradition has developed a number of terms, which different churches use in d
 
 - **Common grace and saving grace.** Some traditions, especially the [Reformed](/denominations-and-traditions/reformed-christianity/), distinguish the grace by which God gives good gifts to all people, such as rain, order, and conscience, from the grace that saves.
 - **Prevenient grace.** Grace that comes before and prepares the human will for faith. It is taught in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) theology and in other traditions, though the term is used differently. In Wesleyan thought, prevenient grace is given to everyone and enables a free response, while in Reformed thought a similar idea is expressed by effectual calling.
-- **Operating and cooperating grace.** Augustine distinguished the grace by which God operates that we may will from the grace by which, when we will, he cooperates with the willing person. [Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Aquinas on Wikipedia") took up the distinction, dividing grace into operating and cooperating.[^aquinas-summa]
+- **Operating and cooperating grace.** Augustine distinguished the grace by which God operates that we may will from the grace by which, when we will, he cooperates with the willing person. [Aquinas](/historical-figures-and-councils/thomas-aquinas/) took up the distinction, dividing grace into operating and cooperating.[^aquinas-summa]
 - **Actual and habitual (sanctifying) grace.** Catholic theology distinguishes God's help in particular acts from the abiding gift of grace in [the soul](/systematic-theology/theological-anthropology/) that makes the person holy and pleasing to God.
 - **Irresistible, resistible, and sufficient grace.** These terms are used in debates over whether human beings can reject the grace that God gives.
 - **Means of grace.** The channels God uses to give grace, such as the word, prayer, baptism, and the Lord's Supper. Traditions differ on how many there are and how they work.
@@ -79,7 +79,7 @@ Most traditions teach that grace is given through the life of the church, in the
 
 **The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent.[^trent-waterworth] In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^schaff-creeds3][^erickson-ct]
 
-**The modern period.** [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia") affirmed that God gives himself to humankind in unconditional freedom and grace.[^britannica-barth] In the twentieth century, ecumenical dialogue on justification, notably between Lutherans and Catholics, reached a consensus in basic truths of the doctrine of justification.[^jddj-pccu]
+**The modern period.** [Karl Barth](/historical-figures-and-councils/karl-barth/) affirmed that God gives himself to humankind in unconditional freedom and grace.[^britannica-barth] In the twentieth century, ecumenical dialogue on justification, notably between Lutherans and Catholics, reached a consensus in basic truths of the doctrine of justification.[^jddj-pccu]
 
 ## Key Scripture References
 

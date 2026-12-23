@@ -16,7 +16,7 @@ Almost all Christians affirm that God is all-knowing. They differ on how he know
 
 A common definition says that God knows every truth and believes nothing false. Three reasons are usually given for ascribing such knowledge to him. [The Bible](/systematic-theology/scripture-and-its-authority/) speaks of it. The doctrine of providence seems to need it, since a God who guides the world toward a goal must know what is in it. And if God is the greatest being that can be conceived, as [Anselm of Canterbury](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm of Canterbury on Wikipedia") taught, he cannot be ignorant of anything.[^sep-omniscience]
 
-Theologians add that God does not know as we do. He does not learn, reason step by step, or find things out. [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia") taught that God knows all things in a single act by knowing himself, the cause of all that is.[^aquinas-summa]
+Theologians add that God does not know as we do. He does not learn, reason step by step, or find things out. [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that God knows all things in a single act by knowing himself, the cause of all that is.[^aquinas-summa]
 
 ### The biblical texts
 
