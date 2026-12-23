@@ -8148,5 +8148,14 @@
 		"year": "1999",
 		"isbn": "9780802846112",
 		"note": "In Jonathan's Calibre library (epub). Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "constantine-letter-2-68",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Life of Constantine, book 2, chapter 68: letter of Constantine to Alexander and Arius (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iv.vi.ii.lxviii.html",
+		"expect": "of a truly insignificant character",
+		"note": "Read. Read 2026-12-23."
 	}
 ]

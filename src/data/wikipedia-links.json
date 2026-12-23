@@ -797,7 +797,10 @@
  "Britain": {
   "title": "United Kingdom",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "pietism-and-the-evangelical-revivals": "Kingdom of Great Britain"
+  }
  },
  "British Empire": {
   "title": "British Empire",
@@ -10273,10 +10276,6 @@
   "title": "Pope Sylvester I",
   "priority": 1,
   "checked": "2026-12-23"
- },
- "Theonas of Marmarica": {
-  "title": "Theonas of Marmarica",
-  "priority": 1
  },
  "Paul of Samosata": {
   "title": "Paul of Samosata",
