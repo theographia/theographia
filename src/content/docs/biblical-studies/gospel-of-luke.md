@@ -35,7 +35,7 @@ The story begins and ends in the Temple at Jerusalem. The long journey in the mi
 
 ### Good news for the lost and the poor
 
-**The birth stories.** Luke tells them with [Mary](/historical-figures-and-councils/mary-mother-of-jesus/) at the center, where Matthew's account follows Joseph.[^odcc] Mary's song, the *Magnificat*, praises a [God](/systematic-theology/doctrine-of-god/) who lifts up the lowly and sends the rich away empty. Three other songs have entered the worship of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/): the *Benedictus* of Zechariah, the *Gloria* of the [angels](https://en.wikipedia.org/wiki/Angels_in_Christianity "angels on Wikipedia"), and the *Nunc Dimittis* of Simeon.[^hahn-catholic-dict]
+**The birth stories.** Luke tells them with [Mary](/historical-figures-and-councils/mary-mother-of-jesus/) at the center, where Matthew's account follows Joseph.[^odcc] Mary's song, the *Magnificat*, praises a [God](/systematic-theology/doctrine-of-god/) who lifts up the lowly and sends the rich away empty. Three other songs have entered the worship of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/): the *Benedictus* of Zechariah, the *Gloria* of the [angels](/systematic-theology/angels-and-demons/), and the *Nunc Dimittis* of Simeon.[^hahn-catholic-dict]
 
 **The sermon at [Nazareth](https://en.wikipedia.org/wiki/Nazareth "Nazareth on Wikipedia").** At the start of his work Jesus reads from [Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") in his home synagogue and says that the words have come true. He is sent to bring good news to the poor and freedom to the oppressed (Luke 4:16–21). His townspeople end by trying to kill him.
 
