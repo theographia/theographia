@@ -42,7 +42,7 @@ Scholars interpret this passage differently. Many read it as describing the choi
 
 The classical formulation, which was set out at the [Council of Chalcedon](/church-history/council-of-chalcedon-451/) in 451, holds that Christ is one person who has two natures, divine and human, and that these natures are united without being mixed or changed and without being divided or separated.[^percival-councils][^kelly-ecd] The doctrine has several parts.
 
-- **The Son is truly God.** The one who became incarnate is the eternal Son, who is of one substance with the Father, as the [Council of Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea "Council of Nicaea on Wikipedia") taught.
+- **The Son is truly God.** The one who became incarnate is the eternal Son, who is of one substance with the Father, as the [Council of Nicaea](/church-history/first-council-of-nicaea-325/) taught.
 - **The Son is truly human.** He took a full [human nature](/systematic-theology/theological-anthropology/), with body and soul, a human mind and will, and he was born, grew, hungered, suffered, and died.
 - **The two natures are united in one person.** The person of Christ is the eternal Son. It is not a union of two persons. The union is sometimes called the hypostatic union, from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *hypostasis*, "person."
 - **The incarnation is not a change in God.** The tradition holds that in becoming human the Son did not cease to be God and did not turn into something else. What is new is that the Son took on a human nature.

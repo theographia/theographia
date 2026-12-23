@@ -20,7 +20,7 @@ Kelly summarizes Athanasius's later case against Arius in three points: that Ari
 
 ### The key words
 
-- **Homoousios** ("of one substance" or "of the same being"). The word placed in the creed of [Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea "Nicaea on Wikipedia") to say that the Son shares the Father's being. The creed also says the Son is "begotten, not made" and "from the substance of the Father."[^anatolios-nicaea]
+- **Homoousios** ("of one substance" or "of the same being"). The word placed in the creed of [Nicaea](/church-history/first-council-of-nicaea-325/) to say that the Son shares the Father's being. The creed also says the Son is "begotten, not made" and "from the substance of the Father."[^anatolios-nicaea]
 - **Ousia and hypostasis.** Both words could mean "being" or "substance." In the Nicene Creed's closing condemnation they were used almost as synonyms; later theologians, notably [Basil of Caesarea](https://en.wikipedia.org/wiki/Basil_of_Caesarea "Basil of Caesarea on Wikipedia"), separated them, so that *ousia* names what the three share and *hypostasis* what is particular to each.[^anatolios-nicaea]
 - **Homoios** ("like"), **homoiousios** ("like in being"), and **heterousios** ("of a different being"). The labels of the groups described next.
 

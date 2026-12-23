@@ -38,7 +38,7 @@ At the second session, the *Tome* of Leo was read, and the bishops acclaimed it,
 
 ### The Definition
 
-The Definition was agreed upon at the fifth session.[^schaff-hcc3-chalcedon] The Roman legates and the imperial officials objected to a first draft, and most of the bishops at first wanted to keep it. Under pressure from the emperor, a committee revised it.[^percival-councils] The text confirms the [creeds](/systematic-theology/creeds-of-the-early-church/) of [Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea "Nicaea on Wikipedia") and Constantinople, the letters of Cyril, and the *Tome*,[^kelly-ecd] and it says that the council teaches:
+The Definition was agreed upon at the fifth session.[^schaff-hcc3-chalcedon] The Roman legates and the imperial officials objected to a first draft, and most of the bishops at first wanted to keep it. Under pressure from the emperor, a committee revised it.[^percival-councils] The text confirms the [creeds](/systematic-theology/creeds-of-the-early-church/) of [Nicaea](/church-history/first-council-of-nicaea-325/) and Constantinople, the letters of Cyril, and the *Tome*,[^kelly-ecd] and it says that the council teaches:
 
 - One and the same Son, our Lord Jesus Christ, who is perfect in Godhead and perfect in manhood, truly God and truly man, with a rational soul and a body.
 - He is of one substance (*homoousios*) with the Father in his Godhead and of one substance with us in his manhood, like us in all things except [sin](/systematic-theology/sin/).

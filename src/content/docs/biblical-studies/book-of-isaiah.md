@@ -97,7 +97,7 @@ Most critical scholars, Jewish and Christian, hold some form of the last view. M
 
 In 1947 a scroll with nearly the whole text of the book was found in a cave near the [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea "Dead Sea on Wikipedia"). It was copied by about 100 BC.[^oswalt-isaiah] The oldest complete [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") copies known until then were about a thousand years younger. There are many small differences, but it is plainly the same book, and all sixty-six chapters are there, with only small gaps. At least twenty-one copies of Isaiah were among the scrolls.[^bo-isaiah]
 
-The old [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation, the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), is much freer. The New Testament often quotes Isaiah from it.
+The old [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation, the [Septuagint](/biblical-studies/septuagint-greek-old-testament/), is much freer. The New Testament often quotes Isaiah from it.
 
 ### In the New Testament
 

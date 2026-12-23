@@ -950,5 +950,26 @@
 		"credit": "Unknown engraver; Wellcome Collection",
 		"license": "Public domain",
 		"source": "https://wellcomecollection.org/works/bcqjak9q"
+	},
+	"THG-0305": {
+		"file": "thg-0305.jpg",
+		"caption": "Philipp Jakob Spener, the pastor whose *Pia Desideria* (1675) gave Pietism its program.",
+		"credit": "Pieter Schenk; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200133935"
+	},
+	"THG-0248": {
+		"file": "thg-0248.jpg",
+		"caption": "The Emperor Constantine receives bishops at the Council of Nicaea, as imagined by a French artist in 1704.",
+		"credit": "Bernard Picart after Antoine Dieu; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200368250"
+	},
+	"THG-0347": {
+		"file": "thg-0347.jpg",
+		"caption": "The seventy translators under the Holy Spirit, a woodcut from the Nuremberg Chronicle of 1493.",
+		"credit": "Workshop of Michael Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200637884"
 	}
 }

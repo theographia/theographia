@@ -607,7 +607,7 @@
 	{
 		"term": "Homoousios",
 		"definition": "Greek for 'of the same substance'. The word used at Nicaea to say that the Son is fully God, of one being with the Father.",
-		"article": "Trinity"
+		"article": "First Council of Nicaea (325)"
 	},
 	{
 		"term": "Hypostasis",
@@ -813,7 +813,7 @@
 	{
 		"term": "Pietism",
 		"definition": "A movement of the seventeenth and eighteenth centuries, mainly in Lutheran and Reformed churches, that stressed personal faith and holy living.",
-		"article": "Modern Christianity (1700–Present)"
+		"article": "Pietism and the Evangelical Revivals"
 	},
 	{
 		"term": "Prevenient grace",
@@ -975,7 +975,7 @@
 	{
 		"term": "Septuagint",
 		"definition": "The Greek translation of the Hebrew Scriptures, begun in Alexandria in the third century BC and widely used by early Christians.",
-		"article": "Biblical Canon"
+		"article": "Septuagint (Greek Old Testament)"
 	},
 	{
 		"term": "Sola fide",
@@ -2319,7 +2319,7 @@
 	{
 		"term": "Council of Nicaea",
 		"definition": "The first ecumenical council, called by Emperor Constantine in 325. It condemned the teaching of Arius and affirmed that the Son is of the same substance as the Father, and its creed was later expanded into the Nicene Creed.",
-		"article": "Ecumenical Councils",
+		"article": "First Council of Nicaea (325)",
 		"match": [
 			"council of nicaea (325)",
 			"first council of nicaea",
@@ -3599,7 +3599,7 @@
 	{
 		"term": "Hexapla",
 		"definition": "Origen's six-column edition of the Old Testament (third century AD), setting the Hebrew text and several Greek translations side by side. It survives only in fragments and quotations.",
-		"article": "Origen of Alexandria",
+		"article": "Septuagint (Greek Old Testament)",
 		"match": [
 			"Hexapla"
 		]
@@ -9308,6 +9308,77 @@
 			"Romanticism",
 			"Romantics",
 			"Romantic writers"
+		]
+	},
+	{
+		"term": "Conventicle",
+		"definition": "A small private meeting for prayer and Bible reading, held outside the regular church service. Pietists and Puritans used such meetings, and governments sometimes banned them.",
+		"article": "Pietism and the Evangelical Revivals",
+		"match": [
+			"conventicle",
+			"conventicles",
+			"collegia pietatis"
+		]
+	},
+	{
+		"term": "Evangelical Revival",
+		"definition": "The movement of preaching and conversion in eighteenth-century Britain led by the Wesleys, George Whitefield and others.",
+		"article": "Pietism and the Evangelical Revivals",
+		"match": [
+			"Evangelical Revival"
+		]
+	},
+	{
+		"term": "Moravians",
+		"definition": "A Protestant church with roots in the followers of Jan Hus, renewed in the 1720s on Count Zinzendorf's estate in Germany and known for its missions.",
+		"article": "Pietism and the Evangelical Revivals",
+		"match": [
+			"Moravians",
+			"Moravian",
+			"Moravian Church"
+		]
+	},
+	{
+		"term": "New birth",
+		"definition": "The change by which God gives a person spiritual life, from the words of Jesus in John 3. Another name for regeneration.",
+		"article": "Pietism and the Evangelical Revivals",
+		"match": [
+			"new birth",
+			"born again"
+		]
+	},
+	{
+		"term": "Letter of Aristeas",
+		"definition": "A Jewish work of about the second century BC that tells how seventy-two elders translated the Law into Greek for the king of Egypt. Scholars regard the story as largely legend.",
+		"article": "Septuagint (Greek Old Testament)",
+		"match": [
+			"Letter of Aristeas"
+		]
+	},
+	{
+		"term": "Old Greek",
+		"definition": "The name scholars use for the first Greek translation of a book of the Old Testament, before later revisions.",
+		"article": "Septuagint (Greek Old Testament)",
+		"match": [
+			"Old Greek"
+		]
+	},
+	{
+		"term": "Canon (church law)",
+		"definition": "A rule made by a church council about order and discipline, such as the twenty canons of Nicaea.",
+		"article": "First Council of Nicaea (325)",
+		"match": [
+			"disciplinary canons",
+			"twenty canons"
+		]
+	},
+	{
+		"term": "Meletian schism",
+		"definition": "A split in the church of Egypt in the early fourth century, led by Bishop Meletius of Lycopolis. The Council of Nicaea tried to heal it.",
+		"article": "First Council of Nicaea (325)",
+		"match": [
+			"Meletian schism",
+			"Meletians"
 		]
 	}
 ]

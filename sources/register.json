@@ -8029,5 +8029,124 @@
 		"year": "2016",
 		"isbn": "9780664226206",
 		"note": "In Jonathan's Calibre library (epub). Translated by Tice, Kelsey and Lawler from the second edition of 1830-31. Propositions 3, 4, 11, 45, 94, 97, 99, 132, 163 and 170 and some notes read in part. Read 2026-12-23."
+	},
+	{
+		"id": "nicaea-creed",
+		"kind": "online",
+		"who": "First Council of Nicaea",
+		"title": "The Nicene Creed of 325, with its anathemas (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.iii.html",
+		"expect": "of the substance of the Father",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nicaea-synodal-letter",
+		"kind": "online",
+		"who": "First Council of Nicaea",
+		"title": "The Synodal Letter to the church of Alexandria (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.ix.html",
+		"expect": "at the same time with the Romans",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "constantine-easter",
+		"kind": "online",
+		"who": "Constantine the Great",
+		"title": "Letter on the keeping of Easter (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.x.html",
+		"expect": "anything in common with the Jews",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nicaea-canon-6",
+		"kind": "online",
+		"who": "First Council of Nicaea",
+		"title": "Canon 6, with notes (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.vi.viii.html",
+		"expect": "since the like is customary for the Bishop of Rome also",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nicaea-canon-8",
+		"kind": "online",
+		"who": "First Council of Nicaea",
+		"title": "Canon 8, with notes (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.vi.xii.html",
+		"expect": "they who are ordained shall continue as they are in the clergy",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nicaea-canon-13",
+		"kind": "online",
+		"who": "First Council of Nicaea",
+		"title": "Canon 13, with notes (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.vi.xix.html",
+		"expect": "Viaticum",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nicaea-canon-20",
+		"kind": "online",
+		"who": "First Council of Nicaea",
+		"title": "Canon 20, with notes (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.vii.vi.xxx.html",
+		"expect": "kneel",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-constantine-3-9",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Life of Constantine, book 3, chapter 9 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iv.vi.iii.ix.html",
+		"expect": "two hundred and fifty",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-constantine-3-10",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Life of Constantine, book 3, chapter 10 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iv.vi.iii.x.html",
+		"expect": "like some heavenly messenger of God",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "leo-bartholomew-2025",
+		"kind": "online",
+		"who": "Leo XIV and Bartholomew I",
+		"title": "Joint Declaration, 29 November 2025 (The Holy See)",
+		"url": "https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html",
+		"expect": "a providential event of unity",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "leo-iznik-2025",
+		"kind": "online",
+		"who": "Leo XIV",
+		"title": "Address at the ecumenical prayer service, Iznik, 28 November 2025 (The Holy See)",
+		"url": "https://www.vatican.va/content/leo-xiv/en/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html",
+		"expect": "What was at stake at Nicaea",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "olson-pietism",
+		"kind": "book",
+		"who": "Olson, Roger E.; Collins Winn, Christian T.",
+		"title": "Reclaiming Pietism: Retrieving an Evangelical Tradition",
+		"publisher": "Eerdmans",
+		"year": "2015",
+		"isbn": "9780802869098",
+		"note": "In Jonathan's Calibre library (epub). Read in part: chapters on origins, Spener, Francke, Zinzendorf, the hallmarks and the critics. Read 2026-12-23."
+	},
+	{
+		"id": "ulrich-scrolls",
+		"kind": "book",
+		"who": "Ulrich, Eugene",
+		"title": "The Dead Sea Scrolls and the Origins of the Bible",
+		"publisher": "Eerdmans",
+		"year": "1999",
+		"isbn": "9780802846112",
+		"note": "In Jonathan's Calibre library (epub). Read in part. Read 2026-12-23."
 	}
 ]
