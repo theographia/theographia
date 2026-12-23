@@ -20,13 +20,13 @@ The word "miracle" comes from the [Latin](https://en.wikipedia.org/wiki/Latin "L
 >
 > Exodus 14:21 (BSB)
 
-In the [New Testament](/biblical-studies/new-testament/), [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") names all three terms in his sermon at Pentecost, and treats them as God's testimony to Jesus:
+In the [New Testament](/biblical-studies/new-testament/), [Peter](/historical-figures-and-councils/peter-the-apostle/) names all three terms in his sermon at Pentecost, and treats them as God's testimony to Jesus:
 
 > Men of Israel, listen to this message: Jesus of Nazareth was a man certified by God to you by miracles, wonders, and signs, which God did among you through Him, as you yourselves know.
 >
 > Acts 2:22 (BSB)
 
-The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") gives the purpose of recording such signs:
+The [Gospel of John](/biblical-studies/gospel-of-john/) gives the purpose of recording such signs:
 
 > Jesus performed many other signs in the presence of His disciples, which are not written in this book. But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.
 >

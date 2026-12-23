@@ -32,7 +32,7 @@ The Bible is not a work of philosophy, but parts of it have shaped the discussio
 >
 > Exodus 3:14 (BSB)
 
-The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") opens with a term, *Logos* or "Word," that [Greek philosophers](https://en.wikipedia.org/wiki/Ancient_Greek_philosophy "Greek philosophers on Wikipedia") also used:
+The [Gospel of John](/biblical-studies/gospel-of-john/) opens with a term, *Logos* or "Word," that [Greek philosophers](https://en.wikipedia.org/wiki/Ancient_Greek_philosophy "Greek philosophers on Wikipedia") also used:
 
 > In the beginning was the Word, and the Word was with God, and the Word was God.
 >
@@ -50,7 +50,7 @@ Interpreters differ on whether Paul condemns philosophy as such or only a philos
 
 William Wood sorts Christian views of philosophy and theology into four groups.[^sep-theology-philosophy]
 
-- **Integration.** There is one search for the truth about God, and it uses every source of knowledge, revelation included. Many church fathers called [Christianity](/church-history/history-of-christianity/) itself the "true philosophy," and [Anselm of Canterbury](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm of Canterbury on Wikipedia") moved between argument and prayer without a break.
+- **Integration.** There is one search for the truth about God, and it uses every source of knowledge, revelation included. Many church fathers called [Christianity](/church-history/history-of-christianity/) itself the "true philosophy," and [Anselm of Canterbury](/historical-figures-and-councils/anselm-of-canterbury/) moved between argument and prayer without a break.
 - **Cooperation.** The two are distinct but cannot truly conflict. Philosophy works from what reason and experience teach everyone, and theology works from what God has revealed. [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) is the classic example. He called the other sciences the handmaids of sacred doctrine, which uses reason "not, indeed, to prove faith," but to make its teaching clearer, since "grace does not destroy nature but perfects it."[^aquinas-summa]
 - **Disjunction.** The two have different aims and hardly overlap. [Martin Luther](/historical-figures-and-councils/martin-luther/) and [John Calvin](/historical-figures-and-councils/john-calvin/) rejected the way late medieval teachers had joined them. They allowed philosophy a proper use in earthly matters, but held that the saving knowledge of God comes from his word and is received in faith, not reached by speculation.
 - **Conflict.** Christian teaching contradicts sound reason. Few Christians have held this. Wood argues that Tertullian, who is often quoted as an example, did not, and that the saying "I believe because it is absurd" is not what he wrote.

@@ -44,7 +44,7 @@ Other passages seem to point the other way. [Paul](/historical-figures-and-counc
 >
 > Matthew 7:7 (BSB)
 
-The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") holds the two together. No one has ever seen God, but the Son has made him known (John 1:18).
+The [Gospel of John](/biblical-studies/gospel-of-john/) holds the two together. No one has ever seen God, but the Son has made him known (John 1:18).
 
 ### The argument from nonresistant nonbelief
 
@@ -89,7 +89,7 @@ The Spanish Carmelite [John of the Cross](https://en.wikipedia.org/wiki/John_of_
 
 ## Historical Context
 
-**The early and [medieval church](/church-history/medieval-christianity/).** The church fathers, among them [Clement of Alexandria](https://en.wikipedia.org/wiki/Clement_of_Alexandria "Clement of Alexandria on Wikipedia"), [Origen](https://en.wikipedia.org/wiki/Origen "Origen on Wikipedia"), and [Augustine](/historical-figures-and-councils/augustine-of-hippo/), wrote of the unknowability of God.[^ndt-davie] [Anselm of Canterbury](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm of Canterbury on Wikipedia") opened his *Proslogion*, written in about 1077-1078, with a long complaint that he had been made to see God and had never yet done what he was made for. Later in the book he writes, "Thou art within me, and about me, and I feel thee not."[^anselm-proslogium] His famous argument for God's existence is set inside this prayer.
+**The early and [medieval church](/church-history/medieval-christianity/).** The church fathers, among them [Clement of Alexandria](https://en.wikipedia.org/wiki/Clement_of_Alexandria "Clement of Alexandria on Wikipedia"), [Origen](https://en.wikipedia.org/wiki/Origen "Origen on Wikipedia"), and [Augustine](/historical-figures-and-councils/augustine-of-hippo/), wrote of the unknowability of God.[^ndt-davie] [Anselm of Canterbury](/historical-figures-and-councils/anselm-of-canterbury/) opened his *Proslogion*, written in about 1077-1078, with a long complaint that he had been made to see God and had never yet done what he was made for. Later in the book he writes, "Thou art within me, and about me, and I feel thee not."[^anselm-proslogium] His famous argument for God's existence is set inside this prayer.
 
 **[The Reformation](/church-history/protestant-reformation/) and after.** Luther gave the theme of the hidden God a new place at the center of theology. In the next century Pascal, writing notes for a defense of [Christianity](/church-history/history-of-christianity/) that he did not live to finish, treated hiddenness not as an embarrassment to be explained away but as something a true religion ought to say about God.[^pascal-pensees-8]
 

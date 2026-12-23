@@ -28,7 +28,7 @@ The classic biblical text on inspiration is in the second letter to [Timothy](ht
 >
 > 2 Timothy 3:16-17 (BSB)
 
-The second letter of [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") speaks of the origin of prophecy in the activity of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through human beings:
+The second letter of [Peter](/historical-figures-and-councils/peter-the-apostle/) speaks of the origin of prophecy in the activity of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through human beings:
 
 > Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation. For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.
 >
@@ -52,7 +52,7 @@ Traditions use the words *infallible* and *inerrant* in different ways, and the 
 - Some [evangelical](https://en.wikipedia.org/wiki/Evangelicalism "evangelical on Wikipedia") and other scholars prefer to speak of Scripture's *truthfulness* or *trustworthiness* or to use the term *infallibility* instead of *inerrancy*, in part because of debates over how much precision the term demands.
 - Other theologians hold that Scripture is the church's authoritative witness but contains human limitations and errors on matters that are not central to its message.
 
-These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia"), Jesus is reported to have said that Scripture cannot be broken:
+These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the [Gospel of John](/biblical-studies/gospel-of-john/), Jesus is reported to have said that Scripture cannot be broken:
 
 > If he called them gods to whom the word of God came — and the Scripture cannot be broken —
 >

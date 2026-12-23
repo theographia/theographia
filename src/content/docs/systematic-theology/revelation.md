@@ -54,7 +54,7 @@ Special revelation is God's self-disclosure to particular people at particular t
 
 ### Christ as the center of revelation
 
-Christians hold that revelation is centered on Jesus Christ. The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") says that the Word who was with God has become human and has made God known:
+Christians hold that revelation is centered on Jesus Christ. The [Gospel of John](/biblical-studies/gospel-of-john/) says that the Word who was with God has become human and has made God known:
 
 > The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth.
 >

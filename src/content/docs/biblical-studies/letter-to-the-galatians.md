@@ -18,7 +18,7 @@ Paul writes to "the churches of Galatia" (1:2) in the form of a [Greek](https://
 
 - **Greeting (1:1-5).** Paul insists at once that he is an apostle (one sent out), "sent not from men nor by man."
 - **No other gospel (1:6-10).** The astonishment and the warning.
-- **Paul's story (1:11-2:14).** His call, his visits to [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), the agreement with the leaders there, and the clash with [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") at Antioch, to show that his message came by [revelation](/systematic-theology/revelation/) and not from the Jerusalem church.
+- **Paul's story (1:11-2:14).** His call, his visits to [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), the agreement with the leaders there, and the clash with [Peter](/historical-figures-and-councils/peter-the-apostle/) at Antioch, to show that his message came by [revelation](/systematic-theology/revelation/) and not from the Jerusalem church.
 - **The main statement (2:15-21).** People are not justified (put right with God) by works of the law but through faith in Christ.
 - **The argument from experience and [Scripture](/systematic-theology/scripture-and-its-authority/) (3:1-4:31).** [The Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia"), the curse and purpose of the law, sonship, and the allegory of [Hagar](https://en.wikipedia.org/wiki/Hagar "Hagar on Wikipedia") and [Sarah](https://en.wikipedia.org/wiki/Sarah "Sarah on Wikipedia").
 - **Freedom and life in the Spirit (5:1-6:10).** Freedom, flesh and Spirit, and mutual service.

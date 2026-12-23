@@ -40,7 +40,7 @@ Acts tells of a journey to Damascus to arrest believers there:
 >
 > Acts 9:3-6 (BSB)
 
-In the letters he lists the risen Jesus's appearance to himself with those to [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") and the others, and he counts himself an apostle on that ground (1 Corinthians 15:8-10; 9:1). Christian tradition has commonly spoken of this event as the conversion of Paul. Many modern scholars, among them Krister Stendahl, as James Dunn notes, prefer to speak of a call or commission, since Paul did not leave the God of Israel and says that he was set apart to preach to the gentiles, as [the prophets](/biblical-studies/old-testament-prophets/) were called. How far the event should be called a conversion, and what it meant for his view of the law and of his earlier life, is among the most discussed questions about him.[^dunn-paul][^wright-paul]
+In the letters he lists the risen Jesus's appearance to himself with those to [Peter](/historical-figures-and-councils/peter-the-apostle/) and the others, and he counts himself an apostle on that ground (1 Corinthians 15:8-10; 9:1). Christian tradition has commonly spoken of this event as the conversion of Paul. Many modern scholars, among them Krister Stendahl, as James Dunn notes, prefer to speak of a call or commission, since Paul did not leave the God of Israel and says that he was set apart to preach to the gentiles, as [the prophets](/biblical-studies/old-testament-prophets/) were called. How far the event should be called a conversion, and what it meant for his view of the law and of his earlier life, is among the most discussed questions about him.[^dunn-paul][^wright-paul]
 
 ### His work
 

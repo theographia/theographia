@@ -238,6 +238,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | payton-irenaeus | Payton, James R., Jr. | *Irenaeus on the Christian Faith: A Condensation of Against Heresies* | Pickwick Publications | 2011 | 9781608996247 | In Jonathan's Calibre library; the introduction (life, Gnosticism, Irenaeus's presentation of Christianity) read 2026-12-23. |
 | hunsinger-charity | Hunsinger, George | *Reading Barth with Charity: A Hermeneutical Proposal* | Baker Academic | 2015 | 9780801095313 | In Jonathan's Calibre library; the introduction, the opening of chapter 1 and part of the conclusion read 2026-12-23. Hunsinger is one party to the debate he describes. |
 | anderson-barth | Anderson, Clifford B., and Bruce L. McCormack, eds. | *Karl Barth and the Making of Evangelical Theology: A Fifty-Year Perspective* | Eerdmans | 2015 | 9780802872357 | In Jonathan's Calibre library (ebook ISBN 9781467442909); the introduction by Anderson read 2026-12-23. |
+| pelikan-ct3 | Pelikan, Jaroslav | *The Growth of Medieval Theology (600-1300)* | University of Chicago Press | 1978 | 9780226653747 | Passages on Anselm read 2026-12-23. In Jonathan's Calibre library. |
 
 ## Online texts and documents
 
@@ -730,3 +731,24 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | jp2-sollicitudo | John Paul II | Sollicitudo rei socialis (1987) | https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html | Section 36 read. Read 2026-12-23. |
 | bibleodyssey-egypt | Kaltner, John | Egypt (Bible Odyssey, Society of Biblical Literature) | https://www.bibleodyssey.org/articles/egypt/ | Read. Read 2026-12-23. |
 | nova-meyers | Meyers, Carol | Moses and the Exodus (interview, NOVA, PBS, 2008) | https://www.pbs.org/wgbh/nova/article/moses-exodus/ | Interview read in part: Canaanites in Egypt, no direct evidence, collective memory. Read 2026-12-23. |
+| clement-1 | Clement of Rome | First Letter to the Corinthians (1 Clement), at New Advent | https://www.newadvent.org/fathers/1010.htm | Chapter 5 read. Read 2026-12-23. |
+| ignatius-romans | Ignatius of Antioch | Letter to the Romans, at New Advent | https://www.newadvent.org/fathers/0107.htm | Chapter 4 read. Read 2026-12-23. |
+| eusebius-ch2 | Eusebius of Caesarea | Church History, book 2 (New Advent) | https://www.newadvent.org/fathers/250102.htm | Chapter 25 read in part. Read 2026-12-23. |
+| eusebius-ch3 | Eusebius of Caesarea | Church History, book 3 (New Advent) | https://www.newadvent.org/fathers/250103.htm | Chapters 1 and 39 read in part. Read 2026-12-23. |
+| eusebius-ch6 | Eusebius of Caesarea | Church History, book 6 (New Advent) | https://www.newadvent.org/fathers/250106.htm | Chapter 14 read in part. Read 2026-12-23. |
+| irenaeus-ah3-1 | Irenaeus of Lyon | Against Heresies, book 3, chapter 1 (New Advent) | https://www.newadvent.org/fathers/0103301.htm | Read. Read 2026-12-23. |
+| chrysostom-matthew-54 | John Chrysostom | Homily 54 on Matthew (New Advent) | https://www.newadvent.org/fathers/200154.htm | Passage on Matthew 16:18 read. Read 2026-12-23. |
+| augustine-tractate-124 | Augustine | Tractates on the Gospel of John, tractate 124 (New Advent) | https://www.newadvent.org/fathers/1701124.htm | Passage on the rock read. Read 2026-12-23. |
+| acts-of-peter | James, M. R., trans. | The Acts of Peter (Early Christian Writings) | http://www.earlychristianwritings.com/text/actspeter.html | Sections 35 to 38 read in part. Read 2026-12-23. |
+| bibleodyssey-peter | Dilley, Paul | Peter (Bible Odyssey, Society of Biblical Literature) | https://www.bibleodyssey.org/articles/peter/ | Read. Read 2026-12-23. |
+| bibleodyssey-john | McGrath, James F. | Gospel of John (Bible Odyssey, Society of Biblical Literature) | https://www.bibleodyssey.org/articles/gospel-of-john/ | Read. Read 2026-12-23. |
+| pastor-aeternus | First Vatican Council | Pastor Aeternus (Dogmatic Constitution on the Church of Christ, 1870; Papal Encyclicals Online) | https://www.papalencyclicals.net/councils/ecum20.htm | Chapter 1 read in part. Same page as Dei Filius. Read 2026-12-23. |
+| ut-unum-sint | John Paul II | Ut Unum Sint (encyclical letter, 1995) | https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html | Section 95 read in part. Read 2026-12-23. |
+| ravenna-2007 | Joint International Commission for the Theological Dialogue between the Roman Catholic Church and the Orthodox Church | Ecclesiological and Canonical Consequences of the Sacramental Nature of the Church (Ravenna, 2007) | http://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese.html | Sections 41 to 44 read in part. Read 2026-12-23. |
+| bookofconcord-treatise | Melanchthon, Philip | Treatise on the Power and Primacy of the Pope (BookOfConcord.org) | https://bookofconcord.org/power-and-primacy/ | Sections 22 and 23 read. Read 2026-12-23. |
+| cathen-anselm | Kent, William | St. Anselm (Catholic Encyclopedia, vol. 1, 1907) | https://www.newadvent.org/cathen/01546a.htm | Read in part. Read 2026-12-23. |
+| sep-anselm | Williams, Thomas | Anselm of Canterbury (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/entries/anselm/ | Sections 1, 2 and 4 read in part. Read 2026-12-23. |
+| sep-ontological | Oppy, Graham, et al. | Ontological Arguments (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/entries/ontological-arguments/ | Introduction and section 1 read. Read 2026-12-23. |
+| anselm-monologium | Anselm of Canterbury | Monologium (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook) | https://sourcebooks.fordham.edu/basis/anselm-monologium.asp | Preface read. Read 2026-12-23. |
+| anselm-cur-deus-homo | Anselm of Canterbury | Cur Deus Homo (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook) | https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp | Preface; book 1, chapters 1, 7, 11 and 21; book 2, chapter 6 read in part. Read 2026-12-23. |
+| schaff-history5 | Schaff, Philip, and David S. Schaff | History of the Christian Church, vol. 5: The Middle Ages, 1049-1294 (Christian Classics Ethereal Library) | https://www.ccel.org/ccel/schaff/hcc5.html | Sections 23, 24 and 98 read. Public-domain history; dated in places. Read 2026-12-23. |

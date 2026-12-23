@@ -22,7 +22,7 @@ The most quoted text is from the second letter to [Timothy](https://en.wikipedia
 
 The Greek word behind "God-breathed" is *theopneustos*, a word that occurs nowhere else in the New Testament. To call Scripture "inspired" in this sense is to say that it comes from God, not only that it inspires its readers.[^ndt-davie] Older English versions, such as the [King James Version](https://en.wikipedia.org/wiki/King_James_Version "King James Version on Wikipedia"), render the same word "given by inspiration of God." The verse says where Scripture comes from and what it is for. It does not say how the breathing worked. In its setting, "Scripture" most naturally refers to [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia")'s sacred writings, the books of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and Christians have applied it to the New Testament writings as these came to be recognized as Scripture (see [Biblical Canon](/biblical-studies/biblical-canon/)).
 
-The second key text is in the second letter of [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia"):
+The second key text is in the second letter of [Peter](/historical-figures-and-councils/peter-the-apostle/):
 
 > Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation. For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.
 >

@@ -30,7 +30,7 @@ Knox's doctrine of Scripture stood at the center of his program. He held that th
 
 This freedom was not license to disobey lawful authority. Knox distinguished between obedience to a ruler in civil matters and obedience to God in religion. When the two conflicted, he held that the apostles' answer governed:
 
-But [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") and the other apostles replied, “We must obey God rather than men” (Acts 5:29, BSB).
+But [Peter](/historical-figures-and-councils/peter-the-apostle/) and the other apostles replied, “We must obey God rather than men” (Acts 5:29, BSB).
 
 His concern for education appears in the *First Book of Discipline* (1560), which proposed a schoolmaster for every church, colleges in the larger towns, and three reformed universities at St Andrews, [Glasgow](https://en.wikipedia.org/wiki/Glasgow "Glasgow on Wikipedia"), and [Aberdeen](https://en.wikipedia.org/wiki/Aberdeen "Aberdeen on Wikipedia").[^knox-history-ccel] His confidence in Scripture's authority appears in Paul's words to [Timothy](https://en.wikipedia.org/wiki/Saint_Timothy "Timothy on Wikipedia"):
 

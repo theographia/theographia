@@ -24,7 +24,7 @@ The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of the
 >
 > Genesis 1:2 (BSB)
 
-The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), in his ministry, and, after his resurrection, in the church. In the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia"), Jesus promises the Spirit as one who will continue his teaching (John 14:26).
+The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), in his ministry, and, after his resurrection, in the church. In the [Gospel of John](/biblical-studies/gospel-of-john/), Jesus promises the Spirit as one who will continue his teaching (John 14:26).
 
 The coming of the Spirit on the first Christians is described in the [book of Acts](/biblical-studies/acts-of-the-apostles/).
 

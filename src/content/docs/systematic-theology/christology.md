@@ -20,7 +20,7 @@ This article describes the biblical basis, the terms and councils, the positions
 
 The New Testament presents Jesus as human and as having a unique relationship with God. Christians point to several kinds of text.
 
-- **His divinity.** The opening of the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") says of the Word:
+- **His divinity.** The opening of the [Gospel of John](/biblical-studies/gospel-of-john/) says of the Word:
 
   > In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through Him all things were made, and without Him nothing was made that has been made.
   >
@@ -94,7 +94,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 
 **The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") and [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia"), emphasized respectively the unity of the person and the distinction of the natures,[^karkkainen-christology] and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
-**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), such as [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia") and [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/), treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia") and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
+**The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), such as [Anselm](/historical-figures-and-councils/anselm-of-canterbury/) and [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/), treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia") and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
 **The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.[^karkkainen-christology]
 
