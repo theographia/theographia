@@ -146,7 +146,7 @@
 		"publisher": "Westminster John Knox Press",
 		"year": "2001",
 		"isbn": "9780664220280",
-		"note": "Editor and translator not confirmed by the catalog record; confirm before citing. The McNeill/Battles text was read in Jonathan's Calibre library on 2026-12-22."
+		"note": "Edited by John T. McNeill, translated by Ford Lewis Battles (Library of Christian Classics); Confirmed McNeill/Battles: Open Library record for ISBN 9780664220280 says 'edited by John T. McNeill; translated and indexed by Ford Lewis Battles', Westminster John Knox / Westminster Press, 2001, 2 vols. The text read (Calibre via Drive, epub) is the Library of Christian Classics translation ((c) 1960 Westminster Press; its copyright page says it was reissued 2006 by Westminster John Knox Press), so the 2001 date is that of the catalogued printing, not of the epub file. Passages read 2026-12-23: McNeill's introduction (history of the editions; the 1536 text; the 1559 plan; accommodation, Scripture and the Spirit, predestination, church, sacraments, Lord's Supper, civil government) and Institutes 1.13.1, 2.15.1, 3.11.1, 3.24.5, 4.1.9, 4.14.20, 4.20.3, 4.20.31."
 	},
 	{
 		"id": "gonzalez-sc1",
@@ -195,7 +195,7 @@
 		"title": "The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/creeds1.html",
 		"expect": "Creeds of Christendom",
-		"note": "Public-domain text of a nineteenth-century work; use it for the text of the creeds, not for current scholarship."
+		"note": "Public-domain text of a nineteenth-century work; use it for the text of the creeds, not for current scholarship. Third Chapter on Cyril Lucar (pp. 54-57: confession written in Latin 1629, Greek 1631, anathematized 1638, 1643, 1672) read 2026-12-23 via the Christian Open Library copy of CCEL."
 	},
 	{
 		"id": "schaff-hcc",
@@ -222,7 +222,7 @@
 		"title": "Institutes of the Christian Religion (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/calvin/institutes.html",
 		"expect": "Institutes",
-		"note": "Translator is not confirmed here; check the page before citing."
+		"note": "The CCEL text (title page names Henry Beveridge as translator) was downloaded and the two quoted phrases found 2026-12-23: 'some sense of Deity' (Book 1, ch. 3, sec. 1) and 'the human mind is, so to speak, a perpetual forge of idols' (Book 1, ch. 11, sec. 8)."
 	},
 	{
 		"id": "aquinas-summa",
@@ -804,7 +804,7 @@
 		"title": "The Creeds of Christendom, vol. 3 (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/creeds3.html",
 		"expect": "Creeds of Christendom",
-		"note": "Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship."
+		"note": "Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship. the Canons of the Synod of Dort (1618-1619, published 6 May 1619) read 2026-12-23 via the Christian Open Library copy of CCEL."
 	},
 	{
 		"id": "williams-radical",
@@ -3704,7 +3704,7 @@
 		"publisher": "Baker Academic",
 		"year": "2012",
 		"isbn": "9780801048708",
-		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "In Jonathan's Calibre library; passages read 2026-12-22. chapters 1-2 re-read 2026-12-23 (no central dogma; Calvin one source among many for the Reformed tradition; 'Calvinism' and TULIP; the Canons of Dort not a summary of Reformed theology)."
 	},
 	{
 		"id": "wcrc-timeline",
@@ -4465,6 +4465,44 @@
 		"title": "History of the Christian Church, vol. 8: Modern Christianity. The Swiss Reformation (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/hcc8.html",
 		"expect": "History of the Christian Church",
-		"note": "Public-domain history of 1893; dated, so use it for dates and events. Sections 10, 11, 20, 24, 26, 27, 31, 42, 46 and 47 (Zwingli at Zurich 1519, communion 1525, Anabaptists and Manz, Marburg, Bern 1528, 1529 war, Kappel) read 2026-12-23 through the Christian Open Library copy of CCEL."
+		"note": "Public-domain history of 1893; dated, so use it for dates and events. Sections 10, 11, 20, 24, 26, 27, 31, 42, 46 and 47 (Zwingli at Zurich 1519, communion 1525, Anabaptists and Manz, Marburg, Bern 1528, 1529 war, Kappel) read 2026-12-23 through the Christian Open Library copy of CCEL. Calvin sections read 2026-12-23 from the CCEL text of the 3rd revised edition: sections 69-72 (youth, conversion), 75 (Placards), 78-79 (Basel, Institutes), 81-84 (Geneva 1536-1538), 87, 92 (marriage), 94-95 (recall and return), 103-105 (church and state, Ordinances, Consistory), 107-109 (discipline, Libertines), 111 (commentaries), 125 (Bolsec), 137 and 139 (Servetus, judgments of the Reformers), 148-155 (trial and execution), 158 (Castellio), 160-161 (refugees, Academy), 164-165 (death)."
+	},
+	{
+		"id": "cary-luther",
+		"kind": "book",
+		"who": "Cary, Phillip",
+		"title": "Luther: Gospel, Law, and Reformation",
+		"publisher": "The Teaching Company",
+		"year": "2004",
+		"isbn": "9781565859593",
+		"note": "Course guidebook (24 lecture outlines, timeline, glossary, biographical notes) for The Great Courses lecture series, read as the epub in Jonathan's Calibre library via Drive (id 1SvWG5Y-AXKnovqIApaZGwO0slsc7NkCO). Open Library lists this ISBN as 'Luther: Gospel, Law, and Reformation - Part 2 of 2 - Lecture Transcript and Course Guide Book', The Teaching Company, 2004-01-01. Lectures 1-4, 7-13, 15, 17-24, timeline and glossary read 2026-12-23. Its timeline gives the Peace of Westphalia as 1643; its Lecture 9 and standard history give 1648, and the article uses 1648."
+	},
+	{
+		"id": "bookofconcord-smalcald-first",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Smalcald Articles, Part II, article 1 (First and Chief Article), BookOfConcord.org",
+		"url": "https://bookofconcord.org/smalcald-articles/ii/first-and-chief-article/",
+		"expect": "yielded",
+		"note": "Page read 2026-12-23: 'Of this article nothing can be yielded or surrendered ... even though heaven and earth ... should sink to ruin.' Translation is the older Triglotta/Bente-Dau text carried by BookOfConcord.org, not Kolb-Wengert."
+	},
+	{
+		"id": "manetsch-company",
+		"kind": "book",
+		"who": "Manetsch, Scott M.",
+		"title": "Calvin's Company of Pastors: Pastoral Care and the Emerging Reformed Church, 1536-1609",
+		"publisher": "Oxford University Press",
+		"year": "2013",
+		"isbn": "9780199938575",
+		"note": "Oxford University Press, New York, 2013 (copyright page: ISBN 978-0-19-993857-5, confirmed in Open Library by title, publisher and year). Epub read in Jonathan's Calibre library via Google Drive. Passages read 2026-12-23: Strasbourg and Bucer, the 1539 Sadoleto letter and the October 1540 invitation to return, the Ecclesiastical Ordinances and the Consistory (church court without corporal punishment; struggle 1542-1555 over excommunication; Consistory as a morals court), the Genevan Academy (1559), the Psalter of 1562, refugee pastors sent to France."
+	},
+	{
+		"id": "calvin-psalms-preface",
+		"kind": "online",
+		"who": "Calvin, John",
+		"title": "Author's Preface (Geneva, 22 July 1557) to the Commentary on the Psalms, English translation of 1845, vol. 1 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/calvin/calcom08",
+		"expect": "Psalms",
+		"note": "Public-domain text. Read 2026-12-23 via the Christian Open Library copy of CCEL and the CCEL text: the 'sudden conversion' passage, the Basel burnings and the purpose of the first Institutes, the return to Geneva, and the date line 'Geneva, July 22, 1557'."
 	}
 ]
