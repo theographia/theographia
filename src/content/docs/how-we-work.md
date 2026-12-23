@@ -26,6 +26,7 @@ These points apply to every article, so the articles do not repeat them.
 
 - **Fairness.** Each tradition is described in its own terms, and what a tradition teaches is kept apart from what historians can show.
 - **Bibliography.** The works listed are those the article's general outline draws on. Chapter and page references are not given.
+- **Links to Wikipedia.** A link with a small arrow (↗) leaves this site for a Wikipedia article on a background topic, such as a city or a ruler. It is there for convenience. Theographia does not check those pages and does not use them as sources.
 - **Related articles.** A linked title is published. A title without a link is planned.
 
 ## Scripture

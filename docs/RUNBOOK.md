@@ -17,7 +17,7 @@ If anything below cannot be done, STOP, leave the repo untouched on `main`, and 
 Folder: the script prints it. Theology & Doctrine goes to `systematic-theology`, except apologetics, philosophy of religion, natural theology, faith and reason and the problem of evil, which go to `apologetics-and-philosophy`.
 
 ## 2. Research (Gate B)
-- **Source rule (Jonathan, 2026-12-22; applies to every new footnote and overrides anything below that conflicts):** cite only (a) anything whose supporting text you can open and verify yourself from an official or authoritative source (public-domain works, official church and institution pages, publisher or journal pages), or (b) books in Jonathan's Calibre library (`C:\Users\jmcgi\Calibre Library` on his laptop), and then only after reading the relevant passage there. Do not add any other copyrighted book, even if it is already in the register. A scheduled run cannot reach the laptop, so it uses only (a); Calibre books are added later in a session linked to the computer. Jonathan's Google Drive counts the same way as his Calibre library (added 2026-12-22): copyrighted books there may be cited after reading the passage.
+- **Source rule (Jonathan, 2026-12-22; applies to every new footnote and overrides anything below that conflicts):** cite only (a) anything whose supporting text you can open and verify yourself from an official or authoritative source (public-domain works, official church and institution pages, publisher or journal pages), or (b) books in Jonathan's own libraries (Calibre, Google Drive, Logos, or files he attaches), and then only after reading the relevant passage there. Do not add any other copyrighted book, even if it is already in the register. His Calibre library is readable in any session, scheduled runs included, through the Google Drive connector (folder "Calibre Library"; the folder id and search tips are in `claude/theographia-status-and-plan.md`). If Drive is unavailable, use only (a) and say so in the PR.
 - Cite ONLY works in `sources/register.json` (see `sources/README.md`). To add a work: verify the ISBN in Open Library (title, publisher, year must match), add it to `register.json`, run `node scripts/check-citations.mjs`, regenerate the table with `--table`. Never guess a year, edition, publisher or locator. Cite works, not chapters or pages.
 - Online primary texts: CCEL, Vatican, Fordham. The Christian Open Library connector's `check_quote` can verify a quotation word for word. Quote a non-Scripture source only if verified that way (or from the text itself); otherwise paraphrase.
 - Keep claims at the level of the sources. Consensus claims plainly; contested claims tied to a named scholar or tradition.
@@ -51,7 +51,7 @@ Follow the standard exactly. Use an existing article of the same kind as the tem
 Model: `src/content/docs/systematic-theology/trinity.md`.
 - Keep the Quick Summary to one short opening paragraph.
 - Put numbered notes after claims that rest on a source: write `[^id]` after the sentence (id = the register id, e.g. `[^kelly-ecd]`) and define each at the very end of the file as `[^id]: Author. *Title*. Place: Publisher, Year.` Cite only works in `sources/register.json`, at work level. No page, chapter or section locator unless you have the text in front of you.
-- If a claim has no register source you can verify, either add and verify the work first, or soften the claim, or add `<sup class="theo-needed">source needed</sup>` after it. List every such flag in the PR description. Never invent a source to avoid a flag.
+- If a claim has no register source you can verify, either add and verify the work first, or soften or remove the claim. Do not leave `source needed` flags. Never invent a source.
 - Link the first mention in the text of every published article (division folder path, e.g. `/church-history/ecumenical-councils/`). No self-links. Check the target file exists.
 - Selected Bibliography stays, as further reading.
 
@@ -63,13 +63,21 @@ Every article must have one public-domain picture in its infobox (artwork, manus
 2. **Glossary.** Run `python3 scripts/glossary-candidates.py`. From the list pick only real technical terms that readers of the new articles would need (usually 3 to 10 per batch; ignore names of people, places and books). Add each to `src/data/glossary.json` with a definition of one or two sentences in your own words (not copied from a dictionary), `article` set to the exact title of the best live article, `varies: true` where traditions differ, `match` listing every spelling to detect, and `hover: false` for very common words. Check each definition against the three dictionaries in the project docs (`project_search`) where they cover it; list in the PR any term you could not check. This check is required (Jonathan, 2026-12-22). It includes terms drafted by other tools, such as Freebuff, which cannot see the dictionaries: Claude checks those before merging.
 3. Include both in the same batch pull request. The audit and build must still pass. List the new terms and the number of links added in the PR description.
 
+### 3c-2. Wikipedia links for background topics (Jonathan 2026-12-22)
+Run this AFTER the link pass, so our own articles come first.
+1. **Which kind of link.** Use the first that fits: a live Theographia article (plain text if it is in the index but not live yet); the glossary; for an ordinary background topic (place, people, empire, ruler, object, secular event), Wikipedia; no link for what most readers know. Never write an article on a background topic that is not in the index.
+2. **Preview, then apply.** `python3 scripts/wikipedia-links.py <the new files>`, read every line (is this the right place or person in this sentence?), then the same with `--apply`. It links first mentions only, at most 10 per article, only names on the approved list `src/data/wikipedia-links.json`. Fix wrong catches by hand and add an `after` or `before` pattern to the list so they do not come back.
+3. **Adding a name.** Add it to the list with the exact Wikipedia page title and a priority (1 = many readers will not know it, 2 = fairly familiar), then run `python3 scripts/wikipedia-links.py --check`. A name is not used until that check has confirmed its page and written the date. Read the description it prints: is it the right subject? The check refuses article titles, link aliases and glossary terms. If Wikipedia answers "too many requests", wait and try later.
+4. **When a new article goes live** on a topic that was on the list, remove the name from the list and the Wikipedia links to it, then run the link pass.
+5. `python3 scripts/wikipedia-links.py --audit` must print 0. Wikipedia is never a source: no links in notes, bibliographies, headings or quotations.
+
 ### 3d. Audit backlog (two live articles per run; Jonathan 2026-12-21)
 After 3c, open `docs/AUDIT-BACKLOG.md` and take the first two unchecked articles. Check every listed lead against sources (use the register; verify and add a source if needed), fix what is confirmed, soften or remove what cannot be sourced, and leave correct text alone. Tick the item with a short note. No `source needed` flags. Keep these edits in the same pull request, run the audit and build again, and list in the PR what was fixed, what was already correct and what could not be verified. If this step fails, skip it and still merge the new articles only if they pass on their own.
 
 ## 4. Mechanical audit (Gate E)
 1. Save every fetched verse in a file `verses.json` kept outside the repo (scratchpad): `{"John 3:16": "exact BSB text", ...}`.
 2. `python3 scripts/audit-articles.py --verses verses.json <the 5 files>` must print `PROBLEMS: 0`.
-3. `npx astro build` must pass. `node scripts/check-citations.mjs` and `node scripts/check-citations.mjs --articles` must pass.
+3. `python3 scripts/wikipedia-links.py --audit` must print 0. `npx astro build` must pass. `node scripts/check-citations.mjs` and `node scripts/check-citations.mjs --articles` must pass.
 
 ## 5. Review pass (Gate D, internal; this is the real check)
 Re-read each article as an adversary looking for errors. Do not skim. For each article check:
@@ -79,7 +87,7 @@ Re-read each article as an adversary looking for errors. Do not skim. For each a
 - Fairness: would a thoughtful member of each tradition recognize the description? Any "all Christians" or "always" that is too strong? Any claim that really belongs to one tradition stated as general?
 - Consensus claims the register's sources can support; contested claims named as contested.
 - Cross-check: does it contradict an already-published article?
-Fix what you find, then re-run section 4. Check that every note id used has a definition and every note supports the sentence it follows. Make a list of claims you could not verify, including every `source needed` flag (for the PR).
+Fix what you find, then re-run section 4. Check that every note id used has a definition and every note supports the sentence it follows. Make a list of claims you could not verify (for the PR).
 
 ## 6. Commit, pull request, merge
 0. Run `python3 scripts/update-recent.py` and commit `src/data/recent.json` with the batch (it feeds the home page's Recently added list; it needs the git history of the repo, so do not use a clone shallower than the last few days).

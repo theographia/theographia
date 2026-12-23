@@ -289,6 +289,27 @@ h4,
 	text-decoration-style: dotted;
 }
 
+/* Links to Wikipedia (background topics): plainer than our own links, with an outside-link arrow. */
+.sl-markdown-content a[href^='https://en.wikipedia.org/wiki/'] {
+	color: inherit;
+	text-decoration-line: underline;
+	text-decoration-style: solid;
+	text-decoration-color: var(--sl-color-gray-3);
+	text-decoration-thickness: 1px;
+}
+.sl-markdown-content a[href^='https://en.wikipedia.org/wiki/']:hover {
+	text-decoration-color: currentColor;
+}
+.sl-markdown-content a[href^='https://en.wikipedia.org/wiki/']::after {
+	content: '\2197';
+	content: '\2197' / ' (Wikipedia)';
+	display: inline-block;
+	margin-inline-start: 0.1em;
+	font-size: 0.7em;
+	vertical-align: 0.35em;
+	color: var(--sl-color-gray-3);
+}
+
 /* ---------- Wikipedia-style layout: Contents left, Appearance right ---------- */
 
 :root[data-has-sidebar] {

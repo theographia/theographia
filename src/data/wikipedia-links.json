@@ -1,0 +1,584 @@
+{
+ "Abbasid": {
+  "title": "Abbasid Caliphate",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Abbasid Caliphate": {
+  "title": "Abbasid Caliphate",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Aksum": {
+  "title": "Axum",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alexander the Great": {
+  "title": "Alexander the Great",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Alexandria": {
+  "title": "Alexandria",
+  "priority": 2,
+  "after": ",? (?:Virginia|in Virginia)",
+  "checked": "2026-12-22"
+ },
+ "Antioch": {
+  "title": "Antioch",
+  "priority": 1,
+  "after": "\\s+(?:in|of|on|near)\\s+(?:Pisidia|the Orontes)",
+  "checked": "2026-12-22",
+  "before": "Pisidian $"
+ },
+ "Antiochus IV": {
+  "title": "Antiochus IV Epiphanes",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Aristotle": {
+  "title": "Aristotle",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Asia Minor": {
+  "title": "Anatolia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Assyria": {
+  "title": "Assyria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Avignon": {
+  "title": "Avignon",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Babylon": {
+  "title": "Babylon",
+  "priority": 2,
+  "before": "(?:the great|great|of|as|for|called|harlot|city|beast and|fall of) $",
+  "checked": "2026-12-22"
+ },
+ "Babylonia": {
+  "title": "Babylonia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Baghdad": {
+  "title": "Baghdad",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Basel": {
+  "title": "Basel",
+  "priority": 2,
+  "after": " (?:Confession|Mission)",
+  "checked": "2026-12-22"
+ },
+ "Berea": {
+  "title": "Veria",
+  "priority": 1,
+  "after": " College",
+  "checked": "2026-12-22"
+ },
+ "Bithynia": {
+  "title": "Bithynia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Black Death": {
+  "title": "Black Death",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Bohemia": {
+  "title": "Bohemia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bosporus": {
+  "title": "Bosporus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Byzantine Empire": {
+  "title": "Byzantine Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Canaan": {
+  "title": "Canaan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cappadocia": {
+  "title": "Cappadocia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Carthage": {
+  "title": "Ancient Carthage",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Catherine of Aragon": {
+  "title": "Catherine of Aragon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Chang'an": {
+  "title": "Chang'an",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charlemagne": {
+  "title": "Charlemagne",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Charles V": {
+  "title": "Charles V, Holy Roman Emperor",
+  "priority": 1,
+  "after": "\\s+of (?:France|Sweden)",
+  "checked": "2026-12-22"
+ },
+ "Cilicia": {
+  "title": "Cilicia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Constantinople": {
+  "title": "Constantinople",
+  "priority": 2,
+  "checked": "2026-12-22",
+  "before": "Nicaea(?:,| and|, and) $"
+ },
+ "Corinth": {
+  "title": "Ancient Corinth",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ctesiphon": {
+  "title": "Ctesiphon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyrus the Great": {
+  "title": "Cyrus the Great",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Damascus": {
+  "title": "Damascus",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Diocletian": {
+  "title": "Diocletian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Edessa": {
+  "title": "Edessa",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Edward VI": {
+  "title": "Edward VI",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Elizabeth I": {
+  "title": "Elizabeth I",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Ephesus": {
+  "title": "Ephesus",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "(?:Nicaea[^.]*|after |not |\\*\\*|led to |decisions of )$"
+ },
+ "Erfurt": {
+  "title": "Erfurt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Franks": {
+  "title": "Franks",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Frederick the Wise": {
+  "title": "Frederick III of Saxony",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "French Revolution": {
+  "title": "French Revolution",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Galatia": {
+  "title": "Galatia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Galilee": {
+  "title": "Galilee",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gaul": {
+  "title": "Gaul",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Geneva": {
+  "title": "Geneva",
+  "priority": 2,
+  "after": " (?:Bible|Catechism|Confession|Academy)",
+  "checked": "2026-12-22"
+ },
+ "Goths": {
+  "title": "Goths",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Henry VIII": {
+  "title": "Henry VIII",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Holy Roman Empire": {
+  "title": "Holy Roman Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Huns": {
+  "title": "Huns",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Iconium": {
+  "title": "Konya",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Industrial Revolution": {
+  "title": "Industrial Revolution",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Judea": {
+  "title": "Judea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Justinian I": {
+  "title": "Justinian I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kerala": {
+  "title": "Kerala",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kingdom of Aksum": {
+  "title": "Kingdom of Aksum",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Leipzig": {
+  "title": "Leipzig",
+  "priority": 2,
+  "after": " (?:Debate|Disputation|Interim)",
+  "checked": "2026-12-22"
+ },
+ "Low Countries": {
+  "title": "Low Countries",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lycaonia": {
+  "title": "Lycaonia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lystra": {
+  "title": "Lystra",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mary I": {
+  "title": "Mary I",
+  "priority": 1,
+  "after": "\\s+of Scot",
+  "checked": "2026-12-22"
+ },
+ "Mesopotamia": {
+  "title": "Mesopotamia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mongols": {
+  "title": "Mongols",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Münster": {
+  "title": "Münster",
+  "priority": 1,
+  "after": " (?:University|Institute)",
+  "checked": "2026-12-22"
+ },
+ "Nebuchadnezzar": {
+  "title": "Nebuchadnezzar II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nero": {
+  "title": "Nero",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Nineveh": {
+  "title": "Nineveh",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nisibis": {
+  "title": "Nusaybin",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nubia": {
+  "title": "Nubia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Oliver Cromwell": {
+  "title": "Oliver Cromwell",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Ottoman Empire": {
+  "title": "Ottoman Empire",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Pamphylia": {
+  "title": "Pamphylia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Parthians": {
+  "title": "Parthia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Patmos": {
+  "title": "Patmos",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peace of Westphalia": {
+  "title": "Peace of Westphalia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peasants' War": {
+  "title": "German Peasants' War",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pergamum": {
+  "title": "Pergamon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philippi": {
+  "title": "Philippi",
+  "priority": 1,
+  "after": "\\s+(?:Jesuits)",
+  "checked": "2026-12-22"
+ },
+ "Phrygia": {
+  "title": "Phrygia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Plato": {
+  "title": "Plato",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Pliny the Younger": {
+  "title": "Pliny the Younger",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pontus": {
+  "title": "Pontus (region)",
+  "priority": 1,
+  "after": " Euxinus",
+  "checked": "2026-12-22"
+ },
+ "printing press": {
+  "title": "printing press",
+  "priority": 2
+ },
+ "Prussia": {
+  "title": "Prussia",
+  "priority": 2,
+  "after": "n?s? Union",
+  "checked": "2026-12-22"
+ },
+ "Ptolemaic Kingdom": {
+  "title": "Ptolemaic Kingdom",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ravenna": {
+  "title": "Ravenna",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Renaissance": {
+  "title": "Renaissance",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Roman Empire": {
+  "title": "Roman Empire",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Samaria": {
+  "title": "Samaria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sasanian Empire": {
+  "title": "Sasanian Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Saxony": {
+  "title": "Electorate of Saxony",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Scandinavia": {
+  "title": "Scandinavia",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Schmalkaldic League": {
+  "title": "Schmalkaldic League",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Seleucia-Ctesiphon": {
+  "title": "Ctesiphon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Seleucid Empire": {
+  "title": "Seleucid Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Shapur II": {
+  "title": "Shapur II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Smyrna": {
+  "title": "Smyrna",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Strasbourg": {
+  "title": "Strasbourg",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Tacitus": {
+  "title": "Tacitus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Tang dynasty": {
+  "title": "Tang dynasty",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Tarsus": {
+  "title": "Tarsus, Mersin",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Theodosius I": {
+  "title": "Theodosius I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Theodosius II": {
+  "title": "Theodosius II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thessalonica": {
+  "title": "Thessaloniki",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Trajan": {
+  "title": "Trajan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Transylvania": {
+  "title": "Transylvania",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ugarit": {
+  "title": "Ugarit",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Vandals": {
+  "title": "Vandals",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Visigoths": {
+  "title": "Visigoths",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Wartburg": {
+  "title": "Wartburg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Wittenberg": {
+  "title": "Wittenberg",
+  "priority": 1,
+  "after": " (?:Concord|Articles)",
+  "checked": "2026-12-22"
+ },
+ "Zurich": {
+  "title": "Zurich",
+  "priority": 2,
+  "after": " (?:Bible|Agreement|Consensus)",
+  "checked": "2026-12-22"
+ }
+}
