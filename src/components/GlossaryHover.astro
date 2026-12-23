@@ -10,8 +10,8 @@ const { title } = Astro.props;
 <div hidden data-glossary-page={title}></div>
 
 <script>
-	type Entry = { term: string; def: string; anchor: string; article: string | null; url: string | null; match: string[] | null; cs: boolean };
-	const MAX = 40;
+	type Entry = { term: string; def: string; anchor: string; article: string | null; url: string | null; match: string[] | null; skip: string[] | null; cs: boolean };
+	const MAX = 150; // a safety stop, not a target
 	const SKIP = 'a, h1, h2, h3, h4, h5, h6, blockquote, sup, code, pre, figure, button, .theo-infobox, .theo-term, section.footnotes, [data-footnotes]';
 
 	async function run() {
@@ -38,6 +38,8 @@ const { title } = Astro.props;
 				byWord.set(key, e);
 				(e.cs ? cs : ci).push(f);
 			}
+			// Longer phrases that mean something else ("prime minister"): matched first, and left alone.
+			for (const f of e.skip ?? []) (e.cs ? cs : ci).push(f);
 		}
 		const build = (list: string[], flags: string) =>
 			list.length ? new RegExp('(?<![\\w])(?:' + list.sort((a, b) => b.length - a.length).map(esc).join('|') + ')(?![\\w])', flags) : null;
@@ -90,6 +92,17 @@ const { title } = Astro.props;
 				plan.push({ node, ...h });
 				last = h.end;
 			}
+		}
+
+		// Terms that appear only as a link to one of our articles keep the link and also show the definition.
+		for (const el of root.querySelectorAll<HTMLAnchorElement>("a[href^='/']")) {
+			if (stop && stop.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING) break;
+			if (used.size >= MAX) break;
+			const words = (el.textContent ?? '').replace(/’/g, "'");
+			const entry = byWord.get(words) ?? byWord.get(words.toLowerCase());
+			if (!entry || used.has(entry)) continue;
+			used.set(entry, true);
+			linked.push({ el, entry });
 		}
 
 		// Wrap from the end of each text node so earlier positions stay valid.
