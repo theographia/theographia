@@ -30,7 +30,9 @@ Both sides quoted [Scripture](/systematic-theology/scripture-and-its-authority/)
 
 ### The creed
 
-The bishops first rejected a statement of faith from Arius's supporters. William Rusch thinks that there were probably three groups in the hall: the friends of Arius, his firm opponents, and a large middle body of Eastern bishops who wanted to keep the older ways of speaking about the Word.[^rusch-trinitarian] Eusebius of Caesarea then put forward a creed, perhaps the one used for [baptism](/systematic-theology/sacraments-and-ordinances/) in his own church. The creed that was finally adopted was probably based on another one, with phrases added to rule Arius out.[^odcc][^williams-arius] The main additions were these:[^nicaea-creed]
+William Rusch thinks that there were probably three groups in the hall: the friends of Arius, his firm opponents, and a large middle body of Eastern bishops who wanted to keep the older ways of speaking about the Word.[^rusch-trinitarian]
+
+The bishops first rejected a statement of faith from Arius's supporters. Eusebius of Caesarea then put forward a creed, perhaps the one used for [baptism](/systematic-theology/sacraments-and-ordinances/) in his own church. The creed that was finally adopted was probably based on another one, with phrases added to rule Arius out.[^odcc][^williams-arius] The main additions were these:[^nicaea-creed]
 
 - The Son is "of the substance of the Father."
 - He is "begotten, not made."

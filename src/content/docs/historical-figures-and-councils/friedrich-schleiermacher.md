@@ -32,7 +32,7 @@ This does not mean that each believer makes up a private religion. Schleiermache
 
 What makes [Christianity](/church-history/history-of-christianity/) different from other faiths? Schleiermacher's answer is that in it "everything is referred to the redemption accomplished through Jesus of Nazareth."[^schleiermacher-faith]
 
-[Sin](/systematic-theology/sin/), for him, is whatever holds back our awareness of God. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) was a human being like us in every way but one. His God-consciousness was always strong and never clouded, and this "was an actual being of God in him."[^schleiermacher-faith] He redeems people by drawing them into it, through the life of the church. Two things must therefore be true of him. He must share our [human nature](/systematic-theology/theological-anthropology/), and he must not himself need to be redeemed.[^marina-schleiermacher] MacCulloch sums up the point: the special gift of Christianity is the person of Jesus.[^macculloch-history]
+[Sin](/systematic-theology/sin/), for him, is whatever holds back our awareness of God. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) was a human being like us in every way but one. His God-consciousness was always strong and never clouded, and this "was an actual being of God in him."[^schleiermacher-faith] He redeems people by drawing them into it, through the life of the church. MacCulloch sums up the point: the special gift of Christianity is the person of Jesus.[^macculloch-history] A redeemer, on this view, has to be truly human, and yet free from the need that he meets in others and able to meet it.[^marina-schleiermacher]
 
 Schleiermacher rejected the older language of two natures in one person as confused.[^olson-journey] He wrote that the resurrection and ascension are not proper parts of the doctrine of Christ's person, because the disciples had come to faith in him without them.[^schleiermacher-faith] He also thought that people could believe in Christ as Redeemer without accepting the virgin birth.[^schleiermacher-faith]
 
@@ -71,7 +71,7 @@ He taught at [Halle](https://en.wikipedia.org/wiki/Halle_%28Saale%29 "Halle on W
 
 [Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel "Hegel on Wikipedia"), the philosopher, became his colleague in Berlin. The two did not get on. Hegel looked for God in reason and history, and Schleiermacher in piety.[^macculloch-history][^olson-journey]
 
-From about 1809 until his death Schleiermacher preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia. He was no servant of the state in church matters. When the king wrote an order of worship in the 1820s and tried to impose it, Schleiermacher objected publicly that worship was for congregations to decide.[^marina-schleiermacher]
+From about 1809 until his death Schleiermacher preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia. When the king wrote an order of worship in the 1820s and tried to impose it, Schleiermacher objected publicly that worship was for congregations to decide.[^marina-schleiermacher]
 
 *The Christian Faith* came out in 1821–22, and in a revised form in 1830–31. One standard dictionary ranks it, together with [Karl Barth](/historical-figures-and-councils/karl-barth/)'s *Church Dogmatics*, as the most important Protestant work of theology since Calvin's *Institutes*.[^ndt-davie]
 
@@ -93,7 +93,9 @@ He founded no school, but he set a direction. [Albrecht Ritschl](https://en.wiki
 
 ### The case against him
 
-Karl Barth was his most powerful critic. He charged that Schleiermacher tried to speak of God by speaking of human beings in a loud voice.[^olson-journey] If theology starts from us, Barth argued, it may never get beyond us. Emil Brunner made a similar case.[^odcc] He was attacked from the other side as well. D. F. Strauss thought that a sinless, ideal Christ was no easier to believe in than the Christ of the old creeds.[^marina-schleiermacher] The philosopher Ludwig Feuerbach had already drawn the conclusion that "God" is only a name for what is human.
+Karl Barth was his most powerful critic. He charged that Schleiermacher tried to speak of God by speaking of human beings in a loud voice.[^olson-journey] If theology starts from us, Barth argued, it may never get beyond us. Emil Brunner made a similar case.[^odcc] The philosopher Ludwig Feuerbach had already drawn the conclusion that "God" is only a name for what is human.
+
+He was attacked from the other side as well. D. F. Strauss thought that a sinless, ideal Christ was no easier to believe in than the Christ of the old creeds.[^marina-schleiermacher]
 
 Conservative Protestants, Catholics, and Orthodox add that he gave up too much. Roger Olson, an evangelical historian, writes that the Jesus of Schleiermacher is a perfect man but only a man.[^olson-journey]
 
@@ -101,7 +103,7 @@ Conservative Protestants, Catholics, and Orthodox add that he gave up too much. 
 
 - His "feeling" is not turned in on itself. It is an awareness of One on whom we depend, and so it points beyond the self.[^ndt-davie]
 - He put Christ and redemption at the center of the whole system. He held that God was present in Christ as in no other human being.[^schleiermacher-faith] 
-- He did not think of himself as the founder of a liberal party. Walter Wyman notes that he was looking for a middle way between rationalism and supernaturalism.[^marina-schleiermacher]
+- The name "father of liberal theology" does not match his own view of himself. Walter Wyman notes that he saw himself in the center, between rationalism and supernaturalism.[^marina-schleiermacher]
 - He wanted a faith that need not fear honest study.
 - Barth himself kept returning to him with great respect.[^ndt-davie]
 
