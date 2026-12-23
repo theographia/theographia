@@ -1,236 +1,323 @@
 {
-	"Jesus": "/historical-figures-and-councils/jesus-of-nazareth/",
-	"Paul": "/historical-figures-and-councils/paul-the-apostle/",
-	"Augustine": "/historical-figures-and-councils/augustine-of-hippo/",
-	"Luther": "/historical-figures-and-councils/martin-luther/",
-	"Holy Spirit": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
-	"Jesus Christ": "/historical-figures-and-councils/jesus-of-nazareth/",
-	"Roman Catholic Church": "/denominations-and-traditions/catholic-church-catholicism/",
-	"Catholic Church": "/denominations-and-traditions/catholic-church-catholicism/",
-	"Catholicism": "/denominations-and-traditions/catholic-church-catholicism/",
-	"Roman Catholic": "/denominations-and-traditions/catholic-church-catholicism/",
-	"Eastern Orthodox": [
-		"/denominations-and-traditions/eastern-orthodox-church/",
-		"\\s+(?:Church)"
-	],
-	"Eastern Orthodoxy": "/denominations-and-traditions/eastern-orthodox-church/",
-	"Orthodox Church": "/denominations-and-traditions/eastern-orthodox-church/",
-	"Oriental Orthodox": [
-		"/denominations-and-traditions/oriental-orthodox-churches/",
-		"\\s+Churches"
-	],
-	"Protestants": "/denominations-and-traditions/protestant-christianity/",
-	"Protestantism": "/denominations-and-traditions/protestant-christianity/",
-	"Protestant": [
-		"/denominations-and-traditions/protestant-christianity/",
-		"\\s+(?:Reformation|Christianity|Reformers?)"
-	],
-	"Reformed": [
-		"/denominations-and-traditions/reformed-christianity/",
-		"\\s+Christianity"
-	],
-	"Reformed churches": "/denominations-and-traditions/reformed-christianity/",
-	"Lutheranism": "/denominations-and-traditions/lutheran-christianity/",
-	"Lutherans": "/denominations-and-traditions/lutheran-christianity/",
-	"Lutheran": [
-		"/denominations-and-traditions/lutheran-christianity/",
-		"\\s+(?:Christianity|Reformation|World Federation)"
-	],
-	"Anglicans": "/denominations-and-traditions/anglican-communion/",
-	"Anglican": [
-		"/denominations-and-traditions/anglican-communion/",
-		"\\s+Communion"
-	],
-	"Baptists": "/denominations-and-traditions/baptist-traditions/",
-	"Baptist": [
-		"/denominations-and-traditions/baptist-traditions/",
-		"\\s+(?:Traditions|World Alliance)",
-		null
-	],
-	"Methodists": [
-		"/denominations-and-traditions/wesleyan-and-methodist-traditions/",
-		null,
-		"World\\s+$"
-	],
-	"Methodist": [
-		"/denominations-and-traditions/wesleyan-and-methodist-traditions/",
-		"\\s+Traditions",
-		"World\\s+$"
-	],
-	"Pentecostalism": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
-	"Pentecostals": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
-	"Anabaptists": "/denominations-and-traditions/anabaptist-traditions/",
-	"Anabaptist": [
-		"/denominations-and-traditions/anabaptist-traditions/",
-		"\\s+Traditions"
-	],
-	"Church of the East": "/denominations-and-traditions/church-of-the-east-tradition/",
-	"the Reformation": "/church-history/protestant-reformation/",
-	"Reformation": [
-		"/church-history/protestant-reformation/",
-		"(?!x)x",
-		"[A-Z][a-z]+\\s+$"
-	],
-	"Council of Chalcedon": "/church-history/council-of-chalcedon-451/",
-	"Chalcedon": "/church-history/council-of-chalcedon-451/",
-	"Council of Ephesus": "/church-history/council-of-ephesus-431/",
-	"Council of Trent": "/church-history/catholic-reformation-and-council-of-trent/",
-	"ecumenical councils": "/church-history/ecumenical-councils/",
-	"Ecumenical Councils": "/church-history/ecumenical-councils/",
-	"early church": "/church-history/early-christianity-first-third-centuries/",
-	"early Christianity": "/church-history/early-christianity-first-third-centuries/",
-	"Middle Ages": "/church-history/medieval-christianity/",
-	"Gospels": "/biblical-studies/the-four-gospels/",
-	"four Gospels": "/biblical-studies/the-four-gospels/",
-	"Hebrew Bible": "/biblical-studies/old-testament-hebrew-bible/",
-	"hermeneutics": "/biblical-studies/biblical-interpretation-hermeneutics/",
-	"textual criticism": "/biblical-studies/textual-criticism-of-the-bible/",
-	"biblical canon": "/biblical-studies/biblical-canon/",
-	"sacraments": "/systematic-theology/sacraments-and-ordinances/",
-	"predestination": "/systematic-theology/election-and-predestination/",
-	"christology": "/systematic-theology/christology/",
-	"ecclesiology": "/systematic-theology/ecclesiology-doctrine-of-the-church/",
-	"eschatology": "/systematic-theology/eschatology/",
-	"pneumatology": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
-	"justification": "/systematic-theology/justification/",
-	"atonement": "/systematic-theology/atonement/",
-	"the Incarnation": "/systematic-theology/incarnation/",
-	"original sin": "/systematic-theology/sin/",
-	"Trinitarian": "/systematic-theology/trinity/",
-	"creeds": "/systematic-theology/creeds-of-the-early-church/",
-	"Catholic": [
-		"/denominations-and-traditions/catholic-church-catholicism/",
-		"\\s+(?:Reformation|Encyclopedia|Counter-Reformation)",
-		null
-	],
-	"Catholics": "/denominations-and-traditions/catholic-church-catholicism/",
-	"Nicene Creed": "/systematic-theology/creeds-of-the-early-church/",
-	"Apostles' Creed": "/systematic-theology/creeds-of-the-early-church/",
-	"Apostles’ Creed": "/systematic-theology/creeds-of-the-early-church/",
-	"Church Fathers": "/church-history/early-christianity-first-third-centuries/",
-	"Fathers of the church": "/church-history/early-christianity-first-third-centuries/",
-	"Eucharist": "/systematic-theology/sacraments-and-ordinances/",
-	"Lord's Supper": "/systematic-theology/sacraments-and-ordinances/",
-	"Lord’s Supper": "/systematic-theology/sacraments-and-ordinances/",
-	"baptism": "/systematic-theology/sacraments-and-ordinances/",
-	"Scripture": [
-		"/systematic-theology/scripture-and-its-authority/",
-		"\\s+(?:and Its|alone)",
-		"(?:Holy|Sacred)\\s+$"
-	],
-	"Reformers": [
-		"/church-history/protestant-reformation/",
-		null,
-		"[A-Z][a-z]+\\s+$"
-	],
-	"medieval church": "/church-history/medieval-christianity/",
-	"medieval Christianity": "/church-history/medieval-christianity/",
-	"creation": [
-		"/systematic-theology/creation/",
-		"\\s+(?:of\\s+(?:the\\s+)?(?:canon|creed|creeds|Septuagint|Nicene|church|council|councils|state|text|new|a\\b|an\\b)|stories|story|narrative|account)",
-		"first\\s+$"
-	],
-	"Creation": [
-		"/systematic-theology/creation/",
-		"\\s+(?:of\\s+(?:the\\s+)?(?:canon|creed|creeds|Septuagint|Nicene|church|council|councils|state|text|new|a\\b|an\\b))",
-		null
-	],
-	"providence": "/systematic-theology/providence/",
-	"Providence": [
-		"/systematic-theology/providence/",
-		"\\s+(?:in\\s+Rhode|Island|Rhode)",
-		null
-	],
-	"grace": "/systematic-theology/grace/",
-	"Grace": "/systematic-theology/grace/",
-	"sin": "/systematic-theology/sin/",
-	"sins": "/systematic-theology/sin/",
-	"Sin": "/systematic-theology/sin/",
-	"salvation": "/systematic-theology/salvation-soteriology/",
-	"Salvation": "/systematic-theology/salvation-soteriology/",
-	"soteriology": "/systematic-theology/salvation-soteriology/",
-	"revelation": "/systematic-theology/revelation/",
-	"divine revelation": "/systematic-theology/revelation/",
-	"incarnation": "/systematic-theology/incarnation/",
-	"Incarnation": "/systematic-theology/incarnation/",
-	"the church": [
-		"/systematic-theology/ecclesiology-doctrine-of-the-church/",
-		"\\s+(?:of|at|in|fathers|building|buildings|door)\\b",
-		"descendants of\\s+$"
-	],
-	"The church": [
-		"/systematic-theology/ecclesiology-doctrine-of-the-church/",
-		"\\s+(?:of|at|in|fathers|building|buildings|door)\\b",
-		null
-	],
-	"the Spirit": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
-	"The Spirit": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
-	"last things": "/systematic-theology/eschatology/",
-	"the prophets": "/biblical-studies/old-testament-prophets/",
-	"Old Testament prophets": "/biblical-studies/old-testament-prophets/",
-	"covenant": "/biblical-studies/covenant-in-the-bible/",
-	"covenants": "/biblical-studies/covenant-in-the-bible/",
-	"Pentecostal": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
-	"Charismatic": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
-	"charismatic": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
-	"Wesleyan": "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
-	"Wesleyans": "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
-	"Calvinism": "/denominations-and-traditions/reformed-christianity/",
-	"Calvinist": "/denominations-and-traditions/reformed-christianity/",
-	"Calvinists": "/denominations-and-traditions/reformed-christianity/",
-	"Presbyterian": "/denominations-and-traditions/reformed-christianity/",
-	"Presbyterians": "/denominations-and-traditions/reformed-christianity/",
-	"Mennonite": "/denominations-and-traditions/anabaptist-traditions/",
-	"Mennonites": "/denominations-and-traditions/anabaptist-traditions/",
-	"Amish": "/denominations-and-traditions/anabaptist-traditions/",
-	"Anglicanism": "/denominations-and-traditions/anglican-communion/",
-	"Apocrypha": "/biblical-studies/deuterocanonical-books-and-apocrypha/",
-	"deuterocanonical": "/biblical-studies/deuterocanonical-books-and-apocrypha/",
-	"Paul's letters": "/biblical-studies/pauline-letters/",
-	"Pauline epistles": "/biblical-studies/pauline-letters/",
-	"Pauline Epistles": "/biblical-studies/pauline-letters/",
-	"book of Acts": "/biblical-studies/acts-of-the-apostles/",
-	"Torah": "/biblical-studies/pentateuch-torah/",
-	"Pentateuch": "/biblical-studies/pentateuch-torah/",
-	"wisdom literature": "/biblical-studies/old-testament-poetry-and-wisdom/",
-	"Wisdom literature": "/biblical-studies/old-testament-poetry-and-wisdom/",
-	"biblical interpretation": "/biblical-studies/biblical-interpretation-hermeneutics/",
-	"canon of Scripture": "/biblical-studies/biblical-canon/",
-	"image of God": "/systematic-theology/theological-anthropology/",
-	"imago Dei": "/systematic-theology/theological-anthropology/",
-	"attributes of God": "/systematic-theology/doctrine-of-god/",
-	"Calvin": "/historical-figures-and-councils/john-calvin/",
-	"faith and reason": "/apologetics-and-philosophy/faith-and-reason/",
-	"natural theology": "/apologetics-and-philosophy/natural-theology/",
-	"general revelation": "/systematic-theology/general-and-special-revelation/",
-	"special revelation": "/systematic-theology/general-and-special-revelation/",
-	"systematic theology": "/systematic-theology/systematic-theology/",
-	"historical theology": "/systematic-theology/historical-theology/",
-	"Wesley": [
-		"/historical-figures-and-councils/john-wesley/",
-		"\\s+(?:Church|Chapel|University|College|Theological)"
-	],
-	"John Wesley": "/historical-figures-and-councils/john-wesley/",
-	"Whitefield": "/historical-figures-and-councils/george-whitefield/",
-	"Wilberforce": "/historical-figures-and-councils/william-wilberforce/",
-	"Spurgeon": "/historical-figures-and-councils/charles-h-spurgeon/",
-	"Ignatius": [
-		"/historical-figures-and-councils/ignatius-of-antioch/",
-		"\\s+(?:of\\s+Loyola|Loyola)",
-		"(?:companion of|Loyola|Jesuit)\\s+$"
-	],
-	"Francis": [
-		"/historical-figures-and-councils/francis-of-assisi/",
-		"\\s+(?:of\\s+Assisi|Xavier|de Sales|Asbury|I\\b|Bacon|Turretin)",
-		"(?:Pope|King)\\s+$"
-	],
-	"Hus": "/historical-figures-and-councils/jan-hus/",
-	"Knox": "/historical-figures-and-councils/john-knox/",
-	"Tyndale": "/historical-figures-and-councils/william-tyndale/",
-	"Church of England": "/denominations-and-traditions/anglican-communion/",
-	"sola scriptura": "/systematic-theology/sola-scriptura-and-the-authority-of-tradition/",
-	"inerrancy": "/systematic-theology/biblical-inerrancy-and-infallibility/",
-	"Westminster Assembly": "/church-history/westminster-assembly-1643-1653/",
-	"Arianism": "/church-history/arian-controversy/",
-	"Revelation to John": "/biblical-studies/book-of-revelation/"
+ "Jesus": "/historical-figures-and-councils/jesus-of-nazareth/",
+ "Paul": "/historical-figures-and-councils/paul-the-apostle/",
+ "Augustine": "/historical-figures-and-councils/augustine-of-hippo/",
+ "Luther": "/historical-figures-and-councils/martin-luther/",
+ "Holy Spirit": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
+ "Jesus Christ": "/historical-figures-and-councils/jesus-of-nazareth/",
+ "Roman Catholic Church": "/denominations-and-traditions/catholic-church-catholicism/",
+ "Catholic Church": "/denominations-and-traditions/catholic-church-catholicism/",
+ "Catholicism": "/denominations-and-traditions/catholic-church-catholicism/",
+ "Roman Catholic": "/denominations-and-traditions/catholic-church-catholicism/",
+ "Eastern Orthodox": [
+  "/denominations-and-traditions/eastern-orthodox-church/",
+  "\\s+(?:Church)"
+ ],
+ "Eastern Orthodoxy": "/denominations-and-traditions/eastern-orthodox-church/",
+ "Orthodox Church": "/denominations-and-traditions/eastern-orthodox-church/",
+ "Oriental Orthodox": [
+  "/denominations-and-traditions/oriental-orthodox-churches/",
+  "\\s+Churches"
+ ],
+ "Protestants": "/denominations-and-traditions/protestant-christianity/",
+ "Protestantism": "/denominations-and-traditions/protestant-christianity/",
+ "Protestant": [
+  "/denominations-and-traditions/protestant-christianity/",
+  "\\s+(?:Reformation|Christianity|Reformers?)"
+ ],
+ "Reformed": [
+  "/denominations-and-traditions/reformed-christianity/",
+  "\\s+Christianity"
+ ],
+ "Reformed churches": "/denominations-and-traditions/reformed-christianity/",
+ "Lutheranism": "/denominations-and-traditions/lutheran-christianity/",
+ "Lutherans": "/denominations-and-traditions/lutheran-christianity/",
+ "Lutheran": [
+  "/denominations-and-traditions/lutheran-christianity/",
+  "\\s+(?:Christianity|Reformation|World Federation)"
+ ],
+ "Anglicans": "/denominations-and-traditions/anglican-communion/",
+ "Anglican": [
+  "/denominations-and-traditions/anglican-communion/",
+  "\\s+Communion"
+ ],
+ "Baptists": "/denominations-and-traditions/baptist-traditions/",
+ "Baptist": [
+  "/denominations-and-traditions/baptist-traditions/",
+  "\\s+(?:Traditions|World Alliance)",
+  null
+ ],
+ "Methodists": [
+  "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
+  null,
+  "World\\s+$"
+ ],
+ "Methodist": [
+  "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
+  "\\s+Traditions",
+  "World\\s+$"
+ ],
+ "Pentecostalism": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
+ "Pentecostals": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
+ "Anabaptists": "/denominations-and-traditions/anabaptist-traditions/",
+ "Anabaptist": [
+  "/denominations-and-traditions/anabaptist-traditions/",
+  "\\s+Traditions"
+ ],
+ "Church of the East": "/denominations-and-traditions/church-of-the-east-tradition/",
+ "the Reformation": "/church-history/protestant-reformation/",
+ "Reformation": [
+  "/church-history/protestant-reformation/",
+  "(?!x)x",
+  "[A-Z][a-z]+\\s+$"
+ ],
+ "Council of Chalcedon": "/church-history/council-of-chalcedon-451/",
+ "Chalcedon": "/church-history/council-of-chalcedon-451/",
+ "Council of Ephesus": "/church-history/council-of-ephesus-431/",
+ "Council of Trent": "/church-history/catholic-reformation-and-council-of-trent/",
+ "ecumenical councils": "/church-history/ecumenical-councils/",
+ "Ecumenical Councils": "/church-history/ecumenical-councils/",
+ "early church": "/church-history/early-christianity-first-third-centuries/",
+ "early Christianity": "/church-history/early-christianity-first-third-centuries/",
+ "Middle Ages": "/church-history/medieval-christianity/",
+ "Gospels": "/biblical-studies/the-four-gospels/",
+ "four Gospels": "/biblical-studies/the-four-gospels/",
+ "Hebrew Bible": "/biblical-studies/old-testament-hebrew-bible/",
+ "hermeneutics": "/biblical-studies/biblical-interpretation-hermeneutics/",
+ "textual criticism": "/biblical-studies/textual-criticism-of-the-bible/",
+ "biblical canon": "/biblical-studies/biblical-canon/",
+ "sacraments": "/systematic-theology/sacraments-and-ordinances/",
+ "predestination": "/systematic-theology/election-and-predestination/",
+ "christology": "/systematic-theology/christology/",
+ "ecclesiology": "/systematic-theology/ecclesiology-doctrine-of-the-church/",
+ "eschatology": "/systematic-theology/eschatology/",
+ "pneumatology": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
+ "justification": "/systematic-theology/justification/",
+ "atonement": "/systematic-theology/atonement/",
+ "the Incarnation": "/systematic-theology/incarnation/",
+ "original sin": "/systematic-theology/sin/",
+ "Trinitarian": "/systematic-theology/trinity/",
+ "creeds": "/systematic-theology/creeds-of-the-early-church/",
+ "Catholic": [
+  "/denominations-and-traditions/catholic-church-catholicism/",
+  "\\s+(?:Reformation|Encyclopedia|Counter-Reformation)",
+  null
+ ],
+ "Catholics": "/denominations-and-traditions/catholic-church-catholicism/",
+ "Nicene Creed": "/systematic-theology/creeds-of-the-early-church/",
+ "Apostles' Creed": "/systematic-theology/creeds-of-the-early-church/",
+ "Apostles’ Creed": "/systematic-theology/creeds-of-the-early-church/",
+ "Church Fathers": "/church-history/early-christianity-first-third-centuries/",
+ "Fathers of the church": "/church-history/early-christianity-first-third-centuries/",
+ "Eucharist": "/systematic-theology/sacraments-and-ordinances/",
+ "Lord's Supper": "/systematic-theology/sacraments-and-ordinances/",
+ "Lord’s Supper": "/systematic-theology/sacraments-and-ordinances/",
+ "baptism": "/systematic-theology/sacraments-and-ordinances/",
+ "Scripture": [
+  "/systematic-theology/scripture-and-its-authority/",
+  "\\s+(?:and Its|alone)",
+  "(?:Holy|Sacred)\\s+$"
+ ],
+ "Reformers": [
+  "/church-history/protestant-reformation/",
+  null,
+  "[A-Z][a-z]+\\s+$"
+ ],
+ "medieval church": "/church-history/medieval-christianity/",
+ "medieval Christianity": "/church-history/medieval-christianity/",
+ "creation": [
+  "/systematic-theology/creation/",
+  "\\s+(?:of\\s+(?:the\\s+)?(?:canon|creed|creeds|Septuagint|Nicene|church|council|councils|state|text|new|a\\b|an\\b)|stories|story|narrative|account)",
+  "first\\s+$"
+ ],
+ "Creation": [
+  "/systematic-theology/creation/",
+  "\\s+(?:of\\s+(?:the\\s+)?(?:canon|creed|creeds|Septuagint|Nicene|church|council|councils|state|text|new|a\\b|an\\b))",
+  null
+ ],
+ "providence": "/systematic-theology/providence/",
+ "Providence": [
+  "/systematic-theology/providence/",
+  "\\s+(?:in\\s+Rhode|Island|Rhode)",
+  null
+ ],
+ "grace": "/systematic-theology/grace/",
+ "Grace": "/systematic-theology/grace/",
+ "sin": "/systematic-theology/sin/",
+ "sins": "/systematic-theology/sin/",
+ "Sin": "/systematic-theology/sin/",
+ "salvation": "/systematic-theology/salvation-soteriology/",
+ "Salvation": "/systematic-theology/salvation-soteriology/",
+ "soteriology": "/systematic-theology/salvation-soteriology/",
+ "revelation": "/systematic-theology/revelation/",
+ "divine revelation": "/systematic-theology/revelation/",
+ "incarnation": "/systematic-theology/incarnation/",
+ "Incarnation": "/systematic-theology/incarnation/",
+ "the church": [
+  "/systematic-theology/ecclesiology-doctrine-of-the-church/",
+  "\\s+(?:of|at|in|fathers|building|buildings|door)\\b",
+  "descendants of\\s+$"
+ ],
+ "The church": [
+  "/systematic-theology/ecclesiology-doctrine-of-the-church/",
+  "\\s+(?:of|at|in|fathers|building|buildings|door)\\b",
+  null
+ ],
+ "the Spirit": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
+ "The Spirit": "/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/",
+ "last things": "/systematic-theology/eschatology/",
+ "the prophets": "/biblical-studies/old-testament-prophets/",
+ "Old Testament prophets": "/biblical-studies/old-testament-prophets/",
+ "covenant": "/biblical-studies/covenant-in-the-bible/",
+ "covenants": "/biblical-studies/covenant-in-the-bible/",
+ "Pentecostal": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
+ "Charismatic": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
+ "charismatic": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
+ "Wesleyan": "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
+ "Wesleyans": "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
+ "Calvinism": "/denominations-and-traditions/reformed-christianity/",
+ "Calvinist": "/denominations-and-traditions/reformed-christianity/",
+ "Calvinists": "/denominations-and-traditions/reformed-christianity/",
+ "Presbyterian": "/denominations-and-traditions/reformed-christianity/",
+ "Presbyterians": "/denominations-and-traditions/reformed-christianity/",
+ "Mennonite": "/denominations-and-traditions/anabaptist-traditions/",
+ "Mennonites": "/denominations-and-traditions/anabaptist-traditions/",
+ "Amish": "/denominations-and-traditions/anabaptist-traditions/",
+ "Anglicanism": "/denominations-and-traditions/anglican-communion/",
+ "Apocrypha": "/biblical-studies/deuterocanonical-books-and-apocrypha/",
+ "deuterocanonical": "/biblical-studies/deuterocanonical-books-and-apocrypha/",
+ "Paul's letters": "/biblical-studies/pauline-letters/",
+ "Pauline epistles": "/biblical-studies/pauline-letters/",
+ "Pauline Epistles": "/biblical-studies/pauline-letters/",
+ "book of Acts": "/biblical-studies/acts-of-the-apostles/",
+ "Torah": "/biblical-studies/pentateuch-torah/",
+ "Pentateuch": "/biblical-studies/pentateuch-torah/",
+ "wisdom literature": "/biblical-studies/old-testament-poetry-and-wisdom/",
+ "Wisdom literature": "/biblical-studies/old-testament-poetry-and-wisdom/",
+ "biblical interpretation": "/biblical-studies/biblical-interpretation-hermeneutics/",
+ "canon of Scripture": "/biblical-studies/biblical-canon/",
+ "image of God": "/systematic-theology/theological-anthropology/",
+ "imago Dei": "/systematic-theology/theological-anthropology/",
+ "attributes of God": "/systematic-theology/doctrine-of-god/",
+ "Calvin": "/historical-figures-and-councils/john-calvin/",
+ "faith and reason": "/apologetics-and-philosophy/faith-and-reason/",
+ "natural theology": "/apologetics-and-philosophy/natural-theology/",
+ "general revelation": "/systematic-theology/general-and-special-revelation/",
+ "special revelation": "/systematic-theology/general-and-special-revelation/",
+ "systematic theology": "/systematic-theology/systematic-theology/",
+ "historical theology": "/systematic-theology/historical-theology/",
+ "Wesley": [
+  "/historical-figures-and-councils/john-wesley/",
+  "\\s+(?:Church|Chapel|University|College|Theological)"
+ ],
+ "John Wesley": "/historical-figures-and-councils/john-wesley/",
+ "Whitefield": "/historical-figures-and-councils/george-whitefield/",
+ "Wilberforce": "/historical-figures-and-councils/william-wilberforce/",
+ "Spurgeon": "/historical-figures-and-councils/charles-h-spurgeon/",
+ "Ignatius": [
+  "/historical-figures-and-councils/ignatius-of-antioch/",
+  "\\s+(?:of\\s+Loyola|Loyola)",
+  "(?:companion of|Loyola|Jesuit)\\s+$"
+ ],
+ "Francis": [
+  "/historical-figures-and-councils/francis-of-assisi/",
+  "\\s+(?:of\\s+Assisi|Xavier|de Sales|Asbury|I\\b|Bacon|Turretin)",
+  "(?:Pope|King)\\s+$"
+ ],
+ "Hus": "/historical-figures-and-councils/jan-hus/",
+ "Knox": "/historical-figures-and-councils/john-knox/",
+ "Tyndale": "/historical-figures-and-councils/william-tyndale/",
+ "Church of England": "/denominations-and-traditions/anglican-communion/",
+ "sola scriptura": "/systematic-theology/sola-scriptura-and-the-authority-of-tradition/",
+ "inerrancy": "/systematic-theology/biblical-inerrancy-and-infallibility/",
+ "Westminster Assembly": "/church-history/westminster-assembly-1643-1653/",
+ "Arianism": "/church-history/arian-controversy/",
+ "Revelation to John": "/biblical-studies/book-of-revelation/",
+ "theology": [
+  "/systematic-theology/christian-theology/",
+  "\\s+of\\s+(?:\\[?the cross|hope|glory|religions)",
+  "(?:[Nn]atural|[Bb]iblical|[Cc]ovenant|[Hh]istorical|[Ss]ystematic|federal|apophatic|[Ss]cholastic|liberation|Black|process|[Tt]he|[Mm]oral|feminist|baptismal|sacramental|\\)|of [Hh]is|[Hh]er|[Hh]is|[Ii]ts|s's?)\\s+$"
+ ],
+ "Christianity": [
+  "/church-history/history-of-christianity/",
+  "\\s+(?:in|Today|and Modern|caused)",
+  "(?:[A-Z][\\w\\-]*|early|liberal|historic|century|medieval|speaking|modern|traditional|evangelical)\\s+$"
+ ],
+ "Acts": [
+  "/biblical-studies/acts-of-the-apostles/",
+  "(?:\\s+(?:and [A-Z]\\w+\\s+)?\\d|\\s+of\\s+(?:Parliament|Supremacy|Uniformity|Union))"
+ ],
+ "Galatians": [
+  "/biblical-studies/letter-to-the-galatians/",
+  "(?:\\s+(?:and [A-Z]\\w+\\s+)?\\d|\\s+of\\s+(?:Parliament|Supremacy|Uniformity|Union))"
+ ],
+ "Pauline": [
+  "/biblical-studies/pauline-letters/",
+  "\\s+Letters"
+ ],
+ "Westminster Confession": "/church-history/westminster-assembly-1643-1653/",
+ "the fall": [
+  "/biblical-studies/biblical-story-of-creation-fall-and-restoration/",
+  "\\s+of\\s+(?!humanity|Adam|man\\b)"
+ ],
+ "the Fall": [
+  "/biblical-studies/biblical-story-of-creation-fall-and-restoration/",
+  "\\s+of\\s+(?!Humanity|Adam)"
+ ],
+ "the soul": "/systematic-theology/theological-anthropology/",
+ "human nature": [
+  "/systematic-theology/theological-anthropology/",
+  "\\s+(?:of Christ|in Christ)"
+ ],
+ "the cross": [
+  "/systematic-theology/atonement/",
+  null,
+  "(?:sign of|theology of|signing with|toward|message of|voids)\\s+$"
+ ],
+ "person of Christ": "/systematic-theology/christology/",
+ "the Bible": [
+  "/systematic-theology/scripture-and-its-authority/",
+  "\\s+(?:Societ|Student|into|in (?:English|German|Latin|Slavonic))"
+ ],
+ "the Scriptures": "/systematic-theology/scripture-and-its-authority/",
+ "purgatory": "/systematic-theology/purgatory/",
+ "the elect": [
+  "/systematic-theology/election-and-predestination/",
+  "\\s*(?:or|ion)"
+ ],
+ "the creed": "/systematic-theology/creeds-of-the-early-church/",
+ "Nicene": [
+  "/systematic-theology/creeds-of-the-early-church/",
+  "\\s+and Post"
+ ],
+ "last judgment": "/systematic-theology/eschatology/",
+ "final judgment": "/systematic-theology/eschatology/",
+ "Arian": [
+  "/church-history/arian-controversy/",
+  "\\s+Controversy"
+ ],
+ "Arians": "/church-history/arian-controversy/",
+ "Arius": "/church-history/arian-controversy/",
+ "the canon": [
+  "/biblical-studies/biblical-canon/",
+  "\\s+(?:that|law|which|of (?:the )?(?:council|Mass))",
+  "confirm\\s+$"
+ ],
+ "Book of Common Prayer": "/church-history/english-reformation/",
+ "Jewish Scriptures": "/biblical-studies/old-testament-hebrew-bible/",
+ "Hebrew Scriptures": "/biblical-studies/old-testament-hebrew-bible/",
+ "Christian ethics": "/systematic-theology/christian-ethics/",
+ "faith alone": "/systematic-theology/justification/",
+ "Methodism": "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
+ "church councils": "/church-history/ecumenical-councils/",
+ "general councils": "/church-history/ecumenical-councils/",
+ "exegesis": "/biblical-studies/biblical-interpretation-hermeneutics/",
+ "Holy Communion": "/systematic-theology/sacraments-and-ordinances/",
+ "sacrament": "/systematic-theology/sacraments-and-ordinances/",
+ "Reformed tradition": "/denominations-and-traditions/reformed-christianity/",
+ "Catholic Reformation": "/church-history/catholic-reformation-and-council-of-trent/",
+ "Counter-Reformation": "/church-history/catholic-reformation-and-council-of-trent/",
+ "new covenant": "/biblical-studies/covenant-in-the-bible/",
+ "inspiration of Scripture": "/systematic-theology/biblical-inspiration/",
+ "denominations": "/denominations-and-traditions/christian-denominations-and-traditions/"
 }

@@ -9,8 +9,79 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Abraham Joshua Heschel": {
+  "title": "Abraham Joshua Heschel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Abraham Kuyper": {
+  "title": "Abraham Kuyper",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Abraham Lincoln": {
+  "title": "Abraham Lincoln",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Achaia": {
+  "title": "Achaia (Roman province)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Act of Supremacy": {
+  "title": "Acts of Supremacy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Act of Uniformity": {
+  "title": "Act of Uniformity 1662",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Adolf von Harnack": {
+  "title": "Adolf von Harnack",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Adoniram Judson": {
+  "title": "Adoniram Judson",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Africa": {
+  "title": "Africa",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "(?:South|North|West|East|Saharan|Roman) $"
+ },
+ "Akkadian": {
+  "title": "Akkadian language",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Aksum": {
   "title": "Axum",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Albania": {
+  "title": "Albania",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Albert Outler": {
+  "title": "Albert Outler",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Albert Schweitzer": {
+  "title": "Albert Schweitzer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alexander Henderson": {
+  "title": "Alexander Henderson (theologian)",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -25,6 +96,107 @@
   "after": ",? (?:Virginia|in Virginia)",
   "checked": "2026-12-22"
  },
+ "Alfred North Whitehead": {
+  "title": "Alfred North Whitehead",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Algeria": {
+  "title": "Algeria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alister McGrath": {
+  "title": "Alister McGrath",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alps": {
+  "title": "Alps",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alsace": {
+  "title": "Alsace",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alvin Plantinga": {
+  "title": "Alvin Plantinga",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Amazing Grace": {
+  "title": "Amazing Grace",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ambrosiaster": {
+  "title": "Ambrosiaster",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "American Civil War": {
+  "title": "American Civil War",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "American Revolution": {
+  "title": "American Revolution",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "American South": {
+  "title": "Southern United States",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Amsterdam": {
+  "title": "Amsterdam",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ancyra": {
+  "title": "Ankara",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Andreas Karlstadt": {
+  "title": "Andreas Karlstadt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Andrew Fuller": {
+  "title": "Andrew Fuller",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Andrew Louth": {
+  "title": "Andrew Louth",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Angela Merici": {
+  "title": "Angela Merici",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Anne Boleyn": {
+  "title": "Anne Boleyn",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Anthony Thiselton": {
+  "title": "Anthony Thiselton",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "anthropology": {
+  "title": "Anthropology",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "(?:[Tt]heological|[Cc]hristian) $"
+ },
  "Antioch": {
   "title": "Antioch",
   "priority": 1,
@@ -37,18 +209,128 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Antwerp": {
+  "title": "Antwerp",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Arabia": {
+  "title": "Arabian Peninsula",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Arabic": {
+  "title": "Arabic",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Aramaic": {
+  "title": "Aramaic",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "archaeology": {
+  "title": "Archaeology",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Argentina": {
+  "title": "Argentina",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Aristotle": {
   "title": "Aristotle",
   "priority": 2,
   "checked": "2026-12-22"
+ },
+ "Armenia": {
+  "title": "Armenia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Asia": {
+  "title": "Asia",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "(?:Central|South|Southeast|East|province of|Roman|West|of) $",
+  "after": " Minor"
  },
  "Asia Minor": {
   "title": "Anatolia",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Assisi": {
+  "title": "Assisi",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Assyria": {
   "title": "Assyria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Assyrians": {
+  "title": "Assyrians",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "by_article": {
+   "deuterocanonical-books-individual-texts": "Assyria"
+  }
+ },
+ "astronomy": {
+  "title": "Astronomy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Athens": {
+  "title": "Athens",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Atlantic": {
+  "title": "Atlantic Ocean",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Atlantic slave trade": {
+  "title": "Atlantic slave trade",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Augsburg": {
+  "title": "Augsburg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "August Hermann Francke": {
+  "title": "August Hermann Francke",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Austin Farrer": {
+  "title": "Austin Farrer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Australia": {
+  "title": "Australia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Austria": {
+  "title": "Austria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Austria-Hungary": {
+  "title": "Austria-Hungary",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Avery Dulles": {
+  "title": "Avery Dulles",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -68,9 +350,29 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Babylonians": {
+  "title": "Babylonia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Baghdad": {
   "title": "Baghdad",
   "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Baltic": {
+  "title": "Baltic Sea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Baltimore": {
+  "title": "Baltimore",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Baptist World Alliance": {
+  "title": "Baptist World Alliance",
+  "priority": 1,
   "checked": "2026-12-22"
  },
  "Basel": {
@@ -79,10 +381,65 @@
   "after": " (?:Confession|Mission)",
   "checked": "2026-12-22"
  },
+ "Basil of Ancyra": {
+  "title": "Basil of Ancyra",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Battle Creek": {
+  "title": "Battle Creek, Michigan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Battle of White Mountain": {
+  "title": "Battle of White Mountain",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Beijing": {
+  "title": "Beijing",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Belarus": {
+  "title": "Belarus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ben Witherington": {
+  "title": "Ben Witherington III",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Berea": {
   "title": "Veria",
   "priority": 1,
   "after": " College",
+  "checked": "2026-12-22"
+ },
+ "Bern": {
+  "title": "Bern",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bernhard Duhm": {
+  "title": "Bernhard Duhm",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Big Bang": {
+  "title": "Big Bang",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bishops' Bible": {
+  "title": "Bishops' Bible",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bishops' Wars": {
+  "title": "Bishops' Wars",
+  "priority": 1,
   "checked": "2026-12-22"
  },
  "Bithynia": {
@@ -95,8 +452,23 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Blaise Pascal": {
+  "title": "Blaise Pascal",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Boethius": {
+  "title": "Boethius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Bohemia": {
   "title": "Bohemia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bologna": {
+  "title": "Bologna",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -105,8 +477,98 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Boston": {
+  "title": "Boston",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bourges": {
+  "title": "Bourges",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Brazil": {
+  "title": "Brazil",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Brevard Childs": {
+  "title": "Brevard Childs",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bristol": {
+  "title": "Bristol",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Britain": {
+  "title": "United Kingdom",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "British Empire": {
+  "title": "British Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "British Parliament": {
+  "title": "Parliament of the United Kingdom",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bruce Metzger": {
+  "title": "Bruce M. Metzger",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Brussels": {
+  "title": "Brussels",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bulgaria": {
+  "title": "Bulgaria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Burma": {
+  "title": "Myanmar",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Byzantine Empire": {
   "title": "Byzantine Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "C. F. W. Walther": {
+  "title": "C. F. W. Walther",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "C. H. Dodd": {
+  "title": "C. H. Dodd",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Caesarea": {
+  "title": "Caesarea Maritima",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cairo Genizah": {
+  "title": "Cairo Geniza",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "California": {
+  "title": "California",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cambridge": {
+  "title": "Cambridge",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -115,8 +577,53 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Canaanites": {
+  "title": "Canaan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Canada": {
+  "title": "Canada",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Canossa": {
+  "title": "Canossa Castle",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Canterbury": {
+  "title": "Canterbury",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "capitalism": {
+  "title": "Capitalism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Cappadocia": {
   "title": "Cappadocia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cardinal Cajetan": {
+  "title": "Thomas Cajetan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cardinal Humbert": {
+  "title": "Humbert of Silva Candida",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cardinal Wolsey": {
+  "title": "Thomas Wolsey",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Caribbean": {
+  "title": "Caribbean",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -125,8 +632,18 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Caspar Schwenckfeld": {
+  "title": "Caspar Schwenckfeld",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Catherine of Aragon": {
   "title": "Catherine of Aragon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Central Asia": {
+  "title": "Central Asia",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -140,10 +657,107 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Charles Borromeo": {
+  "title": "Charles Borromeo",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charles Darwin": {
+  "title": "Charles Darwin",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charles H. Mason": {
+  "title": "Charles Harrison Mason",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charles Harrison Mason": {
+  "title": "Charles Harrison Mason",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charles Hodge": {
+  "title": "Charles Hodge",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charles I": {
+  "title": "Charles I of England",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Charles II": {
+  "title": "Charles II of England",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Charles V": {
   "title": "Charles V, Holy Roman Emperor",
   "priority": 1,
   "after": "\\s+of (?:France|Sweden)",
+  "checked": "2026-12-22"
+ },
+ "Charterhouse School": {
+  "title": "Charterhouse School",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Chicago": {
+  "title": "Chicago",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "after": " and Westminster"
+ },
+ "Chicago-Lambeth Quadrilateral": {
+  "title": "Chicago–Lambeth Quadrilateral",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Chile": {
+  "title": "Chile",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "China": {
+  "title": "China",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Christian III": {
+  "title": "Christian III of Denmark",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Christmas": {
+  "title": "Christmas",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "after": " Day"
+ },
+ "Christopher Haigh": {
+  "title": "Christopher Haigh",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Church of Scotland": {
+  "title": "Church of Scotland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Church of South India": {
+  "title": "Church of South India",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Church Slavonic": {
+  "title": "Church Slavonic",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cicero": {
+  "title": "Cicero",
+  "priority": 1,
   "checked": "2026-12-22"
  },
  "Cilicia": {
@@ -151,14 +765,148 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Clark Pinnock": {
+  "title": "Clark Pinnock",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Claudius": {
+  "title": "Claudius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Clement of Rome": {
+  "title": "Clement of Rome",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Clovis": {
+  "title": "Clovis I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Code of Hammurabi": {
+  "title": "Code of Hammurabi",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Codex Alexandrinus": {
+  "title": "Codex Alexandrinus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Codex Bezae": {
+  "title": "Codex Bezae",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Codex Sinaiticus": {
+  "title": "Codex Sinaiticus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Codex Vaticanus": {
+  "title": "Codex Vaticanus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Colloquy of Poissy": {
+  "title": "Colloquy of Poissy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cologne": {
+  "title": "Cologne",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Colombia": {
+  "title": "Colombia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Colossae": {
+  "title": "Colossae",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "communism": {
+  "title": "Communism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Confessing Church": {
+  "title": "Confessing Church",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Conrad Grebel": {
+  "title": "Conrad Grebel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Constance": {
+  "title": "Konstanz",
+  "priority": 1,
+  "after": " (?:Furey|\\()",
+  "checked": "2026-12-22",
+  "by_article": {
+   "john-calvin": ""
+  }
+ },
  "Constantinople": {
   "title": "Constantinople",
   "priority": 2,
   "checked": "2026-12-22",
   "before": "Nicaea(?:,| and|, and) $"
  },
+ "Constantius": {
+  "title": "Constantius II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Copts": {
+  "title": "Copts",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Corinth": {
   "title": "Ancient Corinth",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cornelius Jansen": {
+  "title": "Cornelius Jansen",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Council of Constance": {
+  "title": "Council of Constance",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Council of Florence": {
+  "title": "Council of Florence",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Council of Orange": {
+  "title": "Council of Orange (529)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Council of Vienne": {
+  "title": "Council of Vienne",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Countess of Huntingdon": {
+  "title": "Selina Hastings, Countess of Huntingdon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Crete": {
+  "title": "Crete",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -167,8 +915,38 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "cuneiform": {
+  "title": "Cuneiform",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cuthbert Tunstall": {
+  "title": "Cuthbert Tunstall",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyprus": {
+  "title": "Cyprus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyril and Methodius": {
+  "title": "Cyril and Methodius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyril Lucaris": {
+  "title": "Cyril Lucaris",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Cyrus the Great": {
   "title": "Cyrus the Great",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Czech Lands": {
+  "title": "Czech lands",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -177,8 +955,143 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Daniel Berg": {
+  "title": "Daniel Berg (evangelist)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Dante": {
+  "title": "Dante Alighieri",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Darwin": {
+  "title": "Charles Darwin",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "David Beaton": {
+  "title": "David Beaton",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "David Bebbington": {
+  "title": "David W. Bebbington",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "David Hume": {
+  "title": "David Hume",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Dead Sea": {
+  "title": "Dead Sea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Decius": {
+  "title": "Decius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "democracy": {
+  "title": "Democracy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Democratic Republic of the Congo": {
+  "title": "Democratic Republic of the Congo",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Denmark": {
+  "title": "Denmark",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Derbe": {
+  "title": "Derbe",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Diarmaid MacCulloch": {
+  "title": "Diarmaid MacCulloch",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Dieppe": {
+  "title": "Dieppe",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Diet of Speyer": {
+  "title": "Protestation at Speyer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Diocletian": {
   "title": "Diocletian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Diodore of Tarsus": {
+  "title": "Diodorus of Tarsus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Dioscorus": {
+  "title": "Pope Dioscorus I of Alexandria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Domitian": {
+  "title": "Domitian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Douay-Rheims": {
+  "title": "Douay–Rheims Bible",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Douglas Moo": {
+  "title": "Douglas J. Moo",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Duquesne University": {
+  "title": "Duquesne University",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Dutch Republic": {
+  "title": "Dutch Republic",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Dutch Revolt": {
+  "title": "Eighty Years' War",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Eamon Duffy": {
+  "title": "Eamon Duffy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "East Timor": {
+  "title": "Timor-Leste",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Easter": {
+  "title": "Easter",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Eastern Europe": {
+  "title": "Eastern Europe",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -187,8 +1100,33 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Edict of Nantes": {
+  "title": "Edict of Nantes",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Edinburgh": {
+  "title": "Edinburgh",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Edmund Calamy": {
+  "title": "Edmund Calamy the Elder",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Edward VI": {
   "title": "Edward VI",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Egypt": {
+  "title": "Egypt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Eisleben": {
+  "title": "Eisleben",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -197,19 +1135,261 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Emanuel Tov": {
+  "title": "Emanuel Tov",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Emil Brunner": {
+  "title": "Emil Brunner",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Emperor Justinian": {
+  "title": "Justinian I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Emperor Leo III": {
+  "title": "Leo III the Isaurian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Emperor Zeno": {
+  "title": "Zeno (emperor)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "empiricism": {
+  "title": "Empiricism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "England": {
+  "title": "England",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "English Civil War": {
+  "title": "English Civil War",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "English Civil Wars": {
+  "title": "English Civil War",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Enuma Elish": {
+  "title": "Enūma Eliš",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Ephesus": {
   "title": "Ephesus",
   "priority": 1,
   "checked": "2026-12-22",
   "before": "(?:Nicaea[^.]*|after |not |\\*\\*|led to |decisions of )$"
  },
+ "Epic of Gilgamesh": {
+  "title": "Epic of Gilgamesh",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Epicureans": {
+  "title": "Epicureanism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Epworth": {
+  "title": "Epworth, Lincolnshire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Erasmus": {
+  "title": "Erasmus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Erfurt": {
   "title": "Erfurt",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Eritrea": {
+  "title": "Eritrea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Etchmiadzin": {
+  "title": "Vagharshapat",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ethiopia": {
+  "title": "Ethiopia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Europe": {
+  "title": "Europe",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Eusebius of Nicomedia": {
+  "title": "Eusebius of Nicomedia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Eustathius of Antioch": {
+  "title": "Eustathius of Antioch",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Evagrius of Pontus": {
+  "title": "Evagrius Ponticus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "evolution": {
+  "title": "Evolution",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "after": "\\s+of\\s"
+ },
+ "existentialism": {
+  "title": "Existentialism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "F. F. Bruce": {
+  "title": "F. F. Bruce",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Farel": {
+  "title": "William Farel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "fascism": {
+  "title": "Fascism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Faustus Socinus": {
+  "title": "Fausto Sozzini",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Felix Manz": {
+  "title": "Felix Manz",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "feminism": {
+  "title": "Feminism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "feudalism": {
+  "title": "Feudalism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Fifth Crusade": {
+  "title": "Fifth Crusade",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Fifth Lateran Council": {
+  "title": "Fifth Council of the Lateran",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Finland": {
+  "title": "Finland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "First Amendment": {
+  "title": "First Amendment to the United States Constitution",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "First Crusade": {
+  "title": "First Crusade",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "First World War": {
+  "title": "World War I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Flavian": {
+  "title": "Flavian of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Florence": {
+  "title": "Florence",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "decrees of $"
+ },
+ "Forty-Two Articles": {
+  "title": "Thirty-nine Articles",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Fourth Crusade": {
+  "title": "Fourth Crusade",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Fourth Lateran Council": {
+  "title": "Fourth Council of the Lateran",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "France": {
+  "title": "France",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Francis Asbury": {
+  "title": "Francis Asbury",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Francis I": {
+  "title": "Francis I of France",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Francis Xavier": {
+  "title": "Francis Xavier",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Frankenhausen": {
+  "title": "Bad Frankenhausen",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Frankfurt": {
+  "title": "Frankfurt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Franks": {
   "title": "Franks",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Frederick Douglass": {
+  "title": "Frederick Douglass",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -223,6 +1403,26 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Friedrich Nietzsche": {
+  "title": "Friedrich Nietzsche",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Frumentius": {
+  "title": "Frumentius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "G. K. Beale": {
+  "title": "Gregory Beale",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gabriel Biel": {
+  "title": "Gabriel Biel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Galatia": {
   "title": "Galatia",
   "priority": 1,
@@ -233,8 +1433,23 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Galileo": {
+  "title": "Galileo Galilei",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Gaul": {
   "title": "Gaul",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ge'ez": {
+  "title": "Geʽez",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Geerhardus Vos": {
+  "title": "Geerhardus Vos",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -244,8 +1459,191 @@
   "after": " (?:Bible|Catechism|Confession|Academy)",
   "checked": "2026-12-22"
  },
+ "Geneva Bible": {
+  "title": "Geneva Bible",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "geology": {
+  "title": "Geology",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "George Eldon Ladd": {
+  "title": "George Eldon Ladd",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "George Gillespie": {
+  "title": "George Gillespie",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "George Wishart": {
+  "title": "George Wishart",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Georgia": {
+  "title": "Georgia (country)",
+  "priority": 1,
+  "by_article": {
+   "wesleyan-and-methodist-traditions": "Province of Georgia",
+   "george-whitefield": "Province of Georgia",
+   "john-wesley": "Province of Georgia"
+  },
+  "checked": "2026-12-22"
+ },
+ "German Christians": {
+  "title": "German Christians movement",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Germany": {
+  "title": "Germany",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gloucester": {
+  "title": "Gloucester",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Golgotha": {
+  "title": "Calvary",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gordon Fee": {
+  "title": "Gordon Fee",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gothic": {
+  "title": "Gothic architecture",
+  "priority": 1,
+  "by_article": {
+   "arian-controversy": "Gothic language"
+  },
+  "checked": "2026-12-22"
+ },
  "Goths": {
   "title": "Goths",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Great Bible": {
+  "title": "Great Bible",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Great Britain": {
+  "title": "Great Britain",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Greece": {
+  "title": "Greece",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gregory the Illuminator": {
+  "title": "Gregory the Illuminator",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gregory VII": {
+  "title": "Pope Gregory VII",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "guilds": {
+  "title": "Guild",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Guillaume Farel": {
+  "title": "William Farel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gunnar Vingren": {
+  "title": "Gunnar Vingren",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gustaf Aulén": {
+  "title": "Gustaf Aulén",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gustav Vasa": {
+  "title": "Gustav Vasa",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Habsburg": {
+  "title": "House of Habsburg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Haddington": {
+  "title": "Haddington",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hagia Sophia": {
+  "title": "Hagia Sophia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Haiti": {
+  "title": "Haiti",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hans Hut": {
+  "title": "Hans Hut",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hans-Georg Gadamer": {
+  "title": "Hans-Georg Gadamer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hanukkah": {
+  "title": "Hanukkah",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Harold S. Bender": {
+  "title": "Harold S. Bender",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Heidelberg": {
+  "title": "Heidelberg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Heiko Oberman": {
+  "title": "Heiko Oberman",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Henry Dundas": {
+  "title": "Henry Dundas, 1st Viscount Melville",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Henry IV": {
+  "title": "Henry IV, Holy Roman Emperor",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Henry Melchior Muhlenberg": {
+  "title": "Henry Muhlenberg",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -254,8 +1652,68 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Herman Bavinck": {
+  "title": "Herman Bavinck",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hermann Gunkel": {
+  "title": "Hermann Gunkel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Herod Antipas": {
+  "title": "Herod Antipas",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hippo": {
+  "title": "Hippo Regius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hippolytus of Rome": {
+  "title": "Hippolytus of Rome",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Holocaust": {
+  "title": "The Holocaust",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Holy Land": {
+  "title": "Holy Land",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Holy Roman Empire": {
   "title": "Holy Roman Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "House of Commons": {
+  "title": "House of Commons of the United Kingdom",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "House of Lords": {
+  "title": "House of Lords",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Houston": {
+  "title": "Houston",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hugo Grotius": {
+  "title": "Hugo Grotius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hungary": {
+  "title": "Hungary",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -264,8 +1722,43 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Hussite Wars": {
+  "title": "Hussite Wars",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ibas of Edessa": {
+  "title": "Ibas of Edessa",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ibn Ezra": {
+  "title": "Abraham ibn Ezra",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Iconium": {
   "title": "Konya",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Illinois": {
+  "title": "Illinois",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Immanuel Kant": {
+  "title": "Immanuel Kant",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "imperialism": {
+  "title": "Imperialism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "India": {
+  "title": "India",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -274,8 +1767,286 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Innocent III": {
+  "title": "Pope Innocent III",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Instruction of Amenemope": {
+  "title": "Instruction of Amenemope",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Iran": {
+  "title": "Iran",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Iraq": {
+  "title": "Iraq",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ireland": {
+  "title": "Ireland",
+  "priority": 1,
+  "before": "Northern $",
+  "checked": "2026-12-22"
+ },
+ "Isaac Backus": {
+  "title": "Isaac Backus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Isaac Newton": {
+  "title": "Isaac Newton",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Islam": {
+  "title": "Islam",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Italy": {
+  "title": "Italy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "J. B. Lightfoot": {
+  "title": "J. B. Lightfoot",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "J. N. D. Kelly": {
+  "title": "John Norman Davidson Kelly",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jacob Baradaeus": {
+  "title": "Jacob Baradaeus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jacques Le Goff": {
+  "title": "Jacques Le Goff",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jacques Lefèvre": {
+  "title": "Jacques Lefèvre d'Étaples",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jakob Ammann": {
+  "title": "Jakob Ammann",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jakob Hutter": {
+  "title": "Jakob Hutter",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jamaica": {
+  "title": "Jamaica",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "James I": {
+  "title": "James VI and I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "James Kugel": {
+  "title": "James Kugel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "James Ussher": {
+  "title": "James Ussher",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "James VI": {
+  "title": "James VI and I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "James White": {
+  "title": "James S. White",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jan Matthys": {
+  "title": "Jan Matthys",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jan van Leiden": {
+  "title": "John of Leiden",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Japan": {
+  "title": "Japan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jaroslav Pelikan": {
+  "title": "Jaroslav Pelikan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jean-Jacques Rousseau": {
+  "title": "Jean-Jacques Rousseau",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jerome of Prague": {
+  "title": "Jerome of Prague",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jerusalem": {
+  "title": "Jerusalem",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "(?:new|New|heavenly) $"
+ },
+ "Johann Adam Möhler": {
+  "title": "Johann Adam Möhler",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Johann Eck": {
+  "title": "Johann Eck",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Johann Gerhard": {
+  "title": "Johann Gerhard",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Johann Philipp Gabler": {
+  "title": "Johann Philipp Gabler",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Johann Sebastian Bach": {
+  "title": "Johann Sebastian Bach",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Johann Tetzel": {
+  "title": "Johann Tetzel",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Johannes Oecolampadius": {
+  "title": "Johannes Oecolampadius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Barclay": {
+  "title": "John M. G. Barclay",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Fisher": {
+  "title": "John Fisher",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Fletcher": {
+  "title": "John William Fletcher",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Foxe": {
+  "title": "John Foxe",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Hick": {
+  "title": "John Hick",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Hyrcanus": {
+  "title": "John Hyrcanus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Leland": {
+  "title": "John Leland (Baptist minister)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Lightfoot": {
+  "title": "John Lightfoot",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Meyendorff": {
+  "title": "John Meyendorff",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Nelson Darby": {
+  "title": "John Nelson Darby",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Selden": {
+  "title": "John Selden",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Smyth": {
+  "title": "John Smyth (English theologian)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jordan River": {
+  "title": "Jordan River",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Joseph Bates": {
+  "title": "Joseph Bates (Adventist)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Joseph Fletcher": {
+  "title": "Joseph Fletcher",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Joseph Lortz": {
+  "title": "Joseph Lortz",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Judaism": {
+  "title": "Judaism",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "before": "(?:Temple|rabbinic|Rabbinic|within|Hellenistic|first-century|early) $"
+ },
+ "Judas Maccabeus": {
+  "title": "Judas Maccabeus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Judea": {
   "title": "Judea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Julius Wellhausen": {
+  "title": "Julius Wellhausen",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -284,13 +2055,130 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Kansas": {
+  "title": "Kansas",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Karl Marx": {
+  "title": "Karl Marx",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Karlstadt": {
+  "title": "Andreas Karlstadt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Katharina von Bora": {
+  "title": "Katharina von Bora",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kentucky": {
+  "title": "Kentucky",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Kerala": {
   "title": "Kerala",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Kevin Vanhoozer": {
+  "title": "Kevin J. Vanhoozer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kierkegaard": {
+  "title": "Søren Kierkegaard",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "King James Version": {
+  "title": "King James Version",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Kingdom of Aksum": {
   "title": "Kingdom of Aksum",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kingdom of Judah": {
+  "title": "Kingdom of Judah",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Koine": {
+  "title": "Koine Greek",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Koine Greek": {
+  "title": "Koine Greek",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Korea": {
+  "title": "Korea",
+  "priority": 1,
+  "before": "(?:South|North) $",
+  "checked": "2026-12-22"
+ },
+ "Krister Stendahl": {
+  "title": "Krister Stendahl",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kutná Hora": {
+  "title": "Kutná Hora",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Kyiv": {
+  "title": "Kyiv",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lactantius": {
+  "title": "Lactantius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lambeth Conference": {
+  "title": "Lambeth Conference",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Laodicea": {
+  "title": "Laodicea on the Lycus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Larry Hurtado": {
+  "title": "Larry Hurtado",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lateran Treaty": {
+  "title": "Lateran Treaty",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Latin": {
+  "title": "Latin",
+  "priority": 1,
+  "checked": "2026-12-22",
+  "after": " (?:America|Americans?|Church|West|East|Vulgate|Christ|Christendom|Father|rite|Rite|Mass)"
+ },
+ "Latin America": {
+  "title": "Latin America",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lebanon": {
+  "title": "Lebanon",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -300,8 +2188,108 @@
   "after": " (?:Debate|Disputation|Interim)",
   "checked": "2026-12-22"
  },
+ "Leningrad Codex": {
+  "title": "Leningrad Codex",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Leo X": {
+  "title": "Pope Leo X",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Leo XIII": {
+  "title": "Pope Leo XIII",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Libya": {
+  "title": "Libya",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Limmat": {
+  "title": "Limmat",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lincoln College": {
+  "title": "Lincoln College, Oxford",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lincolnshire": {
+  "title": "Lincolnshire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "linguistics": {
+  "title": "Linguistics",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lisbon": {
+  "title": "Lisbon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "literacy": {
+  "title": "Literacy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Liverpool": {
+  "title": "Liverpool",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "London": {
+  "title": "London",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Long Parliament": {
+  "title": "Long Parliament",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lord Darnley": {
+  "title": "Henry Stuart, Lord Darnley",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lord Grenville": {
+  "title": "William Grenville, 1st Baron Grenville",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Los Angeles": {
+  "title": "Los Angeles",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Louis Berkhof": {
+  "title": "Louis Berkhof",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Louis XIV": {
+  "title": "Louis XIV",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Low Countries": {
   "title": "Low Countries",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Luis de Molina": {
+  "title": "Luis de Molina",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lutheran World Federation": {
+  "title": "Lutheran World Federation",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -310,8 +2298,83 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Lyon": {
+  "title": "Lyon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Lystra": {
   "title": "Lystra",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Macedonia": {
+  "title": "Macedonia (Roman province)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Magdalen Hall": {
+  "title": "Hertford College, Oxford",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Magnesia": {
+  "title": "Magnesia on the Maeander",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Maimonides": {
+  "title": "Maimonides",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mainz": {
+  "title": "Mainz",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Marburg": {
+  "title": "Marburg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Marcellus of Ancyra": {
+  "title": "Marcellus of Ancyra",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Marcian": {
+  "title": "Marcian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Marius Victorinus": {
+  "title": "Gaius Marius Victorinus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mark Goodacre": {
+  "title": "Mark Goodacre",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Martin Chemnitz": {
+  "title": "Martin Chemnitz",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Martin Niemöller": {
+  "title": "Martin Niemöller",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Martin Noth": {
+  "title": "Martin Noth",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Marxism": {
+  "title": "Marxism",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -321,8 +2384,138 @@
   "after": "\\s+of Scot",
   "checked": "2026-12-22"
  },
+ "Mary of Guise": {
+  "title": "Mary of Guise",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mary Queen of Scots": {
+  "title": "Mary, Queen of Scots",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Masada": {
+  "title": "Masada",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Massachusetts": {
+  "title": "Massachusetts",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "mathematics": {
+  "title": "Mathematics",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Matteo Ricci": {
+  "title": "Matteo Ricci",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Matthew's Bible": {
+  "title": "Matthew Bible",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Maurice Casey": {
+  "title": "Maurice Casey",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Max Weber": {
+  "title": "Max Weber",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mediterranean": {
+  "title": "Mediterranean Sea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Melchior Hoffman": {
+  "title": "Melchior Hoffman",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mennonite World Conference": {
+  "title": "Mennonite World Conference",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Mesopotamia": {
   "title": "Mesopotamia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Metropolitan Tabernacle": {
+  "title": "Metropolitan Tabernacle",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mexico": {
+  "title": "Mexico",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Michael Cerularius": {
+  "title": "Michael I Cerularius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Michael Goulder": {
+  "title": "Michael Goulder",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Michael Sattler": {
+  "title": "Michael Sattler",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Michael Servetus": {
+  "title": "Michael Servetus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Michigan": {
+  "title": "Michigan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Middle East": {
+  "title": "Middle East",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Milan": {
+  "title": "Milan",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Miles Coverdale": {
+  "title": "Myles Coverdale",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Millard Erickson": {
+  "title": "Millard Erickson",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Missouri": {
+  "title": "Missouri",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Moab": {
+  "title": "Moab",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mongolia": {
+  "title": "Mongolia",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -331,10 +2524,80 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Moravia": {
+  "title": "Moravia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Morna Hooker": {
+  "title": "Morna Hooker",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Moscow": {
+  "title": "Moscow",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mount Athos": {
+  "title": "Mount Athos",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mount Sinai": {
+  "title": "Mount Sinai",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Muslims": {
+  "title": "Muslims",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Myanmar": {
+  "title": "Myanmar",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Münster": {
   "title": "Münster",
   "priority": 1,
   "after": " (?:University|Institute)",
+  "checked": "2026-12-22"
+ },
+ "Naples": {
+  "title": "Naples",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nathan Hatch": {
+  "title": "Nathan O. Hatch",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "nationalism": {
+  "title": "Nationalism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nazi": {
+  "title": "Nazism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nazis": {
+  "title": "Nazism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Neapolis": {
+  "title": "Kavala",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Near East": {
+  "title": "Near East",
+  "priority": 1,
   "checked": "2026-12-22"
  },
  "Nebuchadnezzar": {
@@ -347,6 +2610,51 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Nestle-Aland": {
+  "title": "Novum Testamentum Graece",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Netherlands": {
+  "title": "Netherlands",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "New England": {
+  "title": "New England",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "New World Translation": {
+  "title": "New World Translation",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "New York": {
+  "title": "New York (state)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "New York City": {
+  "title": "New York City",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nicomedia": {
+  "title": "Nicomedia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nigeria": {
+  "title": "Nigeria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nikolaus von Zinzendorf": {
+  "title": "Nicolaus Zinzendorf",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Nineveh": {
   "title": "Nineveh",
   "priority": 1,
@@ -357,8 +2665,38 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "North Africa": {
+  "title": "North Africa",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "North America": {
+  "title": "North America",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Norway": {
+  "title": "Norway",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Noyon": {
+  "title": "Noyon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Nubia": {
   "title": "Nubia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Numidia": {
+  "title": "Numidia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ohio": {
+  "title": "Ohio",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -367,13 +2705,79 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Olney": {
+  "title": "Olney, Buckinghamshire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Orléans": {
+  "title": "Orléans",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Oscar Cullmann": {
+  "title": "Oscar Cullmann",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ostia": {
+  "title": "Ostia Antica",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Ottoman Empire": {
   "title": "Ottoman Empire",
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Ottomans": {
+  "title": "Ottoman Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Oxford": {
+  "title": "Oxford",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pachomius": {
+  "title": "Pachomius the Great",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pacific": {
+  "title": "Pacific Ocean",
+  "priority": 1,
+  "after": " (?:Islands?|region|Rim)",
+  "checked": "2026-12-22"
+ },
+ "Palatinate": {
+  "title": "Electoral Palatinate",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Palestine": {
+  "title": "Palestine (region)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Pamphylia": {
   "title": "Pamphylia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Papal States": {
+  "title": "Papal States",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Papias": {
+  "title": "Papias of Hierapolis",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Paris": {
+  "title": "Paris",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -382,8 +2786,38 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Passover": {
+  "title": "Passover",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Patmos": {
   "title": "Patmos",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Patriarch Athenagoras": {
+  "title": "Athenagoras I of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Paul III": {
+  "title": "Pope Paul III",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Paul Ricoeur": {
+  "title": "Paul Ricœur",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Paul Tillich": {
+  "title": "Paul Tillich",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Paul VI": {
+  "title": "Pope Paul VI",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -397,8 +2831,97 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Pembroke College": {
+  "title": "Pembroke College, Oxford",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pennsylvania": {
+  "title": "Pennsylvania",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Pergamum": {
   "title": "Pergamon",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Perugia": {
+  "title": "Perugia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peshitta": {
+  "title": "Peshitta",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peter Brown": {
+  "title": "Peter Brown (historian)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peter Böhler": {
+  "title": "Peter Boehler",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peter Lombard": {
+  "title": "Peter Lombard",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peter Martyr Vermigli": {
+  "title": "Peter Martyr Vermigli",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peter the Great": {
+  "title": "Peter the Great",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peterloo Massacre": {
+  "title": "Peterloo Massacre",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pew Research Center": {
+  "title": "Pew Research Center",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philadelphia": {
+  "title": "Philadelphia",
+  "priority": 1,
+  "by_article": {
+   "book-of-revelation": "Alaşehir",
+   "ignatius-of-antioch": "Alaşehir"
+  },
+  "checked": "2026-12-22"
+ },
+ "Philip Neri": {
+  "title": "Philip Neri",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philip Nye": {
+  "title": "Philip Nye",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philip of Hesse": {
+  "title": "Philip I of Hesse",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philip Schaff": {
+  "title": "Philip Schaff",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philipp Jakob Spener": {
+  "title": "Philipp Spener",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -408,8 +2931,48 @@
   "after": "\\s+(?:Jesuits)",
   "checked": "2026-12-22"
  },
+ "Philippines": {
+  "title": "Philippines",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Philo of Alexandria": {
+  "title": "Philo",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Photius": {
+  "title": "Photios I of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Phrygia": {
   "title": "Phrygia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Picardy": {
+  "title": "Picardy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pilate": {
+  "title": "Pontius Pilate",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pisidia": {
+  "title": "Pisidia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pittsburgh": {
+  "title": "Pittsburgh",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pius IX": {
+  "title": "Pope Pius IX",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -418,8 +2981,28 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Platonism": {
+  "title": "Platonism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Pliny the Younger": {
   "title": "Pliny the Younger",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Poland": {
+  "title": "Poland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pompey": {
+  "title": "Pompey",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pontius Pilate": {
+  "title": "Pontius Pilate",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -429,9 +3012,95 @@
   "after": " Euxinus",
   "checked": "2026-12-22"
  },
+ "Pope Celestine I": {
+  "title": "Pope Celestine I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Francis": {
+  "title": "Pope Francis",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Gregory IX": {
+  "title": "Pope Gregory IX",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Honorius III": {
+  "title": "Pope Honorius III",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Paul VI": {
+  "title": "Pope Paul VI",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Pius IV": {
+  "title": "Pope Pius IV",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Pius IX": {
+  "title": "Pope Pius IX",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Pius V": {
+  "title": "Pope Pius V",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Pius XII": {
+  "title": "Pope Pius XII",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Urban II": {
+  "title": "Pope Urban II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope Zosimus": {
+  "title": "Pope Zosimus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Portugal": {
+  "title": "Portugal",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Prague": {
+  "title": "Prague",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Prince Vladimir": {
+  "title": "Vladimir the Great",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Princeton Seminary": {
+  "title": "Princeton Theological Seminary",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Princeton Theological Seminary": {
+  "title": "Princeton Theological Seminary",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "printing press": {
-  "title": "printing press",
-  "priority": 2
+  "title": "Printing press",
+  "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Prosper of Aquitaine": {
+  "title": "Prosper of Aquitaine",
+  "priority": 1,
+  "checked": "2026-12-22"
  },
  "Prussia": {
   "title": "Prussia",
@@ -439,8 +3108,38 @@
   "after": "n?s? Union",
   "checked": "2026-12-22"
  },
+ "Pseudo-Dionysius": {
+  "title": "Pseudo-Dionysius the Areopagite",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "psychology": {
+  "title": "Psychology",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Ptolemaic Kingdom": {
   "title": "Ptolemaic Kingdom",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pulcheria": {
+  "title": "Pulcheria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rabbula": {
+  "title": "Rabbula",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Racovian Catechism": {
+  "title": "Racovian Catechism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "rationalism": {
+  "title": "Rationalism",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -449,9 +3148,109 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Raymond E. Brown": {
+  "title": "Raymond E. Brown",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Red Sea": {
+  "title": "Red Sea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Reginald Pole": {
+  "title": "Reginald Pole",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Renaissance": {
   "title": "Renaissance",
   "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "René Descartes": {
+  "title": "René Descartes",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "René Girard": {
+  "title": "René Girard",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "rhetoric": {
+  "title": "Rhetoric",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rhine": {
+  "title": "Rhine",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rhineland": {
+  "title": "Rhineland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rhode Island": {
+  "title": "Rhode Island",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Richard Allen": {
+  "title": "Richard Allen (bishop)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Richard Bauckham": {
+  "title": "Richard Bauckham",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Richard Baxter": {
+  "title": "Richard Baxter",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Richard Burridge": {
+  "title": "Richard Burridge (priest)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rimini": {
+  "title": "Rimini",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Robert Alter": {
+  "title": "Robert Alter",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Robert Baillie": {
+  "title": "Robert Baillie",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Robert Bellarmine": {
+  "title": "Robert Bellarmine",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Robert Lowth": {
+  "title": "Robert Lowth",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Roger Williams": {
+  "title": "Roger Williams",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Roman Curia": {
+  "title": "Roman Curia",
+  "priority": 1,
   "checked": "2026-12-22"
  },
  "Roman Empire": {
@@ -459,13 +3258,78 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Romanesque": {
+  "title": "Romanesque architecture",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Romania": {
+  "title": "Romania",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rome": {
+  "title": "Rome",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Royal Navy": {
+  "title": "Royal Navy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rufinus": {
+  "title": "Tyrannius Rufinus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Russia": {
+  "title": "Russia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Russian Revolution": {
+  "title": "Russian Revolution",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Samaria": {
   "title": "Samaria",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Samosata": {
+  "title": "Samsat",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Samuel Rutherford": {
+  "title": "Samuel Rutherford",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Samuel Seabury": {
+  "title": "Samuel Seabury",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sardis": {
+  "title": "Sardis",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Sasanian Empire": {
   "title": "Sasanian Empire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Savannah": {
+  "title": "Savannah, Georgia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Savoy": {
+  "title": "Savoy",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -484,6 +3348,61 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Scofield Reference Bible": {
+  "title": "Scofield Reference Bible",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Scotland": {
+  "title": "Scotland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Scots Confession": {
+  "title": "Scots Confession",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Scott Hahn": {
+  "title": "Scott Hahn",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Scottish Parliament": {
+  "title": "Parliament of Scotland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sebastian Brock": {
+  "title": "Sebastian Brock",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sebastian Castellio": {
+  "title": "Sebastian Castellio",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sebastian Franck": {
+  "title": "Sebastian Franck",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Second Helvetic Confession": {
+  "title": "Helvetic Confessions",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Second World War": {
+  "title": "World War II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "secularism": {
+  "title": "Secularism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Seleucia-Ctesiphon": {
   "title": "Ctesiphon",
   "priority": 1,
@@ -494,8 +3413,93 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Seneca": {
+  "title": "Seneca the Younger",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Serbia": {
+  "title": "Serbia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Serdica": {
+  "title": "Serdica",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "serfdom": {
+  "title": "Serfdom",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Servetus": {
+  "title": "Michael Servetus",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Shapur II": {
   "title": "Shapur II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sicily": {
+  "title": "Sicily",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sierra Leone": {
+  "title": "Sierra Leone",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sigismund": {
+  "title": "Sigismund, Holy Roman Emperor",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sigmund Freud": {
+  "title": "Sigmund Freud",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Silesia": {
+  "title": "Silesia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sirmium": {
+  "title": "Sirmium",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "slave trade": {
+  "title": "Atlantic slave trade",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Slave Trade Act": {
+  "title": "Slave Trade Act 1807",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Slavery Abolition Act": {
+  "title": "Slavery Abolition Act 1833",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Slavs": {
+  "title": "Slavs",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Slovakia": {
+  "title": "Slovakia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "smallpox": {
+  "title": "Smallpox",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -504,9 +3508,154 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Society of Biblical Literature": {
+  "title": "Society of Biblical Literature",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Society of Jesus": {
+  "title": "Jesuits",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "sociology": {
+  "title": "Sociology",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Solemn League and Covenant": {
+  "title": "Solemn League and Covenant",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "South Africa": {
+  "title": "South Africa",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "South America": {
+  "title": "South America",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "South Asia": {
+  "title": "South Asia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "South Carolina": {
+  "title": "South Carolina",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "South Korea": {
+  "title": "South Korea",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Southeast Asia": {
+  "title": "Southeast Asia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Soviet Union": {
+  "title": "Soviet Union",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Spain": {
+  "title": "Spain",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Speyer": {
+  "title": "Speyer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "St Andrews": {
+  "title": "St Andrews",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "St Giles": {
+  "title": "St Giles' Cathedral",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "St. Bartholomew's Day": {
+  "title": "St. Bartholomew's Day massacre",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Stanley Hauerwas": {
+  "title": "Stanley Hauerwas",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Stoicism": {
+  "title": "Stoicism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Stoics": {
+  "title": "Stoicism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Strasbourg": {
   "title": "Strasbourg",
   "priority": 2,
+  "checked": "2026-12-22"
+ },
+ "Stuttgart": {
+  "title": "Stuttgart",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sub-Saharan Africa": {
+  "title": "Sub-Saharan Africa",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Supreme Court of the United States": {
+  "title": "Supreme Court of the United States",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Sweden": {
+  "title": "Sweden",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Swiss Confederation": {
+  "title": "Old Swiss Confederacy",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Switzerland": {
+  "title": "Switzerland",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Synod of Diamper": {
+  "title": "Synod of Diamper",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Syria": {
+  "title": "Syria (region)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Søren Kierkegaard": {
+  "title": "Søren Kierkegaard",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Table Talk": {
+  "title": "Table Talk (Luther)",
+  "priority": 1,
   "checked": "2026-12-22"
  },
  "Tacitus": {
@@ -524,6 +3673,36 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Tennessee": {
+  "title": "Tennessee",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Texas": {
+  "title": "Texas",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thagaste": {
+  "title": "Thagaste",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "the Holocaust": {
+  "title": "The Holocaust",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Theodore of Mopsuestia": {
+  "title": "Theodore of Mopsuestia",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Theodoret": {
+  "title": "Theodoret",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Theodosius I": {
   "title": "Theodosius I",
   "priority": 1,
@@ -534,8 +3713,93 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Theodotion": {
+  "title": "Theodotion",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Theophilus of Antioch": {
+  "title": "Theophilus of Antioch",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Thessalonica": {
   "title": "Thessaloniki",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Clarkson": {
+  "title": "Thomas Clarkson",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Coke": {
+  "title": "Thomas Coke (bishop)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Cromwell": {
+  "title": "Thomas Cromwell",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Fowell Buxton": {
+  "title": "Fowell Buxton",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Goodwin": {
+  "title": "Thomas Goodwin",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Helwys": {
+  "title": "Thomas Helwys",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas More": {
+  "title": "Thomas More",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Müntzer": {
+  "title": "Thomas Müntzer",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thrace": {
+  "title": "Thrace",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thyatira": {
+  "title": "Thyatira",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Tiberius": {
+  "title": "Tiberius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Tibet": {
+  "title": "Tibet",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Timur": {
+  "title": "Timur",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Toleration Act": {
+  "title": "Toleration Act 1688",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Topeka": {
+  "title": "Topeka, Kansas",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -544,8 +3808,33 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Tralles": {
+  "title": "Aydın",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Transylvania": {
   "title": "Transylvania",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Treaty of Edinburgh": {
+  "title": "Treaty of Edinburgh",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Trier": {
+  "title": "Trier",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Turkey": {
+  "title": "Turkey",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Tübingen": {
+  "title": "Tübingen",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -554,8 +3843,88 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Ukraine": {
+  "title": "Ukraine",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ulfila": {
+  "title": "Ulfilas",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Umbria": {
+  "title": "Umbria",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Union Theological Seminary": {
+  "title": "Union Theological Seminary",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "United States": {
+  "title": "United States",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "University of Erfurt": {
+  "title": "University of Erfurt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "University of Prague": {
+  "title": "Charles University",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "University of Wittenberg": {
+  "title": "Martin Luther University Halle-Wittenberg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "urbanization": {
+  "title": "Urbanization",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Utah": {
+  "title": "Utah",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Valens": {
+  "title": "Valens",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Valerian": {
+  "title": "Valerian (emperor)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Vandals": {
   "title": "Vandals",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Vatican City": {
+  "title": "Vatican City",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Vienne": {
+  "title": "Vienne, Isère",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Vilvoorde": {
+  "title": "Vilvoorde",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Virginia": {
+  "title": "Virginia",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -564,8 +3933,98 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Vistula": {
+  "title": "Vistula",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Wales": {
+  "title": "Wales",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Walter Rauschenbusch": {
+  "title": "Walter Rauschenbusch",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Walter Scott": {
+  "title": "Walter Scott (clergyman)",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Wartburg": {
   "title": "Wartburg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "West Indies": {
+  "title": "West Indies",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Western Europe": {
+  "title": "Western Europe",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Westminster Abbey": {
+  "title": "Westminster Abbey",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Wilhelm Dilthey": {
+  "title": "Wilhelm Dilthey",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Booth": {
+  "title": "William Booth",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Cobbett": {
+  "title": "William Cobbett",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Cowper": {
+  "title": "William Cowper",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Hazlitt": {
+  "title": "William Hazlitt",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Lloyd Garrison": {
+  "title": "William Lloyd Garrison",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Paley": {
+  "title": "William Paley",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Pitt": {
+  "title": "William Pitt the Younger",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Pitt the Younger": {
+  "title": "William Pitt the Younger",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Twisse": {
+  "title": "William Twisse",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Warham": {
+  "title": "William Warham",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -575,10 +4034,81 @@
   "after": " (?:Concord|Articles)",
   "checked": "2026-12-22"
  },
+ "World Communion of Reformed Churches": {
+  "title": "World Communion of Reformed Churches",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "World Methodist Council": {
+  "title": "World Methodist Council",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "World Missionary Conference": {
+  "title": "1910 World Missionary Conference",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "World War I": {
+  "title": "World War I",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "World War II": {
+  "title": "World War II",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Worms": {
+  "title": "Worms, Germany",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Württemberg": {
+  "title": "Württemberg",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Xi'an": {
+  "title": "Xi'an",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Yorkshire": {
+  "title": "Yorkshire",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Zurich": {
   "title": "Zurich",
   "priority": 2,
   "after": " (?:Bible|Agreement|Consensus)",
+  "checked": "2026-12-22"
+ },
+ "Emperor Honorius": {
+  "title": "Honorius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Persia": {
+  "title": "",
+  "priority": 1,
+  "by_article": {
+   "old-testament-prophets": "Achaemenid Empire",
+   "global-christianity": "Sasanian Empire",
+   "history-of-christianity": "Sasanian Empire",
+   "church-of-the-east-tradition": "Sasanian Empire"
+  },
+  "checked": "2026-12-22"
+ },
+ "Persian Empire": {
+  "title": "",
+  "priority": 1,
+  "by_article": {
+   "council-of-ephesus-431": "Sasanian Empire",
+   "christian-denominations-and-traditions": "Sasanian Empire",
+   "church-of-the-east-tradition": "Sasanian Empire"
+  },
   "checked": "2026-12-22"
  }
 }
