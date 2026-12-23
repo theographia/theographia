@@ -30,6 +30,8 @@ In 1 Corinthians, [Paul](/historical-figures-and-councils/paul-the-apostle/) des
 
 Hahn reads the passage as showing that a saved person whose works are imperfect passes through a fiery process of suffering on the way to glory, and the *Catholic Encyclopedia*, citing Bellarmine, lists Ambrose, Jerome, [Augustine](/historical-figures-and-councils/augustine-of-hippo/), Gregory, and Origen among the Fathers, the early Christian teachers, who took it as pointing to an intermediate state.[^hahn-catholic-dict][^cathen-purgatory] [John Calvin](/historical-figures-and-councils/john-calvin/) replied that most of the Fathers read the fire as the tribulation by which God tries his people, which he thought "much more probable" than purgatory, and that he himself read it as the examination of the builders' teaching by the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). He also asked whether Paul and all the saints must pass through such a fire, since the text says that everyone's work will be tested.[^calvin-inst-ccel]
 
+Recent commentaries on 1 Corinthians mostly read the verse in neither of these ways. Gordon Fee grants that the sentence has often served as New Testament support for purgatory but calls that reading a miss "by a wide margin": he takes it as a metaphor, probably like the "firebrand plucked from the burning" in Amos 4:11, and so a warning to the Corinthians and not a statement about what happens to the soul.[^fee-1corinthians] David Garland likewise says the loss is of a reward and not of salvation, takes "saved through fire" as a narrow escape, and adds in a note that the text "does not apply to purgatory."[^garland-1corinthians] Anthony Thiselton, who finds the same proverbial sense most likely, quotes Ben Witherington's remark that Paul refers to what happens on the day of judgment, not to the time between death and that day.[^thiselton-1corinthians]
+
 The second text is a saying of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > Whoever speaks a word against the Son of Man will be forgiven, but whoever speaks against the Holy Spirit will not be forgiven, either in this age or in the one to come.
@@ -68,6 +70,8 @@ Our earliest sources are about practice. Tertullian, a North African writer who 
 
 Whether these writers already taught purgatory is disputed. Kelly says that Augustine, led by 1 Corinthians 3 and Matthew 12:32, allowed that some Christians still bound to earthly loves may be pardoned in the age to come after "purgatorial fire," and that Ambrosiaster and Jerome taught temporary punishment for Christian sinners.[^kelly-ecd] The *Catholic Encyclopedia* finds the doctrine clearly in Origen, Ambrose, and Augustine.[^cathen-purgatory] McGrath, by contrast, says prayer for the dead was well established by the fourth century but that the explicit formulation of purgatory seems to date from Gregory the Great.[^mcgrath-christian-theology] Luther, for his part, said Augustine left the question in doubt.[^luther-smalcald]
 
+Thiselton's survey of how the passage was read adds some detail. On his reading, Ambrose is ambivalent about the fire in 1 Corinthians 3:15, writing that salvation "as through fire" is not without penalty, though a doctrine of purgatory is not yet explicit in him. Chrysostom avoids the question by taking the passage to be about actions, and Augustine's comment in the *Enchiridion* reads the fire as the "fire of adversity" and a "furnace of affliction," which Thiselton says is not simply purgatory, although he adds that when Augustine speculates about the time between death and the last judgment he allows that being saved "through fire" may be something close to purgatory, saying of such a fire "this I do not contradict, because possibly it is true."[^thiselton-1corinthians]
+
 ### Medieval doctrine and the councils
 
 Gregory's remark about a "purifying fire" in the 590s became the base of later accounts, and the later word "purgatory" derives from that phrase.[^mcgrath-christian-theology] In the thirteenth century, according to Walls, who follows the historian Jacques Le Goff, the doctrine was systematized.[^walls-hhp] Thomas Aquinas and Bonaventure taught that souls in purgatory suffer a pain of fire beyond the loss of the sight of God.[^cathen-purgatory] Walls writes that by the Reformation the emphasis on satisfaction had come to predominate over sanctification, and that this fueled the indulgence trade.[^walls-hhp]
@@ -77,6 +81,8 @@ The Catechism says the Church formulated its doctrine especially at the councils
 ### The Reformation and after
 
 The [Reformation](/church-history/protestant-reformation/) began as a dispute over indulgences in 1517. McGrath summarizes the Reformers' criticisms as that purgatory lacked scriptural foundation and that it was inconsistent with justification by faith, and he adds that prayer for the dead was dropped from Protestant liturgies.[^mcgrath-christian-theology] Luther's Smalcald Articles (1537) and Calvin's *Institutes* gave the rejection its classic statements, and the Church of England's Articles (agreed in Convocation in 1562) and the Westminster Confession wrote it into church standards.[^luther-smalcald][^calvin-inst-ccel][^cofe-articles-religion][^westminster-confession-ccel] Trent's decree of 1563 answered with its own.
+
+The Anglican position is not a single one. Article XXII condemns "The Romish Doctrine concerning Purgatory, Pardons, Worshipping and Adoration, as well of Images as of Relics, and also Invocation of Saints," calling it "a fond thing, vainly invented, and grounded upon no warranty of Scripture, but rather repugnant to the Word of God."[^schaff-creeds3] Edward Harold Browne, an Anglican bishop, held in the 1883 edition of his *Exposition* of the Articles that the early Church's prayers for the dead were unconnected with purgatory and that, although the reformers removed such prayers from the Communion and Burial services, the commemorations of the dead the Church of England kept "sufficiently accord with the spirit of the primitive prayers."[^browne-articles] John Henry Newman, while still an Anglican, argued that the Article condemned only certain Roman teaching and not the Church's older teaching; in his later account he says that prayers for the dead were "Catholic doctrine" that the Articles did not condemn, while the "prison of Purgatory" was a Roman dogma that they did.[^newman-apologia] Newman became a Roman Catholic in 1845.
 
 Orthodox thought was also moved by contact with the West. Ware reports that Peter Moghila's *Orthodox Confession* of 1640 followed Roman Catholic manuals, that Dositheus of Jerusalem upheld the Roman doctrine or something very close to it, and that Meletius Syrigos changed Moghila's statements on the departed, while Dositheus later retracted what he had written.[^ware-orthodox] Walls reports that some Protestant thinkers have recently been willing to reconsider the doctrine, while the general evangelical attitude remains negative.[^walls-hhp]
 
@@ -91,7 +97,7 @@ Orthodox thought was also moved by contact with the West. Ware reports that Pete
 
 ## Where Things Stand
 
-The Catholic Church teaches that purification after death exists and leaves most details, such as the nature of the fire, open, while the Orthodox churches pray for the dead and, in Ware's account, hold no settled doctrine of the state of souls. The Lutheran, Reformed, and Anglican confessions reject purgatory as unscriptural and as opposed to the sufficiency of Christ's work, and a few Protestant writers propose a purification without satisfaction. The question matters because it turns on how the churches read 1 Corinthians 3, Matthew 12, and 2 Maccabees, and on what each tradition means by forgiveness and by the Church's duty to its dead.
+The Catholic Church teaches that purification after death exists and leaves most details, such as the nature of the fire, open, while the Orthodox churches pray for the dead and, in Ware's account, hold no settled doctrine of the state of souls. The Lutheran, Reformed, and Anglican confessions reject purgatory as unscriptural, and the Lutheran and Reformed texts also as opposed to the sufficiency of Christ's work, though Anglicans have differed over how far the Articles condemn prayer for the dead, and a few Protestant writers propose a purification without satisfaction. The question matters because it turns on how the churches read 1 Corinthians 3, Matthew 12, and 2 Maccabees, and on what each tradition means by forgiveness and by the Church's duty to its dead.
 
 ## Related Articles
 
@@ -119,10 +125,16 @@ The Catholic Church teaches that purification after death exists and leaves most
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Westminster Assembly. [Westminster Confession of Faith](https://www.ccel.org/creeds/westminster.htm).
 - Church of England. [Articles of Religion](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
+- Schaff, Philip, ed. *The Creeds of Christendom*, vol. 3. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds3.html).
+- Browne, Edward Harold. *An Exposition of the Thirty-Nine Articles, Historical and Doctrinal*. London, 1883. [Internet Archive](https://archive.org/details/expositionofthi00brow).
+- Newman, John Henry. *Apologia Pro Vita Sua*. [Project Gutenberg](https://www.gutenberg.org/ebooks/22088).
 - Walls, Jerry L. *Heaven, Hell, and Purgatory: Rethinking the Things That Matter Most*. Grand Rapids: Brazos Press, 2015.
 
 **History and reference**
 
+- Fee, Gordon D. *The First Epistle to the Corinthians*. Rev. ed. Grand Rapids: Eerdmans, 2014.
+- Garland, David E. *1 Corinthians*. Baker Exegetical Commentary on the New Testament. Grand Rapids: Baker Academic, 2003.
+- Thiselton, Anthony C. *The First Epistle to the Corinthians: A Commentary on the Greek Text*. Grand Rapids: Eerdmans, 2000.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley, 2016.
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Chichester: Wiley-Blackwell.
@@ -144,6 +156,12 @@ The Catholic Church teaches that purification after death exists and leaves most
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^walls-hhp]: Walls, Jerry L. *Heaven, Hell, and Purgatory: Rethinking the Things That Matter Most*. Grand Rapids: Brazos Press, 2015.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^fee-1corinthians]: Fee, Gordon D. *The First Epistle to the Corinthians*. Rev. ed. Grand Rapids: Eerdmans, 2014. Comment on 1 Corinthians 3:15.
+[^garland-1corinthians]: Garland, David E. *1 Corinthians*. Baker Exegetical Commentary on the New Testament. Grand Rapids: Baker Academic, 2003. Comment on 1 Corinthians 3:10-15.
+[^thiselton-1corinthians]: Thiselton, Anthony C. *The First Epistle to the Corinthians: A Commentary on the Greek Text*. New International Greek Testament Commentary. Grand Rapids: Eerdmans, 2000. Comments on 1 Corinthians 3:15 and its history of interpretation.
+[^browne-articles]: Browne, Edward Harold. *An Exposition of the Thirty-Nine Articles, Historical and Doctrinal*. London, 1883. [Internet Archive](https://archive.org/details/expositionofthi00brow). Section on Article XXII, Of Purgatory.
+[^newman-apologia]: Newman, John Henry. *Apologia Pro Vita Sua*. [Project Gutenberg](https://www.gutenberg.org/ebooks/22088). The passage on the three senses of "Roman doctrine."
+[^schaff-creeds3]: Schaff, Philip, ed. *The Creeds of Christendom*, vol. 3. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds3.html). Article XXII of the Thirty-Nine Articles.
 [^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley, 2016.
 [^mcgrath-ht]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Chichester: Wiley-Blackwell.
 [^augustine-confessions-ccel]: Augustine. *The Confessions*. Nicene and Post-Nicene Fathers, 1st series, vol. 1. Christian Classics Ethereal Library.
