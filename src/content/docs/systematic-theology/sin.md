@@ -100,7 +100,7 @@ Christian teaching distinguishes sin from temptation, from the limits of being a
 
 **The Middle Ages.** Medieval theologians developed the classification of sins, the doctrine of penance, and the account of sin as a lack of the good. The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") (1215) required Catholics to confess their sins at least once a year.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther and [Calvin](/historical-figures-and-councils/john-calvin/) taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed. The Reformed [Synod of Dort](https://en.wikipedia.org/wiki/Synod_of_Dort "Synod of Dort on Wikipedia") (1618-1619) taught the total depravity of human beings. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^book-of-concord][^schaff-creeds3]
+**The Reformation.** Luther and [Calvin](/historical-figures-and-councils/john-calvin/) taught that sin affects the whole person and that human beings cannot please God by their own efforts. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) affirmed that baptism removes original guilt, that a tendency to sin remains, and that the human will is weakened but not destroyed.[^trent-waterworth] The Reformed [Synod of Dort](https://en.wikipedia.org/wiki/Synod_of_Dort "Synod of Dort on Wikipedia") (1618-1619) taught what was later called total depravity. The Arminians stressed prevenient grace. The Catholic and Protestant traditions kept the language of sin at the center of preaching.[^calvin-inst-wjk][^schaff-creeds3]
 
 **The modern period.** Neo-orthodoxy arose when the carnage of the [First World War](https://en.wikipedia.org/wiki/World_War_I "First World War on Wikipedia") belied the exuberant optimism of liberal Christianity. Its leaders, including Karl Barth, Reinhold Niebuhr, and Paul Tillich, wrote again of the Fall of humanity and original sin, describing sin as the violation of persons in contrast to God's love in Jesus for sinners; Niebuhr and other North American neo-orthodox theologians examined political and economic institutions from a Christian viewpoint.[^britannica-neoorthodoxy]
 
@@ -138,10 +138,10 @@ The major traditions agree that all human beings sin, that sin has damaged human
 
 **Traditions and confessions**
 
+- Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 
 **History and primary texts**
 
@@ -166,12 +166,12 @@ The major traditions agree that all human beings sin, that sin has damaged human
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
-[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
-[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
-[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
-[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
-[^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
 [^myjewishlearning-good-inclination]: My Jewish Learning. [The Birth of the Good Inclination](https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/).
 [^reconstructing-judaism-sin]: Reconstructing Judaism. [Sin and Forgiveness](https://www.reconstructingjudaism.org/article/sin-and-forgiveness/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^trent-waterworth]: Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
+[^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).

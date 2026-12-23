@@ -97,7 +97,7 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 
 **The modern period.** The Enlightenment and later thought gave rise to new views of the self. Theologians such as [Friedrich Schleiermacher](https://en.wikipedia.org/wiki/Friedrich_Schleiermacher "Friedrich Schleiermacher on Wikipedia"), Karl Barth, [Karl Rahner](https://en.wikipedia.org/wiki/Karl_Rahner "Karl Rahner on Wikipedia"), and [Wolfhart Pannenberg](https://en.wikipedia.org/wiki/Wolfhart_Pannenberg "Wolfhart Pannenberg on Wikipedia") gave anthropology a larger place, in dialogue with philosophy and the sciences. In the twentieth century, Catholic personalism and Orthodox theologies of the person drew attention to relationship and communion, and liberation, feminist, and other theologies raised questions about the social conditions that shape the understanding of human beings.
 
-**The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between [Erasmus](https://en.wikipedia.org/wiki/Erasmus "Erasmus on Wikipedia") and Luther in the 1520s, belong to the history of the doctrine.[^calvin-inst-wjk][^book-of-concord]
+**The Reformation.** The Reformers stressed the effects of sin on the whole person and the dependence of human beings on grace. Their disputes with the Catholic Church on free will, such as the debate between [Erasmus](https://en.wikipedia.org/wiki/Erasmus "Erasmus on Wikipedia") and Luther in the 1520s, belong to the history of the doctrine.[^calvin-inst-wjk][^schaff-creeds3][^macculloch-history]
 
 ## Key Scripture References
 
@@ -135,11 +135,12 @@ All the major traditions share the claims that human beings are creatures made b
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **History and primary texts**
 
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
@@ -153,6 +154,7 @@ All the major traditions share the claims that human beings are creatures made b
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
-[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.

@@ -49,7 +49,7 @@ The major traditions have given different answers.
 
 - **Catholic teaching.** Grace is a supernatural gift that heals and elevates human nature. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) taught that the beginning of conversion is the work of prevenient grace, that human beings are free to cooperate with it or reject it, and that [justification](/systematic-theology/justification/) involves an inner renewal and not only a declaration. Catholic theologians have disagreed among themselves, as in the debates between Dominicans and Jesuits in the sixteenth century, about how grace and freedom are related.[^ccc]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) teaching.** The Orthodox tradition speaks of grace as the uncreated energies of God by which human beings are healed and drawn into communion with him, a process often called theosis or deification. It speaks of the cooperation, or *synergy*, of divine grace and human freedom, and it has generally not adopted Augustine's doctrine of original sin and predestination as it was developed in the West.[^ware-orthodox]
-- **[Lutheran](/denominations-and-traditions/lutheran-christianity/) teaching.** Lutherans teach that sinners are justified by grace alone through faith alone, and that grace is God's favor and gift given in Christ. Faith itself is the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through the word and the sacraments. Lutherans stress that grace can be resisted by sinners and that those who are saved owe it entirely to God.[^book-of-concord]
+- **[Lutheran](/denominations-and-traditions/lutheran-christianity/) teaching.** Lutherans teach that sinners are justified by grace alone through faith alone, and that grace is God's favor and gift given in Christ. Faith itself is the work of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through the word and the sacraments. Lutherans stress that grace can be resisted by sinners and that those who are saved owe it entirely to God.[^schaff-creeds3]
 - **Reformed teaching.** The Reformed tradition, following [Calvin](/historical-figures-and-councils/john-calvin/), emphasizes the sovereignty of grace, teaching that God by grace chooses, calls, and preserves those whom he saves. The [Synod of Dort](https://en.wikipedia.org/wiki/Synod_of_Dort "Synod of Dort on Wikipedia") (1618-1619) responded to the Arminians by affirming a set of teachings commonly summarized as total depravity, unconditional election, limited [atonement](/systematic-theology/atonement/), irresistible grace, and perseverance of the saints. Reformed theologians differ on details and on how the teaching should be presented.[^calvin-inst-wjk][^schaff-creeds3]
 - **Arminian and Wesleyan teaching.** [Jacobus Arminius](https://en.wikipedia.org/wiki/Jacobus_Arminius "Jacobus Arminius on Wikipedia") and [John Wesley](/historical-figures-and-councils/john-wesley/) taught that grace is freely offered to all and enables human beings to respond, but may be resisted, and that believers can fall away. Wesley stressed prevenient grace, justifying grace, and sanctifying grace, and the possibility of growth in holiness.
 - **[Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic traditions** share the stress on grace and add an emphasis on the presence and gifts of the Holy Spirit.
@@ -77,7 +77,7 @@ Most traditions teach that grace is given through the life of the church, in the
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Medieval theologians, among them [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia"), [Peter Lombard](https://en.wikipedia.org/wiki/Peter_Lombard "Peter Lombard on Wikipedia"), Thomas Aquinas, and [Duns Scotus](https://en.wikipedia.org/wiki/Duns_Scotus "Duns Scotus on Wikipedia"), discussed grace in terms of the infusion of divine life into the soul, the merit of works done in grace, and the relation of nature and grace.[^aquinas-summa][^odcc]
 
-**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent. In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^book-of-concord][^erickson-ct]
+**The Reformation.** [Luther](/historical-figures-and-councils/martin-luther/) rediscovered, as he held, the meaning of Paul's teaching on grace and faith, and he and other Reformers challenged practices that they believed implied that grace can be earned. The Catholic Church responded at the Council of Trent.[^trent-waterworth] In later centuries, controversies between Calvinists and Arminians and the Wesleyan revival developed the issues further.[^calvin-inst-wjk][^schaff-creeds3][^erickson-ct]
 
 **The modern period.** [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia") affirmed that God gives himself to humankind in unconditional freedom and grace.[^britannica-barth] In the twentieth century, ecumenical dialogue on justification, notably between Lutherans and Catholics, reached a consensus in basic truths of the doctrine of justification.[^jddj-pccu]
 
@@ -113,9 +113,9 @@ All the major traditions agree that salvation and everything good in the Christi
 
 **Traditions and confessions**
 
+- Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
@@ -136,15 +136,15 @@ All the major traditions agree that salvation and everything good in the Christi
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 - Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
 
+[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
-[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
-[^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
-[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
-[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^trent-waterworth]: Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -54,7 +54,7 @@ Christians have drawn two lessons from this saying. The first is that [the churc
 
 ### Resurrection and judgment
 
-The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds][^pelikan-creeds]
+The [Apostles' Creed](/systematic-theology/creeds-of-the-early-church/) and the Nicene Creed confess the resurrection of the dead, and the New Testament teaches that the resurrection of believers follows and shares in the resurrection of Christ. Christians have understood this as a bodily resurrection, in which the person is renewed and not replaced, and not merely the survival of a soul. The creeds also confess that Christ will judge the living and the dead. The traditions agree that God's judgment will be just and that it is bound up with Christ, and they differ on its relation to faith and works, as the articles on [Grace](/systematic-theology/grace/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) explain.[^schaff-creeds]
 
 ### Heaven, hell, and final destiny
 
@@ -88,7 +88,7 @@ Beyond the millennium, Christians disagree about how Daniel and Revelation relat
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Medieval theology developed teaching on purgatory, the particular judgment, and the last judgment, and these themes appear in art, liturgy, and literature. Some medieval movements looked for an imminent end of the age.[^odcc][^britannica-christianity-afterlife]
 
-**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for a millennial kingdom. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^book-of-concord]
+**The Reformation and after.** The Reformers rejected purgatory and kept the hope of the return of Christ. Some radical groups looked for an earthly kingdom of the godly before the resurrection, a hope that the Augsburg Confession (1530) rejected. Postmillennial hopes were widespread in the eighteenth and nineteenth centuries, while premillennial and dispensational teaching grew in the nineteenth and twentieth.[^odcc][^schaff-creeds3]
 
 **The modern period.** Modern biblical scholars, among them [Albert Schweitzer](https://en.wikipedia.org/wiki/Albert_Schweitzer "Albert Schweitzer on Wikipedia"), argued that the preaching of Jesus was thoroughly eschatological, which led to a lasting discussion of how far Jesus expected an imminent end. Theologians in the twentieth century, such as [Jürgen Moltmann](https://en.wikipedia.org/wiki/J%C3%BCrgen_Moltmann "Jürgen Moltmann on Wikipedia"), renewed attention to hope as central to Christian faith. Christians continue to debate how to read prophecy and what the hope means for the care of the earth and the pursuit of justice.
 
@@ -125,7 +125,6 @@ All the major traditions confess that Christ will return, that the dead will be 
 **Traditions and confessions**
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
@@ -145,11 +144,9 @@ All the major traditions confess that Christ will return, that the dead will be 
 - Encyclopaedia Britannica. ["Christianity: Concepts of Life After Death."](https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death)
 
 [^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
-[^pelikan-creeds]: Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. Yale University Press, 2003.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
-[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
-[^britannica-christianity-afterlife]: Encyclopaedia Britannica. ["Christianity: Concepts of Life After Death."](https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death)
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^britannica-christianity-afterlife]: Encyclopaedia Britannica. ["Christianity: Concepts of Life After Death."](https://www.britannica.com/topic/Christianity/Concepts-of-life-after-death)

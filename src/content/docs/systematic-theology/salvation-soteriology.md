@@ -110,7 +110,7 @@ Christians differ on questions about the scope of salvation. The main traditions
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia"), [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia"), and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.[^aquinas-summa][^odcc]
 
-**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century [Reformation](/church-history/protestant-reformation/), and Calvin and others developed Reformed teaching on election and perseverance. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) set out the Catholic doctrine of justification in 1547. In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the [Synod of Dort](https://en.wikipedia.org/wiki/Synod_of_Dort "Synod of Dort on Wikipedia") (1618-1619) gave the Reformed answer.[^book-of-concord][^calvin-inst-wjk][^schaff-creeds3]
+**The Reformation.** Luther's teaching that sinners are justified by faith alone, apart from works, became the central issue in the sixteenth-century [Reformation](/church-history/protestant-reformation/), and Calvin and others developed Reformed teaching on election and perseverance. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) set out the Catholic doctrine of justification in 1547.[^trent-waterworth] In the seventeenth century, Arminians and Calvinists disputed predestination and grace, and the [Synod of Dort](https://en.wikipedia.org/wiki/Synod_of_Dort "Synod of Dort on Wikipedia") (1618-1619) gave the Reformed answer.[^schaff-creeds3][^calvin-inst-wjk]
 
 **The modern period.** In the eighteenth century, [Wesley](/historical-figures-and-councils/john-wesley/) and the revival movements emphasized conversion, assurance, and holiness.[^odcc] Wesley wrote that on 24 May 1738 he felt his heart "strangely warmed" and received assurance that his sins were taken away.[^methodist-uk-assurance] Modern theology has also stressed the social and cosmic scope of salvation, as in liberation theologies, and has explored the relation of Christ to other religions. Ecumenical dialogue later produced the Joint Declaration on the Doctrine of Justification, signed by Lutheran and Catholic leaders in 1999 and subsequently affirmed by Methodist, Anglican, and Reformed communions.[^lwf-jddj]
 
@@ -149,9 +149,9 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 
 **Traditions and confessions**
 
+- Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
@@ -172,15 +172,15 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
 - The Methodist Church. [Assurance of God's love](https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/).
 
+[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
+[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^damascene-orthodox-faith]: John of Damascus. [*An Exact Exposition of the Orthodox Faith*](https://ccel.org/ccel/schaff/npnf209.iii.html), book 2, chapter 30, in *Nicene and Post-Nicene Fathers*, 2nd series, vol. 9. Christian Classics Ethereal Library.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
-[^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
-[^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
-[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
-[^methodist-uk-assurance]: The Methodist Church. [Assurance of God's love](https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
-[^damascene-orthodox-faith]: John of Damascus. [*An Exact Exposition of the Orthodox Faith*](https://ccel.org/ccel/schaff/npnf209.iii.html), book 2, chapter 30, in *Nicene and Post-Nicene Fathers*, 2nd series, vol. 9. Christian Classics Ethereal Library.
+[^trent-waterworth]: Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
+[^methodist-uk-assurance]: The Methodist Church. [Assurance of God's love](https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/).

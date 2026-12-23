@@ -71,7 +71,7 @@ The five positions described below can be compared as follows.
 
 - **Catholic teaching.** The bread and wine become the body and blood of Christ in the Eucharist. The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") (1215) used the term transubstantiation, and the Council of Trent taught that the whole substance of the bread and wine is changed into the substance of the body and blood of Christ while the appearances remain. The Mass is also understood as the re-presentation of the sacrifice of Christ.[^ccc]
 - **Eastern Orthodox teaching.** The Orthodox hold that the bread and wine become the body and blood of Christ by the action of the Holy Spirit in the liturgy, and they have generally declined to define how, describing it as a mystery. Some Orthodox writers and confessions, such as the Confession of Dositheus (1672), use the Greek word *metousiosis* ("change of substance"), which is often translated as transubstantiation, while many Orthodox theologians avoid the scholastic philosophy, the method of the medieval Western schools, behind the Western term. The Oriental Orthodox churches and the Church of the East likewise confess that the bread and wine become the body and blood of Christ.[^ware-orthodox]
-- **Lutheran teaching.** Lutherans hold that Christ's body and blood are truly present "in, with, and under" the bread and wine, and are received by all who communicate, including those who come without faith, who receive them to their judgment; this is a point on which Lutherans differ from Reformed teaching. The teaching is often called the sacramental union. They reject transubstantiation.[^book-of-concord]
+- **Lutheran teaching.** Lutherans hold that Christ's body and blood are truly present with the bread and wine (often summed up as "in, with, and under"), and are received by all who communicate, including those who come without faith, who receive them to their judgment; this is a point on which Lutherans differ from Reformed teaching. The teaching is often called the sacramental union. They reject transubstantiation.[^schaff-creeds3]
 - **Reformed teaching.** Reformed churches teach that Christ is truly present to the believer who receives the Supper in faith, by the power of the Holy Spirit, who lifts the believer to Christ, but not bodily in the bread and wine, and that those without faith do not receive him. This is often described as the spiritual presence. [Calvin](/historical-figures-and-councils/john-calvin/) held this view, and it differs from the view of [Zwingli](https://en.wikipedia.org/wiki/Huldrych_Zwingli "Zwingli on Wikipedia").[^calvin-inst-wjk]
 - **Memorial views.** Zwingli and the churches that follow him, including many Baptist and evangelical churches, teach that the Supper is chiefly a remembrance of Christ's death and a pledge of the believer's faith, though many hold that Christ is spiritually present among those who gather.
 - **Practice.** Churches differ on the frequency of communion, on whether the cup is shared with all the people, on the kind of bread and wine used, and on who may receive. The Catholic and Orthodox churches generally restrict communion to their own members, and many Protestant churches invite all baptized believers, and some invite all believers of any church.
@@ -90,7 +90,7 @@ The Catholic, Orthodox, and Anglican churches teach that the sacraments are admi
 
 ## Historical Context
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia") describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^odcc][^gonzalez-sc1]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** Baptism and the Lord's Supper are described in the writings of the second century. The *Didache*, an early church manual, and the writings of [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia") describe both rites, and the early Christian practice of worship is the subject of the planned article on Early Christian Worship and Community. The early church baptized adults after a period of instruction, and the baptism of infants was also practiced, though historians differ about how early and how widely.[^odcc][^chc1]
 
 **The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** The Fathers wrote on baptism and the Eucharist, and Augustine's teaching shaped the Western doctrine of the sacraments. In the Middle Ages, the number of sacraments was fixed at seven in the West, and the doctrine of the Eucharist was developed in debates, including the dispute about the presence of Christ in the ninth and eleventh centuries and the definition of the Fourth Lateran Council.[^odcc][^aquinas-summa]
 
@@ -134,12 +134,13 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 
 **History and primary texts**
 
+- Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge: Cambridge University Press, 2006.
 - Thomas Aquinas. *Summa Theologica*, Part III. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
@@ -153,14 +154,14 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 - [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
 - World Council of Churches. [Faith and Order today: Mary Tanner on miracles of the ecumenical movement](https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement).
 
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^cathen-sacraments]: [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
-[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
+[^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge University Press, 2006.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
-[^cathen-sacraments]: [Sacraments](https://www.newadvent.org/cathen/13295a.htm). *The Catholic Encyclopedia*.
 [^wcc-bem-tanner]: World Council of Churches. [Faith and Order today: Mary Tanner on miracles of the ecumenical movement](https://oikoumene.org/news/faith-and-order-today-mary-tanner-on-miracles-of-the-ecumenical-movement).
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
-[^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
