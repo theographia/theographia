@@ -94,7 +94,7 @@ Paul also says that "the letter kills, but the Spirit gives life" (2 Corinthians
 
 ## Where Things Stand
 
-Origen's way of reading shaped the Alexandrian teachers who came after him, and through [Ambrose of Milan](https://en.wikipedia.org/wiki/Ambrose "Ambrose of Milan on Wikipedia") and Jerome it reached the Latin West.[^kelly-ecd] In 2007 Pope Benedict XVI devoted public talks to him and called him crucial to the development of Christian thought.[^benedict-origen] Scholars today try to separate what he wrote from what was said about him. The question he raised about how many will be saved is still argued.
+Origen's way of reading shaped the Alexandrian teachers who came after him, and through Ambrose of Milan and Jerome it reached the Latin West.[^kelly-ecd] In 2007 Pope Benedict XVI devoted public talks to him and called him crucial to the development of Christian thought.[^benedict-origen] Scholars today try to separate what he wrote from what was said about him. The question he raised about how many will be saved is still argued.
 
 ## Related Articles
 
