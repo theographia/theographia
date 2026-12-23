@@ -47,7 +47,7 @@
 		"publisher": "Oxford University Press",
 		"year": "1997",
 		"isbn": "9780198269540",
-		"note": "The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987. In Jonathan's Calibre library ((c) 1987 text); passages read 2026-12-23: Justin, Gaius and the Alogi, Irenaeus, Eusebius, Athanasius 367, Laodicea, the Peshitta, the Trullan Synod, Luther's prefaces, criteria of canonicity."
+		"note": "The catalog date is a 1997 printing; the work first appeared from Clarendon Press in 1987. In Jonathan's Calibre library ((c) 1987 text); passages read 2026-12-23: Justin, Gaius and the Alogi, Irenaeus, Eusebius, Athanasius 367, Laodicea, the Peshitta, the Trullan Synod, Luther's prefaces, criteria of canonicity. The section on Ignatius and its note on the recensions read 2026-12-23."
 	},
 	{
 		"id": "metzger-text",
@@ -177,7 +177,7 @@
 		"publisher": "Cambridge University Press",
 		"year": "2006",
 		"isbn": "9780521812399",
-		"note": "Volume 1 of The Cambridge History of Christianity. Other volumes not yet verified."
+		"note": "Volume 1 of The Cambridge History of Christianity. Other volumes not yet verified. In Jonathan's Calibre library; passages read 2026-12-23: the editors' introduction and the parts on Jewish and Gentile Christianity, church order, persecution, Ignatius, and the regional churches."
 	},
 	{
 		"id": "macculloch-history",
@@ -187,7 +187,7 @@
 		"publisher": "Allen Lane",
 		"year": "2009",
 		"isbn": "9780713998696",
-		"note": "UK edition. The US edition is titled Christianity: The First Three Thousand Years (Viking). Page numbers differ between editions, so say which one is cited. US edition (Viking) in Jonathan's library; passages on the canon, creeds and ministry read 2026-12-22."
+		"note": "UK edition. The US edition is titled Christianity: The First Three Thousand Years (Viking). Page numbers differ between editions, so say which one is cited. US edition (Viking) in Jonathan's library; passages on the canon, creeds and ministry read 2026-12-22. Passages on the fifth-century councils, Augustine, the early martyrs and the churches of the East read 2026-12-23."
 	},
 	{
 		"id": "schaff-creeds",
@@ -214,7 +214,7 @@
 		"title": "Ante-Nicene Fathers, vol. 1 (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/anf01.html",
 		"expect": "Ante-Nicene",
-		"note": "Public-domain English translations of early Christian writers."
+		"note": "Public-domain English translations of early Christian writers. Ignatius, Romans 5 read 2026-12-23."
 	},
 	{
 		"id": "calvin-inst-ccel",
@@ -311,7 +311,7 @@
 		"title": "The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library)",
 		"url": "https://ccel.org/ccel/schaff/npnf214.vii.html",
 		"expect": "The Seven Ecumenical Councils",
-		"note": "Public-domain English translations of the council documents with nineteenth-century notes; use for what the councils said, not for current scholarship."
+		"note": "Public-domain English translations of the council documents with nineteenth-century notes; use for what the councils said, not for current scholarship. Read 2026-12-23 via the Christian Open Library copy of CCEL: Ephesus (historical introduction, letter to Celestine, canon 7), Chalcedon (sessions 2 to 5, the Definition, canon 28) and canon 36 of the Council in Trullo."
 	},
 	{
 		"id": "gonzalez-sc2",
@@ -805,7 +805,7 @@
 		"title": "The Creeds of Christendom, vol. 3 (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/creeds3.html",
 		"expect": "Creeds of Christendom",
-		"note": "Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship. the Canons of the Synod of Dort (1618-1619, published 6 May 1619) read 2026-12-23 via the Christian Open Library copy of CCEL."
+		"note": "Public-domain nineteenth-century collection of Protestant confessions (Lutheran, Reformed, Anglican); use it for the texts, not for current scholarship. the Canons of the Synod of Dort (1618-1619, published 6 May 1619) read 2026-12-23 via the Christian Open Library copy of CCEL. The Formula of Concord, article VIII (person of Christ), read 2026-12-23. Also read 2026-12-23: Formula of Concord articles II, V, VII and XI, Augsburg Confession articles II, IV, V, XVII and XIX, and the Creed in Luther's Small Catechism."
 	},
 	{
 		"id": "williams-radical",
@@ -1175,7 +1175,7 @@
 		"title": "St. Augustine's City of God and Christian Doctrine (Nicene and Post-Nicene Fathers, 1st series, vol. 2; Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/npnf102.html",
 		"expect": "City of God and Christian",
-		"note": "Public-domain English translation; use for what Augustine wrote, not for current scholarship."
+		"note": "Public-domain English translation; use for what Augustine wrote, not for current scholarship. On Christian Doctrine I.36 and City of God XI.1 read 2026-12-23 in the Christian Open Library."
 	},
 	{
 		"id": "augustine-antipelagian-ccel",
@@ -1830,7 +1830,7 @@
 		"publisher": "Wiley-Blackwell",
 		"year": "2012",
 		"isbn": "9780470672853",
-		"note": "The catalog record does not state the edition (commonly cited as the 2nd edition); cite the work only."
+		"note": "2nd edition, dated 2012 in its own list of works and in the catalog, copyright 2013 John Wiley & Sons (copyright page of the copy in Jonathan's Calibre library; ISBN 978-0-470-67285-3). Passages read 2026-12-23: the introduction on the discipline and its history, Augustine, Peter Lombard, and ressourcement."
 	},
 	{
 		"id": "mcgrath-open-secret",
@@ -2431,7 +2431,7 @@
 		"title": "St. Ignatius of Antioch",
 		"url": "https://www.newadvent.org/cathen/07644a.htm",
 		"expect": "Smyrna",
-		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22."
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-22. Read again 2026-12-23."
 	},
 	{
 		"id": "sep-faith",
@@ -3378,7 +3378,7 @@
 		"publisher": "IVP Academic",
 		"year": "2016",
 		"isbn": "9780830824557",
-		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work."
+		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. Entries on Augustine, Augustinianism, Mary, creeds and martyrdom read 2026-12-23."
 	},
 	{
 		"id": "rashi-isaiah-52",
@@ -3617,7 +3617,7 @@
 		"publisher": "Yale University Press",
 		"year": "2020",
 		"isbn": "9780300218763",
-		"note": "In Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "In Jonathan's Calibre library; passages read 2026-12-22. Passages on the councils and the Oriental Orthodox read 2026-12-23."
 	},
 	{
 		"id": "denysenko-orthodox",
@@ -5753,7 +5753,7 @@
 		"publisher": "IVP Academic",
 		"year": "2008",
 		"isbn": "9780830824540",
-		"note": "In Jonathan's Calibre library; entry Revelation and Scripture (Dulles's models of revelation) read 2026-12-23."
+		"note": "In Jonathan's Calibre library; entry Revelation and Scripture (Dulles's models of revelation) read 2026-12-23. Parts on Christology, the Filioque and the shift to the global South read 2026-12-23."
 	},
 	{
 		"id": "cathen-ecclesiasticus",
@@ -5763,6 +5763,79 @@
 		"url": "https://www.newadvent.org/cathen/05263a.htm",
 		"expect": "Ecclesiasticus",
 		"note": "Read 2026-12-23 (via page fetch): prologue, 132 BC, Hebrew fragments."
+	},
+	{
+		"id": "chc2",
+		"kind": "book",
+		"who": "Casiday, Augustine, and Frederick W. Norris, eds.",
+		"title": "Constantine to c. 600",
+		"publisher": "Cambridge University Press",
+		"year": "2007",
+		"isbn": "9780521812443",
+		"note": "Volume 2 of The Cambridge History of Christianity. In Jonathan's Calibre library; passages read 2026-12-23: Norris on the Greek churches, 431 to the sixth century, Uthemann on Christology from Nestorius to Chalcedon, and the parts on the Western church, the Syriac and Armenian churches, and marriage."
+	},
+	{
+		"id": "schaff-hcc3-nestorian",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 3, § 137: The Nestorian Controversy, A.D. 428-431 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxi.html",
+		"expect": "Nestorian Controversy",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc3-ephesus",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 3, § 138: The Ecumenical Council of Ephesus, A.D. 431 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxii.html",
+		"expect": "Ecumenical Council of Ephesus",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc3-eutychian",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 3, § 140: The Eutychian Controversy (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxiv.html",
+		"expect": "Eutychian Controversy",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc3-chalcedon",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 3, § 141: The Ecumenical Council of Chalcedon, A.D. 451 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xii.xxv.html",
+		"expect": "Ecumenical Council of Chalcedon",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Read 2026-12-23."
+	},
+	{
+		"id": "cathen-augustine-life",
+		"kind": "online",
+		"who": "Portalié, Eugène",
+		"title": "Life of St. Augustine of Hippo (The Catholic Encyclopedia, vol. 2)",
+		"url": "https://www.newadvent.org/cathen/02084a.htm",
+		"expect": "Tagaste",
+		"note": "Public-domain encyclopedia of 1907-12; use for dates and events, not for judgements. Read 2026-12-23."
+	},
+	{
+		"id": "cathen-augustine-works",
+		"kind": "online",
+		"who": "Portalié, Eugène",
+		"title": "Works of St. Augustine of Hippo (The Catholic Encyclopedia, vol. 2)",
+		"url": "https://www.newadvent.org/cathen/02089a.htm",
+		"expect": "Retractations",
+		"note": "Public-domain encyclopedia of 1907-12; use for the dates and contents of the works. Read 2026-12-23."
+	},
+	{
+		"id": "cathen-creed-liturgical",
+		"kind": "online",
+		"who": "Jenner, Henry",
+		"title": "Liturgical Use of Creeds (The Catholic Encyclopedia, vol. 4)",
+		"url": "https://www.newadvent.org/cathen/04479a.htm",
+		"expect": "Liturgical Use of Creeds",
+		"note": "Public-domain encyclopedia of 1907-12. The paragraph on the Eastern churches read 2026-12-23."
 	},
 	{
 		"id": "schaff-hcc5",
