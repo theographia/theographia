@@ -97,7 +97,7 @@ The churches have organized the biblical covenants in several ways.
 - **[Salvation](/systematic-theology/salvation-soteriology/) history.** [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teaching describes God's self-revelation in stages, with covenants made with Noah, Abraham, and Israel, and it sees the new covenant in Christ as their fulfillment.[^ccc]
 - **Covenant theology.** The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition developed a "federal" or covenant theology in the sixteenth and seventeenth centuries. In its common form, as in the [Westminster Confession](/church-history/westminster-assembly-1643-1653/) of 1646, it speaks of a covenant of works made with Adam before [the fall](/biblical-studies/biblical-story-of-creation-fall-and-restoration/), and a covenant of [grace](/systematic-theology/grace/) made after the fall, administered in different ways under the Old and the New Testaments.[^westminster-confession] The name "federal" comes from *foedus*, the Latin word for covenant, and writers such as [Heinrich Bullinger](https://en.wikipedia.org/wiki/Heinrich_Bullinger "Heinrich Bullinger on Wikipedia") and William Perkins helped to develop the idea.[^macculloch-reformation] Some Reformed theologians find the covenant of works in Genesis 1 to 3 and in Hosea 6:7, a verse whose translation is disputed, because some read it as a reference to Adam and others as the name of a place.
 - **Dispensationalism.** From the nineteenth century, a tradition associated with [John Nelson Darby](https://en.wikipedia.org/wiki/John_Nelson_Darby "John Nelson Darby on Wikipedia"), and later with the [Scofield Reference Bible](https://en.wikipedia.org/wiki/Scofield_Reference_Bible "Scofield Reference Bible on Wikipedia") (1909), spoke of distinct dispensations and kept a separate role for Israel and for [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Many evangelicals hold some form of this view, and others reject it.
-- **[Lutheran](/denominations-and-traditions/lutheran-christianity/) emphasis.** The Lutheran confessions emphasize the distinction of law and gospel more than a system of covenants, though Lutherans too read the Bible as one story of God's promise.[^book-of-concord]
+- **[Lutheran](/denominations-and-traditions/lutheran-christianity/) emphasis.** The Lutheran confessions treat the distinction of law and gospel, and not a system of covenants, as the guide to reading Scripture rightly.[^schaff-creeds3]
 - **[Baptist](/denominations-and-traditions/baptist-traditions/) and other views.** Baptist and other [Protestant](/denominations-and-traditions/protestant-christianity/) writers differ on whether the covenant with Abraham, whose sign was given to the children, supports the baptism of infants, and the issue separates the Reformed and Presbyterian churches from the Baptists (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)).
 
 ### Disputed questions
@@ -166,21 +166,21 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 
 **Also cited in the notes**
 
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3: The Creeds of the Evangelical Protestant Churches](https://ccel.org/ccel/schaff/creeds3). Christian Classics Ethereal Library.
 - Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 
-[^levenson-sinai]: Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
 [^dunn-paul]: Dunn, James D. G. *The Theology of Paul the Apostle*. Grand Rapids: Eerdmans, 1998.
-[^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
-[^westminster-confession]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3: The Creeds of the Evangelical Protestant Churches](https://ccel.org/ccel/schaff/creeds3). 1889. Christian Classics Ethereal Library. The Westminster Confession of Faith, chapter 7.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
-[^sanders-ppj]: Sanders, E. P. *Paul and Palestinian Judaism*. Minneapolis: 1517 Media, 2017.
-[^bibleinterp-hittite]: The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
-[^encyclopedia-covenant]: Encyclopedia.com. [Covenant](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant).
-[^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
-[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^bibleodyssey-covenant]: Bible Odyssey (Society of Biblical Literature). [*Covenant in the Hebrew Bible*](https://www.bibleodyssey.org/articles/covenant-in-the-hebrew-bible/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^levenson-sinai]: Levenson, Jon D. *Sinai and Zion: An Entry into the Jewish Bible*. San Francisco: Harper & Row, 1987.
+[^bibleinterp-hittite]: The Bible and Interpretation. [Deuteronomy and Hittite treaties](https://bibleinterp.arizona.edu/articles/2014/09/kol388003).
+[^encyclopedia-covenant]: Encyclopedia.com. [Covenant](https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/covenant).
+[^sanders-ppj]: Sanders, E. P. *Paul and Palestinian Judaism*. Minneapolis: 1517 Media, 2017.
+[^ccc]: Catholic Church. *Catechism of the Catholic Church*. Vatican City: Libreria Editrice Vaticana. Online at the Vatican website.
+[^westminster-confession]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3: The Creeds of the Evangelical Protestant Churches](https://ccel.org/ccel/schaff/creeds3). 1889. Christian Classics Ethereal Library. The Westminster Confession of Faith, chapter 7.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
+[^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.

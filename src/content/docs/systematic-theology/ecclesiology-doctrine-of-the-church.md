@@ -55,7 +55,7 @@ Most Protestant churches also teach the priesthood of all believers, drawing on 
 
 ### Word, sacrament, and discipline
 
-Many Protestant churches in [the Reformation](/church-history/protestant-reformation/) tradition describe the true church by its marks of the right preaching of the word and the right administration of the sacraments, with some also naming discipline. Catholic and Orthodox churches stress the sacraments, the apostolic ministry, and communion with the bishops. The sacraments themselves are the subject of other articles. Catholic and Orthodox churches count seven principal sacraments, and most Protestant churches count two, baptism and the Lord's Supper, as instituted by Christ.[^book-of-concord][^calvin-inst-wjk]
+Many Protestant churches in [the Reformation](/church-history/protestant-reformation/) tradition describe the true church by its marks of the right preaching of the word and the right administration of the sacraments, with some also naming discipline. Catholic and Orthodox churches stress the sacraments, the apostolic ministry, and communion with the bishops. The sacraments themselves are the subject of other articles. Catholic and Orthodox churches count seven principal sacraments,[^ccc][^ware-orthodox] and most Protestant churches count two, baptism and the Lord's Supper, as instituted by Christ.[^schaff-creeds3][^calvin-inst-wjk]
 
 > For I received from the Lord what I also passed on to you: The Lord Jesus, on the night He was betrayed, took bread, and when He had given thanks, He broke it and said, “This is My body, which is for you; do this in remembrance of Me.” In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood; do this, as often as you drink it, in remembrance of Me.” For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until He comes.
 >
@@ -71,15 +71,15 @@ All traditions hold that the church exists to worship God, to teach and nurture 
 
 ## Historical Context
 
-**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles (non-Jews) made the church a community of both Jews and gentiles. The [Council of Jerusalem](https://en.wikipedia.org/wiki/Council_of_Jerusalem "Council of Jerusalem on Wikipedia") described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.[^chadwick-early]
+**The New Testament and the early church.** The first Christians were Jews who believed that Jesus was the Messiah, and the mission to the gentiles (non-Jews) made the church a community of both Jews and gentiles. The [Council of Jerusalem](https://en.wikipedia.org/wiki/Council_of_Jerusalem "Council of Jerusalem on Wikipedia") described in Acts 15 is often taken as an early example of the church deciding a disputed question together. Persecution and growth shaped the church's life until the fourth century, which the article on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) describes.[^chc1][^macculloch-history]
 
-**The age of the councils.** After the conversion of [Constantine](https://en.wikipedia.org/wiki/Constantine_the_Great "Constantine on Wikipedia"), the church was publicly recognized, and the [ecumenical councils](/church-history/ecumenical-councils/) defined the faith and the order of the church. The patriarchates of Rome, [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia"), [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia"), and [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") became centers of authority, and the question of the primacy of Rome became more acute.[^chadwick-early][^gonzalez-sc1]
+**The age of the councils.** After the conversion of [Constantine](https://en.wikipedia.org/wiki/Constantine_the_Great "Constantine on Wikipedia"), the church was publicly recognized, and the [ecumenical councils](/church-history/ecumenical-councils/) defined the faith and the order of the church. The patriarchates of Rome, [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia"), [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia"), and [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") became centers of authority, and the question of the primacy of Rome became more acute.[^chc2][^macculloch-history]
 
 **East and West.** The churches of East and West drifted apart, and the break between Rome and Constantinople, commonly dated to 1054, is regarded by historians as the result of a long process.[^ware-orthodox]
 
-**The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and Anglican traditions with differing views of the church, and the Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^gonzalez-sc2]
+**The [Middle Ages](/church-history/medieval-christianity/) and the Reformation.** The medieval Western church developed the papacy, the canon law, and the doctrine of the sacraments. The Reformation of the sixteenth century produced Lutheran, Reformed, [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), and Anglican traditions with differing views of the church, and the Catholic Church responded at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/).[^macculloch-history]
 
-**The modern period.** Denominations multiplied, and the missionary movement spread them worldwide. The modern ecumenical movement sought visible unity, and the Second Vatican Council (1962-1965) renewed Catholic teaching on the church and opened the way to dialogue. Today most Christians live outside [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia") and [North America](https://en.wikipedia.org/wiki/North_America "North America on Wikipedia"), and the church's center of gravity has moved to the global South.[^gonzalez-sc2]
+**The modern period.** Denominations multiplied, and the missionary movement spread them worldwide. The modern ecumenical movement sought visible unity, and the Second Vatican Council (1962-1965) renewed Catholic teaching on the church and opened the way to dialogue. Today most Christians live outside [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia") and [North America](https://en.wikipedia.org/wiki/North_America "North America on Wikipedia"), and the church's center of gravity has moved to the global South.[^macculloch-history][^dyrness-gdt]
 
 ## Key Scripture References
 
@@ -116,13 +116,17 @@ The traditions agree that the church belongs to Christ, is called together by th
 **Traditions and confessions**
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Second Vatican Council. *Unitatis Redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 
 **History and primary texts**
 
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
+- Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge: Cambridge University Press, 2007.
+- Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge: Cambridge University Press, 2006.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
@@ -136,14 +140,15 @@ The traditions agree that the church belongs to Christ, is called together by th
 - Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (Dogmatic Constitution on the Church, 1964), section 8.
 - Lindsay, Thomas M. [*Church and the Ministry in the Early Centuries*](https://ccel.org/ccel/lindsay/early_church/early_church.xiii.html), appendix. Christian Classics Ethereal Library.
 
-[^ccc]: Catholic Church. Catechism of the Catholic Church.
-[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
-[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
-[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
-[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
-[^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
-[^lumen-gentium]: Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (Dogmatic Constitution on the Church, 1964), section 8.
-[^lindsay-early-church]: Lindsay, Thomas M. [*Church and the Ministry in the Early Centuries*](https://ccel.org/ccel/lindsay/early_church/early_church.xiii.html), appendix. Christian Classics Ethereal Library.
-[^unitatis-redintegratio]: Second Vatican Council. [*Unitatis Redintegratio*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) (Decree on Ecumenism, 1964), section 3.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^ccc]: Catholic Church. Catechism of the Catholic Church.
+[^lindsay-early-church]: Lindsay, Thomas M. [*Church and the Ministry in the Early Centuries*](https://ccel.org/ccel/lindsay/early_church/early_church.xiii.html), appendix. Christian Classics Ethereal Library.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^lumen-gentium]: Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (Dogmatic Constitution on the Church, 1964), section 8.
+[^unitatis-redintegratio]: Second Vatican Council. [*Unitatis Redintegratio*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) (Decree on Ecumenism, 1964), section 3.
+[^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge University Press, 2006.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
+[^chc2]: Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge University Press, 2007.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.

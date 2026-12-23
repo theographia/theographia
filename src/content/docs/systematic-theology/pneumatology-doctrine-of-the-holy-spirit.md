@@ -69,7 +69,7 @@ The New Testament lists gifts such as teaching, service, prophecy, healing, and 
 
 **East and West.** Differences between the Eastern and Western traditions on the procession of the Spirit grew over the following centuries, with the dispute over the Filioque a recurring cause of tension, and with the separation between the churches regarded as a result of several causes.[^ware-orthodox]
 
-**The Reformation.** The Reformers stressed the Spirit's work through the word, with [Calvin](/historical-figures-and-councils/john-calvin/) giving particular attention to the Spirit's inner testimony to the truth of Scripture. Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the relation between word and Spirit was a continuing question.[^book-of-concord]
+**The Reformation.** The Reformers stressed the Spirit's work through the word, with [Calvin](/historical-figures-and-councils/john-calvin/) giving particular attention to the Spirit's inner testimony to the truth of Scripture.[^calvin-inst-wjk] Some radical [Reformation](/church-history/protestant-reformation/) groups emphasized the Spirit's direct guidance, and the [Augsburg Confession](https://en.wikipedia.org/wiki/Augsburg_Confession "Augsburg Confession on Wikipedia") (1530) condemned those who taught that the Spirit is given without the outward word. The relation between word and Spirit was a continuing question.[^schaff-creeds3]
 
 **Revival and Pentecostalism.** Pentecostalism has roots in the nineteenth-century [Holiness movement](https://en.wikipedia.org/wiki/Holiness_movement "Holiness movement on Wikipedia") and emerged as a distinct movement in the [United States](https://en.wikipedia.org/wiki/United_States "United States on Wikipedia") in the early twentieth century. The charismatic renewal began among mainline Protestants in the United States in 1960 and had spread to parts of the U.S. Catholic Church by 1967; charismatics are also found in Orthodox and some other Protestant [denominations](/denominations-and-traditions/christian-denominations-and-traditions/).[^burgess-nidpcm] Pew's analysis of Center for the Study of [Global Christianity](/church-history/global-christianity/) estimates put Pentecostals and charismatics together at about 27% of all Christians in 2010.[^pew-global-christianity]
 
@@ -111,7 +111,7 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
@@ -133,9 +133,10 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 [^schaff-creeds]: Schaff, Philip. The Creeds of Christendom, vol. 1 (Christian Classics Ethereal Library).
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
-[^goarch-spirituality]: Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).
-[^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
-[^pew-global-christianity]: Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^burgess-nidpcm]: Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
+[^pew-global-christianity]: Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
+[^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
+[^goarch-spirituality]: Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).

@@ -85,7 +85,7 @@ Traditions disagree on several related questions.
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Anselm's satisfaction theory is a landmark, and Abelard, a generation later, put the emphasis on love. Aquinas drew on both.[^odcc][^mcgrath-christian-theology][^aquinas-summa]
 
-**The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.[^calvin-inst-wjk][^book-of-concord]
+**The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.[^calvin-inst-wjk][^schaff-creeds3]
 
 **The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories, the recovery of Christus Victor by Aulén, and new emphases on the solidarity of Christ with the oppressed. Recent scholarship in biblical studies and [systematic theology](/systematic-theology/systematic-theology/) has emphasized the plurality of images.
 
@@ -130,7 +130,7 @@ Christians agree that the death of Christ, together with his resurrection, recon
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **Primary texts and reference**
@@ -144,18 +144,18 @@ Christians agree that the death of Christ, together with his resurrection, recon
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
-[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^green-djg]: Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. *Dictionary of Jesus and the Gospels*. InterVarsity Press, 1992.
+[^rashi-isaiah-52]: Rashi and Ibn Ezra. [Commentaries on Isaiah 52:13](https://hebrewbible.app/en/texts/Isaiah.52.13). Hebrew Bible.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Wiley, 2016.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
-[^mcgrath-christian-theology]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Wiley, 2016.
-[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. IVP Academic, 2016.
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Baker Books, 2016.
-[^green-djg]: Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. *Dictionary of Jesus and the Gospels*. InterVarsity Press, 1992.
-[^rashi-isaiah-52]: Rashi and Ibn Ezra. [Commentaries on Isaiah 52:13](https://hebrewbible.app/en/texts/Isaiah.52.13). Hebrew Bible.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
-[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.

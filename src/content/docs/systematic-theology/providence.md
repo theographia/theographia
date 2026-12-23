@@ -50,7 +50,7 @@ The tradition has developed a vocabulary that different churches use in differen
 
 - **Catholic teaching.** The Catholic Church teaches that God guides creation toward its perfection and that he does so through created causes, which God gives their own real agency. The *Catechism of the Catholic Church* treats providence in its discussion of creation. It teaches that God is in no way the cause of moral evil but permits it and is able to bring good out of it. Catholic theologians have differed about how God's knowledge and will relate to human freedom. In the sixteenth and seventeenth centuries, Dominican theologians and Jesuit theologians disagreed on this point. The Jesuits followed the proposal of [Luis de Molina](https://en.wikipedia.org/wiki/Luis_de_Molina "Luis de Molina on Wikipedia") that God knows what free creatures would do in any circumstance. The church allowed both schools to continue and did not condemn either.[^ccc][^aquinas-summa]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) teaching.** Orthodox [theology](/systematic-theology/christian-theology/) speaks of God's providence as his loving care for the world and as the work of the [Trinity](/systematic-theology/trinity/) in which human beings take part. It draws on the Greek Fathers and has generally been cautious about systems that describe providence as a complete plan that determines every event, stressing human freedom and the cooperation of human beings with God.[^ware-orthodox]
-- **Lutheran teaching.** Lutherans hold that God preserves and governs all things and that he cares for believers, and that he is not the cause of [sin](/systematic-theology/sin/). Lutheran theology has often spoken of the mystery that remains in God's dealings with the world.[^book-of-concord]
+- **Lutheran teaching.** Lutherans hold that God preserves and governs all things and that he cares for believers, and that he is not the cause of [sin](/systematic-theology/sin/). The *Formula of Concord* (1577) adds that God sets limits to evil and turns it to the good of the elect, though he is not its cause.[^schaff-creeds3]
 - **Reformed teaching.** The Reformed tradition, following [Calvin](/historical-figures-and-councils/john-calvin/), has given the most detailed account of providence as God's continual and universal government of all things, including human actions, while denying that God is the author of sin or that human beings are not responsible. Calvin's *Institutes* discusses the doctrine at length in the first book. Many Reformed theologians describe the relation of divine and human action as one of compatibility, that is, that a free act can also be one that God has ordained.[^calvin-inst-wjk]
 - **Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) teaching.** Arminian and Wesleyan theologians affirm God's providence and hold that God has [foreknowledge](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/) of the free acts of creatures, which God does not cause, and that human freedom is real and can resist God's purposes.
 - **Open theism.** Some evangelical theologians, among them [Clark Pinnock](https://en.wikipedia.org/wiki/Clark_Pinnock "Clark Pinnock on Wikipedia") and John Sanders, hold that God's knowledge of the future is not exhaustive because the free acts of creatures are not yet settled, and that God takes risks and responds to events. Other traditions criticize this view as inconsistent with the Bible's account of God's knowledge, and open theists reply that it is more faithful to the biblical picture of God.
@@ -120,7 +120,7 @@ All the major traditions confess that God sustains the world and guides it towar
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 
 **History and primary texts**
 
@@ -143,13 +143,13 @@ All the major traditions confess that God sustains the world and guides it towar
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
+[^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
+[^cathen-divine-providence]: [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
-[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^cathen-boethius]: [Boethius](https://www.newadvent.org/cathen/02610b.htm). *The Catholic Encyclopedia*.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^britannica-deism]: Encyclopaedia Britannica. [Deism](https://www.britannica.com/topic/Deism).
 [^maxwell-lisbon]: Maxwell, Kenneth. ["Lisbon 1755: The First 'Modern' Disaster."](https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf) University of Oxford, Modern Languages.
-[^cathen-divine-providence]: [Divine Providence](https://www.newadvent.org/cathen/12510a.htm). *The Catholic Encyclopedia*.
 [^sep-divine-providence]: McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
