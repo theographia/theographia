@@ -16,11 +16,11 @@ This article describes what he taught, what he did with Scripture, how the churc
 
 ### How we know about him
 
-Every word that Marcion wrote is lost. We know him through his opponents, chiefly [Tertullian](/historical-figures-and-councils/tertullian/), who wrote five books against him about AD 200. These writers were hostile, and some of their stories are insults. Tertullian opens by calling him more savage than the wild beasts of his homeland.[^tertullian-marcion1] They largely agree, however, about his main ideas, and they quote enough of his Bible for scholars to reconstruct much of it.[^mcdonald-canon][^odcc]
+Every word that Marcion wrote is lost. We know him through his opponents, chiefly [Tertullian](/historical-figures-and-councils/tertullian/), who wrote five books against him about AD 200. These writers were hostile, and some of their stories are insults. Tertullian opens by calling him more savage than the wild beasts of his homeland.[^tertullian-marcion1] They largely agree, however, about his main ideas, and they quote enough of his Bible for scholars to reconstruct much of it.[^mcdonald-canon][^odcc] [F. F. Bruce](https://en.wikipedia.org/wiki/F._F._Bruce "F. F. Bruce on Wikipedia"), who calls Tertullian's treatment hostile, still judges his facts about Marcion's Bible to be reliable.[^bruce-canon]
 
 ### Two gods
 
-Marcion set the Law and the gospel against each other. In a book called *Antitheses* ("Contradictions") he put sayings of the Old Testament beside sayings of Jesus and Paul. The Law commands an eye for an eye, and Christ does away with this rule. [Joshua](https://en.wikipedia.org/wiki/Joshua "Joshua on Wikipedia") made the sun stand still so that he could go on killing his enemies, and Paul says not to let the sun go down on one's anger.[^metzger-canon]
+Marcion grew up in the church of Sinope, where his father was a leader, and he came to admire Paul above all the apostles. Paul had taught that people are put right with God by [grace](/systematic-theology/grace/) and not by keeping the Law. Marcion concluded that the gospel had replaced the whole Old Testament.[^bruce-canon] He therefore set the Law and the gospel against each other. In a book called *Antitheses* ("Contradictions") he put sayings of the Old Testament beside sayings of Jesus and Paul. The Law commands an eye for an eye, and Christ does away with this rule. [Joshua](https://en.wikipedia.org/wiki/Joshua "Joshua on Wikipedia") made the sun stand still so that he could go on killing his enemies, and Paul says not to let the sun go down on one's anger.[^metzger-canon]
 
 From this he concluded that two different gods are speaking. According to Tertullian he was troubled by the question of where evil comes from. He joined [Isaiah](/biblical-studies/book-of-isaiah/) 45:7, where the Lord says that he makes calamity, with Jesus' saying that a good tree does not bear bad fruit.[^tertullian-marcion1]
 
@@ -28,9 +28,9 @@ Scholars describe his creator in different ways. For some it is an evil being. F
 
 ### Christ and salvation
 
-In Marcion's view Christ came suddenly into the world, sent by the higher God, in the fifteenth year of the emperor [Tiberius](https://en.wikipedia.org/wiki/Tiberius "Tiberius on Wikipedia"). He was not born, and he only seemed to have a body of flesh. This kind of teaching is called Docetism.[^metzger-canon][^odcc] Christ rescued people from the creator and his world. For Marcion redemption meant this rescue. His followers therefore lived a strict ascetic life. They would baptize only those who were unmarried or had given up married life.[^tertullian-marcion1]
+In Marcion's view Christ came suddenly into the world, sent by the higher God, in the fifteenth year of the emperor [Tiberius](https://en.wikipedia.org/wiki/Tiberius "Tiberius on Wikipedia"). He was not born, and he only seemed to have a body of flesh. This kind of teaching is called Docetism.[^metzger-canon][^odcc] Christ rescued people from the creator and his world. For Marcion redemption meant this rescue. His followers therefore lived a strict ascetic life. They would baptize only those who were unmarried or had given up married life.[^tertullian-marcion1] His church could not grow by the birth of children, and Bruce finds it surprising that it lasted for generations on converts alone. He adds that it gave women the same roles as men.[^bruce-canon] The body had no share in Marcion's [salvation](/systematic-theology/salvation-soteriology/), according to [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/). Only [the soul](/systematic-theology/theological-anthropology/) was saved, because the body came from the earth.[^payton-irenaeus]
 
-[Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) says that Marcion took his ideas from a teacher in Rome named [Cerdo](https://en.wikipedia.org/wiki/Cerdo_%28Gnostic%29 "Cerdo on Wikipedia"), whom he places among the followers of [Simon Magus](https://en.wikipedia.org/wiki/Simon_Magus "Simon Magus on Wikipedia").[^irenaeus-haer-1-27] For this reason Marcion was long counted among the Gnostics. Most scholars now keep him apart from them. He shared their low view of the creator, but he had no secret knowledge and no long myths about the heavens, and he read texts in their plain sense.[^mcdonald-canon][^odcc]
+Irenaeus says that Marcion took his ideas from a teacher in Rome named [Cerdo](https://en.wikipedia.org/wiki/Cerdo_%28Gnostic%29 "Cerdo on Wikipedia"), whom he places among the followers of [Simon Magus](https://en.wikipedia.org/wiki/Simon_Magus "Simon Magus on Wikipedia").[^irenaeus-haer-1-27] For this reason Marcion was long counted among the Gnostics. Most scholars now keep him apart from them. He shared their low view of the creator, but he had no secret knowledge and no long myths about the heavens, and he read texts in their plain sense.[^mcdonald-canon][^odcc] Bruce allows more Gnostic influence than this, and sees it in the idea of two gods and in the refusal to believe that Jesus was born.[^bruce-canon]
 
 ### Marcion and the Jews
 
@@ -42,10 +42,10 @@ This made his position a strange one. [John Barton](https://en.wikipedia.org/wik
 
 He believed that the first apostles had misunderstood Jesus and that only Paul had grasped the truth. False teachers had then added Jewish ideas to [Paul's letters](/biblical-studies/pauline-letters/) and to the Gospel. He set out to restore the original text.[^metzger-canon] His Bible had two parts:[^metzger-canon]
 
-- **The Gospel.** This was a form of [Luke](/biblical-studies/gospel-of-luke/). It had no birth story, no family line and no [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus.
-- **The Apostle.** This held ten letters of Paul, with [Galatians](/biblical-studies/letter-to-the-galatians/) first. The letters to [Timothy](https://en.wikipedia.org/wiki/First_Epistle_to_Timothy "Timothy on Wikipedia") and [Titus](https://en.wikipedia.org/wiki/Epistle_to_Titus "Titus on Wikipedia"), called the Pastoral Letters, were not in it. It is not clear whether he left these out or had never seen them.[^odcc]
+- **The Gospel.** This was a form of [Luke](/biblical-studies/gospel-of-luke/). It had no birth story, no family line and no [baptism](/systematic-theology/sacraments-and-ordinances/) of Jesus. It opened with the date in Luke 3:1 and went straight to Luke 4:31, so that Jesus seemed to come down from heaven to [Capernaum](https://en.wikipedia.org/wiki/Capernaum "Capernaum on Wikipedia") as a grown man.[^bruce-canon]
+- **The Apostle.** This held ten letters of Paul, with [Galatians](/biblical-studies/letter-to-the-galatians/) first. The letters to [Timothy](https://en.wikipedia.org/wiki/First_Epistle_to_Timothy "Timothy on Wikipedia") and [Titus](https://en.wikipedia.org/wiki/Epistle_to_Titus "Titus on Wikipedia"), called the Pastoral Letters, were not in it. It is not clear whether he left these out or had never seen them.[^odcc] Bruce thinks it more likely that they were missing from the copy of Paul's letters that he used.[^bruce-canon]
 
-He removed passages that tied Jesus or Paul to the Old Testament, such as the lines about [Abraham](/historical-figures-and-councils/abraham/) in Galatians 3.[^metzger-canon]
+He removed passages that tied Jesus or Paul to the Old Testament, such as the lines about [Abraham](/historical-figures-and-councils/abraham/) in Galatians 3.[^metzger-canon] Most of Romans 9-11, where Paul writes about Israel, was also missing.[^bruce-canon] Irenaeus wrote that Marcion was the only one who had dared to cut the Scriptures openly.[^payton-irenaeus]
 
 ## Historical Context
 
@@ -53,7 +53,7 @@ He removed passages that tied Jesus or Paul to the Old Testament, such as the li
 
 **After the Jewish wars.** Rome had put down Jewish revolts in 66-73 and 132-135. Lee Martin McDonald suggests that dislike of Jews in the empire after the second war may have helped Marcion's message.[^mcdonald-canon]
 
-**The replies.** Justin Martyr, writing in Rome about 155, says that Marcion was still alive and had followers in many nations.[^justin-apology1] Irenaeus tells the story that when Marcion asked [Polycarp](https://en.wikipedia.org/wiki/Polycarp "Polycarp on Wikipedia"), the aged bishop of [Smyrna](https://en.wikipedia.org/wiki/Smyrna "Smyrna on Wikipedia"), whether he knew him, Polycarp answered, "I do know you, the first-born of Satan."[^irenaeus-haer-3-3] Against Marcion these writers argued three main points. There is one God, who made the world and sent his Son.[^irenaeus-haer-3-11] The Old Testament points to Christ.[^tertullian-marcion4] And the truth was given to all the apostles, and not to Paul alone.[^irenaeus-haer-3-13] They also appealed to the rule of faith, the short summary of belief that was taught in every church, and to the line of bishops who had handed it down.[^irenaeus-haer-3-3][^tertullian-marcion4] They kept the Old Testament by reading much of it through allegory and typology, as a book of signs that pointed forward to Christ.[^barton-marcion]
+**The replies.** Justin Martyr, writing in Rome about 155, says that Marcion was still alive and had followers in many nations.[^justin-apology1] Irenaeus tells the story that when Marcion asked [Polycarp](https://en.wikipedia.org/wiki/Polycarp "Polycarp on Wikipedia"), the aged bishop of [Smyrna](https://en.wikipedia.org/wiki/Smyrna "Smyrna on Wikipedia"), whether he knew him, Polycarp answered, "I do know you, the first-born of Satan."[^irenaeus-haer-3-3] Against Marcion these writers argued three main points. There is one God, who made the world and sent his Son.[^irenaeus-haer-3-11] The Old Testament points to Christ.[^tertullian-marcion4] And the truth was given to all the apostles, and not to Paul alone.[^irenaeus-haer-3-13] Irenaeus also asked how Christ could have been crucified, or have bled, if he only seemed to be human.[^payton-irenaeus] They also appealed to the rule of faith, the short summary of belief that was taught in every church, and to the line of bishops who had handed it down.[^irenaeus-haer-3-3][^tertullian-marcion4] They kept the Old Testament by reading much of it through allegory and typology, as a book of signs that pointed forward to Christ.[^barton-marcion]
 
 **The Marcionite churches.** He built a network of churches that reached most parts of the empire. Some of them suffered in the persecutions. In the later second century they were the most serious rival within Christianity to the main church.[^odcc] [Cyril of Jerusalem](https://en.wikipedia.org/wiki/Cyril_of_Jerusalem "Cyril of Jerusalem on Wikipedia") was still warning Christians against Marcionite churches long afterward.[^mcdonald-canon] Many of these communities were absorbed by the Manichaeans, but there are signs of Marcionites near the border of [Iran](https://en.wikipedia.org/wiki/Iran "Iran on Wikipedia") and [Afghanistan](https://en.wikipedia.org/wiki/Afghanistan "Afghanistan on Wikipedia") as late as the tenth century.[^odcc][^macculloch-history]
 
@@ -67,7 +67,7 @@ He removed passages that tied Jesus or Paul to the Old Testament, such as the li
 
 - **Luke 6:43.** "No good tree bears bad fruit, nor does a bad tree bear good fruit" (BSB). Marcion applied this saying to the two gods.[^tertullian-marcion1]
 - **Galatians 1:8.** Paul's curse on anyone who preaches "a gospel contrary to the one we preached to you" (BSB) was for Marcion the sign that the true message had already been corrupted in Paul's day.[^metzger-canon]
-- **Matthew 5:17.** This saying stands against his view of the Law. It is in Matthew, a Gospel that he did not accept:
+- **Matthew 5:17.** Marcion's followers held that Jesus overturned the old commands when he said "But I tell you" (Matthew 5:28, BSB). Irenaeus answered that in this chapter Jesus fulfills the Law and widens it:[^payton-irenaeus]
 
 > Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them.
 >
@@ -78,7 +78,7 @@ He removed passages that tied Jesus or Paul to the Old Testament, such as the li
 **Did Marcion cause the New Testament?** Three answers have been given.
 
 - **He did.** Adolf von Harnack argued in the 1920s that the church made its New Testament in answer to Marcion and on his model of "Gospel" and "Apostle." Hans von Campenhausen and the American scholar John Knox (not the Scottish Reformer) took similar views.[^barton-marcion]
-- **He hurried it on.** Bruce Metzger holds that the collecting of Christian books had begun before Marcion, and that his challenge made the church do it faster and with a clearer sense of what it had.[^metzger-canon]
+- **He hurried it on.** Bruce Metzger holds that the collecting of Christian books had begun before Marcion, and that his challenge made the church do it faster and with a clearer sense of what it had.[^metzger-canon] Bruce agrees. He suggests that Marcion may well have edited a collection of Christian writings that already existed, and that the church answered his one Gospel with four, and his one apostle with several, joined by the book of Acts.[^bruce-canon]
 - **He had little to do with it.** John Barton notes that Christians were using the Gospels and Paul heavily both before and after Marcion, and that the list of books was not closed until about two centuries later. In his view the church's reply to Marcion was not a shorter list like his but a wider one. What Marcion did affect was the Old Testament, because the church now had to say clearly why it kept it.[^barton-marcion]
 
 **Did he shorten Luke?** Irenaeus and Tertullian said that Marcion cut down the Gospel that the church already had, and this has been the usual view.[^irenaeus-haer-3-11][^metzger-canon] Some scholars, among them Matthias Klinghardt, have argued that Marcion's Gospel was the earlier form and that our Luke is a longer revision of it. Others find the evidence for this unconvincing.[^zac-marcion-gospel]
@@ -100,11 +100,13 @@ He removed passages that tied Jesus or Paul to the Old Testament, such as the li
 **Studies and reference**
 
 - Barton, John. "Marcion Revisited." In *The Canon Debate*, edited by Lee Martin McDonald and James A. Sanders. Peabody, MA: Hendrickson, 2002.
+- Bruce, F. F. *The Canon of Scripture*. InterVarsity Press, 1988.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Fredriksen, Paula. *Sin: The Early History of an Idea*. Princeton: Princeton University Press, 2012.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - McDonald, Lee Martin. *The Biblical Canon: Its Origin, Transmission, and Authority*. Peabody, MA: Hendrickson, 2007.
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
+- Payton, James R., Jr. *Irenaeus on the Christian Faith: A Condensation of Against Heresies*. Eugene, OR: Pickwick Publications, 2011.
 - [*Zeitschrift für Antikes Christentum / Journal of Ancient Christianity*, vol. 21, issue 1 (2017)](https://www.degruyterbrill.com/journal/key/zach/21/1/html), special issue on the Gospel of Marcion: contents and abstracts. De Gruyter Brill.
 
 **Texts and documents**
@@ -137,3 +139,5 @@ He removed passages that tied Jesus or Paul to the Old Testament, such as the li
 [^zac-marcion-gospel]: [*Zeitschrift für Antikes Christentum / Journal of Ancient Christianity*, vol. 21, issue 1 (2017)](https://www.degruyterbrill.com/journal/key/zach/21/1/html), special issue on the Gospel of Marcion: contents and abstracts. De Gruyter Brill.
 [^irenaeus-haer-3-13]: Irenaeus of Lyons. [*Against Heresies*, book 3, chapter 13](https://www.newadvent.org/fathers/0103313.htm). New Advent.
 [^tertullian-marcion2]: Tertullian. [*Against Marcion*, book 2](https://www.newadvent.org/fathers/03122.htm), chapter 14. New Advent.
+[^bruce-canon]: Bruce, F. F. *The Canon of Scripture*. InterVarsity Press, 1988.
+[^payton-irenaeus]: Payton, James R., Jr. *Irenaeus on the Christian Faith: A Condensation of Against Heresies*. Eugene, OR: Pickwick Publications, 2011.
