@@ -34,7 +34,7 @@ The first believers continued to take part in the life of [Judaism](https://en.w
 
 ### The mission to the gentiles
 
-[The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"):[^chc1]
+[The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) soon welcomed non-Jews, and the question of what they were required to observe was a pressing issue. The book of Acts reports a meeting of the apostles and elders at Jerusalem that concluded that gentile believers should not be burdened with the whole law of [Moses](/historical-figures-and-councils/moses/):[^chc1]
 
 > It seemed good to the Holy Spirit and to us not to burden you with anything beyond these essential requirements: You must abstain from food sacrificed to idols, from blood, from the meat of strangled animals, and from sexual immorality. You will do well to avoid these things. Farewell.
 >

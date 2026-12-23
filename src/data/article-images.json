@@ -838,5 +838,40 @@
 		"credit": "Cleveland Museum of Art",
 		"license": "CC0",
 		"source": "https://clevelandart.org/art/1968.190"
+	},
+	"THG-0597": {
+		"file": "thg-0597.jpg",
+		"caption": "The angel Gabriel greets Mary, on a Spanish altar panel of about 1457.",
+		"credit": "Jaume Ferrer the Younger; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1953.660.1"
+	},
+	"THG-0590": {
+		"file": "thg-0590.jpg",
+		"caption": "Moses holding the tablets of the law. A Dutch print of the seventeenth century, after the statue by Michelangelo.",
+		"credit": "Jan de Bisschop, after Michelangelo; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200159205"
+	},
+	"THG-0662": {
+		"file": "thg-0662.jpg",
+		"caption": "Huldrych Zwingli, from a series of engraved portraits of scholars.",
+		"credit": "Robert Boissard; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200161735"
+	},
+	"THG-0299": {
+		"file": "thg-0299.jpg",
+		"caption": "William Perkins (1558-1602), the Cambridge preacher whose books carried Puritan theology across Europe.",
+		"credit": "William Marshall; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200229796"
+	},
+	"THG-0319": {
+		"file": "thg-0319.jpg",
+		"caption": "The seven Dutch bishops who took part in the First Vatican Council, in a print of the time.",
+		"credit": "Edouard Taurel; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200434359"
 	}
 }

@@ -53,7 +53,7 @@ The center of his thought is *recapitulation*, a word taken from Paul's statemen
 
 It is sometimes said that for Irenaeus the incarnation alone saves. Kelly calls this a dangerous half-truth, because Irenaeus also says that Christ redeemed us by his blood and reconciled us to God by his death.[^kelly-ecd]
 
-He drew the same parallel between [Eve](https://en.wikipedia.org/wiki/Eve "Eve on Wikipedia") and [Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Mary on Wikipedia"). The knot tied by Eve's disobedience, he wrote, was untied by the obedience of Mary.[^irenaeus-ah3-22] Later teaching about Mary as the new Eve looks back to passages like this one.[^ndt-davie]
+He drew the same parallel between [Eve](https://en.wikipedia.org/wiki/Eve "Eve on Wikipedia") and [Mary](/historical-figures-and-councils/mary-mother-of-jesus/). The knot tied by Eve's disobedience, he wrote, was untied by the obedience of Mary.[^irenaeus-ah3-22] Later teaching about Mary as the new Eve looks back to passages like this one.[^ndt-davie]
 
 ### The body, the Eucharist, and the world to come
 

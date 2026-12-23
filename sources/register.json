@@ -7108,5 +7108,320 @@
 		"url": "https://www.newadvent.org/fathers/0406.htm",
 		"expect": "second marriage",
 		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-helvidius",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "The Perpetual Virginity of Mary, Against Helvidius (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3007.htm",
+		"expect": "This tract appeared about",
+		"note": "Introduction and opening read. Read 2026-12-23."
+	},
+	{
+		"id": "protevangelium-james",
+		"kind": "online",
+		"who": "Anonymous",
+		"title": "Protoevangelium of James (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0847.htm",
+		"expect": "I am an old man",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "ineffabilis-deus",
+		"kind": "online",
+		"who": "Pius IX",
+		"title": "Ineffabilis Deus (1854; New Advent)",
+		"url": "https://www.newadvent.org/library/docs_pi09id.htm",
+		"expect": "Immaculate Conception",
+		"note": "Definition and passages on earlier popes read. Read 2026-12-23."
+	},
+	{
+		"id": "munificentissimus-deus",
+		"kind": "online",
+		"who": "Pius XII",
+		"title": "Munificentissimus Deus (1950)",
+		"url": "https://www.vatican.va/content/pius-xii/en/apost_constitutions/documents/hf_p-xii_apc_19501101_munificentissimus-deus.html",
+		"expect": "having completed the course of her earthly life",
+		"note": "Section 44 read. Read 2026-12-23."
+	},
+	{
+		"id": "mater-populi-fidelis",
+		"kind": "online",
+		"who": "Dicastery for the Doctrine of the Faith",
+		"title": "Mater Populi Fidelis (4 November 2025)",
+		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20251104_mater-populi-fidelis_en.html",
+		"expect": "always inappropriate",
+		"note": "Sections 22 to 25 read. Read 2026-12-23."
+	},
+	{
+		"id": "oca-dormition",
+		"kind": "online",
+		"who": "Hopko, Thomas",
+		"title": "Dormition of the Theotokos (The Orthodox Faith, vol. 2; Orthodox Church in America)",
+		"url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/dormition-of-the-theotokos",
+		"expect": "without personal sins",
+		"note": "Page read. Read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-mary",
+		"kind": "online",
+		"who": "Shoemaker, Stephen J.",
+		"title": "Mary, the Mother of Jesus (Bible Odyssey)",
+		"url": "https://www.bibleodyssey.org/articles/mary-the-mother-of-jesus/",
+		"expect": "estranged from her and his family",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-moses",
+		"kind": "online",
+		"who": "Bible Odyssey",
+		"title": "Moses (Bible Odyssey)",
+		"url": "https://www.bibleodyssey.org/articles/moses/",
+		"expect": "no external evidence from antiquity",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "apology-21",
+		"kind": "online",
+		"who": "Melanchthon, Philip",
+		"title": "Apology of the Augsburg Confession, Article XXI: Of the Invocation of Saints (BookOfConcord.org)",
+		"url": "https://bookofconcord.org/defense/of-the-invocation-of-saints/",
+		"expect": "most ample honors",
+		"note": "Sections 4 and 27 to 29 read. Read 2026-12-23."
+	},
+	{
+		"id": "rodwell-koran",
+		"kind": "online",
+		"who": "Rodwell, J. M., trans.",
+		"title": "The Koran (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/cache/epub/3434/pg3434.txt",
+		"expect": "of Mary, when she went apart",
+		"note": "Sura 19 (Mary), and Suras 4 and 17 on Moses, read in part. Read 2026-12-23."
+	},
+	{
+		"id": "jewish-enc-moses",
+		"kind": "online",
+		"who": "Jacobs, Joseph, et al.",
+		"title": "Moses (The Jewish Encyclopedia, 1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/11049-moses",
+		"expect": "chosen most frequently as the subject of later legends",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "winthrop-charity",
+		"kind": "online",
+		"who": "Winthrop, John",
+		"title": "A Modell of Christian Charity (1630; Hanover Historical Texts Project)",
+		"url": "https://history.hanover.edu/texts/winthmod.html",
+		"expect": "citty upon a hill",
+		"note": "Closing section read. Read 2026-12-23."
+	},
+	{
+		"id": "bunyan-pilgrim",
+		"kind": "online",
+		"who": "Bunyan, John",
+		"title": "The Pilgrim's Progress (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/files/39452/39452-h/39452-h.htm",
+		"expect": "Slough of Despond",
+		"note": "Opening read. Read 2026-12-23."
+	},
+	{
+		"id": "syllabus-errors",
+		"kind": "online",
+		"who": "Pius IX",
+		"title": "The Syllabus of Errors (1864; Papal Encyclicals Online)",
+		"url": "https://www.papalencyclicals.net/pius09/p9syll.htm",
+		"expect": "come to terms with progress",
+		"note": "Last section read. Read 2026-12-23."
+	},
+	{
+		"id": "cathen-vatican",
+		"kind": "online",
+		"who": "Kirch, Konrad",
+		"title": "Vatican Council (The Catholic Encyclopedia, vol. 15, 1912; New Advent)",
+		"url": "https://www.newadvent.org/cathen/15303a.htm",
+		"expect": "Little Rock",
+		"note": "Early twentieth-century Catholic account; sections on the parties, the votes and the suspension read. Read 2026-12-23."
+	},
+	{
+		"id": "zwingli-67",
+		"kind": "online",
+		"who": "Zwingli, Huldrych",
+		"title": "Sixty-Seven Articles (1523; Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/study/module/zwinglis-sixty-seven-articles",
+		"expect": "without the confirmation of the Church",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc7-marburg",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 7: The Marburg Conference continued (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc7.ii.vii.viii.html",
+		"expect": "different spirit from ours",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-birth",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Zwingli's Birth and Education (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.ii.ii.html",
+		"expect": "Latin grammar, music",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-glarus",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Zwingli in Glarus (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.ii.iii.html",
+		"expect": "storming of Pavia",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-luther",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Zwingli and Luther (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.ii.v.html",
+		"expect": "owed little or nothing to Luther",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-called",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Zwingli Called to Zurich (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.i.html",
+		"expect": "Gospel of Matthew",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-plague",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Zwingli during the Pestilence (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.iv.html",
+		"expect": "until he fell sick himself",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-marriage",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Petition for the Abolition of Clerical Celibacy. Zwingli's Marriage (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.vi.html",
+		"expect": "with ten other priests",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-disputation",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Public Disputations (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.ix.html",
+		"expect": "establish by the holy Gospel",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-worship",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Abolition of the Roman Worship (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.x.html",
+		"expect": "radical, but orderly",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-supper",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Reformed Celebration of the Lord's Supper (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.xi.html",
+		"expect": "wooden cups",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-school",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Other Changes. A Theological School (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.xii.html",
+		"expect": "This was called prophesying",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-bible",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Translation of the Bible (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.xiii.html",
+		"expect": "four years before Luther completed",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-anabaptists",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Persecution of the Anabaptists (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.xvii.html",
+		"expect": "thrown into the river Limmat",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-eucharist",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Eucharistic Controversy (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.xviii.html",
+		"expect": "grace already received",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-war1",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The First War of Cappel (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.v.i.html",
+		"expect": "publicly burnt at the stake",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-heathen",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Zwingli's Last Theological Labors (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.v.iv.html",
+		"expect": "a heathen",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-war2",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Second War of Cappel (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.v.v.html",
+		"expect": "starve the Five Cantons",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-death",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Death of Zwingli (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.v.vi.html",
+		"expect": "quartered for treason",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc8-theology",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: The Theology of Zwingli (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc8.iv.iii.xx.html",
+		"expect": "humanistic liberalism",
+		"note": "Public-domain nineteenth-century history; use for dates and events, not for judgements. Section read. Read 2026-12-23."
 	}
 ]

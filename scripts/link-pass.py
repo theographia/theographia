@@ -35,6 +35,11 @@ for ph, v in ALIASES.items():
     url, skip, skipb = (v, None, None) if isinstance(v, str) else (v[0], v[1], v[2] if len(v) > 2 else None)
     targets.setdefault(url, []).append((ph, skip, skipb))
 live = {a['url'] for a in arts.values()}
+# a 4th alias item lists articles (file names) where that name means someone else, e.g. Mary in john-knox
+NOT_IN = {}
+for v in ALIASES.values():
+    if not isinstance(v, str) and len(v) > 3:
+        for s in v[3]: NOT_IN.setdefault(s, set()).add(v[0])
 CUE = r'(?:\b[Ss]ee(?= $| also| the (?:article|planned)| \[| [A-Z])|\b[Aa]rticles? on|\bbuilds on|\brelated to|\bfollows the article)\b'
 SPANS = r'\[[^\]]*\]\([^)]*(?:\([^)]*\))?[^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|(?<!\*)\*[^*\s][^*]*\*(?!\*)'
 titles = sorted(((t, a['url']) for a in arts.values() for t in {a['title'], re.sub(r'\s*\(.*?\)', '', a['title']).strip()}),
@@ -49,6 +54,7 @@ for f, a in sorted(arts.items()):
     n = 0
     for url, phrases in targets.items():
         if url == a['url'] or url not in live: continue
+        if url in NOT_IN.get(f.split('/')[-1][:-3], ()): continue
         if url in body:
             # Already linked somewhere. If the link sits at a later mention than the first plain mention of the same
             # name, move it: unlink the later one and link the earlier one (first-mention rule).

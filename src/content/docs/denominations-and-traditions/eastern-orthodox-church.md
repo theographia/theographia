@@ -66,7 +66,7 @@ The Orthodox speak of the [sacraments](/systematic-theology/sacraments-and-ordin
 
 ### Icons, saints, and Mary
 
-The Orthodox venerate icons, which the Second Council of Nicaea (787) defended on the ground that the incarnation of the Son of God makes it possible to depict Christ, and that the honor paid to an image passes to the person it represents. They honor the saints and especially the [Virgin Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Virgin Mary on Wikipedia"), the *Theotokos* or God-bearer, whom they ask for prayer. The Orthodox celebrate the [Dormition of Mary](https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God "Dormition of Mary on Wikipedia"), her falling asleep, as a great feast, and they teach that she was taken into heaven, though they have not defined this by a dogma in the way the Catholic Church has defined the Assumption.[^ware-orthodox][^odcc]
+The Orthodox venerate icons, which the Second Council of Nicaea (787) defended on the ground that the incarnation of the Son of God makes it possible to depict Christ, and that the honor paid to an image passes to the person it represents. They honor the saints and especially the [Virgin Mary](/historical-figures-and-councils/mary-mother-of-jesus/), the *Theotokos* or God-bearer, whom they ask for prayer. The Orthodox celebrate the [Dormition of Mary](https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God "Dormition of Mary on Wikipedia"), her falling asleep, as a great feast, and they teach that she was taken into heaven, though they have not defined this by a dogma in the way the Catholic Church has defined the Assumption.[^ware-orthodox][^odcc]
 
 ### Ministry and monasticism
 

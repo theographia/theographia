@@ -4114,7 +4114,9 @@
   "by_article": {
    "thirty-nine-articles-of-religion": "",
    "tertullian": "",
-   "gospel-of-luke": ""
+   "gospel-of-luke": "",
+   "first-vatican-council-1869-1870": "",
+   "huldrych-zwingli": ""
   }
  },
  "Oxford Movement": {
@@ -4574,7 +4576,7 @@
  "Pope Pius XII": {
   "title": "Pope Pius XII",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Pope Urban II": {
   "title": "Pope Urban II",
@@ -7616,7 +7618,8 @@
   "by_article": {
    "christian-denominations-and-traditions": "Greek Orthodox Church",
    "oriental-orthodox-churches": "Greek Orthodox Church",
-   "purgatory": ""
+   "purgatory": "",
+   "anselm-of-canterbury": ""
   },
   "checked": "2026-12-23"
  },
@@ -7639,7 +7642,10 @@
   "title": "Hebrew language",
   "priority": 1,
   "after": " (?:prophets|people|names)",
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "moses": "Hebrews"
+  }
  },
  "Syriac": {
   "title": "Syriac language",
@@ -8097,7 +8103,8 @@
    "jesus-of-nazareth": "",
    "christian-ethics": "",
    "restorationist-christianity": "",
-   "gospel-of-luke": ""
+   "gospel-of-luke": "",
+   "mary-mother-of-jesus": "Saint Joseph"
   },
   "checked": "2026-12-23"
  },
@@ -8825,7 +8832,8 @@
    "anglican-communion": "Parliament of England",
    "jan-hus": "Parliament of England",
    "john-knox": "Parliament of Scotland",
-   "thirty-nine-articles-of-religion": "Parliament of England"
+   "thirty-nine-articles-of-religion": "Parliament of England",
+   "puritanism": "Parliament of England"
   },
   "before": "(?:Acts? of|World\\'s) $",
   "checked": "2026-12-23"
@@ -9114,7 +9122,10 @@
   "title": "Pope Victor I",
   "priority": 1,
   "after": "'s",
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "trinity": ""
+  }
  },
  "Valentinus": {
   "title": "Valentinus (Gnostic)",
@@ -9232,106 +9243,413 @@
  },
  "Capernaum": {
   "title": "Capernaum",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Zebedee": {
   "title": "Zebedee",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Caesarea Philippi": {
-  "title": "Caesarea Philippi",
-  "priority": 1
+  "title": "Banias",
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Gethsemane": {
   "title": "Gethsemane",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Jairus": {
   "title": "Raising of Jairus' daughter",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Aosta": {
   "title": "Aosta",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Lanfranc": {
   "title": "Lanfranc",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "William II": {
   "title": "William II of England",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Eadmer": {
   "title": "Eadmer",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Norman Malcolm": {
   "title": "Norman Malcolm",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Charles Hartshorne": {
   "title": "Charles Hartshorne",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Gaunilo": {
   "title": "Gaunilo of Marmoutiers",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Council of Bari": {
   "title": "Council of Bari",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Normandy": {
   "title": "Normandy",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Burgundy": {
   "title": "Burgundy",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Dionysius of Corinth": {
   "title": "Dionysius of Corinth",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Heracleon": {
   "title": "Heracleon",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Epiphanius": {
   "title": "Epiphanius of Salamis",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "John the Presbyter": {
   "title": "John the Presbyter",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Cana": {
   "title": "Cana",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "St. Peter's Basilica": {
   "title": "St. Peter's Basilica",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "P52": {
   "title": "Rylands Library Papyrus P52",
-  "priority": 1
- },
- "J. Denny Weaver": {
-  "title": "J. Denny Weaver",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Henry I": {
   "title": "Henry I of England",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Silvanus": {
   "title": "Silas",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "James McGrath": {
   "title": "James F. McGrath",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ambrose of Alexandria": {
+  "title": "Ambrose of Alexandria",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Methodius of Olympus": {
+  "title": "Methodius of Olympus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Marcel Lefebvre": {
+  "title": "Marcel Lefebvre",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Matthew Parker": {
+  "title": "Matthew Parker",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bernadette Soubirous": {
+  "title": "Bernadette Soubirous",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lourdes": {
+  "title": "Lourdes",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pius XII": {
+  "title": "Pope Pius XII",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Helvidius": {
+  "title": "Helvidius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pharaoh": {
+  "title": "Pharaoh",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Midian": {
+  "title": "Midian",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Zipporah": {
+  "title": "Zipporah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mount Horeb": {
+  "title": "Mount Horeb",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Merneptah": {
+  "title": "Merneptah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Solon": {
+  "title": "Solon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Carol Meyers": {
+  "title": "Carol Meyers",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Marignano": {
+  "title": "Battle of Marignano",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Einsiedeln": {
+  "title": "Einsiedeln Abbey",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Glarus": {
+  "title": "Glarus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wildhaus": {
+  "title": "Wildhaus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Kappel": {
+  "title": "Second War of Kappel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wolfgang Capito": {
+  "title": "Wolfgang Capito",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Grossmünster": {
+  "title": "Grossmünster",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Schwyz": {
+  "title": "Schwyz",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Ames": {
+  "title": "William Ames",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Richard Sibbes": {
+  "title": "Richard Sibbes",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Owen": {
+  "title": "John Owen (theologian)",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0674"
+ },
+ "John Bunyan": {
+  "title": "John Bunyan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Thomas Cartwright": {
+  "title": "Thomas Cartwright (theologian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Robert Browne": {
+  "title": "Robert Browne (Brownist)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Whitgift": {
+  "title": "John Whitgift",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Laud": {
+  "title": "William Laud",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Winthrop": {
+  "title": "John Winthrop",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Anne Hutchinson": {
+  "title": "Anne Hutchinson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Samuel Sewall": {
+  "title": "Samuel Sewall",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Eliot": {
+  "title": "John Eliot (missionary)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Salem": {
+  "title": "Salem witch trials",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mayflower": {
+  "title": "Mayflower",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Plymouth": {
+  "title": "Plymouth Colony",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Massachusetts Bay": {
+  "title": "Massachusetts Bay Colony",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Kidderminster": {
+  "title": "Kidderminster",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Félix Dupanloup": {
+  "title": "Félix Dupanloup",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Henry Manning": {
+  "title": "Henry Edward Manning",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Karl Joseph von Hefele": {
+  "title": "Karl Josef von Hefele",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Josip Juraj Strossmayer": {
+  "title": "Josip Juraj Strossmayer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Honorius I": {
+  "title": "Pope Honorius I",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Edward Fitzgerald": {
+  "title": "Edward Fitzgerald (bishop)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aloisio Riccio": {
+  "title": "Luigi Aloisio Riccio",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ignaz von Döllinger": {
+  "title": "Ignaz von Döllinger",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Kulturkampf": {
+  "title": "Kulturkampf",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Franco-Prussian War": {
+  "title": "Franco-Prussian War",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Protevangelium of James": {
+  "title": "Gospel of James",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syllabus of Errors": {
+  "title": "Syllabus of Errors",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Martyn Lloyd-Jones": {
+  "title": "Martyn Lloyd-Jones",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Harvard": {
+  "title": "Harvard University",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Stephen Shoemaker": {
+  "title": "Stephen J. Shoemaker",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gregory of Tours": {
+  "title": "Gregory of Tours",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Harvard University": {
+  "title": "Harvard University",
+  "priority": 1,
+  "checked": "2026-12-23"
  }
 }

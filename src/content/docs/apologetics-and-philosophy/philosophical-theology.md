@@ -26,7 +26,7 @@ The questions it takes up include the attributes of God, God's relation to time 
 
 ### Biblical texts
 
-The Bible is not a work of philosophy, but parts of it have shaped the discussion. When [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia") asked God's name, the answer he received became for many later writers a statement about God's being:
+The Bible is not a work of philosophy, but parts of it have shaped the discussion. When [Moses](/historical-figures-and-councils/moses/) asked God's name, the answer he received became for many later writers a statement about God's being:
 
 > God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”
 >

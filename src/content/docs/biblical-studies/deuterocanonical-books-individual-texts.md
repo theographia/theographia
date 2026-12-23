@@ -48,7 +48,7 @@ The book is a collection of advice on family life, friendship, money, speech, th
 >
 > Proverbs 1:7 (BSB)
 
-A well-known poem in chapter 24 identifies the wisdom that comes forth from God with the [Torah](/biblical-studies/pentateuch-torah/), the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"). Near its end comes a long praise of famous men (chapters 44 to 50) from Enoch to the high priest Simon, followed by a closing prayer and a poem on the search for wisdom (chapter 51). Sirach is not part of the Hebrew Bible, but the rabbis knew and sometimes quoted it. In the church it has been used for centuries as a source of moral teaching.
+A well-known poem in chapter 24 identifies the wisdom that comes forth from God with the [Torah](/biblical-studies/pentateuch-torah/), the law of [Moses](/historical-figures-and-councils/moses/). Near its end comes a long praise of famous men (chapters 44 to 50) from Enoch to the high priest Simon, followed by a closing prayer and a poem on the search for wisdom (chapter 51). Sirach is not part of the Hebrew Bible, but the rabbis knew and sometimes quoted it. In the church it has been used for centuries as a source of moral teaching.
 
 ### Baruch and the Letter of Jeremiah
 
