@@ -85,7 +85,7 @@ Alaric's [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") captu
 >
 > Psalm 87:3 (BSB)
 
-The work does not simply equate the city of God with the visible church or the earthly city with the state. It treats earthly governments as able to secure a limited peace. Augustine, in this and other works, treats war as sometimes justified when it punishes wrong and aims at peace under legitimate authority, and later writers, among them [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia"), developed these remarks into the conditions of the just-war tradition.[^aquinas-summa-war] Interpreters differ on how far the book supports a theory of church and state, and its view of history has been used in many ways.[^macculloch-history][^ndt-davie][^augustine-cityofgod-ccel]
+The work does not simply equate the city of God with the visible church or the earthly city with the state. It treats earthly governments as able to secure a limited peace. Augustine, in this and other works, treats war as sometimes justified when it punishes wrong and aims at peace under legitimate authority, and later writers, among them [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/), developed these remarks into the conditions of the just-war tradition.[^aquinas-summa-war] Interpreters differ on how far the book supports a theory of church and state, and its view of history has been used in many ways.[^macculloch-history][^ndt-davie][^augustine-cityofgod-ccel]
 
 ### Other topics
 

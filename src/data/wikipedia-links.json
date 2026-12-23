@@ -382,7 +382,10 @@
   "priority": 1,
   "checked": "2026-12-22",
   "before": "(?:Central|South|Southeast|East|province of|Roman|West|of) $",
-  "after": " Minor"
+  "after": " Minor",
+  "by_article": {
+   "irenaeus-of-lyons": ""
+  }
  },
  "Asia Minor": {
   "title": "Anatolia",
@@ -1216,7 +1219,7 @@
  "communism": {
   "title": "Communism",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Confessing Church": {
   "title": "Confessing Church",
@@ -2454,7 +2457,7 @@
  "Hippolytus of Rome": {
   "title": "Hippolytus of Rome",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Holiness movement": {
   "title": "Holiness movement",
@@ -8999,5 +9002,210 @@
   "title": "Ignatius Zakka I",
   "priority": 1,
   "checked": "2026-12-23"
+ },
+ "Roccasecca": {
+  "title": "Roccasecca",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Monte Cassino": {
+  "title": "Monte Cassino",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Benedictine": {
+  "title": "Benedictines",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Albert the Great": {
+  "title": "Albertus Magnus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Orvieto": {
+  "title": "Orvieto",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Fossanova": {
+  "title": "Fossanova Abbey",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cistercian": {
+  "title": "Cistercians",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Second Council of Lyon": {
+  "title": "Second Council of Lyon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pope John XXII": {
+  "title": "Pope John XXII",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Étienne Gilson": {
+  "title": "Étienne Gilson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jacques Maritain": {
+  "title": "Jacques Maritain",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bernard Lonergan": {
+  "title": "Bernard Lonergan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Elizabeth Anscombe": {
+  "title": "G. E. M. Anscombe",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Alasdair MacIntyre": {
+  "title": "Alasdair MacIntyre",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Izmir": {
+  "title": "İzmir",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eleutherius": {
+  "title": "Pope Eleutherius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pothinus": {
+  "title": "Saint Pothinus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Victor": {
+  "title": "Pope Victor I",
+  "priority": 1,
+  "after": "'s",
+  "checked": "2026-12-23"
+ },
+ "Valentinus": {
+  "title": "Valentinus (Gnostic)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Simon Magus": {
+  "title": "Simon Magus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hippolytus": {
+  "title": "Hippolytus of Rome",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eve": {
+  "title": "Eve",
+  "priority": 1,
+  "before": "(?:Adam and|Christmas|New Year.s) $",
+  "checked": "2026-12-23"
+ },
+ "David Brakke": {
+  "title": "David Brakke",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wilhelm Herrmann": {
+  "title": "Wilhelm Herrmann",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Safenwil": {
+  "title": "Safenwil",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eduard Thurneysen": {
+  "title": "Eduard Thurneysen",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Göttingen": {
+  "title": "Göttingen",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bonn": {
+  "title": "Bonn",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hitler": {
+  "title": "Adolf Hitler",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "University of Basel": {
+  "title": "University of Basel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Charlotte von Kirschbaum": {
+  "title": "Charlotte von Kirschbaum",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Friedrich Gogarten": {
+  "title": "Friedrich Gogarten",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cold War": {
+  "title": "Cold War",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Communism": {
+  "title": "Communism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "T. F. Torrance": {
+  "title": "Thomas F. Torrance",
+  "priority": 1,
+  "planned": "THG-0723",
+  "checked": "2026-12-23"
+ },
+ "Eberhard Jüngel": {
+  "title": "Eberhard Jüngel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hans Urs von Balthasar": {
+  "title": "Hans Urs von Balthasar",
+  "priority": 1,
+  "planned": "THG-0720",
+  "checked": "2026-12-23"
+ },
+ "Bruce McCormack": {
+  "title": "Bruce McCormack",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "George Hunsinger": {
+  "title": "George Hunsinger",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Polycarp of Smyrna": {
+  "title": "Polycarp",
+  "priority": 1,
+  "planned": "THG-0611",
+  "checked": "2026-12-22"
  }
 }

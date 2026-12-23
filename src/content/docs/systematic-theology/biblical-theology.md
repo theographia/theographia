@@ -81,7 +81,7 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 
 ## Historical Context
 
-**The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") described the unity of the Scriptures in terms of one divine plan running through history.[^bartholomew-hermeneutics]
+**The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) described the unity of the Scriptures in terms of one divine plan running through history.[^bartholomew-hermeneutics]
 
 **[The Reformation](/church-history/protestant-reformation/) and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition, such as Cocceius and Witsius, worked out detailed accounts of the covenants in the Bible.[^clark-covenant-history]
 
