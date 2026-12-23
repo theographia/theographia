@@ -1,0 +1,46 @@
+{
+	"questions": [
+		{ "q": "Why do Bibles have different books?", "title": "Biblical Canon" },
+		{ "q": "Did the Council of Nicaea settle who Jesus is?", "title": "Arian Controversy" },
+		{ "q": "Why are there so many churches?", "title": "Christian Denominations and Traditions" },
+		{ "q": "What can historians say about Jesus?", "title": "Jesus of Nazareth" },
+		{ "q": "Is purgatory in the Bible?", "title": "Purgatory" },
+		{ "q": "Can faith and reason work together?", "title": "Faith and Reason" },
+		{ "q": "How can God be three and one?", "title": "Trinity" },
+		{ "q": "Did Paul write all thirteen letters that bear his name?", "title": "Pauline Letters" },
+		{ "q": "Is the Book of Revelation about the past or the future?", "title": "Book of Revelation" },
+		{ "q": "What did Sojourner Truth really say at Akron?", "title": "Sojourner Truth" },
+		{ "q": "Do Catholics and Protestants still disagree about salvation?", "title": "Justification" },
+		{ "q": "How do scholars recover the early wording of the Bible?", "title": "Textual Criticism of the Bible" },
+		{ "q": "Does God choose who will be saved?", "title": "Election and Predestination" },
+		{ "q": "Why did Martin Luther refuse to recant?", "title": "Martin Luther" },
+		{ "q": "Why do churches differ over bread and wine?", "title": "Sacraments and Ordinances" }
+	],
+	"facts": [
+		{ "text": "The “Nicene Creed” recited in churches is not the text drafted at Nicaea in 325.", "title": "Creeds of the Early Church" },
+		{ "text": "A Christian missionary named Alopen reached the Chinese capital in 635, according to a monument set up there in 781.", "title": "Church of the East Tradition" },
+		{ "text": "The earliest surviving list of exactly the twenty-seven books of the New Testament is in an Easter letter written by Athanasius in 367.", "title": "Biblical Canon" },
+		{ "text": "John Newton, who wrote “Amazing Grace,” stayed in the slave trade for several years after his conversion in 1748.", "title": "John Newton" },
+		{ "text": "Churches do not agree on the number of ecumenical councils: the Catholic Church counts twenty-one, the Eastern Orthodox churches seven.", "title": "Ecumenical Councils" },
+		{ "text": "The best-known version of Sojourner Truth’s “Ain’t I a Woman?” speech was written twelve years after she gave it.", "title": "Sojourner Truth" },
+		{ "text": "The word “Protestant” comes from a protest made in 1529 by a group of German princes and cities at the Diet of Speyer.", "title": "Protestant Christianity" },
+		{ "text": "The Acts of the Apostles ends with Paul preaching under guard in Rome, and never says how his trial came out.", "title": "Acts of the Apostles" },
+		{ "text": "No two long handwritten copies of the Bible agree in every detail.", "title": "Textual Criticism of the Bible" },
+		{ "text": "In the summer of 431 two rival councils met in Ephesus at the same time, and each deposed the other side’s leader.", "title": "Council of Ephesus (431)" },
+		{ "text": "John Calvin did not become a citizen of Geneva until 1559.", "title": "John Calvin" },
+		{ "text": "John Wesley insisted to the end of his life that he belonged to the Church of England.", "title": "John Wesley" }
+	],
+	"paths": [
+		{ "name": "New to Christianity", "text": "The person, the story and the churches.", "titles": ["Jesus of Nazareth", "The Four Gospels", "History of Christianity", "Christian Denominations and Traditions", "Christian Ethics"] },
+		{ "name": "Studying the Bible", "text": "What it is, where it came from and how it is read.", "titles": ["Old Testament (Hebrew Bible)", "New Testament", "Biblical Canon", "Textual Criticism of the Bible", "Biblical Interpretation (Hermeneutics)"] },
+		{ "name": "Comparing the churches", "text": "Each tradition in its own terms.", "titles": ["Catholic Church (Catholicism)", "Eastern Orthodox Church", "Oriental Orthodox Churches", "Protestant Christianity", "Pentecostal and Charismatic Christianity"] }
+	],
+	"timeline": [
+		{ "year": 70, "text": "Jerusalem’s temple is destroyed" },
+		{ "year": 325, "text": "Council of Nicaea" },
+		{ "year": 451, "text": "Council of Chalcedon" },
+		{ "year": 1054, "text": "East and West divide, by the traditional date" },
+		{ "year": 1517, "text": "Luther’s Ninety-Five Theses" },
+		{ "year": 1962, "text": "The Second Vatican Council opens" }
+	]
+}
