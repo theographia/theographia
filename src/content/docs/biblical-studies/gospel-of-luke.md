@@ -78,11 +78,11 @@ Brown reported in 1997 that scholars were about evenly divided.[^brown-nt] Attem
 
 ### When and for whom?
 
-Many scholars date the book to the 80s. They reason that Luke used [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), and that his words about the fall of Jerusalem suggest that it had already happened in 70.[^brown-nt][^odcc] Others prefer a date in the early 60s, because Acts ends with Paul alive in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") and says nothing of his death.[^hahn-catholic-dict] The first readers were probably mostly Gentile Christians in churches connected with Paul's mission. An old tradition says that the book was written in [Greece](https://en.wikipedia.org/wiki/Greece "Greece on Wikipedia").[^brown-nt]
+Many scholars date the book to the 80s. They reason that Luke used [Mark](/biblical-studies/gospel-of-mark/), and that his words about the fall of Jerusalem suggest that it had already happened in 70.[^brown-nt][^odcc] Others prefer a date in the early 60s, because Acts ends with Paul alive in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") and says nothing of his death.[^hahn-catholic-dict] The first readers were probably mostly Gentile Christians in churches connected with Paul's mission. An old tradition says that the book was written in [Greece](https://en.wikipedia.org/wiki/Greece "Greece on Wikipedia").[^brown-nt]
 
 ### Sources
 
-Most scholars think that Luke used Mark, which supplies about a third of the book. He also shares many sayings with [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"). The usual explanation is a lost collection called Q. A minority think that he used Matthew itself.[^brown-nt][^odcc] The rest, often called L, is found nowhere else. See [The Four Gospels](/biblical-studies/the-four-gospels/).
+Most scholars think that Luke used Mark, which supplies about a third of the book. He also shares many sayings with [Matthew](/biblical-studies/gospel-of-matthew/). The usual explanation is a lost collection called Q. A minority think that he used Matthew itself.[^brown-nt][^odcc] The rest, often called L, is found nowhere else. See [The Four Gospels](/biblical-studies/the-four-gospels/).
 
 ### Disputed questions
 
@@ -122,7 +122,7 @@ Luke's songs are still said or sung every day in churches that keep morning and 
 - [Gospel of John](/biblical-studies/gospel-of-john/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [New Testament](/biblical-studies/new-testament/)
-- Gospel of Matthew
+- [Gospel of Matthew](/biblical-studies/gospel-of-matthew/)
 
 ## Selected Bibliography
 

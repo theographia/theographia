@@ -248,6 +248,13 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | heiser-unseen | Heiser, Michael S. | *The Unseen Realm: Discovering the Supernatural World of the Bible* | Lexham Press (Faithlife Corporation) | 2025 | 9781683598916 | Expanded edition (first edition 2015). In Jonathan's Calibre library (epub). Evangelical scholar. Read in part. Read 2026-12-23. |
 | walton-demons | Walton, John H.; Walton, J. Harvey | *Demons and Spirits in Biblical Theology* | Cascade Books (Wipf & Stock Publishers) | 2019 | 9781725249516 | In Jonathan's Calibre library (epub). Evangelical scholars who differ from Heiser. Read in part. Read 2026-12-23. |
 | wright-satan | Wright, Archie T. | *Satan and the Problem of Evil: From the Bible to the Early Church Fathers* | Fortress Press (1517 Media) | 2022 | 9781506432496 | In Jonathan's Calibre library (epub). Historical-critical study. Read in part. Read 2026-12-23. |
+| france-matthew | France, R. T. | *Matthew: An Introduction and Commentary* | Inter-Varsity Press | 2008 | 9780830842315 | In Jonathan's Calibre library (epub). Tyndale commentary; evangelical. Introduction read in part. Read 2026-12-23. |
+| case-winters-matthew | Case-Winters, Anna | *Matthew* | Westminster John Knox Press | 2015 | 9780664232672 | In Jonathan's Calibre library (epub). Presbyterian theologian. Introduction and comment on 27:25 read in part. Read 2026-12-23. |
+| hays-gospels | Hays, Richard B. | *Echoes of Scripture in the Gospels* | Baylor University Press | 2016 | 9781481305129 | In Jonathan's Calibre library (epub). Read in part. Read 2026-12-23. |
+| edwards-mark | Edwards, James R. | *The Gospel according to Mark* | Eerdmans | 2002 | 9780802837349 | In Jonathan's Calibre library (epub). Pillar commentary; evangelical. Introduction, excursus on the secret and chapter 16 read in part. Read 2026-12-23. |
+| hurtado-mark | Hurtado, Larry W. | *Mark* | Baker Books | 2011 | 9781441236586 | In Jonathan's Calibre library (epub). First published 1983, revised 1989. Introduction read in part. Read 2026-12-23. |
+| gallagher-canon-lists | Gallagher, Edmon L.; Meade, John D. | *The Biblical Canon Lists from Early Christianity: Texts and Analysis* | Oxford University Press | 2018 | 9780198792499 | In Jonathan's Calibre library (epub). Copyright page says 2017; the catalog date is January 2018. Section on Jerome read. Read 2026-12-23. |
+| fredriksen-augustine-jews | Fredriksen, Paula | *Augustine and the Jews* | Yale University Press | 2010 | 9780300166286 | In Jonathan's Calibre library (epub). First published 2008 by Doubleday. Passages on Jerome read. Read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -849,3 +856,15 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | enoch-1 | Charles, R. H., trans. | The Book of Enoch (Christian Classics Ethereal Library) | https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM | Chapters 6 and 15 read. Read 2026-12-23. |
 | augustine-city-15 | Augustine of Hippo | The City of God, book 15 (New Advent) | https://www.newadvent.org/fathers/120115.htm | Chapter 23 read. Read 2026-12-23. |
 | jewish-enc-satan | Jacobs, Joseph, and Ludwig Blau | Satan (The Jewish Encyclopedia, 1906) | https://www.jewishencyclopedia.com/articles/13219-satan | Read in part. Read 2026-12-23. |
+| jerome-letter-22 | Jerome | Letter 22, to Eustochium (New Advent) | https://www.newadvent.org/fathers/3001022.htm | Passages cited read. Read 2026-12-23. |
+| jerome-letter-45 | Jerome | Letter 45, to Asella (New Advent) | https://www.newadvent.org/fathers/3001045.htm | Passages cited read. Read 2026-12-23. |
+| jerome-letter-57 | Jerome | Letter 57, to Pammachius (New Advent) | https://www.newadvent.org/fathers/3001057.htm | Passages cited read. Read 2026-12-23. |
+| jerome-letter-107 | Jerome | Letter 107, to Laeta (New Advent) | https://www.newadvent.org/fathers/3001107.htm | Passages cited read. Read 2026-12-23. |
+| jerome-letter-108 | Jerome | Letter 108, to Eustochium (New Advent) | https://www.newadvent.org/fathers/3001108.htm | Passages cited read. Read 2026-12-23. |
+| jerome-letter-125 | Jerome | Letter 125, to Rusticus (New Advent) | https://www.newadvent.org/fathers/3001125.htm | Passages cited read. Read 2026-12-23. |
+| jerome-letter-127 | Jerome | Letter 127, to Principia (New Advent) | https://www.newadvent.org/fathers/3001127.htm | Passages cited read. Read 2026-12-23. |
+| jerome-prefaces-na | Jerome | Prefaces (New Advent) | https://www.newadvent.org/fathers/3002.htm | Preface to the Gospels read. Read 2026-12-23. |
+| jerome-prefaces-samuel | Jerome | Preface to the Books of Samuel and Kings (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf206.vii.iii.iv.html | Read. Read 2026-12-23. |
+| jerome-vigilantius | Jerome | Against Vigilantius (New Advent) | https://www.newadvent.org/fathers/3010.htm | Read in part. Read 2026-12-23. |
+| augustine-letter-71 | Augustine of Hippo | Letter 71, to Jerome (New Advent) | https://www.newadvent.org/fathers/1102071.htm | Read. Read 2026-12-23. |
+| cathen-jerome | Saltet, Louis | St. Jerome (The Catholic Encyclopedia, vol. 8, 1910; New Advent) | https://www.newadvent.org/cathen/08341a.htm | Early twentieth-century Catholic account; read. Read 2026-12-23. |

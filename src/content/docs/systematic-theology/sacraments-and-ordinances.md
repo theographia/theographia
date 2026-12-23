@@ -18,7 +18,7 @@ This article describes the biblical basis, the main concepts, the history of the
 
 ### The biblical basis
 
-The New Testament speaks of baptism and the Lord's Supper as rites that go back to [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). At the end of the [Gospel of Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Gospel of Matthew on Wikipedia"), the risen Christ commands baptism:
+The New Testament speaks of baptism and the Lord's Supper as rites that go back to [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). At the end of the [Gospel of Matthew](/biblical-studies/gospel-of-matthew/), the risen Christ commands baptism:
 
 > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”
 >
@@ -34,7 +34,7 @@ Paul also records the words of Jesus at the last supper as a tradition that he r
 >
 > 1 Corinthians 11:23-26 (BSB)
 
-The [Gospels](/biblical-studies/the-four-gospels/) of Matthew, [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), and [Luke](/biblical-studies/gospel-of-luke/) also report the last supper. The [Gospel of John](/biblical-studies/gospel-of-john/), which does not describe the supper itself, contains a discourse on the bread of life that many Christians connect with the Lord's Supper, though others read it as speaking of faith in Christ. The New Testament also describes other practices, such as the laying on of hands, anointing of the sick, and marriage, which some traditions count as sacraments, and which others do not.
+The [Gospels](/biblical-studies/the-four-gospels/) of Matthew, [Mark](/biblical-studies/gospel-of-mark/), and [Luke](/biblical-studies/gospel-of-luke/) also report the last supper. The [Gospel of John](/biblical-studies/gospel-of-john/), which does not describe the supper itself, contains a discourse on the bread of life that many Christians connect with the Lord's Supper, though others read it as speaking of faith in Christ. The New Testament also describes other practices, such as the laying on of hands, anointing of the sick, and marriage, which some traditions count as sacraments, and which others do not.
 
 ### What a sacrament is
 

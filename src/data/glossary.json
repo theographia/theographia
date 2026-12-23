@@ -1048,7 +1048,7 @@
 	{
 		"term": "Vulgate",
 		"definition": "The Latin Bible, largely the work of Jerome in the late fourth century, which was the standard Bible of the medieval West.",
-		"article": "Biblical Canon"
+		"article": "Jerome"
 	},
 	{
 		"term": "Wisdom literature",
@@ -3296,7 +3296,7 @@
 	{
 		"term": "Sermon on the Mount",
 		"definition": "Jesus' teaching in Matthew 5-7, including the Beatitudes and the Lord's Prayer. Luke has a shorter parallel, often called the Sermon on the Plain.",
-		"article": "Jesus of Nazareth",
+		"article": "Gospel of Matthew",
 		"match": [
 			"Sermon on the Mount"
 		]
@@ -4687,7 +4687,7 @@
 	{
 		"term": "Messianic secret",
 		"definition": "The pattern in Mark's Gospel in which Jesus silences demons and disciples who recognize him, so that his identity is disclosed only gradually and fully at the cross.",
-		"article": "The Four Gospels",
+		"article": "Gospel of Mark",
 		"match": [
 			"messianic secret"
 		]
@@ -7193,7 +7193,7 @@
 	{
 		"term": "Great Commission",
 		"definition": "Jesus's command at the end of Matthew to make disciples of all nations.",
-		"article": "Global Christianity",
+		"article": "Gospel of Matthew",
 		"match": [
 			"Great Commission"
 		]
@@ -7224,7 +7224,7 @@
 	{
 		"term": "Beatitudes",
 		"definition": "The sayings of Jesus that begin \"Blessed are,\" at the opening of the Sermon on the Mount.",
-		"article": "The Four Gospels",
+		"article": "Gospel of Matthew",
 		"match": [
 			"Beatitudes",
 			"Beatitude"
@@ -9051,6 +9051,109 @@
 		"article": "Satan and Spiritual Evil",
 		"match": [
 			"spiritual warfare"
+		]
+	},
+	{
+		"term": "Fulfillment quotation",
+		"definition": "A place where Matthew quotes the Old Testament and says that an event happened to fulfill it. Scholars also call these formula quotations.",
+		"article": "Gospel of Matthew",
+		"match": [
+			"fulfillment quotation",
+			"fulfillment quotations",
+			"formula quotations"
+		]
+	},
+	{
+		"term": "Keys of the kingdom",
+		"definition": "The authority that Jesus gives to Peter in Matthew 16:19, with the power to bind and loose. Christians disagree about what it includes and who holds it today.",
+		"article": "Gospel of Matthew",
+		"match": [
+			"keys of the kingdom"
+		]
+	},
+	{
+		"term": "Golden Rule",
+		"definition": "The command of Jesus to treat others as you would want them to treat you (Matthew 7:12; Luke 6:31).",
+		"article": "Gospel of Matthew",
+		"match": [
+			"Golden Rule"
+		]
+	},
+	{
+		"term": "Magi",
+		"definition": "The wise men from the East who follow a star to the child Jesus in Matthew 2. The Bible does not say how many there were.",
+		"article": "Gospel of Matthew",
+		"match": [
+			"Magi",
+			"wise men"
+		]
+	},
+	{
+		"term": "Longer ending of Mark",
+		"definition": "The twelve verses, Mark 16:9-20, that most later copies add after 16:8. They are missing from the oldest full copies, and nearly all scholars think that another writer added them.",
+		"article": "Gospel of Mark",
+		"match": [
+			"longer ending"
+		]
+	},
+	{
+		"term": "Old Latin",
+		"definition": "The Latin versions of the Bible that were in use before the Vulgate. The Old Testament in them was translated from Greek.",
+		"article": "Jerome",
+		"match": [
+			"Old Latin"
+		]
+	},
+	{
+		"term": "The Twelve",
+		"definition": "The twelve disciples whom Jesus chose to be with him and to send out. They are also called the apostles.",
+		"article": "Gospel of Mark",
+		"match": [
+			"The Twelve",
+			"the Twelve"
+		]
+	},
+	{
+		"term": "Abba",
+		"definition": "An Aramaic word for father. Jesus uses it in prayer in Mark 14:36, and Paul says that Christians use it too.",
+		"article": "Gospel of Mark",
+		"match": [
+			"Abba"
+		]
+	},
+	{
+		"term": "Hebraica veritas",
+		"definition": "Latin for 'the Hebrew truth', Jerome's name for the Hebrew text of the Old Testament, which he preferred to the Greek.",
+		"article": "Jerome",
+		"match": [
+			"Hebraica veritas",
+			"Hebrew truth"
+		]
+	},
+	{
+		"term": "Armor of God",
+		"definition": "The picture in Ephesians 6 of truth, righteousness, faith and other gifts as armor for the struggle against evil.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"armor of God",
+			"Armor of God"
+		]
+	},
+	{
+		"term": "Evil one",
+		"definition": "A New Testament name for the devil. The Greek of the Lord's Prayer in Matthew 6:13 can mean either evil or the evil one.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"evil one"
+		]
+	},
+	{
+		"term": "Fallen angel",
+		"definition": "An angel who turned against God. Most Christian traditions say that the devil and the demons are fallen angels.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"fallen angel",
+			"fallen angels"
 		]
 	}
 ]

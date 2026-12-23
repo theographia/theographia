@@ -65,7 +65,7 @@ Theology is usually arranged around a set of topics, sometimes called loci. The 
 - **The [last things](/systematic-theology/eschatology/).** Death, resurrection, judgment, and the final state of creation, a subject called eschatology.
 - **Christian life and ethics.** How belief shapes conduct, vocation, and public life.
 
-The commission that ends the [Gospel of Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Gospel of Matthew on Wikipedia") joins several of these topics and shows why doctrine has been tied to teaching and practice. See Matthew 28:19-20.
+The commission that ends the [Gospel of Matthew](/biblical-studies/gospel-of-matthew/) joins several of these topics and shows why doctrine has been tied to teaching and practice. See Matthew 28:19-20.
 
 ### Branches of theology
 

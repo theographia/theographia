@@ -7592,5 +7592,183 @@
 		"year": "2022",
 		"isbn": "9781506432496",
 		"note": "In Jonathan's Calibre library (epub). Historical-critical study. Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-22",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 22, to Eustochium (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001022.htm",
+		"expect": "You are a follower of",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-45",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 45, to Asella (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001045.htm",
+		"expect": "Asella",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-57",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 57, to Pammachius (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001057.htm",
+		"expect": "sense for sense",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-107",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 107, to Laeta (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001107.htm",
+		"expect": "boxwood",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-108",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 108, to Eustochium (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001108.htm",
+		"expect": "could chant the",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-125",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 125, to Rusticus (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001125.htm",
+		"expect": "Quintilian",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-letter-127",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Letter 127, to Principia (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3001127.htm",
+		"expect": "My voice sticks in my throat",
+		"note": "Passages cited read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-prefaces-na",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Prefaces (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3002.htm",
+		"expect": "forger",
+		"note": "Preface to the Gospels read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-prefaces-samuel",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Preface to the Books of Samuel and Kings (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf206.vii.iii.iv.html",
+		"expect": "introduction to all the books which we turn from Hebrew",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "jerome-vigilantius",
+		"kind": "online",
+		"who": "Jerome",
+		"title": "Against Vigilantius (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3010.htm",
+		"expect": "tavern-keeper",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "augustine-letter-71",
+		"kind": "online",
+		"who": "Augustine of Hippo",
+		"title": "Letter 71, to Jerome (New Advent)",
+		"url": "https://www.newadvent.org/fathers/1102071.htm",
+		"expect": "Oea",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "cathen-jerome",
+		"kind": "online",
+		"who": "Saltet, Louis",
+		"title": "St. Jerome (The Catholic Encyclopedia, vol. 8, 1910; New Advent)",
+		"url": "https://www.newadvent.org/cathen/08341a.htm",
+		"expect": "intercourse with the",
+		"note": "Early twentieth-century Catholic account; read. Read 2026-12-23."
+	},
+	{
+		"id": "france-matthew",
+		"kind": "book",
+		"who": "France, R. T.",
+		"title": "Matthew: An Introduction and Commentary",
+		"publisher": "Inter-Varsity Press",
+		"year": "2008",
+		"isbn": "9780830842315",
+		"note": "In Jonathan's Calibre library (epub). Tyndale commentary; evangelical. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "case-winters-matthew",
+		"kind": "book",
+		"who": "Case-Winters, Anna",
+		"title": "Matthew",
+		"publisher": "Westminster John Knox Press",
+		"year": "2015",
+		"isbn": "9780664232672",
+		"note": "In Jonathan's Calibre library (epub). Presbyterian theologian. Introduction and comment on 27:25 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "hays-gospels",
+		"kind": "book",
+		"who": "Hays, Richard B.",
+		"title": "Echoes of Scripture in the Gospels",
+		"publisher": "Baylor University Press",
+		"year": "2016",
+		"isbn": "9781481305129",
+		"note": "In Jonathan's Calibre library (epub). Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "edwards-mark",
+		"kind": "book",
+		"who": "Edwards, James R.",
+		"title": "The Gospel according to Mark",
+		"publisher": "Eerdmans",
+		"year": "2002",
+		"isbn": "9780802837349",
+		"note": "In Jonathan's Calibre library (epub). Pillar commentary; evangelical. Introduction, excursus on the secret and chapter 16 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "hurtado-mark",
+		"kind": "book",
+		"who": "Hurtado, Larry W.",
+		"title": "Mark",
+		"publisher": "Baker Books",
+		"year": "2011",
+		"isbn": "9781441236586",
+		"note": "In Jonathan's Calibre library (epub). First published 1983, revised 1989. Introduction read in part. Read 2026-12-23."
+	},
+	{
+		"id": "gallagher-canon-lists",
+		"kind": "book",
+		"who": "Gallagher, Edmon L.; Meade, John D.",
+		"title": "The Biblical Canon Lists from Early Christianity: Texts and Analysis",
+		"publisher": "Oxford University Press",
+		"year": "2018",
+		"isbn": "9780198792499",
+		"note": "In Jonathan's Calibre library (epub). Copyright page says 2017; the catalog date is January 2018. Section on Jerome read. Read 2026-12-23."
+	},
+	{
+		"id": "fredriksen-augustine-jews",
+		"kind": "book",
+		"who": "Fredriksen, Paula",
+		"title": "Augustine and the Jews",
+		"publisher": "Yale University Press",
+		"year": "2010",
+		"isbn": "9780300166286",
+		"note": "In Jonathan's Calibre library (epub). First published 2008 by Doubleday. Passages on Jerome read. Read 2026-12-23."
 	}
 ]

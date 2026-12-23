@@ -35,7 +35,7 @@ Two kinds of saying beginning with "I am" stand out. In some, Jesus uses a pictu
 
 ### John and the other three Gospels
 
-[Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), and [Luke](/biblical-studies/gospel-of-luke/) are called the Synoptic Gospels because they can be read side by side. John is different in several ways.[^brown-nt][^hurtado-lord]
+[Matthew](/biblical-studies/gospel-of-matthew/), [Mark](/biblical-studies/gospel-of-mark/), and [Luke](/biblical-studies/gospel-of-luke/) are called the Synoptic Gospels because they can be read side by side. John is different in several ways.[^brown-nt][^hurtado-lord]
 
 - Jesus works mainly in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") and [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia"), and not mainly in [Galilee](https://en.wikipedia.org/wiki/Galilee "Galilee on Wikipedia").
 - He makes several visits to Jerusalem for the feasts. The Synoptics tell of one visit in his ministry.[^hahn-catholic-dict]

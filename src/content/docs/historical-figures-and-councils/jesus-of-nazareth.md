@@ -18,7 +18,7 @@ Jews and [Muslims](https://en.wikipedia.org/wiki/Muslims "Muslims on Wikipedia")
 
 ### Sources
 
-- **The Gospels.** [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](/biblical-studies/gospel-of-luke/), and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and Fee and Stuart note that scholarship has judged their historical reliability in very different ways.[^fee-stuart]
+- **The Gospels.** [Matthew](/biblical-studies/gospel-of-matthew/), [Mark](/biblical-studies/gospel-of-mark/), [Luke](/biblical-studies/gospel-of-luke/), and John are the principal sources for his life and teaching. They are early Christian narratives written to proclaim him, and Fee and Stuart note that scholarship has judged their historical reliability in very different ways.[^fee-stuart]
 - **Other New Testament writings.** [Paul's letters](/biblical-studies/pauline-letters/), written within a few decades of the crucifixion, refer to Jesus's teaching, death, and resurrection, and give early summaries of the Christian message, such as the one [Paul](/historical-figures-and-councils/paul-the-apostle/) says he passed on:
 
   > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures, and that He appeared to Cephas and then to the Twelve.

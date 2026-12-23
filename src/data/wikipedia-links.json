@@ -2018,7 +2018,10 @@
  "France": {
   "title": "France",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "gospel-of-matthew": ""
+  }
  },
  "Francis Asbury": {
   "title": "Francis Asbury",
@@ -2666,7 +2669,10 @@
   "title": "Isaiah",
   "priority": 1,
   "planned": "THG-0594",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "gospel-of-matthew": "Book of Isaiah"
+  }
  },
  "Islam": {
   "title": "Islam",
@@ -7778,7 +7784,9 @@
   "before": "(?:Near|Middle|Far|toward the|North|South) $",
   "by_article": {
    "global-christianity": "",
-   "john-knox": ""
+   "john-knox": "",
+   "gospel-of-matthew": "",
+   "jerome": ""
   },
   "checked": "2026-12-23"
  },
@@ -8061,7 +8069,8 @@
    "deuterocanonical-books-and-apocrypha": "Books of Samuel",
    "deuterocanonical-books-individual-texts": "Books of Samuel",
    "pentateuch-torah": "Books of Samuel",
-   "john-wesley": ""
+   "john-wesley": "",
+   "jerome": "Books of Samuel"
   },
   "checked": "2026-12-23"
  },
@@ -9771,6 +9780,122 @@
  },
  "Persian rule": {
   "title": "Yehud (Persian province)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Paula": {
+  "title": "Paula of Rome",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Eustochium": {
+  "title": "Eustochium",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Marcella": {
+  "title": "Marcella of Rome",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jovinian": {
+  "title": "Jovinian",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Vigilantius": {
+  "title": "Vigilantius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pope Damasus": {
+  "title": "Pope Damasus I",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pammachius": {
+  "title": "Pammachius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Stridon": {
+  "title": "Stridon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aquileia": {
+  "title": "Aquileia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Chalcis": {
+  "title": "Qinnasrin",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dalmatia": {
+  "title": "Dalmatia (Roman province)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pannonia": {
+  "title": "Pannonia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gerasimos": {
+  "title": "Gerasimus of the Jordan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "captured Rome": {
+  "title": "Sack of Rome (410)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Wrede": {
+  "title": "William Wrede",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "R. T. France": {
+  "title": "R. T. France",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Mark": {
+  "title": "John Mark",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syrophoenicia": {
+  "title": "Exorcism of the Syrophoenician woman's daughter",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "wise men": {
+  "title": "Biblical Magi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wise men": {
+  "title": "Biblical Magi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Golden Rule": {
+  "title": "Golden Rule",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mark, Archbishop of Ephesus": {
+  "title": "Mark of Ephesus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "the evangelist Mark": {
+  "title": "Mark the Evangelist",
   "priority": 1,
   "checked": "2026-12-23"
  }
