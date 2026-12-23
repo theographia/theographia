@@ -112,8 +112,7 @@
 	{
 		"term": "Gospel",
 		"definition": "The good news about Jesus Christ. Also the name of each of the four books about his life, Matthew, Mark, Luke and John.",
-		"article": "The Four Gospels",
-		"hover": false
+		"article": "The Four Gospels"
 	},
 	{
 		"term": "Grace",
@@ -133,7 +132,6 @@
 		"match": [
 			"Incarnation",
 			"Incarnations",
-			"Incarnationes",
 			"incarnate"
 		]
 	},
@@ -145,7 +143,6 @@
 		"match": [
 			"Justification",
 			"Justifications",
-			"Justificationes",
 			"justified by",
 			"are justified",
 			"is justified",
@@ -188,7 +185,6 @@
 		"match": [
 			"Predestination",
 			"Predestinations",
-			"Predestinationes",
 			"predestined",
 			"predestine",
 			"predestines"
@@ -202,7 +198,6 @@
 		"match": [
 			"Providence",
 			"Providences",
-			"Providencees",
 			"providential"
 		]
 	},
@@ -212,10 +207,7 @@
 		"article": "Protestant Reformation",
 		"match": [
 			"Reformation",
-			"Reformations",
-			"Reformationes",
-			"reformer",
-			"reformers"
+			"Reformations"
 		]
 	},
 	{
@@ -245,8 +237,7 @@
 		"term": "Scripture",
 		"definition": "The sacred writings of the Christian church, the Old and New Testaments. Traditions differ on its extent and on how it relates to church tradition.",
 		"article": "Scripture and Its Authority",
-		"varies": true,
-		"hover": false
+		"varies": true
 	},
 	{
 		"term": "Sin",
@@ -387,15 +378,13 @@
 	{
 		"term": "Church Fathers",
 		"definition": "Early Christian writers whose teaching the churches hold in special esteem. The period is usually taken to run from the first generation after the apostles to about the eighth century.",
-		"article": "Early Christianity (First–Third Centuries)",
-		"hover": false
+		"article": "Early Christianity (First–Third Centuries)"
 	},
 	{
 		"term": "Clergy",
 		"definition": "Those set apart by ordination for ministry in the church, such as bishops, priests or presbyters, and deacons. Churches differ on the number of offices and on how they are conferred.",
 		"article": "Ecclesiology (Doctrine of the Church)",
-		"varies": true,
-		"hover": false
+		"varies": true
 	},
 	{
 		"term": "Concupiscence",
@@ -434,11 +423,9 @@
 		"term": "Crucifixion",
 		"definition": "The Roman form of execution by which Jesus was put to death, central to Christian teaching on the atonement.",
 		"article": "Atonement",
-		"hover": false,
 		"match": [
 			"Crucifixion",
 			"Crucifixions",
-			"Crucifixiones",
 			"crucified"
 		]
 	},
@@ -460,7 +447,6 @@
 		"match": [
 			"Denomination",
 			"Denominations",
-			"Denominationes",
 			"denominational"
 		]
 	},
@@ -504,7 +490,6 @@
 		"match": [
 			"Election",
 			"Elections",
-			"Electiones",
 			"elect"
 		]
 	},
@@ -517,8 +502,7 @@
 	{
 		"term": "Eternal life",
 		"definition": "Life in the age to come, which the New Testament says is given in Christ and begins now through faith.",
-		"article": "Eschatology",
-		"hover": false
+		"article": "Eschatology"
 	},
 	{
 		"term": "Evangelical",
@@ -618,8 +602,7 @@
 	{
 		"term": "Holy Spirit",
 		"definition": "The third person of the Trinity, who gives life, inspires the Scriptures, and works in the church and in believers.",
-		"article": "Pneumatology (Doctrine of the Holy Spirit)",
-		"hover": false
+		"article": "Pneumatology (Doctrine of the Holy Spirit)"
 	},
 	{
 		"term": "Homoousios",
@@ -640,7 +623,10 @@
 		"term": "Icon",
 		"definition": "A sacred image of Christ, Mary, or a saint used in worship and prayer, especially in the Orthodox churches.",
 		"article": "Eastern Orthodox Church",
-		"varies": true
+		"varies": true,
+		"skip": [
+			"icon of the struggle"
+		]
 	},
 	{
 		"term": "Iconoclasm",
@@ -892,11 +878,9 @@
 		"term": "Repentance",
 		"definition": "A turning from sin to God, which the Gospels place at the start of Jesus's preaching.",
 		"article": "Salvation (Soteriology)",
-		"hover": false,
 		"match": [
 			"Repentance",
 			"Repentances",
-			"Repentancees",
 			"repent",
 			"repented",
 			"repentant",
@@ -912,8 +896,7 @@
 	{
 		"term": "Resurrection",
 		"definition": "The rising of Jesus from the dead, which Christians hold as the basis of their faith, and the hope of the resurrection of the dead at the end.",
-		"article": "Jesus of Nazareth",
-		"hover": false
+		"article": "Jesus of Nazareth"
 	},
 	{
 		"term": "Righteousness of God",
@@ -942,7 +925,6 @@
 		"match": [
 			"Sanctification",
 			"Sanctifications",
-			"Sanctificationes",
 			"sanctified",
 			"sanctify",
 			"sanctifying"
@@ -1035,8 +1017,7 @@
 	{
 		"term": "Torah",
 		"definition": "The first five books of the Bible, also called the Pentateuch, and more widely the teaching and law given to Israel.",
-		"article": "Pentateuch (Torah)",
-		"hover": false
+		"article": "Pentateuch (Torah)"
 	},
 	{
 		"term": "Total depravity",
@@ -1070,8 +1051,7 @@
 		"term": "Worship",
 		"definition": "The adoration of God, expressed in prayer, praise, the reading of Scripture, and the sacraments. Traditions differ widely in form.",
 		"article": "Christian Theology",
-		"varies": true,
-		"hover": false
+		"varies": true
 	},
 	{
 		"term": "Anabaptist",
@@ -1313,7 +1293,11 @@
 		"match": [
 			"laity",
 			"laypeople",
-			"lay people"
+			"lay people",
+			"layman",
+			"laymen",
+			"laywoman",
+			"lay person"
 		]
 	},
 	{
@@ -2253,9 +2237,13 @@
 		"article": "Global Christianity",
 		"match": [
 			"colonialism",
-			"colonial"
+			"colonial",
+			"colonies"
 		],
-		"varies": true
+		"varies": true,
+		"skip": [
+			"communal colonies"
+		]
 	},
 	{
 		"term": "Vocation",
@@ -5648,7 +5636,9 @@
 		"match": [
 			"gradual emancipation",
 			"gradual emancipation law",
-			"gradual emancipation laws"
+			"gradual emancipation laws",
+			"gradualism",
+			"gradualist"
 		],
 		"varies": false
 	},
@@ -5888,7 +5878,10 @@
 		"definition": "Speaking and listening to God, in praise, thanks, confession or request, alone or together.",
 		"match": [
 			"prayer",
-			"prayers"
+			"prayers",
+			"pray",
+			"prayed",
+			"praying"
 		]
 	},
 	{
@@ -6235,6 +6228,9 @@
 		"match": [
 			"perseverance",
 			"persevere"
+		],
+		"skip": [
+			"vocation and perseverance"
 		]
 	},
 	{
@@ -6920,7 +6916,10 @@
 		"match": [
 			"exhortation",
 			"exhortations",
-			"exhort"
+			"exhort",
+			"exhorted",
+			"exhorter",
+			"exhorters"
 		]
 	},
 	{
@@ -7925,6 +7924,221 @@
 		"article": "Textual Criticism of the Bible",
 		"match": [
 			"Johannine Comma"
+		]
+	},
+	{
+		"term": "Reformer",
+		"definition": "A person who works to change the church or society. 'The Reformers' usually means the leaders of the sixteenth-century Protestant Reformation, such as Luther and Calvin.",
+		"article": "Protestant Reformation",
+		"match": [
+			"reformer",
+			"reformers"
+		]
+	},
+	{
+		"term": "Slavery",
+		"definition": "The holding of people as property. It was common in the biblical world, and the New Testament does not directly call for its end. Later Christians both defended it and fought it.",
+		"article": "Christian Ethics",
+		"match": [
+			"slavery",
+			"enslaved",
+			"enslavement"
+		]
+	},
+	{
+		"term": "Slave trade",
+		"definition": "The buying, shipping and selling of enslaved people. The Atlantic trade carried millions of Africans to the Americas, and Britain outlawed its part in it in 1807.",
+		"article": "William Wilberforce",
+		"match": [
+			"slave trade",
+			"slave trader",
+			"slave traders",
+			"slave trading"
+		]
+	},
+	{
+		"term": "Immediatism",
+		"definition": "The demand that slavery end at once, without the stages or delays of gradual emancipation.",
+		"article": "William Wilberforce",
+		"match": [
+			"immediatism",
+			"immediate abolition",
+			"immediate-abolition",
+			"immediate freedom"
+		]
+	},
+	{
+		"term": "Apprenticeship",
+		"definition": "In British colonies from 1834, a system that made most formerly enslaved people go on working for their former owners for a fixed term. It ended in 1838.",
+		"article": "William Wilberforce",
+		"match": [
+			"apprenticeship"
+		]
+	},
+	{
+		"term": "Reformation of manners",
+		"definition": "A British effort to improve public morals. In 1787 Wilberforce founded a society for this purpose.",
+		"article": "William Wilberforce",
+		"match": [
+			"reformation of manners",
+			"reform of manners"
+		]
+	},
+	{
+		"term": "Nominal Christianity",
+		"definition": "Christianity in name only, without personal faith or practice.",
+		"article": "William Wilberforce",
+		"match": [
+			"nominal Christianity",
+			"nominal Christian",
+			"nominal Christians",
+			"nominal religion",
+			"nominal faith"
+		]
+	},
+	{
+		"term": "Royal assent",
+		"definition": "The formal approval of the British monarch, the last step by which a bill becomes law.",
+		"article": "William Wilberforce",
+		"match": [
+			"royal assent"
+		]
+	},
+	{
+		"term": "Hypocrisy",
+		"definition": "Claiming a goodness that one does not practice. In the Gospels Jesus often warns against it.",
+		"article": "The Four Gospels",
+		"match": [
+			"hypocrisy"
+		]
+	},
+	{
+		"term": "Vice",
+		"definition": "A settled habit of doing wrong, the opposite of a virtue.",
+		"article": "Christian Ethics",
+		"match": [
+			"vices",
+			"suppression of vice"
+		]
+	},
+	{
+		"term": "Racism",
+		"definition": "Treating people as lesser because of their race. The Bible speaks of humanity as one family, but Christians have at times defended racial division, and some churches have since repented of it.",
+		"article": "Christian Ethics",
+		"match": [
+			"racism",
+			"racist",
+			"racial"
+		]
+	},
+	{
+		"term": "Human dignity",
+		"definition": "The worth that belongs to every person. Christian teaching grounds it in the creation of human beings in the image of God.",
+		"article": "Theological Anthropology",
+		"match": [
+			"human dignity",
+			"dignity of women",
+			"dignity of men and women",
+			"dignity of every human life",
+			"dignity of the human person",
+			"equal dignity",
+			"own dignity"
+		]
+	},
+	{
+		"term": "Justice",
+		"definition": "Giving people what is right and due. The Bible speaks of it both as part of God's own character and as something God requires, above all toward the poor and oppressed.",
+		"article": "Christian Ethics",
+		"match": [
+			"justice"
+		],
+		"skip": [
+			"do justice"
+		]
+	},
+	{
+		"term": "Women's rights movement",
+		"definition": "The effort to win women equal standing in law and public life, including the vote. In the nineteenth-century United States it had close ties to the campaign against slavery.",
+		"article": "Sojourner Truth",
+		"match": [
+			"women's rights",
+			"women's suffrage"
+		]
+	},
+	{
+		"term": "Feminism",
+		"definition": "The conviction that women should have equal standing and rights with men, and the movements that work for it.",
+		"article": "Sojourner Truth",
+		"match": [
+			"feminism",
+			"feminist",
+			"feminists"
+		]
+	},
+	{
+		"term": "Utopian community",
+		"definition": "A group that tries to live out an ideal society, often by sharing work and property.",
+		"article": "Sojourner Truth",
+		"match": [
+			"utopian community",
+			"utopian communities",
+			"utopian"
+		]
+	},
+	{
+		"term": "Religious awakening",
+		"definition": "A time when a person, or a whole community, comes to a new and living faith.",
+		"article": "Wesleyan and Methodist Traditions",
+		"match": [
+			"religious awakening",
+			"spiritual awakening"
+		]
+	},
+	{
+		"term": "Freedpeople",
+		"definition": "People who had been freed from slavery, especially in the United States after the Civil War.",
+		"article": "Sojourner Truth",
+		"match": [
+			"freedpeople",
+			"freedmen",
+			"Freedmen's",
+			"freedwomen"
+		]
+	},
+	{
+		"term": "Segregation",
+		"definition": "The enforced separation of people by race. Desegregation is the ending of it.",
+		"article": "Sojourner Truth",
+		"match": [
+			"segregation",
+			"segregated",
+			"desegregation"
+		]
+	},
+	{
+		"term": "Call to preach",
+		"definition": "The conviction that God has summoned a person to preach. Churches differ on how such a call is tested and on whether women may be ordained.",
+		"article": "Sojourner Truth",
+		"match": [
+			"call to preach"
+		]
+	},
+	{
+		"term": "Sheep and the goats",
+		"definition": "The picture of the last judgment in Matthew 25:31-46, where people are judged by how they treated the hungry, the stranger, the sick and the prisoner.",
+		"article": "The Four Gospels",
+		"match": [
+			"sheep and the goats",
+			"sheep and goats"
+		]
+	},
+	{
+		"term": "Plantation",
+		"definition": "A large estate growing crops such as sugar, tobacco or cotton. In the Americas and the Caribbean most plantations depended on the labor of enslaved people.",
+		"article": "William Wilberforce",
+		"match": [
+			"plantation",
+			"plantations"
 		]
 	}
 ]
