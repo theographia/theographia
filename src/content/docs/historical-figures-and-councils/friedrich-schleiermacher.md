@@ -6,15 +6,15 @@ id: "THG-0690"
 
 ## Quick Summary
 
-In 1799 a young hospital chaplain in Berlin wrote a book for his clever friends. They thought that religion was finished. He told them that they had not yet understood what it was. Religion, he said, is not a list of doctrines or a set of rules. It is "sense and taste for the Infinite."[^schleiermacher-religion]
+In 1799 a young hospital chaplain in [Berlin](https://en.wikipedia.org/wiki/Berlin "Berlin on Wikipedia") wrote a book for his clever friends. They thought that religion was finished. He told them that they had not yet understood what it was. Religion, he said, is not a list of doctrines or a set of rules. It is "sense and taste for the Infinite."[^schleiermacher-religion]
 
-Friedrich Schleiermacher (1768–1834) became the most famous preacher and theologian in Germany. He is often called the father of modern [theology](/systematic-theology/christian-theology/), or of liberal [Protestantism](/denominations-and-traditions/protestant-christianity/).[^ndt-davie] His admirers say that he showed how a person could be both modern and Christian. His critics say that he began to talk about human feelings when he should have been talking about [God](/systematic-theology/doctrine-of-god/). This article describes his life, his main ideas, and the long argument about them. It builds on [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/).
+Friedrich Schleiermacher (1768–1834) became the most famous preacher and theologian in [Germany](https://en.wikipedia.org/wiki/Germany "Germany on Wikipedia"). He is often called the father of modern [theology](/systematic-theology/christian-theology/), or of liberal [Protestantism](/denominations-and-traditions/protestant-christianity/).[^ndt-davie] His admirers say that he showed how a person could be both modern and Christian. His critics say that he began to talk about human feelings when he should have been talking about [God](/systematic-theology/doctrine-of-god/). This article describes his life, his main ideas, and the long argument about them. It builds on [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/).
 
 ## Core Concepts
 
 ### Religion is not knowing or doing
 
-The Enlightenment had put religion under pressure. Kant had argued that reason cannot reach God, and he had based religion on morality. Schleiermacher took another path. Knowing belongs to science, and doing belongs to morality. Religion, or piety, has a place of its own. It is "neither a knowing nor a doing but a distinct formation of feeling, or of immediate self-consciousness."[^schleiermacher-faith]
+The Enlightenment had put religion under pressure. [Kant](https://en.wikipedia.org/wiki/Immanuel_Kant "Kant on Wikipedia") had argued that reason cannot reach God, and he had based religion on morality. Schleiermacher took another path. Knowing belongs to science, and doing belongs to morality. Religion, or piety, has a place of its own. It is "neither a knowing nor a doing but a distinct formation of feeling, or of immediate self-consciousness."[^schleiermacher-faith]
 
 By *feeling* he did not mean a passing emotion. He meant a deep awareness that comes before thought and action.[^ndt-davie]
 
@@ -40,7 +40,7 @@ Schleiermacher rejected the older language of two natures in one person as confu
 
 - **Miracles.** An event that broke the order of nature would set God against his own world. He wished to leave behind the idea of the absolutely supernatural, and he thought that science and faith would then have no quarrel.[^olson-journey]
 - **The [Trinity](/systematic-theology/trinity/).** He placed it at the end of his great book. He called it the "copestone" of Christian teaching, but he did not think that the church's formula expresses Christian experience directly.[^schleiermacher-faith] Some read the placing as a demotion. Others see it as a summing up.
-- **[The Bible](/systematic-theology/scripture-and-its-authority/).** The [New Testament](/biblical-studies/new-testament/) preserves the first and purest witness to Christ. The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) does not have the same authority.[^schleiermacher-faith] This view has been strongly criticized, both for its effect on Christian teaching and for its attitude to Judaism.
+- **[The Bible](/systematic-theology/scripture-and-its-authority/).** The [New Testament](/biblical-studies/new-testament/) preserves the first and purest witness to Christ. The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) does not have the same authority.[^schleiermacher-faith] This view has been strongly criticized, both for its effect on Christian teaching and for its attitude to [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia").
 - **The devil.** Belief in him belonged to the ideas of Jesus' time, and is no part of Christian faith.[^schleiermacher-faith]
 - **Prayer.** The best prayer is thanks and trust. Asking does not change what God has planned, but it may bring us into line with it.[^olson-journey]
 - **The [last things](/systematic-theology/eschatology/).** He argued that the blessed could not be fully happy while others were lost. The hope that all souls will one day be restored should have, he said, at least an equal right in the church.[^schleiermacher-faith]
@@ -55,23 +55,23 @@ He gave public lectures on the life of Jesus, among the first by a theologian at
 
 ### Early life
 
-He was born in Breslau in Silesia, now Wrocław in Poland. His father was a [Reformed](/denominations-and-traditions/reformed-christianity/) chaplain in the Prussian army. The parents were deeply moved by the Moravians, a Pietist community, and sent their son to Moravian schools.[^odcc]
+He was born in [Breslau](https://en.wikipedia.org/wiki/Wroc%C5%82aw "Breslau on Wikipedia") in Silesia, now Wrocław in Poland. His father was a [Reformed](/denominations-and-traditions/reformed-christianity/) chaplain in the [Prussian army](https://en.wikipedia.org/wiki/Prussian_Army "Prussian army on Wikipedia"). The parents were deeply moved by the [Moravians](https://en.wikipedia.org/wiki/Moravian_Church "Moravians on Wikipedia"), a [Pietist](https://en.wikipedia.org/wiki/Pietism "Pietist on Wikipedia") community, and sent their son to Moravian schools.[^odcc]
 
-There he learned a warm love of Christ, and there he also began to doubt. He wrote to his father that he could no longer accept that Christ had died in the place of sinners. The father nearly broke with him, though later they made peace.[^olson-journey] He left to study at the University of Halle, where he read Kant and Plato.[^ndt-davie] Long afterward he told his sister that he was still a Pietist, only of a higher order.[^olson-journey]
+There he learned a warm love of Christ, and there he also began to doubt. He wrote to his father that he could no longer accept that Christ had died in the place of sinners. The father nearly broke with him, though later they made peace.[^olson-journey] He left to study at the [University of Halle](https://en.wikipedia.org/wiki/Martin_Luther_University_Halle-Wittenberg "University of Halle on Wikipedia"), where he read Kant and [Plato](https://en.wikipedia.org/wiki/Plato "Plato on Wikipedia").[^ndt-davie] Long afterward he told his sister that he was still a Pietist, only of a higher order.[^olson-journey]
 
 ### Berlin and *On Religion*
 
-He was ordained in 1794, and soon became Reformed preacher at the Charité, a hospital in Berlin. In the city he joined a circle of Romantic writers, among them Friedrich Schlegel.[^odcc] The Romantics were tired of cold reason. They valued imagination, nature, and feeling. *On Religion: Speeches to Its Cultured Despisers* was written for them.
+He was ordained in 1794, and soon became Reformed preacher at the [Charité](https://en.wikipedia.org/wiki/Charit%C3%A9 "Charité on Wikipedia"), a hospital in Berlin. In the city he joined a circle of Romantic writers, among them [Friedrich Schlegel](https://en.wikipedia.org/wiki/Friedrich_Schlegel "Friedrich Schlegel on Wikipedia").[^odcc] The Romantics were tired of cold reason. They valued imagination, nature, and feeling. *On Religion: Speeches to Its Cultured Despisers* was written for them.
 
 He also began to translate Plato into German, a work that is still admired.
 
 ### Professor, preacher, patriot
 
-He taught at Halle from 1804, until Napoleon's victory over Prussia. He returned to Berlin and helped to found its new university. In 1810 he became the first dean of its theology faculty.[^odcc][^olson-journey] Some doubted that theology belonged in a modern university at all. He argued that it did, both as serious scholarship and as training for pastors.[^macculloch-history] In a short handbook of 1811 he divided it into three parts: philosophical, historical, and practical.[^mcgrath-ct] Practical theology still has its place in seminaries today.
+He taught at [Halle](https://en.wikipedia.org/wiki/Halle_%28Saale%29 "Halle on Wikipedia") from 1804, until Napoleon's victory over [Prussia](https://en.wikipedia.org/wiki/Prussia "Prussia on Wikipedia"). He returned to Berlin and helped to found its new university. In 1810 he became the first dean of its theology faculty.[^odcc][^olson-journey] Some doubted that theology belonged in a modern university at all. He argued that it did, both as serious scholarship and as training for pastors.[^macculloch-history] In a short handbook of 1811 he divided it into three parts: philosophical, historical, and practical.[^mcgrath-ct] Practical theology still has its place in seminaries today.
 
-Hegel, the philosopher, became his colleague in Berlin. The two did not get on. Hegel looked for God in reason and history, and Schleiermacher in piety.[^macculloch-history][^olson-journey]
+[Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel "Hegel on Wikipedia"), the philosopher, became his colleague in Berlin. The two did not get on. Hegel looked for God in reason and history, and Schleiermacher in piety.[^macculloch-history][^olson-journey]
 
-For the rest of his life he preached at Trinity Church in Berlin. His sermons stirred people to resist Napoleon.[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia.
+For the rest of his life he preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia.
 
 *The Christian Faith* came out in 1821–22, and in a revised form in 1830–31. Many rank it as the most important work of Protestant theology between Calvin's *Institutes* and Barth's *Church Dogmatics*.[^ndt-davie]
 
@@ -79,7 +79,7 @@ He died of pneumonia on 12 February 1834, while sharing Communion with his famil
 
 ### His influence
 
-He founded no school, but he set a direction. Albrecht Ritschl, Adolf von Harnack, and Ernst Troeltsch built on his work.[^odcc] Through them his approach reached churches across Europe and North America.
+He founded no school, but he set a direction. [Albrecht Ritschl](https://en.wikipedia.org/wiki/Albrecht_Ritschl "Albrecht Ritschl on Wikipedia"), [Adolf von Harnack](https://en.wikipedia.org/wiki/Adolf_von_Harnack "Adolf von Harnack on Wikipedia"), and [Ernst Troeltsch](https://en.wikipedia.org/wiki/Ernst_Troeltsch "Ernst Troeltsch on Wikipedia") built on his work.[^odcc] Through them his approach reached churches across [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia") and [North America](https://en.wikipedia.org/wiki/North_America "North America on Wikipedia").
 
 ## Key Scripture References
 

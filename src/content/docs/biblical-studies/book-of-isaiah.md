@@ -8,7 +8,7 @@ id: "THG-0397"
 
 The Book of [Isaiah](/historical-figures-and-councils/isaiah/) begins with a city under judgment and ends with a new heaven and a new earth. In between are some of the best-known words in [the Bible](/systematic-theology/scripture-and-its-authority/): swords beaten into plowshares, a child called Immanuel, "Comfort, comfort My people," and a servant who is "pierced for our transgressions."
 
-It is the first of the great books of [the prophets](/biblical-studies/old-testament-prophets/), with sixty-six chapters. It carries the name of Isaiah, who lived in Jerusalem in the eighth century BC, but much of it speaks to people who lived two centuries later. This article describes what is in the book, what it teaches, how scholars think it was written, and how it has been read. It builds on [Old Testament](/biblical-studies/old-testament-hebrew-bible/) Prophets. For the life of the prophet, see [Isaiah](/historical-figures-and-councils/isaiah/).
+It is the first of the great prophetic books, with sixty-six chapters. It carries the name of Isaiah, who lived in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") in the eighth century BC, but much of it speaks to people who lived two centuries later. This article describes what is in the book, what it teaches, how scholars think it was written, and how it has been read. It builds on [Old Testament Prophets](/biblical-studies/old-testament-prophets/). For the life of the prophet, see [Isaiah](/historical-figures-and-councils/isaiah/).
 
 ## Core Concepts
 
@@ -17,29 +17,29 @@ It is the first of the great books of [the prophets](/biblical-studies/old-testa
 Readers divide it in various ways. Most agree on the main joints.[^mcconville-isaiah]
 
 - **Chapters 1-12.** Warnings to Judah and Jerusalem, Isaiah's vision of God, the sign of Immanuel, and hopes for a just king. A song of thanks closes the section.
-- **Chapters 13-27.** Words about other nations, from Babylon to Egypt. Chapters 24-27 look to the whole earth, and to a feast where [God](/systematic-theology/doctrine-of-god/) will "swallow up" death.
+- **Chapters 13-27.** Words about other nations, from [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") to [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"). Chapters 24-27, which some call an early form of apocalyptic writing, look to the whole earth, and to a feast where [God](/systematic-theology/doctrine-of-god/) will "swallow up" death.
 - **Chapters 28-35.** A series of woes on those who trust in Egypt and not in God. The section ends with a desert in flower.
-- **Chapters 36-39.** Stories of King Hezekiah and the Assyrian attack in 701 BC, nearly the same as those in 2 Kings. The last chapter warns that Babylon will one day carry off everything.
+- **Chapters 36-39.** Stories of King Hezekiah and the [Assyrian](https://en.wikipedia.org/wiki/Assyria "Assyrian on Wikipedia") attack in 701 BC, nearly the same as those in 2 Kings. The last chapter warns that Babylon will one day carry off everything.
 - **Chapters 40-55.** Comfort for exiles in Babylon. God is about to bring them home.
 - **Chapters 56-66.** Words for a community that is back in its land and is troubled and divided. The book closes with new heavens and a new earth.
 
 ### God the Holy King
 
-One picture of God holds the book together. In chapter 6 he is a king on a high throne, and the seraphim cry "Holy, holy, holy." Andrew Abernethy argues that God's rule as king is the thread that runs through every section.[^abernethy-isaiah] The good news in the middle of the book is an announcement that this king is coming back to his city:
+One picture of God holds the book together. In chapter 6 Isaiah sees him in the Temple as a king on a high throne, and the seraphim cry "Holy, holy, holy." Andrew Abernethy argues that God's rule as king is the thread that runs through every section.[^abernethy-isaiah] The good news in the middle of the book is an announcement that this king is coming back to his city:
 
 > How beautiful on the mountains are the feet of those who bring good news, who proclaim peace, who bring good tidings, who proclaim salvation, who say to Zion, “Your God reigns!”
 >
 > Isaiah 52:7 (BSB)
 
-Both halves of the book call him "the Holy One of Israel." John Oswalt counts the title thirteen times in chapters 1-39, sixteen times in chapters 40-66, and only seven times in the rest of the Bible.[^oswalt-isaiah]
+Both halves of the book call him "the Holy One of Israel." [John Oswalt](https://en.wikipedia.org/wiki/John_N._Oswalt "John Oswalt on Wikipedia") counts the title thirteen times in chapters 1-39, sixteen times in chapters 40-66, and only seven times in the rest of the Bible.[^oswalt-isaiah]
 
 ### One God and no other
 
-Nowhere does the Old Testament say more plainly that there is only one God. "I am the LORD, and there is no other; there is no God but Me" (Isaiah 45:5, BSB). The book makes fun of craftsmen who burn half a log to cook dinner and carve a god from the rest (Isaiah 44:9-20). It names Cyrus, a foreign king, as God's chosen tool, though he does not know God (Isaiah 45:1-7).
+Nowhere does the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) state monotheism more plainly. "I am the LORD, and there is no other; there is no God but Me" (Isaiah 45:5, BSB). The book makes fun of craftsmen who burn half a log to cook dinner and carve a god from the rest (Isaiah 44:9-20). It names [Cyrus](https://en.wikipedia.org/wiki/Cyrus_the_Great "Cyrus on Wikipedia"), a foreign king, as God's chosen tool, though he does not know God (Isaiah 45:1-7).
 
 ### Judgment and comfort
 
-The first chapters accuse Jerusalem of violence, bribery, and empty worship. Disaster will follow. The mood changes in chapter 40:
+The first chapters accuse Jerusalem of violence, bribery, and empty worship. They call for repentance. Disaster will follow, though a remnant will be left. The mood changes in chapter 40:
 
 > “Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the LORD double for all her sins.”
 >
@@ -61,11 +61,11 @@ Abernethy notes that a different helper of God stands out in each main part of t
 
 ### Who is the servant?
 
-In 1892 the German scholar Bernhard Duhm marked out four poems about the servant of the Lord: Isaiah 42:1-4, 49:1-6, 50:4-9, and 52:13-53:12. He thought that another writer had made them. Most scholars now read them as part of the chapters around them, but the name "Servant Songs" has stayed.[^mcconville-isaiah][^odcc]
+In 1892 the German scholar [Bernhard Duhm](https://en.wikipedia.org/wiki/Bernhard_Duhm "Bernhard Duhm on Wikipedia") marked out four poems about the servant of the Lord: Isaiah 42:1-4, 49:1-6, 50:4-9, and 52:13-53:12. He thought that another writer had made them. Most scholars now read them as part of the chapters around them, but the name "Servant Songs" has stayed. The last poem is the one about the suffering servant.[^mcconville-isaiah][^odcc]
 
-The book itself calls Israel God's servant (Isaiah 41:8). Yet in 49:6 the servant has a task *for* Israel, and in chapter 53 he suffers for the [sins](/systematic-theology/sin/) of others. Several answers have been given.
+The book itself calls Israel God's servant (Isaiah 41:8). Yet in 49:6 the servant has a task *for* [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), and in chapter 53 he suffers for the [sins](/systematic-theology/sin/) of others. Several answers have been given.
 
-- **The people of Israel**, or the faithful part of it. Rashi and Ibn Ezra, the great medieval Jewish commentators, read chapter 53 in this way, though Ibn Ezra knew of others who saw the Messiah in it.[^hb-isaiah-52-13]
+- **The people of Israel**, or the faithful part of it. Rashi and [Ibn Ezra](https://en.wikipedia.org/wiki/Abraham_ibn_Ezra "Ibn Ezra on Wikipedia"), the great medieval [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") commentators, read chapter 53 in this way, though Ibn Ezra knew of others who saw the Messiah in it.[^hb-isaiah-52-13]
 - **One person of the time**, such as the prophet himself.
 - **The Messiah.** The [New Testament](/biblical-studies/new-testament/) sees [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the servant, and most Christians have followed it. Oswalt argues that no description of Israel or of a prophet fits chapter 53.[^oswalt-isaiah-2]
 
@@ -89,21 +89,21 @@ For most of its history the book was taken to be the work of one prophet. Around
 
 - **The reasons for several authors.** Chapter 40 takes the ruin of Jerusalem as a fact. Cyrus is named. The style changes. The speaker calls on his hearers to act now, and people in Isaiah's own day could not have done so.[^mcconville-isaiah][^hahn-isaiah]
 - **The reasons for one author.** The book names no other prophet. The same titles and themes run through it. The New Testament quotes both halves as Isaiah's (John 12:38-41). And the book itself says that God, unlike the idols, tells the future in advance.[^oswalt-isaiah-2]
-- **A long growth.** Since the 1970s many scholars have moved away from the picture of three separate books. They think that Isaiah's words were kept, added to, and arranged over centuries by people who wanted the whole to be read together.[^mcconville-isaiah][^oswalt-isaiah-2] H. G. M. Williamson describes some of the limits of the three-part division.[^bo-how-many-isaiahs]
+- **A long growth.** Since the 1970s many scholars have moved away from the picture of three separate books. This approach is a form of redaction criticism. It holds that Isaiah's words were kept, added to, and arranged over centuries by people who wanted the whole to be read together.[^mcconville-isaiah][^oswalt-isaiah-2] [H. G. M. Williamson](https://en.wikipedia.org/wiki/Hugh_G._M._Williamson "H. G. M. Williamson on Wikipedia") describes some of the limits of the three-part division.[^bo-how-many-isaiahs]
 
 Most critical scholars, Jewish and Christian, hold some form of the last view. Many evangelical scholars, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Jewish ones, defend a single author.
 
 ### The text
 
-In 1947 a scroll with the whole book was found in a cave near the Dead Sea. It was copied by about 100 BC.[^oswalt-isaiah] The oldest complete Hebrew copies known until then were about a thousand years younger. There are many small differences, but it is plainly the same book, and all sixty-six chapters are there with no gap before chapter 40. At least twenty-one copies of Isaiah were among the scrolls.[^bo-isaiah]
+In 1947 a scroll with the whole book was found in a cave near the [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea "Dead Sea on Wikipedia"). It was copied by about 100 BC.[^oswalt-isaiah] The oldest complete [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") copies known until then were about a thousand years younger. There are many small differences, but it is plainly the same book, and all sixty-six chapters are there with no gap before chapter 40. At least twenty-one copies of Isaiah were among the scrolls.[^bo-isaiah]
 
-The old Greek translation is much freer. The New Testament often quotes Isaiah from it.
+The old [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation, the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), is much freer. The New Testament often quotes Isaiah from it.
 
 ### In the New Testament
 
-Ben Witherington counts more than four hundred quotations of Isaiah and echoes of it in the New Testament.[^witherington-isaiah]
+[Ben Witherington](https://en.wikipedia.org/wiki/Ben_Witherington_III "Ben Witherington on Wikipedia") counts more than four hundred quotations of Isaiah and echoes of it in the New Testament.[^witherington-isaiah]
 
-- All [four Gospels](/biblical-studies/the-four-gospels/) open the work of John the Baptist with the voice in the wilderness (Isaiah 40:3).
+- All [four Gospels](/biblical-studies/the-four-gospels/) open the work of [John the Baptist](https://en.wikipedia.org/wiki/John_the_Baptist "John the Baptist on Wikipedia") with the voice in the wilderness (Isaiah 40:3).
 - In the synagogue at Nazareth Jesus reads from Isaiah 61 and says that it has come true that day (Luke 4:16-21).
 - [Paul](/historical-figures-and-councils/paul-the-apostle/) turns to Isaiah to explain why many in Israel did not believe, and why Gentiles did (Romans 9-11).
 - Revelation takes from it the new heaven and the new earth (Revelation 21:1).
@@ -139,7 +139,7 @@ Because of all this it has been called the "Fifth Gospel."[^mcconville-isaiah]
 
 ### Widely agreed
 
-The book was complete well before the time of Christ. Its last form was meant to be read as one work. And its picture of a holy God who judges, forgives, and makes all things new has shaped both Judaism and Christianity.
+The book was complete, and was read as Scripture, well before the time of Christ. Its last form was meant to be read as one work. And its picture of a holy God who judges, forgives, and makes all things new has shaped both Judaism and Christianity.
 
 ## Related Articles
 
