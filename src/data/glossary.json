@@ -8859,5 +8859,39 @@
 			"pre-existence of souls",
 			"preexistence of the soul"
 		]
+	},
+	{
+		"term": "Magnificat",
+		"definition": "Mary's song of praise in Luke 1:46-55, named from its first word in Latin. It has long been sung or said at evening prayer.",
+		"article": "Gospel of Luke",
+		"match": [
+			"Magnificat"
+		]
+	},
+	{
+		"term": "Benedictus",
+		"definition": "The song of Zechariah in Luke 1:68-79, giving thanks at the birth of John the Baptist. It is used at morning prayer in Western churches.",
+		"article": "Gospel of Luke",
+		"match": [
+			"Benedictus"
+		],
+		"cs": true
+	},
+	{
+		"term": "Nunc Dimittis",
+		"definition": "The song of Simeon in Luke 2:29-32, named from its opening words in Latin. It is used at evening or night prayer.",
+		"article": "Gospel of Luke",
+		"match": [
+			"Nunc Dimittis"
+		]
+	},
+	{
+		"term": "Convocation",
+		"definition": "An official assembly of the clergy of the Church of England. In earlier centuries it approved the church's statements of faith and its rules.",
+		"article": "Thirty-Nine Articles of Religion",
+		"match": [
+			"Convocation"
+		],
+		"cs": true
 	}
 ]

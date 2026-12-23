@@ -89,7 +89,7 @@ Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the
 - [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Reformed Christianity](/denominations-and-traditions/reformed-christianity/)
 - Creeds and Confessions
-- Thirty-Nine Articles of Religion
+- [Thirty-Nine Articles of Religion](/systematic-theology/thirty-nine-articles-of-religion/)
 
 ## Selected Bibliography
 

@@ -6,7 +6,7 @@ id: "THG-0614"
 
 ## Quick Summary
 
-"The blood of Christians is seed," wrote a sharp-tongued North African around the year 197, and he told the Roman governors that killing Christians only made more of them.[^tertullian-apology] The writer was Tertullian of Carthage (c. 160–c. 225), the first major Christian theologian who is known to have thought and written in Latin.[^macculloch-history] He defended Christians against their accusers, attacked teachers he thought false, and found Latin words for the Trinity that the Western church still uses.[^karkkainen-god][^odcc] He was also severe, and he quarreled with church leaders he considered too lenient. In later life he took up the cause of the Montanists, a prophetic movement that the wider church rejected.[^odcc] He has been called the father of Latin theology.[^odcc]
+"The blood of Christians is seed," wrote a sharp-tongued North African around the year 197, and he told the Roman governors that killing Christians only made more of them.[^tertullian-apology] The writer was Tertullian of Carthage (c. 160–c. 225), the first major Christian theologian who is known to have thought and written in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia").[^macculloch-history] He defended Christians against their accusers, attacked teachers he thought false, and found Latin words for the [Trinity](/systematic-theology/trinity/) that the [Western church](https://en.wikipedia.org/wiki/Western_Christianity "Western church on Wikipedia") still uses.[^karkkainen-god][^odcc] He was also severe, and he quarreled with church leaders he considered too lenient. In later life he took up the cause of the Montanists, a prophetic movement that the wider church rejected.[^odcc] He has been called the father of Latin [theology](/systematic-theology/christian-theology/).[^odcc]
 
 This article describes his life, his main ideas, and the disputes about him. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -14,35 +14,35 @@ This article describes his life, his main ideas, and the disputes about him. It 
 
 ### Life
 
-**Carthage.** Little is certain about Tertullian's life, and scholars dispute the dates of his works. He grew up as a pagan in Carthage, near modern Tunis, and had a good training in literature and public speaking. He became a Christian before 197. He knew the law, but he was probably not the Roman jurist of the same name.[^odcc] The city was a center of Latin culture, and a Latin-speaking church may have appeared there before one did in Rome.[^macculloch-history]
+**[Carthage](https://en.wikipedia.org/wiki/Ancient_Carthage "Carthage on Wikipedia").** Little is certain about Tertullian's life, and scholars dispute the dates of his works. He grew up as a pagan in Carthage, near modern Tunis, and had a good training in literature and public speaking. He became a Christian before 197. He knew the law, but he was probably not the Roman jurist of the same name.[^odcc] The city was a center of Latin culture, and a Latin-speaking church may have appeared there before one did in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^macculloch-history]
 
-**Priest or layman?** Jerome says that he became a priest, but other signs suggest that he remained a layman.[^odcc]
+**Priest or layman?** [Jerome](https://en.wikipedia.org/wiki/Jerome "Jerome on Wikipedia") says that he became a priest, but other signs suggest that he remained a layman.[^odcc]
 
-**The New Prophecy.** In middle life he came to accept the "New Prophecy," the movement others called Montanism after its founder, Montanus of Phrygia. It claimed that the Holy Spirit was speaking through new prophets and calling Christians to a stricter life.[^chc1][^odcc] What drew him above all, it seems, was the strictness.[^odcc] Scholars disagree about whether he left the main church. The Oxford dictionary says that he joined the Montanist sect. A chapter in *The Cambridge History of Christianity* says that he did not separate from the church in Africa.[^odcc][^chc1] He himself wrote of withdrawing from the "carnally-minded," as he called Christians who refused the new prophets.[^tertullian-praxeas]
+**The New Prophecy.** In middle life he came to accept the "New Prophecy," the movement others called [Montanism](https://en.wikipedia.org/wiki/Montanism "Montanism on Wikipedia") after its founder, [Montanus](https://en.wikipedia.org/wiki/Montanus "Montanus on Wikipedia") of Phrygia. It claimed that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) was speaking through new prophets and calling Christians to a stricter life.[^chc1][^odcc] What drew him above all, it seems, was the strictness.[^odcc] Scholars disagree about whether he left the main church. The [Oxford](https://en.wikipedia.org/wiki/Oxford "Oxford on Wikipedia") dictionary says that he joined the Montanist sect. A chapter in *The Cambridge History of Christianity* says that he did not separate from the church in [Africa](https://en.wikipedia.org/wiki/Africa "Africa on Wikipedia").[^odcc][^chc1] He himself wrote of withdrawing from the "carnally-minded," as he called Christians who refused the new prophets.[^tertullian-praxeas]
 
 ### Defending Christians
 
 Tertullian's best-known book is the *Apology*, written about 197 to the rulers of the Roman provinces. He says that Christians are condemned for a name, without a fair hearing. Whenever the Tiber floods or the rain fails, he complains, people shout, "Away with the Christians to the lion!"[^tertullian-apology]
 
-He also describes what Christians really do when they meet. They pray, also for the emperor, read the Scriptures, and give what they can each month. The money feeds and buries the poor and helps orphans, old people, the shipwrecked, and prisoners. Outsiders notice it, he says: "See, they say, how they love one another."[^tertullian-apology]
+He also describes what Christians really do when they meet. They pray, also for the emperor, read [the Scriptures](/systematic-theology/scripture-and-its-authority/), and give what they can each month. The money feeds and buries the poor and helps orphans, old people, the shipwrecked, and prisoners. Outsiders notice it, he says: "See, they say, how they love one another."[^tertullian-apology]
 
 In a letter to Scapula, governor of the province, he makes one of the earliest Christian arguments for freedom of religion. It is a "fundamental human right" that everyone should worship as he is convinced, and "it is assuredly no part of religion to compel religion."[^tertullian-scapula]
 
 ### Truth, tradition, and heresy
 
-In *The Prescription Against Heretics* he argues that false teachers have no right to appeal to the Scriptures at all, because the Scriptures belong to the church. The churches founded by the apostles can show an unbroken list of bishops and a common faith. What agrees with them is true, and what is new is false.[^tertullian-prescription][^odcc] He sums up this faith in a "rule of faith": one God, who made all things from nothing; his Word, who became flesh in the Virgin Mary; the death, resurrection, and return of Christ; and the raising of the dead.[^tertullian-prescription]
+In *The Prescription Against Heretics* he argues that false teachers have no right to appeal to the Scriptures at all, because the Scriptures belong to [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). The churches founded by the apostles can show an unbroken list of bishops and a common faith. What agrees with them is true, and what is new is false.[^tertullian-prescription][^odcc] He sums up this faith in a "rule of faith": one [God](/systematic-theology/doctrine-of-god/), who made all things from nothing; his Word, who became flesh in the [Virgin Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Virgin Mary on Wikipedia"); the death, resurrection, and return of Christ; and the raising of the dead.[^tertullian-prescription]
 
-The same book asks, "What indeed has Athens to do with Jerusalem?"[^tertullian-prescription] The line is often quoted to show that he despised philosophy. The truth is less simple. He distrusted it as a source of truth and blamed it for heresy, but he used it freely, above all the ideas of the Stoics.[^odcc][^ndt-davie]
+The same book asks, "What indeed has Athens to do with Jerusalem?"[^tertullian-prescription] The line is often quoted to show that he despised philosophy. The truth is less simple. He distrusted it as a source of truth and blamed it for heresy, but he used it freely, above all the ideas of the [Stoics](https://en.wikipedia.org/wiki/Stoicism "Stoics on Wikipedia").[^odcc][^ndt-davie]
 
 Another famous saying, "I believe because it is absurd," is not quite what he wrote. In a book on the flesh of Christ he says of the death of God's Son that "it is by all means to be believed, because it is absurd," and of the resurrection that it "is certain, because it is impossible."[^tertullian-flesh] Scholars point out that he used reason hard in most of his writing.[^ndt-davie] The sentence is a deliberate shock, aimed at people who thought that a real birth and a real death were beneath God.
 
 ### Against Marcion
 
-His longest work is *Against Marcion*, in five books. Marcion taught that the God of the Old Testament was not the Father of Jesus. Tertullian answers that there is one God, both just and good, and that Jesus is the Messiah whom the prophets promised.[^odcc] In the fourth book he works through Marcion's shortened version of Luke to show that even this text proves the point.[^tertullian-marcion4]
+His longest work is *Against Marcion*, in five books. [Marcion](https://en.wikipedia.org/wiki/Marcion_of_Sinope "Marcion on Wikipedia") taught that the God of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) was not the Father of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). Tertullian answers that there is one God, both just and good, and that Jesus is the Messiah whom [the prophets](/biblical-studies/old-testament-prophets/) promised.[^odcc] In the fourth book he works through Marcion's shortened version of [Luke](/biblical-studies/gospel-of-luke/) to show that even this text proves the point.[^tertullian-marcion4]
 
 ### The Trinity
 
-Around 213 he wrote against a man he calls Praxeas, who taught that Father and Son were one and the same person. On that view it was the Father who was born and who suffered.[^kelly-ecd] Tertullian's reply is one of the first careful statements of the doctrine of the [Trinity](/systematic-theology/trinity/). Praxeas, he jokes, did the devil two services at Rome: he drove out the Spirit and "crucified the Father."[^tertullian-praxeas]
+Around 213 he wrote against a man he calls Praxeas, who taught that Father and Son were one and the same person. On that view it was the Father who was born and who suffered.[^kelly-ecd] Tertullian's reply is one of the first careful statements of the doctrine of the Trinity. Praxeas, he jokes, did the devil two services at Rome: he drove out the Spirit and "crucified the Father."[^tertullian-praxeas]
 
 His terms became standard in the West. God is one *substantia* (substance) in three *personae* (persons), and he uses the word *trinitas* for the three together.[^karkkainen-god] Father, Son, and Spirit are three "not in substance, but in form," and yet "of one substance."[^tertullian-praxeas] He pictures them as root, tree, and fruit, or as spring, river, and stream.[^tertullian-praxeas]
 
@@ -50,7 +50,7 @@ Historians warn against reading later doctrine into his words. He thought of the
 
 ### Soul, sin, and baptism
 
-Tertullian taught that each soul comes from the parents along with the body, a view called *traducianism*. All souls were in a sense contained in Adam's.[^kelly-ecd] This helped to prepare the way for Augustine's teaching on original sin.[^odcc] Yet Tertullian did not draw the conclusion that babies should be baptized at once. In *On Baptism* he advises delay, above all for small children: "let them become Christians" when they are able to know Christ.[^tertullian-baptism] His protest is also evidence that some parents did bring small children for baptism.
+Tertullian taught that each soul comes from the parents along with the body, a view called *traducianism*. All souls were in a sense contained in Adam's.[^kelly-ecd] This helped to prepare the way for Augustine's teaching on [original sin](/systematic-theology/sin/).[^odcc] Yet Tertullian did not draw the conclusion that babies should be baptized at once. In *On Baptism* he advises delay, above all for small children: "let them become Christians" when they are able to know Christ.[^tertullian-baptism] His protest is also evidence that some parents did bring small children for [baptism](/systematic-theology/sacraments-and-ordinances/).
 
 ### Customs of the early church
 
@@ -60,13 +60,13 @@ Tertullian is a valuable witness to how Christians lived and worshiped. In *The 
 
 Tertullian told Christians to keep away from the games and the theater, from work that served idols, and from the army.[^odcc] As he grew older he became stricter. He condemned second marriages even after a husband or wife had died.[^tertullian-monogamy] When a bishop offered forgiveness to people who had committed adultery, he mocked him as a "bishop of bishops."[^tertullian-modesty]
 
-His words about women are often quoted against him. In a book on dress he tells women that each of them is an Eve and calls them "the devil's gateway."[^tertullian-apparel]
+His words about women are often quoted against him. In a book on dress he tells women that each of them is an [Eve](https://en.wikipedia.org/wiki/Eve "Eve on Wikipedia") and calls them "the devil's gateway."[^tertullian-apparel]
 
 ## Historical Context
 
-**North Africa.** Christianity in the region first comes into view in 180, when twelve believers from Scillium were executed for refusing to give up their faith. In 203 Perpetua, her slave Felicity, and others were condemned to die in the arena at Carthage. Some scholars think that Tertullian edited the account of their deaths.[^odcc]
+**[North Africa](https://en.wikipedia.org/wiki/North_Africa "North Africa on Wikipedia").** Christianity in the region first comes into view in 180, when twelve believers from Scillium were executed for refusing to give up their faith. In 203 Perpetua, her slave Felicity, and others were condemned to die in the arena at Carthage. Some scholars think that Tertullian edited the account of their deaths.[^odcc]
 
-**After Tertullian.** Cyprian, bishop of Carthage in the middle of the third century, read him constantly. Jerome reports that he would ask for the book with the words, "Give me the master."[^jerome-illustrious] Jerome himself blamed the envy and abuse of the Roman clergy for Tertullian's turn to Montanism.[^jerome-illustrious]
+**After Tertullian.** [Cyprian](https://en.wikipedia.org/wiki/Cyprian "Cyprian on Wikipedia"), bishop of Carthage in the middle of the third century, read him constantly. Jerome reports that he would ask for the book with the words, "Give me the master."[^jerome-illustrious] Jerome himself blamed the envy and abuse of the Roman clergy for Tertullian's turn to Montanism.[^jerome-illustrious]
 
 ## Key Scripture References
 

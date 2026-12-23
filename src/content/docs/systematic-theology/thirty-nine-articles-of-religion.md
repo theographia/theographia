@@ -6,7 +6,7 @@ id: "THG-0037"
 
 ## Quick Summary
 
-For most of three centuries, a man who wished to become a clergyman in the Church of England had to put his name to thirty-nine short statements of belief.[^schaff-creeds1-elizabethan][^odcc] They had grown out of the quarrels of the sixteenth century, and people have argued about what they mean ever since. The Thirty-Nine Articles of Religion set out where the Church of England stood on the questions that divided Western Christians at the Reformation. They were agreed in 1563 and took their final form in 1571, in the reign of Elizabeth I.[^odcc] They are not a creed, and they are not a full account of Christian teaching. Each article deals briefly with a disputed point.[^odcc] With the *Book of Common Prayer* and the services of ordination, they became one of the main historic standards of Anglican belief.[^ndt-davie]
+For most of three centuries, a man who wished to become a clergyman in the [Church of England](/denominations-and-traditions/anglican-communion/) had to put his name to thirty-nine short statements of belief.[^schaff-creeds1-elizabethan][^odcc] They had grown out of the quarrels of the sixteenth century, and people have argued about what they mean ever since. The Thirty-Nine Articles of Religion set out where the Church of England stood on the questions that divided [Western Christians](https://en.wikipedia.org/wiki/Western_Christianity "Western Christians on Wikipedia") at [the Reformation](/church-history/protestant-reformation/). They were agreed in 1563 and took their final form in 1571, in the reign of [Elizabeth I](https://en.wikipedia.org/wiki/Elizabeth_I "Elizabeth I on Wikipedia").[^odcc] They are not a creed, and they are not a full account of Christian teaching. Each article deals briefly with a disputed point.[^odcc] With the *Book of Common Prayer* and the services of ordination, they became one of the main historic standards of Anglican belief.[^ndt-davie]
 
 This article describes how the Articles came to be written, what they say, and how they have been understood. It builds on [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).
 
@@ -18,28 +18,28 @@ A creed, such as the Nicene Creed, is a short confession of faith that a congreg
 
 One common way to divide them is this:[^ndt-davie]
 
-- Articles 1–5: God, the Trinity, and Christ;
-- Articles 6–8: Scripture and the creeds;
-- Articles 9–18: sin and salvation;
-- Articles 19–21: the church and its authority;
+- Articles 1–5: [God](/systematic-theology/doctrine-of-god/), the [Trinity](/systematic-theology/trinity/), and Christ;
+- Articles 6–8: [Scripture](/systematic-theology/scripture-and-its-authority/) and the creeds;
+- Articles 9–18: [sin](/systematic-theology/sin/) and [salvation](/systematic-theology/salvation-soteriology/);
+- Articles 19–21: [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and its authority;
 - Articles 22–24: practices to be rejected;
-- Articles 25–31: the sacraments;
+- Articles 25–31: the [sacraments](/systematic-theology/sacraments-and-ordinances/);
 - Articles 32–36: the order of the church;
 - Articles 37–39: Christians and civil society.
 
 ### God and Christ
 
-The first five articles repeat the faith of the early councils. There is one God in three persons. The Son of God took human nature from Mary, so that two whole natures are joined in one person. He died, rose with his body, and will return as judge. The Holy Spirit proceeds from the Father and the Son.[^articles-1801] Here the Articles agree with Catholics and with other Protestants.
+The first five articles repeat the faith of the early councils. There is one God in three persons. The Son of God took [human nature](/systematic-theology/theological-anthropology/) from [Mary](https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus "Mary on Wikipedia"), so that two whole natures are joined in one person. He died, rose with his body, and will return as judge. The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father and the Son.[^articles-1801] Here the Articles agree with [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and with other [Protestants](/denominations-and-traditions/protestant-christianity/).
 
 ### Scripture and the creeds
 
-Article 6 says that Scripture "containeth all things necessary to salvation." Nothing that cannot be read there or proved from it may be required as an article of faith. The books of the Apocrypha are to be read "for example of life and instruction of manners," but not used to establish doctrine.[^articles-1801] See [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/). The creeds are to be believed because Scripture supports them.[^odcc]
+Article 6 says that Scripture "containeth all things necessary to salvation." Nothing that cannot be read there or proved from it may be required as an article of faith. The books of the [Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) are to be read "for example of life and instruction of manners," but not used to establish doctrine.[^articles-1801] See [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/). The creeds are to be believed because Scripture supports them.[^odcc]
 
 ### Sin, faith, and grace
 
-Human nature is deeply damaged by original sin, and no one can turn to God without grace (Articles 9 and 10). We are counted righteous before God only for the merit of Christ, through faith. The Articles call this teaching "very full of comfort" (Article 11). Good works cannot put away sins, but they grow necessarily out of a living faith (Article 12).[^articles-1801]
+Human nature is deeply damaged by original sin, and no one can turn to God without [grace](/systematic-theology/grace/) (Articles 9 and 10). We are counted righteous before God only for the merit of Christ, through faith. The Articles call this teaching "very full of comfort" (Article 11). Good works cannot put away sins, but they grow necessarily out of a living faith (Article 12).[^articles-1801]
 
-Article 17 speaks of predestination to life, which it calls a comfort to godly people and a danger to the "curious and carnal." It does not state that God predestines anyone to damnation.[^articles-1801] Calvinists and their opponents have both claimed it. The Oxford dictionary calls its ambiguity masterly.[^odcc]
+Article 17 speaks of [predestination](/systematic-theology/election-and-predestination/) to life, which it calls a comfort to godly people and a danger to the "curious and carnal." It does not state that God predestines anyone to damnation.[^articles-1801] [Calvinists](/denominations-and-traditions/reformed-christianity/) and their opponents have both claimed it. The [Oxford](https://en.wikipedia.org/wiki/Oxford "Oxford on Wikipedia") dictionary calls its ambiguity masterly.[^odcc]
 
 ### The church and its authority
 
@@ -49,7 +49,7 @@ The visible church is a congregation of faithful people in which the word of God
 
 The Articles call the sacraments "effectual signs of grace." Two were ordained by Christ in the gospel: baptism and the Lord's Supper. The other five rites that Catholics count as sacraments are placed in a different class (Article 25). The baptism of young children is to be kept (Article 27).[^articles-1801]
 
-Article 28 rejects transubstantiation. It says that the body of Christ is given and eaten "only after an heavenly and spiritual manner," and that it is received by faith. Article 29 adds that people without a living faith do not partake of Christ, although they eat the sign.[^articles-1801] The Oxford dictionary notes that Article 28 also shuts out the view, linked with Zwingli, that the Supper is only a sign. It can be read in terms of a real presence or of a presence known only to the one who receives it.[^odcc]
+Article 28 rejects transubstantiation. It says that the body of Christ is given and eaten "only after an heavenly and spiritual manner," and that it is received by faith. Article 29 adds that people without a living faith do not partake of Christ, although they eat the sign.[^articles-1801] The Oxford dictionary notes that Article 28 also shuts out the view, linked with [Zwingli](https://en.wikipedia.org/wiki/Huldrych_Zwingli "Zwingli on Wikipedia"), that the Supper is only a sign. It can be read in terms of a real presence or of a presence known only to the one who receives it.[^odcc]
 
 ### Ministers and worship
 
@@ -57,25 +57,25 @@ No one may preach publicly or give the sacraments without being lawfully called 
 
 ### What the Articles reject
 
-Some articles are aimed at Catholic teaching and practice. They reject purgatory, indulgences, the worship of images and relics, and prayer to the saints (Article 22), as well as services in a language that the people do not understand (Article 24). The cup is to be given to lay people (Article 30), and clergy may marry (Article 32). Article 31 calls "the sacrifices of Masses" "blasphemous fables."[^articles-1801]
+Some articles are aimed at Catholic teaching and practice. They reject [purgatory](/systematic-theology/purgatory/), indulgences, the worship of images and relics, and prayer to the saints (Article 22), as well as services in a language that the people do not understand (Article 24). The cup is to be given to lay people (Article 30), and clergy may marry (Article 32). Article 31 calls "the sacrifices of Masses" "blasphemous fables."[^articles-1801]
 
-Others are aimed at the Anabaptists, the radical wing of the Reformation. Christians do not have to hold their goods in common (Article 38), and they may take an oath before a judge (Article 39). The English text of Article 37 made the monarch the chief governor of the church in England. It denied that this gave the monarch the ministry of the word or the sacraments, and it rejected the jurisdiction of the pope.[^articles-1801]
+Others are aimed at the [Anabaptists](/denominations-and-traditions/anabaptist-traditions/), the radical wing of the Reformation. Christians do not have to hold their goods in common (Article 38), and they may take an oath before a judge (Article 39). The English text of Article 37 made the monarch the chief governor of the church in [England](https://en.wikipedia.org/wiki/England "England on Wikipedia"). It denied that this gave the monarch the ministry of the word or the sacraments, and it rejected the jurisdiction of the pope.[^articles-1801]
 
 The language is that of the sixteenth century. Catholics would not describe their own teaching in these terms. See [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/).
 
 ## Historical Context
 
-**Under Henry VIII and Edward VI.** After the break with Rome, Henry VIII's church issued several statements, from the Ten Articles of 1536 to the more Catholic Six Articles of 1539.[^odcc] In the reign of his son Edward VI, Archbishop Thomas Cranmer drew up the Forty-Two Articles, published in 1553, the year the king died.[^schaff-creeds1-edwardine] His sister Mary I then restored the Catholic Church.
+**Under [Henry VIII](https://en.wikipedia.org/wiki/Henry_VIII "Henry VIII on Wikipedia") and [Edward VI](https://en.wikipedia.org/wiki/Edward_VI "Edward VI on Wikipedia").** After the break with [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), Henry VIII's church issued several statements, from the Ten Articles of 1536 to the more Catholic Six Articles of 1539.[^odcc] In the reign of his son Edward VI, Archbishop [Thomas Cranmer](https://en.wikipedia.org/wiki/Thomas_Cranmer "Thomas Cranmer on Wikipedia") drew up the Forty-Two Articles, published in 1553, the year the king died.[^schaff-creeds1-edwardine] His sister [Mary I](https://en.wikipedia.org/wiki/Mary_I "Mary I on Wikipedia") then restored the Catholic Church.
 
-**Under Elizabeth I.** Archbishop Matthew Parker and other bishops revised Cranmer's text for the clergy's assembly, called Convocation, in 1563. They dropped seven articles and added four, and borrowed some wording from a Lutheran text, the Confession of Württemberg.[^schaff-creeds1-elizabethan][^schaff-creeds1-interpretation] Two changes made before printing are put down to the queen herself. The clause on the church's authority was added to Article 20, and Article 29 was left out, probably so as not to offend the Lutheran princes of Germany. The article was put back in 1571.[^odcc] In that year Parliament required the clergy to subscribe, that is, to sign.[^schaff-creeds1-elizabethan]
+**Under Elizabeth I.** Archbishop Matthew Parker and other bishops revised Cranmer's text for the clergy's assembly, called Convocation, in 1563. They dropped seven articles and added four, and borrowed some wording from a [Lutheran](/denominations-and-traditions/lutheran-christianity/) text, the Confession of Württemberg.[^schaff-creeds1-elizabethan][^schaff-creeds1-interpretation] Two changes made before printing are put down to the queen herself. The clause on the church's authority was added to Article 20, and Article 29 was left out, probably so as not to offend the Lutheran princes of [Germany](https://en.wikipedia.org/wiki/Germany "Germany on Wikipedia"). The article was put back in 1571.[^odcc] In that year [Parliament](https://en.wikipedia.org/wiki/Parliament_of_the_United_Kingdom "Parliament on Wikipedia") required the clergy to subscribe, that is, to sign.[^schaff-creeds1-elizabethan]
 
-**Lutheran or Reformed?** The Articles draw on more than one source. J. I. Packer called them deliberately eclectic: Augustine's teaching on sin, Lutheran teaching on justification, and Swiss teaching on the sacraments.[^ndt-davie] MacCulloch places them firmly in the Reformed family.[^macculloch-history] See [English Reformation](/church-history/english-reformation/) and [Reformed Christianity](/denominations-and-traditions/reformed-christianity/).
+**Lutheran or Reformed?** The Articles draw on more than one source. [J. I. Packer](https://en.wikipedia.org/wiki/J._I._Packer "J. I. Packer on Wikipedia") called them deliberately eclectic: Augustine's teaching on sin, Lutheran teaching on [justification](/systematic-theology/justification/), and Swiss teaching on the sacraments.[^ndt-davie] MacCulloch places them firmly in the Reformed family.[^macculloch-history] See [English Reformation](/church-history/english-reformation/) and [Reformed Christianity](/denominations-and-traditions/reformed-christianity/).
 
-**Arguments about meaning.** In 1628 Charles I had a declaration printed with the Articles. It told the clergy to take them in their "literal and grammatical sense" and to stop disputing about predestination. Calvinists in Parliament protested.[^schaff-creeds1-elizabethan]
+**Arguments about meaning.** In 1628 [Charles I](https://en.wikipedia.org/wiki/Charles_I_of_England "Charles I on Wikipedia") had a declaration printed with the Articles. It told the clergy to take them in their "literal and grammatical sense" and to stop disputing about predestination. Calvinists in Parliament protested.[^schaff-creeds1-elizabethan]
 
-In 1841 John Henry Newman, then an Anglican priest, argued in *Tract 90* that the Articles could be signed by people who aimed at being "catholic in heart and doctrine."[^newman-tract90] He held that they were not directed against the teachings that marked out the church of Rome. The tract caused an uproar, and his bishop asked for the series to stop.[^macculloch-history][^odcc] Newman later became a Catholic.
+In 1841 [John Henry Newman](https://en.wikipedia.org/wiki/John_Henry_Newman "John Henry Newman on Wikipedia"), then an Anglican priest, argued in *Tract 90* that the Articles could be signed by people who aimed at being "catholic in heart and doctrine."[^newman-tract90] He held that they were not directed against the teachings that marked out the church of Rome. The tract caused an uproar, and his bishop asked for the series to stop.[^macculloch-history][^odcc] Newman later became a Catholic.
 
-**Beyond England.** The Episcopal Church in the United States adopted a revised text in 1801. It left out the Athanasian Creed and the article on general councils, and it rewrote the article on civil government for a country with no king.[^articles-1801] John Wesley prepared a shorter set of articles for the Methodists of America, who adopted them in 1784.[^olson-handbook]
+**Beyond England.** The [Episcopal Church](https://en.wikipedia.org/wiki/Episcopal_Church_%28United_States%29 "Episcopal Church on Wikipedia") in the United States adopted a revised text in 1801. It left out the [Athanasian Creed](https://en.wikipedia.org/wiki/Athanasian_Creed "Athanasian Creed on Wikipedia") and the article on [general councils](/church-history/ecumenical-councils/), and it rewrote the article on civil government for a country with no king.[^articles-1801] [John Wesley](/historical-figures-and-councils/john-wesley/) prepared a shorter set of articles for the [Methodists](/denominations-and-traditions/wesleyan-and-methodist-traditions/) of America, who adopted them in 1784.[^olson-handbook]
 
 ## Key Scripture References
 
