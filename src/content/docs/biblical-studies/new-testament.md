@@ -16,7 +16,7 @@ The New Testament is studied as a theological witness and as a body of ancient l
 
 ### Language and text
 
-The New Testament was written in Koine Greek, the common Greek of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), Syriac, Coptic, and other languages, and in quotations by early Christian writers. The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Bruce Metzger's *The Text of the New Testament* is a standard account.[^metzger-text]
+The New Testament was written in Koine Greek, the common Greek of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") in the Roman period. Its text survives in thousands of Greek manuscripts, in early translations into [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), Syriac, and other languages, and in quotations by early Christian writers.[^brown-nt] The process of comparing these witnesses to establish the text is treated in the article on [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/). Raymond Brown's *An Introduction to the New Testament* gives a short account of the manuscripts, versions, and printed editions.[^brown-nt]
 
 ### Contents
 
@@ -73,9 +73,9 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 
 ## Historical Context
 
-**The world of the New Testament.** The writings arose in the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia"), in the Jewish communities of [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia") and [Galilee](https://en.wikipedia.org/wiki/Galilee "Galilee on Wikipedia") and in cities of the Mediterranean world where Jews and gentiles (non-Jews) lived together. The first followers of Jesus were Jews, and the early church grew quickly beyond that setting.[^chadwick-early]
+**The world of the New Testament.** The writings arose in the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia"), in the Jewish communities of [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia") and [Galilee](https://en.wikipedia.org/wiki/Galilee "Galilee on Wikipedia") and in cities of the Mediterranean world where Jews and gentiles (non-Jews) lived together. The first followers of Jesus were Jews, and by the end of the first century Gentile Christians outnumbered Jewish Christians.[^brown-nt]
 
-**Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were circulated widely early, as the letter of Paul to the Colossians shows.[^chadwick-early][^metzger-canon]
+**Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were exchanged among neighboring churches early, as the letter of Paul to the Colossians shows.[^brown-nt][^metzger-canon]
 
 **Gathering of the collection.** Over the second to fourth centuries, the church recognized a group of writings as authoritative, and a list of twenty-seven books became standard. This process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). The New Testament writers themselves began this process; the second letter of Peter, for example, refers to Paul's letters alongside "the rest of the Scriptures":
 
@@ -83,7 +83,7 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 >
 > 2 Peter 3:15-16 (BSB)
 
-**Transmission and study.** The books were copied by hand for centuries and translated into many languages. Since the [Renaissance](https://en.wikipedia.org/wiki/Renaissance "Renaissance on Wikipedia"), printed editions, critical study, and the discovery of early manuscripts have changed the way the text is established and read.[^metzger-text]
+**Transmission and study.** The books were copied by hand for centuries and translated into many languages. Since the [Renaissance](https://en.wikipedia.org/wiki/Renaissance "Renaissance on Wikipedia"), printed editions, critical study, and the discovery of early manuscripts have changed the way the text is established and read.[^brown-nt]
 
 ## Key Scripture References
 
@@ -112,9 +112,8 @@ Christians and scholars agree that the New Testament is a collection of twenty-s
 
 **Text, canon, and history**
 
-- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 - Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford: Oxford University Press, 1997.
-- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
 
 **Reading the New Testament**
@@ -127,8 +126,7 @@ Christians and scholars agree that the New Testament is a collection of twenty-s
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^metzger-text]: Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. Oxford University Press, 2005.
-[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. Doubleday, 1997.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
 [^bibleodyssey-synoptic]: Bible Odyssey (Society of Biblical Literature). [*Did the Authors of the Canonical Gospels Know Each Other?*](https://www.bibleodyssey.org/articles/did-the-authors-of-the-canonical-gospels-know-each-other/).
 [^bibleodyssey-nt-religious-text]: Bible Odyssey (Society of Biblical Literature). [*In What Ways Is the New Testament a "Religious Text"?*](https://www.bibleodyssey.org/articles/in-what-ways-is-the-new-testament-a-religious-text/).
