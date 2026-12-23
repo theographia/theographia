@@ -34,7 +34,7 @@ The Catholic Church (Catholicism), the Orthodox churches, and other episcopal ch
 
 Ignatius wrote against teachers who said that Christ only seemed to be born, suffer, and die, a position later called docetism. He insists that Christ truly took flesh, truly suffered, and truly rose, and he ties this confession to the Eucharist: the bread and cup are the flesh and blood of the crucified and risen Lord, given for the healing and immortality of believers. In his letter to the Ephesians he calls the Eucharist "the medicine of immortality," and in Smyrnaeans he says that those who deny the reality of Christ's flesh and passion stay away from the Eucharist.[^anf1][^kelly-ecd][^pelikan-ct1]
 
-His language resembles that of the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia"), in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
+His language resembles that of the [Gospel of John](/biblical-studies/gospel-of-john/), in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > So Jesus said to them, “Truly, truly, I tell you, unless you eat the flesh and drink the blood of the Son of Man, you have no life in you. Whoever eats My flesh and drinks My blood has eternal life, and I will raise him up at the last day. For My flesh is real food, and My blood is real drink. Whoever eats My flesh and drinks My blood remains in Me, and I in him.
 >

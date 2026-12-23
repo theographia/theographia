@@ -62,7 +62,7 @@ Two texts are cited against a strong claim of clarity, or at least as needing to
 >
 > 2 Peter 3:15-16 (BSB)
 
-Both texts are cited in this debate as showing that readers may need help. Defenders of clarity note that the official was reading a single prophecy, that the letter of [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") says only that "some parts" of the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) are hard, and that those who distort them are "ignorant and unstable." On their reading this fits the doctrine: clarity concerns the necessary matters, and careless readers can go wrong.
+Both texts are cited in this debate as showing that readers may need help. Defenders of clarity note that the official was reading a single prophecy, that the letter of [Peter](/historical-figures-and-councils/peter-the-apostle/) says only that "some parts" of the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) are hard, and that those who distort them are "ignorant and unstable." On their reading this fits the doctrine: clarity concerns the necessary matters, and careless readers can go wrong.
 
 ### The Catholic position in its own terms
 

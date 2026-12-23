@@ -6511,5 +6511,204 @@
 		"url": "https://www.pbs.org/wgbh/nova/article/moses-exodus/",
 		"expect": "mnemohistory",
 		"note": "Interview read in part: Canaanites in Egypt, no direct evidence, collective memory. Read 2026-12-23."
+	},
+	{
+		"id": "clement-1",
+		"kind": "online",
+		"who": "Clement of Rome",
+		"title": "First Letter to the Corinthians (1 Clement), at New Advent",
+		"url": "https://www.newadvent.org/fathers/1010.htm",
+		"expect": "numerous labours",
+		"note": "Chapter 5 read. Read 2026-12-23."
+	},
+	{
+		"id": "ignatius-romans",
+		"kind": "online",
+		"who": "Ignatius of Antioch",
+		"title": "Letter to the Romans, at New Advent",
+		"url": "https://www.newadvent.org/fathers/0107.htm",
+		"expect": "issue commandments unto you",
+		"note": "Chapter 4 read. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-ch2",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History, book 2 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/250102.htm",
+		"expect": "trophies of the apostles",
+		"note": "Chapter 25 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-ch3",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History, book 3 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/250103.htm",
+		"expect": "head-downwards",
+		"note": "Chapters 1 and 39 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-ch6",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History, book 6 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/250106.htm",
+		"expect": "composed a spiritual Gospel",
+		"note": "Chapter 14 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-ah3-1",
+		"kind": "online",
+		"who": "Irenaeus of Lyon",
+		"title": "Against Heresies, book 3, chapter 1 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103301.htm",
+		"expect": "leaned upon His breast",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "chrysostom-matthew-54",
+		"kind": "online",
+		"who": "John Chrysostom",
+		"title": "Homily 54 on Matthew (New Advent)",
+		"url": "https://www.newadvent.org/fathers/200154.htm",
+		"expect": "faith of his confession",
+		"note": "Passage on Matthew 16:18 read. Read 2026-12-23."
+	},
+	{
+		"id": "augustine-tractate-124",
+		"kind": "online",
+		"who": "Augustine",
+		"title": "Tractates on the Gospel of John, tractate 124 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/1701124.htm",
+		"expect": "not derived from Peter",
+		"note": "Passage on the rock read. Read 2026-12-23."
+	},
+	{
+		"id": "acts-of-peter",
+		"kind": "online",
+		"who": "James, M. R., trans.",
+		"title": "The Acts of Peter (Early Christian Writings)",
+		"url": "http://www.earlychristianwritings.com/text/actspeter.html",
+		"expect": "crucified again",
+		"note": "Sections 35 to 38 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-peter",
+		"kind": "online",
+		"who": "Dilley, Paul",
+		"title": "Peter (Bible Odyssey, Society of Biblical Literature)",
+		"url": "https://www.bibleodyssey.org/articles/peter/",
+		"expect": "frequently contradictory claims",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-john",
+		"kind": "online",
+		"who": "McGrath, James F.",
+		"title": "Gospel of John (Bible Odyssey, Society of Biblical Literature)",
+		"url": "https://www.bibleodyssey.org/articles/gospel-of-john/",
+		"expect": "Jewish mystical work",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "pastor-aeternus",
+		"kind": "online",
+		"who": "First Vatican Council",
+		"title": "Pastor Aeternus (Dogmatic Constitution on the Church of Christ, 1870; Papal Encyclicals Online)",
+		"url": "https://www.papalencyclicals.net/councils/ecum20.htm",
+		"expect": "primacy of jurisdiction over the whole church",
+		"note": "Chapter 1 read in part. Same page as Dei Filius. Read 2026-12-23."
+	},
+	{
+		"id": "ut-unum-sint",
+		"kind": "online",
+		"who": "John Paul II",
+		"title": "Ut Unum Sint (encyclical letter, 1995)",
+		"url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25051995_ut-unum-sint.html",
+		"expect": "open to a new situation",
+		"note": "Section 95 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "ravenna-2007",
+		"kind": "online",
+		"who": "Joint International Commission for the Theological Dialogue between the Roman Catholic Church and the Orthodox Church",
+		"title": "Ecclesiological and Canonical Consequences of the Sacramental Nature of the Church (Ravenna, 2007)",
+		"url": "http://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese.html",
+		"expect": "presides in love",
+		"note": "Sections 41 to 44 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "bookofconcord-treatise",
+		"kind": "online",
+		"who": "Melanchthon, Philip",
+		"title": "Treatise on the Power and Primacy of the Pope (BookOfConcord.org)",
+		"url": "https://bookofconcord.org/power-and-primacy/",
+		"expect": "representative of the entire assembly of apostles",
+		"note": "Sections 22 and 23 read. Read 2026-12-23."
+	},
+	{
+		"id": "cathen-anselm",
+		"kind": "online",
+		"who": "Kent, William",
+		"title": "St. Anselm (Catholic Encyclopedia, vol. 1, 1907)",
+		"url": "https://www.newadvent.org/cathen/01546a.htm",
+		"expect": "pastoral staff",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "sep-anselm",
+		"kind": "online",
+		"who": "Williams, Thomas",
+		"title": "Anselm of Canterbury (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/entries/anselm/",
+		"expect": "faith seeking understanding",
+		"note": "Sections 1, 2 and 4 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "sep-ontological",
+		"kind": "online",
+		"who": "Oppy, Graham, et al.",
+		"title": "Ontological Arguments (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/entries/ontological-arguments/",
+		"expect": "Gaunilo",
+		"note": "Introduction and section 1 read. Read 2026-12-23."
+	},
+	{
+		"id": "anselm-monologium",
+		"kind": "online",
+		"who": "Anselm of Canterbury",
+		"title": "Monologium (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook)",
+		"url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+		"expect": "cogency of reason",
+		"note": "Preface read. Read 2026-12-23."
+	},
+	{
+		"id": "anselm-cur-deus-homo",
+		"kind": "online",
+		"who": "Anselm of Canterbury",
+		"title": "Cur Deus Homo (trans. Sidney Norton Deane; Fordham Internet Medieval Sourcebook)",
+		"url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+		"expect": "to sin is nothing else than not to render to God his due",
+		"note": "Preface; book 1, chapters 1, 7, 11 and 21; book 2, chapter 6 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-history5",
+		"kind": "online",
+		"who": "Schaff, Philip, and David S. Schaff",
+		"title": "History of the Christian Church, vol. 5: The Middle Ages, 1049-1294 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc5.html",
+		"expect": "Middle Ages",
+		"note": "Sections 23, 24 and 98 read. Public-domain history; dated in places. Read 2026-12-23."
+	},
+	{
+		"id": "pelikan-ct3",
+		"kind": "book",
+		"who": "Pelikan, Jaroslav",
+		"title": "The Growth of Medieval Theology (600-1300)",
+		"publisher": "University of Chicago Press",
+		"year": "1978",
+		"isbn": "9780226653747",
+		"note": "Passages on Anselm read 2026-12-23. In Jonathan's Calibre library."
 	}
 ]

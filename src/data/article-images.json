@@ -775,5 +775,26 @@
 		"credit": "Domenico Quaglio II; Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/121571"
+	},
+	"THG-0599": {
+		"file": "thg-0599.jpg",
+		"caption": "Saint Peter Repentant by Georges de La Tour (1645). The rooster recalls the night when Peter denied Jesus.",
+		"credit": "Georges de La Tour; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1951.454"
+	},
+	"THG-0434": {
+		"file": "thg-0434.jpg",
+		"caption": "The first page of John in a Greek Gospel book with commentary, made between about 1000 and 1100.",
+		"credit": "Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1942.152.324.a"
+	},
+	"THG-0640": {
+		"file": "thg-0640.jpg",
+		"caption": "The bishop's staff is pressed into Anselm's hands in 1093. Print by Reinier Vinkeles, about 1800.",
+		"credit": "Reinier Vinkeles; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200388115"
 	}
 }

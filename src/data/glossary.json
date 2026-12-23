@@ -2361,7 +2361,7 @@
 	{
 		"term": "Paraclete",
 		"definition": "The Greek word parakletos, used of the Holy Spirit in John 14 to 16 and of Jesus in 1 John 2:1. It is translated Advocate, Helper or Comforter, and means one called alongside to help or speak for another.",
-		"article": "Pneumatology (Doctrine of the Holy Spirit)",
+		"article": "Gospel of John",
 		"match": [
 			"paraclete",
 			"parakletos"
@@ -2729,7 +2729,7 @@
 	{
 		"term": "Ontological argument",
 		"definition": "An argument for God's existence from the idea of God alone. Anselm of Canterbury argued that God, as that than which nothing greater can be thought, must exist in reality and not only in thought. Philosophers have disputed it ever since.",
-		"article": "Natural Theology",
+		"article": "Anselm of Canterbury",
 		"match": [
 			"ontological argument",
 			"ontological arguments"
@@ -3669,7 +3669,7 @@
 	{
 		"term": "Johannine signs",
 		"definition": "In John's Gospel, the miracles of Jesus are called signs: acts that point beyond themselves to who Jesus is and call for belief. John selects and arranges them for that purpose, culminating in the raising of Lazarus.",
-		"article": "The Four Gospels",
+		"article": "Gospel of John",
 		"match": [
 			"Johannine signs"
 		]
@@ -8770,6 +8770,58 @@
 		"article": "Irenaeus of Lyons",
 		"match": [
 			"gnosis"
+		]
+	},
+	{
+		"term": "Investiture",
+		"definition": "The giving of an office through its signs, such as a bishop's ring and staff. In the eleventh and twelfth centuries popes and kings fought over whether rulers could invest bishops.",
+		"article": "Anselm of Canterbury",
+		"match": [
+			"investiture",
+			"lay investiture"
+		]
+	},
+	{
+		"term": "Homage",
+		"definition": "In the Middle Ages, the public act by which a person promised loyalty and service to a lord from whom he held land.",
+		"article": "Anselm of Canterbury",
+		"match": [
+			"homage"
+		]
+	},
+	{
+		"term": "Beloved Disciple",
+		"definition": "The unnamed follower called \"the disciple whom Jesus loved\" in the Gospel of John. Tradition says that he was John, the son of Zebedee, and scholars have proposed other answers.",
+		"article": "Gospel of John",
+		"match": [
+			"Beloved Disciple"
+		]
+	},
+	{
+		"term": "Transfiguration",
+		"definition": "The event in which Jesus's appearance shone with divine glory on a mountain in the sight of Peter, James, and John.",
+		"article": "Peter the Apostle",
+		"match": [
+			"transfiguration",
+			"Transfiguration"
+		]
+	},
+	{
+		"term": "Sanhedrin",
+		"definition": "The Jewish high council and court in Jerusalem in the time of Jesus.",
+		"article": "Acts of the Apostles",
+		"match": [
+			"Sanhedrin"
+		]
+	},
+	{
+		"term": "Power of the keys",
+		"definition": "The authority named in Matthew 16:19, where Jesus gives Peter the keys of the kingdom. Churches differ on what it covers and who holds it.",
+		"article": "Peter the Apostle",
+		"varies": true,
+		"match": [
+			"power of the keys",
+			"keys of the kingdom"
 		]
 	}
 ]

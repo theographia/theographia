@@ -414,5 +414,20 @@
   "/historical-figures-and-councils/karl-barth/",
   "\\s+(?:Ehrman)"
  ],
- "Karl Barth": "/historical-figures-and-councils/karl-barth/"
+ "Karl Barth": "/historical-figures-and-councils/karl-barth/",
+ "Peter": [
+  "/historical-figures-and-councils/peter-the-apostle/",
+  "\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d|\\s+the\\b|\\s+[A-Z]\\w+|'s Basilica|\\.",
+  "(?:\\d|First|Second|Acts of|Gospel of|Apocalypse of|Letters? of|Basilica of|her son|son) $"
+ ],
+ "Simon Peter": "/historical-figures-and-councils/peter-the-apostle/",
+ "the apostle Peter": "/historical-figures-and-councils/peter-the-apostle/",
+ "Apostle Peter": "/historical-figures-and-councils/peter-the-apostle/",
+ "Anselm": [
+  "/historical-figures-and-councils/anselm-of-canterbury/",
+  "\\s+of\\s+(?!Canterbury)"
+ ],
+ "John's Gospel": "/biblical-studies/gospel-of-john/",
+ "Fourth Gospel": "/biblical-studies/gospel-of-john/",
+ "fourth Gospel": "/biblical-studies/gospel-of-john/"
 }

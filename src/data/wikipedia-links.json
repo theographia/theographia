@@ -9207,5 +9207,109 @@
   "priority": 1,
   "planned": "THG-0611",
   "checked": "2026-12-22"
+ },
+ "Capernaum": {
+  "title": "Capernaum",
+  "priority": 1
+ },
+ "Zebedee": {
+  "title": "Zebedee",
+  "priority": 1
+ },
+ "Caesarea Philippi": {
+  "title": "Caesarea Philippi",
+  "priority": 1
+ },
+ "Gethsemane": {
+  "title": "Gethsemane",
+  "priority": 1
+ },
+ "Jairus": {
+  "title": "Raising of Jairus' daughter",
+  "priority": 1
+ },
+ "Aosta": {
+  "title": "Aosta",
+  "priority": 1
+ },
+ "Lanfranc": {
+  "title": "Lanfranc",
+  "priority": 1
+ },
+ "William II": {
+  "title": "William II of England",
+  "priority": 1
+ },
+ "Eadmer": {
+  "title": "Eadmer",
+  "priority": 1
+ },
+ "Norman Malcolm": {
+  "title": "Norman Malcolm",
+  "priority": 1
+ },
+ "Charles Hartshorne": {
+  "title": "Charles Hartshorne",
+  "priority": 1
+ },
+ "Gaunilo": {
+  "title": "Gaunilo of Marmoutiers",
+  "priority": 1
+ },
+ "Council of Bari": {
+  "title": "Council of Bari",
+  "priority": 1
+ },
+ "Normandy": {
+  "title": "Normandy",
+  "priority": 1
+ },
+ "Burgundy": {
+  "title": "Burgundy",
+  "priority": 1
+ },
+ "Dionysius of Corinth": {
+  "title": "Dionysius of Corinth",
+  "priority": 1
+ },
+ "Heracleon": {
+  "title": "Heracleon",
+  "priority": 1
+ },
+ "Epiphanius": {
+  "title": "Epiphanius of Salamis",
+  "priority": 1
+ },
+ "John the Presbyter": {
+  "title": "John the Presbyter",
+  "priority": 1
+ },
+ "Cana": {
+  "title": "Cana",
+  "priority": 1
+ },
+ "St. Peter's Basilica": {
+  "title": "St. Peter's Basilica",
+  "priority": 1
+ },
+ "P52": {
+  "title": "Rylands Library Papyrus P52",
+  "priority": 1
+ },
+ "J. Denny Weaver": {
+  "title": "J. Denny Weaver",
+  "priority": 1
+ },
+ "Henry I": {
+  "title": "Henry I of England",
+  "priority": 1
+ },
+ "Silvanus": {
+  "title": "Silas",
+  "priority": 1
+ },
+ "James McGrath": {
+  "title": "James F. McGrath",
+  "priority": 1
  }
 }
