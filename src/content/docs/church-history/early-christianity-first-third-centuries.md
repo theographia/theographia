@@ -12,7 +12,7 @@ In its first three centuries, [Christianity](/church-history/history-of-christia
 
 Our knowledge of this period rests on the New Testament, on the writings of early Christian authors, on the reports of non-Christian writers, and on inscriptions, buildings, and other physical remains. The evidence is uneven, and many questions about the earliest decades are debated. Historians also differ about how much diversity there was in the early church and how the church's later teaching relates to it.
 
-This article gives an outline of the period and notes the main points of discussion. It builds on History of Christianity, and it is followed by further articles on later periods of church history, which are planned.
+This article gives an outline of the period and notes the main points of discussion. It builds on History of Christianity.
 
 ## Core Concepts
 
@@ -40,6 +40,8 @@ The first believers continued to take part in the life of [Judaism](https://en.w
 >
 > Acts 15:28-29 (BSB)
 
+Paul's own account in Galatians 2 shows that tension over the law continued, for he describes a dispute at [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") over whether Jewish and gentile believers could eat together.[^chc1]
+
 [Paul's letters](/biblical-studies/pauline-letters/) present the unity of Jews and gentiles in Christ as central to the gospel:
 
 > There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus.
@@ -56,23 +58,23 @@ Early Christians met in homes and later in buildings set aside for worship. Thei
 >
 > 1 Corinthians 11:23-26 (BSB)
 
-Traditions differ about how the Lord's Supper was understood and celebrated in this period and what it means. Early writers also describe Sunday as the day of worship, instruction of converts before baptism, care for the poor, and ethical standards that set Christians apart in their cities.[^chc1]
+Traditions differ about how the Lord's Supper was understood and celebrated in this period and what it means. Early writers also describe Sunday as the day of worship, instruction of converts before baptism, care for the poor, and ethical standards that set Christians apart in their cities.[^chc1][^macculloch-history]
 
 ### Organization and leadership
 
-The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons, and this pattern spread widely over the following decades. Historians differ about how quickly and uniformly this development occurred in different regions. [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.[^chadwick-early][^chc1]
+The New Testament mentions apostles, prophets, teachers, elders (presbyters), overseers (bishops), and deacons. By the early second century, in some places, a single bishop presided over each church with elders and deacons. The letters of Ignatius are the earliest clear evidence for this pattern, and it had become very widespread by the end of the second century. Historians differ about how quickly and uniformly this development occurred in different regions.[^chc1][^macculloch-history] [Catholic](/denominations-and-traditions/catholic-church-catholicism/), Orthodox, and some [Protestant](/denominations-and-traditions/protestant-christianity/) churches hold that the office of bishop continues the ministry of the apostles, and other Protestant churches hold that the New Testament does not require this form of government. The article on [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/) treats the question.
 
 ### Christians and the Roman Empire
 
-Christians were often regarded with suspicion because they refused to take part in the worship of the gods and the emperor, and they were sometimes subject to local hostility and legal action. Some emperors ordered persecutions, and the third century saw empire-wide measures against Christians. Many Christians were killed for their faith and were honored as martyrs. Historians differ on how widespread and constant persecution was before the fourth century, and on the numbers affected, though they agree that Christians lived under real risk in many places and times.[^chadwick-early]
+Christians were often regarded with suspicion because they refused to take part in the worship of the gods and the emperor, and they were sometimes subject to local hostility and legal action. Before 250 persecution was mostly local and occasional, and some of those killed were honored as martyrs. In 249-250 the emperor Decius ordered everyone in the empire to sacrifice to the gods. Christians who refused were punished, but many others gave way, and the churches then argued over whether and how to readmit them. Historians differ on how widespread and constant persecution was before the fourth century, and on the numbers affected, though they agree that Christians lived under real risk in many places and times.[^chc1][^macculloch-history]
 
 ### Teaching, dissent, and the rule of faith
 
-From the beginning, Christians disagreed about the right understanding of Jesus and the gospel. In the second century, several movements and teachers were opposed by leaders of the main churches. These included [Marcion](https://en.wikipedia.org/wiki/Marcion_of_Sinope "Marcion on Wikipedia"), who rejected the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and parts of the New, various teachers commonly called Gnostic, who taught a secret knowledge and often a sharp division between the spiritual and material worlds, and the movement of [Montanus](https://en.wikipedia.org/wiki/Montanus "Montanus on Wikipedia"), which stressed new prophecy. The main churches responded by appealing to the teaching received from the apostles, expressed in a summary called the *rule of faith*, to the Scriptures, and to the succession of teachers in the churches. Scholars debate how to describe this period, with some stressing early diversity and others stressing early continuity. Both emphases appear in the sources, and modern descriptions use terms such as "orthodoxy" and "heresy" with care.[^kelly-ecd][^pelikan-ct1]
+From the beginning, Christians disagreed about the right understanding of Jesus and the gospel. In the second century, several movements and teachers were opposed by leaders of the main churches. These included [Marcion](https://en.wikipedia.org/wiki/Marcion_of_Sinope "Marcion on Wikipedia"), who rejected the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and parts of the New, various teachers commonly called Gnostic, who taught a secret knowledge and often a sharp division between the spiritual and material worlds, and the movement of [Montanus](https://en.wikipedia.org/wiki/Montanus "Montanus on Wikipedia"), which stressed new prophecy. The main churches responded by appealing to the teaching received from the apostles, expressed in a summary called the *rule of faith*, whose wording was not fixed, to the Scriptures, and to the succession of bishops in churches founded by the apostles.[^kelly-ecd][^pelikan-ct1] Scholars debate how to describe this period. Walter Bauer argued in 1934 against the assumption that orthodoxy always came before heresy, and others have since qualified his account. Modern descriptions use the terms "orthodoxy" and "heresy" with care.[^chc1]
 
 ### Writers and thinkers
 
-Christian writers in this period addressed both the church and the wider world. The *apologists*, such as [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia"), defended Christianity against charges and sought to show its reasonableness. [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") of Lyon wrote against Gnostic teaching and set out a unified account of [salvation](/systematic-theology/salvation-soteriology/) from [creation](/systematic-theology/creation/) to redemption. [Tertullian](https://en.wikipedia.org/wiki/Tertullian "Tertullian on Wikipedia") of Carthage wrote in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") on many topics, and Clement and [Origen](https://en.wikipedia.org/wiki/Origen "Origen on Wikipedia") of Alexandria combined Christian teaching with philosophy and careful study of Scripture. [Cyprian of Carthage](https://en.wikipedia.org/wiki/Cyprian "Cyprian of Carthage on Wikipedia") wrote on the unity of the church and the role of bishops. Their works are among the foundations of later [theology](/systematic-theology/christian-theology/).[^chadwick-early]
+Christian writers in this period addressed both the church and the wider world. The *apologists*, such as [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia"), defended Christianity against charges and sought to show its reasonableness. [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") of [Lyon](https://en.wikipedia.org/wiki/Lyon "Lyon on Wikipedia") wrote against Gnostic teaching and set out a unified account of [salvation](/systematic-theology/salvation-soteriology/) from [creation](/systematic-theology/creation/) to redemption. [Tertullian](https://en.wikipedia.org/wiki/Tertullian "Tertullian on Wikipedia") of [Carthage](https://en.wikipedia.org/wiki/Ancient_Carthage "Carthage on Wikipedia") wrote in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") on many topics, and Clement and [Origen](https://en.wikipedia.org/wiki/Origen "Origen on Wikipedia") of [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") combined Christian teaching with philosophy and careful study of Scripture. [Cyprian of Carthage](https://en.wikipedia.org/wiki/Cyprian "Cyprian of Carthage on Wikipedia") wrote on the unity of the church and the role of bishops. Their works are among the foundations of later [theology](/systematic-theology/christian-theology/).[^macculloch-history][^chc1]
 
 ### Scripture and canon
 
@@ -88,11 +90,11 @@ During these centuries, Christians read the Jewish Scriptures in Greek and gathe
 
 ## Historical Context
 
-**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia"), [Samaria](https://en.wikipedia.org/wiki/Samaria "Samaria on Wikipedia"), [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia"), [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia"), [Greece](https://en.wikipedia.org/wiki/Greece "Greece on Wikipedia"), and [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^gonzalez-sc1][^chc1]
+**The first generation (about AD 30-70).** The movement began in Jerusalem and spread to [Judea](https://en.wikipedia.org/wiki/Judea "Judea on Wikipedia"), [Samaria](https://en.wikipedia.org/wiki/Samaria "Samaria on Wikipedia"), [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia"), [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia"), [Greece](https://en.wikipedia.org/wiki/Greece "Greece on Wikipedia"), and [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). Paul's letters, written in the middle of the first century, are the earliest Christian writings preserved. The destruction of Jerusalem and its temple in the year 70 was a turning point for Jews and Christians alike.[^chc1]
 
-**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and [Polycarp](https://en.wikipedia.org/wiki/Polycarp "Polycarp on Wikipedia") gave guidance on unity and teaching, and Christianity spread into [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), [North Africa](https://en.wikipedia.org/wiki/North_Africa "North Africa on Wikipedia"), [Gaul](https://en.wikipedia.org/wiki/Gaul "Gaul on Wikipedia"), and the East.[^chadwick-early][^gonzalez-sc1]
+**The later first and second centuries.** Gospels and other writings were composed and circulated, and the church faced the loss of the first generation of apostles. Writers such as Ignatius and [Polycarp](https://en.wikipedia.org/wiki/Polycarp "Polycarp on Wikipedia") gave guidance on unity and teaching, and Christianity spread into [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), [North Africa](https://en.wikipedia.org/wiki/North_Africa "North Africa on Wikipedia"), [Gaul](https://en.wikipedia.org/wiki/Gaul "Gaul on Wikipedia"), and the East.[^chc1]
 
-**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced empire-wide persecution under emperors such as [Decius](https://en.wikipedia.org/wiki/Decius "Decius on Wikipedia") and [Valerian](https://en.wikipedia.org/wiki/Valerian_%28emperor%29 "Valerian on Wikipedia"), which was followed by a period of relative peace. The Christian community entered the fourth century as a significant presence in the Roman world.[^chadwick-early][^gonzalez-sc1]
+**The third century.** The church grew in numbers and in social range, and it developed larger organizations, as well as theology and biblical scholarship. It also faced pressure across the whole empire under [Decius](https://en.wikipedia.org/wiki/Decius "Decius on Wikipedia") and [Valerian](https://en.wikipedia.org/wiki/Valerian_%28emperor%29 "Valerian on Wikipedia"), which was followed by several decades of relative peace. That peace ended in 303, when [Diocletian](https://en.wikipedia.org/wiki/Diocletian "Diocletian on Wikipedia") began a severe persecution. By then the Christian community was a significant presence in the Roman world.[^chc1][^macculloch-history]
 
 ## Key Scripture References
 
@@ -121,9 +123,7 @@ Historians agree that Christianity began as a Jewish movement, welcomed non-Jews
 
 **Histories**
 
-- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
-- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009. (UK edition.)
 
 **Doctrine and canon**
@@ -141,9 +141,8 @@ Historians agree that Christianity began as a Jewish movement, welcomed non-Jews
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
-[^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Cambridge University Press, 2006.
-[^chadwick-early]: Chadwick, Henry. *The Early Church*. Penguin, 1993.
+[^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge University Press, 2006.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
-[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
