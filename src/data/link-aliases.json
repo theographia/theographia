@@ -529,5 +529,24 @@
   "\\s+\\d|\\s+of\\s+Solomon|\\s+Scroll",
   "(?:these|two|few|many|royal) $"
  ],
- "Schleiermacher": "/historical-figures-and-councils/friedrich-schleiermacher/"
+ "Schleiermacher": "/historical-figures-and-councils/friedrich-schleiermacher/",
+ "Pietism": "/church-history/pietism-and-the-evangelical-revivals/",
+ "Pietists": "/church-history/pietism-and-the-evangelical-revivals/",
+ "Pietist": "/church-history/pietism-and-the-evangelical-revivals/",
+ "Evangelical Revival": "/church-history/pietism-and-the-evangelical-revivals/",
+ "Great Awakening": "/church-history/pietism-and-the-evangelical-revivals/",
+ "First Great Awakening": "/church-history/pietism-and-the-evangelical-revivals/",
+ "Council of Nicaea": [
+  "/church-history/first-council-of-nicaea-325/",
+  "\\s+(?:II|\\(787|in 787)",
+  "(?:Second|second) $"
+ ],
+ "First Council of Nicaea": "/church-history/first-council-of-nicaea-325/",
+ "Nicaea": [
+  "/church-history/first-council-of-nicaea-325/",
+  "\\s+(?:II|\\(787|in 787)",
+  "(?:Second Council of|second council of|Second) $"
+ ],
+ "Septuagint": "/biblical-studies/septuagint-greek-old-testament/",
+ "LXX": "/biblical-studies/septuagint-greek-old-testament/"
 }

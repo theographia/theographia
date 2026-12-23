@@ -10,7 +10,7 @@ The claim that one person is truly [God](/systematic-theology/doctrine-of-god/) 
 
 Christology is the part of Christian [theology](/systematic-theology/christian-theology/) that treats the person of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/): who he is and how he is both God and human. Its central claim, expressed in the [creeds](/systematic-theology/creeds-of-the-early-church/) and the decisions of the early councils, is that Jesus Christ is the eternal Son of God who became human, so that he is truly God and truly human in one person. A related subject, the work of Christ in saving humanity, is treated in the article on [Atonement](/systematic-theology/atonement/).
 
-The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of Nicaea (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
+The doctrine took shape through reflection on the [New Testament](/biblical-studies/new-testament/) and through controversy in the first five centuries. The council of [Nicaea](/church-history/first-council-of-nicaea-325/) (325) affirmed that the Son is of the same substance as the Father, and the council of Chalcedon (451) taught that Christ is one person in two natures, divine and human. Most Christians, [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/), and [Protestant](/denominations-and-traditions/protestant-christianity/), accept these definitions. The [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) did not accept all of them and have different ways of expressing their faith, and the question of how far these differences are verbal and how far they are substantive is the subject of ongoing dialogue.
 
 This article describes the biblical basis, the terms and councils, the positions of the main traditions, and the questions that modern theologians discuss. It builds on [Christian Theology](/systematic-theology/christian-theology/) and [Trinity](/systematic-theology/trinity/), and it draws on the historical account in [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/).
 
@@ -65,7 +65,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 ### The councils
 
 - **Nicaea (325)** responded to Arius by affirming that the Son is *homoousios* (of one substance) with the Father.
-- **Constantinople (381)** reaffirmed [Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea "Nicaea on Wikipedia") and rejected Apollinarianism.[^kelly-ecd]
+- **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.[^kelly-ecd]
 - **Ephesus (431)** affirmed that [Mary](/historical-figures-and-councils/mary-mother-of-jesus/) can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.[^kelly-ecd][^percival-councils]
 - **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.[^kelly-ecd][^percival-councils]
 - **Constantinople II (553) and III (680-681)** were later councils accepted by Catholic and Eastern Orthodox churches that interpreted Chalcedon further, the latter affirming that Christ has two wills, divine and human.[^odcc]
@@ -121,7 +121,7 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 - [Atonement](/systematic-theology/atonement/)
 - [New Testament](/biblical-studies/new-testament/)
 - Hypostatic Union
-- First Council of Nicaea (325)
+- [First Council of Nicaea (325)](/church-history/first-council-of-nicaea-325/)
 
 ## Selected Bibliography
 

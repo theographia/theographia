@@ -8,7 +8,7 @@ id: "THG-0246"
 
 Christians still disagree about how many ecumenical councils there have been: the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) counts twenty-one, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches seven, the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches three, and the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) two. The difference turns on who has authority to speak for the whole church, a question the councils raised from the start.
 
-An ecumenical council is an assembly of bishops from the whole church that meets to decide matters of doctrine and discipline. The word "ecumenical" comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *oikoumene*, "the inhabited world," which at the time of the early councils meant chiefly the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia"). The first such council met at [Nicaea](https://en.wikipedia.org/wiki/First_Council_of_Nicaea "Nicaea on Wikipedia") in 325, and the councils of the following centuries produced the statements of faith, notably the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), that underlie the later creeds, as described in the article on [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).
+An ecumenical council is an assembly of bishops from the whole church that meets to decide matters of doctrine and discipline. The word "ecumenical" comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *oikoumene*, "the inhabited world," which at the time of the early councils meant chiefly the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia"). The first such council met at [Nicaea](/church-history/first-council-of-nicaea-325/) in 325, and the councils of the following centuries produced the statements of faith, notably the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), that underlie the later creeds, as described in the article on [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).
 
 The counts differ by church. The Catholic Church counts twenty-one, from Nicaea (325) to the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) (1962-1965).[^ewtn-21-councils] The Eastern Orthodox churches accept seven, the councils of the first eight centuries.[^ware-orthodox][^oca-councils] The Oriental Orthodox churches accept three,[^wcc-oriental-orthodox] and the Church of the East is traditionally counted as accepting the first two and not Ephesus.[^britannica-nestorius] [Protestant](/denominations-and-traditions/protestant-christianity/) churches vary in the place they give to the early councils as statements of what [Scripture](/systematic-theology/scripture-and-its-authority/) teaches, while denying that councils have authority in themselves.[^cofe-articles-religion]
 
@@ -98,7 +98,7 @@ The churches agree that the early councils produced the statements of faith on w
 - [Christology](/systematic-theology/christology/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
-- First Council of Nicaea (325)
+- [First Council of Nicaea (325)](/church-history/first-council-of-nicaea-325/)
 
 ## Selected Bibliography
 
