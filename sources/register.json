@@ -6710,5 +6710,241 @@
 		"year": "1978",
 		"isbn": "9780226653747",
 		"note": "Passages on Anselm read 2026-12-23. In Jonathan's Calibre library."
+	},
+	{
+		"id": "origen-principles-1",
+		"kind": "online",
+		"who": "Origen",
+		"title": "On First Principles (De Principiis), preface (New Advent)",
+		"url": "https://www.newadvent.org/fathers/04120.htm",
+		"expect": "differs in no respect from",
+		"note": "Preface read in part. Read 2026-12-23."
+	},
+	{
+		"id": "origen-principles-1b",
+		"kind": "online",
+		"who": "Origen",
+		"title": "On First Principles (De Principiis), book 1 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/04121.htm",
+		"expect": "the end is always like the beginning",
+		"note": "Chapters 2 and 6 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "origen-principles-4",
+		"kind": "online",
+		"who": "Origen",
+		"title": "On First Principles (De Principiis), book 4 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/04124.htm",
+		"expect": "as if He had been a husbandman",
+		"note": "Chapter 1 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "origen-celsus-8",
+		"kind": "online",
+		"who": "Origen",
+		"title": "Against Celsus, book 8 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/04168.htm",
+		"expect": "an army of piety",
+		"note": "Chapter 73 read. Read 2026-12-23."
+	},
+	{
+		"id": "constantinople-553-newadvent",
+		"kind": "online",
+		"who": "Second Council of Constantinople",
+		"title": "The Capitula of the Council (553; New Advent)",
+		"url": "https://www.newadvent.org/fathers/3812.htm",
+		"expect": "Eutyches and",
+		"note": "Anathema 11 read. Read 2026-12-23."
+	},
+	{
+		"id": "papal-encyclicals-ecum5",
+		"kind": "online",
+		"who": "Tanner, Norman P., ed.",
+		"title": "Second Council of Constantinople, 553 (Papal Encyclicals Online)",
+		"url": "https://www.papalencyclicals.net/councils/ecum05.htm",
+		"expect": "anathemas against Origen",
+		"note": "Introduction read. Read 2026-12-23."
+	},
+	{
+		"id": "sep-origen",
+		"kind": "online",
+		"who": "Edwards, Mark J.",
+		"title": "Origen (Stanford Encyclopedia of Philosophy)",
+		"url": "https://plato.stanford.edu/entries/origen/",
+		"expect": "cooling in their love",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "benedict-origen",
+		"kind": "online",
+		"who": "Benedict XVI",
+		"title": "General Audience: Origen of Alexandria, life and work (25 April 2007)",
+		"url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070425.html",
+		"expect": "crucial to the whole development",
+		"note": "Read in part; the talk of 2 May 2007 continues it. Read 2026-12-23."
+	},
+	{
+		"id": "john23-opening",
+		"kind": "online",
+		"who": "John XXIII",
+		"title": "Opening Speech to the Council (11 October 1962; Vatican II, Voice of the Church)",
+		"url": "https://vatican2voice.org/91docs/opening_speech.htm",
+		"expect": "medicine of mercy",
+		"note": "English translation read in part. Read 2026-12-23."
+	},
+	{
+		"id": "sacrosanctum-concilium",
+		"kind": "online",
+		"who": "Second Vatican Council",
+		"title": "Sacrosanctum Concilium (Constitution on the Sacred Liturgy, 1963)",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html",
+		"expect": "fully conscious, and active participation",
+		"note": "Sections 14 and 36 read. Read 2026-12-23."
+	},
+	{
+		"id": "gaudium-et-spes",
+		"kind": "online",
+		"who": "Second Vatican Council",
+		"title": "Gaudium et Spes (Pastoral Constitution on the Church in the Modern World, 1965)",
+		"url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html",
+		"expect": "The joys and the hopes",
+		"note": "Sections 1 and 4 and the outline read. Read 2026-12-23."
+	},
+	{
+		"id": "cdf-subsistit",
+		"kind": "online",
+		"who": "Congregation for the Doctrine of the Faith",
+		"title": "Responses to Some Questions Regarding Certain Aspects of the Doctrine on the Church (2007)",
+		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20070629_responsa-quaestiones_en.html",
+		"expect": "historical continuity and the permanence",
+		"note": "Second question read. Read 2026-12-23."
+	},
+	{
+		"id": "paul6-athenagoras",
+		"kind": "online",
+		"who": "Paul VI and Athenagoras I",
+		"title": "Joint Catholic-Orthodox Declaration (7 December 1965)",
+		"url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+		"expect": "sentences of excommunication",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "benedict-2005",
+		"kind": "online",
+		"who": "Benedict XVI",
+		"title": "Address to the Roman Curia (22 December 2005)",
+		"url": "https://www.vatican.va/content/benedict-xvi/en/speeches/2005/december/documents/hf_ben_xvi_spe_20051222_roman-curia.html",
+		"expect": "hermeneutic of reform",
+		"note": "Passage on the council read. Read 2026-12-23."
+	},
+	{
+		"id": "summorum-pontificum",
+		"kind": "online",
+		"who": "Benedict XVI",
+		"title": "Summorum Pontificum (apostolic letter, 7 July 2007)",
+		"url": "https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html",
+		"expect": "extraordinary expression",
+		"note": "Article 1 read. Read 2026-12-23."
+	},
+	{
+		"id": "traditionis-custodes",
+		"kind": "online",
+		"who": "Francis",
+		"title": "Traditionis Custodes (apostolic letter, 16 July 2021)",
+		"url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/20210716-motu-proprio-traditionis-custodes.html",
+		"expect": "unique expression of the lex orandi",
+		"note": "Articles 1 to 3 read. Read 2026-12-23."
+	},
+	{
+		"id": "ecclesia-dei",
+		"kind": "online",
+		"who": "John Paul II",
+		"title": "Ecclesia Dei (apostolic letter, 2 July 1988)",
+		"url": "https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_02071988_ecclesia-dei.html",
+		"expect": "grave penalty of excommunication",
+		"note": "Sections 1 to 4 read. Read 2026-12-23."
+	},
+	{
+		"id": "benedict-2009",
+		"kind": "online",
+		"who": "Benedict XVI",
+		"title": "Letter to the Bishops on the Remission of the Excommunication of the Four Bishops Consecrated by Archbishop Lefebvre (10 March 2009)",
+		"url": "https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html",
+		"expect": "remission of the excommunication",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "vaticannews-sspx-2026",
+		"kind": "online",
+		"who": "Vatican News",
+		"title": "Excommunication Decreed for Lefebvrite Episcopal Ordinations (2 July 2026)",
+		"url": "https://www.vaticannews.va/en/vatican-city/news/2026-07/holy-see-decrees-excommunication-lefebrians-consecrations.html",
+		"expect": "act of a schismatic nature",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "ewtn-sspx-2026",
+		"kind": "online",
+		"who": "EWTN News",
+		"title": "SSPX Rejects Vatican's Excommunication (3 July 2026)",
+		"url": "https://www.ewtnnews.com/vatican/sspx-rejects-vatican-s-excommunication-calls-it-objectively-unjust-and-invalid",
+		"expect": "remain faithful to her",
+		"note": "Read. A Catholic news service. Read 2026-12-23."
+	},
+	{
+		"id": "nae-evangelical",
+		"kind": "online",
+		"who": "National Association of Evangelicals",
+		"title": "What Is an Evangelical?",
+		"url": "https://www.nae.org/what-is-an-evangelical/",
+		"expect": "four primary characteristics of evangelicalism",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "lausanne-covenant",
+		"kind": "online",
+		"who": "International Congress on World Evangelization",
+		"title": "The Lausanne Covenant (1974)",
+		"url": "https://lausanne.org/statement/lausanne-covenant",
+		"expect": "without error in all that it affirms",
+		"note": "Sections 2 and 5 read. The site answers only to a browser-style request. Read 2026-12-23."
+	},
+	{
+		"id": "wea-about",
+		"kind": "online",
+		"who": "World Evangelical Alliance",
+		"title": "Who We Are",
+		"url": "https://worldea.org/who-we-are/",
+		"expect": "650 million",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "pew-rls-2025",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Decline of Christianity in the U.S. Has Slowed, May Have Leveled Off (2025)",
+		"url": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/",
+		"expect": "Religious Landscape Study",
+		"note": "Passages on Protestant traditions read. Read 2026-12-23."
+	},
+	{
+		"id": "chc8",
+		"kind": "book",
+		"who": "Gilley, Sheridan, and Brian Stanley, eds.",
+		"title": "World Christianities c.1815-c.1914",
+		"publisher": "Cambridge University Press",
+		"year": "2006",
+		"isbn": "9780521814560",
+		"note": "Volume 8 of The Cambridge History of Christianity. David Bebbington's chapter on voluntary religion read in part, with passages on gospel song, 2026-12-23. In Jonathan's Calibre library."
+	},
+	{
+		"id": "shelley-plain",
+		"kind": "book",
+		"who": "Shelley, Bruce L.",
+		"title": "Church History in Plain Language",
+		"publisher": "Thomas Nelson",
+		"year": "2008",
+		"isbn": "9780718025533",
+		"note": "Updated 3rd edition. Chapters 43 (American evangelicals) and 45 (Vatican II) read 2026-12-23. In Jonathan's Calibre library."
 	}
 ]

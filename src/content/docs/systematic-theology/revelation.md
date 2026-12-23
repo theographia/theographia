@@ -64,7 +64,7 @@ Christians hold that revelation is centered on Jesus Christ. The [Gospel of John
 >
 > John 1:18 (BSB)
 
-On this view, Scripture, tradition, and preaching are important because they bear witness to Christ, and in this sense revelation is a person before it is a body of statements. Karl Barth gave this idea a strong form in the twentieth century, describing the Word of God in three forms: Christ as the revealed Word, Scripture as the written Word, and the church's proclamation as the preached Word. Other theologians, particularly many [evangelical](https://en.wikipedia.org/wiki/Evangelicalism "evangelical on Wikipedia") [Protestants](/denominations-and-traditions/protestant-christianity/), put greater emphasis on the truth of what God has said in the Bible and sometimes speak of revelation as propositional. Many writers hold that these emphases belong together.
+On this view, Scripture, tradition, and preaching are important because they bear witness to Christ, and in this sense revelation is a person before it is a body of statements. Karl Barth gave this idea a strong form in the twentieth century, describing the Word of God in three forms: Christ as the revealed Word, Scripture as the written Word, and the church's proclamation as the preached Word. Other theologians, particularly many [evangelical](/denominations-and-traditions/evangelical-christianity/) [Protestants](/denominations-and-traditions/protestant-christianity/), put greater emphasis on the truth of what God has said in the Bible and sometimes speak of revelation as propositional. Many writers hold that these emphases belong together.
 
 ### Revelation, Scripture, and tradition
 
@@ -81,7 +81,7 @@ Christian writers also stress that revelation does not give exhaustive knowledge
 
 ### Revelation and other religions
 
-Christian traditions differ on how the doctrine of revelation applies to other religions. Some hold that Christ is the only saving revelation of God and that other religions contain at most partial or distorted knowledge. Others, including the Catholic Church in the declaration *Nostra aetate* of the [Second Vatican Council](https://en.wikipedia.org/wiki/Second_Vatican_Council "Second Vatican Council on Wikipedia"), say that the church rejects nothing that is true and holy in other religions while continuing to proclaim Christ. Still others argue that God is revealed more widely than Christians have usually allowed. These questions are large enough to need their own treatment.
+Christian traditions differ on how the doctrine of revelation applies to other religions. Some hold that Christ is the only saving revelation of God and that other religions contain at most partial or distorted knowledge. Others, including the Catholic Church in the declaration *Nostra aetate* of the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/), say that the church rejects nothing that is true and holy in other religions while continuing to proclaim Christ. Still others argue that God is revealed more widely than Christians have usually allowed. These questions are large enough to need their own treatment.
 
 ## Historical Context
 

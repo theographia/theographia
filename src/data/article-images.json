@@ -796,5 +796,26 @@
 		"credit": "Reinier Vinkeles; Rijksmuseum, Amsterdam",
 		"license": "Public domain",
 		"source": "https://id.rijksmuseum.nl/200388115"
+	},
+	"THG-0616": {
+		"file": "thg-0616.jpg",
+		"caption": "Origen teaching new students of the faith, as imagined in a Dutch book illustration of 1700.",
+		"credit": "Jan Luyken; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200224715"
+	},
+	"THG-0320": {
+		"file": "thg-0320.jpg",
+		"caption": "The inside of St. Peter's Basilica in Rome, where the council met, in a photograph from the later nineteenth century.",
+		"credit": "Unknown photographer; Rijksmuseum, Amsterdam",
+		"license": "Public domain",
+		"source": "https://id.rijksmuseum.nl/200534310"
+	},
+	"THG-0571": {
+		"file": "thg-0571.jpg",
+		"caption": "A Methodist camp meeting in North America, 1819. Outdoor revival meetings like this one spread evangelical faith on the frontier.",
+		"credit": "Jacques Gérard Milbert, engraved by M. Dubourg; Library of Congress",
+		"license": "Public domain",
+		"source": "https://www.loc.gov/item/98508274/"
 	}
 }

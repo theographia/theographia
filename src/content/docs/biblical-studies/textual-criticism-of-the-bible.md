@@ -79,7 +79,7 @@ Translations differ in their choices. Most modern translations are based on crit
 
 ## Historical Context
 
-**The ancient world.** Jewish scribes copied the Scriptures with great care, and the community at Qumran, the [early church](/church-history/early-christianity-first-third-centuries/), and others each had their own copies. Early Christian writers such as [Origen](https://en.wikipedia.org/wiki/Origen "Origen on Wikipedia") noticed differences among manuscripts and, in his Hexapla, set the Hebrew text beside several Greek versions to compare them.[^brotzman-tully][^evans-tov-origins]
+**The ancient world.** Jewish scribes copied the Scriptures with great care, and the community at Qumran, the [early church](/church-history/early-christianity-first-third-centuries/), and others each had their own copies. Early Christian writers such as [Origen](/historical-figures-and-councils/origen-of-alexandria/) noticed differences among manuscripts and, in his Hexapla, set the Hebrew text beside several Greek versions to compare them.[^brotzman-tully][^evans-tov-origins]
 
 **The Middle Ages.** In the [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), the Latin Vulgate was copied for centuries, and its text was also altered by copying.[^cathen-correctories] Jewish scribes known as the Masoretes recorded the vowels, accents, and marginal notes of the Hebrew text with great care.[^brotzman-tully] In the [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia"), Greek copying continued in Byzantine centers, and the Byzantine form of the text became almost standard in the church's worship from the sixth century on.[^brown-nt]
 

@@ -60,7 +60,7 @@ See also 1 Corinthians 1:10.
 
 #### The Catholic Church
 
-The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The [Second Vatican Council](https://en.wikipedia.org/wiki/Second_Vatican_Council "Second Vatican Council on Wikipedia") (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the [Eastern churches](https://en.wikipedia.org/wiki/Eastern_Christianity "Eastern churches on Wikipedia") in sections 14-18 and of the churches and communities of the West in sections 19-23.[^ccc][^odcc]
+The Catholic Church understands itself as the church founded by Christ and governed by the successors of the apostles, the bishops, in communion with the bishop of Rome, the pope. It includes the Latin (Roman) Church and a number of Eastern Catholic churches, which have their own liturgy and law but are in communion with Rome. Its teaching rests on Scripture and tradition, as interpreted by the Magisterium. Its life centers on the Eucharist. Its official teaching is set out in the *Catechism of the Catholic Church*. The [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) (1962-1965) described the relation of the Catholic Church to other Christians in its decree on ecumenism, *Unitatis redintegratio*, which speaks of the [Eastern churches](https://en.wikipedia.org/wiki/Eastern_Christianity "Eastern churches on Wikipedia") in sections 14-18 and of the churches and communities of the West in sections 19-23.[^ccc][^odcc]
 
 A fuller account is given in Catholic Church (Catholicism).
 
@@ -89,7 +89,7 @@ Protestant Christianity arose from the sixteenth-century Reformation and is not 
 - **Anglican**, arising from the Church of England, which holds a middle place between Catholic and Protestant traditions in its own self-understanding, and is now the worldwide Anglican Communion.
 - **Anabaptist**, including Mennonite and Amish churches, which practice believers' baptism and stress discipleship and separation from state power.
 
-Later movements added further families: **Baptist** churches, **Methodist** and Wesleyan churches, the holiness movement, **Pentecostal and charismatic** churches, and numerous [evangelical](https://en.wikipedia.org/wiki/Evangelicalism "evangelical on Wikipedia") and non-denominational congregations. Many Protestant bodies belong to national or world councils, and others stand apart from them. A fuller account is given in Protestant Christianity.
+Later movements added further families: **Baptist** churches, **Methodist** and Wesleyan churches, the holiness movement, **Pentecostal and charismatic** churches, and numerous [evangelical](/denominations-and-traditions/evangelical-christianity/) and non-denominational congregations. Many Protestant bodies belong to national or world councils, and others stand apart from them. A fuller account is given in Protestant Christianity.
 
 #### Other groups and independent churches
 

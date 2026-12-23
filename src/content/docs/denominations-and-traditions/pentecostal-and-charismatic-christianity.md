@@ -60,7 +60,7 @@ Early Pentecostals summarized their message as the "full gospel": [Jesus Christ]
 >
 > Joel 2:28-29 (BSB)
 
-Most Pentecostals hold the [Trinity](/systematic-theology/trinity/), the deity of Christ, and salvation by [grace](/systematic-theology/grace/) through faith as conservative [evangelical Protestants](https://en.wikipedia.org/wiki/Evangelicalism "evangelical Protestants on Wikipedia") do, though Oneness Pentecostals differ on the Trinity and some groups differ on salvation, and Pentecostals have regarded [the Bible](/systematic-theology/scripture-and-its-authority/) as the supreme authority.[^macculloch-history][^pew-spirit-power] See [Eschatology](/systematic-theology/eschatology/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
+Most Pentecostals hold the [Trinity](/systematic-theology/trinity/), the deity of Christ, and salvation by [grace](/systematic-theology/grace/) through faith as conservative [evangelical Protestants](/denominations-and-traditions/evangelical-christianity/) do, though Oneness Pentecostals differ on the Trinity and some groups differ on salvation, and Pentecostals have regarded [the Bible](/systematic-theology/scripture-and-its-authority/) as the supreme authority.[^macculloch-history][^pew-spirit-power] See [Eschatology](/systematic-theology/eschatology/) and [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 
 ### Worship and life
 
