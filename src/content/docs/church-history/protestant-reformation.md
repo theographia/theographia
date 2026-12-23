@@ -113,7 +113,6 @@ Historians and the churches agree on the main events, from the challenge of 1517
 **General histories**
 
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
-- González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
@@ -122,7 +121,7 @@ Historians and the churches agree on the main events, from the challenge of 1517
 - Schaff, Philip. [*History of the Christian Church*, vol. 7: *Modern Christianity: The German Reformation*](https://ccel.org/ccel/schaff/hcc7). Christian Classics Ethereal Library.
 - Evangelical Lutheran Church in America. [Declaration of the Evangelical Lutheran Church in America to the Jewish Community](https://resources.elca.org/wp-content/uploads/Declaration_Of_The_ELCA_To_The_Jewish_Community.pdf) (1994).
 - Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). A nineteenth-century work, useful for texts and not for current scholarship.
 - Second Vatican Council. *Unitatis Redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 
 **Translation used**

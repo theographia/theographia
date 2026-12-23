@@ -117,7 +117,6 @@ The traditions agree that the church belongs to Christ, is called together by th
 
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Second Vatican Council. *Unitatis Redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 
@@ -127,8 +126,6 @@ The traditions agree that the church belongs to Christ, is called together by th
 - Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge: Cambridge University Press, 2007.
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge: Cambridge University Press, 2006.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
-- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
-- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 
 **Translation used**

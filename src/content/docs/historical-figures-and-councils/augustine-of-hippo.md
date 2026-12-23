@@ -20,7 +20,7 @@ Our knowledge of Augustine is unusually rich. He wrote the *Confessions* about 3
 
 **Early years.** Augustine was born in 354 in [Thagaste](https://en.wikipedia.org/wiki/Thagaste "Thagaste on Wikipedia"), a town in the Roman province of [Numidia](https://en.wikipedia.org/wiki/Numidia "Numidia on Wikipedia") in what is now [Algeria](https://en.wikipedia.org/wiki/Algeria "Algeria on Wikipedia"). His mother, Monica, was a Christian, and his father, Patricius, was a pagan who became a Christian only late in life. He studied rhetoric at [Carthage](https://en.wikipedia.org/wiki/Ancient_Carthage "Carthage on Wikipedia"), took a woman as his partner and had a son, Adeodatus, and was moved at the age of nineteen by reading Cicero's *Hortensius*, which made him love the pursuit of wisdom. He found [the Bible](/systematic-theology/scripture-and-its-authority/) crude at first, and for about nine years he followed Manichaeism, a dualist religion that taught that the world is a struggle between light and darkness. He later turned from it, in part because its teachers could not answer his questions.[^cathen-augustine-life][^ndt-davie]
 
-**[Milan](https://en.wikipedia.org/wiki/Milan "Milan on Wikipedia") and conversion.** In 384 he took up a chair of rhetoric in Milan, where he heard the preaching of Bishop [Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on Wikipedia") and read works of the Platonic philosophers in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), which helped him to think of God as spiritual and of evil as a lack of good. In the *Confessions* he tells of a crisis in a garden in 386, when he heard a child's voice saying "take up and read," opened the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), and read a passage that ended the struggle:
+**[Milan](https://en.wikipedia.org/wiki/Milan "Milan on Wikipedia") and conversion.** In 384 he took up a chair of rhetoric in Milan, where he heard the preaching of Bishop [Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on Wikipedia") and read works of the Platonic philosophers in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"), which helped him to think of God as spiritual and of evil as a lack of good.[^ndt-davie][^augustine-confessions-ccel] In the *Confessions* he tells of a crisis in a garden in 386, when he heard a child's voice saying "take up and read," opened the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), and read a passage that ended the struggle:[^augustine-confessions-ccel]
 
 > Let us behave decently, as in the daytime, not in carousing and drunkenness, not in sexual immorality and debauchery, not in dissension and jealousy. Instead, clothe yourselves with the Lord Jesus Christ, and make no provision for the desires of the flesh.
 >
@@ -32,12 +32,12 @@ He was baptized by Ambrose at Easter in 387. His mother died soon afterward at [
 
 ### Major works
 
-- ***Confessions*** (about 397 to 400). The story of his life and conversion, with reflections on memory, time, and [creation](/systematic-theology/creation/) in the last books.
-- ***On Christian Doctrine*** (begun about 396, finished 426 or 427). A guide to the interpretation and teaching of Scripture.
-- ***On the [Trinity](/systematic-theology/trinity/)*** (about 399 to 419). A long treatise on the doctrine of God.
-- ***[The City of God](https://en.wikipedia.org/wiki/The_City_of_God "The City of God on Wikipedia")*** (413 to about 426). A reply to the charge that Christianity caused the fall of Rome, and a history of the two "cities," the one formed by the love of God and the other by the love of self.
-- **Writings against the Manichaeans, the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), and the Pelagians.** Many treatises and letters in the controversies described below.
-- ***Enchiridion*, *Retractations*, letters, and sermons.** A handbook of faith, hope, and love, a review of his work, and a large body of pastoral writing, including commentaries on the [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") and the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia").
+- ***Confessions*** (about 397 to 400). The story of his life and conversion, with reflections on memory, time, and [creation](/systematic-theology/creation/) in the last books.[^augustine-confessions-ccel]
+- ***On Christian Doctrine*** (begun about 397, finished 426). A guide to the interpretation and teaching of Scripture.[^cathen-augustine-works]
+- ***On the [Trinity](/systematic-theology/trinity/)*** (about 399 to 419). A long treatise on the doctrine of God.[^ndt-davie]
+- ***[The City of God](https://en.wikipedia.org/wiki/The_City_of_God "The City of God on Wikipedia")*** (413 to about 426). A reply to the charge that Christianity caused the fall of Rome, and a history of the two "cities," the one formed by the love of God and the other by the love of self.[^ndt-davie][^cathen-augustine-works]
+- **Writings against the Manichaeans, the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), and the Pelagians.** Many treatises and letters in the controversies described below.[^ndt-davie][^cathen-augustine-works]
+- ***Enchiridion*, *Retractations*, letters, and sermons.** A handbook of faith, hope, and love, a review of his work, and a large body of pastoral writing, including commentaries on the [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") and the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia").[^cathen-augustine-works]
 
 Translations of many of these works into English are available in the public-domain series of the Nicene and Post-Nicene Fathers.[^augustine-confessions-ccel][^augustine-cityofgod-ccel][^augustine-antipelagian-ccel]
 
@@ -55,21 +55,21 @@ The teaching for which Augustine is best known arose from his dispute with [Pela
 
 Augustine's own teaching, in outline, was as follows.
 
-- **Original sin.** The sin of Adam wounded the whole human race. Every person is born with a damaged will, with a tendency to disorder (which Augustine called concupiscence), and, in his view, with a share in the guilt of the first sin. He read a text in [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") in the Latin version that he used in a way that supported this view:
+- **Original sin.** The sin of Adam wounded the whole human race. Every person is born with a damaged will, with a tendency to disorder (which Augustine called concupiscence), and, in his view, with a share in the guilt of the first sin. He read a text in [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") in the Latin version that he used in a way that supported this view:[^kelly-ecd]
 
   > Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned.
   >
   > Romans 5:12 (BSB)
 
-  The last words of this verse are translated and understood in several ways. Augustine read the Latin *in quo* ("in whom") as referring to Adam, while many scholars now take the underlying Greek expression to mean "because" or "on the ground that." See [Sin](/systematic-theology/sin/). Infant [baptism](/systematic-theology/sacraments-and-ordinances/), which was already the practice of the church, was for him a sign that even infants need forgiveness.
-- **Grace.** Without God's grace the will cannot turn to God or do any saving good. Grace comes first, heals the will, and enables it to love what is good, and it is not given because of merit.
+  The last words of this verse are translated and understood in several ways. Augustine read the Latin *in quo* ("in whom") as referring to Adam, while the Greek, as [J. N. D. Kelly](https://en.wikipedia.org/wiki/John_Norman_Davidson_Kelly "J. N. D. Kelly on Wikipedia") renders it, says "inasmuch as all sinned."[^kelly-ecd] See [Sin](/systematic-theology/sin/). Infant [baptism](/systematic-theology/sacraments-and-ordinances/), which was already the practice of the church, was for him a sign that even infants need forgiveness.[^kelly-ecd]
+- **Grace.** Without God's grace the will cannot turn to God or do any saving good. Grace comes first, heals the will, and enables it to love what is good, and it is not given because of merit.[^ndt-davie][^kelly-ecd]
 - **Predestination.** In his later works he taught that God, apart from any foreseen merit, chooses some persons for [salvation](/systematic-theology/salvation-soteriology/) and gives them the gift of perseverance. Whether he also held that God chooses the rest for condemnation is debated. He more often speaks of God leaving them to the condemnation they deserve, but in some passages he calls them predestined to punishment. [Jaroslav Pelikan](https://en.wikipedia.org/wiki/Jaroslav_Pelikan "Jaroslav Pelikan on Wikipedia") concludes that he taught a double [predestination](/systematic-theology/election-and-predestination/),[^pelikan-ct1] while others stress how rarely he speaks in that way.[^ndt-davie] See Election and Predestination.[^kelly-ecd][^pelikan-ct1]
 
 A council at Carthage in 418 condemned Pelagian teaching; the emperor Honorius issued edicts against the Pelagians, and [Pope Zosimus](https://en.wikipedia.org/wiki/Pope_Zosimus "Pope Zosimus on Wikipedia"), who had at first favored Pelagius and Caelestius, then anathematized them and concurred with Carthage. The [Council of Ephesus](/church-history/council-of-ephesus-431/) in 431 condemned Caelestius together with [Nestorius](https://en.wikipedia.org/wiki/Nestorius "Nestorius on Wikipedia") in its canons. Later, the local [Council of Orange](https://en.wikipedia.org/wiki/Council_of_Orange_%28529%29 "Council of Orange on Wikipedia") in 529 affirmed the priority and necessity of grace in propositions drawn largely from Augustine, but it rejected the teaching that anyone is predestined to evil. See [Grace](/systematic-theology/grace/) and [Ecumenical Councils](/church-history/ecumenical-councils/).[^schaff-hcc3][^cathen-orange]
 
 ### The church and the sacraments: the Donatist controversy
 
-[North Africa](https://en.wikipedia.org/wiki/North_Africa "North Africa on Wikipedia") had been divided since the persecution under [Diocletian](https://en.wikipedia.org/wiki/Diocletian "Diocletian on Wikipedia") in the early fourth century into two rival churches. The Donatists held that the church must be a community of the pure and that the sacraments of ministers who had given up the Scriptures in the persecution were not valid. Augustine argued that the church on earth is a mixed body, made up of good and bad, until the end, as the parable of the wheat and the weeds suggests:
+[North Africa](https://en.wikipedia.org/wiki/North_Africa "North Africa on Wikipedia") had been divided since the persecution under [Diocletian](https://en.wikipedia.org/wiki/Diocletian "Diocletian on Wikipedia") in the early fourth century into two rival churches. The Donatists held that the church must be a community of the pure and that the sacraments of ministers who had given up the Scriptures in the persecution were not valid.[^odcc] Augustine argued that the church on earth is a mixed body, made up of good and bad, until the end, as the parable of the wheat and the weeds suggests:[^ndt-davie]
 
 > Let both grow together until the harvest. At that time I will tell the harvesters: First collect the weeds and tie them in bundles to be burned; then gather the wheat into my barn.’”
 >
@@ -79,7 +79,7 @@ He held that the sacraments belong to Christ and that their validity does not de
 
 ### The City of God
 
-Alaric's [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") captured Rome in 410, and some pagans blamed the abandonment of the old gods. In *The City of God* Augustine answered that Rome's history had been full of misfortunes and vices before [Christianity](/church-history/history-of-christianity/), and he described history as the story of two communities, the city of God and the earthly city, which are formed by different loves and are mingled until the [last judgment](/systematic-theology/eschatology/). He took the phrase "city of God" from the Psalms, and he quotes this verse first:
+Alaric's [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") captured Rome in 410, and some pagans blamed the abandonment of the old gods. In *The City of God* Augustine answered that Rome's history had been full of misfortunes and vices before [Christianity](/church-history/history-of-christianity/), and he described history as the story of two communities, the city of God and the earthly city, which are formed by different loves and are mingled until the [last judgment](/systematic-theology/eschatology/).[^augustine-cityofgod-ccel][^ndt-davie] He took the phrase "city of God" from the Psalms, and he quotes this verse first:
 
 > Glorious things are ascribed to you, O city of God. Selah
 >
@@ -95,18 +95,18 @@ The work does not simply equate the city of God with the visible church or the e
 
 ### How the traditions have received him
 
-- **Catholic.** The Catholic Church honors him as a saint and a doctor of the church.[^odcc] It has accepted his teaching on grace and original sin in the form that the councils defined, and it has not made his teaching on predestination a rule of faith. The Order of Saint Augustine and other religious communities follow a rule that bears his name.
+- **Catholic.** The Catholic Church honors him as a saint and a doctor of the church.[^odcc] It has accepted his teaching on grace and original sin in the form that the councils defined, but some of what he argued against the Pelagians never became church teaching.[^ndt-davie] The Order of Saint Augustine and other religious communities follow a rule that bears his name.[^odcc]
 - **Orthodox.** The Orthodox churches commemorate Augustine, often as "Blessed Augustine," and they have regarded some of his teachings, such as his account of original sin as inherited guilt and the procession of the Spirit from the Father and the Son, which they object to chiefly as an addition to the creed, as not binding or as mistaken. Orthodox writers differ in how strongly they criticize him.[^ware-orthodox]
 - **[Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/).** [Martin Luther](/historical-figures-and-councils/martin-luther/), who had been a friar of the Augustinian order, and [John Calvin](/historical-figures-and-councils/john-calvin/) quoted Augustine constantly and regarded his teaching on sin and grace as close to the teaching of Paul. On predestination the two traditions diverged. The Lutheran confession in the *Formula of Concord* (1577) teaches election to salvation only and rejects the view that God destines anyone to destruction by his mere will, while Reformed teachers such as Calvin developed a stricter doctrine of predestination and claimed Augustine's support. Which tradition is closer to Augustine depends partly on how his own teaching on those not chosen is read (see above), and neither followed him on every point (see Martin Luther, [Lutheran Reformation](/church-history/lutheran-reformation/), and [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)).[^ndt-davie][^schaff-creeds3]
-- **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and others.** Wesleyan and Arminian traditions accepted his teaching on the sinfulness of the human will but rejected his doctrine of unconditional predestination, and spoke instead of a grace that comes first to all people.
+- **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and others.** Wesleyan and Arminian traditions accepted his teaching on the sinfulness of the human will but rejected his doctrine of unconditional predestination, and spoke instead of a grace that comes first to all people.[^ndt-davie]
 
 ### Disputed questions
 
-1. **How Neoplatonic was Augustine?** Scholars differ about how far his thought is shaped by the Platonic philosophy that he read in Milan.
-2. **Original sin.** Whether his teaching is a faithful development of Paul and the earlier Fathers or a new departure, in part because of a Latin translation, is debated.
-3. **Predestination.** How far he taught that God chooses some for damnation, and how far later Augustinians follow him, is debated.
-4. **Coercion.** Whether his acceptance of force against the Donatists was a failure of his own principles or a consequence of them is discussed.
-5. **Sexuality.** His view of desire and marriage has been criticized and defended.
+1. **How Neoplatonic was Augustine?** Scholars differ about how far his thought is shaped by the Platonic philosophy that he read in Milan.[^ndt-davie][^cathen-augustine-life]
+2. **Original sin.** Whether his teaching is a faithful development of Paul and the earlier Fathers or a new departure is debated. The Latin translation that he used, and changes in his own thinking over time, both come into the question.[^kelly-ecd][^ndt-davie]
+3. **Predestination.** How far he taught that God chooses some for damnation, and how far later Augustinians follow him, is debated.[^ndt-davie][^pelikan-ct1]
+4. **Coercion.** Whether his acceptance of force against the Donatists was a failure of his own principles or a consequence of them is discussed. At first he opposed it.[^odcc]
+5. **Sexuality.** His view of desire and marriage was criticized in his own day by Julian of Eclanum, and modern writers have criticized the link he drew between desire and sin. His account of the goods of marriage is still widely used.[^kelly-ecd][^ndt-davie]
 
 ## Historical Context
 
@@ -151,8 +151,7 @@ Scholars agree that Augustine shaped Western teaching on God, sin, grace, and th
 - Portalié, Eugène. [Life of St. Augustine of Hippo](https://www.newadvent.org/cathen/02084a.htm) and [Works of St. Augustine of Hippo](https://www.newadvent.org/cathen/02089a.htm). *The Catholic Encyclopedia*, vol. 2. New Advent.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
-- Brown, Peter. *Augustine of Hippo: A Biography*. New ed. London: Faber and Faber, 2000.
-- Chadwick, Henry. *Augustine: A Very Short Introduction*. Oxford: Oxford University Press, 2001.
+- Williams, Rowan. *On Augustine*. London: Bloomsbury Continuum, 2016.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Primary texts (nineteenth-century translations)**

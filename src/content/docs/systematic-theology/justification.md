@@ -118,7 +118,6 @@ All the main Christian traditions hold that justification is God's gift and not 
 
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Louth, Andrew. *Introducing Eastern Orthodox Theology*. Downers Grove, IL: IVP Academic, 2013.

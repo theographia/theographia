@@ -147,7 +147,6 @@ The major traditions agree that all human beings sin, that sin has damaged human
 
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
-- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Thomas Aquinas. *Summa Theologica*, I-II. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 

@@ -119,7 +119,6 @@ The traditions agree that salvation begins with God, that no one is saved by his
 - Calvin, John. *Institutes of the Christian Religion*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/calvin/institutes.html).
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 
 **History and primary texts**
 
@@ -127,7 +126,6 @@ The traditions agree that salvation begins with God, that no one is saved by his
 - Thomas Aquinas. *Summa Theologica*, Part I. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
-- Chadwick, Henry. *The Early Church*. London: Penguin, 1993.
 
 **Translation used**
 

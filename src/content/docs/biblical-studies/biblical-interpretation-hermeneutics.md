@@ -135,8 +135,8 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 **Text and history**
 
-- Metzger, Bruce M., and Bart D. Ehrman. *The Text of the New Testament: Its Transmission, Corruption, and Restoration*. 4th ed. Oxford: Oxford University Press, 2005.
-- Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. 3rd ed. Minneapolis: Fortress Press, 2011.
+- Bartholomew, Craig G. *Introducing Biblical Hermeneutics: A Comprehensive Framework for Hearing God in Scripture*. Grand Rapids: Baker Academic, 2015.
+- Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
 - Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm).
 - Krista Dalton (Bible Odyssey). [*The Rabbis*](https://www.bibleodyssey.org/articles/the-rabbis/).
 - Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).

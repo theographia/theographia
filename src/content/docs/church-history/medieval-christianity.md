@@ -123,7 +123,6 @@ Historians agree that in this period Christianity became the common religion of 
 
 **General histories**
 
-- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
 - Catholic Encyclopedia. [*Cistercians*](https://www.newadvent.org/cathen/03780c.htm).
 - Catholic Encyclopedia. [*Canon Law*](https://www.newadvent.org/cathen/09056a.htm).
@@ -139,7 +138,7 @@ Historians agree that in this period Christianity became the common religion of 
 
 - Thomas Aquinas. *Summa Theologica*. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/aquinas/summa.html).
 - Anselm of Canterbury. *Proslogium*. [Fordham Internet Medieval Sourcebook](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp).
-- Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
+- Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). A nineteenth-century work, useful for texts and not for current scholarship.
 - Catholic Church. *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 
 **Translation used**

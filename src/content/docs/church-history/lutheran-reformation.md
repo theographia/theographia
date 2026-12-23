@@ -109,7 +109,6 @@ Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism
 - Luther, Martin. [*Works of Martin Luther*, vol. 2](https://www.gutenberg.org/ebooks/34904) (Philadelphia Edition, 1915): *To the Christian Nobility* and *The Babylonian Captivity of the Church*.
 - Luther, Martin. [*Catechetical Writings*, vol. 1](https://archive.org/details/lutherscatecheti00luth), trans. John Nicholas Lenker (1907): the Small and Large Catechisms.
 - Schaff, Philip, ed. [*The Creeds of Christendom*](https://www.ccel.org/ccel/schaff/creeds1.html), vol. 1 (history of the creeds) and [vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html) (the Augsburg Confession and the Formula of Concord).
-- Janz, Denis R., ed. *A Reformation Reader: Primary Texts with Introductions*. Minneapolis: Fortress Press, 2002.
 
 **Translation used**
 

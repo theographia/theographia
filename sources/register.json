@@ -6056,5 +6056,15 @@
 		"url": "https://www.gutenberg.org/ebooks/35110",
 		"expect": "Development of Christian Doctrine",
 		"note": "Chapter 5, on the seven notes, read in part 2026-12-23 through the Christian Open Library's copy."
+	},
+	{
+		"id": "williams-on-augustine",
+		"kind": "book",
+		"who": "Williams, Rowan",
+		"title": "On Augustine",
+		"publisher": "Bloomsbury Continuum",
+		"year": "2016",
+		"isbn": "9781472925275",
+		"note": "Read in the owner's library copy (2016 e-book); passages on the Confessions and Platonism. Used as further reading."
 	}
 ]
