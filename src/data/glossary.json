@@ -7861,8 +7861,7 @@
 		"article": "Jesus of Nazareth",
 		"match": [
 			"historical Jesus"
-		],
-		"varies": true
+		]
 	},
 	{
 		"term": "Lord",

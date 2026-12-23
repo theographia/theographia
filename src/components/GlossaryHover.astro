@@ -25,7 +25,10 @@ const { title } = Astro.props;
 		} catch {
 			return;
 		}
-		entries = entries.filter((e) => e.article !== pageTitle);
+		// Leave out only the term that is this page's own subject ("Trinity" on Trinity), not every term filed under the page.
+		const title = (pageTitle ?? '').toLowerCase();
+		const subject = [title, title.replace(/\s*\(.*?\)/g, '')];
+		entries = entries.filter((e) => !subject.includes(e.term.toLowerCase()));
 
 		const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]");
 		const byWord = new Map<string, Entry>();
