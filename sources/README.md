@@ -185,6 +185,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | bauckham-revelation | Bauckham, Richard | *The Theology of the Book of Revelation* | Cambridge University Press | 1993 | 9780521356916 | New Testament Theology series. Read in the 20th printing (2013), paperback ISBN 978-0-521-35691-6; hardback 978-0-521-35610-7. Read: chapters on prophecy/letter/apocalypse, the seven messages, Rome, Lamb, millennium, new Jerusalem. |
 | beale-revelation | Beale, G. K., with David H. Campbell | *Revelation: A Shorter Commentary* | Wm. B. Eerdmans Publishing Company | 2015 | 9780802866219 | Read the Introduction (authorship, date, genre, four interpretive approaches) and the commentary on 20:1-6. |
 | walls-hhp | Walls, Jerry L. | *Heaven, Hell, and Purgatory: Rethinking the Things That Matter Most* | Brazos Press | 2015 | 9781587433566 | Copyright page of the epub read 2026-12-22 (2015, ISBN 978-1-4412-2257-2). Chapter 4 read. |
+| van-dixhoorn-minutes | Van Dixhoorn, Chad, ed., with David F. Wright | *The Minutes and Papers of the Westminster Assembly, 1643-1652* | Oxford University Press | 2012 | 9780199206834 | Five volumes. Read 2026-12-22 in a reading-edition PDF of the Oxford text supplied by Jonathan, with the printed page numbers marked; editorial footnotes and apparatus are mostly missing, and Sessions 1-44 and 120-154 do not survive in the manuscript. Passages checked: Introduction chapters 1 and 5, the member biographies, and Session 522 (22 Oct. 1645). |
 
 ## Online texts and documents
 
