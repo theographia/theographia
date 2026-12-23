@@ -32,7 +32,7 @@ The words can also be translated "I will be who I will be." They explain the per
 
 ### Lawgiver and mediator
 
-Moses is tied so closely to the law that the first five books of the Bible are called the Law of Moses. The laws cover worship, justice, food, property, and the care of the poor. The Bible does not present them as his own ideas. He passes on what he has been told. In this he differs from the lawgivers of Greek cities such as [Solon](https://en.wikipedia.org/wiki/Solon "Solon on Wikipedia") of Athens, whose laws were regarded as the work of human beings.[^macculloch-history]
+Moses is tied so closely to the law that the first five books of the Bible are called the Law of Moses. The laws cover worship, justice, food, property, and the care of the poor. The Bible does not present them as his own ideas. He passes on what he has been told. In this he differs from the lawgivers of Greek cities such as [Solon](https://en.wikipedia.org/wiki/Solon "Solon on Wikipedia") of [Athens](https://en.wikipedia.org/wiki/Athens "Athens on Wikipedia"), whose laws were regarded as the work of human beings.[^macculloch-history]
 
 He is also the people's defender before God. Several times in the story God is ready to destroy Israel and Moses pleads for mercy (Exodus 32; Numbers 14). Later writers made him a model of prayer for others.
 
@@ -46,7 +46,7 @@ The Bible presents Moses as the greatest of [the prophets](/biblical-studies/old
 
 ### Moses in Judaism
 
-Jews call him *Moshe Rabbenu*, "Moses our teacher." In rabbinic tradition he received at Sinai both the written Torah and the oral teaching that explains it.[^jewish-enc-oral-law] Of all the people in the Bible, he is the one about whom later Jewish legend had the most to tell.[^jewish-enc-moses] The story of the exodus is retold each year at Passover.
+Jews call him *Moshe Rabbenu*, "Moses our teacher."[^jewish-enc-moses] In rabbinic tradition he received at Sinai both the written Torah and the oral teaching that explains it.[^jewish-enc-oral-law] Of all the people in the Bible, he is the one about whom later Jewish legend had the most to tell.[^jewish-enc-moses] The story of the exodus is retold each year at Passover.
 
 ### Moses in the New Testament
 
@@ -56,7 +56,7 @@ No other person from the Old Testament is mentioned as often in the New.[^hahn-c
 - **A type, or foreshadowing, of Christ.** Christian writers have compared the two as deliverers, lawgivers, and mediators.[^hahn-catholic-dict] [Paul](/historical-figures-and-councils/paul-the-apostle/) treats the crossing of the sea as a picture of [baptism](/systematic-theology/sacraments-and-ordinances/) (1 Corinthians 10:1-2).
 - **A contrast.** "For the law was given through Moses; grace and truth came through Jesus Christ" (John 1:17, BSB). [Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia") says that Moses was faithful as a servant in God's house, and Christ as the Son over it (Hebrews 3:5-6).
 
-Christians have long discussed what the law of Moses means for them. Many [Protestant](/denominations-and-traditions/protestant-christianity/) and [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teachers have divided it into moral, civil, and ceremonial laws, and have said that only the moral law still binds Christians. The Church of England's [Thirty-Nine Articles](/systematic-theology/thirty-nine-articles-of-religion/) take this view.[^articles-1801] The contrast between law and [grace](/systematic-theology/grace/) has sometimes been used to belittle [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"). Many scholars now stress that Jews understood the law as a gift, given to a people whom God had already rescued.
+Christians have long discussed what the law of Moses means for them. Many [Protestant](/denominations-and-traditions/protestant-christianity/) and [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teachers have divided it into moral, civil, and ceremonial laws, and have said that only the moral law still binds Christians. The [Anglican](/denominations-and-traditions/anglican-communion/) [Thirty-Nine Articles](/systematic-theology/thirty-nine-articles-of-religion/) take this view.[^articles-1801] The contrast between law and [grace](/systematic-theology/grace/) has sometimes been used to belittle [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"). Many scholars now stress that Jews understood the law as a gift, given to a people whom God had already rescued.
 
 ### Moses in Islam
 
@@ -75,14 +75,14 @@ Most critical scholars think that the books were put together from older sources
 There are three broad answers.
 
 1. **The account is reliable history.** Many traditional Jews and Christians accept the biblical story as it stands.
-2. **There is a real person or event behind it.** [Carol Meyers](https://en.wikipedia.org/wiki/Carol_Meyers "Carol Meyers on Wikipedia"), an archaeologist, says that there is no direct evidence for the exodus, and that no one person could have done everything the Bible credits to Moses. She thinks it possible that a leader like him brought a small group out of Egypt around 1200 BC, and that their story became the story of all Israel.[^nova-meyers] MacCulloch finds a clue in the name. *Moses* is Egyptian, and an Israelite writer would hardly have invented an Egyptian name for the national hero.[^macculloch-history]
+2. **There is a real person or event behind it.** [Carol Meyers](https://en.wikipedia.org/wiki/Carol_Meyers "Carol Meyers on Wikipedia"), an archaeologist, says that there is no direct evidence for the exodus, and that no one person could have done everything the Bible credits to Moses. She thinks it possible that a leader like him brought a small group out of Egypt around 1200 BC, and that their story became the story of all Israel.[^nova-meyers] The historian [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/Diarmaid_MacCulloch "Diarmaid MacCulloch on Wikipedia") finds a clue in the name. *Moses* is Egyptian, and an Israelite writer would hardly have invented an Egyptian name for the national hero.[^macculloch-history]
 3. **He cannot be recovered by historians.** Others stress that the texts were written hundreds of years after the time they describe, and that nothing outside the Bible confirms them.[^bibleodyssey-moses]
 
 [Scott Hahn](https://en.wikipedia.org/wiki/Scott_Hahn "Scott Hahn on Wikipedia"), a Catholic scholar, says that most scholars now accept Moses as a figure of history.[^hahn-catholic-dict] The contributor to *Bible Odyssey*, a website of the [Society of Biblical Literature](https://en.wikipedia.org/wiki/Society_of_Biblical_Literature "Society of Biblical Literature on Wikipedia"), is more cautious.[^bibleodyssey-moses] The oldest known mention of Israel outside the Bible is on an Egyptian monument of the pharaoh [Merneptah](https://en.wikipedia.org/wiki/Merneptah "Merneptah on Wikipedia"), from the late thirteenth century BC. It places a people called Israel in Canaan and does not mention Moses or an escape from Egypt.[^macculloch-history]
 
 ### Hard passages
 
-Some parts of the story trouble modern readers. The firstborn of Egypt die, and after a war with Midian, Moses orders the killing of captive women and boys (Numbers 31). Some Christians defend such acts as God's judgment in a particular time. Others read them as the way an ancient people told its story, or give them a spiritual meaning. These passages should not be hidden when Moses is held up as an example.
+Some parts of the story trouble modern readers. The firstborn of Egypt die, and after a war with Midian, Moses orders the killing of the captive boys and of every woman who was not a virgin (Numbers 31). Some Christians defend such acts as God's judgment in a particular time. Others read them as the way an ancient people told its story, or give them a spiritual meaning. These passages should not be hidden when Moses is held up as an example.
 
 ### Later influence
 
@@ -142,7 +142,7 @@ The story has often given words to people who were oppressed. Enslaved [African 
 **Early texts and church documents**
 
 - Episcopal Church. [The Thirty-Nine Articles](https://anglicansonline.org/basics/thirty-nine_articles.html), Article 7. Anglicans Online.
-- Rodwell, J. M., trans.. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4 and 19.
+- Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4, 17 and 19.
 - Winthrop, John. [*A Modell of Christian Charity*](https://history.hanover.edu/texts/winthmod.html) (1630). Hanover Historical Texts Project.
 
 **Translation used**
@@ -157,6 +157,6 @@ The story has often given words to people who were oppressed. Enslaved [African 
 [^jewish-enc-oral-law]: [Oral Law](https://www.jewishencyclopedia.com/articles/11750-oral-law). *The Jewish Encyclopedia*, 1906.
 [^jewish-enc-moses]: [Moses](https://www.jewishencyclopedia.com/articles/11049-moses). *The Jewish Encyclopedia*, 1906.
 [^articles-1801]: Episcopal Church. [The Thirty-Nine Articles](https://anglicansonline.org/basics/thirty-nine_articles.html), Article 7. Anglicans Online.
-[^rodwell-koran]: Rodwell, J. M., trans.. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4 and 19.
+[^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4, 17 and 19.
 [^nova-meyers]: Meyers, Carol. [Moses and the Exodus](https://www.pbs.org/wgbh/nova/article/moses-exodus/). Interview, NOVA, PBS, 2008.
 [^winthrop-charity]: Winthrop, John. [*A Modell of Christian Charity*](https://history.hanover.edu/texts/winthmod.html) (1630). Hanover Historical Texts Project.

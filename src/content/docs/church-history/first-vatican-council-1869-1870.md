@@ -6,7 +6,7 @@ id: "THG-0319"
 
 ## Quick Summary
 
-A thunderstorm broke over St. Peter's in Rome on 18 July 1870 while the bishops of the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) were voting. Two of them said no, and more than four hundred said yes.[^cathen-vatican] The vote made it a binding Catholic teaching that the pope, when he solemnly defines a doctrine of faith or morals for the whole church, cannot fall into error. The next day war broke out between [France](https://en.wikipedia.org/wiki/France "France on Wikipedia") and [Prussia](https://en.wikipedia.org/wiki/Prussia "Prussia on Wikipedia"), and two months later Italian troops took [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^cathen-vatican] The council broke off and never met again.
+A thunderstorm broke over St. Peter's in Rome on 18 July 1870 while the bishops of the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) were voting. Two of them said no, and 533 said yes.[^cathen-vatican][^odcc] The vote made it a binding Catholic teaching that the pope, when he solemnly defines a doctrine of faith or morals for the whole church, cannot fall into error. The next day war broke out between [France](https://en.wikipedia.org/wiki/France "France on Wikipedia") and [Prussia](https://en.wikipedia.org/wiki/Prussia "Prussia on Wikipedia"), and two months later Italian troops took [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^cathen-vatican] The council broke off and never met again.
 
 The First Vatican Council, often called Vatican I, is counted by Catholics as the twentieth ecumenical council. It issued two documents. *Dei Filius* deals with [God](/systematic-theology/doctrine-of-god/), faith, and reason, and *Pastor Aeternus* deals with the pope. This article describes why the council met, what it taught, and how others have answered it. It builds on [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/).
 
@@ -26,7 +26,7 @@ Some later theologians have questioned this teaching. The [Protestant](/denomina
 
 ### *Pastor Aeternus*: the primacy of the pope
 
-The second document was approved on 18 July 1870. Its first three chapters concern the pope's authority over [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), which is called primacy.
+The second document was approved on 18 July 1870. Chapters one to three concern the pope's authority over [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), which is called primacy.
 
 - Christ gave [Peter](/historical-figures-and-councils/peter-the-apostle/) a "primacy of jurisdiction" over the whole church, directly and not through the church.[^pastor-aeternus]
 - That office passes to Peter's successors, the bishops of Rome.
@@ -66,11 +66,13 @@ Two older ideas about the pope were in conflict. **Ultramontanism**, from words 
 
 Pius IX announced the council in June 1868, and it opened on 8 December 1869 with nearly 700 bishops.[^odcc] About a third of them were Italian.[^chc8] More than a hundred came from the Americas.[^macculloch-history]
 
-The pope also invited the Eastern bishops who were not in communion with Rome, and he urged Protestants to think of returning to the Catholic Church.[^cathen-vatican] The council therefore remained a meeting of Catholics.
+The pope also invited the Eastern bishops who were not in communion with Rome, and he urged Protestants to think of returning to the Catholic Church.[^cathen-vatican] Neither invitation had the result he hoped for, and the council remained a meeting of Catholics.
 
-A majority, led by men such as Archbishop [Henry Manning](https://en.wikipedia.org/wiki/Henry_Edward_Manning "Henry Manning on Wikipedia") of Westminster, wanted infallibility to be defined. A minority of about a fifth objected.[^cathen-vatican] They included Bishop [Félix Dupanloup](https://en.wikipedia.org/wiki/F%C3%A9lix_Dupanloup "Félix Dupanloup on Wikipedia") of Orléans and many German and Austrian bishops.[^odcc] Bishop [Karl Joseph von Hefele](https://en.wikipedia.org/wiki/Karl_Josef_von_Hefele "Karl Joseph von Hefele on Wikipedia"), a leading historian of the councils, and Bishop [Josip Juraj Strossmayer](https://en.wikipedia.org/wiki/Josip_Juraj_Strossmayer "Josip Juraj Strossmayer on Wikipedia") of Djakovo spoke against it.[^shelley-plain] Many of these men believed the teaching itself but thought it unwise to define it at that time.[^cathen-vatican] Others pointed to history. The case most discussed was that of Pope [Honorius I](https://en.wikipedia.org/wiki/Pope_Honorius_I "Honorius I on Wikipedia"), whom a council had condemned after his death in the seventh century.[^cathen-vatican]
+A majority, led by men such as Archbishop [Henry Manning](https://en.wikipedia.org/wiki/Henry_Edward_Manning "Henry Manning on Wikipedia") of Westminster, wanted infallibility to be defined. A minority of about a fifth objected.[^cathen-vatican] They included Bishop [Félix Dupanloup](https://en.wikipedia.org/wiki/F%C3%A9lix_Dupanloup "Félix Dupanloup on Wikipedia") of [Orléans](https://en.wikipedia.org/wiki/Orl%C3%A9ans "Orléans on Wikipedia") and many German and Austrian bishops.[^odcc] Bishop [Karl Joseph von Hefele](https://en.wikipedia.org/wiki/Karl_Josef_von_Hefele "Karl Joseph von Hefele on Wikipedia"), a leading historian of the councils, and Bishop [Josip Juraj Strossmayer](https://en.wikipedia.org/wiki/Josip_Juraj_Strossmayer "Josip Juraj Strossmayer on Wikipedia") of Djakovo spoke against it.[^shelley-plain] Many of these men believed the teaching itself but thought it unwise to define it at that time.[^cathen-vatican] Others pointed to history. One case much discussed was that of Pope [Honorius I](https://en.wikipedia.org/wiki/Pope_Honorius_I "Honorius I on Wikipedia"), whom a council at Constantinople had condemned after his death, in 681.[^odcc]
 
-A trial vote on 13 July gave 451 in favor, 88 against, and 62 in favor with changes.[^odcc][^cathen-vatican] More than fifty bishops then left Rome so that they would not have to vote against the pope to his face.[^shelley-plain][^macculloch-history] The Oxford dictionary gives the final vote as 533 to 2, and the older *Catholic Encyclopedia* gives 433 to 2.[^odcc][^cathen-vatican] The two who said no were [Aloisio Riccio](https://en.wikipedia.org/wiki/Luigi_Aloisio_Riccio "Aloisio Riccio on Wikipedia") of Cajazzo in Italy and [Edward Fitzgerald](https://en.wikipedia.org/wiki/Edward_Fitzgerald_%28bishop%29 "Edward Fitzgerald on Wikipedia") of Little Rock, Arkansas.[^cathen-vatican] In time all the bishops of the minority accepted the decision.[^odcc]
+The minority also complained about the way the council was run. New rules in February 1870 allowed debates to be closed and votes to be taken quickly.[^odcc] The pope, for his part, was openly on the side of the majority.[^chc8]
+
+A trial vote on 13 July gave 451 in favor, 88 against, and 62 in favor with changes.[^odcc][^cathen-vatican] More than fifty bishops then left Rome so that they would not have to vote against the pope to his face. Among them were nearly all the bishops of the Eastern Catholic churches.[^shelley-plain][^macculloch-history] The final vote is usually given as 533 to 2, although the older *Catholic Encyclopedia* has 433 to 2.[^odcc][^shelley-plain][^cathen-vatican] The two who said no were [Aloisio Riccio](https://en.wikipedia.org/wiki/Luigi_Aloisio_Riccio "Aloisio Riccio on Wikipedia") of Cajazzo in Italy and [Edward Fitzgerald](https://en.wikipedia.org/wiki/Edward_Fitzgerald_%28bishop%29 "Edward Fitzgerald on Wikipedia") of Little Rock, Arkansas.[^cathen-vatican] In time all the bishops of the minority accepted the decision.[^odcc]
 
 ### The sudden end
 
@@ -91,9 +93,9 @@ The strongest resistance came from scholars in [Germany](https://en.wikipedia.or
 - **Acts 15:28.** The apostles and elders decide together, a text often cited for the authority of councils.
 - **Galatians 2:11.** Paul opposes Peter "to his face" (BSB), a text often cited against papal claims.
 
-> But I have prayed for you, Simon , that your faith will not fail. And when you have turned back, strengthen your brothers.”
+> And I tell you that you are Peter, and on this rock I will build My church, and the gates of Hades will not prevail against it.
 >
-> Luke 22:32 (BSB)
+> Matthew 16:18 (BSB)
 
 ## Where Things Stand
 
@@ -104,7 +106,7 @@ The decrees remain in force. The Second Vatican Council (1962–1965) repeated t
 ### Among other Christians
 
 - **The Orthodox** can recognize the bishop of Rome as first in honor among bishops. They reject both his direct rule over all churches and his infallibility. They hold that the whole church guards the truth, and that a council's teaching must be received by the church.
-- **Protestants** deny that Christ gave the bishop of Rome this office. They hold that Scripture alone is without error and that popes and councils can be mistaken.
+- **Protestants** deny that Christ gave the bishop of Rome this office. They hold that Scripture is the highest authority, and that popes and councils can be mistaken.
 - **Old Catholics** remain separate from Rome. They have been in full communion with the Church of England since the 1930s.[^odcc]
 
 ### Questions still debated

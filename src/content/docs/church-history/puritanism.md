@@ -47,7 +47,7 @@ The idea of [covenant](/biblical-studies/covenant-in-the-bible/), a binding agre
 
 ### All of life
 
-[William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia") of Cambridge, the first of their theologians to be known across [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia"), called theology "the art of living well."[^ndt-davie] Puritans wrote about marriage, children, work, money, and hard cases of conscience. They taught that ordinary work done for God is a true calling. Paul's words were a kind of motto:
+[William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia") of [Cambridge](https://en.wikipedia.org/wiki/Cambridge "Cambridge on Wikipedia"), the first of their theologians to be known across [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia"), called theology "the art of living well."[^ndt-davie] Puritans wrote about marriage, children, work, money, and hard cases of conscience. They taught that ordinary work done for God is a true calling. Paul's words were a kind of motto:
 
 > So whether you eat or drink or whatever you do, do it all to the glory of God.
 >
@@ -58,7 +58,7 @@ The idea of [covenant](/biblical-studies/covenant-in-the-bible/), a binding agre
 - **William Perkins** (1558–1602) wrote *A Golden Chain*, on the order of [salvation](/systematic-theology/salvation-soteriology/). His teaching on [predestination](/systematic-theology/election-and-predestination/) drew a reply from [Jacobus Arminius](https://en.wikipedia.org/wiki/Jacobus_Arminius "Jacobus Arminius on Wikipedia").[^ndt-davie][^odcc]
 - **[William Ames](https://en.wikipedia.org/wiki/William_Ames "William Ames on Wikipedia")** (1576–1633), his student, was forced into exile in the [Netherlands](https://en.wikipedia.org/wiki/Netherlands "Netherlands on Wikipedia"). His *Marrow of Theology* was widely used.[^ndt-davie]
 - **[Richard Sibbes](https://en.wikipedia.org/wiki/Richard_Sibbes "Richard Sibbes on Wikipedia")** was loved for his gentle and practical sermons.[^ndt-davie]
-- **[John Owen](https://en.wikipedia.org/wiki/John_Owen_%28theologian%29 "John Owen on Wikipedia")** (1618–1683) was perhaps the greatest systematic thinker among them.[^ndt-davie]
+- **[John Owen](https://en.wikipedia.org/wiki/John_Owen_%28theologian%29 "John Owen on Wikipedia")** (1616–1683) was perhaps the greatest systematic thinker among them.[^ndt-davie]
 - **[Richard Baxter](https://en.wikipedia.org/wiki/Richard_Baxter "Richard Baxter on Wikipedia")** (1615–1691) worked among the hand-loom weavers of [Kidderminster](https://en.wikipedia.org/wiki/Kidderminster "Kidderminster on Wikipedia") and wrote *The Reformed Pastor*.[^odcc][^mcgrath-historical-theology]
 - **[John Bunyan](https://en.wikipedia.org/wiki/John_Bunyan "John Bunyan on Wikipedia")** (1628–1688), a mender of metal pots, wrote *The Pilgrim's Progress*. It begins with a man in rags who has "a great burden upon his back," and follows him to the Celestial City.[^bunyan-pilgrim]
 
@@ -78,7 +78,7 @@ Under [Charles I](https://en.wikipedia.org/wiki/Charles_I_of_England "Charles I 
 
 Religion was one cause among several of the civil wars that began in the 1640s. [Parliament](https://en.wikipedia.org/wiki/Parliament_of_England "Parliament on Wikipedia") called the [Westminster Assembly](/church-history/westminster-assembly-1643-1653/), whose confession of faith became the standard for Presbyterians. Bishops and the prayer book were abolished.[^macculloch-history] Puritans could not agree on what should replace them. In 1649 a radical group had the king tried and beheaded. [Oliver Cromwell](https://en.wikipedia.org/wiki/Oliver_Cromwell "Oliver Cromwell on Wikipedia"), a general and an Independent, ruled through most of the 1650s. His government left parishes a good deal of freedom, but its strict rules made it unpopular.[^macculloch-history] In [Ireland](https://en.wikipedia.org/wiki/Ireland "Ireland on Wikipedia") his army had crushed a revolt with great ruthlessness.[^odcc]
 
-After [Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England "Charles II on Wikipedia") returned in 1660, a new [Act of Uniformity](https://en.wikipedia.org/wiki/Act_of_Uniformity_1662 "Act of Uniformity on Wikipedia") in 1662 required every minister to accept the whole [Prayer Book](https://en.wikipedia.org/wiki/Book_of_Common_Prayer "Prayer Book on Wikipedia"). About 2,000 refused and lost their posts.[^odcc] From then on they and their people were known as Dissenters or Nonconformists.
+After [Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England "Charles II on Wikipedia") returned in 1660, a new [Act of Uniformity](https://en.wikipedia.org/wiki/Act_of_Uniformity_1662 "Act of Uniformity on Wikipedia") in 1662 required every minister to accept the whole [Prayer Book](https://en.wikipedia.org/wiki/Book_of_Common_Prayer "Prayer Book on Wikipedia"). About 2,000 ministers who would not conform lost their posts.[^odcc] From then on they and their people were known as Dissenters or Nonconformists.
 
 ### New England
 
@@ -86,7 +86,7 @@ In 1620 a group that included Separatists, later called the Pilgrim Fathers, sai
 
 The colonists wanted freedom to worship as they believed right, and they did not extend it to others. Only church members could vote. [Roger Williams](https://en.wikipedia.org/wiki/Roger_Williams "Roger Williams on Wikipedia") and [Anne Hutchinson](https://en.wikipedia.org/wiki/Anne_Hutchinson "Anne Hutchinson on Wikipedia") had to leave, and four [Quakers](https://en.wikipedia.org/wiki/Quakers "Quakers on Wikipedia") were hanged between 1659 and 1661.[^macculloch-history] In 1692 the witch trials at [Salem](https://en.wikipedia.org/wiki/Salem_witch_trials "Salem on Wikipedia") led to nineteen executions. One of the judges, [Samuel Sewall](https://en.wikipedia.org/wiki/Samuel_Sewall "Samuel Sewall on Wikipedia"), later asked publicly for forgiveness.[^macculloch-history]
 
-Relations with Native Americans were mixed at best. The colony's seal showed a Native American asking for help, but few colonists took up missionary work. [John Eliot](https://en.wikipedia.org/wiki/John_Eliot_%28missionary%29 "John Eliot on Wikipedia") was the chief exception.[^macculloch-history] A devastating war with Native peoples followed in the 1670s. Slavery existed in New England as well. In 1700 Sewall published an early pamphlet against it, arguing from the law of [Moses](/historical-figures-and-councils/moses/).[^macculloch-history]
+Relations with Native Americans were mixed at best. The colony's seal showed a Native American asking for help, but few colonists took up missionary work. [John Eliot](https://en.wikipedia.org/wiki/John_Eliot_%28missionary%29 "John Eliot on Wikipedia") was the chief exception.[^macculloch-history] A devastating war with Native peoples followed in the 1670s. Some New England colonists also held slaves. In 1700 Sewall published an early pamphlet against it, arguing from the law of [Moses](/historical-figures-and-councils/moses/).[^macculloch-history]
 
 ## Key Scripture References
 
@@ -96,7 +96,7 @@ Relations with Native Americans were mixed at best. The colony's seal showed a N
 - **John 3:1-8.** The new birth.
 - **Romans 8:28-30.** The "golden chain" from God's purpose to glory.
 - **1 Corinthians 10:31.** Everything for the glory of God.
-- **2 Corinthians 6:17.** "Come out from among them and be separate" (BSB), a text used by Separatists.
+- **2 Corinthians 6:17.** The call to "come out from among them and be separate" (BSB), a text used by Separatists.
 - **2 Peter 1:10.** Making one's calling sure.
 
 ## Where Things Stand
@@ -106,7 +106,7 @@ Relations with Native Americans were mixed at best. The colony's seal showed a N
 Puritanism as a movement ended in the later seventeenth century, but much came from it.
 
 - **Churches.** Congregationalists, English Presbyterians, and many Baptists have roots in it.
-- **Evangelicalism.** Its stress on conversion passed into the revivals of the eighteenth century. Jonathan Edwards is often seen as the last great Puritan theologian.[^mcgrath-historical-theology]
+- **Evangelicalism.** Its stress on conversion passed into the revivals of the eighteenth century. McGrath calls Jonathan Edwards (1703–1758) the most significant American Puritan theologian.[^mcgrath-historical-theology]
 - **Books.** Charles Spurgeon loved the Puritans in the nineteenth century, and J. I. Packer and Martyn Lloyd-Jones led a new interest in them in the twentieth.[^ndt-davie]
 - **Education.** The colonists founded Harvard in 1636 to train ministers.[^macculloch-history]
 
