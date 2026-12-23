@@ -578,8 +578,6 @@
 		"article": "Acts of the Apostles",
 		"match": [
 			"Gentiles",
-			"Gentiless",
-			"Gentileses",
 			"gentile"
 		]
 	},
@@ -797,7 +795,10 @@
 	{
 		"term": "Parousia",
 		"definition": "Greek for 'coming' or 'presence'. The New Testament word for the return of Christ.",
-		"article": "Eschatology"
+		"article": "Eschatology",
+		"match": [
+			"Parousia"
+		]
 	},
 	{
 		"term": "Pelagianism",
@@ -972,9 +973,14 @@
 	},
 	{
 		"term": "Second Coming",
-		"definition": "The return of Christ in glory at the end of the age. See Parousia.",
+		"definition": "The return of Christ in glory at the end of the present age, to judge the living and the dead. The New Testament's Greek word for it is parousia.",
 		"article": "Eschatology",
-		"hover": false
+		"match": [
+			"Second Coming",
+			"return of Christ",
+			"Christ's return",
+			"return of Jesus"
+		]
 	},
 	{
 		"term": "Septuagint",
@@ -2123,7 +2129,10 @@
 		"varies": true,
 		"match": [
 			"historical-critical method",
-			"historical-critical"
+			"historical-critical",
+			"critical scholars",
+			"critical scholarship",
+			"critical study"
 		]
 	},
 	{
@@ -3675,7 +3684,9 @@
 		"varies": true,
 		"match": [
 			"pseudepigraphy",
-			"pseudepigraphical"
+			"pseudepigraphical",
+			"pseudonymous",
+			"pseudonymity"
 		]
 	},
 	{
@@ -7456,7 +7467,7 @@
 	},
 	{
 		"term": "Encyclical",
-		"definition": "A letter from a pope to the whole church. Eastern patriarchs have also issued encyclicals.",
+		"definition": "A letter sent to many churches at once. In Catholic use it now means a letter from the pope to the whole church; Eastern patriarchs have also issued encyclicals.",
 		"article": "Catholic Church (Catholicism)",
 		"match": [
 			"encyclical",
@@ -7719,7 +7730,7 @@
 	},
 	{
 		"term": "Catholicos",
-		"definition": "The title of the head of some Eastern churches, such as the Armenian and Georgian.",
+		"definition": "The title of the head of several Eastern churches: the Armenian, the Georgian and the Church of the East.",
 		"article": "Church of the East Tradition",
 		"match": [
 			"catholicos",
@@ -7728,7 +7739,7 @@
 	},
 	{
 		"term": "Qnoma",
-		"definition": "A Syriac term used by the Church of the East for the concrete reality of a nature, often compared to the Greek hypostasis.",
+		"definition": "A Syriac term. The Church of the East uses it for a nature together with its own set of characteristics, so 'hypostasis', the usual translation, can mislead.",
 		"article": "Church of the East Tradition",
 		"match": [
 			"qnoma"
@@ -7792,7 +7803,7 @@
 	},
 	{
 		"term": "Emancipation",
-		"definition": "The freeing of enslaved people.",
+		"definition": "The freeing of enslaved people. In Britain, 'Catholic emancipation' meant the lifting of legal restrictions on Catholics.",
 		"match": [
 			"emancipation",
 			"manumission"
@@ -7807,6 +7818,113 @@
 			"baptized",
 			"baptizes",
 			"baptizing"
+		]
+	},
+	{
+		"term": "The Apocalypse",
+		"definition": "Another name for Revelation, the last book of the New Testament, from the Greek word for an unveiling.",
+		"article": "Book of Revelation",
+		"match": [
+			"the Apocalypse"
+		]
+	},
+	{
+		"term": "Manuscript",
+		"definition": "A text written by hand. Before printing, every copy of the Bible was made this way, and scholars compare the surviving copies to establish its wording.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"manuscript",
+			"manuscripts"
+		]
+	},
+	{
+		"term": "Catholic Epistles",
+		"definition": "Seven New Testament letters: James, 1 and 2 Peter, 1, 2 and 3 John, and Jude. 'Catholic' here means general, because most of them are not addressed to one particular church.",
+		"article": "New Testament",
+		"match": [
+			"Catholic Epistles",
+			"general epistles",
+			"general letters"
+		]
+	},
+	{
+		"term": "Johannine",
+		"definition": "Relating to John: used of the Gospel and three letters that bear his name, and sometimes of Revelation. Scholars debate whether one author wrote them all.",
+		"article": "The Four Gospels",
+		"match": [
+			"Johannine"
+		]
+	},
+	{
+		"term": "Historical Jesus",
+		"definition": "Jesus as he can be known through the methods of historical research. The modern 'quest' for the historical Jesus began in the eighteenth century, and its portraits of him differ widely.",
+		"article": "Jesus of Nazareth",
+		"match": [
+			"historical Jesus"
+		]
+	},
+	{
+		"term": "Lord",
+		"definition": "In the Greek Old Testament, the word that stands for God's own name. Early Christians confessed Jesus as Lord, and the creed of Constantinople also gives the title to the Holy Spirit.",
+		"article": "Christology",
+		"match": [
+			"as Lord",
+			"and Lord",
+			"Jesus is Lord"
+		],
+		"cs": true
+	},
+	{
+		"term": "End of the age",
+		"definition": "A New Testament phrase for the close of the present order of the world, when God judges and Christ returns.",
+		"article": "Eschatology",
+		"match": [
+			"end of the age",
+			"close of the age"
+		]
+	},
+	{
+		"term": "Age to come",
+		"definition": "In Jewish and New Testament thought, the time when God's rule will be fully seen, in contrast to the present age. The New Testament speaks of it as already begun in Jesus.",
+		"article": "Eschatology",
+		"match": [
+			"age to come"
+		]
+	},
+	{
+		"term": "Fulfillment",
+		"definition": "The coming about of what was promised or foreshadowed. The New Testament writers present Jesus as the fulfillment of the Scriptures of Israel.",
+		"article": "New Testament",
+		"match": [
+			"fulfillment"
+		]
+	},
+	{
+		"term": "Congregation",
+		"definition": "A gathering of believers for worship, or the local church they form. In Catholic use the word can also name a religious community or a department of the Vatican.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"congregation",
+			"congregations"
+		],
+		"cs": true
+	},
+	{
+		"term": "Koine Greek",
+		"definition": "The common Greek of the eastern Mediterranean after Alexander the Great, and the language of the New Testament.",
+		"article": "New Testament",
+		"match": [
+			"Koine Greek",
+			"Koine"
+		],
+		"cs": true
+	},
+	{
+		"term": "Johannine Comma",
+		"definition": "Words naming the Father, the Word and the Holy Spirit as three witnesses in heaven, added to 1 John 5:7 in later Latin copies. They are missing from the early Greek manuscripts, and modern translations leave them out.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Johannine Comma"
 		]
 	}
 ]
