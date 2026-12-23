@@ -5763,5 +5763,140 @@
 		"url": "https://www.newadvent.org/cathen/05263a.htm",
 		"expect": "Ecclesiasticus",
 		"note": "Read 2026-12-23 (via page fetch): prologue, 132 BC, Hebrew fragments."
+	},
+	{
+		"id": "schaff-hcc5",
+		"kind": "online",
+		"who": "Schaff, Philip, and David S. Schaff",
+		"title": "History of the Christian Church, vol. 5 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc5.html",
+		"expect": "History of the Christian Church",
+		"note": "Public domain (1907); dated, so use it for dates, events and older debates. Section 70 on Francis read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "sabatier-francis",
+		"kind": "online",
+		"who": "Sabatier, Paul",
+		"title": "Life of St. Francis of Assisi, trans. Louise Seymour Houghton (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/18787",
+		"expect": "Francis of Assisi",
+		"note": "Public domain (1894); a Protestant scholar critical of the papal court. Relevant passages read 2026-12-23."
+	},
+	{
+		"id": "cathen-rule-francis",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Rule of Saint Francis",
+		"url": "https://www.newadvent.org/cathen/06208a.htm",
+		"expect": "Rule of Saint Francis",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "laudato-si",
+		"kind": "online",
+		"who": "Francis, Pope",
+		"title": "Laudato Si' (2015)",
+		"url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+		"expect": "Laudato",
+		"note": "Sections 1, 10 to 12 and 87 read 2026-12-23."
+	},
+	{
+		"id": "chi-spurgeon-timeline",
+		"kind": "online",
+		"who": "Christian History Institute",
+		"title": "Christian History Timeline: Charles Haddon Spurgeon (Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/charles-spurgeon-timeline",
+		"expect": "Spurgeon",
+		"note": "Read 2026-12-23. A popular but edited magazine; first published in Christian History issue 29, 1991."
+	},
+	{
+		"id": "chi-spurgeon-beliefs",
+		"kind": "online",
+		"who": "Hopkins, Mark",
+		"title": "What Did Spurgeon Believe? (Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/what-did-spurgeon-believe",
+		"expect": "What Did Spurgeon Believe",
+		"note": "Read 2026-12-23. A popular but edited magazine; first published in Christian History issue 29, 1991."
+	},
+	{
+		"id": "chi-spurgeon-life",
+		"kind": "online",
+		"who": "Kruppa, Patricia Stallings",
+		"title": "The Life and Times of Charles H. Spurgeon (Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/life-and-times-of-charles-haddon-spurgeon",
+		"expect": "Spurgeon",
+		"note": "Read 2026-12-23. A popular but edited magazine; first published in Christian History issue 29, 1991."
+	},
+	{
+		"id": "chi-spurgeon-agonies",
+		"kind": "online",
+		"who": "Amundsen, Darrel W.",
+		"title": "The Anguish and Agonies of Charles Spurgeon (Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/anguish-and-agonies-of-charles-spurgeon",
+		"expect": "Anguish",
+		"note": "Read 2026-12-23. A popular but edited magazine; first published in Christian History issue 29, 1991."
+	},
+	{
+		"id": "chi-spurgeon-facts",
+		"kind": "online",
+		"who": "Hayden, Eric W.",
+		"title": "Charles H. Spurgeon: Did You Know? (Christian History Institute)",
+		"url": "https://christianhistoryinstitute.org/magazine/article/spurgeon-did-you-know",
+		"expect": "Did You Know",
+		"note": "Read 2026-12-23. A popular but edited magazine; first published in Christian History issue 29, 1991."
+	},
+	{
+		"id": "nps-truth-akron",
+		"kind": "online",
+		"who": "National Park Service",
+		"title": "Sojourner Truth: Ain't I A Woman?",
+		"url": "https://www.nps.gov/articles/sojourner-truth.htm",
+		"expect": "Sojourner Truth",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "aoc-truth",
+		"kind": "online",
+		"who": "Architect of the Capitol",
+		"title": "Sojourner Truth Bust",
+		"url": "https://www.aoc.gov/explore-capitol-campus/art/sojourner-truth-bust",
+		"expect": "Sojourner Truth",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "truth-narrative-1875",
+		"kind": "online",
+		"who": "Truth, Sojourner, Olive Gilbert, and Frances W. Titus",
+		"title": "Narrative of Sojourner Truth, with the \"Book of Life\" (1875; Internet Archive)",
+		"url": "https://archive.org/details/narrativeofsojourner00gilb",
+		"expect": "Sojourner Truth",
+		"note": "Gage's account of the Akron speech read 2026-12-23."
+	},
+	{
+		"id": "pew-spirit-power",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Spirit and Power: A 10-Country Survey of Pentecostals",
+		"url": "https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/",
+		"expect": "Spirit and Power",
+		"note": "Executive summary read 2026-12-23."
+	},
+	{
+		"id": "sanneh-guilt",
+		"kind": "online",
+		"who": "Sanneh, Lamin",
+		"title": "Christian Missions and the Western Guilt Complex",
+		"url": "https://www.religion-online.org/article/christian-missions-and-the-western-guilt-complex/",
+		"expect": "vernacular translation",
+		"note": "The Christian Century, 8 April 1987, reproduced by Religion Online with permission. Read 2026-12-23."
+	},
+	{
+		"id": "bonk-dacb",
+		"kind": "online",
+		"who": "Bonk, Jonathan J.",
+		"title": "Ecclesiastical Cartography and the Invisible Continent",
+		"url": "https://dacb.org/about/bonk-article/",
+		"expect": "Invisible Continent",
+		"note": "Lecture, 2008, updated 2009. Passages on African catechists read 2026-12-23."
 	}
 ]

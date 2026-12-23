@@ -16,7 +16,7 @@ APPLY = '--apply' in sys.argv
 ALIASES = json.load(open('src/data/link-aliases.json', encoding='utf-8'))  # {"Phrase": "/division/slug/"}
 GENERIC = {'Revelation','Creation','Providence','Sin','Grace','Salvation','Election','Covenant','Justification',
            'Atonement','Incarnation','Sacraments','Poetry','Prophets','Pentateuch','Acts'}
-BAD_AFTER = r'\s+(?:King|Jr|Sr\b|Wesley|Mack|VI|III|II|IV|the Great|Kuhn|Tillich|Bunyan|ben Sira|Barabbas|Justus|the Son of Sirach)'
+BAD_AFTER = r'\s+(?:King|Jr|Sr\b|Wesley|Mack|VI|III|II|IV|the Great|Kuhn|Tillich|Sabatier|Bunyan|ben Sira|Barabbas|Justus|the Son of Sirach)'
 BAD_BEFORE = r'(?:Saint|St\.?|Pope|Martin|John|Society of|Wisdom of|Christ|Lord|Church of|Father|Brother)\s+$'
 arts = {}
 for f in glob.glob('src/content/docs/*/*.md'):
