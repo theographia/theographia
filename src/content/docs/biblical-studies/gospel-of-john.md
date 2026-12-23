@@ -76,7 +76,7 @@ The story of the woman caught in adultery (7:53-8:11) is missing from the best G
 
 ### The world behind the Gospel
 
-John was once widely thought to be a Greek book, shaped by philosophy or by early [Gnosticism](https://en.wikipedia.org/wiki/Gnosticism "Gnosticism on Wikipedia"). The [Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls "Dead Sea Scrolls on Wikipedia") changed the discussion. They show [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia") in [Palestine](https://en.wikipedia.org/wiki/Palestine_%28region%29 "Palestine on Wikipedia") speaking of light and darkness, truth and falsehood, in ways that resemble John.[^brown-nt] John also knows Jerusalem, the Jewish feasts, and Jewish customs well.[^brown-nt]
+John was once widely thought to be a Greek book, shaped by philosophy or by early [Gnosticism](https://en.wikipedia.org/wiki/Gnosticism "Gnosticism on Wikipedia"). The [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/) changed the discussion. They show [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia") in [Palestine](https://en.wikipedia.org/wiki/Palestine_%28region%29 "Palestine on Wikipedia") speaking of light and darkness, truth and falsehood, in ways that resemble John.[^brown-nt] John also knows Jerusalem, the Jewish feasts, and Jewish customs well.[^brown-nt]
 
 John three times mentions believers being put out of the synagogue (9:22; 12:42; 16:2). Many scholars think that this reflects a painful break in the life of the community behind the Gospel, between Jews who believed in Jesus and other Jews. The details are debated.[^brown-nt][^hurtado-lord]
 

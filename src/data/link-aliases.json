@@ -521,7 +521,9 @@
    "angels-and-demons",
    "satan-and-spiritual-evil",
    "divine-omniscience-and-foreknowledge",
-   "biblical-studies-scope-and-methods"
+   "biblical-studies-scope-and-methods",
+   "dead-sea-scrolls",
+   "marcion-and-the-canon-controversy"
   ]
  ],
  "Psalms": [
@@ -548,5 +550,17 @@
   "(?:Second Council of|second council of|Second) $"
  ],
  "Septuagint": "/biblical-studies/septuagint-greek-old-testament/",
- "LXX": "/biblical-studies/septuagint-greek-old-testament/"
+ "LXX": "/biblical-studies/septuagint-greek-old-testament/",
+ "Athanasius": [
+  "/historical-figures-and-councils/athanasius-of-alexandria/",
+  "\\s+Kircher|\\s+of (?!Alexandria)"
+ ],
+ "Athanasius of Alexandria": "/historical-figures-and-councils/athanasius-of-alexandria/",
+ "Dead Sea Scrolls": "/biblical-studies/dead-sea-scrolls/",
+ "Dead Sea Scroll": "/biblical-studies/dead-sea-scrolls/",
+ "Marcion": "/church-history/marcion-and-the-canon-controversy/",
+ "Marcion of Sinope": "/church-history/marcion-and-the-canon-controversy/",
+ "Marcionism": "/church-history/marcion-and-the-canon-controversy/",
+ "Marcionites": "/church-history/marcion-and-the-canon-controversy/",
+ "Marcionite": "/church-history/marcion-and-the-canon-controversy/"
 }

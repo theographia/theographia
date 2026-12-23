@@ -8157,5 +8157,185 @@
 		"url": "https://ccel.org/ccel/schaff/npnf201.iv.vi.ii.lxviii.html",
 		"expect": "of a truly insignificant character",
 		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "athanasius-incarnation-9",
+		"kind": "online",
+		"who": "Athanasius of Alexandria",
+		"title": "On the Incarnation of the Word, chapter 9 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf204.vii.ii.ix.html",
+		"expect": "He takes to Himself a body capable of death",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "athanasius-incarnation-54",
+		"kind": "online",
+		"who": "Athanasius of Alexandria",
+		"title": "On the Incarnation of the Word, chapter 54 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf204.vii.ii.liv.html",
+		"expect": "He was made man that we might be made God",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "popovic-dating",
+		"kind": "online",
+		"who": "Popovic, Mladen, and others",
+		"title": "Dating Ancient Manuscripts Using Radiocarbon and AI-Based Writing Style Analysis (PLOS One, 2025; PubMed Central)",
+		"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12136314/",
+		"expect": "leading to a new chronology of the scrolls",
+		"note": "Abstract and parts of the text read. Read 2026-12-23."
+	},
+	{
+		"id": "motb-forgeries",
+		"kind": "online",
+		"who": "Museum of the Bible",
+		"title": "Dead Sea Scroll Fragments (Museum of the Bible, Washington)",
+		"url": "https://www.museumofthebible.org/dead-sea-scroll-fragments",
+		"expect": "are modern forgeries",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-marcion1",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "Against Marcion, book 1 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/03121.htm",
+		"expect": "fouler than any Scythian",
+		"note": "Chapters 1, 2, 19 and 29 read. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-haer-1-27",
+		"kind": "online",
+		"who": "Irenaeus of Lyons",
+		"title": "Against Heresies, book 1, chapter 27 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103127.htm",
+		"expect": "Cerdo was one who took his system",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-haer-3-3",
+		"kind": "online",
+		"who": "Irenaeus of Lyons",
+		"title": "Against Heresies, book 3, chapter 3 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103303.htm",
+		"expect": "who met him on one occasion",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-haer-3-11",
+		"kind": "online",
+		"who": "Irenaeus of Lyons",
+		"title": "Against Heresies, book 3, chapter 11 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103311.htm",
+		"expect": "mutilating that according to Luke",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "anatolios-athanasius",
+		"kind": "book",
+		"who": "Anatolios, Khaled",
+		"title": "Athanasius",
+		"publisher": "Taylor & Francis Group",
+		"year": "2003",
+		"isbn": "9781134633814",
+		"note": "In Jonathan's Calibre library (epub). The copyright page gives Routledge (part of Taylor and Francis), 2004; publisher and year here follow the catalog entry for the ebook. Early Church Fathers series. Introduction on his life and work read; parts of the texts. Read 2026-12-23."
+	},
+	{
+		"id": "vermes-scrolls",
+		"kind": "book",
+		"who": "Vermes, Geza",
+		"title": "The Complete Dead Sea Scrolls in English",
+		"publisher": "Penguin",
+		"year": "2011",
+		"isbn": "9780141197319",
+		"note": "In Jonathan's Calibre library (epub). Fiftieth anniversary edition. Introduction and parts of the Community Rule and Damascus Document read. Read 2026-12-23."
+	},
+	{
+		"id": "abegg-dss-bible",
+		"kind": "book",
+		"who": "Abegg, Martin, Jr.; Flint, Peter; Ulrich, Eugene",
+		"title": "The Dead Sea Scrolls Bible",
+		"publisher": "HarperSanFrancisco",
+		"year": "1999",
+		"isbn": "9780060600648",
+		"note": "In Jonathan's Calibre library (epub). Introduction and introductions to several books read. Read 2026-12-23."
+	},
+	{
+		"id": "charlesworth-dss",
+		"kind": "book",
+		"who": "Charlesworth, James H.",
+		"title": "Jesus and the Dead Sea Scrolls",
+		"publisher": "Doubleday",
+		"year": "1995",
+		"isbn": "9780385478441",
+		"note": "In Jonathan's Calibre library (epub). First published 1992. Chapter 1 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "collins-scriptures",
+		"kind": "book",
+		"who": "Collins, John J.; Evans, Craig A.; McDonald, Lee Martin",
+		"title": "Ancient Jewish and Christian Scriptures",
+		"publisher": "Westminster John Knox Press",
+		"year": "2020",
+		"isbn": "9780664265977",
+		"note": "In Jonathan's Calibre library (epub). Chapters by Collins read in part. Read 2026-12-23."
+	},
+	{
+		"id": "collins-apocalyptic",
+		"kind": "book",
+		"who": "Collins, John J.",
+		"title": "The Apocalyptic Imagination: An Introduction to Jewish Apocalyptic Literature",
+		"publisher": "Eerdmans",
+		"year": "2016",
+		"isbn": "9780802872791",
+		"note": "In Jonathan's Calibre library (epub). Third edition. Chapter on Qumran read in part. Read 2026-12-23."
+	},
+	{
+		"id": "barton-marcion",
+		"kind": "book",
+		"who": "McDonald, Lee Martin; Sanders, James A.",
+		"title": "The Canon Debate",
+		"publisher": "Hendrickson Publishers",
+		"year": "2002",
+		"isbn": "9781565635173",
+		"note": "In Jonathan's Calibre library (epub). Read in the Baker Academic ebook of the same 2002 book. John Barton, chapter 20, Marcion Revisited, read. Read 2026-12-23."
+	},
+	{
+		"id": "mcdonald-canon",
+		"kind": "book",
+		"who": "McDonald, Lee Martin",
+		"title": "The Biblical Canon: Its Origin, Transmission, and Authority",
+		"publisher": "Hendrickson Publishers",
+		"year": "2007",
+		"isbn": "9781565639256",
+		"note": "In Jonathan's Calibre library (epub). Read in the Baker Academic ebook of the same 2007 book. Section on Marcion read. Read 2026-12-23."
+	},
+	{
+		"id": "fredriksen-sin",
+		"kind": "book",
+		"who": "Fredriksen, Paula",
+		"title": "Sin: The Early History of an Idea",
+		"publisher": "Princeton University Press",
+		"year": "2012",
+		"isbn": "9780691128900",
+		"note": "In Jonathan's Calibre library (epub). Chapter 2 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-haer-3-13",
+		"kind": "online",
+		"who": "Irenaeus of Lyons",
+		"title": "Against Heresies, book 3, chapter 13 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103313.htm",
+		"expect": "that Paul was the only apostle who had knowledge",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-marcion2",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "Against Marcion, book 2 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/03122.htm",
+		"expect": "Wherein Tertullian shows that the creator",
+		"note": "Read in part. Read 2026-12-23."
 	}
 ]

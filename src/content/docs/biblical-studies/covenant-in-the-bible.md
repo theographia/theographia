@@ -74,7 +74,7 @@ The prophets accused Israel of breaking the covenant and warned of judgment. The
 >
 > Jeremiah 31:31-33 (BSB)
 
-Other prophets speak of an inward renewal and a covenant of peace, as in Ezekiel 36:26-27 and 37:26, and of an everlasting covenant in [Isaiah](/biblical-studies/book-of-isaiah/) 55:3.[^bibleodyssey-covenant] The community at Qumran, whose writings are among the [Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls "Dead Sea Scrolls on Wikipedia"), spoke of God having made a new covenant with the community.[^sanders-ppj] Christians read Jeremiah's promise as fulfilled in Jesus, and Jewish readers have generally understood it as a promise of the inner renewal of Israel's own covenant relationship with God, not as the replacement of the Torah. The relationship between these readings is described in the planned article on the New Covenant in Jeremiah and the New Testament.
+Other prophets speak of an inward renewal and a covenant of peace, as in Ezekiel 36:26-27 and 37:26, and of an everlasting covenant in [Isaiah](/biblical-studies/book-of-isaiah/) 55:3.[^bibleodyssey-covenant] The community at Qumran, whose writings are among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/), spoke of God having made a new covenant with the community.[^sanders-ppj] Christians read Jeremiah's promise as fulfilled in Jesus, and Jewish readers have generally understood it as a promise of the inner renewal of Israel's own covenant relationship with God, not as the replacement of the Torah. The relationship between these readings is described in the planned article on the New Covenant in Jeremiah and the New Testament.
 
 ### The covenant in the New Testament
 

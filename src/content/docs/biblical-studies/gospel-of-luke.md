@@ -90,7 +90,7 @@ Most scholars think that Luke used Mark, which supplies about a third of the boo
 
 **The text.** Old manuscripts differ at some points. Some lack the prayer "Father, forgive them" (Luke 23:34), and one group has a shorter form of the words over the bread and cup at the Last Supper. Most scholars now accept the longer form of the Supper, in part because it is in a very old copy of Luke, known as P75.[^brown-nt]
 
-**Marcion's Gospel.** In the second century [Marcion](https://en.wikipedia.org/wiki/Marcion_of_Sinope "Marcion on Wikipedia") used a shorter form of Luke. Irenaeus accused him of cutting out what did not suit him.[^irenaeus-ah1-27] Some scholars now argue that Marcion's text was not simply a cut-down Luke, and a few think that it was the earlier of the two.[^zac-marcion-gospel]
+**Marcion's Gospel.** In the second century [Marcion](/church-history/marcion-and-the-canon-controversy/) used a shorter form of Luke. Irenaeus accused him of cutting out what did not suit him.[^irenaeus-ah1-27] Some scholars now argue that Marcion's text was not simply a cut-down Luke, and a few think that it was the earlier of the two.[^zac-marcion-gospel]
 
 **The [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") people.** Some scholars find Luke and Acts hostile to Jews who did not accept Jesus.[^brown-nt] The Oxford dictionary says that Luke places responsibility for the crucifixion on the Jews.[^odcc] Brown sees a more mixed picture. He finds that in the story of the passion Luke is kinder to the Jewish people than the other Gospels are, and that Acts tells of many Jews who believed.[^brown-nt]
 

@@ -75,7 +75,7 @@ The Bible does not tell how Isaiah died. Later Jewish tradition says that wicked
 
 The rabbis placed Isaiah next to [Moses](/historical-figures-and-councils/moses/) among the prophets. They said that he had reduced all the commandments to two, justice and charity.[^jewish-enc-isaiah] More of the readings from the Prophets in the synagogue come from Isaiah than from any other book.[^bo-isaiah] They include words of comfort that are read after the fast for the destruction of the Temple.
 
-Among the [Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls "Dead Sea Scrolls on Wikipedia") were at least twenty-one copies of Isaiah.[^bo-isaiah] One of them is almost complete, and it is about a thousand years older than the Hebrew copies known before.
+Among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/) were at least twenty-one copies of Isaiah.[^bo-isaiah] One of them is almost complete, and it is about a thousand years older than the Hebrew copies known before.
 
 ### In Christian tradition
 
