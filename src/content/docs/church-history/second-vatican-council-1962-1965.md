@@ -26,9 +26,9 @@ His opening speech, on October 11, 1962, set the tone. He disagreed with "prophe
 
 **1964.** The bishops approved the documents on the church, on ecumenism, and on the Eastern Catholic churches.[^dyrness-gdt]
 
-**1965.** Eleven more documents followed in the last session, including those on revelation, religious freedom, and the church in the modern world. On December 7 the pope and [Patriarch Athenagoras](https://en.wikipedia.org/wiki/Athenagoras_I_of_Constantinople "Patriarch Athenagoras on Wikipedia") of Constantinople expressed regret for the excommunications exchanged in 1054.[^paul6-athenagoras] The council closed the next day.[^dyrness-gdt]
+**1965.** Eleven more documents followed in the last session, including those on revelation, religious freedom, and the church in the modern world. On December 7 the pope and [Patriarch Athenagoras](https://en.wikipedia.org/wiki/Athenagoras_I_of_Constantinople "Patriarch Athenagoras on Wikipedia") of [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia") expressed regret for the excommunications exchanged in 1054.[^paul6-athenagoras] The council closed the next day.[^dyrness-gdt]
 
-Observers from other churches attended every session, though they could not address the assembly. A small number of lay people were also invited as guests, among them some women, most of them nuns.[^dyrness-gdt][^macculloch-history]
+Observers from other churches attended every session, though they could not address the assembly. A small number of lay people and members of religious orders were also invited, among them some women, mostly nuns.[^dyrness-gdt][^macculloch-history]
 
 ### The documents
 
@@ -41,7 +41,7 @@ There are four constitutions, nine decrees, and three declarations.[^dyrness-gdt
 
 ### Worship
 
-The council wanted all the faithful to be led to a full, conscious, and active part in the liturgy, which is their right and duty because of their [baptism](/systematic-theology/sacraments-and-ordinances/). It kept [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") as the language of the Latin rites but allowed a wider use of the mother tongue.[^sacrosanctum-concilium] In the years that followed the change went much further than that sentence suggests. The Mass was said almost everywhere in local languages, and usually with the priest facing the people.[^macculloch-history]
+The council wanted all the faithful to be led to a full, conscious, and active part in the liturgy, which is their right and duty because of their [baptism](/systematic-theology/sacraments-and-ordinances/). It kept [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") as the language of the Latin rites but allowed a wider use of the mother tongue.[^sacrosanctum-concilium] In the years that followed the change went much further. The Mass was said almost everywhere in local languages, and usually with the priest facing the people.[^macculloch-history]
 
 ### The church
 
@@ -49,7 +49,7 @@ The council wanted all the faithful to be led to a full, conscious, and active p
 
 The [First Vatican Council](https://en.wikipedia.org/wiki/First_Vatican_Council "First Vatican Council on Wikipedia") in 1870 had defined the pope's authority and infallibility. The second repeated this teaching and set beside it the authority of the bishops as a body, a teaching known as *collegiality*. Together with the pope, and never without him, the bishops hold supreme authority over the whole church.[^lumen-gentium] An explanatory note, added with the pope's approval to reassure a worried minority, spelled out the limits.[^macculloch-history]
 
-The document also says that the church of Christ "subsists in" the Catholic Church, while many elements of holiness and truth are found outside its visible bounds.[^lumen-gentium] Many readers noticed that it does not simply say "is." In 2007 the Vatican's doctrinal office explained that the phrase expresses the lasting identity of Christ's church in the Catholic Church, and that Christ's church is still present and at work in other churches and communities.[^cdf-subsistit]
+The document also says that the church of Christ "subsists in" the Catholic Church, while many elements of holiness and truth are found outside its visible bounds.[^lumen-gentium] Many readers noticed that it does not simply say "is." In 2007 the Vatican's doctrinal office explained that the phrase expresses the lasting identity of Christ's church in the Catholic Church, and that Christ's church is still present and at work in other churches and communities. It said that the wording did not change Catholic teaching, and that "subsists" can be said of the Catholic Church alone.[^cdf-subsistit]
 
 ### Scripture and tradition
 
@@ -71,7 +71,7 @@ The document also says that the church of Christ "subsists in" the Catholic Chur
 
 ## Historical Context
 
-**Before the council.** In the nineteenth and early twentieth centuries popes had often spoken of the modern world as an enemy, from the *Syllabus of Errors* (1864) to the campaign against "Modernism" under Pius X.[^macculloch-history] Two world wars had since thrown Catholics together with other Christians. The council also met during the [Cold War](https://en.wikipedia.org/wiki/Cold_War "Cold War on Wikipedia"), and as Europe's colonies were becoming independent.[^dyrness-gdt]
+**Before the council.** In the nineteenth and early twentieth centuries popes had often taken a combative tone toward modern ideas, from the *Syllabus of Errors* (1864) to the campaign against "Modernism" under Pius X.[^macculloch-history] Two world wars had since thrown Catholics together with other Christians. The council also met during the [Cold War](https://en.wikipedia.org/wiki/Cold_War "Cold War on Wikipedia"), and as Europe's colonies were becoming independent.[^dyrness-gdt]
 
 **A world church.** The First Vatican Council had about 750 members, most of them European. Vatican II brought together some 2,650 bishops from 136 nations.[^dyrness-gdt] The German theologian [Karl Rahner](https://en.wikipedia.org/wiki/Karl_Rahner "Karl Rahner on Wikipedia") later called it the beginning of a truly "world church."[^dyrness-gdt]
 
@@ -97,13 +97,11 @@ On the Jewish people the council appealed to Paul: "For God’s gifts and His ca
 
 ## Where Things Stand
 
-**Two readings.** In 2005 Benedict XVI, who had been at the council as a young theologian, contrasted two ways of understanding it. One sees a break with the past and looks to the council's spirit beyond its texts. The other, which he supported, sees reform within a single continuing church.[^benedict-2005] Others stress how much the council changed. MacCulloch heads his account of it "half a revolution."[^macculloch-history]
+**Two readings.** In 2005 Benedict XVI, who had been at the council as a young theologian, contrasted two ways of understanding it. One sees a break with the past and looks to the council's spirit beyond its texts. (Some traditionalists also see a break, and regret it.) The other, which he supported, sees reform within a single continuing church.[^benedict-2005] Others stress how much the council changed. MacCulloch heads his account of it "half a revolution."[^macculloch-history]
 
-**The older Mass.** Benedict allowed wider use of the 1962 Latin Mass in 2007.[^summorum-pontificum] In 2021 Pope Francis restricted it again and called the reformed books the only expression of the Roman Rite.[^traditionis-custodes]
+**The older Mass.** Benedict allowed wider use of the 1962 Latin Mass in 2007.[^summorum-pontificum] In 2021 Pope Francis restricted it again and called the reformed books the only expression of the Roman Rite's "law of prayer."[^traditionis-custodes]
 
-**Refusal.** Archbishop Marcel Lefebvre's Society of Saint Pius X rejects parts of the council's teaching on ecumenism, religious freedom, and collegiality.[^ewtn-sspx-2026] In 1988 he consecrated four bishops without the pope's permission, and John Paul II declared him and them excommunicated.[^ecclesia-dei] Benedict lifted the penalties on the four in 2009.[^benedict-2009] On July 1, 2026, the society again consecrated four bishops without permission. The next day the Vatican declared the bishops excommunicated and the society's clergy to be in schism.[^vaticannews-sspx-2026] The society rejects the sentence as unjust and invalid and says that it means to remain faithful to the church.[^ewtn-sspx-2026]
-
-For most Catholics the council's reforms are simply the church they know.
+**Refusal.** Archbishop Marcel Lefebvre's Society of Saint Pius X rejects parts of the council's teaching on ecumenism, religious freedom, and collegiality.[^ewtn-sspx-2026] In 1988 he consecrated four bishops without the pope's permission, and John Paul II declared him and them excommunicated.[^ecclesia-dei] Benedict lifted the penalties on the four in 2009.[^benedict-2009] On July 1, 2026, the society again consecrated four bishops without permission. The next day the Vatican declared the two consecrating bishops and the four new ones excommunicated, and the society's clergy to be in schism.[^vaticannews-sspx-2026] The society rejects the sentence as unjust and invalid and says that it means to remain faithful to the church.[^ewtn-sspx-2026]
 
 ## Related Articles
 
@@ -130,7 +128,7 @@ For most Catholics the council's reforms are simply the church they know.
 - Benedict XVI. [*Summorum Pontificum*](https://www.vatican.va/content/benedict-xvi/en/motu_proprio/documents/hf_ben-xvi_motu-proprio_20070707_summorum-pontificum.html) (2007), article 1. Vatican website.
 - Benedict XVI. [Address to the Roman Curia](https://www.vatican.va/content/benedict-xvi/en/speeches/2005/december/documents/hf_ben_xvi_spe_20051222_roman-curia.html). December 22, 2005. Vatican website.
 - Benedict XVI. [Letter on the remission of the excommunication of the four bishops consecrated by Archbishop Lefebvre](https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html). March 10, 2009. Vatican website.
-- Congregation for the Doctrine of the Faith. [Responses to Some Questions Regarding Certain Aspects of the Doctrine on the Church](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20070629_responsa-quaestiones_en.html) (2007), second question. Vatican website.
+- Congregation for the Doctrine of the Faith. [Responses to Some Questions Regarding Certain Aspects of the Doctrine on the Church](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20070629_responsa-quaestiones_en.html) (2007), second and third questions. Vatican website.
 - Francis. [*Traditionis Custodes*](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20210716-motu-proprio-traditionis-custodes.html) (2021), articles 1 to 3. Vatican website.
 - John Paul II. [*Ecclesia Dei*](https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_02071988_ecclesia-dei.html) (1988), sections 1 to 3. Vatican website.
 - John XXIII. [Opening speech to the council](https://vatican2voice.org/91docs/opening_speech.htm). October 11, 1962. Vatican II: Voice of the Church.
@@ -154,7 +152,7 @@ For most Catholics the council's reforms are simply the church they know.
 [^paul6-athenagoras]: Paul VI and Athenagoras I. [Joint Catholic-Orthodox Declaration](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html). December 7, 1965. Vatican website.
 [^sacrosanctum-concilium]: Second Vatican Council. [*Sacrosanctum Concilium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html) (1963), sections 14 and 36. Vatican website.
 [^lumen-gentium]: Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (1964). Vatican website.
-[^cdf-subsistit]: Congregation for the Doctrine of the Faith. [Responses to Some Questions Regarding Certain Aspects of the Doctrine on the Church](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20070629_responsa-quaestiones_en.html) (2007), second question. Vatican website.
+[^cdf-subsistit]: Congregation for the Doctrine of the Faith. [Responses to Some Questions Regarding Certain Aspects of the Doctrine on the Church](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20070629_responsa-quaestiones_en.html) (2007), second and third questions. Vatican website.
 [^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (1965). Vatican website.
 [^unitatis-redintegratio]: Second Vatican Council. [*Unitatis Redintegratio*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) (1964). Vatican website.
 [^vatican-nostra-aetate]: Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965). Vatican website.

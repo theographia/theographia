@@ -6,7 +6,7 @@ id: "THG-0616"
 
 ## Quick Summary
 
-When soldiers took his father away to be killed for being a Christian, the teenage Origen wanted to go and die with him. His mother stopped him by hiding his clothes.[^eusebius-ch6] The boy she saved became the most learned Christian of the third century. Origen (c. 185–c. 254) taught at [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") in Egypt and later at [Caesarea](https://en.wikipedia.org/wiki/Caesarea_Maritima "Caesarea on Wikipedia") in Palestine. He compared the texts of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) word by word, explained most of the books of [the Bible](/systematic-theology/scripture-and-its-authority/), answered the sharpest pagan critic of the faith, and wrote one of the first attempts to set out Christian teaching as a connected whole.[^odcc][^ndt-davie] He is also one of the most disputed teachers in Christian history. Almost three centuries after his death, ideas linked to his name were condemned, and much of what he wrote has been lost.[^odcc]
+When his father was arrested for being a Christian, the teenage Origen wanted to go and die with him. His mother stopped him by hiding his clothes.[^eusebius-ch6] The boy she saved became the most learned Christian of the third century. Origen (c. 185–c. 254) taught at [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") in [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") and later at [Caesarea](https://en.wikipedia.org/wiki/Caesarea_Maritima "Caesarea on Wikipedia") in Palestine. He compared the texts of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) word by word, explained most of the books of [the Bible](/systematic-theology/scripture-and-its-authority/), answered the sharpest pagan critic of the faith, and wrote one of the first attempts to set out Christian teaching as a connected whole.[^odcc][^ndt-davie] He is also one of the most disputed teachers in Christian history. Ideas linked to his name were condemned about 150 years after his death and again in the sixth century, and much of what he wrote has been lost.[^odcc]
 
 This article describes his life, his work on the Bible, his theology, and the long argument about him. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -16,9 +16,9 @@ This article describes his life, his work on the Bible, his theology, and the lo
 
 **Alexandria.** Most of what is known about Origen comes from [Eusebius](https://en.wikipedia.org/wiki/Eusebius "Eusebius on Wikipedia"), a later bishop of Caesarea who admired him.[^macculloch-history] He was born into a Christian home, probably in Alexandria. His father, Leonides, was killed in the persecution of 202.[^odcc] Origen supported the family by teaching, and at seventeen or eighteen he was put in charge of instructing people who were preparing for [baptism](/systematic-theology/sacraments-and-ordinances/).[^ndt-davie][^eusebius-ch6] He lived in deliberate poverty, with little food or sleep.[^odcc]
 
-Eusebius also reports that Origen castrated himself, taking too literally the saying in Matthew 19:12 about those who make themselves eunuchs for the sake of the kingdom.[^eusebius-ch6] Eusebius is the source for the story.[^odcc]
+Eusebius also reports that Origen castrated himself, taking too literally the saying in Matthew 19:12 about those who make themselves eunuchs for the sake of the kingdom.[^eusebius-ch6]
 
-A rich friend named [Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on Wikipedia"), whom Origen had won over from the teaching of [Valentinus](https://en.wikipedia.org/wiki/Valentinus_%28Gnostic%29 "Valentinus on Wikipedia"), paid for his writing. Origen dictated to more than seven shorthand writers in turn, with copyists and young women trained in fine handwriting to make the finished books.[^eusebius-ch6]
+A rich friend named Ambrose, whom Origen had won over from the teaching of [Valentinus](https://en.wikipedia.org/wiki/Valentinus_%28Gnostic%29 "Valentinus on Wikipedia"), paid for his writing. Origen dictated to more than seven shorthand writers in turn, with copyists and young women trained in fine handwriting to make the finished books.[^eusebius-ch6]
 
 **The break with his bishop.** About 215, while Origen was visiting [Palestine](https://en.wikipedia.org/wiki/Palestine_%28region%29 "Palestine on Wikipedia"), the bishops there asked him to preach although he was a layman. Demetrius, the bishop of Alexandria, objected and called him home. About 230 the same bishops ordained him a presbyter (elder or priest). Demetrius then removed him from his post and from the priesthood. *The Oxford Dictionary of the Christian Church* judges that the reason was the irregular ordination more than his teaching.[^odcc] Eusebius puts it down to jealousy.[^eusebius-ch6]
 
@@ -30,7 +30,7 @@ A rich friend named [Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on 
 
 Origen's greatest work of scholarship was the *Hexapla*, or "sixfold" Old Testament. It set out in parallel columns the [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") text, the same text in [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") letters, and four Greek translations: those of Aquila and Symmachus, the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), and that of [Theodotion](https://en.wikipedia.org/wiki/Theodotion "Theodotion on Wikipedia").[^ndt-davie] The historian [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/Diarmaid_MacCulloch "Diarmaid MacCulloch on Wikipedia") thinks it filled about forty volumes. He suggests that it was meant in part for debate with [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia") about what the Scriptures said, and adds that Origen's own Hebrew was uncertain.[^macculloch-history] Only fragments remain. See [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/).
 
-He is also an important witness to the [New Testament](/biblical-studies/new-testament/) canon. He held that there were [four Gospels](/biblical-studies/the-four-gospels/) and no more. He used most of the other books without question, but noted doubts about some, among them 2 Peter and 2 and 3 John.[^metzger-canon]
+He is also an important witness to the [New Testament](/biblical-studies/new-testament/) canon. He held that there were [four Gospels](/biblical-studies/the-four-gospels/) and no more. He used most of the other books without question, but noted doubts about some, among them James, 2 Peter and 2 and 3 John.[^metzger-canon]
 
 ### Reading for the deeper sense
 
@@ -46,7 +46,7 @@ In practice he more often moved from the history to its fulfillment in Christ an
 
 ### *On First Principles*
 
-Origen wrote *On First Principles* before he left Alexandria. Its four books deal with God and the heavenly beings, the world and humanity, free will, and Scripture.[^odcc] He began by listing what he took to be the clear teaching of the apostles: one God who made all things, [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) truly born and truly risen, the Holy Spirit, a future judgment, and human freedom. Only what agrees with this tradition, he wrote, is to be believed. But the apostles had left many questions open, and on those a careful thinker could search.[^origen-principles-1] Much of the later trouble came from his answers to the open questions.
+Origen wrote *On First Principles* before he left Alexandria.[^eusebius-ch6] Its four books deal with God and the heavenly beings, the world and humanity, free will, and Scripture.[^odcc] He began by listing what he took to be the clear teaching of the apostles: one God who made all things, [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) truly born and truly risen, the Holy Spirit, a future judgment, and human freedom. Only what agrees with this tradition, he wrote, is to be believed. But the apostles had left many questions open, and on those a careful thinker could search.[^origen-principles-1] Much of the later trouble came from his answers to the open questions.
 
 ### God, the Son, and the Spirit
 
@@ -56,9 +56,9 @@ Yet he ranked them. Only the Father, he held, is God in the fullest sense, and t
 
 ### Souls and the final restoration
 
-Why are creatures so unequal, if God is just? Origen's answer was freedom. In his view all rational beings were first created equal. By their own choices some became [angels](https://en.wikipedia.org/wiki/Angels_in_Christianity "angels on Wikipedia"), some [demons](https://en.wikipedia.org/wiki/Demon "demons on Wikipedia"), and some human souls in bodies.[^odcc][^ndt-davie] The *Stanford Encyclopedia of Philosophy* warns that parts of this picture come from his critics and are harder to show from the works that survive.[^sep-origen]
+Why are creatures so unequal, if God is just? Origen's answer was freedom. In his view all rational beings were first created equal. By their own choices some became [angels](https://en.wikipedia.org/wiki/Angels_in_Christianity "angels on Wikipedia"), some [demons](https://en.wikipedia.org/wiki/Demon "demons on Wikipedia"), and some human souls in bodies.[^odcc][^ndt-davie] The *Stanford Encyclopedia of Philosophy* warns that some of this picture, above all the idea that bodies are a prison for spirits whose love had cooled, comes from his critics and is harder to show from the works that survive.[^sep-origen]
 
-He also thought that God's punishments are meant to heal. The end, he wrote, will be like the beginning. When Christ has put all enemies under his feet, God in his goodness may bring back all his creatures to one end. He offered this as a question for discussion and not as a settled doctrine.[^origen-principles-1b] The hope is called *apokatastasis*, or restoration. Did it include the devil? His defender [Rufinus](https://en.wikipedia.org/wiki/Tyrannius_Rufinus "Rufinus on Wikipedia") says that Origen denied having taught so. [J. N. D. Kelly](https://en.wikipedia.org/wiki/John_Norman_Davidson_Kelly "J. N. D. Kelly on Wikipedia") thinks that the logic of his system required it.[^kelly-ecd]
+He also thought that God's punishments are meant to heal. The end, he wrote, will be like the beginning. When Christ has put all enemies under his feet, God in his goodness may bring back all his creatures to one end. He offered this as a question for discussion and not as a settled doctrine.[^origen-principles-1b] The hope is called *apokatastasis*, or restoration. Did it include the devil? His defender [Rufinus](https://en.wikipedia.org/wiki/Tyrannius_Rufinus "Rufinus on Wikipedia") says that Origen denied having taught so. [J. N. D. Kelly](https://en.wikipedia.org/wiki/John_Norman_Davidson_Kelly "J. N. D. Kelly on Wikipedia") thinks that the logic of his system required it.[^kelly-ecd] Other reference works say plainly that he expected even the devil to be saved.[^odcc]
 
 ### Defending the faith
 
@@ -68,7 +68,7 @@ He also wrote warmly on the Christian life. *On Prayer* and *Exhortation to Mart
 
 ## Historical Context
 
-**His world.** Alexandria was a great center of Greek learning, with a large Jewish community and many rival Christian teachers, including Gnostics.[^macculloch-history] Origen knew the Platonist philosophy of his day and used its ideas.[^odcc] How far it shaped him is debated. He made no secret of the debt, but he held that Scripture was the final test of teaching.[^kelly-ecd]
+**His world.** Alexandria was a great center of Greek learning, with a large Jewish community and many rival Christian teachers, including Gnostics.[^macculloch-history] Origen knew the Platonist philosophy of his day and used its ideas.[^odcc] How far it shaped him is debated. Kelly finds a deep Platonist influence but adds that Origen treated Scripture as the final test of teaching.[^kelly-ecd]
 
 **The first quarrel.** Origen had critics early. Methodius of Olympus rejected his views on souls and on the risen body.[^odcc] The great dispute came in the late fourth century. Epiphanius of Salamis attacked him, and [Jerome](https://en.wikipedia.org/wiki/Jerome "Jerome on Wikipedia"), who had been an admirer, turned against him. Rufinus, once Jerome's friend, defended him and translated *On First Principles* into [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"). A council at Alexandria condemned "Origenism" in 400.[^odcc]
 
@@ -94,7 +94,7 @@ Paul also says that "the letter kills, but the Spirit gives life" (2 Corinthians
 
 ## Where Things Stand
 
-Origen's way of reading shaped the Alexandrian teachers who came after him, and through Ambrose of Milan and Jerome it reached the Latin West.[^kelly-ecd] In 2007 Pope Benedict XVI devoted two public talks to him and called him crucial to the development of Christian thought.[^benedict-origen] Scholars today try to separate what he wrote from what was said about him. The question he raised about how many will be saved is still argued.
+Origen's way of reading shaped the Alexandrian teachers who came after him, and through [Ambrose of Milan](https://en.wikipedia.org/wiki/Ambrose "Ambrose of Milan on Wikipedia") and Jerome it reached the Latin West.[^kelly-ecd] In 2007 Pope Benedict XVI devoted public talks to him and called him crucial to the development of Christian thought.[^benedict-origen] Scholars today try to separate what he wrote from what was said about him. The question he raised about how many will be saved is still argued.
 
 ## Related Articles
 
