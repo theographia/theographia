@@ -4218,5 +4218,53 @@
 		"url": "https://ccel.org/ccel/schaff/npnf202.ii.html",
 		"expect": "Socrates",
 		"note": "Public-domain English translation (1886). Book 1 chapter 39, on Constantine's baptism and will, read 2026-12-22 through the Christian Open Library copy of CCEL; the translators' footnotes are nineteenth-century opinion."
+	},
+	{
+		"id": "hughes-reviving-3",
+		"kind": "book",
+		"who": "Hughes, Richard T., and James L. Gorman",
+		"title": "Reviving the Ancient Faith: The Story of Churches of Christ in America",
+		"publisher": "Eerdmans",
+		"year": "2024",
+		"isbn": "9781467468091",
+		"note": "Third edition (2024) of Hughes's 1996 history, with James L. Gorman. The ISBN is the 2024 Eerdmans record in Open Library; the print ISBN on the copyright page of Jonathan's Calibre copy is 978-0-8028-7729-1, which Open Library does not list. Passages read 2026-12-22."
+	},
+	{
+		"id": "talmage-great-apostasy",
+		"kind": "online",
+		"who": "Talmage, James E.",
+		"title": "The Great Apostasy, Considered in the Light of Scriptural and Secular History (1909; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/35514",
+		"expect": "Apostasy",
+		"note": "A Latter-day Saint author's own statement of the teaching; preface read 2026-12-22 through the Christian Open Library copy."
+	},
+	{
+		"id": "smith-lucy-history",
+		"kind": "online",
+		"who": "Smith, Lucy",
+		"title": "History of the Prophet Joseph, by His Mother (1902; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/45619",
+		"expect": "Joseph",
+		"note": "Early Latter-day Saint account; chapter 33 (Book of Mormon printed in the spring of 1830, church organized April 1830) read 2026-12-22 through the Christian Open Library copy."
+	},
+	{
+		"id": "jw-blood-faq",
+		"kind": "online",
+		"who": "Watch Tower Bible and Tract Society (jw.org)",
+		"title": "Do Jehovah's Witnesses Accept Blood Transfusions?",
+		"url": "https://www.jw.org/en/jehovahs-witnesses/faq/jehovahs-witnesses-why-no-blood-transfusions/",
+		"expect": "transfusion",
+		"skipUrlCheck": true,
+		"note": "Jehovah's Witnesses' own statement of their position; read 2026-12-22. Site returns an empty page to the checking script, so the link is not checked automatically."
+	},
+	{
+		"id": "jw-war-faq",
+		"kind": "online",
+		"who": "Watch Tower Bible and Tract Society (jw.org)",
+		"title": "Why Don't Jehovah's Witnesses Go to War?",
+		"url": "https://www.jw.org/en/jehovahs-witnesses/faq/why-dont-jw-go-to-war/",
+		"expect": "war",
+		"skipUrlCheck": true,
+		"note": "Jehovah's Witnesses' own statement of their position; read 2026-12-22. Site returns an empty page to the checking script, so the link is not checked automatically."
 	}
 ]

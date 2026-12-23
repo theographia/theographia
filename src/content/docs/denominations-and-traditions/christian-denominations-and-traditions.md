@@ -6,7 +6,7 @@ id: "THG-0503"
 
 ## Quick Summary
 
-Most Christians confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is Lord, and honor the Bible, yet they are divided into many churches, and the first lasting divisions date from the fifth century.[^macculloch-history][^gonzalez-sc1] The word *denomination* is used mainly in [Protestant](/denominations-and-traditions/protestant-christianity/) and English-speaking settings for a distinct church body within a wider Christian community. Churches that see themselves as the one church, such as the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and the Orthodox churches, do not usually describe themselves as denominations. The word *tradition* is broader: it names a family of churches that share a history, teaching, worship, and structure.
+Most Christians confess one God as Father, Son, and [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), hold that [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) is Lord, and honor the Bible, yet they are divided into many churches, and the first lasting divisions date from the fifth century.[^macculloch-history] The word *denomination* is used mainly in [Protestant](/denominations-and-traditions/protestant-christianity/) and English-speaking settings for a distinct church body within a wider Christian community. Churches that see themselves as the one church, such as the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and the Orthodox churches, do not usually describe themselves as denominations. The word *tradition* is broader: it names a family of churches that share a history, teaching, worship, and structure.
 
 The main families are the Catholic Church, the [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) churches, the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches, the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/) and its descendants, and the churches of the [Protestant Reformation](/church-history/protestant-reformation/) and their offshoots, which include [Lutheran](/denominations-and-traditions/lutheran-christianity/), [Reformed](/denominations-and-traditions/reformed-christianity/), [Anglican](/denominations-and-traditions/anglican-communion/), [Anabaptist](/denominations-and-traditions/anabaptist-traditions/), [Baptist](/denominations-and-traditions/baptist-traditions/), [Methodist](/denominations-and-traditions/wesleyan-and-methodist-traditions/), [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/), and many others. Numerous independent and non-denominational congregations exist as well, and Christianity in Africa, Asia, and Latin America includes many churches that do not fit older European categories.
 
@@ -84,7 +84,7 @@ A fuller account is given in Church of the East Tradition.
 
 Protestant Christianity arose from the sixteenth-century Reformation and is not a single church. Its principal early streams were:
 
-- **Lutheran**, following [Martin Luther](/historical-figures-and-councils/martin-luther/), with an emphasis on justification by grace through faith and on the *Book of Concord* as its confession.[^book-of-concord]
+- **Lutheran**, following [Martin Luther](/historical-figures-and-councils/martin-luther/), with an emphasis on justification by grace through faith and on the *Book of Concord* as its confession.[^olson-handbook]
 - **Reformed and Presbyterian**, following [John Calvin](/historical-figures-and-councils/john-calvin/), Ulrich Zwingli, and others, with an emphasis on the sovereignty of God and on [covenant](/biblical-studies/covenant-in-the-bible/), and with confessions such as the Heidelberg Catechism and the Westminster Confession.
 - **Anglican**, arising from the Church of England, which holds a middle place between Catholic and Protestant traditions in its own self-understanding, and is now the worldwide Anglican Communion.
 - **Anabaptist**, including Mennonite and Amish churches, which practice believers' baptism and stress discipleship and separation from state power.
@@ -97,13 +97,13 @@ Some groups, such as the Church of Jesus Christ of Latter-day Saints, Jehovah's 
 
 ## Historical Context
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christian communities were in contact with each other and held common teaching, but they also differed in language, custom, and emphasis. The councils of the fourth and fifth centuries defined the faith about the Trinity and the person of Christ. Disputes over these definitions produced the first lasting divisions: the Church of the East after Ephesus (431) and the Oriental Orthodox churches after Chalcedon (451).[^macculloch-history][^gonzalez-sc1]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** The first Christian communities were in contact with each other and held common teaching, but they also differed in language, custom, and emphasis. The councils of the fourth and fifth centuries defined the faith about the Trinity and the person of Christ. Disputes over these definitions produced the first lasting divisions: the Church of the East after Ephesus (431) and the Oriental Orthodox churches after Chalcedon (451).[^macculloch-history]
 
 **East and West.** The Greek-speaking East and the Latin-speaking West developed different languages, customs, and approaches to authority over many centuries. Disagreements over the authority of the pope, over a clause added in the West to the Nicene Creed, and over other matters culminated in a break that is often dated to 1054, although historians stress that it developed gradually and that mutual condemnations did not at the time end all contact. The relationship was further damaged by the sack of Constantinople in 1204. In 1965, Pope Paul VI and Patriarch Athenagoras of Constantinople lifted the mutual excommunications of 1054, though full communion has not been restored.[^ware-orthodox][^macculloch-history]
 
-**The Reformation.** In the sixteenth century, the Western church divided into Catholic and Protestant churches, with Protestants themselves dividing over questions of the sacraments, church order, and the relation of church and state. Catholic reform followed at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563).[^macculloch-history][^gonzalez-sc2]
+**The Reformation.** In the sixteenth century, the Western church divided into Catholic and Protestant churches, with Protestants themselves dividing over questions of the sacraments, church order, and the relation of church and state. Catholic reform followed at the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1545-1563).[^macculloch-history]
 
-**Later movements.** In the following centuries, further movements, among them Pietism, Methodism, the evangelical revivals, the holiness movement, and, from the early twentieth century, Pentecostalism, produced new churches. Missions from Europe and North America established churches on every continent, and many of them have since become independent and given rise to new movements.[^gonzalez-sc2][^macculloch-history]
+**Later movements.** In the following centuries, further movements, among them Pietism, Methodism, the evangelical revivals, the holiness movement, and, from the early twentieth century, Pentecostalism, produced new churches. Missions from Europe and North America established churches on every continent, and many of them have since become independent and given rise to new movements.[^macculloch-history]
 
 **The ecumenical movement.** Christians in the twentieth century began new efforts toward unity. The modern ecumenical movement is often traced to the World Missionary Conference at Edinburgh in 1910, and the World Council of Churches was founded in Amsterdam in 1948. The Catholic Church entered ecumenical dialogue formally at the Second Vatican Council. Dialogues among churches have produced agreements on many topics, and in some regions churches have united, while in others new divisions have occurred.[^macculloch-history][^unitatis-redintegratio]
 
@@ -134,10 +134,9 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 **Histories and reference**
 
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009. (UK edition.)
-- González, Justo L. *The Story of Christianity*, vol. 1. New York: HarperOne, 2010.
-- González, Justo L. *The Story of Christianity*, vol. 2. New York: HarperOne, 2010.
 - Pelikan, Jaroslav, and Valerie Hotchkiss, eds. *Creeds and Confessions of Faith in the Christian Tradition*. New Haven: Yale University Press, 2003.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 
 **Eastern churches**
 
@@ -146,7 +145,6 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 
 **Protestant and Catholic sources**
 
-- Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Minneapolis: Fortress Press, 2000.
 - *Catechism of the Catholic Church*. [Vatican website](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
 - Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964), 14-23. [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 
@@ -163,10 +161,8 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
-[^book-of-concord]: Kolb, Robert, and Timothy J. Wengert, eds. *The Book of Concord: The Confessions of the Evangelical Lutheran Church*. Fortress Press, 2000.
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
-[^gonzalez-sc1]: González, Justo L. *The Story of Christianity, vol. 1*. HarperOne, 2010.
-[^gonzalez-sc2]: González, Justo L. *The Story of Christianity, vol. 2*. HarperOne, 2010.
+[^olson-handbook]: Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 [^unitatis-redintegratio]: Second Vatican Council. Unitatis Redintegratio (Decree on Ecumenism, 1964).
 [^wcc-full-communion-ucc]: World Council of Churches. [United Church of Canada, United Church of Christ formalize full communion](https://www.oikoumene.org/news/united-church-of-canada-united-church-of-christ-formalize-full-communion).
 [^cnewa-assyrian-east]: CNEWA. [The Assyrian Church of the East](https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/).
