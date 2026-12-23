@@ -44,7 +44,7 @@
  "Baptists": "/denominations-and-traditions/baptist-traditions/",
  "Baptist": [
   "/denominations-and-traditions/baptist-traditions/",
-  "\\s+(?:Traditions|World Alliance)",
+  "\\s+(?:Traditions|World Alliance|War\\b)",
   null
  ],
  "Methodists": [
@@ -69,7 +69,7 @@
  "Reformation": [
   "/church-history/protestant-reformation/",
   "(?!x)x",
-  "[A-Z][a-z]+\\s+$"
+  "(?:\\b(?!The\\b|Before\\b|Since\\b|After\\b)[A-Z][a-z]+)\\s+$"
  ],
  "Council of Chalcedon": "/church-history/council-of-chalcedon-451/",
  "Chalcedon": "/church-history/council-of-chalcedon-451/",
@@ -121,7 +121,7 @@
  "Reformers": [
   "/church-history/protestant-reformation/",
   null,
-  "[A-Z][a-z]+\\s+$"
+  "(?:\\b(?!The\\b|Many\\b|Some\\b|Most\\b|Later\\b|In\\b|For\\b|Both\\b)[A-Z][\\w-]*)\\s+$"
  ],
  "medieval church": "/church-history/medieval-christianity/",
  "medieval Christianity": "/church-history/medieval-christianity/",
@@ -147,7 +147,10 @@
  "sins": "/systematic-theology/sin/",
  "Sin": "/systematic-theology/sin/",
  "salvation": "/systematic-theology/salvation-soteriology/",
- "Salvation": "/systematic-theology/salvation-soteriology/",
+ "Salvation": [
+  "/systematic-theology/salvation-soteriology/",
+  "\\s+Army"
+ ],
  "soteriology": "/systematic-theology/salvation-soteriology/",
  "revelation": "/systematic-theology/revelation/",
  "divine revelation": "/systematic-theology/revelation/",
@@ -208,7 +211,8 @@
  "historical theology": "/systematic-theology/historical-theology/",
  "Wesley": [
   "/historical-figures-and-councils/john-wesley/",
-  "\\s+(?:Church|Chapel|University|College|Theological)"
+  "\\s+(?:Church|Chapel|University|College|Theological)",
+  "Charles\\s+$"
  ],
  "John Wesley": "/historical-figures-and-councils/john-wesley/",
  "Whitefield": "/historical-figures-and-councils/george-whitefield/",
@@ -216,7 +220,7 @@
  "Spurgeon": "/historical-figures-and-councils/charles-h-spurgeon/",
  "Ignatius": [
   "/historical-figures-and-councils/ignatius-of-antioch/",
-  "\\s+(?:of\\s+Loyola|Loyola)",
+  "\\s+(?:of\\s+Loyola|Loyola|Zakka|Aphrem)",
   "(?:companion of|Loyola|Jesuit)\\s+$"
  ],
  "Francis": [
@@ -342,5 +346,65 @@
  "religious pluralism": "/apologetics-and-philosophy/religious-pluralism-exclusivism-and-inclusivism/",
  "inclusivism": "/apologetics-and-philosophy/religious-pluralism-exclusivism-and-inclusivism/",
  "exclusivism": "/apologetics-and-philosophy/religious-pluralism-exclusivism-and-inclusivism/",
- "theology of religions": "/apologetics-and-philosophy/religious-pluralism-exclusivism-and-inclusivism/"
+ "theology of religions": "/apologetics-and-philosophy/religious-pluralism-exclusivism-and-inclusivism/",
+ "Orthodox": [
+  "/denominations-and-traditions/eastern-orthodox-church/",
+  "\\s+(?:Church in America|Church of Ukraine|Tewahedo|Presbyterian|Jew|Judaism|Joint)",
+  "(?:Oriental|Syriac|Coptic|Ethiopian|Eritrean|Armenian|Indian|Malankara|Russian|Greek|Ukrainian|British|Reformed|Radical|Union of)\\s+$"
+ ],
+ "Orthodox churches": [
+  "/denominations-and-traditions/eastern-orthodox-church/",
+  null,
+  "(?:Oriental|Syriac|Coptic|Ethiopian|Chalcedonian|Greek|Russian)\\s+$"
+ ],
+ "Orthodox Christians": [
+  "/denominations-and-traditions/eastern-orthodox-church/",
+  null,
+  "(?:Oriental|Syriac|Coptic|Ethiopian|Greek|Russian)\\s+$"
+ ],
+ "Orthodox Christianity": [
+  "/denominations-and-traditions/eastern-orthodox-church/",
+  null,
+  "(?:Oriental|Syriac|Coptic|Ethiopian|Greek|Russian)\\s+$"
+ ],
+ "Eastern Orthodox churches": "/denominations-and-traditions/eastern-orthodox-church/",
+ "Eastern Orthodox Christians": "/denominations-and-traditions/eastern-orthodox-church/",
+ "Protestant Reformers": "/church-history/protestant-reformation/",
+ "The Reformation": "/church-history/protestant-reformation/",
+ "Fathers": [
+  "/church-history/early-christianity-first-third-centuries/",
+  "\\s+(?:of the (?!church)|and Mothers)",
+  "(?:Post-Nicene|Apostolic|Desert|Pilgrim|Cappadocian|Conscript)\\s+$"
+ ],
+ "Greek Fathers": "/church-history/early-christianity-first-third-centuries/",
+ "Eastern Fathers": "/church-history/early-christianity-first-third-centuries/",
+ "Latin Fathers": "/church-history/early-christianity-first-third-centuries/",
+ "The Bible": [
+  "/systematic-theology/scripture-and-its-authority/",
+  "\\s+(?:Societ|Student|into|in (?:English|German|Latin|Slavonic))"
+ ],
+ "Bible": [
+  "/systematic-theology/scripture-and-its-authority/",
+  "\\s+(?:[A-Z]|into|in (?:English|German|Latin|Slavonic)|societ|school|college|translat|reading|stud)",
+  "(?:\\b(?!The\\b|In\\b|When\\b|What\\b)[A-Z][\\w.'’-]*)\\s+$"
+ ],
+ "The Scriptures": "/systematic-theology/scripture-and-its-authority/",
+ "Scriptures": [
+  "/systematic-theology/scripture-and-its-authority/",
+  "\\s+(?:of Israel|in Greek)",
+  "(?:Jewish|Hebrew|Israel's|their|Their|Greek|Christian)\\s+$"
+ ],
+ "Holy Scripture": "/systematic-theology/scripture-and-its-authority/",
+ "Holy Scriptures": "/systematic-theology/scripture-and-its-authority/",
+ "Sacred Scripture": "/systematic-theology/scripture-and-its-authority/",
+ "God": [
+  "/systematic-theology/doctrine-of-god/",
+  "\\s+(?:the|incarnate|in [A-Z])",
+  "(?:\\b[Oo]f|\\b[Oo]f the (?:one|living)|LORD|Lord|Almighty|Mighty|the Son|as|People)\\s+$"
+ ],
+ "Creator": "/systematic-theology/creation/",
+ "the Supper": "/systematic-theology/sacraments-and-ordinances/",
+ "The Supper": "/systematic-theology/sacraments-and-ordinances/",
+ "Radical Reformers": "/church-history/radical-reformation/",
+ "radical Reformers": "/church-history/radical-reformation/"
 }

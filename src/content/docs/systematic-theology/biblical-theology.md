@@ -6,9 +6,9 @@ id: "THG-0004"
 
 ## Quick Summary
 
-The Bible was written by many authors over a long span of time, and scholars disagree on whether it can be read as one story or only as a collection of different voices. Biblical theology is the field that takes up that question.
+[The Bible](/systematic-theology/scripture-and-its-authority/) was written by many authors over a long span of time, and scholars disagree on whether it can be read as one story or only as a collection of different voices. Biblical theology is the field that takes up that question.
 
-Biblical theology is the study of what [the Bible](/systematic-theology/scripture-and-its-authority/) teaches about God and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through Scripture, such as [covenant](/biblical-studies/covenant-in-the-bible/), kingdom, promise and fulfillment, exile and return, and temple.
+Biblical theology is the study of what the Bible teaches about [God](/systematic-theology/doctrine-of-god/) and his purposes, pursued in the Bible's own terms and categories. Instead of arranging teaching by later doctrinal topics, it asks what each biblical writer or book says, how the teaching develops across the history the Bible tells, and how the parts fit into a whole. Its typical subjects are themes that run through Scripture, such as [covenant](/biblical-studies/covenant-in-the-bible/), kingdom, promise and fulfillment, exile and return, and temple.
 
 The name covers more than one approach. In one sense, biblical theology is descriptive and historical: it sets out the theology of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), the [New Testament](/biblical-studies/new-testament/), or an individual author in its original setting, without necessarily asking how the parts agree. In another sense, it is a theological reading of the whole Christian Bible as one story that centers on [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/). Many scholars work with both, and others hold that the two aims are in tension.
 
@@ -27,7 +27,7 @@ Writers use the term in several ways, and readers should notice which sense is i
 
 ### The story and its themes
 
-Many whole-Bible approaches present the Bible as a story in several stages, such as creation, fall, the calling of Israel, the coming of Christ, the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the new creation. The themes below are widely traced, though scholars differ on which are central and on how they are related.
+Many whole-Bible approaches present the Bible as a story in several stages, such as creation, fall, the calling of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), the coming of Christ, the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the new creation. The themes below are widely traced, though scholars differ on which are central and on how they are related.
 
 - **Promise and covenant.** God's promise to [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia") is a recurring reference point, and later biblical writers see it as the setting for what follows:
 
@@ -60,7 +60,7 @@ Christian biblical theology must say how the two Testaments are related. Several
 >
 > Matthew 5:17 (BSB)
 
-Christians differ on what this fulfillment means for the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"), for Israel, and for the church, and Jewish readers do not read the Hebrew Scriptures in this way. Some Christian scholars, among them Craig Bartholomew, warn against imposing Christ on the Old Testament in a way that keeps it from being heard on its own terms.[^bartholomew-hermeneutics]
+Christians differ on what this fulfillment means for the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"), for Israel, and for the church, and [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") readers do not read the Hebrew Scriptures in this way. Some Christian scholars, among them [Craig Bartholomew](https://en.wikipedia.org/wiki/Craig_Bartholomew "Craig Bartholomew on Wikipedia"), warn against imposing Christ on the Old Testament in a way that keeps it from being heard on its own terms.[^bartholomew-hermeneutics]
 
 ### Relation to other fields
 
@@ -70,7 +70,7 @@ Christians differ on what this fulfillment means for the law of [Moses](https://
 
 ### Differences among traditions
 
-Traditions differ in how they relate biblical theology to church teaching. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Orthodox writers typically read the Bible as part of the church's tradition and in the light of the [creeds](/systematic-theology/creeds-of-the-early-church/) and the Fathers, and they stress the unity of the Bible in the church's faith. Many [Protestant](/denominations-and-traditions/protestant-christianity/) writers, especially in the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition, speak of the Bible's covenantal structure and of the progress of [revelation](/systematic-theology/revelation/) through history, while [Lutheran](/denominations-and-traditions/lutheran-christianity/) writers often stress the distinction of law and gospel as a key to Scripture. Dispensational and other traditions have also developed distinctive accounts of the structure of the Bible's story. Critical scholars outside confessional commitments often work with the historical-descriptive approach and are wary of claims about the unity of the Bible.
+Traditions differ in how they relate biblical theology to church teaching. [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) writers typically read the Bible as part of the church's tradition and in the light of the [creeds](/systematic-theology/creeds-of-the-early-church/) and the [Fathers](/church-history/early-christianity-first-third-centuries/), and they stress the unity of the Bible in the church's faith. Many [Protestant](/denominations-and-traditions/protestant-christianity/) writers, especially in the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition, speak of the Bible's covenantal structure and of the progress of [revelation](/systematic-theology/revelation/) through history, while [Lutheran](/denominations-and-traditions/lutheran-christianity/) writers often stress the distinction of law and gospel as a key to Scripture. Dispensational and other traditions have also developed distinctive accounts of the structure of the Bible's story. Critical scholars outside confessional commitments often work with the historical-descriptive approach and are wary of claims about the unity of the Bible.
 
 ### Disputed questions
 
@@ -81,9 +81,9 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 
 ## Historical Context
 
-**The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") described the unity of the Scriptures in terms of one divine plan running through history.[^bartholomew-hermeneutics]
+**The Bible and the early church.** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") described the unity of the Scriptures in terms of one divine plan running through history.[^bartholomew-hermeneutics]
 
-**The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition, such as Cocceius and Witsius, worked out detailed accounts of the covenants in the Bible.[^clark-covenant-history]
+**[The Reformation](/church-history/protestant-reformation/) and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition, such as Cocceius and Witsius, worked out detailed accounts of the covenants in the Bible.[^clark-covenant-history]
 
 **The rise of the discipline.** Biblical theology as a distinct field is commonly traced to a lecture given in 1787 by the German scholar [Johann Philipp Gabler](https://en.wikipedia.org/wiki/Johann_Philipp_Gabler "Johann Philipp Gabler on Wikipedia"), who argued that the historical study of the Bible's teaching should be kept distinct from the dogmatic theology of the church, so that dogmatic theology could then be built on its results. From the 1790s the field moved toward separate Old Testament and New Testament theologies, though works on the whole Bible continued to appear.[^carson-st-bt][^bartholomew-hermeneutics]
 

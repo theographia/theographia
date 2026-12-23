@@ -11,6 +11,7 @@ The approved list is src/data/wikipedia-links.json:
   "Edessa": {"title": "Edessa", "priority": 1, "after": "...", "before": "..."}
 title = the exact Wikipedia page name; priority 1 = many readers will not know it, 2 = fairly familiar;
 by_article = a different page (or "" for no link) in one article, by file name;
+of = true for a name that may follow "X of" (the God of Israel, Theologians in the West);
 planned = the ID of our own planned article: the Wikipedia link stands in until that article is live;
 checked = the day the page was last confirmed; after / before = optional patterns for text next to the name that means something else.
 
@@ -126,7 +127,7 @@ def first_mention(name, rule, body):
             # "a planned article on X" names our own future page, not Wikipedia's.
             if re.search(r'(?:[Pp]lanned|article on|[Ss]ee|articles? (?:treats?|covers?))\b[^.]*$', pre): continue
             if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue
-            if re.search(r"\b[A-Z][\w'’]+ (?:of|at|in) (?:the )?$", pre): continue
+            if not rule.get('of') and re.search(r"\b[A-Z][\w'’]+ (?:of|at|in) (?:the )?$", pre): continue
             # A city standing for a church council: "the councils of Nicaea, Constantinople ...", "Ephesus (431)".
             if re.search(r'[Cc]ouncils? (?:of|at|in) (?:[\[\]*]|[A-Z][\w-]*|\(?\d{3,4}\)?|and|in|the|,| )*$', re.sub(r'\]\([^)]*\)', ']', pre)) or re.match(r'\s*\((?:325|381|431|449|451|553|787)', post): continue
             if rule.get('after') and re.match(rule['after'], post): continue

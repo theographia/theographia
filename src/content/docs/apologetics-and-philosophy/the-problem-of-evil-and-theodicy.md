@@ -6,7 +6,7 @@ id: "THG-0066"
 
 ## Quick Summary
 
-In the book of [Job](https://en.wikipedia.org/wiki/Book_of_Job "Job on Wikipedia"), a man who has done nothing to deserve it loses his children, his wealth, and his health, and he demands that God explain. When God at last speaks, he does not tell Job the reason, but asks where Job was when the foundations of the earth were laid. The problem of evil is the question of how the suffering and wrongdoing in the world can be reconciled with belief in a God who is wholly good, knows all things, and can do all things. A theodicy is an attempt to answer it by explaining why God permits evil. The word was first used by the German philosopher [Gottfried Wilhelm Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz "Gottfried Wilhelm Leibniz on Wikipedia") in a book of 1710.[^ndt-davie]
+In the book of [Job](https://en.wikipedia.org/wiki/Book_of_Job "Job on Wikipedia"), a man who has done nothing to deserve it loses his children, his wealth, and his health, and he demands that [God](/systematic-theology/doctrine-of-god/) explain. When God at last speaks, he does not tell Job the reason, but asks where Job was when the foundations of the earth were laid. The problem of evil is the question of how the suffering and wrongdoing in the world can be reconciled with belief in a God who is wholly good, knows all things, and can do all things. A theodicy is an attempt to answer it by explaining why God permits evil. The word was first used by the German philosopher [Gottfried Wilhelm Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz "Gottfried Wilhelm Leibniz on Wikipedia") in a book of 1710.[^ndt-davie]
 
 The question is asked in more than one way. For some it is an argument against the existence of God. For many believers it is a question put to God, in grief or protest, by people who do not doubt that he is there. This article describes the biblical texts, the forms of the argument, and the chief Christian responses. It builds on the [Doctrine of God](/systematic-theology/doctrine-of-god/) and is closely related to [Providence](/systematic-theology/providence/) and [Sin](/systematic-theology/sin/).
 
@@ -20,7 +20,7 @@ The philosopher [Marilyn McCord Adams](https://en.wikipedia.org/wiki/Marilyn_McC
 
 ### The biblical witness
 
-The Bible does not set out the problem as a philosophical argument, and it does not give a single answer. It contains several strands.
+[The Bible](/systematic-theology/scripture-and-its-authority/) does not set out the problem as a philosophical argument, and it does not give a single answer. It contains several strands.
 
 One is lament. The prophet [Habakkuk](https://en.wikipedia.org/wiki/Book_of_Habakkuk "Habakkuk on Wikipedia") opens his book with a complaint:
 
@@ -34,7 +34,7 @@ Another connects suffering with human sin, beginning with the story of the first
 >
 > John 9:3 (BSB)
 
-A third strand says that God can bring good out of what others mean for harm. Joseph tells the brothers who sold him into slavery:
+A third strand says that God can bring good out of what others mean for harm. [Joseph](https://en.wikipedia.org/wiki/Joseph_%28Genesis%29 "Joseph on Wikipedia") tells the brothers who sold him into slavery:
 
 > As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this— to preserve the lives of many people.
 >
@@ -100,7 +100,7 @@ Some theologians doubt that evil should be explained at all. They point out that
 
 **The Enlightenment.** Leibniz argued that a perfectly wise and good God must have chosen the best of all possible worlds, and that even the best world contains some evil.[^leibniz-theodicy] The [Lisbon](https://en.wikipedia.org/wiki/Lisbon "Lisbon on Wikipedia") earthquake of 1 November 1755 shook that confidence, and [Voltaire](https://en.wikipedia.org/wiki/Voltaire "Voltaire on Wikipedia") attacked the claim that "all is well" in a poem on the disaster.[^maxwell-lisbon] Hume's *Dialogues Concerning Natural Religion*, published in 1779, used the mixture of good and evil in the world to argue that nothing about a benevolent maker could be inferred from it.[^hume-dialogues]
 
-**The twentieth century.** Two world wars and [the Holocaust](https://en.wikipedia.org/wiki/The_Holocaust "the Holocaust on Wikipedia") changed the discussion. Moltmann wrote that he saw [Golgotha](https://en.wikipedia.org/wiki/Calvary "Golgotha on Wikipedia") "in the shadow of Auschwitz" and that Jewish theologians had opened the lips of his generation.[^moltmann-crucified] In the same period philosophers writing in English restated the argument with new precision. Mackie's article of 1955, Hick's *Evil and the God of Love* of 1966, Plantinga's work of the 1970s, and Rowe's paper of 1979 set the terms of the present debate.[^iep-evil-log][^iep-evil-evi]
+**The twentieth century.** Two world wars and [the Holocaust](https://en.wikipedia.org/wiki/The_Holocaust "the Holocaust on Wikipedia") changed the discussion. Moltmann wrote that he saw [Golgotha](https://en.wikipedia.org/wiki/Calvary "Golgotha on Wikipedia") "in the shadow of Auschwitz" and that [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") theologians had opened the lips of his generation.[^moltmann-crucified] In the same period philosophers writing in English restated the argument with new precision. Mackie's article of 1955, Hick's *Evil and the God of Love* of 1966, Plantinga's work of the 1970s, and Rowe's paper of 1979 set the terms of the present debate.[^iep-evil-log][^iep-evil-evi]
 
 ## Key Scripture References
 
