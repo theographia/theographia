@@ -4517,7 +4517,10 @@
   "title": "Pope John XXIII",
   "priority": 1,
   "planned": "THG-0716",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "jan-hus": "Antipope John XXIII"
+  }
  },
  "Pope Leo I": {
   "title": "Pope Leo I",
