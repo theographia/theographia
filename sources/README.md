@@ -211,6 +211,13 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | keener-miracles | Keener, Craig S. | *Miracles: The Credibility of the New Testament Accounts* | Baker | 2011 | 9780801039522 | In Jonathan's Calibre library; passages read 2026-12-23. |
 | lewis-collection | Lewis, C. S. | *C. S. Lewis Collection: Signature Classics and Other Major Works* | HarperCollins | 2017 | 9780062663283 | Contains Miracles. In Jonathan's Calibre library; passages read 2026-12-23. |
 | schneider-orthodox-philosophy | Schneider, Christoph, ed. | *Theology and Philosophy in Eastern Orthodoxy: Essays on Orthodox Christianity and Contemporary Thought* | Wipf & Stock | 2019 | 9781608994212 | Pickwick is the Wipf & Stock imprint named on the title page. In Jonathan's Calibre library; passages read 2026-12-23. |
+| beilby-foreknowledge | Beilby, James K., and Paul R. Eddy, eds. | *Divine Foreknowledge: Four Views* | InterVarsity Press | 2001 | 9780830826520 | In Jonathan's Calibre library; passages read 2026-12-23. |
+| laing-middle-knowledge | Laing, John D. | *Middle Knowledge: Human Freedom in Divine Sovereignty* | Kregel Academic | 2018 | 9780825443305 | In Jonathan's Calibre library; passages read 2026-12-23. |
+| stump-four-views | Stump, J. B., ed. | *Four Views on Creation, Evolution, and Intelligent Design* | Zondervan | 2017 | 9780310080985 | In Jonathan's Calibre library; passages read 2026-12-23. |
+| barrett-historical-adam | Barrett, Matthew, and Ardel B. Caneday, eds. | *Four Views on the Historical Adam* | Zondervan | 2013 | 9780310499275 | In Jonathan's Calibre library; passages read 2026-12-23. |
+| mcgrath-science-religion | McGrath, Alister E. | *Science and Religion: A New Introduction* | Wiley-Blackwell | 2010 | 9781405187916 | 2nd edition. In Jonathan's Calibre library; passages read 2026-12-23. |
+| johnson-biblical-knowing | Johnson, Dru | *Biblical Knowing: A Scriptural Epistemology of Error* | Cascade Books | 2013 | 9781610977265 | In Jonathan's Calibre library; passages read 2026-12-23. |
+| okholm-salvation | Okholm, Dennis L., and Timothy R. Phillips, eds. | *Four Views on Salvation in a Pluralistic World* | Zondervan | 1996 | 9780310212768 | In Jonathan's Calibre library; passages read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -613,3 +620,27 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | origen-celsus | Origen | Against Celsus, book 1 (New Advent) | https://www.newadvent.org/fathers/04161.htm | Preface read 2026-12-23. |
 | tertullian-prescription | Tertullian | The Prescription Against Heretics (New Advent) | https://www.newadvent.org/fathers/0311.htm | Chapter 7 read 2026-12-23. |
 | butler-analogy | Butler, Joseph | The Analogy of Religion (1873 edition; Project Gutenberg) | https://www.gutenberg.org/ebooks/53346 | Introduction read in the Christian Open Library text 2026-12-23. |
+| sep-omniscience | Wierenga, Edward | Omniscience (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/archives/spr2026/entries/omniscience/ | Relevant sections read 2026-12-23. |
+| sep-foreknowledge | Zagzebski, Linda, and David Hunt | Foreknowledge and Free Will (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/archives/spr2026/entries/free-will-foreknowledge/ | Relevant sections read 2026-12-23. |
+| sep-creationism | Ruse, Michael | Creationism (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/archives/spr2026/entries/creationism/ | Relevant sections read 2026-12-23. |
+| sep-epistemology-religion | Forrest, Peter | The Epistemology of Religion (Stanford Encyclopedia of Philosophy) | https://plato.stanford.edu/archives/spr2026/entries/religion-epistemology/ | Relevant sections read 2026-12-23. |
+| iep-middle-knowledge | Laing, John D. | Middle Knowledge (Internet Encyclopedia of Philosophy) | https://iep.utm.edu/middlekn/ | Read 2026-12-23. |
+| iep-religious-epistemology | Clark, Kelly James | Religious Epistemology (Internet Encyclopedia of Philosophy) | https://iep.utm.edu/relig-ep/ | Relevant sections read 2026-12-23. |
+| iep-reformed-epistemology | Bolos, Anthony, and Kyle Scott | Reformed Epistemology (Internet Encyclopedia of Philosophy) | https://iep.utm.edu/ref-epis/ | Relevant sections read 2026-12-23. |
+| iep-religious-pluralism | Tuggy, Dale | Theories of Religious Diversity (Internet Encyclopedia of Philosophy) | https://iep.utm.edu/reli-div/ | Relevant sections read 2026-12-23. |
+| iep-hick | Cramer, David C. | John Hick (Internet Encyclopedia of Philosophy) | https://iep.utm.edu/hick/ | Relevant sections read 2026-12-23. |
+| boethius-consolation | Boethius | The Consolation of Philosophy (trans. H. R. James; Project Gutenberg) | https://www.gutenberg.org/ebooks/14328 | Book 5 read 2026-12-23. |
+| cathen-molinism | The Catholic Encyclopedia | Molinism | https://www.newadvent.org/cathen/10437a.htm | Read 2026-12-23. |
+| cathen-congregatio | The Catholic Encyclopedia | Congregatio de Auxiliis | https://www.newadvent.org/cathen/04238a.htm | Read 2026-12-23. |
+| damascene-orthodox-faith | John of Damascus | An Exact Exposition of the Orthodox Faith (Nicene and Post-Nicene Fathers, 2nd series, vol. 9; Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf209.iii.html | Book 2, chapter 30 read in the Christian Open Library text 2026-12-23. |
+| wesley-works-2 | Wesley, John | The Works of the Rev. John Wesley, vol. 2 (Emory edition; Internet Archive) | https://archive.org/details/worksofrevjohnwe0002wesl | Sermons "On Predestination" and "On Charity" read in the Christian Open Library text 2026-12-23. |
+| arminius-works1 | Arminius, James | The Works of James Arminius, vol. 1 (1853; Internet Archive) | https://archive.org/details/worksofjamesarmi01armi | Passage on middle knowledge read in the Christian Open Library text 2026-12-23. |
+| horton-romans8 | Horton, Thomas | Forty Six Sermons upon the Whole Eighth Chapter of the Epistle of the Apostle Paul to the Romans (1674; Internet Archive) | https://archive.org/details/bim_early-english-books-1641-1700_forty-six-sermons-upon-t_horton-thomas_1674 | Page 478 read in the Christian Open Library text 2026-12-23. |
+| humani-generis | Pius XII | Humani Generis (1950) | https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html | Sections 36 and 37 read 2026-12-23. |
+| jp2-evolution | John Paul II | Message to the Pontifical Academy of Sciences on Evolution (1996; EWTN) | https://www.ewtn.com/catholicism/library/theories-of-evolution-8825 | Read 2026-12-23. |
+| pew-evolution | Pew Research Center | Religious Groups' Views on Evolution (2009) | https://www.pewresearch.org/religion/2009/02/04/religious-groups-views-on-evolution/ | Read 2026-12-23. Summaries by Pew, dated 2009. |
+| hodge-darwinism | Hodge, Charles | What Is Darwinism? (1874; Christian Classics Ethereal Library) | https://ccel.org/ccel/hodge/darwinism | Closing pages read in the Christian Open Library text 2026-12-23. |
+| clifford-ethics-belief | Clifford, William Kingdon | The Scientific Basis of Morals, and Other Essays (Project Gutenberg) | https://www.gutenberg.org/ebooks/50189 | "The Ethics of Belief" read in the Christian Open Library text 2026-12-23. |
+| molloy-geology | Molloy, Gerald | Geology and Revelation (1870; Project Gutenberg) | https://www.gutenberg.org/ebooks/52973 | Quotes Augustine, Literal Meaning of Genesis 1.19. Passage read in the Christian Open Library text 2026-12-23. |
+| vatican-nostra-aetate | Second Vatican Council | Nostra Aetate (1965) | https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html | Read 2026-12-23. |
+| dominus-iesus | Congregation for the Doctrine of the Faith | Dominus Iesus (2000) | https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000806_dominus-iesus_en.html | Section 22 read 2026-12-23. |

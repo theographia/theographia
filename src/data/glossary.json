@@ -8430,5 +8430,231 @@
 			"Protestant scholastics",
 			"Protestant scholastic"
 		]
+	},
+	{
+		"term": "Foundationalism",
+		"definition": "The theory that our beliefs form a structure in which some are basic, resting on no others, and the rest are built on them. Its older form allowed only what is certain or evident to count as basic.",
+		"article": "Theological Epistemology",
+		"match": [
+			"classical foundationalism"
+		]
+	},
+	{
+		"term": "Evidentialism",
+		"definition": "The view that a belief is reasonable only so far as it is supported by evidence. In apologetics the word is also used for a method that argues from historical evidence.",
+		"article": "Theological Epistemology"
+	},
+	{
+		"term": "Sensus divinitatis",
+		"definition": "Latin for \"sense of divinity\": John Calvin's name for an awareness of God that he believed is planted in every human mind.",
+		"article": "Theological Epistemology",
+		"match": [
+			"sense of divinity"
+		]
+	},
+	{
+		"term": "Warrant (philosophy)",
+		"definition": "In Alvin Plantinga's work, the quality that turns a true belief into knowledge. A belief has it when it is produced by a mind working as it was meant to, in the right surroundings.",
+		"article": "Theological Epistemology",
+		"match": [
+			"warrant"
+		],
+		"skip": [
+			"warrant for"
+		]
+	},
+	{
+		"term": "Properly basic belief",
+		"definition": "A belief that a person is right to hold without inferring it from other beliefs, such as a belief about what one had for breakfast.",
+		"article": "Theological Epistemology",
+		"match": [
+			"properly basic"
+		]
+	},
+	{
+		"term": "Illative sense",
+		"definition": "John Henry Newman's name for the trained judgment by which people weigh many small indications and rightly reach certainty without a formal proof.",
+		"article": "Theological Epistemology"
+	},
+	{
+		"term": "Essence and energies",
+		"definition": "A distinction in Eastern Orthodox theology between what God is in himself, which no creature can know or share, and his actions toward the world, in which he can truly be known.",
+		"article": "Theological Epistemology",
+		"match": [
+			"essence and energies"
+		]
+	},
+	{
+		"term": "Theological fatalism",
+		"definition": "The argument that if God infallibly knows beforehand what people will do, they cannot do otherwise and so are not free.",
+		"article": "Divine Omniscience and Foreknowledge"
+	},
+	{
+		"term": "Simple foreknowledge",
+		"definition": "The view that God knows the whole future directly, without deriving that knowledge from his decree or from knowing what people would do in other situations.",
+		"article": "Divine Omniscience and Foreknowledge"
+	},
+	{
+		"term": "Libertarian freedom",
+		"definition": "In philosophy, the view that a free choice is not determined by anything outside the chooser, who could have chosen otherwise. It has no connection with the political use of the word.",
+		"article": "Middle Knowledge (Molinism)",
+		"match": [
+			"libertarian freedom"
+		]
+	},
+	{
+		"term": "Compatibilism",
+		"definition": "The view that a person can act freely even if the action was determined beforehand, so long as it comes from what the person wants.",
+		"article": "Divine Omniscience and Foreknowledge",
+		"match": [
+			"compatibilism",
+			"compatibilist"
+		]
+	},
+	{
+		"term": "Counterfactual",
+		"definition": "A statement about what would have happened if something had been different, such as \"if it had rained, she would have stayed at home.\"",
+		"article": "Middle Knowledge (Molinism)",
+		"match": [
+			"counterfactual",
+			"counterfactuals"
+		]
+	},
+	{
+		"term": "Natural knowledge (of God)",
+		"definition": "In Molinism and older scholastic theology, God's knowledge of all that must be true and all that could be, which he has by nature and apart from any decision to create.",
+		"article": "Middle Knowledge (Molinism)",
+		"match": [
+			"natural knowledge"
+		],
+		"skip": [
+			"natural knowledge of God"
+		]
+	},
+	{
+		"term": "Free knowledge (of God)",
+		"definition": "In scholastic theology, God's knowledge of what actually was, is and will be. It is called free because it follows from his free decision to create this world.",
+		"article": "Middle Knowledge (Molinism)",
+		"match": [
+			"free knowledge"
+		]
+	},
+	{
+		"term": "Grounding objection",
+		"definition": "An objection to Molinism: that nothing makes it true what a free person would do in a situation that never arises, so that there is nothing of the kind for God to know.",
+		"article": "Middle Knowledge (Molinism)"
+	},
+	{
+		"term": "Exclusivism",
+		"definition": "In the theology of religions, the view that Christ is the only savior and that the claims of other religions are false where they contradict the gospel. Stricter forms add that conscious faith in Christ is necessary.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism",
+		"match": [
+			"exclusivism",
+			"exclusivist",
+			"exclusivists"
+		]
+	},
+	{
+		"term": "Inclusivism",
+		"definition": "In the theology of religions, the view that all who are saved are saved through Christ, but that this may include people who do not know him.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism",
+		"match": [
+			"inclusivism",
+			"inclusivist",
+			"inclusivists"
+		]
+	},
+	{
+		"term": "Religious pluralism",
+		"definition": "In theology, the view that several religions are valid ways to God or to salvation. The phrase is also used simply for the presence of many religions in one society.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism",
+		"match": [
+			"religious pluralism",
+			"pluralism",
+			"pluralist",
+			"pluralists"
+		]
+	},
+	{
+		"term": "Particularism (theology of religions)",
+		"definition": "A name preferred by many exclusivists for their view that God has acted to save all people in one particular person, Jesus Christ.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism",
+		"match": [
+			"particularism",
+			"particularist",
+			"particularists"
+		]
+	},
+	{
+		"term": "Restrictivism",
+		"definition": "A name given, mostly by its critics, to the view that no one can be saved without conscious faith in Christ in this life.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism"
+	},
+	{
+		"term": "Anonymous Christians",
+		"definition": "Karl Rahner's term for people who have accepted God's grace in Christ without knowing it by that name.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism",
+		"match": [
+			"anonymous Christians",
+			"anonymous Christian"
+		]
+	},
+	{
+		"term": "Comparative theology",
+		"definition": "A way of doing theology by close study of the texts and practices of another religion, without first settling a general theory of all religions.",
+		"article": "Religious Pluralism, Exclusivism, and Inclusivism"
+	},
+	{
+		"term": "Young-earth creationism",
+		"definition": "The belief that God made the world in six ordinary days within roughly the last ten thousand years. It rejects the findings of modern geology and biology on the age of the earth and on evolution.",
+		"article": "Creation and Evolution",
+		"match": [
+			"young-earth creationism",
+			"young-earth creationists",
+			"young-earth creationist"
+		]
+	},
+	{
+		"term": "Old-earth creationism",
+		"definition": "The belief that the earth is as old as geologists say, but that God created the kinds of living things directly and not by common descent.",
+		"article": "Creation and Evolution",
+		"match": [
+			"old-earth creationism",
+			"old-earth creationists",
+			"old-earth creationist"
+		]
+	},
+	{
+		"term": "Intelligent design",
+		"definition": "The claim that some features of nature can be shown by scientific study to be the work of a designing mind. Scientists generally do not accept it as a scientific theory.",
+		"article": "Creation and Evolution"
+	},
+	{
+		"term": "Natural selection",
+		"definition": "The process described by Charles Darwin in which living things whose inherited features suit their surroundings leave more offspring, so that those features become more common.",
+		"article": "Creation and Evolution"
+	},
+	{
+		"term": "Common descent",
+		"definition": "The finding that living things, human beings included, are related by descent from shared ancestors.",
+		"article": "Creation and Evolution",
+		"match": [
+			"common descent",
+			"common ancestors"
+		]
+	},
+	{
+		"term": "Polygenism",
+		"definition": "The view that the human race descends from many first parents, not from one couple. Pope Pius XII dealt with it in 1950.",
+		"article": "Creation and Evolution"
+	},
+	{
+		"term": "Archetype",
+		"definition": "A figure who stands for a whole group, so that what is said of him is said of them all. Some interpreters read Adam and Eve in this way.",
+		"article": "Creation and Evolution",
+		"match": [
+			"archetype",
+			"archetypes"
+		]
 	}
 ]

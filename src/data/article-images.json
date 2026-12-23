@@ -719,5 +719,40 @@
 		"credit": "Matteo di Giovanni; Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/16179"
+	},
+	"THG-0022": {
+		"file": "thg-0022.jpg",
+		"caption": "Saint Jerome in his study, engraved by Albrecht Dürer in 1514.",
+		"credit": "Albrecht Dürer; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/28279"
+	},
+	"THG-0053": {
+		"file": "thg-0053.jpg",
+		"caption": "The prophet Isaiah with a scroll, engraved in 1592 by Hendrick Goltzius after a fresco by Raphael in Rome.",
+		"credit": "Hendrick Goltzius, after Raphael; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/268136"
+	},
+	"THG-0072": {
+		"file": "thg-0072.jpg",
+		"caption": "David cuts off the edge of Saul's robe in a cave (1 Samuel 24), soon after his escape from Keilah. A French drawing of the eighteenth century.",
+		"credit": "Unknown French artist; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/3385"
+	},
+	"THG-0065": {
+		"file": "thg-0065.jpg",
+		"caption": "The sixth day of creation, engraved about 1610 by Nicolaes de Bruyn. The words around the picture are from Genesis 2.",
+		"credit": "Nicolaes de Bruyn, after Maarten de Vos; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/268093"
+	},
+	"THG-0221": {
+		"file": "thg-0221.jpg",
+		"caption": "Jesus speaks with a Samaritan woman at a well (John 4), painted by Perugino in 1500-1505.",
+		"credit": "Perugino (Pietro di Cristoforo Vannucci); Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/16200"
 	}
 }

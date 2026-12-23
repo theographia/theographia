@@ -1706,11 +1706,6 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
- "empiricism": {
-  "title": "Empiricism",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
  "England": {
   "title": "England",
   "priority": 1,
@@ -5140,13 +5135,13 @@
   "title": "Seventh-day Adventist Church",
   "priority": 1,
   "planned": "THG-0569",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Seventh-day Adventists": {
   "title": "Seventh-day Adventist Church",
   "priority": 1,
   "planned": "THG-0569",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Severus of Antioch": {
   "title": "Severus of Antioch",
@@ -5246,7 +5241,7 @@
  "Society of Jesus": {
   "title": "Jesuits",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "sociology": {
   "title": "Sociology",
@@ -5339,16 +5334,6 @@
  },
  "Stanley Hauerwas": {
   "title": "Stanley Hauerwas",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "Stoicism": {
-  "title": "Stoicism",
-  "priority": 1,
-  "checked": "2026-12-22"
- },
- "Stoics": {
-  "title": "Stoicism",
   "priority": 1,
   "checked": "2026-12-22"
  },
@@ -7199,5 +7184,316 @@
   "title": "Process philosophy",
   "priority": 1,
   "checked": "2026-12-23"
+ },
+ "Francis Collins": {
+  "title": "Francis Collins",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Samuel Wilberforce": {
+  "title": "Samuel Wilberforce",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pope Paul V": {
+  "title": "Pope Paul V",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Charles Kingsley": {
+  "title": "Charles Kingsley",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "T. H. Huxley": {
+  "title": "Thomas Henry Huxley",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Asa Gray": {
+  "title": "Asa Gray",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aubrey Moore": {
+  "title": "Aubrey Moore",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Scopes": {
+  "title": "John T. Scopes",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "George McCready Price": {
+  "title": "George McCready Price",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John C. Whitcomb": {
+  "title": "John C. Whitcomb",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Henry Morris": {
+  "title": "Henry M. Morris",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "The Genesis Flood": {
+  "title": "The Genesis Flood",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "BioLogos": {
+  "title": "BioLogos",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Michael Behe": {
+  "title": "Michael Behe",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Dembski": {
+  "title": "William A. Dembski",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Stephen Meyer": {
+  "title": "Stephen C. Meyer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "C. John Collins": {
+  "title": "C. John Collins",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Walton": {
+  "title": "John H. Walton",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Denis Lamoureux": {
+  "title": "Denis Lamoureux",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pontifical Academy of Sciences": {
+  "title": "Pontifical Academy of Sciences and Social Sciences",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "United Church of Christ": {
+  "title": "United Church of Christ",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Presbyterian Church (U.S.A.)": {
+  "title": "Presbyterian Church (USA)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Origin of Species": {
+  "title": "On the Origin of Species",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Noah's flood": {
+  "title": "Genesis flood narrative",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "The Consolation of Philosophy": {
+  "title": "On the Consolation of Philosophy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "The City of God": {
+  "title": "The City of God",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Isaac": {
+  "title": "Isaac",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Keilah": {
+  "title": "Keilah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Coimbra": {
+  "title": "Coimbra",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Évora": {
+  "title": "Évora",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Domingo Báñez": {
+  "title": "Domingo Báñez",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Francisco Suárez": {
+  "title": "Francisco Suárez",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Chorazin": {
+  "title": "Chorazin",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bethsaida": {
+  "title": "Bethsaida",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tyre": {
+  "title": "Tyre, Lebanon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sidon": {
+  "title": "Sidon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Thomas Flint": {
+  "title": "Thomas P. Flint",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Robert Adams": {
+  "title": "Robert Merrihew Adams",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Hasker": {
+  "title": "William Hasker",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Congregatio de Auxiliis": {
+  "title": "Congregatio de Auxiliis",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Alfred Freddoso": {
+  "title": "Alfred J. Freddoso",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "W. K. Clifford": {
+  "title": "William Kingdon Clifford",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Peanuts": {
+  "title": "Peanuts",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Great Pumpkin": {
+  "title": "Great Pumpkin",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Barlaam of Calabria": {
+  "title": "Barlaam of Seminara",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Locke": {
+  "title": "John Locke",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Michael Polanyi": {
+  "title": "Michael Polanyi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lesslie Newbigin": {
+  "title": "Lesslie Newbigin",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Sanders": {
+  "title": "John E. Sanders",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Allah": {
+  "title": "Allah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Brahman": {
+  "title": "Brahman",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cornelius": {
+  "title": "Cornelius the Centurion",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "before": "(?:Pope|[Bb]ishop|and) $"
+ },
+ "Socrates": {
+  "title": "Socrates",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Heraclitus": {
+  "title": "Heraclitus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tambaram": {
+  "title": "Tambaram",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hendrik Kraemer": {
+  "title": "Hendrik Kraemer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ernst Troeltsch": {
+  "title": "Ernst Troeltsch",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Buddhists": {
+  "title": "Buddhism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Birmingham, England": {
+  "title": "Birmingham",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "empiricism": {
+  "title": "Empiricism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Stoicism": {
+  "title": "Stoicism",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Stoics": {
+  "title": "Stoicism",
+  "priority": 1,
+  "checked": "2026-12-22"
  }
 }
