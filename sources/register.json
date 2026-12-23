@@ -4691,5 +4691,435 @@
 		"url": "https://www.markgoodacre.org/Q/monopoly.htm",
 		"expect": "Marcan Priority",
 		"note": "Read in full-text search 2026-12-23: states that Marcan Priority alongside Luke's use of Matthew originated with Farrer's 1955 article 'On Dispensing with Q', that Goodacre argues Q can be dispensed with, and that Goulder emphasised the Minor Agreements. Author's own site; page returns 200 to curl."
+	},
+	{
+		"id": "westminster-confession",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 3: The Creeds of the Evangelical Protestant Churches (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/creeds3",
+		"expect": "Creeds",
+		"note": "Westminster Confession of Faith, chapter 7 (Of God's Covenant with Man), read in the Christian Open Library copy from CCEL, 2026-12-23."
+	},
+	{
+		"id": "jewish-enc-pentateuch",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Pentateuch",
+		"url": "https://www.jewishencyclopedia.com/articles/12011-pentateuch",
+		"expect": "Pentateuch",
+		"note": "read 2026-12-23 (via fetch summary): Wellhausen school, J/E/D/P, Deuteronomy and 622 BC, Priestly Code and Ezra"
+	},
+	{
+		"id": "jewish-enc-astruc",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Astruc, Jean",
+		"url": "https://www.jewishencyclopedia.com/articles/2058-astruc-jean",
+		"expect": "Astruc",
+		"note": "read 2026-12-23: 1753, Elohim/Yhwh, Moses"
+	},
+	{
+		"id": "jewish-enc-spinoza",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Spinoza, Baruch (Benedict de Spinoza)",
+		"url": "https://www.jewishencyclopedia.com/articles/13964-Spinoza-baruch-benedict-de-spinoza",
+		"expect": "Spinoza",
+		"note": "read 2026-12-23: Law introduced if not written by Ezra"
+	},
+	{
+		"id": "jewish-enc-triennial",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Triennial Cycle",
+		"url": "https://www.jewishencyclopedia.com/articles/14508-triennial-cycle",
+		"expect": "Triennial",
+		"note": "read 2026-12-23"
+	},
+	{
+		"id": "jewish-enc-simhat-torah",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Simhat Torah",
+		"url": "https://www.jewishencyclopedia.com/articles/13735-simhat-torah",
+		"expect": "Torah",
+		"note": "read 2026-12-23"
+	},
+	{
+		"id": "jewish-enc-torah",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Torah",
+		"url": "https://www.jewishencyclopedia.com/articles/14446-torah",
+		"expect": "Torah",
+		"note": "read 2026-12-23"
+	},
+	{
+		"id": "jewish-enc-oral-law",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Oral Law",
+		"url": "https://www.jewishencyclopedia.com/articles/11750-oral-law",
+		"expect": "Oral",
+		"note": "read 2026-12-23"
+	},
+	{
+		"id": "jewish-enc-613",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Commandments, the 613",
+		"url": "https://jewishencyclopedia.com/articles/4566-commandments-the-613",
+		"expect": "613",
+		"note": "read 2026-12-23: Simlai, Mak. 23b; lists differ"
+	},
+	{
+		"id": "jewish-enc-rashi",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Rashi (Solomon bar Isaac)",
+		"url": "http://jewishencyclopedia.com/articles/12585-rashi-solomon-bar-isaac",
+		"expect": "Rashi",
+		"note": "read 2026-12-23: 1040-1105"
+	},
+	{
+		"id": "jewish-enc-samaritans",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Samaritans",
+		"url": "https://www.jewishencyclopedia.com/articles/13059-samaritans",
+		"expect": "Samaritan",
+		"note": "read 2026-12-23: Samaritan Pentateuch, Gerizim, Septuagint agreement"
+	},
+	{
+		"id": "jewish-enc-septuagint",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Bible Translations: Septuagint",
+		"url": "https://www.jewishencyclopedia.com/articles/13432-septuagint",
+		"expect": "Septuagint",
+		"note": "read 2026-12-23: Aristeas, Philadelphus 285-247 BC"
+	},
+	{
+		"id": "jewish-enc-canon",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Bible Canon",
+		"url": "https://jewishencyclopedia.com/articles/3259-bible-canon",
+		"expect": "canon",
+		"note": "read 2026-12-23: Torah first and oldest; special reverence"
+	},
+	{
+		"id": "wellhausen-prolegomena",
+		"kind": "online",
+		"who": "Wellhausen, Julius",
+		"title": "Prolegomena to the History of Israel",
+		"url": "https://www.gutenberg.org/ebooks/4732",
+		"expect": "Prolegomena",
+		"note": "Project Gutenberg 1885 translation; introduction passages read via Christian Open Library 2026-12-23"
+	},
+	{
+		"id": "driver-genesis",
+		"kind": "online",
+		"who": "Driver, S. R.",
+		"title": "The Book of Genesis",
+		"url": "https://archive.org/details/bookofgenesiswit03driv",
+		"expect": "Genesis",
+		"note": "Internet Archive scan, 1904; introduction on J, E, P dates read via Christian Open Library 2026-12-23 (OCR)"
+	},
+	{
+		"id": "lowth-lectures",
+		"kind": "online",
+		"who": "Lowth, Robert",
+		"title": "Lectures on the Sacred Poetry of the Hebrews",
+		"url": "https://archive.org/details/lecturesonsacred00lowtrich",
+		"expect": "sacred poetry of the Hebrews",
+		"note": "1829 English edition, scanned text read through the Christian Open Library (Lecture XIX, the three kinds of parallelism); the page check proves only that the scan page loads, 2026-12-23."
+	},
+	{
+		"id": "berlin-lamentations",
+		"kind": "book",
+		"who": "Berlin, Adele",
+		"title": "Lamentations: A Commentary",
+		"publisher": "Westminster John Knox Press",
+		"year": "2004",
+		"isbn": "9780664229740",
+		"note": "First paperback edition (2004) of the 2002 hardback (Old Testament Library); Calibre epub via Drive, copyright page checked; introduction on acrostics, dating (586 BCE) and liturgical use read 2026-12-23."
+	},
+	{
+		"id": "je-psalms",
+		"kind": "online",
+		"who": "Hirsch, Emil G.",
+		"title": "Psalms (The Jewish Encyclopedia, 1906)",
+		"url": "https://jewishencyclopedia.com/articles/12409-psalms",
+		"expect": "doxologies",
+		"note": "Public-domain 1906 article; five books and doxologies, superscriptions, composition of the Psalter, liturgical use read 2026-12-23."
+	},
+	{
+		"id": "je-megillot",
+		"kind": "online",
+		"who": "Singer, Isidore, and Ludwig Blau",
+		"title": "Megillot, the Five (The Jewish Encyclopedia, 1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/6161-five-scrolls",
+		"expect": "Hagiographa",
+		"note": "Public-domain 1906 article; liturgical reading of the five scrolls, Song of Solomon at Passover, Lamentations on the Ninth of Ab, read 2026-12-23."
+	},
+	{
+		"id": "je-canon",
+		"kind": "online",
+		"who": "Jewish Encyclopedia",
+		"title": "Bible Canon (The Jewish Encyclopedia, 1906)",
+		"url": "https://jewishencyclopedia.com/articles/3259-bible-canon",
+		"expect": "Hagiographa",
+		"note": "Public-domain 1906 article; section on controversies about Canticles and Ecclesiastes read 2026-12-23."
+	},
+	{
+		"id": "cathen-canticle",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "Canticle of Canticles (The Catholic Encyclopedia, 1913)",
+		"url": "https://www.newadvent.org/cathen/03302a.htm",
+		"expect": "Canticle of Canticles",
+		"note": "Public-domain 1913 article; allegorical interpretation (Akiba, Origen and others) and St Bernard's homilies read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-wisdom",
+		"kind": "online",
+		"who": "Penchansky, David",
+		"title": "What Is Wisdom Literature?",
+		"url": "https://www.bibleodyssey.org/articles/what-is-wisdom-literature/",
+		"expect": "Wisdom Literature",
+		"note": "Bible Odyssey (Society of Biblical Literature), dated 20 June 2017; full page read 2026-12-23."
+	},
+	{
+		"id": "bibleodyssey-proverbs",
+		"kind": "online",
+		"who": "Longman, Tremper, III",
+		"title": "Proverbs and Ancient Near Eastern Literature",
+		"url": "https://www.bibleodyssey.org/articles/proverbs/",
+		"expect": "Amenemope",
+		"note": "Bible Odyssey (Society of Biblical Literature), dated 14 December 2022; full page read 2026-12-23. It does not mention Proverbs 22:17-24:22 as a unit."
+	},
+	{
+		"id": "je-prophets",
+		"kind": "online",
+		"who": "Hirsch, Emil G., J. Frederic McCurdy, and Joseph Jacobs",
+		"title": "Prophets and Prophecy (The Jewish Encyclopedia, 1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/12389-prophets-and-prophecy",
+		"expect": "mouthpiece",
+		"note": "Public-domain encyclopedia; read 2026-12-23: meaning of navi, Samuel and prophetic guilds, Hosea, Habakkuk c. 600 BC, Philo on prediction."
+	},
+	{
+		"id": "je-holy-spirit",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Holy Spirit (1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/7833-holy-spirit",
+		"expect": "Haggai, Zechariah, and Malachi",
+		"note": "Public-domain encyclopedia; read 2026-12-23 (section Holy Spirit and Prophecy)."
+	},
+	{
+		"id": "bo-what-prophet",
+		"kind": "online",
+		"who": "Huffmon, Herbert B. (Bible Odyssey)",
+		"title": "What Was a Prophet?",
+		"url": "https://www.bibleodyssey.org/articles/what-was-a-prophet/",
+		"expect": "Thus says the Lord",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "bo-recognize-prophet",
+		"kind": "online",
+		"who": "Carvalho, Corrine (Bible Odyssey)",
+		"title": "How to Recognize a Biblical Prophet",
+		"url": "https://www.bibleodyssey.org/articles/how-to-recognize-a-biblical-prophet/",
+		"expect": "prophet",
+		"note": "Read 2026-12-23: false prophecy, prophets as spokespersons."
+	},
+	{
+		"id": "bo-how-many-isaiahs",
+		"kind": "online",
+		"who": "Williamson, H. G. M. (Bible Odyssey)",
+		"title": "How Many Isaiahs Were There?",
+		"url": "https://www.bibleodyssey.org/articles/how-many-isaiahs-were-there/",
+		"expect": "Isaiah",
+		"note": "Read 2026-12-23: Cyrus 539 BC, three-part division and its limits."
+	},
+	{
+		"id": "bo-isaiah",
+		"kind": "online",
+		"who": "Couey, J. Blake (Bible Odyssey)",
+		"title": "Isaiah",
+		"url": "https://www.bibleodyssey.org/articles/isaiah/",
+		"expect": "Isaiah",
+		"note": "Read 2026-12-23: Assyrian crisis."
+	},
+	{
+		"id": "bo-servant",
+		"kind": "online",
+		"who": "Shively, Elizabeth E. (Bible Odyssey)",
+		"title": "The Suffering Servant and the New Testament",
+		"url": "https://www.bibleodyssey.org/articles/the-suffering-servant-and-the-new-testament/",
+		"expect": "Suffering Servant",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "bo-virgin",
+		"kind": "online",
+		"who": "Hoffman, Joel M. (Bible Odyssey)",
+		"title": "Was There Really a Virgin Birth in the Bible?",
+		"url": "https://www.bibleodyssey.org/articles/was-there-really-a-virgin-birth-in-the-bible/",
+		"expect": "almah",
+		"note": "Read 2026-12-23; one scholar's view of almah and parthenos."
+	},
+	{
+		"id": "bo-samaria",
+		"kind": "online",
+		"who": "HarperCollins Bible Dictionary (via Bible Odyssey)",
+		"title": "Samaria",
+		"url": "https://www.bibleodyssey.org/dictionary/samaria/",
+		"expect": "Samaria",
+		"note": "Read 2026-12-23: capital taken by Assyria 721 BCE."
+	},
+	{
+		"id": "bo-nahum",
+		"kind": "online",
+		"who": "HarperCollins Bible Dictionary (via Bible Odyssey)",
+		"title": "Nahum",
+		"url": "https://www.bibleodyssey.org/dictionary/nahum/",
+		"expect": "Nineveh",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "bo-haggai",
+		"kind": "online",
+		"who": "HarperCollins Bible Dictionary (via Bible Odyssey)",
+		"title": "Haggai",
+		"url": "https://www.bibleodyssey.org/dictionary/haggai/",
+		"expect": "Haggai",
+		"note": "Read 2026-12-23; short entry (Ezra 5:1, 6:14)."
+	},
+	{
+		"id": "bo-malachi",
+		"kind": "online",
+		"who": "HarperCollins Bible Dictionary (via Bible Odyssey)",
+		"title": "Malachi",
+		"url": "https://www.bibleodyssey.org/dictionary/malachi/",
+		"expect": "Malachi",
+		"note": "Read 2026-12-23: postexilic, context uncertain."
+	},
+	{
+		"id": "bo-jeremiah",
+		"kind": "online",
+		"who": "Rainey, Brian (Bible Odyssey)",
+		"title": "The Prophet Jeremiah",
+		"url": "https://www.bibleodyssey.org/articles/the-prophet-jeremiah/",
+		"expect": "Jeremiah",
+		"note": "Read 2026-12-23: warnings of disaster, Babylon."
+	},
+	{
+		"id": "sh-isaiah",
+		"kind": "online",
+		"who": "Jackson, Samuel Macauley, ed.",
+		"title": "The New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. 6 (1910; Internet Archive scan), article Isaiah",
+		"url": "https://archive.org/details/00829574.6.emory.edu",
+		"expect": "Schaff",
+		"note": "Article Isaiah read 2026-12-23 via Christian Open Library text of this scan (OCR): Eichhorn 1783, Duhm 1892 three writers."
+	},
+	{
+		"id": "hb-isaiah-52-13",
+		"kind": "online",
+		"who": "Rashi; Ibn Ezra",
+		"title": "Commentaries on Isaiah 52:13 (Hebrew Bible app; Judaica Press Rashi, Friedlander's 1873 Ibn Ezra)",
+		"url": "https://hebrewbible.app/en/resources/commentary/Isaiah.52.13",
+		"expect": "Isaiah",
+		"skipUrlCheck": true,
+		"note": "Read 2026-12-23 through the Hebrew Bible connector; the site returns 403 to scripts."
+	},
+	{
+		"id": "brotzman-otc",
+		"kind": "book",
+		"who": "Brotzman, Ellis R., and Eric J. Tully",
+		"title": "Old Testament Textual Criticism",
+		"publisher": "Baker Academic",
+		"year": "2016",
+		"isbn": "9781493404759",
+		"note": "2nd edition (2016, ebook), read from Jonathan's Calibre library via Drive; passages read 2026-12-23 (ch. 2 history of transmission, ch. 3 Leningrad Codex, Qumran, Samaritan Pentateuch, Septuagint, Vulgate). Open Library confirms ISBN 9781493404759 as Brotzman, Old Testament Textual Criticism, Baker Academic, 2016."
+	},
+	{
+		"id": "brotzman-tully",
+		"kind": "book",
+		"who": "Brotzman, Ellis R., and Eric J. Tully",
+		"title": "Old Testament Textual Criticism: A Practical Introduction",
+		"publisher": "Baker Academic",
+		"year": "2016",
+		"isbn": "9781493404759",
+		"note": "2nd edition (2016) ebook, Jonathan's Calibre library via Drive; read ch. 1-3 and related sections on lower criticism, Qumran, Samaritan Pentateuch, Masoretic manuscripts, Hexapla, printed Hebrew Bibles, BHS/BHQ, internal criteria; passages read 2026-12-23. ISBN verified in Open Library (Baker Academic, 2016)."
+	},
+	{
+		"id": "ehrman-studies",
+		"kind": "book",
+		"who": "Ehrman, Bart D.",
+		"title": "Studies in the Textual Criticism of the New Testament",
+		"publisher": "Brill",
+		"year": "2006",
+		"isbn": "9789004150324",
+		"note": "New Testament Tools and Studies 33; ebook in Jonathan's Calibre library via Drive; read ch. 1 (The Text of the New Testament) and ch. 11 (Jesus and the Adulteress); passages read 2026-12-23. ISBN verified in Open Library (Brill, 2006)."
+	},
+	{
+		"id": "evans-tov-origins",
+		"kind": "book",
+		"who": "Evans, Craig A., and Emanuel Tov, eds.",
+		"title": "Exploring the Origins of the Bible: Canon Formation in Historical, Literary, and Theological Perspective",
+		"publisher": "Baker Academic",
+		"year": "2008",
+		"isbn": "9780801032424",
+		"note": "Acadia Studies in Bible and Theology; ebook in Jonathan's Calibre library via Drive (pbk. ISBN 978-0-8010-3242-4 on copyright page); read Evans's Introduction (versions of the Hebrew Bible) and Tov's chapter 1; passages read 2026-12-23. ISBN verified in Open Library."
+	},
+	{
+		"id": "intf-count",
+		"kind": "online",
+		"who": "Institute for New Testament Textual Research",
+		"title": "How Many Greek New Testament Manuscripts Are There Really? The Latest Numbers (INTF blog, 29 September 2023)",
+		"url": "https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers",
+		"expect": "manuscripts",
+		"skipUrlCheck": true,
+		"note": "Page read via WebFetch 2026-12-23: gives 5,700 entries in the Kurzgefasste Liste as a snapshot (5,541 excluding destroyed or presumed missing). The site returns 403 to scripts, so the link is not checked automatically."
+	},
+	{
+		"id": "cathen-mark",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Gospel of Mark (Catholic Encyclopedia, vol. 9)",
+		"url": "https://www.newadvent.org/cathen/09674b.htm",
+		"expect": "Gospel of Mark",
+		"note": "Section on the ending of Mark read 2026-12-23: Eusebius (Quaest. ad Marin.), Jerome (Ad Hedib.) and codices B and Aleph end at 16:8."
+	},
+	{
+		"id": "cathen-correctories",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Correctories (Catholic Encyclopedia, vol. 4)",
+		"url": "https://www.newadvent.org/cathen/04394b.htm",
+		"expect": "Correctories",
+		"note": "Read 2026-12-23: says the Vulgate text was corrupted early by transcribers, glosses and Old Latin readings."
+	},
+	{
+		"id": "brooke-johannine",
+		"kind": "online",
+		"who": "Brooke, A. E.",
+		"title": "A Critical and Exegetical Commentary on the Johannine Epistles (International Critical Commentary, 1912)",
+		"url": "https://archive.org/details/criticalexegetic43broouoft",
+		"expect": "Johannine",
+		"note": "Note on 1 John 5:7-8 (p. 165) read 2026-12-23 via the Christian Open Library: first Greek manuscript appearance is the fifteenth-century Vat. Ottob. 162; Codex Montfort. sixteenth century; Erasmus's third edition. Uncorrected OCR."
+	},
+	{
+		"id": "lange-acts",
+		"kind": "online",
+		"who": "Lange, John Peter (ed. Philip Schaff)",
+		"title": "Lange's Commentary on the Holy Scriptures: Acts (1866)",
+		"url": "https://archive.org/details/cu31924092344344",
+		"expect": "Lange",
+		"note": "Textual note on Acts 8:36-37 read 2026-12-23 via the Christian Open Library: verse found in one uncial (E), about twenty minuscules, some versions and fathers from Irenaeus. Uncorrected OCR."
 	}
 ]
