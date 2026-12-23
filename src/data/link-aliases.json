@@ -454,7 +454,13 @@
  "Mary": [
   "/historical-figures-and-councils/mary-mother-of-jesus/",
   "\\s+(?:I\\b|of|II\\b|[A-Z]\\w+)|\\s+and\\s+the\\s+French",
-  "(?:(?:Queen|Hail|Bloody|Martha and|as) |[Uu]nder |[Aa]ssumption of )$"
+  "(?:(?:Queen|Hail|Bloody|Martha and|as) |[Uu]nder |[Aa]ssumption of )$",
+  [
+   "john-knox",
+   "john-wycliffe",
+   "english-reformation",
+   "william-tyndale"
+  ]
  ],
  "Virgin Mary": "/historical-figures-and-councils/mary-mother-of-jesus/",
  "Blessed Virgin Mary": "/historical-figures-and-councils/mary-mother-of-jesus/",
