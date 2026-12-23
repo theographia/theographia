@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { getPublished } from '../lib/encyclopedia';
 
 export async function GET() {
-	const terms: { term: string; definition: string; article?: string; varies?: boolean; hover?: boolean; match?: string[]; cs?: boolean }[] = JSON.parse(
+	const terms: { term: string; definition: string; article?: string; varies?: boolean; hover?: boolean; match?: string[]; skip?: string[]; cs?: boolean }[] = JSON.parse(
 		readFileSync(join(process.cwd(), 'src', 'data', 'glossary.json'), 'utf-8'),
 	);
 	const published = await getPublished();
@@ -18,6 +18,7 @@ export async function GET() {
 			article: t.article ?? null,
 			url: urlOf(t.article) ?? null,
 			match: t.match ?? null,
+			skip: t.skip ?? null,
 			cs: t.cs ?? false,
 		}));
 	return new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json' } });

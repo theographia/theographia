@@ -29,7 +29,7 @@ Writers use the term in several ways, and readers should notice which sense is i
 
 Many whole-Bible approaches present the Bible as a story in several stages, such as creation, fall, the calling of Israel, the coming of Christ, the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and the new creation. The themes below are widely traced, though scholars differ on which are central and on how they are related.
 
-- **Promise and covenant.** God's promise to Abraham is a recurring reference point, and later biblical writers see it as the setting for what follows:
+- **Promise and covenant.** God's promise to [Abraham](https://en.wikipedia.org/wiki/Abraham "Abraham on Wikipedia") is a recurring reference point, and later biblical writers see it as the setting for what follows:
 
   > Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you. I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing. I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”
   >
@@ -46,7 +46,7 @@ Many whole-Bible approaches present the Bible as a story in several stages, such
 - **Kingdom and kingship.** The reign of God, and of his appointed king, is a theme in the Old Testament that the [Gospels](/biblical-studies/the-four-gospels/) take up in the message of Jesus.
 - **Temple and presence.** Tabernacle and temple represent God's dwelling among his people, and the New Testament speaks of that presence in Christ and in the church.
 - **Exile and return.** The loss of the land and the promise of restoration give shape to much of [the prophets](/biblical-studies/old-testament-prophets/) and are used in the New Testament to describe salvation.
-- **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the Ephesians. See Ephesians 1:9-10.
+- **Fulfillment and the whole of history.** The New Testament presents Christ as the goal toward which the story moves, a view summed up in the letter to the [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia"). See Ephesians 1:9-10.
 
 ### Unity and diversity
 
@@ -54,13 +54,13 @@ A central question is how the Bible's unity and its diversity are related. The B
 
 ### The two Testaments
 
-Christian biblical theology must say how the two Testaments are related. Several terms recur: *promise and fulfillment*, *typology* (the pattern by which persons, events, or institutions foreshadow what comes later), *continuity and discontinuity*, and *covenant*. Jesus is reported to have described the relationship in the Sermon on the Mount:
+Christian biblical theology must say how the two Testaments are related. Several terms recur: *promise and fulfillment*, *typology* (the pattern by which persons, events, or institutions foreshadow what comes later), *continuity and discontinuity*, and *covenant*. Jesus is reported to have described the relationship in the [Sermon on the Mount](https://en.wikipedia.org/wiki/Sermon_on_the_Mount "Sermon on the Mount on Wikipedia"):
 
 > Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them.
 >
 > Matthew 5:17 (BSB)
 
-Christians differ on what this fulfillment means for the law of Moses, for Israel, and for the church, and Jewish readers do not read the Hebrew Scriptures in this way. A responsible biblical theology states that the Old Testament has its own integrity and does not simply serve the New.
+Christians differ on what this fulfillment means for the law of [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia"), for Israel, and for the church, and Jewish readers do not read the Hebrew Scriptures in this way. A responsible biblical theology states that the Old Testament has its own integrity and does not simply serve the New.
 
 ### Relation to other fields
 
@@ -81,7 +81,7 @@ Traditions differ in how they relate biblical theology to church teaching. [Cath
 
 ## Historical Context
 
-**The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as Irenaeus described the unity of the Scriptures in terms of one divine plan running through history.
+**The Bible and the [early church](/church-history/early-christianity-first-third-centuries/).** The Bible's own writers interpret earlier Scripture in the light of later events, and the early church read the Old Testament as testifying to Christ. Early teachers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") described the unity of the Scriptures in terms of one divine plan running through history.
 
 **The Reformation and after.** The Reformers returned to the text of Scripture and developed covenant theology and other ways of tracing its structure. In the seventeenth century, writers in the Reformed tradition, such as Cocceius and Witsius, worked out detailed accounts of the covenants in the Bible.[^clark-covenant-history]
 

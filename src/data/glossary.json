@@ -9,7 +9,14 @@
 		"term": "Atonement",
 		"definition": "The Christian teaching about how Christ's death and resurrection deal with human sin and restore people to God. Churches have used several models, such as ransom, satisfaction, penal substitution and moral influence.",
 		"article": "Atonement",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Atonement",
+			"Atonements",
+			"Atonementes",
+			"atoning",
+			"atone"
+		]
 	},
 	{
 		"term": "Baptism",
@@ -21,7 +28,14 @@
 		"term": "Canon",
 		"definition": "The list of books a church recognizes as Scripture. The canon differs among Protestant, Catholic and Orthodox churches.",
 		"article": "Biblical Canon",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Canon",
+			"Canons",
+			"Canones",
+			"canonical",
+			"canonicity"
+		]
 	},
 	{
 		"term": "Catechism",
@@ -82,7 +96,13 @@
 		"term": "Eucharist",
 		"definition": "The meal of bread and wine that Christians share in remembrance of Christ. Also called Communion, the Lord's Supper or the Mass. Traditions differ on what Christ's presence in it means.",
 		"article": "Sacraments and Ordinances",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Eucharist",
+			"Eucharists",
+			"Eucharistes",
+			"eucharistic"
+		]
 	},
 	{
 		"term": "Exegesis",
@@ -109,18 +129,40 @@
 	{
 		"term": "Incarnation",
 		"definition": "The Christian teaching that the eternal Son of God became human in Jesus of Nazareth.",
-		"article": "Incarnation"
+		"article": "Incarnation",
+		"match": [
+			"Incarnation",
+			"Incarnations",
+			"Incarnationes",
+			"incarnate"
+		]
 	},
 	{
 		"term": "Justification",
 		"definition": "How a sinner is put right with God. In the Lutheran and Reformed traditions it is chiefly God's declaration that the sinner is righteous because of Christ's righteousness; Catholic teaching includes forgiveness and an inward renewal of the person by grace.",
 		"article": "Justification",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Justification",
+			"Justifications",
+			"Justificationes",
+			"justified by",
+			"are justified",
+			"is justified",
+			"be justified"
+		]
 	},
 	{
 		"term": "Liturgy",
 		"definition": "The ordered form of a church's public worship.",
-		"article": "Sacraments and Ordinances"
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"Liturgy",
+			"Liturgys",
+			"Liturgyes",
+			"liturgical",
+			"liturgies"
+		]
 	},
 	{
 		"term": "Messiah",
@@ -142,18 +184,39 @@
 		"term": "Predestination",
 		"definition": "The teaching that God has determined beforehand the destiny of those whom he saves. Traditions differ on its basis and scope, and on how it relates to human freedom.",
 		"article": "Election and Predestination",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Predestination",
+			"Predestinations",
+			"Predestinationes",
+			"predestined",
+			"predestine",
+			"predestines"
+		]
 	},
 	{
 		"term": "Providence",
 		"definition": "The teaching that God sustains and guides creation and history. Traditions differ on how this relates to human freedom and to evil.",
 		"article": "Providence",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Providence",
+			"Providences",
+			"Providencees",
+			"providential"
+		]
 	},
 	{
 		"term": "Reformation",
 		"definition": "The sixteenth-century movements that sought to reform the western church and led to the Protestant churches. The Catholic Church had its own reform in the same period.",
-		"article": "Protestant Reformation"
+		"article": "Protestant Reformation",
+		"match": [
+			"Reformation",
+			"Reformations",
+			"Reformationes",
+			"reformer",
+			"reformers"
+		]
 	},
 	{
 		"term": "Revelation",
@@ -165,7 +228,13 @@
 		"term": "Sacrament",
 		"definition": "A rite understood to convey or signify God's grace. The Catholic Church counts seven sacraments; most Protestant churches count two, baptism and the Lord's Supper, and many call them ordinances.",
 		"article": "Sacraments and Ordinances",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Sacrament",
+			"Sacraments",
+			"Sacramentes",
+			"sacramental"
+		]
 	},
 	{
 		"term": "Salvation",
@@ -215,7 +284,14 @@
 	{
 		"term": "Typology",
 		"definition": "Reading people, events or institutions in the Old Testament as pointing ahead to Christ and the church.",
-		"article": "Biblical Interpretation (Hermeneutics)"
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"Typology",
+			"Typologys",
+			"Typologyes",
+			"typological",
+			"typological reading"
+		]
 	},
 	{
 		"term": "Adoption",
@@ -358,7 +434,13 @@
 		"term": "Crucifixion",
 		"definition": "The Roman form of execution by which Jesus was put to death, central to Christian teaching on the atonement.",
 		"article": "Atonement",
-		"hover": false
+		"hover": false,
+		"match": [
+			"Crucifixion",
+			"Crucifixions",
+			"Crucifixiones",
+			"crucified"
+		]
 	},
 	{
 		"term": "Deification",
@@ -374,7 +456,13 @@
 	{
 		"term": "Denomination",
 		"definition": "A distinct family or body of churches with its own organization and teaching, such as Lutheran, Baptist, or Methodist churches.",
-		"article": "Christian Denominations and Traditions"
+		"article": "Christian Denominations and Traditions",
+		"match": [
+			"Denomination",
+			"Denominations",
+			"Denominationes",
+			"denominational"
+		]
 	},
 	{
 		"term": "Dispensationalism",
@@ -403,7 +491,8 @@
 		"article": "Modern Christianity (1700–Present)",
 		"match": [
 			"ecumenical movement",
-			"ecumenism"
+			"ecumenism",
+			"ecumenical"
 		]
 	},
 	{
@@ -411,7 +500,13 @@
 		"definition": "God's choice of a people, or of persons, for his purposes and for salvation. Traditions differ on whether it rests on God's will alone or on his foreknowledge of faith.",
 		"article": "Election and Predestination",
 		"varies": true,
-		"hover": false
+		"hover": false,
+		"match": [
+			"Election",
+			"Elections",
+			"Electiones",
+			"elect"
+		]
 	},
 	{
 		"term": "Episcopal",
@@ -480,7 +575,11 @@
 	{
 		"term": "Gentiles",
 		"definition": "In the Bible, people who are not Jews. The mission to the Gentiles is a main theme of Acts and of Paul's letters.",
-		"article": "Acts of the Apostles"
+		"article": "Acts of the Apostles",
+		"match": [
+			"Gentiles",
+			"gentile"
+		]
 	},
 	{
 		"term": "Gnosticism",
@@ -508,7 +607,13 @@
 		"term": "Heresy",
 		"definition": "A teaching that a church judges to contradict an essential doctrine. What counts as essential differs among churches.",
 		"article": "Early Christianity (First–Third Centuries)",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Heresy",
+			"Heresys",
+			"Heresyes",
+			"heresies"
+		]
 	},
 	{
 		"term": "Holy Spirit",
@@ -570,13 +675,25 @@
 		"term": "Inerrancy",
 		"definition": "The teaching that Scripture is without error. Those who hold it differ on what it covers, and some churches prefer other words.",
 		"article": "Scripture and Its Authority",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Inerrancy",
+			"Inerrancys",
+			"Inerrancyes",
+			"inerrant"
+		]
 	},
 	{
 		"term": "Infallibility",
 		"definition": "The teaching that a source of teaching cannot lead the church into error. Catholics apply it to the church, to councils, and to the pope when he defines doctrine in certain formal ways (Vatican I, 1870). Some Protestants apply the term to Scripture.",
 		"article": "Catholic Church (Catholicism)",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Infallibility",
+			"Infallibilitys",
+			"Infallibilityes",
+			"infallible"
+		]
 	},
 	{
 		"term": "Inspiration",
@@ -648,7 +765,8 @@
 			"monastery",
 			"monasteries",
 			"monk",
-			"monks"
+			"monks",
+			"monastic"
 		]
 	},
 	{
@@ -677,7 +795,10 @@
 	{
 		"term": "Parousia",
 		"definition": "Greek for 'coming' or 'presence'. The New Testament word for the return of Christ.",
-		"article": "Eschatology"
+		"article": "Eschatology",
+		"match": [
+			"Parousia"
+		]
 	},
 	{
 		"term": "Pelagianism",
@@ -750,7 +871,16 @@
 	{
 		"term": "Redemption",
 		"definition": "Literally 'buying back'. A New Testament picture of Christ freeing people from sin and death at a cost.",
-		"article": "Atonement"
+		"article": "Atonement",
+		"match": [
+			"Redemption",
+			"Redemptions",
+			"Redemptiones",
+			"redeemed",
+			"redeem",
+			"redeemer",
+			"redemptive"
+		]
 	},
 	{
 		"term": "Regeneration",
@@ -762,7 +892,16 @@
 		"term": "Repentance",
 		"definition": "A turning from sin to God, which the Gospels place at the start of Jesus's preaching.",
 		"article": "Salvation (Soteriology)",
-		"hover": false
+		"hover": false,
+		"match": [
+			"Repentance",
+			"Repentances",
+			"Repentancees",
+			"repent",
+			"repented",
+			"repentant",
+			"penitent"
+		]
 	},
 	{
 		"term": "Restorationism",
@@ -799,23 +938,49 @@
 		"term": "Sanctification",
 		"definition": "The process by which believers are made holy. Traditions differ on whether it is distinct from justification and on how far it is completed in this life.",
 		"article": "Salvation (Soteriology)",
-		"varies": true
+		"varies": true,
+		"match": [
+			"Sanctification",
+			"Sanctifications",
+			"Sanctificationes",
+			"sanctified",
+			"sanctify",
+			"sanctifying"
+		]
 	},
 	{
 		"term": "Schism",
 		"definition": "A division within the church over matters of authority or practice, as distinct from a difference of doctrine.",
-		"article": "Eastern Orthodox Church"
+		"article": "Eastern Orthodox Church",
+		"match": [
+			"Schism",
+			"Schisms",
+			"Schismes",
+			"schismatic"
+		]
 	},
 	{
 		"term": "Scholasticism",
 		"definition": "The method of theology and philosophy developed in medieval schools, using careful definitions and debate. Thomas Aquinas is its most famous teacher.",
-		"article": "Medieval Christianity"
+		"article": "Medieval Christianity",
+		"match": [
+			"Scholasticism",
+			"Scholasticisms",
+			"Scholasticismes",
+			"scholastic",
+			"scholastics"
+		]
 	},
 	{
 		"term": "Second Coming",
-		"definition": "The return of Christ in glory at the end of the age. See Parousia.",
+		"definition": "The return of Christ in glory at the end of the present age, to judge the living and the dead. The New Testament's Greek word for it is parousia.",
 		"article": "Eschatology",
-		"hover": false
+		"match": [
+			"Second Coming",
+			"return of Christ",
+			"Christ's return",
+			"return of Jesus"
+		]
 	},
 	{
 		"term": "Septuagint",
@@ -1097,7 +1262,9 @@
 		"varies": true,
 		"match": [
 			"ordination",
-			"ordained"
+			"ordained",
+			"ordain",
+			"ordains"
 		]
 	},
 	{
@@ -1288,7 +1455,9 @@
 		"article": "Catholic Church (Catholicism)",
 		"varies": true,
 		"match": [
-			"veneration"
+			"veneration",
+			"venerate",
+			"venerated"
 		]
 	},
 	{
@@ -1297,7 +1466,9 @@
 		"article": "Medieval Christianity",
 		"match": [
 			"pilgrimage",
-			"pilgrimages"
+			"pilgrimages",
+			"pilgrim",
+			"pilgrims"
 		]
 	},
 	{
@@ -1958,7 +2129,10 @@
 		"varies": true,
 		"match": [
 			"historical-critical method",
-			"historical-critical"
+			"historical-critical",
+			"critical scholars",
+			"critical scholarship",
+			"critical study"
 		]
 	},
 	{
@@ -2403,7 +2577,8 @@
 		"match": [
 			"prophecy",
 			"prophecies",
-			"prophesied"
+			"prophesied",
+			"prophetic"
 		],
 		"varies": true
 	},
@@ -2805,7 +2980,8 @@
 		"match": [
 			"martyr",
 			"martyrs",
-			"martyrdom"
+			"martyrdom",
+			"martyred"
 		]
 	},
 	{
@@ -2890,7 +3066,8 @@
 		"article": "Election and Predestination",
 		"varies": true,
 		"match": [
-			"reprobation"
+			"reprobation",
+			"reprobate"
 		]
 	},
 	{
@@ -3507,7 +3684,9 @@
 		"varies": true,
 		"match": [
 			"pseudepigraphy",
-			"pseudepigraphical"
+			"pseudepigraphical",
+			"pseudonymous",
+			"pseudonymity"
 		]
 	},
 	{
@@ -3894,7 +4073,8 @@
 		"varies": true,
 		"match": [
 			"anathema",
-			"anathemas"
+			"anathemas",
+			"anathematized"
 		]
 	},
 	{
@@ -5653,5 +5833,2098 @@
 			"temporal punishment"
 		],
 		"varies": true
+	},
+	{
+		"term": "Faith",
+		"definition": "Trust in God and belief in what God has made known, in Christianity centered on Jesus Christ.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"faith"
+		]
+	},
+	{
+		"term": "Doctrine",
+		"definition": "A teaching that a church or tradition holds and hands on as part of its faith.",
+		"article": "Systematic Theology",
+		"match": [
+			"doctrine",
+			"doctrines",
+			"doctrinal"
+		]
+	},
+	{
+		"term": "Theology",
+		"definition": "The orderly study of God and of all things in relation to God. The word comes from Greek terms for \"God\" and \"word\" or \"study.\"",
+		"article": "Christian Theology",
+		"match": [
+			"theology",
+			"theological",
+			"theologian",
+			"theologians",
+			"theologies"
+		]
+	},
+	{
+		"term": "Authority",
+		"definition": "The right to teach, command or judge. Christians trace it to God, but differ on how it is shared among Scripture, tradition and church leaders.",
+		"article": "Scripture and Its Authority",
+		"varies": true,
+		"match": [
+			"authority"
+		]
+	},
+	{
+		"term": "Preaching",
+		"definition": "Public proclamation and explanation of the Christian message, usually in worship and based on a passage of Scripture.",
+		"match": [
+			"preaching",
+			"preacher",
+			"preachers"
+		]
+	},
+	{
+		"term": "Prayer",
+		"definition": "Speaking and listening to God, in praise, thanks, confession or request, alone or together.",
+		"match": [
+			"prayer",
+			"prayers"
+		]
+	},
+	{
+		"term": "Confession",
+		"definition": "Either an admission of sin to God or a minister, or a public statement of what a church believes.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"confession",
+			"confessions",
+			"confessional"
+		]
+	},
+	{
+		"term": "Communion",
+		"definition": "A sharing or fellowship: with God, among believers, or between churches that recognize one another. It is also a common name for the Lord's Supper.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"communion",
+			"communions"
+		],
+		"skip": [
+			"Anglican Communion",
+			"World Communion",
+			"Anglican communion"
+		]
+	},
+	{
+		"term": "Witness",
+		"definition": "Testimony to what one has seen or believes. Christians use it for telling others about Christ by word and life.",
+		"match": [
+			"witness"
+		]
+	},
+	{
+		"term": "Mission",
+		"definition": "The task of carrying the Christian message to others, along with the service that goes with it.",
+		"article": "Global Christianity",
+		"match": [
+			"mission",
+			"missions",
+			"missionary",
+			"missionaries"
+		],
+		"skip": [
+			"Baptist Missionary Society",
+			"London Missionary Society",
+			"Church Missionary Society"
+		]
+	},
+	{
+		"term": "Ministry",
+		"definition": "Service given in the name of Christ, whether by all believers or by those set apart for a church office.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"ministry",
+			"ministries"
+		]
+	},
+	{
+		"term": "Minister",
+		"definition": "A person set apart to lead worship, preach and care for a church. The word is Latin for \"servant.\"",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"varies": true,
+		"match": [
+			"minister",
+			"ministers"
+		],
+		"skip": [
+			"prime minister",
+			"prime ministers",
+			"government ministers",
+			"chief minister"
+		]
+	},
+	{
+		"term": "Pastor",
+		"definition": "A church leader who teaches and cares for a congregation. The word means \"shepherd.\"",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"pastor",
+			"pastors",
+			"pastoral"
+		],
+		"skip": [
+			"Pastoral Letters",
+			"pastoral letters",
+			"pastoral letter",
+			"Pastoral Epistles"
+		]
+	},
+	{
+		"term": "Judgment",
+		"definition": "God's just assessment of human deeds, both within history and at its end.",
+		"article": "Eschatology",
+		"match": [
+			"judgment",
+			"judgments"
+		]
+	},
+	{
+		"term": "Hope",
+		"definition": "Confident expectation that God will keep his promises, above all the promise of resurrection and new life.",
+		"article": "Eschatology",
+		"match": [
+			"hope"
+		],
+		"cs": true
+	},
+	{
+		"term": "Love of God and neighbor",
+		"definition": "The two commands Jesus called the greatest: to love God wholly and to love one's neighbor as oneself.",
+		"article": "Christian Ethics",
+		"match": [
+			"love of God",
+			"love of neighbor",
+			"love for God",
+			"love for neighbor"
+		]
+	},
+	{
+		"term": "Wisdom",
+		"definition": "Skill in living well, which the Bible ties to reverence for God. Some biblical texts picture Wisdom as a person.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"wisdom"
+		]
+	},
+	{
+		"term": "Glory",
+		"definition": "The splendor and weight of God's presence, and the honor given to God in return.",
+		"article": "Doctrine of God",
+		"match": [
+			"glory"
+		]
+	},
+	{
+		"term": "Holiness",
+		"definition": "God's complete moral purity and otherness, and the set-apart life to which God calls people.",
+		"article": "Doctrine of God",
+		"match": [
+			"holiness"
+		],
+		"cs": true
+	},
+	{
+		"term": "Obedience",
+		"definition": "Hearing God's word and acting on it. Traditions differ on how it relates to salvation.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"obedience"
+		]
+	},
+	{
+		"term": "Conscience",
+		"definition": "The inner sense of right and wrong that approves or accuses a person's actions.",
+		"article": "Christian Ethics",
+		"match": [
+			"conscience",
+			"consciences"
+		]
+	},
+	{
+		"term": "Suffering",
+		"definition": "Pain and loss in human life. Christian writers ask how it fits with a good God and look to the suffering of Christ.",
+		"article": "Providence",
+		"match": [
+			"suffering",
+			"sufferings"
+		]
+	},
+	{
+		"term": "Sacrifice",
+		"definition": "An offering made to God. The Old Testament describes many kinds, and Christians use the word for the death of Christ.",
+		"article": "Atonement",
+		"match": [
+			"sacrifice",
+			"sacrifices",
+			"sacrificial"
+		]
+	},
+	{
+		"term": "Priesthood",
+		"definition": "The office and work of priests. Many churches also speak of a priesthood shared by all believers.",
+		"article": "Sacraments and Ordinances",
+		"varies": true,
+		"match": [
+			"priesthood"
+		]
+	},
+	{
+		"term": "Substance",
+		"definition": "In theology, what a thing is in itself. The creed says that the Son is of one substance with the Father.",
+		"article": "Trinity",
+		"match": [
+			"substance"
+		]
+	},
+	{
+		"term": "Essence",
+		"definition": "What makes something the kind of thing it is. God's essence is what God is.",
+		"article": "Trinity",
+		"match": [
+			"essence",
+			"divine nature"
+		]
+	},
+	{
+		"term": "Divine attributes",
+		"definition": "The qualities that describe God, such as holiness, love, power and knowledge.",
+		"article": "Doctrine of God",
+		"match": [
+			"divine attributes",
+			"attributes of God",
+			"God's attributes"
+		]
+	},
+	{
+		"term": "Forgiveness",
+		"definition": "The release of a wrongdoer from guilt or debt. Christians teach that God forgives sin through Christ.",
+		"article": "Salvation (Soteriology)",
+		"match": [
+			"forgiveness",
+			"forgive",
+			"forgives",
+			"forgiven"
+		]
+	},
+	{
+		"term": "Guilt",
+		"definition": "The condition of having done wrong and being answerable for it.",
+		"article": "Sin",
+		"match": [
+			"guilt",
+			"guilty"
+		],
+		"skip": [
+			"found guilty"
+		]
+	},
+	{
+		"term": "Good works",
+		"definition": "Acts of love and obedience. Christians agree that faith should produce them, but differ on their place in salvation.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"good works"
+		]
+	},
+	{
+		"term": "Fellowship",
+		"definition": "The shared life of believers with Christ and with one another. It often translates the Greek word koinonia.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"fellowship",
+			"koinonia"
+		]
+	},
+	{
+		"term": "Disciple",
+		"definition": "A learner or follower, used above all of those who followed Jesus.",
+		"article": "The Four Gospels",
+		"match": [
+			"disciple",
+			"disciples",
+			"discipleship"
+		]
+	},
+	{
+		"term": "Hymn",
+		"definition": "A song of praise to God.",
+		"match": [
+			"hymn",
+			"hymns"
+		]
+	},
+	{
+		"term": "Healing",
+		"definition": "Restoration to health of body, mind or spirit. Some churches expect miraculous healing today, and others are more cautious.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"varies": true,
+		"match": [
+			"healing"
+		]
+	},
+	{
+		"term": "Righteousness",
+		"definition": "Being or doing what is right before God. In Paul's letters its exact meaning is much debated.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"righteousness"
+		]
+	},
+	{
+		"term": "Mercy",
+		"definition": "Kindness and compassion shown to those who suffer or do not deserve it.",
+		"article": "Grace",
+		"match": [
+			"mercy",
+			"merciful"
+		]
+	},
+	{
+		"term": "Flesh",
+		"definition": "In the Bible, the body or human life in its weakness. Paul often uses it for human life turned away from God.",
+		"article": "Theological Anthropology",
+		"match": [
+			"flesh"
+		]
+	},
+	{
+		"term": "Human nature",
+		"definition": "What all human beings share as human, including body and soul.",
+		"article": "Theological Anthropology",
+		"match": [
+			"human nature"
+		]
+	},
+	{
+		"term": "Divine sovereignty",
+		"definition": "God's supreme rule over all things. Christians differ on how it relates to human freedom.",
+		"article": "Providence",
+		"varies": true,
+		"match": [
+			"sovereignty",
+			"sovereignty of God"
+		]
+	},
+	{
+		"term": "Mystery",
+		"definition": "In the New Testament, God's plan once hidden and now made known in Christ. Eastern churches also call the sacraments mysteries.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"mystery",
+			"mysteries"
+		]
+	},
+	{
+		"term": "Perseverance",
+		"definition": "Continuing in faith to the end. Traditions differ on whether true believers can finally fall away.",
+		"article": "Salvation (Soteriology)",
+		"varies": true,
+		"match": [
+			"perseverance",
+			"persevere"
+		]
+	},
+	{
+		"term": "Immersion",
+		"definition": "Baptism by placing the whole person under water.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"immersion",
+			"immersed"
+		]
+	},
+	{
+		"term": "Sprinkling and pouring",
+		"definition": "Forms of baptism in which water is sprinkled or poured on the head instead of covering the whole body.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"sprinkling",
+			"pouring"
+		]
+	},
+	{
+		"term": "Eternity",
+		"definition": "God's way of existing without beginning or end. Some describe it as timelessness, and others as life through all time.",
+		"article": "Doctrine of God",
+		"varies": true,
+		"match": [
+			"eternity",
+			"eternal"
+		],
+		"skip": [
+			"Eternal City"
+		]
+	},
+	{
+		"term": "Dogma",
+		"definition": "A teaching that a church holds as binding, not just as an opinion.",
+		"article": "Systematic Theology",
+		"match": [
+			"dogma",
+			"dogmas",
+			"dogmatic",
+			"dogmatics"
+		]
+	},
+	{
+		"term": "Satan",
+		"definition": "The adversary of God and of God's people in the Bible, also called the devil. Most traditions describe him as a fallen angel.",
+		"article": "Sin",
+		"match": [
+			"Satan",
+			"devil"
+		]
+	},
+	{
+		"term": "Demon",
+		"definition": "An evil spirit. The Gospels describe Jesus casting out demons.",
+		"match": [
+			"demon",
+			"demons",
+			"evil spirits"
+		]
+	},
+	{
+		"term": "Angel",
+		"definition": "A heavenly messenger or servant of God.",
+		"match": [
+			"angel",
+			"angels"
+		]
+	},
+	{
+		"term": "Exorcism",
+		"definition": "A prayer or command, in the name of Christ, for the driving out of an evil spirit.",
+		"match": [
+			"exorcism",
+			"exorcisms",
+			"exorcist"
+		]
+	},
+	{
+		"term": "Rabbi",
+		"definition": "A Jewish teacher of the Torah. The Hebrew title means \"my master.\"",
+		"match": [
+			"rabbi",
+			"rabbis",
+			"rabbinic"
+		]
+	},
+	{
+		"term": "Mediator",
+		"definition": "One who brings two parties together. The New Testament calls Christ the one mediator between God and humanity.",
+		"article": "Christology",
+		"match": [
+			"mediator",
+			"mediators"
+		]
+	},
+	{
+		"term": "Immortality",
+		"definition": "Freedom from death. Christians differ on whether the soul has it by nature or only as God's gift.",
+		"article": "Eschatology",
+		"varies": true,
+		"match": [
+			"immortality",
+			"immortal"
+		]
+	},
+	{
+		"term": "Idolatry",
+		"definition": "The worship of an image, or of anything other than God, as if it were God.",
+		"match": [
+			"idolatry",
+			"idol",
+			"idols",
+			"idolatrous"
+		]
+	},
+	{
+		"term": "Evangelism",
+		"definition": "Telling others the Christian message and inviting them to believe it.",
+		"article": "Global Christianity",
+		"match": [
+			"evangelism",
+			"evangelize",
+			"evangelistic",
+			"evangelization"
+		]
+	},
+	{
+		"term": "Covenant theology",
+		"definition": "A framework, mostly Reformed, that reads the whole Bible through a series of covenants, especially those of works and of grace.",
+		"article": "Covenant in the Bible",
+		"match": [
+			"covenant theology",
+			"federal theology"
+		]
+	},
+	{
+		"term": "New covenant",
+		"definition": "The renewed relationship with God promised in Jeremiah 31. Christians see it fulfilled in Christ.",
+		"article": "Covenant in the Bible",
+		"match": [
+			"new covenant"
+		]
+	},
+	{
+		"term": "Old covenant",
+		"definition": "A Christian term for the covenant God made with Israel at Sinai. Christians differ on how it relates to the new one.",
+		"article": "Covenant in the Bible",
+		"varies": true,
+		"match": [
+			"old covenant",
+			"Mosaic covenant",
+			"Sinai covenant"
+		]
+	},
+	{
+		"term": "Abrahamic covenant",
+		"definition": "God's promise to Abraham of land, descendants and blessing for all nations.",
+		"article": "Covenant in the Bible",
+		"match": [
+			"Abrahamic covenant"
+		]
+	},
+	{
+		"term": "Covenant of grace",
+		"definition": "In Reformed theology, God's one saving agreement with sinners through Christ, running through both Testaments.",
+		"article": "Covenant in the Bible",
+		"match": [
+			"covenant of grace"
+		]
+	},
+	{
+		"term": "Covenant of works",
+		"definition": "In Reformed theology, the arrangement in which Adam was promised life if he obeyed God.",
+		"article": "Covenant in the Bible",
+		"match": [
+			"covenant of works"
+		]
+	},
+	{
+		"term": "Curse",
+		"definition": "A declaration of harm or judgment, the opposite of a blessing. In the Bible it often follows the breaking of a covenant.",
+		"article": "Covenant in the Bible",
+		"match": [
+			"curse",
+			"curses"
+		]
+	},
+	{
+		"term": "Vow",
+		"definition": "A solemn promise made to God.",
+		"match": [
+			"vow",
+			"vows"
+		]
+	},
+	{
+		"term": "Oath",
+		"definition": "A solemn promise that calls on God as witness. Some churches, among them many Anabaptists, refuse to swear oaths.",
+		"article": "Anabaptist Traditions",
+		"varies": true,
+		"match": [
+			"oath",
+			"oaths"
+		]
+	},
+	{
+		"term": "Theism",
+		"definition": "Belief that God, or some divine being, exists.",
+		"article": "Natural Theology",
+		"match": [
+			"theism",
+			"theist",
+			"theists",
+			"theistic"
+		]
+	},
+	{
+		"term": "Monotheism",
+		"definition": "Belief in one God.",
+		"article": "Doctrine of God",
+		"match": [
+			"monotheism",
+			"monotheistic"
+		]
+	},
+	{
+		"term": "Polytheism",
+		"definition": "Belief in many gods.",
+		"article": "Doctrine of God",
+		"match": [
+			"polytheism",
+			"polytheistic"
+		]
+	},
+	{
+		"term": "Pantheism",
+		"definition": "The view that God and the universe are the same.",
+		"article": "Doctrine of God",
+		"match": [
+			"pantheism",
+			"pantheistic"
+		]
+	},
+	{
+		"term": "Deism",
+		"definition": "Belief in a creator known by reason, who does not intervene in the world by miracles or special revelation.",
+		"article": "Natural Theology",
+		"match": [
+			"deism",
+			"deist",
+			"deists"
+		]
+	},
+	{
+		"term": "Temptation",
+		"definition": "A pull toward sin, or a testing of faith. The Gospels tell of Jesus being tempted in the wilderness.",
+		"article": "Sin",
+		"match": [
+			"temptation",
+			"temptations",
+			"tempted"
+		]
+	},
+	{
+		"term": "Rationalism",
+		"definition": "The view that reason is the chief or only sure source of knowledge.",
+		"article": "Faith and Reason",
+		"match": [
+			"rationalism",
+			"rationalist",
+			"rationalists"
+		]
+	},
+	{
+		"term": "Fideism",
+		"definition": "The view that faith does not need, or should not seek, support from reason.",
+		"article": "Faith and Reason",
+		"match": [
+			"fideism",
+			"fideist",
+			"fideists"
+		]
+	},
+	{
+		"term": "Epistemology",
+		"definition": "The branch of philosophy that studies knowledge: what it is and how we come to have it.",
+		"article": "Faith and Reason",
+		"match": [
+			"epistemology",
+			"epistemological"
+		]
+	},
+	{
+		"term": "Metaphysics",
+		"definition": "The branch of philosophy that studies what is real and what it means to exist.",
+		"match": [
+			"metaphysics",
+			"metaphysical",
+			"ontology"
+		]
+	},
+	{
+		"term": "Dualism",
+		"definition": "Any view that divides reality into two basic kinds, such as good and evil powers, or spirit and matter.",
+		"match": [
+			"dualism",
+			"dualist",
+			"dualistic"
+		]
+	},
+	{
+		"term": "Realism and nominalism",
+		"definition": "Two medieval positions on whether general ideas such as \"humanity\" are real or only names.",
+		"article": "Medieval Christianity",
+		"match": [
+			"nominalism",
+			"nominalist",
+			"nominalists"
+		]
+	},
+	{
+		"term": "Moral argument",
+		"definition": "An argument that the human sense of right and wrong points to God.",
+		"article": "Natural Theology",
+		"match": [
+			"moral argument",
+			"moral arguments"
+		]
+	},
+	{
+		"term": "Modernity",
+		"definition": "The era and outlook shaped by the Enlightenment, with its stress on reason, science and individual freedom.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"modernity"
+		]
+	},
+	{
+		"term": "Theological modernism",
+		"definition": "A movement around 1900 to restate Christian teaching in the light of modern thought. Pope Pius X condemned a Catholic form of it in 1907.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"modernism",
+			"modernist",
+			"modernists"
+		]
+	},
+	{
+		"term": "Psalter",
+		"definition": "The book of Psalms, or a collection of psalms arranged for worship.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"psalter",
+			"psalters"
+		]
+	},
+	{
+		"term": "Psalm",
+		"definition": "A sacred song or prayer, especially one of the 150 in the book of Psalms.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"psalm",
+			"psalms",
+			"psalmist"
+		]
+	},
+	{
+		"term": "Proverb",
+		"definition": "A short saying that teaches wisdom.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"proverb",
+			"proverbs"
+		],
+		"cs": true
+	},
+	{
+		"term": "Lament",
+		"definition": "A prayer or poem that brings grief and complaint to God.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"lament",
+			"laments",
+			"lamentation"
+		]
+	},
+	{
+		"term": "Parallelism",
+		"definition": "The main feature of Hebrew poetry, in which a second line repeats, contrasts or extends the first.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"parallelism"
+		]
+	},
+	{
+		"term": "Acrostic",
+		"definition": "A poem whose lines or verses begin with the letters of the alphabet in order, as in Psalm 119.",
+		"article": "Old Testament Poetry and Wisdom",
+		"match": [
+			"acrostic",
+			"acrostics"
+		]
+	},
+	{
+		"term": "Omniscience",
+		"definition": "God's knowledge of all things.",
+		"article": "Doctrine of God",
+		"match": [
+			"omniscience",
+			"omniscient",
+			"all-knowing"
+		]
+	},
+	{
+		"term": "Omnipotence",
+		"definition": "God's unlimited power to do all that accords with who God is.",
+		"article": "Doctrine of God",
+		"match": [
+			"omnipotence",
+			"omnipotent",
+			"all-powerful"
+		]
+	},
+	{
+		"term": "Omnipresence",
+		"definition": "God's presence everywhere, without being limited by space.",
+		"article": "Doctrine of God",
+		"match": [
+			"omnipresence",
+			"omnipresent"
+		]
+	},
+	{
+		"term": "Immutability",
+		"definition": "God's freedom from change. Traditions agree that God is faithful, and debate how far \"unchanging\" reaches.",
+		"article": "Doctrine of God",
+		"varies": true,
+		"match": [
+			"immutability",
+			"immutable",
+			"unchanging"
+		]
+	},
+	{
+		"term": "Divine simplicity",
+		"definition": "The teaching that God is not made up of parts, so that God's attributes are not separate pieces of God.",
+		"article": "Doctrine of God",
+		"varies": true,
+		"match": [
+			"divine simplicity"
+		]
+	},
+	{
+		"term": "Wrath of God",
+		"definition": "God's settled opposition to sin, not a loss of temper. Its place in the atonement is debated.",
+		"article": "Atonement",
+		"varies": true,
+		"match": [
+			"wrath",
+			"wrath of God"
+		]
+	},
+	{
+		"term": "Nun",
+		"definition": "A woman who lives under religious vows, usually in a community.",
+		"article": "Medieval Christianity",
+		"match": [
+			"nun",
+			"nuns",
+			"convent",
+			"convents"
+		]
+	},
+	{
+		"term": "Friar",
+		"definition": "A member of an order, such as the Franciscans or Dominicans, who lives under vows but works among the people.",
+		"article": "Medieval Christianity",
+		"match": [
+			"friar",
+			"friars"
+		]
+	},
+	{
+		"term": "Miracle",
+		"definition": "An extraordinary event seen as an act of God and a sign of God's power.",
+		"article": "Natural Theology",
+		"match": [
+			"miracle",
+			"miracles",
+			"miraculous"
+		]
+	},
+	{
+		"term": "Literal sense",
+		"definition": "The meaning the words of Scripture express, as the author used them. It can include figures of speech.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"literal sense",
+			"literal meaning"
+		]
+	},
+	{
+		"term": "Spiritual sense",
+		"definition": "A further meaning of Scripture that points to Christ, the moral life or the life to come.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"spiritual sense",
+			"spiritual senses",
+			"spiritual meaning"
+		]
+	},
+	{
+		"term": "General council",
+		"definition": "A gathering of bishops meant to speak for the whole church. Traditions differ on which councils count.",
+		"article": "Ecumenical Councils",
+		"varies": true,
+		"match": [
+			"general council",
+			"general councils"
+		]
+	},
+	{
+		"term": "Conciliarism",
+		"definition": "The late medieval view that a general council holds authority even over the pope.",
+		"article": "Medieval Christianity",
+		"match": [
+			"conciliarism",
+			"conciliar",
+			"conciliarist",
+			"conciliarists"
+		]
+	},
+	{
+		"term": "Formula of Concord",
+		"definition": "A Lutheran statement of 1577 that settled disputes among Luther's heirs. It is part of the Book of Concord.",
+		"article": "Lutheran Christianity",
+		"match": [
+			"Formula of Concord"
+		]
+	},
+	{
+		"term": "Five points of Calvinism",
+		"definition": "A later summary of the Synod of Dort: total depravity, unconditional election, limited atonement, irresistible grace and perseverance of the saints.",
+		"article": "Reformed Christianity",
+		"match": [
+			"five points",
+			"five points of Calvinism",
+			"TULIP"
+		]
+	},
+	{
+		"term": "Fasting",
+		"definition": "Going without food for a time, for prayer, sorrow for sin or self-discipline.",
+		"match": [
+			"fasting",
+			"fasts"
+		]
+	},
+	{
+		"term": "Divorce",
+		"definition": "The legal ending of a marriage. Churches differ on when it is allowed and whether remarriage may follow.",
+		"article": "Christian Ethics",
+		"varies": true,
+		"match": [
+			"divorce",
+			"divorced"
+		]
+	},
+	{
+		"term": "Annulment",
+		"definition": "A finding that a marriage was never valid, as distinct from a divorce.",
+		"match": [
+			"annulment",
+			"annulled"
+		]
+	},
+	{
+		"term": "Condemnation",
+		"definition": "A judgment of guilt. In Paul it is the opposite of justification. Church councils also issue condemnations of teachings.",
+		"article": "Justification",
+		"match": [
+			"condemnation",
+			"condemnations",
+			"damnation"
+		]
+	},
+	{
+		"term": "Consecration",
+		"definition": "Setting a person, place or thing apart for God. In the Eucharist it is the prayer over the bread and wine.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"consecration",
+			"consecrated",
+			"consecrate"
+		]
+	},
+	{
+		"term": "Church year",
+		"definition": "The yearly cycle of seasons and feasts, such as Advent, Christmas, Lent and Easter.",
+		"match": [
+			"church year",
+			"liturgical year",
+			"liturgical calendar"
+		]
+	},
+	{
+		"term": "Accommodation",
+		"definition": "The idea that God speaks in ways fitted to human understanding, as a parent does with a child.",
+		"article": "John Calvin",
+		"match": [
+			"accommodation",
+			"accommodates"
+		]
+	},
+	{
+		"term": "Summa Theologica",
+		"definition": "The great summary of theology by Thomas Aquinas, written in the thirteenth century and left unfinished.",
+		"article": "Medieval Christianity",
+		"match": [
+			"Summa Theologica",
+			"Summa Theologiae",
+			"Summa"
+		],
+		"cs": true
+	},
+	{
+		"term": "Remnant",
+		"definition": "The faithful few who remain after judgment or exile, a frequent theme in the prophets.",
+		"article": "Old Testament Prophets",
+		"match": [
+			"remnant"
+		]
+	},
+	{
+		"term": "Proposition",
+		"definition": "A statement that can be true or false. Theologians debate how far revelation comes in propositions.",
+		"article": "General and Special Revelation",
+		"match": [
+			"proposition",
+			"propositions",
+			"propositional"
+		]
+	},
+	{
+		"term": "Midrash",
+		"definition": "Jewish interpretation of Scripture that explores and fills out the text, and the collections that contain it.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"midrash",
+			"midrashic"
+		]
+	},
+	{
+		"term": "Lord's Day",
+		"definition": "A Christian name for Sunday, the day of the resurrection.",
+		"match": [
+			"Lord's Day"
+		]
+	},
+	{
+		"term": "Infusion",
+		"definition": "God's pouring of grace into a person. Catholic teaching connects it with justification, while many Protestants speak of imputation instead.",
+		"article": "Justification",
+		"varies": true,
+		"match": [
+			"infusion",
+			"infused"
+		]
+	},
+	{
+		"term": "Genealogy",
+		"definition": "A list of ancestors, such as those of Jesus in Matthew and Luke.",
+		"match": [
+			"genealogy",
+			"genealogies"
+		]
+	},
+	{
+		"term": "Exhortation",
+		"definition": "Urging people to act or to hold firm.",
+		"match": [
+			"exhortation",
+			"exhortations",
+			"exhort"
+		]
+	},
+	{
+		"term": "Contingency",
+		"definition": "The condition of things that might not have existed and so depend on something else.",
+		"article": "Natural Theology",
+		"match": [
+			"contingency",
+			"contingent"
+		]
+	},
+	{
+		"term": "Charismatic movement",
+		"definition": "The spread of Pentecostal-style worship and gifts into older churches from about 1960.",
+		"article": "Pentecostal and Charismatic Christianity",
+		"match": [
+			"charismatic movement",
+			"charismatic renewal"
+		]
+	},
+	{
+		"term": "Theophany",
+		"definition": "A visible appearance of God, such as the burning bush.",
+		"match": [
+			"theophany",
+			"theophanies",
+			"burning bush"
+		]
+	},
+	{
+		"term": "Bride of Christ",
+		"definition": "A New Testament picture of the church, as joined to Christ in love.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"bride of Christ",
+			"bride"
+		]
+	},
+	{
+		"term": "Apostolic Fathers",
+		"definition": "Christian writers just after the apostles, among them Clement of Rome, Ignatius and Polycarp.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"Apostolic Fathers"
+		]
+	},
+	{
+		"term": "Patristic",
+		"definition": "Belonging to the age of the church fathers, from after the apostles to about the fifth century, or to the eighth in the East.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"patristic",
+			"patristic period"
+		]
+	},
+	{
+		"term": "Apologist",
+		"definition": "A writer who defends the faith, especially one of the second-century Christians who wrote to Roman readers.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"apologist",
+			"apologists"
+		]
+	},
+	{
+		"term": "Zion",
+		"definition": "A hill in Jerusalem and a name for the city itself. It became a symbol of the place where God dwells.",
+		"article": "Old Testament Prophets",
+		"match": [
+			"Zion"
+		],
+		"cs": true,
+		"skip": [
+			"African Methodist Episcopal Zion Church",
+			"African Methodist Episcopal Zion"
+		]
+	},
+	{
+		"term": "Virtue",
+		"definition": "A settled habit of doing good. Christian writers name faith, hope and love as the theological virtues.",
+		"article": "Christian Ethics",
+		"match": [
+			"virtue",
+			"virtues"
+		]
+	},
+	{
+		"term": "Anointing",
+		"definition": "Putting oil on a person to set him or her apart, heal or bless. \"Christ\" means \"anointed one.\"",
+		"article": "Christology",
+		"match": [
+			"anointing",
+			"anointed",
+			"unction"
+		]
+	},
+	{
+		"term": "Trichotomy and dichotomy",
+		"definition": "Two views of human nature: that it is body, soul and spirit, or body and soul.",
+		"article": "Theological Anthropology",
+		"match": [
+			"trichotomy",
+			"dichotomy"
+		]
+	},
+	{
+		"term": "Traducianism and creationism",
+		"definition": "Two views of the soul's origin: that it is passed on from the parents, or that God creates each one directly.",
+		"article": "Theological Anthropology",
+		"match": [
+			"traducianism",
+			"traducian"
+		]
+	},
+	{
+		"term": "God-breathed",
+		"definition": "A literal rendering of the Greek word theopneustos in 2 Timothy 3:16, often translated \"inspired.\"",
+		"article": "Biblical Inspiration",
+		"match": [
+			"God-breathed",
+			"theopneustos"
+		]
+	},
+	{
+		"term": "Theocracy",
+		"definition": "A society ruled by God, or by leaders who govern in God's name.",
+		"match": [
+			"theocracy",
+			"theocratic"
+		]
+	},
+	{
+		"term": "Theistic evolution",
+		"definition": "The view that God created living things through the process of evolution.",
+		"article": "Creation",
+		"varies": true,
+		"match": [
+			"theistic evolution",
+			"evolutionary creation"
+		]
+	},
+	{
+		"term": "Regulative principle",
+		"definition": "The Reformed rule that public worship should contain only what Scripture commands or implies.",
+		"article": "Reformed Christianity",
+		"match": [
+			"regulative principle"
+		]
+	},
+	{
+		"term": "Presbyterianism",
+		"definition": "A form of Protestant church life governed by elders meeting in councils.",
+		"article": "Reformed Christianity",
+		"match": [
+			"Presbyterianism"
+		]
+	},
+	{
+		"term": "Polity",
+		"definition": "The way a church is organized and governed.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"polity",
+			"polities",
+			"church government"
+		]
+	},
+	{
+		"term": "Papal infallibility",
+		"definition": "The Catholic teaching, defined in 1870, that the pope is kept from error when he solemnly defines a doctrine of faith or morals for the whole church.",
+		"article": "Catholic Church (Catholicism)",
+		"varies": true,
+		"match": [
+			"papal infallibility",
+			"ex cathedra"
+		]
+	},
+	{
+		"term": "Natural law",
+		"definition": "Moral truth that people can know by reason, apart from special revelation.",
+		"article": "Christian Ethics",
+		"match": [
+			"natural law"
+		]
+	},
+	{
+		"term": "Monarchianism",
+		"definition": "Early teachings that guarded God's oneness by denying that Father, Son and Spirit are truly distinct, or by calling Jesus a man filled with divine power.",
+		"article": "Trinity",
+		"match": [
+			"Monarchianism",
+			"Monarchian",
+			"Monarchians",
+			"Sabellian",
+			"Sabellians"
+		]
+	},
+	{
+		"term": "Homoiousios",
+		"definition": "Greek for \"of similar substance,\" a fourth-century alternative to the Nicene word homoousios, \"of the same substance.\"",
+		"article": "Arian Controversy",
+		"match": [
+			"homoiousios",
+			"Homoiousian",
+			"Homoiousians"
+		]
+	},
+	{
+		"term": "Magisterial Reformation",
+		"definition": "The reform led by Luther, Zwingli, Calvin and others with the support of rulers and city councils.",
+		"article": "Protestant Reformation",
+		"match": [
+			"Magisterial Reformation",
+			"magisterial reformers",
+			"magisterial"
+		]
+	},
+	{
+		"term": "Levites",
+		"definition": "Members of the tribe of Levi, who assisted the priests and served at Israel's sanctuary.",
+		"match": [
+			"Levite",
+			"Levites",
+			"Levitical"
+		]
+	},
+	{
+		"term": "High priest",
+		"definition": "The chief priest of Israel. The Letter to the Hebrews gives the title to Christ.",
+		"article": "Atonement",
+		"match": [
+			"high priest",
+			"high priests"
+		]
+	},
+	{
+		"term": "Laying on of hands",
+		"definition": "Placing hands on a person to bless, heal, ordain or pray for the Holy Spirit.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"laying on of hands"
+		]
+	},
+	{
+		"term": "Intercession",
+		"definition": "Prayer on behalf of others. Churches differ on asking the saints for it.",
+		"match": [
+			"intercession",
+			"intercede",
+			"intercedes",
+			"intercessor",
+			"intercessors"
+		]
+	},
+	{
+		"term": "Great Commission",
+		"definition": "Jesus's command at the end of Matthew to make disciples of all nations.",
+		"article": "Global Christianity",
+		"match": [
+			"Great Commission"
+		]
+	},
+	{
+		"term": "Firstborn",
+		"definition": "The eldest son, who had special rights in Israel. The New Testament gives the title to Christ.",
+		"match": [
+			"firstborn"
+		]
+	},
+	{
+		"term": "Doxology",
+		"definition": "A short expression of praise to God.",
+		"match": [
+			"doxology",
+			"doxologies"
+		]
+	},
+	{
+		"term": "Benediction",
+		"definition": "A blessing spoken over people, often at the end of worship.",
+		"match": [
+			"benediction",
+			"benedictions"
+		]
+	},
+	{
+		"term": "Beatitudes",
+		"definition": "The sayings of Jesus that begin \"Blessed are,\" at the opening of the Sermon on the Mount.",
+		"article": "The Four Gospels",
+		"match": [
+			"Beatitudes",
+			"Beatitude"
+		]
+	},
+	{
+		"term": "Annunciation",
+		"definition": "The angel Gabriel's announcement to Mary that she would bear Jesus.",
+		"match": [
+			"Annunciation"
+		]
+	},
+	{
+		"term": "Almsgiving",
+		"definition": "Giving to the poor as an act of love or devotion.",
+		"match": [
+			"almsgiving",
+			"alms"
+		]
+	},
+	{
+		"term": "Diaconate",
+		"definition": "The office of deacon.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"varies": true,
+		"match": [
+			"diaconate"
+		]
+	},
+	{
+		"term": "Consummation",
+		"definition": "The completion of God's purposes at the end of history.",
+		"article": "Eschatology",
+		"match": [
+			"consummation"
+		]
+	},
+	{
+		"term": "Concurrence",
+		"definition": "The teaching that God works in and with the actions of creatures, without taking the place of their own action.",
+		"article": "Providence",
+		"match": [
+			"concurrence"
+		]
+	},
+	{
+		"term": "Clarity of Scripture",
+		"definition": "The teaching, also called perspicuity, that the Bible's central message can be understood by ordinary readers.",
+		"article": "Clarity and Sufficiency of Scripture",
+		"varies": true,
+		"match": [
+			"clarity of Scripture",
+			"perspicuity"
+		]
+	},
+	{
+		"term": "Sufficiency of Scripture",
+		"definition": "The teaching that Scripture contains all that is needed for salvation and a faithful life.",
+		"article": "Clarity and Sufficiency of Scripture",
+		"varies": true,
+		"match": [
+			"sufficiency of Scripture"
+		]
+	},
+	{
+		"term": "Catholicity",
+		"definition": "The wholeness or universality of the church. In the creed, \"catholic\" has this sense.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"catholicity"
+		]
+	},
+	{
+		"term": "Apostolicity",
+		"definition": "The church's continuity with the apostles, whether in teaching, mission or a line of bishops.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"varies": true,
+		"match": [
+			"apostolicity",
+			"apostolic"
+		]
+	},
+	{
+		"term": "Catechesis",
+		"definition": "Teaching people the basics of the faith, often before baptism or confirmation.",
+		"match": [
+			"catechesis",
+			"catechize",
+			"catechumen",
+			"catechumens"
+		]
+	},
+	{
+		"term": "Blasphemy",
+		"definition": "Speech or action that insults God.",
+		"match": [
+			"blasphemy",
+			"blasphemous"
+		]
+	},
+	{
+		"term": "Leaven",
+		"definition": "Yeast or old dough that makes bread rise. The Bible uses it as an image of influence, for good or ill.",
+		"match": [
+			"leaven",
+			"leavened",
+			"unleavened",
+			"unleavened bread"
+		]
+	},
+	{
+		"term": "Persecution",
+		"definition": "Hostile treatment of people because of their faith.",
+		"article": "Early Christianity (First–Third Centuries)",
+		"match": [
+			"persecution",
+			"persecutions",
+			"persecute",
+			"persecuted"
+		]
+	},
+	{
+		"term": "Scribe",
+		"definition": "A trained writer or copyist. In the Gospels the scribes are experts in the law.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"scribe",
+			"scribes",
+			"copyist",
+			"copyists"
+		]
+	},
+	{
+		"term": "Sadducees",
+		"definition": "A Jewish party tied to the priesthood and the temple, which denied the resurrection of the dead.",
+		"article": "The Four Gospels",
+		"match": [
+			"Sadducee",
+			"Sadducees"
+		]
+	},
+	{
+		"term": "Essenes",
+		"definition": "A strict Jewish movement of the time of Jesus, often linked with the Dead Sea Scrolls.",
+		"match": [
+			"Essene",
+			"Essenes"
+		]
+	},
+	{
+		"term": "Altar",
+		"definition": "A place for offering sacrifice. In many churches it is the table of the Eucharist.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"altar",
+			"altars"
+		]
+	},
+	{
+		"term": "Temple",
+		"definition": "The sanctuary in Jerusalem where Israel offered sacrifice. Solomon's was destroyed in the sixth century BC and the second in AD 70.",
+		"match": [
+			"the temple",
+			"Jerusalem temple",
+			"Second Temple"
+		],
+		"skip": [
+			"Temple University"
+		]
+	},
+	{
+		"term": "Law of Moses",
+		"definition": "The commands given to Israel in the first five books of the Bible.",
+		"article": "Pentateuch (Torah)",
+		"match": [
+			"law of Moses",
+			"Mosaic law",
+			"Jewish law"
+		]
+	},
+	{
+		"term": "Cross",
+		"definition": "The instrument of Jesus's execution, and the chief symbol of the Christian faith.",
+		"article": "Atonement",
+		"match": [
+			"the cross"
+		],
+		"skip": [
+			"Red Cross",
+			"cross-reference"
+		]
+	},
+	{
+		"term": "Evil",
+		"definition": "What is opposed to the good. Many theologians, following Augustine, describe it as a lack of good and not a thing in itself.",
+		"article": "Providence",
+		"match": [
+			"evil"
+		]
+	},
+	{
+		"term": "Harrowing of hell",
+		"definition": "The belief that Christ, between his death and resurrection, went to the realm of the dead.",
+		"match": [
+			"descent into hell",
+			"descended into hell",
+			"harrowing of hell",
+			"descent to the dead"
+		]
+	},
+	{
+		"term": "Sheol and Hades",
+		"definition": "The Hebrew and Greek names for the realm of the dead.",
+		"article": "Eschatology",
+		"match": [
+			"Sheol",
+			"Hades"
+		]
+	},
+	{
+		"term": "Gehenna",
+		"definition": "A valley near Jerusalem whose name became a word for the place of final punishment.",
+		"article": "Eschatology",
+		"match": [
+			"Gehenna"
+		]
+	},
+	{
+		"term": "Heretic",
+		"definition": "A person judged by a church to have rejected an essential teaching.",
+		"match": [
+			"heretic",
+			"heretics",
+			"heretical"
+		]
+	},
+	{
+		"term": "Diocese",
+		"definition": "The district under a bishop's care.",
+		"match": [
+			"diocese",
+			"dioceses",
+			"diocesan",
+			"archdiocese"
+		]
+	},
+	{
+		"term": "Parish",
+		"definition": "A local church community and the area it serves.",
+		"match": [
+			"parish",
+			"parishes",
+			"parishioners"
+		]
+	},
+	{
+		"term": "Encyclical",
+		"definition": "A letter sent to many churches at once. In Catholic use it now means a letter from the pope to the whole church; Eastern patriarchs have also issued encyclicals.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"encyclical",
+			"encyclicals"
+		]
+	},
+	{
+		"term": "Pope",
+		"definition": "The bishop of Rome, who leads the Catholic Church. The head of the Coptic Orthodox Church also has this title.",
+		"article": "Catholic Church (Catholicism)",
+		"match": [
+			"pope",
+			"popes",
+			"papal"
+		]
+	},
+	{
+		"term": "Archbishop",
+		"definition": "A bishop with authority over a group of dioceses or an important see.",
+		"match": [
+			"archbishop",
+			"archbishops",
+			"archbishopric"
+		]
+	},
+	{
+		"term": "See",
+		"definition": "The seat or office of a bishop. The Holy See is that of Rome.",
+		"match": [
+			"Holy See",
+			"episcopal see"
+		]
+	},
+	{
+		"term": "Metropolitan",
+		"definition": "A senior bishop of a province, especially in the Eastern churches.",
+		"match": [
+			"metropolitans",
+			"metropolitan bishop"
+		]
+	},
+	{
+		"term": "Legalism",
+		"definition": "A label, usually critical, for relying on rule-keeping for acceptance by God.",
+		"match": [
+			"legalism",
+			"legalistic"
+		]
+	},
+	{
+		"term": "Antinomianism",
+		"definition": "The view, usually a charge made by opponents, that Christians are not bound by the moral law.",
+		"match": [
+			"antinomianism",
+			"antinomian",
+			"antinomians"
+		]
+	},
+	{
+		"term": "Polemic",
+		"definition": "Writing or speech that attacks an opposing view.",
+		"match": [
+			"polemic",
+			"polemics",
+			"polemical"
+		]
+	},
+	{
+		"term": "Disputation",
+		"definition": "A formal academic debate on set theses, common in medieval and Reformation universities.",
+		"match": [
+			"disputation",
+			"disputations"
+		]
+	},
+	{
+		"term": "Treatise",
+		"definition": "A formal written work on one subject.",
+		"match": [
+			"treatise",
+			"treatises"
+		]
+	},
+	{
+		"term": "Decree",
+		"definition": "An official ruling of a council, pope or ruler. In Reformed theology, also God's eternal plan.",
+		"match": [
+			"decree",
+			"decrees",
+			"decreed"
+		],
+		"skip": [
+			"decreed that"
+		]
+	},
+	{
+		"term": "Recant",
+		"definition": "To withdraw formally something one has taught.",
+		"match": [
+			"recant",
+			"recanted"
+		]
+	},
+	{
+		"term": "Ascetic",
+		"definition": "Practicing strict self-discipline, such as fasting or poverty, for spiritual reasons.",
+		"article": "Medieval Christianity",
+		"match": [
+			"ascetic",
+			"asceticism",
+			"ascetics"
+		]
+	},
+	{
+		"term": "Contemplation",
+		"definition": "Quiet, attentive prayer that rests in the presence of God.",
+		"match": [
+			"contemplation",
+			"contemplative"
+		]
+	},
+	{
+		"term": "Recusant",
+		"definition": "A person in England, usually Catholic, who refused to attend the services of the established church.",
+		"article": "English Reformation",
+		"match": [
+			"recusant",
+			"recusants"
+		]
+	},
+	{
+		"term": "Dissenter",
+		"definition": "An English Protestant who worshiped outside the Church of England.",
+		"match": [
+			"Dissenter",
+			"Dissenters"
+		],
+		"cs": true
+	},
+	{
+		"term": "Sola gratia",
+		"definition": "Latin for \"by grace alone\": the teaching that salvation comes wholly from God's grace.",
+		"article": "Grace",
+		"match": [
+			"sola gratia",
+			"grace alone"
+		]
+	},
+	{
+		"term": "Born again",
+		"definition": "A phrase from John 3 for the new life given by the Holy Spirit. Some connect it with baptism, others with a personal conversion.",
+		"article": "Salvation (Soteriology)",
+		"varies": true,
+		"match": [
+			"born again",
+			"new birth",
+			"reborn"
+		]
+	},
+	{
+		"term": "Triune",
+		"definition": "Being three in one, said of God as Father, Son and Holy Spirit.",
+		"article": "Trinity",
+		"match": [
+			"triune"
+		]
+	},
+	{
+		"term": "Uncreated",
+		"definition": "Not made, but existing eternally. The creeds say this of the Father, the Son and the Spirit.",
+		"article": "Trinity",
+		"match": [
+			"uncreated"
+		]
+	},
+	{
+		"term": "Womanist theology",
+		"definition": "Theology that starts from the experience of Black women.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"womanist"
+		]
+	},
+	{
+		"term": "Feminist theology",
+		"definition": "Theology that examines Christian teaching and practice with attention to the experience and equality of women.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"feminist theology",
+			"feminist theologians"
+		]
+	},
+	{
+		"term": "Black theology",
+		"definition": "Theology that reads the Christian message from the experience of Black people and their struggle for freedom.",
+		"article": "Modern Christianity (1700–Present)",
+		"match": [
+			"Black theology"
+		]
+	},
+	{
+		"term": "Postcolonial",
+		"definition": "Studying texts and history with attention to the effects of empire and colonial rule.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"postcolonial"
+		]
+	},
+	{
+		"term": "Autograph",
+		"definition": "The original manuscript of a biblical book. None survives.",
+		"article": "Biblical Inerrancy and Infallibility",
+		"match": [
+			"autograph",
+			"autographs",
+			"autographic"
+		]
+	},
+	{
+		"term": "Tropological",
+		"definition": "The moral sense of Scripture in the medieval fourfold reading.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"tropological"
+		]
+	},
+	{
+		"term": "Anagogical",
+		"definition": "The sense of Scripture that points to the life to come, one of the medieval four senses.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"anagogical",
+			"anagogy"
+		]
+	},
+	{
+		"term": "Protocanonical",
+		"definition": "A Catholic term for the biblical books whose place in the canon was never widely disputed.",
+		"article": "Deuterocanonical Books and Apocrypha",
+		"match": [
+			"protocanonical"
+		]
+	},
+	{
+		"term": "Eisegesis",
+		"definition": "Reading one's own ideas into a text, the opposite of exegesis.",
+		"article": "Biblical Interpretation (Hermeneutics)",
+		"match": [
+			"eisegesis"
+		]
+	},
+	{
+		"term": "Anaphora",
+		"definition": "The central prayer of the Eucharist, especially in the Eastern churches.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"anaphora",
+			"anaphoras"
+		]
+	},
+	{
+		"term": "Catholicos",
+		"definition": "The title of the head of several Eastern churches: the Armenian, the Georgian and the Church of the East.",
+		"article": "Church of the East Tradition",
+		"match": [
+			"catholicos",
+			"catholicosate"
+		]
+	},
+	{
+		"term": "Qnoma",
+		"definition": "A Syriac term. The Church of the East uses it for a nature together with its own set of characteristics, so 'hypostasis', the usual translation, can mislead.",
+		"article": "Church of the East Tradition",
+		"match": [
+			"qnoma"
+		]
+	},
+	{
+		"term": "Stele",
+		"definition": "An upright stone slab carved with an inscription or picture.",
+		"article": "Church of the East Tradition",
+		"match": [
+			"stele"
+		]
+	},
+	{
+		"term": "Relic",
+		"definition": "The remains of a saint, or an object linked with a saint or with Christ.",
+		"match": [
+			"relic",
+			"relics"
+		]
+	},
+	{
+		"term": "Rosary",
+		"definition": "A Catholic devotion of repeated prayers counted on beads, recalling events in the lives of Jesus and Mary.",
+		"match": [
+			"rosary"
+		]
+	},
+	{
+		"term": "Crucifix",
+		"definition": "A cross bearing the figure of Christ.",
+		"match": [
+			"crucifix",
+			"crucifixes"
+		]
+	},
+	{
+		"term": "Vestments",
+		"definition": "Special garments worn by clergy in worship.",
+		"match": [
+			"vestment",
+			"vestments"
+		]
+	},
+	{
+		"term": "Advent",
+		"definition": "The season of preparation before Christmas.",
+		"match": [
+			"Advent"
+		],
+		"cs": true
+	},
+	{
+		"term": "Lent",
+		"definition": "The season of penitence and preparation before Easter.",
+		"match": [
+			"Lent",
+			"Lenten"
+		],
+		"cs": true
+	},
+	{
+		"term": "Emancipation",
+		"definition": "The freeing of enslaved people. In Britain, 'Catholic emancipation' meant the lifting of legal restrictions on Catholics.",
+		"match": [
+			"emancipation",
+			"manumission"
+		]
+	},
+	{
+		"term": "Baptize",
+		"definition": "To administer baptism, the Christian rite of washing with water.",
+		"article": "Sacraments and Ordinances",
+		"match": [
+			"baptize",
+			"baptized",
+			"baptizes",
+			"baptizing"
+		]
+	},
+	{
+		"term": "The Apocalypse",
+		"definition": "Another name for Revelation, the last book of the New Testament, from the Greek word for an unveiling.",
+		"article": "Book of Revelation",
+		"match": [
+			"the Apocalypse"
+		]
+	},
+	{
+		"term": "Manuscript",
+		"definition": "A text written by hand. Before printing, every copy of the Bible was made this way, and scholars compare the surviving copies to establish its wording.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"manuscript",
+			"manuscripts"
+		]
+	},
+	{
+		"term": "Catholic Epistles",
+		"definition": "Seven New Testament letters: James, 1 and 2 Peter, 1, 2 and 3 John, and Jude. 'Catholic' here means general, because most of them are not addressed to one particular church.",
+		"article": "New Testament",
+		"match": [
+			"Catholic Epistles",
+			"general epistles",
+			"general letters"
+		]
+	},
+	{
+		"term": "Johannine",
+		"definition": "Relating to John: used of the Gospel and three letters that bear his name, and sometimes of Revelation. Scholars debate whether one author wrote them all.",
+		"article": "The Four Gospels",
+		"match": [
+			"Johannine"
+		]
+	},
+	{
+		"term": "Historical Jesus",
+		"definition": "Jesus as he can be known through the methods of historical research. The modern 'quest' for the historical Jesus began in the eighteenth century, and its portraits of him differ widely.",
+		"article": "Jesus of Nazareth",
+		"match": [
+			"historical Jesus"
+		]
+	},
+	{
+		"term": "Lord",
+		"definition": "In the Greek Old Testament, the word that stands for God's own name. Early Christians confessed Jesus as Lord, and the creed of Constantinople also gives the title to the Holy Spirit.",
+		"article": "Christology",
+		"match": [
+			"as Lord",
+			"and Lord",
+			"Jesus is Lord"
+		],
+		"cs": true
+	},
+	{
+		"term": "End of the age",
+		"definition": "A New Testament phrase for the close of the present order of the world, when God judges and Christ returns.",
+		"article": "Eschatology",
+		"match": [
+			"end of the age",
+			"close of the age"
+		]
+	},
+	{
+		"term": "Age to come",
+		"definition": "In Jewish and New Testament thought, the time when God's rule will be fully seen, in contrast to the present age. The New Testament speaks of it as already begun in Jesus.",
+		"article": "Eschatology",
+		"match": [
+			"age to come"
+		]
+	},
+	{
+		"term": "Fulfillment",
+		"definition": "The coming about of what was promised or foreshadowed. The New Testament writers present Jesus as the fulfillment of the Scriptures of Israel.",
+		"article": "New Testament",
+		"match": [
+			"fulfillment"
+		]
+	},
+	{
+		"term": "Congregation",
+		"definition": "A gathering of believers for worship, or the local church they form. In Catholic use the word can also name a religious community or a department of the Vatican.",
+		"article": "Ecclesiology (Doctrine of the Church)",
+		"match": [
+			"congregation",
+			"congregations"
+		],
+		"cs": true
+	},
+	{
+		"term": "Koine Greek",
+		"definition": "The common Greek of the eastern Mediterranean after Alexander the Great, and the language of the New Testament.",
+		"article": "New Testament",
+		"match": [
+			"Koine Greek",
+			"Koine"
+		],
+		"cs": true
+	},
+	{
+		"term": "Johannine Comma",
+		"definition": "Words naming the Father, the Word and the Holy Spirit as three witnesses in heaven, added to 1 John 5:7 in later Latin copies. They are missing from the early Greek manuscripts, and modern translations leave them out.",
+		"article": "Textual Criticism of the Bible",
+		"match": [
+			"Johannine Comma"
+		]
 	}
 ]

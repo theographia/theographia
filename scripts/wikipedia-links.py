@@ -4,12 +4,14 @@
   python3 scripts/wikipedia-links.py --check              check new names on the approved list (--all rechecks every page, --fix follows renamed pages)
   python3 scripts/wikipedia-links.py FILE ...             show what would be linked
   python3 scripts/wikipedia-links.py --apply FILE ...     write the links
+  python3 scripts/wikipedia-links.py --retire             point stand-in links to our own article once it is live
   python3 scripts/wikipedia-links.py --audit FILE ...     check the Wikipedia links already in articles
 
 The approved list is src/data/wikipedia-links.json:
   "Edessa": {"title": "Edessa", "priority": 1, "after": "...", "before": "..."}
 title = the exact Wikipedia page name; priority 1 = many readers will not know it, 2 = fairly familiar;
 by_article = a different page (or "" for no link) in one article, by file name;
+planned = the ID of our own planned article: the Wikipedia link stands in until that article is live;
 checked = the day the page was last confirmed; after / before = optional patterns for text next to the name that means something else.
 
 A name is refused if it is a Theographia article (live or planned), a link alias, or a glossary term, because
@@ -28,6 +30,18 @@ files = [a for a in args if not a.startswith('--')]
 
 def address(title):
     return BASE + urllib.parse.quote(title.replace(' ', '_'), safe="_,'-").replace("'", '%27')
+
+
+def live_ids():
+    """Article IDs that already have a page, with the page's address."""
+    out = {}
+    for f in glob.glob('src/content/docs/*/*.md'):
+        m = re.search(r'^id: "(THG-\d{4})"', open(f, encoding='utf-8').read(), re.M)
+        if m: out[m.group(1)] = '/' + '/'.join(f.split('/')[-2:])[:-3] + '/'
+    return out
+
+
+LIVE = live_ids()
 
 
 def reserved():
@@ -49,7 +63,7 @@ def check():
     bad = 0
     res = reserved()
     for n in LIST:
-        if n.lower() in res:
+        if n.lower() in res and not LIST[n].get('planned'):
             print(f'  NOT ALLOWED {n!r}: {res[n.lower()]}'); bad += 1
     titles = sorted({t for v in LIST.values() if '--all' in flags or not v.get('checked')
                      for t in (v['title'], *v.get('by_article', {}).values()) if t})
@@ -109,6 +123,8 @@ def first_mention(name, rule, body):
         for x in re.finditer(r"(?<![\w\[/\-\"“])" + re.escape(name) + r"(?![\w\]\-(])(?!['’]s?\w)", ln):
             pre, post = ln[:x.start()], ln[x.end():]
             if any(a <= x.start() < b for a, b in spans): continue
+            # "a planned article on X" names our own future page, not Wikipedia's.
+            if re.search(r'(?:[Pp]lanned|article on|[Ss]ee|articles? (?:treats?|covers?))\b[^.]*$', pre): continue
             if (pre.count('"') + pre.count('“') - pre.count('”')) % 2 == 1: continue
             if re.search(r"\b[A-Z][\w'’]+ (?:of|at|in) (?:the )?$", pre): continue
             # A city standing for a church council: "the councils of Nicaea, Constantinople ...", "Ephesus (431)".
@@ -132,7 +148,8 @@ def link(f):
     slug = f.split('/')[-1][:-3]
     for name, rule in LIST.items():
         title = rule.get('by_article', {}).get(slug, rule['title'])
-        if name.lower() in res or not rule.get('checked') or not title: continue
+        if rule.get('planned') in LIVE: continue
+        if (name.lower() in res and not rule.get('planned')) or not rule.get('checked') or not title: continue
         at = first_mention(name, rule, body)
         if at is not None: found.append((rule['priority'], at, name, address(title)))
     picks = []
@@ -149,6 +166,26 @@ def link(f):
     if '--apply' in flags and picks: open(f, 'w', encoding='utf-8').write(head + '\n---\n' + body + rest)
 
 
+def retire(f):
+    """Point stand-in links to our own page once that article is live."""
+    text = open(f, encoding='utf-8').read()
+    me = '/' + '/'.join(f.split('/')[-2:])[:-3] + '/'
+    n = 0
+    for name, rule in LIST.items():
+        ours = LIVE.get(rule.get('planned'))
+        if not ours: continue
+        def swap(m):
+            # Plain text on the article's own page, or where our page is already linked in the main text.
+            return m.group(1) if ours == me or f']({ours})' in split(text)[1] else f'[{m.group(1)}]({ours})'
+        pattern = r'\[([^\]]+)\]\(' + re.escape(address(rule['title'])) + r'(?: "[^"]*")?\)'
+        while re.search(pattern, text):
+            text = re.sub(pattern, swap, text, count=1); n += 1
+    if n:
+        open(f, 'w', encoding='utf-8').write(text)
+        print(f'{f}: {n} now point to our own pages')
+    return n
+
+
 def audit(f):
     text = open(f, encoding='utf-8').read()
     _, body, rest = split(text)
@@ -162,6 +199,9 @@ def audit(f):
         if u not in allowed: bad.append('not on the approved list: ' + u)
     for ln in body.split('\n'):
         if 'wikipedia.org' in ln and ln.lstrip().startswith(('#', '>', '[^')): bad.append('in a heading, quotation or note: ' + ln[:70])
+    old = {address(v['title']): k for k, v in LIST.items() if v.get('planned') in LIVE}
+    for u in links:
+        if u in old: bad.append(f'{old[u]} now has its own article: run --retire')
     for b in bad: print(f'  {f}: {b}')
     return len(bad)
 
@@ -171,5 +211,7 @@ if __name__ == '__main__':
     if '--audit' in flags:
         n = sum(audit(f) for f in files or sorted(glob.glob('src/content/docs/*/*.md')))
         print('WIKIPEDIA LINK PROBLEMS:', n); sys.exit(1 if n else 0)
+    if '--retire' in flags:
+        print('Stand-in links replaced:', sum(retire(f) for f in files or sorted(glob.glob('src/content/docs/*/*.md')))); sys.exit()
     if not files: sys.exit(__doc__)
     for f in files: link(f)

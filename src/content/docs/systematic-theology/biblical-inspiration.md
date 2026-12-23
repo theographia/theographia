@@ -14,7 +14,7 @@ Biblical inspiration is the Christian teaching that God is the source of the Scr
 
 ### The key texts
 
-The most quoted text is from the second letter to Timothy, traditionally ascribed to [Paul](/historical-figures-and-councils/paul-the-apostle/):
+The most quoted text is from the second letter to [Timothy](https://en.wikipedia.org/wiki/Saint_Timothy "Timothy on Wikipedia"), traditionally ascribed to [Paul](/historical-figures-and-councils/paul-the-apostle/):
 
 > All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
 >
@@ -22,7 +22,7 @@ The most quoted text is from the second letter to Timothy, traditionally ascribe
 
 The Greek word behind "God-breathed" is *theopneustos*, and a Bible database records one occurrence in the New Testament, this verse.[^theopneustos] Older English versions, such as the [King James Version](https://en.wikipedia.org/wiki/King_James_Version "King James Version on Wikipedia"), render the same word "given by inspiration of God." The verse says where Scripture comes from and what it is for. It does not say how the breathing worked. In its setting, "Scripture" most naturally refers to Israel's sacred writings, the books of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and Christians have applied it to the New Testament writings as these came to be recognized as Scripture (see [Biblical Canon](/biblical-studies/biblical-canon/)).
 
-The second key text is in the second letter of Peter:
+The second key text is in the second letter of [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia"):
 
 > Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation. For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.
 >
@@ -32,13 +32,13 @@ Here the emphasis falls on the human speakers and the divine initiative together
 
 ### What the Bible shows about how it arose
 
-The Bible itself presents its books as the work of human authors in different settings and kinds of writing: law, narrative, poetry, proverbs, prophecy, letters, and gospels. The opening of the Gospel of Luke is an example of an author describing an ordinary human process of research and composition:
+The Bible itself presents its books as the work of human authors in different settings and kinds of writing: law, narrative, poetry, proverbs, prophecy, letters, and gospels. The opening of the [Gospel of Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Gospel of Luke on Wikipedia") is an example of an author describing an ordinary human process of research and composition:
 
 > Many have undertaken to compose an account of the things that have been fulfilled among us, just as they were handed down to us by the initial eyewitnesses and servants of the word. Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus, so that you may know the certainty of the things you have been taught.
 >
 > Luke 1:1-4 (BSB)
 
-Luke claims no dictation and reports no vision. He investigated, he arranged, and he wrote. Christian traditions that hold the Gospel to be inspired do not take this as a contradiction, and their models are partly attempts to say why not. Any account has to do justice both to 2 Timothy and 2 Peter and to Luke's preface.
+Luke claims no dictation and reports no vision. He investigated, he arranged, and he wrote. Christian traditions that hold the Gospel to be inspired do not take this as a contradiction, and their models are partly attempts to say why not. Any account has to do justice both to [2 Timothy](https://en.wikipedia.org/wiki/Second_Epistle_to_Timothy "2 Timothy on Wikipedia") and 2 Peter and to Luke's preface.
 
 ### Inspiration, revelation, and illumination
 
@@ -55,7 +55,7 @@ Theologians commonly separate three things that can be confused.
 The following labels are used in theological writing. They describe tendencies and are not the names of fixed schools, and the first two are mostly used by critics to mark out positions that they reject.
 
 - **Dictation or mechanical inspiration.** The authors were passive instruments, and God supplied the words as a secretary receives them. McGrath mentions [Philo of Alexandria](https://en.wikipedia.org/wiki/Philo "Philo of Alexandria on Wikipedia"), a Jewish philosopher, as an example of a writer who described prophets as passive instruments.[^mcgrath-ct] Berkhof rejected this view as mechanical, and the Chicago Statement denies that God overrode the personalities of the writers, as described below.[^berkhof-st][^chicago-inerrancy]
-- **Dynamic inspiration.** God moves the authors and guides their thought, but the choice of words is theirs. Berkhof used the label "dynamical" for a view that reduces inspiration to a general illumination of the authors, like that of Friedrich Schleiermacher, and he rejected it.[^berkhof-st] Other writers use "dynamic" more neutrally for any view that places the divine action in the authors' thoughts and purposes and not in each word.
+- **Dynamic inspiration.** God moves the authors and guides their thought, but the choice of words is theirs. Berkhof used the label "dynamical" for a view that reduces inspiration to a general illumination of the authors, like that of [Friedrich Schleiermacher](https://en.wikipedia.org/wiki/Friedrich_Schleiermacher "Friedrich Schleiermacher on Wikipedia"), and he rejected it.[^berkhof-st] Other writers use "dynamic" more neutrally for any view that places the divine action in the authors' thoughts and purposes and not in each word.
 - **Organic inspiration.** Berkhof's own preferred term. God works through the authors' character, gifts, vocabulary, and style, and guides them even in the choice of their words, so that the result is fully human and fully God's.[^berkhof-st]
 - **Verbal and plenary inspiration.** *Verbal* means that inspiration extends to the words and not only to the ideas. *Plenary* (from [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") *plenus*, "full") means that all parts of Scripture are equally inspired, not only some parts such as the passages on [salvation](/systematic-theology/salvation-soteriology/). Berkhof and Hodge held both, and verbal plenary inspiration is usually combined with an organic account of how the human authors worked.[^berkhof-st][^hodge-st-ccel]
 - **Scripture as human witness.** Some modern theologians avoid describing the mode of inspiration in detail. They speak of Scripture as a human witness to God's acts and of God as speaking through that witness. The Chicago Statement (Article III) rejects such accounts when it denies that the Bible is "merely a witness to revelation."[^chicago-inerrancy]
@@ -82,7 +82,7 @@ Most of the traditions that affirm inspiration also say what it does not mean. T
 
 ### Authority
 
-N. T. Wright, a contemporary Anglican New Testament scholar, describes the "authority of Scripture" as shorthand for the authority of the triune God exercised through Scripture, an authority delegated or mediated by it.[^wright-sag]
+[N. T. Wright](https://en.wikipedia.org/wiki/N._T._Wright "N. T. Wright on Wikipedia"), a contemporary Anglican New Testament scholar, describes the "authority of Scripture" as shorthand for the authority of the triune God exercised through Scripture, an authority delegated or mediated by it.[^wright-sag]
 
 ## Historical Context
 
@@ -90,11 +90,11 @@ The New Testament does not give a theory, and the [early church](/church-history
 
 Detailed accounts of the mode of inspiration came later. At the Reformation, the Reformers appealed to Scripture as an authority above the church's teaching, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) responded by receiving the books of the Old and New Testaments, including the deuterocanonical books (books that Protestant churches place outside the canon), together with unwritten traditions, with equal reverence.[^schaff-creeds2-trent] The Westminster Confession (1646-47) and the Church of England's Articles of Religion (1571) state the Reformed and Anglican doctrine of Scripture, and they are concerned more with its authority than with the manner of its composition.[^westminster-confession-ccel][^cofe-articles-religion]
 
-Verbal inspiration was argued at length in the nineteenth century by the theologians of [Princeton Theological Seminary](https://en.wikipedia.org/wiki/Princeton_Theological_Seminary "Princeton Theological Seminary on Wikipedia"), an American Presbyterian school, among them Charles Hodge and Benjamin B. Warfield. McGrath records that the Old Princeton theologians held that the words of Scripture are at the same time the words of God and the words of the human authors.[^mcgrath-ct] Berkhof in the twentieth century restated the doctrine in organic terms.[^berkhof-st] The Catholic Church's present statement is the one in *Dei Verbum* (1965).[^dei-verbum]
+Verbal inspiration was argued at length in the nineteenth century by the theologians of [Princeton Theological Seminary](https://en.wikipedia.org/wiki/Princeton_Theological_Seminary "Princeton Theological Seminary on Wikipedia"), an American Presbyterian school, among them Charles Hodge and [Benjamin B. Warfield](https://en.wikipedia.org/wiki/B._B._Warfield "Benjamin B. Warfield on Wikipedia"). McGrath records that the Old Princeton theologians held that the words of Scripture are at the same time the words of God and the words of the human authors.[^mcgrath-ct] Berkhof in the twentieth century restated the doctrine in organic terms.[^berkhof-st] The Catholic Church's present statement is the one in *Dei Verbum* (1965).[^dei-verbum]
 
 ### Open questions
 
-**Translations.** If inspiration applies to the original text, are translations inspired? The Chicago Statement says that they are God's word to the extent that they faithfully represent the original.[^chicago-inerrancy] Other traditions treat particular versions differently. The [Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/), for example, uses the Greek Septuagint, the early Greek translation of the Hebrew Scriptures, as its Old Testament.[^ware-orthodox]
+**Translations.** If inspiration applies to the original text, are translations inspired? The Chicago Statement says that they are God's word to the extent that they faithfully represent the original.[^chicago-inerrancy] Other traditions treat particular versions differently. The [Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/), for example, uses the Greek [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), the early Greek translation of the Hebrew Scriptures, as its Old Testament.[^ware-orthodox]
 
 **Textual variants.** No autograph of any biblical book is known to survive, and the surviving copies differ in places. [Textual criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/) is the discipline that compares manuscripts to work out the earliest recoverable text. Berkhof held that God's [providence](/systematic-theology/providence/) preserved the text, and the Chicago Statement says that the lack of the autographs does not invalidate the doctrine.[^berkhof-st][^chicago-inerrancy] Critics ask whether a doctrine that applies to a text no one has can do the work asked of it.
 

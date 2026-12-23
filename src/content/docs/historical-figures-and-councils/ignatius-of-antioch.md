@@ -14,7 +14,7 @@ Ignatius is the earliest Christian writer to use the phrase "the Catholic Church
 
 ### The seven letters
 
-Seven letters survive under Ignatius's name: to the Ephesians, Magnesians, Trallians, Romans, Philadelphians, and Smyrnaeans, and a personal letter to Polycarp, bishop of [Smyrna](https://en.wikipedia.org/wiki/Smyrna "Smyrna on Wikipedia"). The middle recension is generally accepted as the authentic text, though longer Greek and shorter Syriac recensions also circulated. The seven letters were never included in the New Testament, but they were copied, quoted, and read widely in the churches.[^anf1][^cathen-ignatius]
+Seven letters survive under Ignatius's name: to the Ephesians, Magnesians, Trallians, Romans, Philadelphians, and Smyrnaeans, and a personal letter to [Polycarp](https://en.wikipedia.org/wiki/Polycarp "Polycarp on Wikipedia"), bishop of [Smyrna](https://en.wikipedia.org/wiki/Smyrna "Smyrna on Wikipedia"). The middle recension is generally accepted as the authentic text, though longer Greek and shorter Syriac recensions also circulated. The seven letters were never included in the New Testament, but they were copied, quoted, and read widely in the churches.[^anf1][^cathen-ignatius]
 
 The letters have a clear purpose. Ignatius thanks churches that sent representatives, urges unity and obedience to bishops, warns against false teaching, and asks the Roman church not to obtain his release. He writes as a bishop and prisoner, not as a systematic theologian, so his teaching appears in exhortations and warnings. A later work, the *Martyrdom of Ignatius*, describes his death in detail, but it is a legendary expansion.[^anf1][^brent-ignatius]
 
@@ -34,7 +34,7 @@ The Catholic Church (Catholicism), the Orthodox churches, and other episcopal ch
 
 Ignatius wrote against teachers who said that Christ only seemed to be born, suffer, and die, a position later called docetism. He insists that Christ truly took flesh, truly suffered, and truly rose, and he ties this confession to the Eucharist: the bread and cup are the flesh and blood of the crucified and risen Lord, given for the healing and immortality of believers. In his letter to the Ephesians he calls the Eucharist "the medicine of immortality," and in Smyrnaeans he says that those who deny the reality of Christ's flesh and passion stay away from the Eucharist.[^anf1][^kelly-ecd][^pelikan-ct1]
 
-His language resembles that of the Gospel of John, in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
+His language resembles that of the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia"), in the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > So Jesus said to them, “Truly, truly, I tell you, unless you eat the flesh and drink the blood of the Son of Man, you have no life in you. Whoever eats My flesh and drinks My blood has eternal life, and I will raise him up at the last day. For My flesh is real food, and My blood is real drink. Whoever eats My flesh and drinks My blood remains in Me, and I in him.
 >
@@ -68,7 +68,7 @@ Persecution in this period was local and sporadic rather than a sustained empire
 
 Under a guard of soldiers, Ignatius traveled overland through Asia Minor. He passed through [Philadelphia](https://en.wikipedia.org/wiki/Ala%C5%9Fehir "Philadelphia on Wikipedia") and reached Smyrna, where the bishop Polycarp received him. There he wrote to the churches of [Ephesus](https://en.wikipedia.org/wiki/Ephesus "Ephesus on Wikipedia"), [Magnesia](https://en.wikipedia.org/wiki/Magnesia_on_the_Maeander "Magnesia on Wikipedia"), and [Tralles](https://en.wikipedia.org/wiki/Ayd%C4%B1n "Tralles on Wikipedia"), and to the church at Rome, to which he was being taken. From Troas he wrote to the churches of Philadelphia and Smyrna and to Polycarp personally. He then sailed to [Neapolis](https://en.wikipedia.org/wiki/Kavala "Neapolis on Wikipedia") and passed through [Philippi](https://en.wikipedia.org/wiki/Philippi "Philippi on Wikipedia"); Polycarp's later letter to the Philippians mentions Ignatius and says that it sends the Philippians the copies of his letters they had requested.[^anf1][^cathen-ignatius][^chadwick-early]
 
-The chronology is not fixed. Most scholars place the letters in the reign of [Trajan](https://en.wikipedia.org/wiki/Trajan "Trajan on Wikipedia"), around 107-110, while some prefer another date in the first two decades of the second century; a minority argues for a much later date, even the 140s, and a few question the authenticity of the collection. The traditional date rests on Eusebius and on the fit with the period, not on a dated record of his death.[^brent-ignatius][^chc1]
+The chronology is not fixed. Most scholars place the letters in the reign of [Trajan](https://en.wikipedia.org/wiki/Trajan "Trajan on Wikipedia"), around 107-110, while some prefer another date in the first two decades of the second century; a minority argues for a much later date, even the 140s, and a few question the authenticity of the collection. The traditional date rests on [Eusebius](https://en.wikipedia.org/wiki/Eusebius "Eusebius on Wikipedia") and on the fit with the period, not on a dated record of his death.[^brent-ignatius][^chc1]
 
 ### After Ignatius
 

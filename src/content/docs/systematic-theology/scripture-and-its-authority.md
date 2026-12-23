@@ -22,13 +22,13 @@ To say that Scripture is authoritative is to say that it has a rightful claim on
 
 ### Inspiration
 
-The classic biblical text on inspiration is in the second letter to Timothy:
+The classic biblical text on inspiration is in the second letter to [Timothy](https://en.wikipedia.org/wiki/Saint_Timothy "Timothy on Wikipedia"):
 
 > All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
 >
 > 2 Timothy 3:16-17 (BSB)
 
-The second letter of Peter speaks of the origin of prophecy in the activity of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through human beings:
+The second letter of [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") speaks of the origin of prophecy in the activity of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through human beings:
 
 > Above all, you must understand that no prophecy of Scripture comes from one’s own interpretation. For no such prophecy was ever brought forth by the will of man, but men spoke from God as they were carried along by the Holy Spirit.
 >
@@ -38,8 +38,8 @@ Christians generally agree that Scripture is the work of human authors who wrote
 
 - Some accounts stress the **dictation or verbal** side, holding that the Spirit guided the very words of the text. Defenders of *verbal plenary inspiration*, a phrase common in conservative Protestant [theology](/systematic-theology/christian-theology/), hold that inspiration extends to all of Scripture ("plenary") and to its words ("verbal"), while still saying that the human authors wrote as themselves and not as mere secretaries.
 - Other accounts stress the **dynamic** side, in which God guides the thoughts and purposes of the authors who then express them in their own way.
-- Catholic teaching, as stated at the Second Vatican Council in *Dei Verbum*, holds that God is the author of Scripture and that the human writers were true authors who made use of their own powers.[^dei-verbum]
-- Some modern theologians avoid describing the mode of inspiration in detail, and speak of Scripture as a human witness through which God speaks. Karl Barth, for example, held that the Bible becomes the Word of God as God speaks through it.
+- Catholic teaching, as stated at the [Second Vatican Council](https://en.wikipedia.org/wiki/Second_Vatican_Council "Second Vatican Council on Wikipedia") in *Dei Verbum*, holds that God is the author of Scripture and that the human writers were true authors who made use of their own powers.[^dei-verbum]
+- Some modern theologians avoid describing the mode of inspiration in detail, and speak of Scripture as a human witness through which God speaks. [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia"), for example, held that the Bible becomes the Word of God as God speaks through it.
 
 The [New Testament](/biblical-studies/new-testament/) does not offer a full theory of how inspiration works. The doctrine as it is now stated is a result of reflection by the church over centuries.
 
@@ -52,7 +52,7 @@ Traditions use the words *infallible* and *inerrant* in different ways, and the 
 - Some evangelical and other scholars prefer to speak of Scripture's *truthfulness* or *trustworthiness* or to use the term *infallibility* instead of *inerrancy*, in part because of debates over how much precision the term demands.
 - Other theologians hold that Scripture is the church's authoritative witness but contains human limitations and errors on matters that are not central to its message.
 
-These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the Gospel of John, Jesus is reported to have said that Scripture cannot be broken:
+These disagreements involve the interpretation of difficult passages, the understanding of genre, and the relation of Scripture to historical and scientific knowledge. They are carried on within each tradition as well as between them. In the [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia"), Jesus is reported to have said that Scripture cannot be broken:
 
 > If he called them gods to whom the word of God came — and the Scripture cannot be broken —
 >
@@ -96,13 +96,13 @@ The modern study of the Bible raised new questions about authority. Some scholar
 
 ## Historical Context
 
-**The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the [Jewish Scriptures](/biblical-studies/old-testament-hebrew-bible/), as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). Early Christian writers such as Irenaeus held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.[^metzger-canon]
+**The Bible and the early church.** The New Testament writers refer to "the Scriptures," meaning the [Jewish Scriptures](/biblical-studies/old-testament-hebrew-bible/), as authoritative, and they interpret them in light of Jesus. Within the first Christian centuries, the writings of the apostles and their associates also came to be treated as Scripture and were gathered into the New Testament, a process described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). Early Christian writers such as [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia") held that the church's teaching and the apostolic Scriptures agreed and that heretical teachers misread the Scriptures, and they appealed to the rule of faith as a guide to their meaning.[^metzger-canon]
 
-**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** Writers in the East and West treated Scripture as the source of doctrine and gave it a central place in liturgy, preaching, and monastic life. The medieval West saw Scripture and the church's tradition as complementary, and theologians debated the relation between them. Scholastic theologians such as Thomas Aquinas treated sacred doctrine as based on revelation contained in Scripture.
+**The Fathers and the [Middle Ages](/church-history/medieval-christianity/).** Writers in the East and West treated Scripture as the source of doctrine and gave it a central place in liturgy, preaching, and monastic life. The medieval West saw Scripture and the church's tradition as complementary, and theologians debated the relation between them. Scholastic theologians such as [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia") treated sacred doctrine as based on revelation contained in Scripture.
 
 **The Reformation.** In the sixteenth century, [Martin Luther](/historical-figures-and-councils/martin-luther/) and other [Reformers](/church-history/protestant-reformation/) appealed to Scripture against what they saw as errors of doctrine and practice in the church, and they spoke of Scripture as the final authority. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) responded by teaching that the gospel is contained in written books and unwritten traditions and by affirming the church's role in interpretation. In the following period, Protestant and Catholic theologians worked out the doctrines of inspiration, authority, and interpretation in greater detail, and the Protestant confessions set out the doctrine of Scripture at length.[^book-of-concord]
 
-**The modern period.** The Enlightenment and the rise of historical criticism led to new debates. Conservative Protestants in the nineteenth and twentieth centuries developed defenses of the Bible's truth and reliability, including the doctrine of [inerrancy](/systematic-theology/biblical-inerrancy-and-infallibility/), and liberal Protestants emphasized religious experience and historical study. Barth and other neo-orthodox theologians reasserted the centrality of the Word of God while accepting critical study.[^odcc] The Second Vatican Council's *Dei Verbum* (1965), following the First Vatican Council, taught that the books of the Old and New Testaments are sacred and canonical because, written under the inspiration of the Holy Spirit, they have God as their author, and that Scripture teaches without error the truth God wanted put into the sacred writings for the sake of salvation. It directed interpreters to investigate the sacred writers' intended meaning and literary forms, taking account of the living tradition of the whole Church.[^dei-verbum]
+**The modern period.** The Enlightenment and the rise of historical criticism led to new debates. Conservative Protestants in the nineteenth and twentieth centuries developed defenses of the Bible's truth and reliability, including the doctrine of [inerrancy](/systematic-theology/biblical-inerrancy-and-infallibility/), and liberal Protestants emphasized religious experience and historical study. Barth and other neo-orthodox theologians reasserted the centrality of the Word of God while accepting critical study.[^odcc] The Second Vatican Council's *Dei Verbum* (1965), following the [First Vatican Council](https://en.wikipedia.org/wiki/First_Vatican_Council "First Vatican Council on Wikipedia"), taught that the books of the Old and New Testaments are sacred and canonical because, written under the inspiration of the Holy Spirit, they have God as their author, and that Scripture teaches without error the truth God wanted put into the sacred writings for the sake of salvation. It directed interpreters to investigate the sacred writers' intended meaning and literary forms, taking account of the living tradition of the whole Church.[^dei-verbum]
 
 ## Key Scripture References
 

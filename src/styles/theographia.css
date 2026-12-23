@@ -1096,6 +1096,16 @@ h4,
 	column-gap: 1rem;
 }
 
+/* Long articles can have 80 or more terms: scroll inside the box so it does not push the page down. */
+.theo-keyterms .theo-keyterms-list {
+	max-height: 26rem;
+	overflow-y: auto;
+}
+
+.theo-infobox-inline.theo-keyterms .theo-keyterms-list {
+	max-height: 12rem;
+}
+
 .theo-keyterms .theo-keyterms-list li {
 	break-inside: avoid;
 }

@@ -1,4 +1,46 @@
 {
+ "1 Corinthians": {
+  "title": "First Epistle to the Corinthians",
+  "priority": 1,
+  "planned": "THG-0438",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "1 Thessalonians": {
+  "title": "First Epistle to the Thessalonians",
+  "priority": 1,
+  "planned": "THG-0444",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "1 Timothy": {
+  "title": "First Epistle to Timothy",
+  "priority": 1,
+  "planned": "THG-0446",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "2 Corinthians": {
+  "title": "Second Epistle to the Corinthians",
+  "priority": 1,
+  "planned": "THG-0439",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "2 Thessalonians": {
+  "title": "Second Epistle to the Thessalonians",
+  "priority": 1,
+  "planned": "THG-0445",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "2 Timothy": {
+  "title": "Second Epistle to Timothy",
+  "priority": 1,
+  "planned": "THG-0447",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Abbasid": {
   "title": "Abbasid Caliphate",
   "priority": 1,
@@ -7,6 +49,12 @@
  "Abbasid Caliphate": {
   "title": "Abbasid Caliphate",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Abraham": {
+  "title": "Abraham",
+  "priority": 1,
+  "planned": "THG-0588",
   "checked": "2026-12-22"
  },
  "Abraham Joshua Heschel": {
@@ -58,6 +106,12 @@
   "checked": "2026-12-22",
   "before": "(?:South|North|West|East|Saharan|Roman) $"
  },
+ "African Methodist Episcopal Church": {
+  "title": "African Methodist Episcopal Church",
+  "priority": 1,
+  "planned": "THG-0555",
+  "checked": "2026-12-22"
+ },
  "Akkadian": {
   "title": "Akkadian language",
   "priority": 1,
@@ -81,6 +135,12 @@
  "Albert Schweitzer": {
   "title": "Albert Schweitzer",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Alexander Campbell": {
+  "title": "Alexander Campbell (minister)",
+  "priority": 1,
+  "planned": "THG-0693",
   "checked": "2026-12-22"
  },
  "Alexander Henderson": {
@@ -134,6 +194,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Ambrose": {
+  "title": "Ambrose",
+  "priority": 1,
+  "planned": "THG-0625",
+  "checked": "2026-12-22"
+ },
  "Ambrosiaster": {
   "title": "Ambrosiaster",
   "priority": 1,
@@ -152,6 +218,13 @@
  "American South": {
   "title": "Southern United States",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Amos": {
+  "title": "Book of Amos",
+  "priority": 1,
+  "planned": "THG-0404",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Amsterdam": {
@@ -184,9 +257,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "angels": {
+  "title": "Angels in Christianity",
+  "priority": 1,
+  "planned": "THG-0067",
+  "checked": "2026-12-22"
+ },
  "Anne Boleyn": {
   "title": "Anne Boleyn",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Anselm": {
+  "title": "Anselm of Canterbury",
+  "priority": 1,
+  "planned": "THG-0640",
+  "checked": "2026-12-22"
+ },
+ "Anselm of Canterbury": {
+  "title": "Anselm of Canterbury",
+  "priority": 1,
+  "planned": "THG-0640",
   "checked": "2026-12-22"
  },
  "Anthony Thiselton": {
@@ -215,9 +306,28 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Antony": {
+  "title": "Anthony the Great",
+  "priority": 1,
+  "planned": "THG-0639",
+  "after": "\\s+of",
+  "checked": "2026-12-22"
+ },
  "Antwerp": {
   "title": "Antwerp",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "apostle John": {
+  "title": "John the Apostle",
+  "priority": 1,
+  "planned": "THG-0601",
+  "checked": "2026-12-22"
+ },
+ "Aquinas": {
+  "title": "Thomas Aquinas",
+  "priority": 1,
+  "planned": "THG-0646",
   "checked": "2026-12-22"
  },
  "Arabia": {
@@ -255,6 +365,18 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Armenian Apostolic Church": {
+  "title": "Armenian Apostolic Church",
+  "priority": 1,
+  "planned": "THG-0514",
+  "checked": "2026-12-22"
+ },
+ "Arminius": {
+  "title": "Jacobus Arminius",
+  "priority": 1,
+  "planned": "THG-0670",
+  "checked": "2026-12-22"
+ },
  "Asia": {
   "title": "Asia",
   "priority": 1,
@@ -267,6 +389,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Assemblies of God": {
+  "title": "Assemblies of God",
+  "priority": 1,
+  "planned": "THG-0560",
+  "checked": "2026-12-22"
+ },
  "Assisi": {
   "title": "Assisi",
   "priority": 1,
@@ -275,6 +403,12 @@
  "Assyria": {
   "title": "Assyria",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Assyrian Church of the East": {
+  "title": "Assyrian Church of the East",
+  "priority": 1,
+  "planned": "THG-0519",
   "checked": "2026-12-22"
  },
  "Assyrians": {
@@ -288,6 +422,24 @@
  "astronomy": {
   "title": "Astronomy",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Athanasian Creed": {
+  "title": "Athanasian Creed",
+  "priority": 1,
+  "planned": "THG-0030",
+  "checked": "2026-12-22"
+ },
+ "Athanasius": {
+  "title": "Athanasius of Alexandria",
+  "priority": 1,
+  "planned": "THG-0609",
+  "checked": "2026-12-22"
+ },
+ "Athanasius of Alexandria": {
+  "title": "Athanasius of Alexandria",
+  "priority": 1,
+  "planned": "THG-0609",
   "checked": "2026-12-22"
  },
  "Athens": {
@@ -308,6 +460,12 @@
  "Augsburg": {
   "title": "Augsburg",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Augsburg Confession": {
+  "title": "Augsburg Confession",
+  "priority": 1,
+  "planned": "THG-0033",
   "checked": "2026-12-22"
  },
  "August Hermann Francke": {
@@ -345,6 +503,36 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Avignon Papacy": {
+  "title": "Avignon Papacy",
+  "priority": 1,
+  "planned": "THG-0278",
+  "checked": "2026-12-22"
+ },
+ "Azusa Street": {
+  "title": "Azusa Street Revival",
+  "priority": 1,
+  "planned": "THG-0316",
+  "checked": "2026-12-22"
+ },
+ "Azusa Street Revival": {
+  "title": "Azusa Street Revival",
+  "priority": 1,
+  "planned": "THG-0316",
+  "checked": "2026-12-22"
+ },
+ "B. B. Warfield": {
+  "title": "B. B. Warfield",
+  "priority": 1,
+  "planned": "THG-0708",
+  "checked": "2026-12-22"
+ },
+ "Babai the Great": {
+  "title": "Babai the Great",
+  "priority": 1,
+  "planned": "THG-0635",
+  "checked": "2026-12-22"
+ },
  "Babylon": {
   "title": "Babylon",
   "priority": 2,
@@ -366,6 +554,12 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Balthasar Hubmaier": {
+  "title": "Balthasar Hubmaier",
+  "priority": 1,
+  "planned": "THG-0669",
+  "checked": "2026-12-22"
+ },
  "Baltic": {
   "title": "Baltic Sea",
   "priority": 1,
@@ -376,9 +570,33 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Baptist Faith and Message": {
+  "title": "Baptist Faith and Message",
+  "priority": 1,
+  "planned": "THG-0040",
+  "checked": "2026-12-22"
+ },
  "Baptist World Alliance": {
   "title": "Baptist World Alliance",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Barnabas": {
+  "title": "Barnabas",
+  "priority": 1,
+  "planned": "THG-0603",
+  "checked": "2026-12-22"
+ },
+ "Bartolomé de las Casas": {
+  "title": "Bartolomé de las Casas",
+  "priority": 1,
+  "planned": "THG-0679",
+  "checked": "2026-12-22"
+ },
+ "Barton W. Stone": {
+  "title": "Barton W. Stone",
+  "priority": 1,
+  "planned": "THG-0694",
   "checked": "2026-12-22"
  },
  "Basel": {
@@ -387,9 +605,22 @@
   "after": " (?:Confession|Mission)",
   "checked": "2026-12-22"
  },
+ "Basil": {
+  "title": "Basil of Caesarea",
+  "priority": 1,
+  "planned": "THG-0619",
+  "after": "\\s+of",
+  "checked": "2026-12-22"
+ },
  "Basil of Ancyra": {
   "title": "Basil of Ancyra",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Basil of Caesarea": {
+  "title": "Basil of Caesarea",
+  "priority": 1,
+  "planned": "THG-0619",
   "checked": "2026-12-22"
  },
  "Battle Creek": {
@@ -412,9 +643,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Belgic Confession": {
+  "title": "Belgic Confession",
+  "priority": 1,
+  "planned": "THG-0035",
+  "checked": "2026-12-22"
+ },
  "Ben Witherington": {
   "title": "Ben Witherington III",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Benedict of Nursia": {
+  "title": "Benedict of Nursia",
+  "priority": 1,
+  "planned": "THG-0637",
+  "checked": "2026-12-22"
+ },
+ "Benjamin B. Warfield": {
+  "title": "B. B. Warfield",
+  "priority": 1,
+  "planned": "THG-0708",
   "checked": "2026-12-22"
  },
  "Berea": {
@@ -426,6 +675,12 @@
  "Bern": {
   "title": "Bern",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bernard of Clairvaux": {
+  "title": "Bernard of Clairvaux",
+  "priority": 1,
+  "planned": "THG-0642",
   "checked": "2026-12-22"
  },
  "Bernhard Duhm": {
@@ -476,6 +731,25 @@
  "Bologna": {
   "title": "Bologna",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Bonaventure": {
+  "title": "Bonaventure",
+  "priority": 1,
+  "planned": "THG-0647",
+  "checked": "2026-12-22"
+ },
+ "Book of Concord": {
+  "title": "Book of Concord",
+  "priority": 1,
+  "planned": "THG-0032",
+  "checked": "2026-12-22"
+ },
+ "Book of Isaiah": {
+  "title": "Book of Isaiah",
+  "priority": 1,
+  "planned": "THG-0397",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Bosporus": {
@@ -533,6 +807,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Bucer": {
+  "title": "Martin Bucer",
+  "priority": 1,
+  "planned": "THG-0663",
+  "checked": "2026-12-22"
+ },
  "Bulgaria": {
   "title": "Bulgaria",
   "priority": 1,
@@ -556,6 +836,12 @@
  "C. H. Dodd": {
   "title": "C. H. Dodd",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "C. S. Lewis": {
+  "title": "C. S. Lewis",
+  "priority": 1,
+  "planned": "THG-0706",
   "checked": "2026-12-22"
  },
  "Caesarea": {
@@ -591,6 +877,12 @@
  "Canada": {
   "title": "Canada",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Canons of Dort": {
+  "title": "Canons of Dort",
+  "priority": 1,
+  "planned": "THG-0036",
   "checked": "2026-12-22"
  },
  "Canossa": {
@@ -643,9 +935,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Catechism of the Catholic Church": {
+  "title": "Catechism of the Catholic Church",
+  "priority": 1,
+  "planned": "THG-0043",
+  "checked": "2026-12-22"
+ },
  "Catherine of Aragon": {
   "title": "Catherine of Aragon",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Catherine of Siena": {
+  "title": "Catherine of Siena",
+  "priority": 1,
+  "planned": "THG-0651",
   "checked": "2026-12-22"
  },
  "Central Asia": {
@@ -673,6 +977,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Charles F. Parham": {
+  "title": "Charles Fox Parham",
+  "priority": 1,
+  "planned": "THG-0710",
+  "checked": "2026-12-22"
+ },
  "Charles H. Mason": {
   "title": "Charles Harrison Mason",
   "priority": 1,
@@ -698,10 +1008,22 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Charles Parham": {
+  "title": "Charles Fox Parham",
+  "priority": 1,
+  "planned": "THG-0710",
+  "checked": "2026-12-22"
+ },
  "Charles V": {
   "title": "Charles V, Holy Roman Emperor",
   "priority": 1,
   "after": "\\s+of (?:France|Sweden)",
+  "checked": "2026-12-22"
+ },
+ "Charles Wesley": {
+  "title": "Charles Wesley",
+  "priority": 1,
+  "planned": "THG-0681",
   "checked": "2026-12-22"
  },
  "Charterhouse School": {
@@ -735,6 +1057,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Christian Science": {
+  "title": "Christian Science",
+  "priority": 1,
+  "planned": "THG-0584",
+  "checked": "2026-12-22"
+ },
  "Christmas": {
   "title": "Christmas",
   "priority": 1,
@@ -744,6 +1072,24 @@
  "Christopher Haigh": {
   "title": "Christopher Haigh",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Chrysostom": {
+  "title": "John Chrysostom",
+  "priority": 1,
+  "planned": "THG-0624",
+  "checked": "2026-12-22"
+ },
+ "Church of God in Christ": {
+  "title": "Church of God in Christ",
+  "priority": 1,
+  "planned": "THG-0562",
+  "checked": "2026-12-22"
+ },
+ "Church of Jesus Christ of Latter-day Saints": {
+  "title": "The Church of Jesus Christ of Latter-day Saints",
+  "priority": 1,
+  "planned": "THG-0582",
   "checked": "2026-12-22"
  },
  "Church of Scotland": {
@@ -756,9 +1102,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Church of the Nazarene": {
+  "title": "Church of the Nazarene",
+  "priority": 1,
+  "planned": "THG-0556",
+  "checked": "2026-12-22"
+ },
  "Church Slavonic": {
   "title": "Church Slavonic",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Churches of Christ": {
+  "title": "Churches of Christ",
+  "priority": 1,
+  "planned": "THG-0566",
   "checked": "2026-12-22"
  },
  "Cicero": {
@@ -771,6 +1129,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Clare of Assisi": {
+  "title": "Clare of Assisi",
+  "priority": 1,
+  "planned": "THG-0645",
+  "checked": "2026-12-22"
+ },
  "Clark Pinnock": {
   "title": "Clark Pinnock",
   "priority": 1,
@@ -779,6 +1143,12 @@
  "Claudius": {
   "title": "Claudius",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Clement of Alexandria": {
+  "title": "Clement of Alexandria",
+  "priority": 1,
+  "planned": "THG-0615",
   "checked": "2026-12-22"
  },
  "Clement of Rome": {
@@ -836,6 +1206,13 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Colossians": {
+  "title": "Epistle to the Colossians",
+  "priority": 1,
+  "planned": "THG-0443",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "communism": {
   "title": "Communism",
   "priority": 1,
@@ -844,6 +1221,12 @@
  "Confessing Church": {
   "title": "Confessing Church",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Congregationalists": {
+  "title": "Congregationalism",
+  "priority": 1,
+  "planned": "THG-0538",
   "checked": "2026-12-22"
  },
  "Conrad Grebel": {
@@ -860,6 +1243,13 @@
    "john-calvin": ""
   }
  },
+ "Constantine": {
+  "title": "Constantine the Great",
+  "priority": 1,
+  "planned": "THG-0247",
+  "after": "\\s+[VXI]+\\b",
+  "checked": "2026-12-22"
+ },
  "Constantinople": {
   "title": "Constantinople",
   "priority": 2,
@@ -869,6 +1259,12 @@
  "Constantius": {
   "title": "Constantius II",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Coptic Orthodox Church": {
+  "title": "Coptic Orthodox Church",
+  "priority": 1,
+  "planned": "THG-0513",
   "checked": "2026-12-22"
  },
  "Copts": {
@@ -891,9 +1287,28 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Council of Constantinople": {
+  "title": "First Council of Constantinople",
+  "priority": 1,
+  "planned": "THG-0249",
+  "checked": "2026-12-22",
+  "before": "(?:Second|Third|Fourth) $"
+ },
  "Council of Florence": {
   "title": "Council of Florence",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Council of Jerusalem": {
+  "title": "Council of Jerusalem",
+  "priority": 1,
+  "planned": "THG-0262",
+  "checked": "2026-12-22"
+ },
+ "Council of Nicaea": {
+  "title": "First Council of Nicaea",
+  "priority": 1,
+  "planned": "THG-0248",
   "checked": "2026-12-22"
  },
  "Council of Orange": {
@@ -916,6 +1331,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Crusades": {
+  "title": "Crusades",
+  "priority": 1,
+  "planned": "THG-0274",
+  "checked": "2026-12-22"
+ },
  "Ctesiphon": {
   "title": "Ctesiphon",
   "priority": 1,
@@ -931,9 +1352,26 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Cyprian": {
+  "title": "Cyprian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyprian of Carthage": {
+  "title": "Cyprian",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Cyprus": {
   "title": "Cyprus",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyril": {
+  "title": "Cyril of Alexandria",
+  "priority": 1,
+  "planned": "THG-0628",
+  "after": "\\s+(?:Lucaris|and Methodius|of)",
   "checked": "2026-12-22"
  },
  "Cyril and Methodius": {
@@ -944,6 +1382,12 @@
  "Cyril Lucaris": {
   "title": "Cyril Lucaris",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Cyril of Alexandria": {
+  "title": "Cyril of Alexandria",
+  "priority": 1,
+  "planned": "THG-0628",
   "checked": "2026-12-22"
  },
  "Cyrus the Great": {
@@ -961,6 +1405,13 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Daniel": {
+  "title": "Book of Daniel",
+  "priority": 1,
+  "planned": "THG-0401",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Daniel Berg": {
   "title": "Daniel Berg (evangelist)",
   "priority": 1,
@@ -975,6 +1426,13 @@
   "title": "Charles Darwin",
   "priority": 1,
   "checked": "2026-12-22"
+ },
+ "David": {
+  "title": "David",
+  "priority": 1,
+  "planned": "THG-0592",
+  "checked": "2026-12-22",
+  "after": "\\s+du\\b"
  },
  "David Beaton": {
   "title": "David Beaton",
@@ -996,6 +1454,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Dead Sea Scrolls": {
+  "title": "Dead Sea Scrolls",
+  "priority": 1,
+  "planned": "THG-0349",
+  "checked": "2026-12-22"
+ },
  "Decius": {
   "title": "Decius",
   "priority": 1,
@@ -1011,6 +1475,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "demons": {
+  "title": "Demon",
+  "priority": 1,
+  "planned": "THG-0067",
+  "checked": "2026-12-22"
+ },
  "Denmark": {
   "title": "Denmark",
   "priority": 1,
@@ -1019,6 +1489,19 @@
  "Derbe": {
   "title": "Derbe",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Desert Fathers": {
+  "title": "Desert Fathers",
+  "priority": 1,
+  "planned": "THG-0259",
+  "checked": "2026-12-22"
+ },
+ "Deuteronomy": {
+  "title": "Book of Deuteronomy",
+  "priority": 1,
+  "planned": "THG-0377",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Diarmaid MacCulloch": {
@@ -1036,6 +1519,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Dietrich Bonhoeffer": {
+  "title": "Dietrich Bonhoeffer",
+  "priority": 1,
+  "planned": "THG-0702",
+  "checked": "2026-12-22"
+ },
  "Diocletian": {
   "title": "Diocletian",
   "priority": 1,
@@ -1051,9 +1540,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Disciples of Christ": {
+  "title": "Christian Church (Disciples of Christ)",
+  "priority": 1,
+  "planned": "THG-0568",
+  "checked": "2026-12-22"
+ },
  "Domitian": {
   "title": "Domitian",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Donatism": {
+  "title": "Donatism",
+  "priority": 1,
+  "planned": "THG-0241",
+  "checked": "2026-12-22"
+ },
+ "Donatists": {
+  "title": "Donatism",
+  "priority": 1,
+  "planned": "THG-0241",
   "checked": "2026-12-22"
  },
  "Douay-Rheims": {
@@ -1064,6 +1571,12 @@
  "Douglas Moo": {
   "title": "Douglas J. Moo",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Duns Scotus": {
+  "title": "Duns Scotus",
+  "priority": 1,
+  "planned": "THG-0648",
   "checked": "2026-12-22"
  },
  "Duquesne University": {
@@ -1079,6 +1592,12 @@
  "Dutch Revolt": {
   "title": "Eighty Years' War",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "E. P. Sanders": {
+  "title": "E. P. Sanders",
+  "priority": 1,
+  "planned": "THG-0750",
   "checked": "2026-12-22"
  },
  "Eamon Duffy": {
@@ -1099,6 +1618,13 @@
  "Eastern Europe": {
   "title": "Eastern Europe",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ecclesiastes": {
+  "title": "Ecclesiastes",
+  "priority": 1,
+  "planned": "THG-0395",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Edessa": {
@@ -1151,6 +1677,17 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Emperor Constantine": {
+  "title": "Constantine the Great",
+  "priority": 1,
+  "planned": "THG-0247",
+  "checked": "2026-12-22"
+ },
+ "Emperor Honorius": {
+  "title": "Honorius",
+  "priority": 1,
+  "checked": "2026-12-22"
+ },
  "Emperor Justinian": {
   "title": "Justinian I",
   "priority": 1,
@@ -1191,11 +1728,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Ephesians": {
+  "title": "Epistle to the Ephesians",
+  "priority": 1,
+  "planned": "THG-0441",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22",
+  "by_article": {
+   "ignatius-of-antioch": ""
+  }
+ },
  "Ephesus": {
   "title": "Ephesus",
   "priority": 1,
   "checked": "2026-12-22",
   "before": "(?:Nicaea[^.]*|after |not |\\*\\*|led to |decisions of )$"
+ },
+ "Ephrem the Syrian": {
+  "title": "Ephrem the Syrian",
+  "priority": 1,
+  "planned": "THG-0623",
+  "checked": "2026-12-22"
  },
  "Epic of Gilgamesh": {
   "title": "Epic of Gilgamesh",
@@ -1205,6 +1758,12 @@
  "Epicureans": {
   "title": "Epicureanism",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Episcopal Church": {
+  "title": "Episcopal Church (United States)",
+  "priority": 1,
+  "planned": "THG-0531",
   "checked": "2026-12-22"
  },
  "Epworth": {
@@ -1227,6 +1786,25 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Eritrean Orthodox Tewahedo Church": {
+  "title": "Eritrean Orthodox Tewahedo Church",
+  "priority": 1,
+  "planned": "THG-0517",
+  "checked": "2026-12-22"
+ },
+ "Essenes": {
+  "title": "Essenes",
+  "priority": 1,
+  "planned": "THG-0483",
+  "checked": "2026-12-22"
+ },
+ "Esther": {
+  "title": "Book of Esther",
+  "priority": 1,
+  "planned": "THG-0389",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Etchmiadzin": {
   "title": "Vagharshapat",
   "priority": 1,
@@ -1237,9 +1815,28 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Ethiopian Orthodox Tewahedo Church": {
+  "title": "Ethiopian Orthodox Tewahedo Church",
+  "priority": 1,
+  "planned": "THG-0516",
+  "checked": "2026-12-22"
+ },
  "Europe": {
   "title": "Europe",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Eusebius": {
+  "title": "Eusebius",
+  "priority": 1,
+  "planned": "THG-0617",
+  "after": "\\s+of",
+  "checked": "2026-12-22"
+ },
+ "Eusebius of Caesarea": {
+  "title": "Eusebius",
+  "priority": 1,
+  "planned": "THG-0617",
   "checked": "2026-12-22"
  },
  "Eusebius of Nicomedia": {
@@ -1257,6 +1854,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Evangelical Lutheran Church in America": {
+  "title": "Evangelical Lutheran Church in America",
+  "priority": 1,
+  "planned": "THG-0533",
+  "checked": "2026-12-22"
+ },
  "evolution": {
   "title": "Evolution",
   "priority": 1,
@@ -1266,6 +1869,28 @@
  "existentialism": {
   "title": "Existentialism",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Exodus": {
+  "title": "Book of Exodus",
+  "priority": 1,
+  "planned": "THG-0374",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22",
+  "before": "[Tt]he $"
+ },
+ "Ezekiel": {
+  "title": "Book of Ezekiel",
+  "priority": 1,
+  "planned": "THG-0400",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Ezra": {
+  "title": "Book of Ezra",
+  "priority": 1,
+  "planned": "THG-0387",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "F. F. Bruce": {
@@ -1323,9 +1948,33 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "First Council of Constantinople": {
+  "title": "First Council of Constantinople",
+  "priority": 1,
+  "planned": "THG-0249",
+  "checked": "2026-12-22"
+ },
+ "First Council of Nicaea": {
+  "title": "First Council of Nicaea",
+  "priority": 1,
+  "planned": "THG-0248",
+  "checked": "2026-12-22"
+ },
  "First Crusade": {
   "title": "First Crusade",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "First Great Awakening": {
+  "title": "First Great Awakening",
+  "priority": 1,
+  "planned": "THG-0306",
+  "checked": "2026-12-22"
+ },
+ "First Vatican Council": {
+  "title": "First Vatican Council",
+  "priority": 1,
+  "planned": "THG-0319",
   "checked": "2026-12-22"
  },
  "First World War": {
@@ -1367,6 +2016,12 @@
  "Francis Asbury": {
   "title": "Francis Asbury",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Francis de Sales": {
+  "title": "Francis de Sales",
+  "priority": 1,
+  "planned": "THG-0678",
   "checked": "2026-12-22"
  },
  "Francis I": {
@@ -1414,6 +2069,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Friedrich Schleiermacher": {
+  "title": "Friedrich Schleiermacher",
+  "priority": 1,
+  "planned": "THG-0690",
+  "checked": "2026-12-22"
+ },
  "Frumentius": {
   "title": "Frumentius",
   "priority": 1,
@@ -1457,6 +2118,13 @@
  "Geerhardus Vos": {
   "title": "Geerhardus Vos",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Genesis": {
+  "title": "Book of Genesis",
+  "priority": 1,
+  "planned": "THG-0373",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Geneva": {
@@ -1510,9 +2178,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Global Methodist Church": {
+  "title": "Global Methodist Church",
+  "priority": 1,
+  "planned": "THG-0554",
+  "checked": "2026-12-22"
+ },
  "Gloucester": {
   "title": "Gloucester",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gnosticism": {
+  "title": "Gnosticism",
+  "priority": 1,
+  "planned": "THG-0238",
   "checked": "2026-12-22"
  },
  "Golgotha": {
@@ -1523,6 +2203,34 @@
  "Gordon Fee": {
   "title": "Gordon Fee",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gospel of John": {
+  "title": "Gospel of John",
+  "priority": 1,
+  "planned": "THG-0434",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Gospel of Luke": {
+  "title": "Gospel of Luke",
+  "priority": 1,
+  "planned": "THG-0433",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Gospel of Mark": {
+  "title": "Gospel of Mark",
+  "priority": 1,
+  "planned": "THG-0432",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Gospel of Matthew": {
+  "title": "Gospel of Matthew",
+  "priority": 1,
+  "planned": "THG-0431",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Gothic": {
@@ -1548,9 +2256,39 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Great Schism": {
+  "title": "The Great Schism (1054)",
+  "priority": 1,
+  "planned": "THG-0268",
+  "checked": "2026-12-22"
+ },
  "Greece": {
   "title": "Greece",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Gregory of Nazianzus": {
+  "title": "Gregory of Nazianzus",
+  "priority": 1,
+  "planned": "THG-0620",
+  "checked": "2026-12-22"
+ },
+ "Gregory of Nyssa": {
+  "title": "Gregory of Nyssa",
+  "priority": 1,
+  "planned": "THG-0621",
+  "checked": "2026-12-22"
+ },
+ "Gregory Palamas": {
+  "title": "Gregory Palamas",
+  "priority": 1,
+  "planned": "THG-0656",
+  "checked": "2026-12-22"
+ },
+ "Gregory the Great": {
+  "title": "Pope Gregory I",
+  "priority": 1,
+  "planned": "THG-0633",
   "checked": "2026-12-22"
  },
  "Gregory the Illuminator": {
@@ -1588,6 +2326,13 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Habakkuk": {
+  "title": "Book of Habakkuk",
+  "priority": 1,
+  "planned": "THG-0409",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Habsburg": {
   "title": "House of Habsburg",
   "priority": 1,
@@ -1596,6 +2341,13 @@
  "Haddington": {
   "title": "Haddington",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Haggai": {
+  "title": "Book of Haggai",
+  "priority": 1,
+  "planned": "THG-0411",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Hagia Sophia": {
@@ -1628,14 +2380,34 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Hebrews": {
+  "title": "Epistle to the Hebrews",
+  "priority": 1,
+  "planned": "THG-0450",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "before": "(?:the|of) $",
+  "checked": "2026-12-22"
+ },
  "Heidelberg": {
   "title": "Heidelberg",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Heidelberg Catechism": {
+  "title": "Heidelberg Catechism",
+  "priority": 1,
+  "planned": "THG-0034",
+  "checked": "2026-12-22"
+ },
  "Heiko Oberman": {
   "title": "Heiko Oberman",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Heinrich Bullinger": {
+  "title": "Heinrich Bullinger",
+  "priority": 1,
+  "planned": "THG-0664",
   "checked": "2026-12-22"
  },
  "Henry Dundas": {
@@ -1673,6 +2445,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Hildegard of Bingen": {
+  "title": "Hildegard of Bingen",
+  "priority": 1,
+  "planned": "THG-0643",
+  "checked": "2026-12-22"
+ },
  "Hippo": {
   "title": "Hippo Regius",
   "priority": 1,
@@ -1681,6 +2459,12 @@
  "Hippolytus of Rome": {
   "title": "Hippolytus of Rome",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Holiness movement": {
+  "title": "Holiness movement",
+  "priority": 1,
+  "planned": "THG-0309",
   "checked": "2026-12-22"
  },
  "Holocaust": {
@@ -1696,6 +2480,13 @@
  "Holy Roman Empire": {
   "title": "Holy Roman Empire",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Hosea": {
+  "title": "Book of Hosea",
+  "priority": 1,
+  "planned": "THG-0402",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "House of Commons": {
@@ -1718,6 +2509,18 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Huguenots": {
+  "title": "Huguenots",
+  "priority": 1,
+  "planned": "THG-0295",
+  "checked": "2026-12-22"
+ },
+ "Huldrych Zwingli": {
+  "title": "Huldrych Zwingli",
+  "priority": 1,
+  "planned": "THG-0662",
+  "checked": "2026-12-22"
+ },
  "Hungary": {
   "title": "Hungary",
   "priority": 1,
@@ -1733,6 +2536,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Hussites": {
+  "title": "Hussites",
+  "priority": 1,
+  "planned": "THG-0282",
+  "checked": "2026-12-22"
+ },
  "Ibas of Edessa": {
   "title": "Ibas of Edessa",
   "priority": 1,
@@ -1746,6 +2555,18 @@
  "Iconium": {
   "title": "Konya",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Iconoclasm": {
+  "title": "Byzantine Iconoclasm",
+  "priority": 1,
+  "planned": "THG-0269",
+  "checked": "2026-12-22"
+ },
+ "Ignatius of Loyola": {
+  "title": "Ignatius of Loyola",
+  "priority": 1,
+  "planned": "THG-0677",
   "checked": "2026-12-22"
  },
  "Illinois": {
@@ -1778,9 +2599,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Inquisition": {
+  "title": "Inquisition",
+  "priority": 1,
+  "planned": "THG-0277",
+  "checked": "2026-12-22"
+ },
  "Instruction of Amenemope": {
   "title": "Instruction of Amenemope",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Investiture Controversy": {
+  "title": "Investiture Controversy",
+  "priority": 1,
+  "planned": "THG-0275",
   "checked": "2026-12-22"
  },
  "Iran": {
@@ -1799,6 +2632,12 @@
   "before": "Northern $",
   "checked": "2026-12-22"
  },
+ "Irenaeus": {
+  "title": "Irenaeus",
+  "priority": 1,
+  "planned": "THG-0613",
+  "checked": "2026-12-22"
+ },
  "Isaac Backus": {
   "title": "Isaac Backus",
   "priority": 1,
@@ -1807,6 +2646,18 @@
  "Isaac Newton": {
   "title": "Isaac Newton",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Isaac of Nineveh": {
+  "title": "Isaac the Syrian",
+  "priority": 1,
+  "planned": "THG-0654",
+  "checked": "2026-12-22"
+ },
+ "Isaiah": {
+  "title": "Isaiah",
+  "priority": 1,
+  "planned": "THG-0594",
   "checked": "2026-12-22"
  },
  "Islam": {
@@ -1824,14 +2675,32 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "J. I. Packer": {
+  "title": "J. I. Packer",
+  "priority": 1,
+  "planned": "THG-0725",
+  "checked": "2026-12-22"
+ },
  "J. N. D. Kelly": {
   "title": "John Norman Davidson Kelly",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Jacob Arminius": {
+  "title": "Jacobus Arminius",
+  "priority": 1,
+  "planned": "THG-0670",
+  "checked": "2026-12-22"
+ },
  "Jacob Baradaeus": {
   "title": "Jacob Baradaeus",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Jacobus Arminius": {
+  "title": "Jacobus Arminius",
+  "priority": 1,
+  "planned": "THG-0670",
   "checked": "2026-12-22"
  },
  "Jacques Le Goff": {
@@ -1857,6 +2726,18 @@
  "Jamaica": {
   "title": "Jamaica",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "James D. G. Dunn": {
+  "title": "James Dunn (theologian)",
+  "priority": 1,
+  "planned": "THG-0751",
+  "checked": "2026-12-22"
+ },
+ "James Dunn": {
+  "title": "James Dunn (theologian)",
+  "priority": 1,
+  "planned": "THG-0751",
   "checked": "2026-12-22"
  },
  "James I": {
@@ -1909,6 +2790,24 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Jehovah's Witnesses": {
+  "title": "Jehovah's Witnesses",
+  "priority": 1,
+  "planned": "THG-0581",
+  "checked": "2026-12-22"
+ },
+ "Jeremiah": {
+  "title": "Jeremiah",
+  "priority": 1,
+  "planned": "THG-0595",
+  "checked": "2026-12-22"
+ },
+ "Jerome": {
+  "title": "Jerome",
+  "priority": 1,
+  "planned": "THG-0626",
+  "checked": "2026-12-22"
+ },
  "Jerome of Prague": {
   "title": "Jerome of Prague",
   "priority": 1,
@@ -1919,6 +2818,20 @@
   "priority": 1,
   "checked": "2026-12-22",
   "before": "(?:new|New|heavenly) $"
+ },
+ "Job": {
+  "title": "Book of Job",
+  "priority": 1,
+  "planned": "THG-0392",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Joel": {
+  "title": "Book of Joel",
+  "priority": 1,
+  "planned": "THG-0403",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
  },
  "Johann Adam Möhler": {
   "title": "Johann Adam Möhler",
@@ -1960,6 +2873,18 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "John Chrysostom": {
+  "title": "John Chrysostom",
+  "priority": 1,
+  "planned": "THG-0624",
+  "checked": "2026-12-22"
+ },
+ "John Duns Scotus": {
+  "title": "Duns Scotus",
+  "priority": 1,
+  "planned": "THG-0648",
+  "checked": "2026-12-22"
+ },
  "John Fisher": {
   "title": "John Fisher",
   "priority": 1,
@@ -1973,6 +2898,12 @@
  "John Foxe": {
   "title": "John Foxe",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Henry Newman": {
+  "title": "John Henry Newman",
+  "priority": 1,
+  "planned": "THG-0691",
   "checked": "2026-12-22"
  },
  "John Hick": {
@@ -2005,6 +2936,24 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "John of Damascus": {
+  "title": "John of Damascus",
+  "priority": 1,
+  "planned": "THG-0632",
+  "checked": "2026-12-22"
+ },
+ "John of the Cross": {
+  "title": "John of the Cross",
+  "priority": 1,
+  "planned": "THG-0676",
+  "checked": "2026-12-22"
+ },
+ "John Paul II": {
+  "title": "Pope John Paul II",
+  "priority": 1,
+  "planned": "THG-0717",
+  "checked": "2026-12-22"
+ },
  "John Selden": {
   "title": "John Selden",
   "priority": 1,
@@ -2013,6 +2962,55 @@
  "John Smyth": {
   "title": "John Smyth (English theologian)",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "John Stott": {
+  "title": "John Stott",
+  "priority": 1,
+  "planned": "THG-0724",
+  "checked": "2026-12-22"
+ },
+ "John the Apostle": {
+  "title": "John the Apostle",
+  "priority": 1,
+  "planned": "THG-0601",
+  "checked": "2026-12-22"
+ },
+ "John the Baptist": {
+  "title": "John the Baptist",
+  "priority": 1,
+  "planned": "THG-0596",
+  "checked": "2026-12-22"
+ },
+ "John Wyclif": {
+  "title": "John Wycliffe",
+  "priority": 1,
+  "planned": "THG-0657",
+  "checked": "2026-12-22"
+ },
+ "John Wycliffe": {
+  "title": "John Wycliffe",
+  "priority": 1,
+  "planned": "THG-0657",
+  "checked": "2026-12-22"
+ },
+ "John XXIII": {
+  "title": "Pope John XXIII",
+  "priority": 1,
+  "planned": "THG-0716",
+  "checked": "2026-12-22"
+ },
+ "Jonah": {
+  "title": "Book of Jonah",
+  "priority": 1,
+  "planned": "THG-0406",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Jonathan Edwards": {
+  "title": "Jonathan Edwards (theologian)",
+  "priority": 1,
+  "planned": "THG-0683",
   "checked": "2026-12-22"
  },
  "Jordan River": {
@@ -2035,6 +3033,13 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Joshua": {
+  "title": "Book of Joshua",
+  "priority": 1,
+  "planned": "THG-0378",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Judaism": {
   "title": "Judaism",
   "priority": 1,
@@ -2051,9 +3056,41 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Judges": {
+  "title": "Book of Judges",
+  "priority": 1,
+  "planned": "THG-0379",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Judith": {
+  "title": "Book of Judith",
+  "priority": 1,
+  "planned": "THG-0416",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Julian of Norwich": {
+  "title": "Julian of Norwich",
+  "priority": 1,
+  "planned": "THG-0652",
+  "checked": "2026-12-22"
+ },
  "Julius Wellhausen": {
   "title": "Julius Wellhausen",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Junia": {
+  "title": "Junia (New Testament person)",
+  "priority": 1,
+  "planned": "THG-0606",
+  "checked": "2026-12-22"
+ },
+ "Justin Martyr": {
+  "title": "Justin Martyr",
+  "priority": 1,
+  "planned": "THG-0612",
   "checked": "2026-12-22"
  },
  "Justinian I": {
@@ -2061,14 +3098,38 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Jürgen Moltmann": {
+  "title": "Jürgen Moltmann",
+  "priority": 1,
+  "planned": "THG-0721",
+  "checked": "2026-12-22"
+ },
+ "Kallistos Ware": {
+  "title": "Kallistos Ware",
+  "priority": 1,
+  "planned": "THG-0740",
+  "checked": "2026-12-22"
+ },
  "Kansas": {
   "title": "Kansas",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Karl Barth": {
+  "title": "Karl Barth",
+  "priority": 1,
+  "planned": "THG-0701",
+  "checked": "2026-12-22"
+ },
  "Karl Marx": {
   "title": "Karl Marx",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Karl Rahner": {
+  "title": "Karl Rahner",
+  "priority": 1,
+  "planned": "THG-0719",
   "checked": "2026-12-22"
  },
  "Karlstadt": {
@@ -2157,6 +3218,19 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Lamentations": {
+  "title": "Book of Lamentations",
+  "priority": 1,
+  "planned": "THG-0399",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Lamin Sanneh": {
+  "title": "Lamin Sanneh",
+  "priority": 1,
+  "planned": "THG-0738",
+  "checked": "2026-12-22"
+ },
  "Laodicea": {
   "title": "Laodicea on the Lycus",
   "priority": 1,
@@ -2199,6 +3273,19 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Leo I": {
+  "title": "Pope Leo I",
+  "priority": 1,
+  "planned": "THG-0630",
+  "after": "II?\\b",
+  "checked": "2026-12-22"
+ },
+ "Leo the Great": {
+  "title": "Pope Leo I",
+  "priority": 1,
+  "planned": "THG-0630",
+  "checked": "2026-12-22"
+ },
  "Leo X": {
   "title": "Pope Leo X",
   "priority": 1,
@@ -2207,6 +3294,20 @@
  "Leo XIII": {
   "title": "Pope Leo XIII",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Letter to the Hebrews": {
+  "title": "Epistle to the Hebrews",
+  "priority": 1,
+  "planned": "THG-0450",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Leviticus": {
+  "title": "Book of Leviticus",
+  "priority": 1,
+  "planned": "THG-0375",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Libya": {
@@ -2249,6 +3350,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Lollards": {
+  "title": "Lollardy",
+  "priority": 1,
+  "planned": "THG-0281",
+  "checked": "2026-12-22"
+ },
  "London": {
   "title": "London",
   "priority": 1,
@@ -2267,6 +3374,12 @@
  "Lord Grenville": {
   "title": "William Grenville, 1st Baron Grenville",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Lord's Prayer": {
+  "title": "Lord's Prayer",
+  "priority": 1,
+  "planned": "THG-0498",
   "checked": "2026-12-22"
  },
  "Los Angeles": {
@@ -2292,6 +3405,19 @@
  "Luis de Molina": {
   "title": "Luis de Molina",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Luke": {
+  "title": "Gospel of Luke",
+  "priority": 1,
+  "planned": "THG-0433",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Luke the Evangelist": {
+  "title": "Luke the Evangelist",
+  "priority": 1,
+  "planned": "THG-0602",
   "checked": "2026-12-22"
  },
  "Lutheran World Federation": {
@@ -2339,9 +3465,28 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Malachi": {
+  "title": "Book of Malachi",
+  "priority": 1,
+  "planned": "THG-0413",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Mar Thoma Syrian Church": {
+  "title": "Mar Thoma Syrian Church",
+  "priority": 1,
+  "planned": "THG-0520",
+  "checked": "2026-12-22"
+ },
  "Marburg": {
   "title": "Marburg",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Marburg Colloquy": {
+  "title": "Marburg Colloquy",
+  "priority": 1,
+  "planned": "THG-0293",
   "checked": "2026-12-22"
  },
  "Marcellus of Ancyra": {
@@ -2354,9 +3499,28 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Marcion": {
+  "title": "Marcion of Sinope",
+  "priority": 1,
+  "planned": "THG-0239",
+  "checked": "2026-12-22"
+ },
+ "Marcion of Sinope": {
+  "title": "Marcion of Sinope",
+  "priority": 1,
+  "planned": "THG-0239",
+  "checked": "2026-12-22"
+ },
  "Marius Victorinus": {
   "title": "Gaius Marius Victorinus",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Mark": {
+  "title": "Gospel of Mark",
+  "priority": 1,
+  "planned": "THG-0432",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)|\\s+(?:of|the)\\b",
   "checked": "2026-12-22"
  },
  "Mark Goodacre": {
@@ -2364,9 +3528,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Martin Bucer": {
+  "title": "Martin Bucer",
+  "priority": 1,
+  "planned": "THG-0663",
+  "checked": "2026-12-22"
+ },
  "Martin Chemnitz": {
   "title": "Martin Chemnitz",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Martin Luther King Jr.": {
+  "title": "Martin Luther King Jr.",
+  "priority": 1,
+  "planned": "THG-0729",
   "checked": "2026-12-22"
  },
  "Martin Niemöller": {
@@ -2384,10 +3560,30 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Mary": {
+  "title": "Mary, mother of Jesus",
+  "priority": 1,
+  "planned": "THG-0597",
+  "after": "\\s+(?:I\\b|of|II\\b)",
+  "before": "(?:(?:Queen|Hail) |[Uu]nder )$",
+  "checked": "2026-12-22",
+  "by_article": {
+   "john-knox": "",
+   "john-wycliffe": "",
+   "english-reformation": "",
+   "william-tyndale": ""
+  }
+ },
  "Mary I": {
   "title": "Mary I",
   "priority": 1,
   "after": "\\s+of Scot",
+  "checked": "2026-12-22"
+ },
+ "Mary Magdalene": {
+  "title": "Mary Magdalene",
+  "priority": 1,
+  "planned": "THG-0598",
   "checked": "2026-12-22"
  },
  "Mary of Guise": {
@@ -2405,6 +3601,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Masoretic Text": {
+  "title": "Masoretic Text",
+  "priority": 1,
+  "planned": "THG-0348",
+  "checked": "2026-12-22"
+ },
  "Massachusetts": {
   "title": "Massachusetts",
   "priority": 1,
@@ -2418,6 +3620,13 @@
  "Matteo Ricci": {
   "title": "Matteo Ricci",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Matthew": {
+  "title": "Gospel of Matthew",
+  "priority": 1,
+  "planned": "THG-0431",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Matthew's Bible": {
@@ -2435,14 +3644,38 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Maximus the Confessor": {
+  "title": "Maximus the Confessor",
+  "priority": 1,
+  "planned": "THG-0631",
+  "checked": "2026-12-22"
+ },
  "Mediterranean": {
   "title": "Mediterranean Sea",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Meister Eckhart": {
+  "title": "Meister Eckhart",
+  "priority": 1,
+  "planned": "THG-0650",
+  "checked": "2026-12-22"
+ },
+ "Melanchthon": {
+  "title": "Philipp Melanchthon",
+  "priority": 1,
+  "planned": "THG-0661",
+  "checked": "2026-12-22"
+ },
  "Melchior Hoffman": {
   "title": "Melchior Hoffman",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Menno Simons": {
+  "title": "Menno Simons",
+  "priority": 1,
+  "planned": "THG-0668",
   "checked": "2026-12-22"
  },
  "Mennonite World Conference": {
@@ -2463,6 +3696,13 @@
  "Mexico": {
   "title": "Mexico",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Micah": {
+  "title": "Book of Micah",
+  "priority": 1,
+  "planned": "THG-0407",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Michael Cerularius": {
@@ -2510,9 +3750,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Miriam": {
+  "title": "Miriam",
+  "priority": 1,
+  "planned": "THG-0591",
+  "checked": "2026-12-22"
+ },
  "Missouri": {
   "title": "Missouri",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Missouri Synod": {
+  "title": "Lutheran Church – Missouri Synod",
+  "priority": 1,
+  "planned": "THG-0534",
   "checked": "2026-12-22"
  },
  "Moab": {
@@ -2530,10 +3782,35 @@
   "priority": 2,
   "checked": "2026-12-22"
  },
+ "Montanism": {
+  "title": "Montanism",
+  "priority": 1,
+  "planned": "THG-0240",
+  "checked": "2026-12-22"
+ },
+ "Montanus": {
+  "title": "Montanus",
+  "priority": 1,
+  "planned": "THG-0240",
+  "checked": "2026-12-22"
+ },
  "Moravia": {
   "title": "Moravia",
   "priority": 1,
   "checked": "2026-12-22"
+ },
+ "Moravian Church": {
+  "title": "Moravian Church",
+  "priority": 1,
+  "planned": "THG-0545",
+  "checked": "2026-12-22"
+ },
+ "Moravians": {
+  "title": "Moravian Church",
+  "priority": 1,
+  "planned": "THG-0545",
+  "checked": "2026-12-22",
+  "before": "Czechs and $"
  },
  "Morna Hooker": {
   "title": "Morna Hooker",
@@ -2543,6 +3820,12 @@
  "Moscow": {
   "title": "Moscow",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Moses": {
+  "title": "Moses",
+  "priority": 1,
+  "planned": "THG-0590",
   "checked": "2026-12-22"
  },
  "Mount Athos": {
@@ -2571,6 +3854,19 @@
   "after": " (?:University|Institute)",
   "checked": "2026-12-22"
  },
+ "N. T. Wright": {
+  "title": "N. T. Wright",
+  "priority": 1,
+  "planned": "THG-0752",
+  "checked": "2026-12-22"
+ },
+ "Nahum": {
+  "title": "Book of Nahum",
+  "priority": 1,
+  "planned": "THG-0408",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Naples": {
   "title": "Naples",
   "priority": 1,
@@ -2584,6 +3880,12 @@
  "nationalism": {
   "title": "Nationalism",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "natural law": {
+  "title": "Natural law",
+  "priority": 1,
+  "planned": "THG-0211",
   "checked": "2026-12-22"
  },
  "Nazi": {
@@ -2611,6 +3913,13 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Nehemiah": {
+  "title": "Book of Nehemiah",
+  "priority": 1,
+  "planned": "THG-0388",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Nero": {
   "title": "Nero",
   "priority": 2,
@@ -2619,6 +3928,12 @@
  "Nestle-Aland": {
   "title": "Novum Testamentum Graece",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Nestorius": {
+  "title": "Nestorius",
+  "priority": 1,
+  "planned": "THG-0629",
   "checked": "2026-12-22"
  },
  "Netherlands": {
@@ -2646,6 +3961,19 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Nicaea": {
+  "title": "First Council of Nicaea",
+  "priority": 1,
+  "planned": "THG-0248",
+  "after": "\\s+\\(787",
+  "checked": "2026-12-22"
+ },
+ "Nicene-Constantinopolitan Creed": {
+  "title": "Nicene Creed",
+  "priority": 1,
+  "planned": "THG-0029",
+  "checked": "2026-12-22"
+ },
  "Nicomedia": {
   "title": "Nicomedia",
   "priority": 1,
@@ -2659,6 +3987,18 @@
  "Nikolaus von Zinzendorf": {
   "title": "Nicolaus Zinzendorf",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ninety-Five Theses": {
+  "title": "Ninety-five Theses",
+  "priority": 1,
+  "planned": "THG-0286",
+  "checked": "2026-12-22"
+ },
+ "ninety-five theses": {
+  "title": "Ninety-five Theses",
+  "priority": 1,
+  "planned": "THG-0286",
   "checked": "2026-12-22"
  },
  "Nineveh": {
@@ -2701,6 +4041,13 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Obadiah": {
+  "title": "Book of Obadiah",
+  "priority": 1,
+  "planned": "THG-0405",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Ohio": {
   "title": "Ohio",
   "priority": 1,
@@ -2716,9 +4063,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "ordination of women": {
+  "title": "Ordination of women",
+  "priority": 1,
+  "planned": "THG-0189",
+  "checked": "2026-12-22"
+ },
+ "Origen": {
+  "title": "Origen",
+  "priority": 1,
+  "planned": "THG-0616",
+  "checked": "2026-12-22"
+ },
  "Orléans": {
   "title": "Orléans",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Orthodox Church in America": {
+  "title": "Orthodox Church in America",
+  "priority": 1,
+  "planned": "THG-0512",
   "checked": "2026-12-22"
  },
  "Oscar Cullmann": {
@@ -2744,6 +4109,12 @@
  "Oxford": {
   "title": "Oxford",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Oxford Movement": {
+  "title": "Oxford Movement",
+  "priority": 1,
+  "planned": "THG-0314",
   "checked": "2026-12-22"
  },
  "Pachomius": {
@@ -2827,6 +4198,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Peace of Augsburg": {
+  "title": "Peace of Augsburg",
+  "priority": 1,
+  "planned": "THG-0292",
+  "checked": "2026-12-22"
+ },
  "Peace of Westphalia": {
   "title": "Peace of Westphalia",
   "priority": 1,
@@ -2835,6 +4212,12 @@
  "Peasants' War": {
   "title": "German Peasants' War",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pelagius": {
+  "title": "Pelagius",
+  "priority": 1,
+  "planned": "THG-0627",
   "checked": "2026-12-22"
  },
  "Pembroke College": {
@@ -2852,6 +4235,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Persia": {
+  "title": "",
+  "priority": 1,
+  "by_article": {
+   "old-testament-prophets": "Achaemenid Empire",
+   "global-christianity": "Sasanian Empire",
+   "history-of-christianity": "Sasanian Empire",
+   "church-of-the-east-tradition": "Sasanian Empire"
+  },
+  "checked": "2026-12-22"
+ },
+ "Persian Empire": {
+  "title": "",
+  "priority": 1,
+  "by_article": {
+   "council-of-ephesus-431": "Sasanian Empire",
+   "christian-denominations-and-traditions": "Sasanian Empire",
+   "church-of-the-east-tradition": "Sasanian Empire"
+  },
+  "checked": "2026-12-22"
+ },
  "Perugia": {
   "title": "Perugia",
   "priority": 1,
@@ -2860,6 +4264,23 @@
  "Peshitta": {
   "title": "Peshitta",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Peter": {
+  "title": "Saint Peter",
+  "priority": 1,
+  "planned": "THG-0599",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)|\\s+the\\b",
+  "checked": "2026-12-22",
+  "before": "\\d $",
+  "by_article": {
+   "sojourner-truth": ""
+  }
+ },
+ "Peter Abelard": {
+  "title": "Peter Abelard",
+  "priority": 1,
+  "planned": "THG-0641",
   "checked": "2026-12-22"
  },
  "Peter Brown": {
@@ -2897,6 +4318,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Pharisees": {
+  "title": "Pharisees",
+  "priority": 1,
+  "planned": "THG-0483",
+  "checked": "2026-12-22"
+ },
  "Philadelphia": {
   "title": "Philadelphia",
   "priority": 1,
@@ -2904,6 +4331,19 @@
    "book-of-revelation": "Alaşehir",
    "ignatius-of-antioch": "Alaşehir"
   },
+  "checked": "2026-12-22"
+ },
+ "Philemon": {
+  "title": "Epistle to Philemon",
+  "priority": 1,
+  "planned": "THG-0449",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Philip Melanchthon": {
+  "title": "Philipp Melanchthon",
+  "priority": 1,
+  "planned": "THG-0661",
   "checked": "2026-12-22"
  },
  "Philip Neri": {
@@ -2931,11 +4371,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Philipp Melanchthon": {
+  "title": "Philipp Melanchthon",
+  "priority": 1,
+  "planned": "THG-0661",
+  "checked": "2026-12-22"
+ },
  "Philippi": {
   "title": "Philippi",
   "priority": 1,
   "after": "\\s+(?:Jesuits)",
   "checked": "2026-12-22"
+ },
+ "Philippians": {
+  "title": "Epistle to the Philippians",
+  "priority": 1,
+  "planned": "THG-0442",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22",
+  "by_article": {
+   "ignatius-of-antioch": ""
+  }
  },
  "Philippines": {
   "title": "Philippines",
@@ -2945,6 +4401,18 @@
  "Philo of Alexandria": {
   "title": "Philo",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Phoebe": {
+  "title": "Phoebe (biblical figure)",
+  "priority": 1,
+  "planned": "THG-0605",
+  "checked": "2026-12-22"
+ },
+ "Phoebe Palmer": {
+  "title": "Phoebe Palmer",
+  "priority": 1,
+  "planned": "THG-0688",
   "checked": "2026-12-22"
  },
  "Photius": {
@@ -2960,6 +4428,12 @@
  "Picardy": {
   "title": "Picardy",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pietism": {
+  "title": "Pietism",
+  "priority": 1,
+  "planned": "THG-0305",
   "checked": "2026-12-22"
  },
  "Pilate": {
@@ -3002,6 +4476,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Polycarp": {
+  "title": "Polycarp",
+  "priority": 1,
+  "planned": "THG-0611",
+  "checked": "2026-12-22"
+ },
  "Pompey": {
   "title": "Pompey",
   "priority": 1,
@@ -3033,9 +4513,33 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Pope Gregory the Great": {
+  "title": "Pope Gregory I",
+  "priority": 1,
+  "planned": "THG-0633",
+  "checked": "2026-12-22"
+ },
  "Pope Honorius III": {
   "title": "Pope Honorius III",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Pope John Paul II": {
+  "title": "Pope John Paul II",
+  "priority": 1,
+  "planned": "THG-0717",
+  "checked": "2026-12-22"
+ },
+ "Pope John XXIII": {
+  "title": "Pope John XXIII",
+  "priority": 1,
+  "planned": "THG-0716",
+  "checked": "2026-12-22"
+ },
+ "Pope Leo I": {
+  "title": "Pope Leo I",
+  "priority": 1,
+  "planned": "THG-0630",
   "checked": "2026-12-22"
  },
  "Pope Paul VI": {
@@ -3083,6 +4587,13 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Prayer of Manasseh": {
+  "title": "Prayer of Manasseh",
+  "priority": 1,
+  "planned": "THG-0428",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Prince Vladimir": {
   "title": "Vladimir the Great",
   "priority": 1,
@@ -3108,10 +4619,31 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Proverbs": {
+  "title": "Book of Proverbs",
+  "priority": 1,
+  "planned": "THG-0394",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Prussia": {
   "title": "Prussia",
   "priority": 2,
   "after": "n?s? Union",
+  "checked": "2026-12-22"
+ },
+ "Psalm 151": {
+  "title": "Psalm 151",
+  "priority": 1,
+  "planned": "THG-0429",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Psalms": {
+  "title": "Psalms",
+  "priority": 1,
+  "planned": "THG-0393",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Pseudo-Dionysius": {
@@ -3132,6 +4664,30 @@
  "Pulcheria": {
   "title": "Pulcheria",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Puritan": {
+  "title": "Puritans",
+  "priority": 1,
+  "planned": "THG-0299",
+  "checked": "2026-12-22"
+ },
+ "Puritanism": {
+  "title": "Puritans",
+  "priority": 1,
+  "planned": "THG-0299",
+  "checked": "2026-12-22"
+ },
+ "Puritans": {
+  "title": "Puritans",
+  "priority": 1,
+  "planned": "THG-0299",
+  "checked": "2026-12-22"
+ },
+ "Quakers": {
+  "title": "Quakers",
+  "priority": 1,
+  "planned": "THG-0544",
   "checked": "2026-12-22"
  },
  "Rabbula": {
@@ -3169,6 +4725,18 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Reinhold Niebuhr": {
+  "title": "Reinhold Niebuhr",
+  "priority": 1,
+  "planned": "THG-0704",
+  "checked": "2026-12-22"
+ },
+ "Remonstrants": {
+  "title": "Remonstrants",
+  "priority": 1,
+  "planned": "THG-0540",
+  "checked": "2026-12-22"
+ },
  "Renaissance": {
   "title": "Renaissance",
   "priority": 2,
@@ -3182,6 +4750,24 @@
  "René Girard": {
   "title": "René Girard",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Restoration Movement": {
+  "title": "Restoration Movement",
+  "priority": 1,
+  "planned": "THG-0312",
+  "checked": "2026-12-22"
+ },
+ "resurrection of Jesus": {
+  "title": "Resurrection of Jesus",
+  "priority": 1,
+  "planned": "THG-0087",
+  "checked": "2026-12-22"
+ },
+ "resurrection of the dead": {
+  "title": "Universal resurrection",
+  "priority": 1,
+  "planned": "THG-0194",
   "checked": "2026-12-22"
  },
  "rhetoric": {
@@ -3222,6 +4808,18 @@
  "Richard Burridge": {
   "title": "Richard Burridge (priest)",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Richard Hays": {
+  "title": "Richard B. Hays",
+  "priority": 1,
+  "planned": "THG-0753",
+  "checked": "2026-12-22"
+ },
+ "Richard Hooker": {
+  "title": "Richard Hooker",
+  "priority": 1,
+  "planned": "THG-0672",
   "checked": "2026-12-22"
  },
  "Rimini": {
@@ -3274,6 +4872,17 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Romans": {
+  "title": "Epistle to the Romans",
+  "priority": 1,
+  "planned": "THG-0437",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "before": "(?:the|of|by|to|and the) $",
+  "checked": "2026-12-22",
+  "by_article": {
+   "ignatius-of-antioch": ""
+  }
+ },
  "Rome": {
   "title": "Rome",
   "priority": 1,
@@ -3284,9 +4893,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Rudolf Bultmann": {
+  "title": "Rudolf Bultmann",
+  "priority": 1,
+  "planned": "THG-0703",
+  "checked": "2026-12-22"
+ },
  "Rufinus": {
   "title": "Tyrannius Rufinus",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Rule of Benedict": {
+  "title": "Rule of Saint Benedict",
+  "priority": 1,
+  "planned": "THG-0637",
   "checked": "2026-12-22"
  },
  "Russia": {
@@ -3294,9 +4915,34 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Russian Orthodox Church": {
+  "title": "Russian Orthodox Church",
+  "priority": 1,
+  "planned": "THG-0511",
+  "checked": "2026-12-22"
+ },
  "Russian Revolution": {
   "title": "Russian Revolution",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Ruth": {
+  "title": "Book of Ruth",
+  "priority": 1,
+  "planned": "THG-0380",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Sadducees": {
+  "title": "Sadducees",
+  "priority": 1,
+  "planned": "THG-0483",
+  "checked": "2026-12-22"
+ },
+ "Salvation Army": {
+  "title": "Salvation Army",
+  "priority": 1,
+  "planned": "THG-0558",
   "checked": "2026-12-22"
  },
  "Samaria": {
@@ -3318,6 +4964,16 @@
   "title": "Samuel Seabury",
   "priority": 1,
   "checked": "2026-12-22"
+ },
+ "Sarah": {
+  "title": "Sarah",
+  "priority": 1,
+  "planned": "THG-0589",
+  "checked": "2026-12-22",
+  "before": "named $",
+  "by_article": {
+   "deuterocanonical-books-individual-texts": ""
+  }
  },
  "Sardis": {
   "title": "Sardis",
@@ -3352,6 +5008,17 @@
  "Schmalkaldic League": {
   "title": "Schmalkaldic League",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "scholasticism": {
+  "title": "scholasticism",
+  "priority": 1,
+  "planned": "THG-0273"
+ },
+ "Scholasticism": {
+  "title": "Scholasticism",
+  "priority": 1,
+  "planned": "THG-0273",
   "checked": "2026-12-22"
  },
  "Scofield Reference Bible": {
@@ -3394,9 +5061,39 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Second Council of Constantinople": {
+  "title": "Second Council of Constantinople",
+  "priority": 1,
+  "planned": "THG-0252",
+  "checked": "2026-12-22"
+ },
+ "Second Council of Nicaea": {
+  "title": "Second Council of Nicaea",
+  "priority": 1,
+  "planned": "THG-0254",
+  "checked": "2026-12-22"
+ },
+ "Second Great Awakening": {
+  "title": "Second Great Awakening",
+  "priority": 1,
+  "planned": "THG-0307",
+  "checked": "2026-12-22"
+ },
  "Second Helvetic Confession": {
   "title": "Helvetic Confessions",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Second Temple Judaism": {
+  "title": "Second Temple Judaism",
+  "priority": 1,
+  "planned": "THG-0354",
+  "checked": "2026-12-22"
+ },
+ "Second Vatican Council": {
+  "title": "Second Vatican Council",
+  "priority": 1,
+  "planned": "THG-0320",
   "checked": "2026-12-22"
  },
  "Second World War": {
@@ -3424,6 +5121,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Septuagint": {
+  "title": "Septuagint",
+  "priority": 1,
+  "planned": "THG-0347",
+  "checked": "2026-12-22"
+ },
  "Serbia": {
   "title": "Serbia",
   "priority": 1,
@@ -3439,14 +5142,44 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Sermon on the Mount": {
+  "title": "Sermon on the Mount",
+  "priority": 1,
+  "planned": "THG-0486",
+  "checked": "2026-12-22"
+ },
  "Servetus": {
   "title": "Michael Servetus",
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Seventh-day Adventist Church": {
+  "title": "Seventh-day Adventist Church",
+  "priority": 1,
+  "planned": "THG-0569",
+  "checked": "2026-12-22"
+ },
+ "Seventh-day Adventists": {
+  "title": "Seventh-day Adventist Church",
+  "priority": 1,
+  "planned": "THG-0569",
+  "checked": "2026-12-22"
+ },
+ "Severus of Antioch": {
+  "title": "Severus of Antioch",
+  "priority": 1,
+  "planned": "THG-0634",
+  "checked": "2026-12-22"
+ },
  "Shapur II": {
   "title": "Shapur II",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Shenouda III": {
+  "title": "Pope Shenouda III of Alexandria",
+  "priority": 1,
+  "planned": "THG-0745",
   "checked": "2026-12-22"
  },
  "Sicily": {
@@ -3472,6 +5205,19 @@
  "Silesia": {
   "title": "Silesia",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Simon Peter": {
+  "title": "Saint Peter",
+  "priority": 1,
+  "planned": "THG-0599",
+  "checked": "2026-12-22"
+ },
+ "Sirach": {
+  "title": "Book of Sirach",
+  "priority": 1,
+  "planned": "THG-0418",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Sirmium": {
@@ -3534,6 +5280,19 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Solomon": {
+  "title": "Solomon",
+  "priority": 1,
+  "planned": "THG-0593",
+  "checked": "2026-12-22"
+ },
+ "Song of Songs": {
+  "title": "Song of Songs",
+  "priority": 1,
+  "planned": "THG-0396",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "South Africa": {
   "title": "South Africa",
   "priority": 1,
@@ -3562,6 +5321,12 @@
  "Southeast Asia": {
   "title": "Southeast Asia",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Southern Baptist Convention": {
+  "title": "Southern Baptist Convention",
+  "priority": 1,
+  "planned": "THG-0547",
   "checked": "2026-12-22"
  },
  "Soviet Union": {
@@ -3629,6 +5394,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Susanna Wesley": {
+  "title": "Susanna Wesley",
+  "priority": 1,
+  "planned": "THG-0685",
+  "checked": "2026-12-22"
+ },
  "Sweden": {
   "title": "Sweden",
   "priority": 1,
@@ -3649,9 +5420,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Synod of Dort": {
+  "title": "Synod of Dort",
+  "priority": 1,
+  "planned": "THG-0296",
+  "checked": "2026-12-22"
+ },
  "Syria": {
   "title": "Syria (region)",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Syriac Orthodox Church": {
+  "title": "Syriac Orthodox Church",
+  "priority": 1,
+  "planned": "THG-0515",
   "checked": "2026-12-22"
  },
  "Søren Kierkegaard": {
@@ -3684,6 +5467,18 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Teresa of Ávila": {
+  "title": "Teresa of Ávila",
+  "priority": 1,
+  "planned": "THG-0675",
+  "checked": "2026-12-22"
+ },
+ "Tertullian": {
+  "title": "Tertullian",
+  "priority": 1,
+  "planned": "THG-0614",
+  "checked": "2026-12-22"
+ },
  "Texas": {
   "title": "Texas",
   "priority": 1,
@@ -3694,9 +5489,27 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "the Crusades": {
+  "title": "Crusades",
+  "priority": 1,
+  "planned": "THG-0274",
+  "checked": "2026-12-22"
+ },
  "the Holocaust": {
   "title": "The Holocaust",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "the Inquisition": {
+  "title": "Inquisition",
+  "priority": 1,
+  "planned": "THG-0277",
+  "checked": "2026-12-22"
+ },
+ "Theodore Beza": {
+  "title": "Theodore Beza",
+  "priority": 1,
+  "planned": "THG-0671",
   "checked": "2026-12-22"
  },
  "Theodore of Mopsuestia": {
@@ -3734,6 +5547,30 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Third Council of Constantinople": {
+  "title": "Third Council of Constantinople",
+  "priority": 1,
+  "planned": "THG-0253",
+  "checked": "2026-12-22"
+ },
+ "Thirty Years' War": {
+  "title": "Thirty Years' War",
+  "priority": 1,
+  "planned": "THG-0297",
+  "checked": "2026-12-22"
+ },
+ "Thirty-Nine Articles": {
+  "title": "Thirty-nine Articles",
+  "priority": 1,
+  "planned": "THG-0037",
+  "checked": "2026-12-22"
+ },
+ "Thomas Aquinas": {
+  "title": "Thomas Aquinas",
+  "priority": 1,
+  "planned": "THG-0646",
+  "checked": "2026-12-22"
+ },
  "Thomas Clarkson": {
   "title": "Thomas Clarkson",
   "priority": 1,
@@ -3742,6 +5579,12 @@
  "Thomas Coke": {
   "title": "Thomas Coke (bishop)",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Thomas Cranmer": {
+  "title": "Thomas Cranmer",
+  "priority": 1,
+  "planned": "THG-0666",
   "checked": "2026-12-22"
  },
  "Thomas Cromwell": {
@@ -3794,9 +5637,24 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Timothy": {
+  "title": "Saint Timothy",
+  "priority": 1,
+  "planned": "THG-0607",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)|\\s+I\\b",
+  "before": "\\d $",
+  "checked": "2026-12-22"
+ },
  "Timur": {
   "title": "Timur",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Tobit": {
+  "title": "Book of Tobit",
+  "priority": 1,
+  "planned": "THG-0415",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
  "Toleration Act": {
@@ -3859,6 +5717,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Ulrich Zwingli": {
+  "title": "Huldrych Zwingli",
+  "priority": 1,
+  "planned": "THG-0662",
+  "checked": "2026-12-22"
+ },
  "Umbria": {
   "title": "Umbria",
   "priority": 1,
@@ -3867,6 +5731,18 @@
  "Union Theological Seminary": {
   "title": "Union Theological Seminary",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Unitarians": {
+  "title": "Unitarianism",
+  "priority": 1,
+  "planned": "THG-0583",
+  "checked": "2026-12-22"
+ },
+ "United Methodist Church": {
+  "title": "United Methodist Church",
+  "priority": 1,
+  "planned": "THG-0553",
   "checked": "2026-12-22"
  },
  "United States": {
@@ -3929,6 +5805,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Virgin Mary": {
+  "title": "Mary, mother of Jesus",
+  "priority": 1,
+  "planned": "THG-0597",
+  "checked": "2026-12-22"
+ },
  "Virginia": {
   "title": "Virginia",
   "priority": 1,
@@ -3942,6 +5824,12 @@
  "Vistula": {
   "title": "Vistula",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "Waldensians": {
+  "title": "Waldensians",
+  "priority": 1,
+  "planned": "THG-0280",
   "checked": "2026-12-22"
  },
  "Wales": {
@@ -3974,6 +5862,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Western Schism": {
+  "title": "Western Schism",
+  "priority": 1,
+  "planned": "THG-0278",
+  "checked": "2026-12-22"
+ },
  "Westminster Abbey": {
   "title": "Westminster Abbey",
   "priority": 1,
@@ -3987,6 +5881,12 @@
  "William Booth": {
   "title": "William Booth",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William Carey": {
+  "title": "William Carey (missionary)",
+  "priority": 1,
+  "planned": "THG-0686",
   "checked": "2026-12-22"
  },
  "William Cobbett": {
@@ -4004,9 +5904,21 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "William J. Seymour": {
+  "title": "William J. Seymour",
+  "priority": 1,
+  "planned": "THG-0709",
+  "checked": "2026-12-22"
+ },
  "William Lloyd Garrison": {
   "title": "William Lloyd Garrison",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "William of Ockham": {
+  "title": "William of Ockham",
+  "priority": 1,
+  "planned": "THG-0649",
   "checked": "2026-12-22"
  },
  "William Paley": {
@@ -4024,6 +5936,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "William Seymour": {
+  "title": "William J. Seymour",
+  "priority": 1,
+  "planned": "THG-0709",
+  "checked": "2026-12-22"
+ },
  "William Twisse": {
   "title": "William Twisse",
   "priority": 1,
@@ -4034,15 +5952,34 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Wisdom of Solomon": {
+  "title": "Book of Wisdom",
+  "priority": 1,
+  "planned": "THG-0417",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Wittenberg": {
   "title": "Wittenberg",
   "priority": 1,
   "after": " (?:Concord|Articles)",
   "checked": "2026-12-22"
  },
+ "Wolfhart Pannenberg": {
+  "title": "Wolfhart Pannenberg",
+  "priority": 1,
+  "planned": "THG-0722",
+  "checked": "2026-12-22"
+ },
  "World Communion of Reformed Churches": {
   "title": "World Communion of Reformed Churches",
   "priority": 1,
+  "checked": "2026-12-22"
+ },
+ "World Council of Churches": {
+  "title": "World Council of Churches",
+  "priority": 1,
+  "planned": "THG-0322",
   "checked": "2026-12-22"
  },
  "World Methodist Council": {
@@ -4070,6 +6007,12 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Wyclif": {
+  "title": "John Wycliffe",
+  "priority": 1,
+  "planned": "THG-0657",
+  "checked": "2026-12-22"
+ },
  "Württemberg": {
   "title": "Württemberg",
   "priority": 1,
@@ -4085,36 +6028,30 @@
   "priority": 1,
   "checked": "2026-12-22"
  },
+ "Zechariah": {
+  "title": "Book of Zechariah",
+  "priority": 1,
+  "planned": "THG-0412",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
+ "Zephaniah": {
+  "title": "Book of Zephaniah",
+  "priority": 1,
+  "planned": "THG-0410",
+  "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
+  "checked": "2026-12-22"
+ },
  "Zurich": {
   "title": "Zurich",
   "priority": 2,
   "after": " (?:Bible|Agreement|Consensus)",
   "checked": "2026-12-22"
  },
- "Emperor Honorius": {
-  "title": "Honorius",
+ "Zwingli": {
+  "title": "Huldrych Zwingli",
   "priority": 1,
-  "checked": "2026-12-22"
- },
- "Persia": {
-  "title": "",
-  "priority": 1,
-  "by_article": {
-   "old-testament-prophets": "Achaemenid Empire",
-   "global-christianity": "Sasanian Empire",
-   "history-of-christianity": "Sasanian Empire",
-   "church-of-the-east-tradition": "Sasanian Empire"
-  },
-  "checked": "2026-12-22"
- },
- "Persian Empire": {
-  "title": "",
-  "priority": 1,
-  "by_article": {
-   "council-of-ephesus-431": "Sasanian Empire",
-   "christian-denominations-and-traditions": "Sasanian Empire",
-   "church-of-the-east-tradition": "Sasanian Empire"
-  },
+  "planned": "THG-0662",
   "checked": "2026-12-22"
  }
 }
