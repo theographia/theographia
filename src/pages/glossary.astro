@@ -19,12 +19,16 @@ for (const t of sorted) {
 
 <StarlightPage frontmatter={{ title: 'Glossary', description: 'Short definitions of common theological terms, with links to the articles that treat them.', tableOfContents: false }}>
 	<p>Short definitions of common terms. Each is a brief summary only; where an article is linked, it gives the full account and its sources. Where churches define a term differently, the entry says so.</p>
-	<p>The definitions are written in our own words and checked against standard reference works, among them <em>The Baker Compact Dictionary of Theological Terms</em> (Allison), the <em>Holman Concise Bible Dictionary</em>, and the <em>Catholic Bible Dictionary</em> (Hahn).</p>
-	<p class="theo-alpha-nav">
-		{[...groups.keys()].map((l) => <a href={`#letter-${l}`}>{l}</a>)}
-	</p>
+	<p>The definitions are written in our own words. Most have been checked against standard reference works, among them <em>The Oxford Dictionary of the Christian Church</em>, the <em>New Dictionary of Theology</em>, <em>The Baker Compact Dictionary of Theological Terms</em> (Allison), the <em>Holman Concise Bible Dictionary</em>, and the <em>Catholic Bible Dictionary</em> (Hahn).</p>
+	<div class="theo-gloss-bar" role="search">
+		<input type="search" data-gloss-find placeholder={`Find one of ${terms.length} terms`} aria-label="Find a glossary term" autocomplete="off" />
+		<p class="theo-alpha-nav">
+			{[...groups.keys()].map((l) => <a href={`#letter-${l}`}>{l}</a>)}
+		</p>
+		<p class="theo-gloss-count" data-gloss-count role="status" hidden></p>
+	</div>
 	{[...groups.entries()].map(([l, items]) => (
-		<>
+		<section class="theo-gloss-group">
 			<h2 id={`letter-${l}`}>{l}</h2>
 			<dl class="theo-glossary">
 				{items.map((t) => {
@@ -43,6 +47,50 @@ for (const t of sorted) {
 					);
 				})}
 			</dl>
-		</>
+		</section>
 	))}
 </StarlightPage>
+
+<script>
+	const input = document.querySelector<HTMLInputElement>('[data-gloss-find]');
+	const count = document.querySelector<HTMLElement>('[data-gloss-count]');
+	const letters = document.querySelector<HTMLElement>('.theo-gloss-bar .theo-alpha-nav');
+	if (input && count && letters) {
+		const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").toLowerCase();
+		const groups = [...document.querySelectorAll<HTMLElement>('.theo-gloss-group')].map((el) => ({
+			el,
+			items: [...el.querySelectorAll('dt')].map((dt) => {
+				const dd = dt.nextElementSibling as HTMLElement;
+				return { dt, dd, name: plain(dt.firstChild?.textContent ?? '').trim(), text: plain(dd.firstChild?.textContent ?? '') };
+			}),
+		}));
+		const run = () => {
+			const q = plain(input.value.trim());
+			// Terms whose name matches come first; the wording of definitions is searched only when no name matches.
+			const byName = !q || groups.some((g) => g.items.some((i) => i.name.includes(q)));
+			let shown = 0;
+			for (const g of groups) {
+				let any = false;
+				for (const i of g.items) {
+					const hit = !q || (byName ? i.name : i.text).includes(q);
+					i.dt.hidden = i.dd.hidden = !hit;
+					if (hit) any = true;
+					if (hit) shown++;
+				}
+				g.el.hidden = !any;
+			}
+			letters.hidden = !!q;
+			count.hidden = !q;
+			count.textContent = !shown ? 'No term found. Try a shorter word.' : `${shown} ${shown === 1 ? 'term' : 'terms'}${byName ? '' : ' with this word in the definition'}`;
+			if (q) document.querySelector('.theo-gloss-bar')?.scrollIntoView({ block: 'nearest' });
+		};
+		input.addEventListener('input', run);
+		// A link to one entry must work even if the list is filtered.
+		window.addEventListener('hashchange', () => {
+			if (input.value) {
+				input.value = '';
+				run();
+			}
+		});
+	}
+</script>
