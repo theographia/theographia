@@ -62,7 +62,7 @@ The doctrine was expressed in Greek and Latin terms whose meaning was gradually 
 In defining the doctrine, the church rejected several positions as inadequate. These descriptions are of how the church's teachers characterized them, and scholars debate how far the historical figures held the views attributed to them.
 
 - **Modalism** (often called Sabellianism): that Father, Son, and Spirit are three modes or manifestations of one person, so that the same person acts in different roles.
-- **Arianism**: that the Son is a creature, the first and highest, and was not eternally God. Arius, a priest of Alexandria in the early fourth century, was associated with this view.[^kelly-ecd]
+- **[Arianism](/church-history/arian-controversy/)**: that the Son is a creature, the first and highest, and was not eternally God. Arius, a priest of Alexandria in the early fourth century, was associated with this view.[^kelly-ecd]
 - **Tritheism**: that there are three separate gods.
 - **Subordinationism**: views that make the Son and Spirit lower in divinity than the Father. Some early writers used language that later was judged to be subordinationist, and scholars discuss how it should be understood.[^odcc]
 
