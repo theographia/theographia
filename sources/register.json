@@ -6066,5 +6066,114 @@
 		"year": "2016",
 		"isbn": "9781472925275",
 		"note": "Read in the owner's library copy (2016 e-book); passages on the Confessions and Platonism. Used as further reading."
+	},
+	{
+		"id": "sanders-historical",
+		"kind": "book",
+		"who": "Sanders, E. P.",
+		"title": "The Historical Figure of Jesus",
+		"publisher": "Penguin",
+		"year": "1995",
+		"isbn": "9780140144994",
+		"note": "First published 1993 (Allen Lane). Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "allison-constructing",
+		"kind": "book",
+		"who": "Allison, Dale C., Jr.",
+		"title": "Constructing Jesus: Memory, Imagination, and History",
+		"publisher": "Baker Academic",
+		"year": "2010",
+		"isbn": "9780801035852",
+		"note": "Copy attached by the owner; the e-book shows no copyright page. Passages read 2026-12-23."
+	},
+	{
+		"id": "meier-marginal2",
+		"kind": "book",
+		"who": "Meier, John P.",
+		"title": "A Marginal Jew: Rethinking the Historical Jesus, Volume II",
+		"publisher": "Yale University Press",
+		"year": "1995",
+		"isbn": "9780300140330",
+		"note": "Mentor, Message, and Miracles. First published by Doubleday, 1994; the catalog dates this Yale edition 1995. Read in the Anchor Yale e-book in the owner's library; passages read 2026-12-23."
+	},
+	{
+		"id": "ehrman-how-jesus",
+		"kind": "book",
+		"who": "Ehrman, Bart D.",
+		"title": "How Jesus Became God",
+		"publisher": "HarperOne",
+		"year": "2014",
+		"isbn": "9780061778186",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "bennett-quran",
+		"kind": "book",
+		"who": "Bennett, Matthew Aaron",
+		"title": "The Qur'an and the Christian",
+		"publisher": "Kregel Academic",
+		"year": "2022",
+		"isbn": "9780825447082",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "karkkainen-god",
+		"kind": "book",
+		"who": "Kärkkäinen, Veli-Matti",
+		"title": "The Doctrine of God: A Global Introduction",
+		"publisher": "Baker Academic",
+		"year": "2004",
+		"isbn": "9780801027529",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "karkkainen-christology",
+		"kind": "book",
+		"who": "Kärkkäinen, Veli-Matti",
+		"title": "Christology: A Global Introduction",
+		"publisher": "Baker Academic",
+		"year": "2003",
+		"isbn": "9780801026218",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "karkkainen-humanity",
+		"kind": "book",
+		"who": "Kärkkäinen, Veli-Matti",
+		"title": "Creation and Humanity",
+		"publisher": "Eerdmans",
+		"year": "2015",
+		"isbn": "9780802868558",
+		"note": "A Constructive Christian Theology for the Pluralistic World, vol. 3. Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "middleton-image",
+		"kind": "book",
+		"who": "Middleton, J. Richard",
+		"title": "The Liberating Image: The Imago Dei in Genesis 1",
+		"publisher": "Brazos Press",
+		"year": "2005",
+		"isbn": "9781587431104",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "matz-impassibility",
+		"kind": "book",
+		"who": "Matz, Robert J., and A. Chadwick Thornhill, eds.",
+		"title": "Divine Impassibility: Four Views of God's Emotions and Suffering",
+		"publisher": "IVP Academic",
+		"year": "2019",
+		"isbn": "9780830852536",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "mjl-jesus",
+		"kind": "online",
+		"who": "My Jewish Learning",
+		"title": "What Do Jews Believe About Jesus?",
+		"url": "https://www.myjewishlearning.com/article/what-do-jews-believe-about-jesus/",
+		"expect": "Jesus",
+		"note": "Page read 2026-12-23."
 	}
 ]
