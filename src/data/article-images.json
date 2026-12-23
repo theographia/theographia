@@ -887,5 +887,26 @@
 		"credit": "Albrecht Dürer; Cleveland Museum of Art",
 		"license": "CC0",
 		"source": "https://clevelandart.org/art/1922.94.13"
+	},
+	"THG-0431": {
+		"file": "thg-0431.jpg",
+		"caption": "Matthew writing, with the winged man that is his symbol, from a German Gospel book of about 1480.",
+		"credit": "Master of the House-Book; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1952.465.2.b"
+	},
+	"THG-0432": {
+		"file": "thg-0432.jpg",
+		"caption": "Mark writing, with the lion that is his symbol, from a German Gospel book of about 1480.",
+		"credit": "Master of the House-Book; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1952.465.51.b"
+	},
+	"THG-0626": {
+		"file": "thg-0626.jpg",
+		"caption": "Jerome and the lion of legend, carved in alabaster in Germany about 1495.",
+		"credit": "Tilman Riemenschneider; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1946.82"
 	}
 }

@@ -28,7 +28,7 @@ The [New Testament](/biblical-studies/new-testament/) affirms this faith in one 
 
 Christians point to several kinds of evidence in the New Testament.
 
-- **Passages that name the three together.** The commission at the end of the [Gospel of Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Gospel of Matthew on Wikipedia") speaks of one name in which Christians are baptized, and the letter of [Paul](/historical-figures-and-councils/paul-the-apostle/) to the Corinthians ends with a blessing that names the three:
+- **Passages that name the three together.** The commission at the end of the [Gospel of Matthew](/biblical-studies/gospel-of-matthew/) speaks of one name in which Christians are baptized, and the letter of [Paul](/historical-figures-and-councils/paul-the-apostle/) to the Corinthians ends with a blessing that names the three:
 
   > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
   >
