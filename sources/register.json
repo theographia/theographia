@@ -993,7 +993,7 @@
 		"publisher": "Eerdmans",
 		"year": "1996",
 		"isbn": "9780802840868",
-		"note": "A history of the Churches of Christ within the wider Stone-Campbell movement."
+		"note": "A history of the Churches of Christ within the wider Stone-Campbell movement. The edition cited and read is the 3rd (Hughes and James L. Gorman, Eerdmans, 2024, ISBN 9780802877291), in Jonathan's Calibre library; passages read 2026-12-23. Open Library has no record of that ISBN, so the automatic check covers the first edition only."
 	},
 	{
 		"id": "hatch-democratization",
@@ -1991,7 +1991,8 @@
 		"title": "Warranted Christian Belief",
 		"publisher": "Oxford University Press",
 		"year": "2000",
-		"isbn": "9780195131932"
+		"isbn": "9780195131932",
+		"note": "In Jonathan's Calibre library; preface and chapters 6 and 8 read in part 2026-12-23."
 	},
 	{
 		"id": "kidd-whitefield",
@@ -5972,5 +5973,61 @@
 		"url": "https://dacb.org/about/bonk-article/",
 		"expect": "Invisible Continent",
 		"note": "Lecture, 2008, updated 2009. Passages on African catechists read 2026-12-23."
+	},
+	{
+		"id": "dew-natural-theology",
+		"kind": "online",
+		"who": "Dew, James K., Jr., and Ronnie P. Campbell Jr., eds.",
+		"title": "Natural Theology: Five Views (Baker Academic, 2024)",
+		"url": "https://books.google.com/books/about/Natural_Theology.html?id=LszIEAAAQBAJ",
+		"expect": "Five Views",
+		"note": "A printed book, ISBN 9781540960443; ebook ISBN 9781493444229 read in Jonathan's Calibre library 2026-12-23 (introduction, McGrath's chapter, McDowell on Barth). Open Library has no record of it, so the check is of the Google Books page, which proves only that the book exists."
+	},
+	{
+		"id": "barth-essential",
+		"kind": "book",
+		"who": "Johnson, Keith L.",
+		"title": "The Essential Karl Barth: A Reader and Commentary",
+		"publisher": "Baker Academic",
+		"year": "2019",
+		"isbn": "9781540960733",
+		"note": "In Jonathan's Calibre library; the introductions to the Barmen Declaration and to the natural theology debates read 2026-12-23."
+	},
+	{
+		"id": "burnett-barmen",
+		"kind": "online",
+		"who": "Burnett, Richard",
+		"title": "Jesus Christ Is the Truth, Part 1 (Theology Matters)",
+		"url": "https://theologymatters.com/articles/jesus-christ-is-the-truth/",
+		"expect": "Ansbach",
+		"note": "Theology Matters 26, no. 1 (Winter 2020). Section on the Ansbach Counsel of Althaus and Elert read 2026-12-23. The writer defends Barmen; a Lutheran account by Robert W. Bertram (crossings.org, \"Barmen\") was also read and agrees, but that site refuses the checking script."
+	},
+	{
+		"id": "justin-apology2",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "Second Apology (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0127.htm",
+		"expect": "Second Apology",
+		"note": "Chapter 13 read 2026-12-23."
+	},
+	{
+		"id": "tertullian-apology",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "Apology (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0301.htm",
+		"expect": "Apology",
+		"note": "Chapter 17 read 2026-12-23."
+	},
+	{
+		"id": "jw-trinity",
+		"kind": "online",
+		"who": "Watch Tower Bible and Tract Society (jw.org)",
+		"title": "Is the Trinity Doctrine in the Bible?",
+		"url": "https://www.jw.org/en/bible-teachings/questions/trinity/",
+		"expect": "Trinity",
+		"skipUrlCheck": true,
+		"note": "Jehovah's Witnesses' own statement of their position; read 2026-12-23. Site returns an empty page to the checking script, so the link is not checked automatically."
 	}
 ]
