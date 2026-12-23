@@ -4109,5 +4109,15 @@
 		"url": "https://ccel.org/ccel/schaff/anf05.iv.html",
 		"expect": "Hippolytus",
 		"note": "Epistle 65 (Oxford numbering Ep. 1) read 2026-12-22; no offering for the repose of one who named a cleric guardian."
+	},
+	{
+		"id": "van-dixhoorn-minutes",
+		"kind": "book",
+		"who": "Van Dixhoorn, Chad, ed., with David F. Wright",
+		"title": "The Minutes and Papers of the Westminster Assembly, 1643-1652",
+		"publisher": "Oxford University Press",
+		"year": "2012",
+		"isbn": "9780199206834",
+		"note": "Five volumes. Read 2026-12-22 in a reading-edition PDF of the Oxford text supplied by Jonathan, with the printed page numbers marked; editorial footnotes and apparatus are mostly missing, and Sessions 1-44 and 120-154 do not survive in the manuscript. Passages checked: Introduction chapters 1 and 5, the member biographies, and Session 522 (22 Oct. 1645)."
 	}
 ]
