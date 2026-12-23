@@ -6,7 +6,7 @@ id: "THG-0614"
 
 ## Quick Summary
 
-"The blood of Christians is seed," wrote a sharp-tongued North African around the year 197, and he told the Roman governors that killing Christians only made more of them.[^tertullian-apology] The writer was Tertullian of Carthage (c. 160–c. 225), the first major Christian theologian who is known to have thought and written in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia").[^macculloch-history] He defended Christians against their accusers, attacked teachers he thought false, and found Latin words for the [Trinity](/systematic-theology/trinity/) that the [Western church](https://en.wikipedia.org/wiki/Western_Christianity "Western church on Wikipedia") still uses.[^karkkainen-god][^odcc] He was also severe, and he quarreled with church leaders he considered too lenient. In later life he took up the cause of the Montanists, a prophetic movement that the wider church rejected.[^odcc] He has been called the father of Latin [theology](/systematic-theology/christian-theology/).[^odcc]
+"The blood of Christians is seed," wrote a sharp-tongued North African around the year 197, and he told the Roman governors that killing Christians only made more of them.[^tertullian-apology] The writer was Tertullian of Carthage (c. 160–c. 225), the first major Christian theologian who is known to have thought and written in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia").[^macculloch-history] He defended Christians against their accusers, attacked teachers he thought false, and helped to give the [Western church](https://en.wikipedia.org/wiki/Western_Christianity "Western church on Wikipedia") the Latin words it still uses for the [Trinity](/systematic-theology/trinity/).[^karkkainen-god][^odcc] He was also severe, and he quarreled with church leaders he considered too lenient. In later life he took up the cause of the Montanists, a prophetic movement that the wider church rejected.[^odcc] He has been called the father of Latin [theology](/systematic-theology/christian-theology/).[^odcc]
 
 This article describes his life, his main ideas, and the disputes about him. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -14,11 +14,11 @@ This article describes his life, his main ideas, and the disputes about him. It 
 
 ### Life
 
-**[Carthage](https://en.wikipedia.org/wiki/Ancient_Carthage "Carthage on Wikipedia").** Little is certain about Tertullian's life, and scholars dispute the dates of his works. He grew up as a pagan in Carthage, near modern Tunis, and had a good training in literature and public speaking. He became a Christian before 197. He knew the law, but he was probably not the Roman jurist of the same name.[^odcc] The city was a center of Latin culture, and a Latin-speaking church may have appeared there before one did in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^macculloch-history]
+**Carthage.** Little is certain about Tertullian's life, and scholars dispute the dates of his works. He grew up as a pagan in Carthage, near modern Tunis, and had a good training in literature and public speaking. He became a Christian before 197. He seems to have known some law, but he was probably not the Roman jurist of the same name.[^odcc] The city was a center of Latin culture, and a Latin-speaking church may have appeared there before one did in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^macculloch-history]
 
 **Priest or layman?** [Jerome](https://en.wikipedia.org/wiki/Jerome "Jerome on Wikipedia") says that he became a priest, but other signs suggest that he remained a layman.[^odcc]
 
-**The New Prophecy.** In middle life he came to accept the "New Prophecy," the movement others called [Montanism](https://en.wikipedia.org/wiki/Montanism "Montanism on Wikipedia") after its founder, [Montanus](https://en.wikipedia.org/wiki/Montanus "Montanus on Wikipedia") of Phrygia. It claimed that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) was speaking through new prophets and calling Christians to a stricter life.[^chc1][^odcc] What drew him above all, it seems, was the strictness.[^odcc] Scholars disagree about whether he left the main church. The [Oxford](https://en.wikipedia.org/wiki/Oxford "Oxford on Wikipedia") dictionary says that he joined the Montanist sect. A chapter in *The Cambridge History of Christianity* says that he did not separate from the church in [Africa](https://en.wikipedia.org/wiki/Africa "Africa on Wikipedia").[^odcc][^chc1] He himself wrote of withdrawing from the "carnally-minded," as he called Christians who refused the new prophets.[^tertullian-praxeas]
+**The New Prophecy.** In middle life he came to accept the "New Prophecy," the movement others called [Montanism](https://en.wikipedia.org/wiki/Montanism "Montanism on Wikipedia") after its founder, [Montanus](https://en.wikipedia.org/wiki/Montanus "Montanus on Wikipedia") of [Phrygia](https://en.wikipedia.org/wiki/Phrygia "Phrygia on Wikipedia"). It claimed that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) was speaking through new prophets and calling Christians to a stricter life.[^chc1][^odcc] What drew him above all, it seems, was the strictness.[^odcc] Scholars disagree about whether he left the main church. The Oxford dictionary says that he joined the Montanist sect, and MacCulloch speaks of a break with the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/). A chapter in *The Cambridge History of Christianity* says that he did not separate from the church in Africa.[^odcc][^macculloch-history][^chc1] He himself wrote of withdrawing from the "carnally-minded," as he called Christians who refused the new prophets.[^tertullian-praxeas]
 
 ### Defending Christians
 
@@ -34,7 +34,7 @@ In *The Prescription Against Heretics* he argues that false teachers have no rig
 
 The same book asks, "What indeed has Athens to do with Jerusalem?"[^tertullian-prescription] The line is often quoted to show that he despised philosophy. The truth is less simple. He distrusted it as a source of truth and blamed it for heresy, but he used it freely, above all the ideas of the [Stoics](https://en.wikipedia.org/wiki/Stoicism "Stoics on Wikipedia").[^odcc][^ndt-davie]
 
-Another famous saying, "I believe because it is absurd," is not quite what he wrote. In a book on the flesh of Christ he says of the death of God's Son that "it is by all means to be believed, because it is absurd," and of the resurrection that it "is certain, because it is impossible."[^tertullian-flesh] Scholars point out that he used reason hard in most of his writing.[^ndt-davie] The sentence is a deliberate shock, aimed at people who thought that a real birth and a real death were beneath God.
+Another famous saying, "I believe because it is absurd," is not quite what he wrote. In a book on the flesh of Christ he says of the death of God's Son that "it is by all means to be believed, because it is absurd," and of the resurrection that it "is certain, because it is impossible."[^tertullian-flesh] Scholars point out that he used reason hard in most of his writing.[^ndt-davie] The sentence is a deliberate shock, aimed at people who thought that a real birth and a real death were beneath God.[^tertullian-flesh]
 
 ### Against Marcion
 
@@ -44,7 +44,7 @@ His longest work is *Against Marcion*, in five books. [Marcion](https://en.wikip
 
 Around 213 he wrote against a man he calls Praxeas, who taught that Father and Son were one and the same person. On that view it was the Father who was born and who suffered.[^kelly-ecd] Tertullian's reply is one of the first careful statements of the doctrine of the Trinity. Praxeas, he jokes, did the devil two services at Rome: he drove out the Spirit and "crucified the Father."[^tertullian-praxeas]
 
-His terms became standard in the West. God is one *substantia* (substance) in three *personae* (persons), and he uses the word *trinitas* for the three together.[^karkkainen-god] Father, Son, and Spirit are three "not in substance, but in form," and yet "of one substance."[^tertullian-praxeas] He pictures them as root, tree, and fruit, or as spring, river, and stream.[^tertullian-praxeas]
+His terms became standard in the West. God is one *substantia* (substance) in three *personae* (persons), and he uses the word *trinitas* for the three together.[^karkkainen-god] His is the earliest surviving use of that word for God, though he probably did not invent it.[^macculloch-history] Father, Son, and Spirit are three "not in substance, but in form," and yet "of one substance."[^tertullian-praxeas] He pictures them as root, tree, and fruit, or as spring, river, and stream.[^tertullian-praxeas]
 
 Historians warn against reading later doctrine into his words. He thought of the divine substance as a very fine kind of matter, and he called the Son "a derivation and portion of the whole."[^kelly-ecd][^tertullian-praxeas] Kelly adds that this "portion" was not meant to divide God.[^kelly-ecd]
 
@@ -54,11 +54,11 @@ Tertullian taught that each soul comes from the parents along with the body, a v
 
 ### Customs of the early church
 
-Tertullian is a valuable witness to how Christians lived and worshiped. In *The Chaplet* he describes baptism with three immersions, after which the newly baptized were given milk and honey. He mentions the Eucharist taken before dawn, offerings for the dead on the anniversary of their death, and the sign of the cross traced on the forehead at every turn of the day. He admits that Scripture does not command these things. They rest, he says, on tradition, custom, and faith.[^tertullian-corona]
+Tertullian is a valuable witness to how Christians lived and worshiped. In *The Chaplet* he describes baptism with three immersions, after which the newly baptized were given milk and honey. He mentions the Eucharist taken before dawn, offerings for the dead on the anniversary of their death, and the sign of the cross traced on the forehead at every turn of the day. He admits that Scripture does not command these things. They rest, he says, on tradition, custom, and faith.[^tertullian-chaplet-na]
 
 ### A strict way of life
 
-Tertullian told Christians to keep away from the games and the theater, from work that served idols, and from the army.[^odcc] As he grew older he became stricter. He condemned second marriages even after a husband or wife had died.[^tertullian-monogamy] When a bishop offered forgiveness to people who had committed adultery, he mocked him as a "bishop of bishops."[^tertullian-modesty]
+Tertullian told Christians to keep away from the games and the theater, from work that served idols, and from the army.[^odcc] As he grew older he became stricter. He condemned second marriages even after a husband or wife had died.[^tertullian-monogamy-na] When a bishop offered forgiveness to people who had committed adultery, he mocked him as a "bishop of bishops."[^tertullian-modesty]
 
 His words about women are often quoted against him. In a book on dress he tells women that each of them is an [Eve](https://en.wikipedia.org/wiki/Eve "Eve on Wikipedia") and calls them "the devil's gateway."[^tertullian-apparel]
 
@@ -113,15 +113,15 @@ Tertullian's place in the history of doctrine is secure, and his standing as a p
 - Benedict XVI. [Tertullian](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070530.html). General audience, May 30, 2007. Vatican website.
 - Jerome. [*On Illustrious Men*](https://www.newadvent.org/fathers/2708.htm), chapter 53. New Advent.
 - Tertullian. [*Against Marcion*, book 4](https://www.newadvent.org/fathers/03124.htm). New Advent.
-- Tertullian. [*Against Praxeas*](https://www.newadvent.org/fathers/0317.htm), chapters 1, 2, 8 and 9. New Advent.
+- Tertullian. [*Against Praxeas*](https://www.newadvent.org/fathers/0317.htm), chapters 1, 2, 8, 9, 20 and 22. New Advent.
 - Tertullian. [*Apology*](https://www.newadvent.org/fathers/0301.htm), chapters 1, 39, 40 and 50. New Advent.
 - Tertullian. [*On Baptism*](https://www.newadvent.org/fathers/0321.htm), chapter 18. New Advent.
 - Tertullian. [*On Modesty*](https://www.newadvent.org/fathers/0407.htm), chapter 1. New Advent.
-- Tertullian. [*On Monogamy*](https://ccel.org/ccel/schaff/anf04.iii.html). Christian Classics Ethereal Library.
+- Tertullian. [*On Monogamy*](https://www.newadvent.org/fathers/0406.htm). New Advent.
 - Tertullian. [*On the Apparel of Women*](https://www.newadvent.org/fathers/0402.htm), book 1, chapter 1. New Advent.
-- Tertullian. [*On the Flesh of Christ*](https://www.newadvent.org/fathers/0315.htm), chapter 5. New Advent.
-- Tertullian. [*The Chaplet*](https://ccel.org/ccel/schaff/anf03.iv.html), chapters 3 and 4. Christian Classics Ethereal Library.
-- Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13 and 32. New Advent.
+- Tertullian. [*On the Flesh of Christ*](https://www.newadvent.org/fathers/0315.htm), chapters 4 and 5. New Advent.
+- Tertullian. [*The Chaplet*](https://www.newadvent.org/fathers/0304.htm), chapters 3 and 4. New Advent.
+- Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
 - Tertullian. [*To Scapula*](https://www.newadvent.org/fathers/0305.htm), chapter 2. New Advent.
 
 **Translation used**
@@ -133,16 +133,16 @@ Tertullian's place in the history of doctrine is secure, and his standing as a p
 [^karkkainen-god]: Kärkkäinen, Veli-Matti. *The Doctrine of God: A Global Introduction*. Grand Rapids: Baker Academic, 2004.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge: Cambridge University Press, 2006.
-[^tertullian-praxeas]: Tertullian. [*Against Praxeas*](https://www.newadvent.org/fathers/0317.htm), chapters 1, 2, 8 and 9. New Advent.
+[^tertullian-praxeas]: Tertullian. [*Against Praxeas*](https://www.newadvent.org/fathers/0317.htm), chapters 1, 2, 8, 9, 20 and 22. New Advent.
 [^tertullian-scapula]: Tertullian. [*To Scapula*](https://www.newadvent.org/fathers/0305.htm), chapter 2. New Advent.
-[^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13 and 32. New Advent.
+[^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
-[^tertullian-flesh]: Tertullian. [*On the Flesh of Christ*](https://www.newadvent.org/fathers/0315.htm), chapter 5. New Advent.
+[^tertullian-flesh]: Tertullian. [*On the Flesh of Christ*](https://www.newadvent.org/fathers/0315.htm), chapters 4 and 5. New Advent.
 [^tertullian-marcion4]: Tertullian. [*Against Marcion*, book 4](https://www.newadvent.org/fathers/03124.htm). New Advent.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^tertullian-baptism]: Tertullian. [*On Baptism*](https://www.newadvent.org/fathers/0321.htm), chapter 18. New Advent.
-[^tertullian-corona]: Tertullian. [*The Chaplet*](https://ccel.org/ccel/schaff/anf03.iv.html), chapters 3 and 4. Christian Classics Ethereal Library.
-[^tertullian-monogamy]: Tertullian. [*On Monogamy*](https://ccel.org/ccel/schaff/anf04.iii.html). Christian Classics Ethereal Library.
+[^tertullian-chaplet-na]: Tertullian. [*The Chaplet*](https://www.newadvent.org/fathers/0304.htm), chapters 3 and 4. New Advent.
+[^tertullian-monogamy-na]: Tertullian. [*On Monogamy*](https://www.newadvent.org/fathers/0406.htm). New Advent.
 [^tertullian-modesty]: Tertullian. [*On Modesty*](https://www.newadvent.org/fathers/0407.htm), chapter 1. New Advent.
 [^tertullian-apparel]: Tertullian. [*On the Apparel of Women*](https://www.newadvent.org/fathers/0402.htm), book 1, chapter 1. New Advent.
 [^jerome-illustrious]: Jerome. [*On Illustrious Men*](https://www.newadvent.org/fathers/2708.htm), chapter 53. New Advent.

@@ -6971,7 +6971,7 @@
 		"who": "Schaff, Philip",
 		"title": "The Creeds of Christendom, vol. 1, section 80: The Elizabethan Articles (Christian Classics Ethereal Library)",
 		"url": "https://ccel.org/ccel/schaff/creeds1.ix.vi.v.html",
-		"expect": "Eleven Articles, taken in part",
+		"expect": "taken in part from those of 1553",
 		"note": "Public-domain work of 1877. Section read. Read 2026-12-23."
 	},
 	{
@@ -7016,7 +7016,7 @@
 		"who": "Tertullian",
 		"title": "To Scapula (New Advent)",
 		"url": "https://www.newadvent.org/fathers/0305.htm",
-		"expect": "fundamental human right",
+		"expect": "it is a fundamental",
 		"note": "Chapter 2 read. Read 2026-12-23."
 	},
 	{
@@ -7052,7 +7052,7 @@
 		"who": "Tertullian",
 		"title": "On Modesty (New Advent)",
 		"url": "https://www.newadvent.org/fathers/0407.htm",
-		"expect": "the bishop of bishops",
+		"expect": "a peremptory one too",
 		"note": "Chapters 1 and 21 read in part. Read 2026-12-23."
 	},
 	{
@@ -7088,7 +7088,25 @@
 		"who": "Irenaeus of Lyon",
 		"title": "Against Heresies, book 1, chapter 27 (New Advent)",
 		"url": "https://www.newadvent.org/fathers/0103127.htm",
-		"expect": "mutilates the Gospel",
+		"expect": "he mutilates the",
 		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-chaplet-na",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "The Chaplet, or De Corona (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0304.htm",
+		"expect": "we trace upon the forehead the sign",
+		"note": "Chapters 3 and 4 read. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-monogamy-na",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On Monogamy (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0406.htm",
+		"expect": "second marriage",
+		"note": "Read in part. Read 2026-12-23."
 	}
 ]

@@ -45,7 +45,7 @@
  "Baptist": [
   "/denominations-and-traditions/baptist-traditions/",
   "\\s+(?:Traditions|World Alliance|War\\b)",
-  null
+  "John the $"
  ],
  "Methodists": [
   "/denominations-and-traditions/wesleyan-and-methodist-traditions/",
