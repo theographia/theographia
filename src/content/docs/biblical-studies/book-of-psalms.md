@@ -6,9 +6,9 @@ id: "THG-0393"
 
 ## Quick Summary
 
-"How long, O LORD? Will You forget me forever?" (Psalm 13:1, BSB). "The LORD is my shepherd; I shall not want" (Psalm 23:1, BSB). Both lines come from the same book of the Bible. The Book of Psalms holds 150 songs and prayers, and there is hardly a human feeling that does not appear somewhere in it. John Calvin called it an anatomy of all the parts of the soul.[^calvin-psalms-preface]
+"How long, O LORD? Will You forget me forever?" (Psalm 13:1, BSB). "The LORD is my shepherd; I shall not want" (Psalm 23:1, BSB). Both lines come from the same book of [the Bible](/systematic-theology/scripture-and-its-authority/). The Book of Psalms holds 150 songs and prayers, and there is hardly a human feeling that does not appear somewhere in it. [John Calvin](/historical-figures-and-councils/john-calvin/) called it an anatomy of all the parts of [the soul](/systematic-theology/theological-anthropology/).[^calvin-psalms-preface]
 
-Most of the Bible is presented as God's word to people. Most of the psalms are people speaking to God. Jews and Christians have used them in worship ever since. This article describes what the psalms are, who may have written them, how the book took shape, and how it has been read. It builds on [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/).
+Most of the Bible is presented as God's word to people. Most of the psalms are people speaking to [God](/systematic-theology/doctrine-of-god/). Jews and Christians have used them in worship ever since. This article describes what the psalms are, who may have written them, how the book took shape, and how it has been read. It builds on [Old Testament Poetry and Wisdom](/biblical-studies/old-testament-poetry-and-wisdom/).
 
 ## Core Concepts
 
@@ -26,7 +26,7 @@ Early in the twentieth century the German scholar Hermann Gunkel sorted the psal
 - **Songs of trust.** Psalm 23 is the best known.
 - **Royal psalms.** These are about the king, such as Psalm 2 or the wedding song in Psalm 45.
 - **Wisdom psalms.** These teach how to live. Psalm 1 sets the good person beside the wicked.
-- **Penitential psalms.** These ask for forgiveness. Psalm 51 is the great example, and the church later chose a group of seven.
+- **Penitential psalms.** These ask for forgiveness. Psalm 51 is the great example, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) later chose a group of seven.
 
 ### Poetry
 
@@ -40,7 +40,7 @@ A total of 116 psalms have a title.[^longman-psalms] In most Hebrew Bibles it is
 
 ### Five books
 
-The Psalter is divided into five parts: Psalms 1-41, 42-72, 73-89, 90-106, and 107-150. Each ends with words of praise. Many think that the five parts were meant to match the five books of the Torah.[^odcc][^goldingay-psalms] Psalms 1 and 2 open the whole, with a blessing on the one who loves God's law and a song about God's anointed king. Psalms 146-150 close it with one hallelujah after another.
+The Psalter is divided into five parts: Psalms 1-41, 42-72, 73-89, 90-106, and 107-150. Each ends with words of praise. Many think that the five parts were meant to match the five books of the [Torah](/biblical-studies/pentateuch-torah/).[^odcc][^goldingay-psalms] Psalms 1 and 2 open the whole, with a blessing on the one who loves God's law and a song about God's anointed king. Psalms 146-150 close it with one hallelujah after another.
 
 > Let everything that has breath praise the LORD! Hallelujah!
 >
@@ -48,13 +48,13 @@ The Psalter is divided into five parts: Psalms 1-41, 42-72, 73-89, 90-106, and 1
 
 ### Two ways of counting
 
-The Greek Old Testament joins and divides a few psalms differently from the Hebrew. For most of the book its numbers are therefore one lower.[^odcc] The Lord is "my shepherd" in Psalm 23 in Hebrew and in most modern Bibles, but in Psalm 22 in the Greek and the older Latin. Orthodox Bibles, and older Catholic ones, follow the Greek numbers. The Greek also has a Psalm 151, which calls itself "outside the number."[^declaisse-psalms]
+The Greek [Old Testament](/biblical-studies/old-testament-hebrew-bible/) joins and divides a few psalms differently from the Hebrew. For most of the book its numbers are therefore one lower.[^odcc] The Lord is "my shepherd" in Psalm 23 in Hebrew and in most modern Bibles, but in Psalm 22 in the Greek and the older Latin. [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) Bibles, and older [Catholic](/denominations-and-traditions/catholic-church-catholicism/) ones, follow the Greek numbers. The Greek also has a Psalm 151, which calls itself "outside the number."[^declaisse-psalms]
 
 ## Historical Context
 
 ### Did David write the psalms?
 
-Almost half the psalms have David's name in the title. Others name Asaph, the sons of Korah, Solomon, and Moses.[^longman-psalms] The Bible remembers David as a musician, and for many centuries most Jews and Christians spoke of him as the author of the book. Jerome was already opposed to the idea that he wrote all of it.[^odcc]
+Almost half the psalms have David's name in the title. Others name Asaph, the sons of Korah, Solomon, and [Moses](/historical-figures-and-councils/moses/).[^longman-psalms] The Bible remembers David as a musician, and for many centuries most Jews and Christians spoke of him as the author of the book. [Jerome](/historical-figures-and-councils/jerome/) was already opposed to the idea that he wrote all of it.[^odcc]
 
 The Hebrew phrase in the titles, *ledavid*, can mean "by David." It can also mean "for David," "about David," or "in the tradition of David."[^longman-psalms]
 
@@ -62,7 +62,7 @@ The Hebrew phrase in the titles, *ledavid*, can mean "by David." It can also mea
 - **Honored name.** Alter holds that there is no reliable historical basis for David's authorship. In the ancient world it was usual to connect new works with famous names of the past.[^alter-psalms]
 - **Open question.** N. T. Wright, whom Longman quotes, says that one can prove neither that any psalm comes from David nor that none does.[^longman-psalms]
 
-Christians have often pointed to the words of Jesus, who speaks of David as the author of Psalm 110 (Mark 12:35-37). John Goldingay, an evangelical scholar, answers that Jesus was speaking as people commonly spoke, and that he names David as author of only that one psalm.[^goldingay-psalms]
+Christians have often pointed to the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), who speaks of David as the author of Psalm 110 (Mark 12:35-37). John Goldingay, an evangelical scholar, answers that Jesus was speaking as people commonly spoke, and that he names David as author of only that one psalm.[^goldingay-psalms]
 
 ### How old are they?
 
@@ -76,13 +76,13 @@ Since the 1980s many scholars have looked for a plan in the order of the psalms.
 
 Many psalms were made for worship. They mention processions, sacrifices, choirs, and pilgrims climbing to Jerusalem. The book has been called the hymnbook of the Second Temple.[^odcc] Others may have been private poems first.[^alter-psalms]
 
-After the Temple was destroyed in AD 70 the psalms remained at the center of Jewish prayer. The Mishnah lists the psalm that the Levites sang in the Temple on each day of the week, and the same seven are still said.[^je-psalms] Psalms 113-118, the *Hallel*, are said on the great festivals.
+After the Temple was destroyed in AD 70 the psalms remained at the center of Jewish prayer. According to the Talmud, the Levites sang a set psalm in the Temple on each day of the week. The same seven are still said.[^je-psalms] Psalms 113-118, the *Hallel*, are said on the great festivals.
 
 ### In the New Testament and the church
 
-The New Testament quotes the Psalms again and again. On the cross Jesus cries out in the words of Psalm 22, "My God, my God, why have You forsaken me?" (Psalm 22:1, BSB). The first Christians read Psalm 110 as a prophecy of his place at God's side: "The LORD said to my Lord: 'Sit at My right hand'" (Psalm 110:1, BSB).
+The [New Testament](/biblical-studies/new-testament/) quotes the Psalms again and again. On [the cross](/systematic-theology/atonement/) Jesus cries out in the words of Psalm 22, "My God, my God, why have You forsaken me?" (Psalm 22:1, BSB). The first Christians read Psalm 110 as a prophecy of his place at God's side: "The LORD said to my Lord: 'Sit at My right hand'" (Psalm 110:1, BSB).
 
-Christians went on to pray the whole book. The Rule of Benedict, in the sixth century, told monks to say all 150 psalms every week.[^benedict-rule] In Orthodox monasteries too the Psalter is read through each week. At the Reformation, Calvin's Geneva sang the psalms in verse, and Reformed churches carried them to Scotland and New England. Luther turned Psalm 46 into the hymn "A Mighty Fortress Is Our God." For a long time many of these churches sang nothing else.
+Christians went on to pray the whole book. The Rule of Benedict, in the sixth century, told monks to say all 150 psalms every week.[^benedict-rule] In Orthodox monasteries too the Psalter is read through each week. At [the Reformation](/church-history/protestant-reformation/), Calvin's Geneva sang the psalms in verse, and [Reformed churches](/denominations-and-traditions/reformed-christianity/) carried them to Scotland and New England. [Luther](/historical-figures-and-councils/martin-luther/) turned Psalm 46 into the hymn "A Mighty Fortress Is Our God." For a long time many of these churches sang nothing else.
 
 ## Key Scripture References
 

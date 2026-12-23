@@ -6,9 +6,9 @@ id: "THG-0397"
 
 ## Quick Summary
 
-The Book of Isaiah begins with a city under judgment and ends with a new heaven and a new earth. In between are some of the best-known words in the Bible: swords beaten into plowshares, a child called Immanuel, "Comfort, comfort My people," and a servant who is "pierced for our transgressions."
+The Book of [Isaiah](/historical-figures-and-councils/isaiah/) begins with a city under judgment and ends with a new heaven and a new earth. In between are some of the best-known words in [the Bible](/systematic-theology/scripture-and-its-authority/): swords beaten into plowshares, a child called Immanuel, "Comfort, comfort My people," and a servant who is "pierced for our transgressions."
 
-It is the first of the great books of the prophets, with sixty-six chapters. It carries the name of Isaiah, who lived in Jerusalem in the eighth century BC, but much of it speaks to people who lived two centuries later. This article describes what is in the book, what it teaches, how scholars think it was written, and how it has been read. It builds on [Old Testament Prophets](/biblical-studies/old-testament-prophets/). For the life of the prophet, see [Isaiah](/historical-figures-and-councils/isaiah/).
+It is the first of the great books of [the prophets](/biblical-studies/old-testament-prophets/), with sixty-six chapters. It carries the name of Isaiah, who lived in Jerusalem in the eighth century BC, but much of it speaks to people who lived two centuries later. This article describes what is in the book, what it teaches, how scholars think it was written, and how it has been read. It builds on [Old Testament](/biblical-studies/old-testament-hebrew-bible/) Prophets. For the life of the prophet, see [Isaiah](/historical-figures-and-councils/isaiah/).
 
 ## Core Concepts
 
@@ -17,7 +17,7 @@ It is the first of the great books of the prophets, with sixty-six chapters. It 
 Readers divide it in various ways. Most agree on the main joints.[^mcconville-isaiah]
 
 - **Chapters 1-12.** Warnings to Judah and Jerusalem, Isaiah's vision of God, the sign of Immanuel, and hopes for a just king. A song of thanks closes the section.
-- **Chapters 13-27.** Words about other nations, from Babylon to Egypt. Chapters 24-27 look to the whole earth, and to a feast where God will "swallow up" death.
+- **Chapters 13-27.** Words about other nations, from Babylon to Egypt. Chapters 24-27 look to the whole earth, and to a feast where [God](/systematic-theology/doctrine-of-god/) will "swallow up" death.
 - **Chapters 28-35.** A series of woes on those who trust in Egypt and not in God. The section ends with a desert in flower.
 - **Chapters 36-39.** Stories of King Hezekiah and the Assyrian attack in 701 BC, nearly the same as those in 2 Kings. The last chapter warns that Babylon will one day carry off everything.
 - **Chapters 40-55.** Comfort for exiles in Babylon. God is about to bring them home.
@@ -49,7 +49,7 @@ The return from Babylon is described as a second exodus, with a road through the
 
 ### Zion and the nations
 
-Jerusalem, or Zion, is almost a character in the story. She is a faithless city, a mourning widow, and at last a mother with more children than she can count. The nations are judged, but they also stream to Zion to learn God's ways (Isaiah 2:2-4). Foreigners and eunuchs who hold to the covenant are welcomed into God's house (Isaiah 56:1-8).
+Jerusalem, or Zion, is almost a character in the story. She is a faithless city, a mourning widow, and at last a mother with more children than she can count. The nations are judged, but they also stream to Zion to learn God's ways (Isaiah 2:2-4). Foreigners and eunuchs who hold to the [covenant](/biblical-studies/covenant-in-the-bible/) are welcomed into God's house (Isaiah 56:1-8).
 
 ### God's agents
 
@@ -57,17 +57,17 @@ Abernethy notes that a different helper of God stands out in each main part of t
 
 - **A king** from David's family brings justice: "a shoot will spring up from the stump of Jesse" (Isaiah 11:1, BSB).
 - **A servant** suffers and becomes "a light for the nations" (Isaiah 49:6, BSB).
-- **A messenger** is anointed by the Spirit "to preach good news to the poor" (Isaiah 61:1, BSB).
+- **A messenger** is anointed by [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) "to preach good news to the poor" (Isaiah 61:1, BSB).
 
 ### Who is the servant?
 
 In 1892 the German scholar Bernhard Duhm marked out four poems about the servant of the Lord: Isaiah 42:1-4, 49:1-6, 50:4-9, and 52:13-53:12. He thought that another writer had made them. Most scholars now read them as part of the chapters around them, but the name "Servant Songs" has stayed.[^mcconville-isaiah][^odcc]
 
-The book itself calls Israel God's servant (Isaiah 41:8). Yet in 49:6 the servant has a task *for* Israel, and in chapter 53 he suffers for the sins of others. Several answers have been given.
+The book itself calls Israel God's servant (Isaiah 41:8). Yet in 49:6 the servant has a task *for* Israel, and in chapter 53 he suffers for the [sins](/systematic-theology/sin/) of others. Several answers have been given.
 
 - **The people of Israel**, or the faithful part of it. Rashi and Ibn Ezra, the great medieval Jewish commentators, read chapter 53 in this way, though Ibn Ezra knew of others who saw the Messiah in it.[^hb-isaiah-52-13]
 - **One person of the time**, such as the prophet himself.
-- **The Messiah.** The New Testament sees Jesus in the servant, and most Christians have followed it. Oswalt argues that no description of Israel or of a prophet fits chapter 53.[^oswalt-isaiah-2]
+- **The Messiah.** The [New Testament](/biblical-studies/new-testament/) sees [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the servant, and most Christians have followed it. Oswalt argues that no description of Israel or of a prophet fits chapter 53.[^oswalt-isaiah-2]
 
 Some readers combine these. They see the servant as Israel's calling, which one person at last fulfills.
 
@@ -91,7 +91,7 @@ For most of its history the book was taken to be the work of one prophet. Around
 - **The reasons for one author.** The book names no other prophet. The same titles and themes run through it. The New Testament quotes both halves as Isaiah's (John 12:38-41). And the book itself says that God, unlike the idols, tells the future in advance.[^oswalt-isaiah-2]
 - **A long growth.** Since the 1970s many scholars have moved away from the picture of three separate books. They think that Isaiah's words were kept, added to, and arranged over centuries by people who wanted the whole to be read together.[^mcconville-isaiah][^oswalt-isaiah-2] H. G. M. Williamson describes some of the limits of the three-part division.[^bo-how-many-isaiahs]
 
-Most critical scholars, Jewish and Christian, hold some form of the last view. Many evangelical scholars, and some Catholic and Jewish ones, defend a single author.
+Most critical scholars, Jewish and Christian, hold some form of the last view. Many evangelical scholars, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Jewish ones, defend a single author.
 
 ### The text
 
@@ -103,9 +103,9 @@ The old Greek translation is much freer. The New Testament often quotes Isaiah f
 
 Ben Witherington counts more than four hundred quotations of Isaiah and echoes of it in the New Testament.[^witherington-isaiah]
 
-- All four Gospels open the work of John the Baptist with the voice in the wilderness (Isaiah 40:3).
+- All [four Gospels](/biblical-studies/the-four-gospels/) open the work of John the Baptist with the voice in the wilderness (Isaiah 40:3).
 - In the synagogue at Nazareth Jesus reads from Isaiah 61 and says that it has come true that day (Luke 4:16-21).
-- Paul turns to Isaiah to explain why many in Israel did not believe, and why Gentiles did (Romans 9-11).
+- [Paul](/historical-figures-and-councils/paul-the-apostle/) turns to Isaiah to explain why many in Israel did not believe, and why Gentiles did (Romans 9-11).
 - Revelation takes from it the new heaven and the new earth (Revelation 21:1).
 
 Because of all this it has been called the "Fifth Gospel."[^mcconville-isaiah]

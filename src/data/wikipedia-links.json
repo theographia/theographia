@@ -2590,7 +2590,7 @@
  "Immanuel Kant": {
   "title": "Immanuel Kant",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "imperialism": {
   "title": "Imperialism",
@@ -5780,7 +5780,7 @@
  "University of Wittenberg": {
   "title": "Martin Luther University Halle-Wittenberg",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "urbanization": {
   "title": "Urbanization",
@@ -10054,6 +10054,124 @@
  },
  "Uzziah": {
   "title": "Uzziah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Goldingay": {
+  "title": "John Goldingay",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Asaph": {
+  "title": "Asaph (biblical figure)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "sons of Korah": {
+  "title": "Korahites",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hegel": {
+  "title": "Georg Wilhelm Friedrich Hegel",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Kant": {
+  "title": "Immanuel Kant",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Breslau": {
+  "title": "Wrocław",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Prussian army": {
+  "title": "Prussian Army",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "University of Halle": {
+  "title": "Martin Luther University Halle-Wittenberg",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Halle": {
+  "title": "Halle (Saale)",
+  "priority": 1,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Charité": {
+  "title": "Charité",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Friedrich Schlegel": {
+  "title": "Friedrich Schlegel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ludwig Feuerbach": {
+  "title": "Ludwig Feuerbach",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Albrecht Ritschl": {
+  "title": "Albrecht Ritschl",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Roger Olson": {
+  "title": "Roger E. Olson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Oswalt": {
+  "title": "John N. Oswalt",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "H. G. M. Williamson": {
+  "title": "Hugh G. M. Williamson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "A Mighty Fortress Is Our God": {
+  "title": "A Mighty Fortress Is Our God",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bathsheba": {
+  "title": "Bathsheba",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Psalm 137": {
+  "title": "Psalm 137",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Psalm 119": {
+  "title": "Psalm 119",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Psalm 51": {
+  "title": "Psalm 51",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Psalm 110": {
+  "title": "Psalm 110",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Psalm 46": {
+  "title": "Psalm 46",
   "priority": 1,
   "checked": "2026-12-23"
  }
