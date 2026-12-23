@@ -3869,5 +3869,245 @@
 		"url": "https://www.pewresearch.org/religion/2011/12/19/global-christianity-traditions/",
 		"expect": "801 million Protestants",
 		"note": "2010 estimates; counts Anglicans and independent churches as Protestants. Read online 2026-12-22."
+	},
+	{
+		"id": "williams-arius",
+		"kind": "book",
+		"who": "Williams, Rowan",
+		"title": "Arius: Heresy and Tradition",
+		"publisher": "Eerdmans",
+		"year": "2002",
+		"isbn": "9780802849694",
+		"note": "Revised edition (first published 1987 by Darton, Longman and Todd; second edition SCM Press 2001; this US edition Eerdmans 2002, from the copyright page of the epub in Jonathan's Calibre library). Includes the appendix 'Arius since 1987'. Title confirmed from the book's own bibliography; the epub cover is an image. Read 2026-12-22: introduction, Part I chapters B.1-B.3 and C, appendix."
+	},
+	{
+		"id": "anatolios-nicaea",
+		"kind": "book",
+		"who": "Anatolios, Khaled",
+		"title": "Retrieving Nicaea: The Development and Meaning of Trinitarian Doctrine",
+		"publisher": "Baker Academic",
+		"year": "2011",
+		"isbn": "9781441231956",
+		"note": "ISBN is that printed on the copyright page of the ebook edition in Jonathan's Calibre library; the print ISBN is not shown there. Read 2026-12-22: chapter 1 (narrative of 325-381, Nicaea and Constantinople creeds, categorizations) and the Arius section of chapter 2."
+	},
+	{
+		"id": "athanasius-synodis",
+		"kind": "online",
+		"who": "Athanasius of Alexandria",
+		"title": "On the Councils of Ariminum and Seleucia (De Synodis) (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf204.xxii.html",
+		"expect": "Athanasius: Select Works and Letters",
+		"note": "Public-domain English translation (1892). Section 16 gives the letter of Arius and his supporters to Alexander; wording checked in the Christian Open Library copy. The page check proves only that the volume page loads."
+	},
+	{
+		"id": "alexander-epistles",
+		"kind": "online",
+		"who": "Alexander of Alexandria",
+		"title": "Epistles on the Arian Heresy and the Deposition of Arius (Ante-Nicene Fathers, vol. 6; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/anf06.x.html",
+		"expect": "Dionysius the Great",
+		"note": "Public-domain English translation (1886). Quoted wording checked in the Christian Open Library copy (passages P69600021, P69600028-31). The page check proves only that the volume page loads."
+	},
+	{
+		"id": "directory-1644",
+		"kind": "online",
+		"who": "Westminster Assembly",
+		"title": "A Directory for the Publique Worship of God (London, 1644; scan of the printed Directory with the ordinance of Parliament, Internet Archive)",
+		"url": "https://archive.org/details/bim_early-english-books-1641-1700_a-directory-for-the-publ_1644",
+		"expect": "directory for the publique worship of God",
+		"note": "Primary text; EEBO-TCP transcription at quod.lib.umich.edu returns 403 to scripts, so the Internet Archive scan page is registered. Printed ordinance dated 3 January 1644 (old style = 1645). Read 2026-12-22 for the Westminster Assembly article."
+	},
+	{
+		"id": "scotland-acts-1843",
+		"kind": "online",
+		"who": "Church of Scotland",
+		"title": "Acts of the General Assembly of the Church of Scotland, 1638-1842 (Edinburgh, 1843; Internet Archive)",
+		"url": "https://archive.org/details/actsofgeneralass00chur",
+		"expect": "Acts of the General Assembly of the Church of Scotland",
+		"note": "Act of 3 February 1645 approving the Directory read via Christian Open Library (OCR). Read 2026-12-22 for the Westminster Assembly article."
+	},
+	{
+		"id": "opc-wcf-proofs",
+		"kind": "online",
+		"who": "Orthodox Presbyterian Church",
+		"title": "The Confession of Faith, with Scripture proofs (PDF)",
+		"url": "https://opc.org/documents/CFLayout.pdf",
+		"note": "PDF; the proof texts printed are those of the American-revised text. Used only for proof texts to chs. 30 and 31 and 23.1, which the American revision did not change. Read 2026-12-22 for the Westminster Assembly article. PDF: the checker confirms only that it loads."
+	},
+	{
+		"id": "opc-standards",
+		"kind": "online",
+		"who": "Orthodox Presbyterian Church",
+		"title": "Confession and Catechisms",
+		"url": "https://opc.org/confessions.html",
+		"expect": "sincerely receive and adopt",
+		"note": "Read 2026-12-22 for the Westminster Assembly article."
+	},
+	{
+		"id": "pca-wcf",
+		"kind": "online",
+		"who": "Presbyterian Church in America, Administrative Committee",
+		"title": "Westminster Confession of Faith",
+		"url": "https://www.pcaac.org/bco/westminster-confession/",
+		"expect": "sincerely receive and adopt",
+		"note": "Read 2026-12-22 for the Westminster Assembly article."
+	},
+	{
+		"id": "pcusa-boc2016",
+		"kind": "online",
+		"who": "Presbyterian Church (U.S.A.)",
+		"title": "The Constitution of the Presbyterian Church (U.S.A.), Part I: Book of Confessions (2016)",
+		"url": "https://pcusa.org/sites/default/files/boc2016.pdf",
+		"note": "PDF, 2016 edition; contents list the Westminster Confession, Shorter and Larger Catechisms. Read 2026-12-22 for the Westminster Assembly article. PDF: the checker confirms only that it loads."
+	},
+	{
+		"id": "bruce-galatians",
+		"kind": "book",
+		"who": "Bruce, F. F.",
+		"title": "The Epistle to the Galatians: A Commentary on the Greek Text",
+		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"year": "1982",
+		"isbn": "9780802823878",
+		"note": "New International Greek Testament Commentary. Year and ISBN NOT on the epub text read (no copyright page); 1982 is from memory, lead to verify. Edition details confirmed in the Open Library catalog; read in the Drive epub."
+	},
+	{
+		"id": "dunn-galatians",
+		"kind": "book",
+		"who": "Dunn, James D. G.",
+		"title": "The Theology of Paul's Letter to the Galatians",
+		"publisher": "Cambridge University Press",
+		"year": "1993",
+		"isbn": "9780521351270",
+		"note": "New Testament Theology series. Copyright page of the epub read; ISBN-13 is the hardback."
+	},
+	{
+		"id": "schreiner-galatians",
+		"kind": "book",
+		"who": "Schreiner, Thomas R.",
+		"title": "Galatians",
+		"publisher": "Zondervan",
+		"year": "2010",
+		"isbn": "9780310243724",
+		"note": "Zondervan Exegetical Commentary on the New Testament. Copyright page read; ISBN is the printed hardcover (ePub 2016: 9780310492160)."
+	},
+	{
+		"id": "luther-galatians",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "A Commentary on St. Paul's Epistle to the Galatians (Middleton ed., 1810)",
+		"url": "https://archive.org/details/commentaryonstpa00luthuoft",
+		"expect": "Galatians",
+		"note": "Internet Archive scan copied by the Christian Open Library; wording of the 'article of justification' passage checked there on 2026-12-22."
+	},
+	{
+		"id": "bauckham-revelation",
+		"kind": "book",
+		"who": "Bauckham, Richard",
+		"title": "The Theology of the Book of Revelation",
+		"publisher": "Cambridge University Press",
+		"year": "1993",
+		"isbn": "9780521356916",
+		"note": "New Testament Theology series. Read in the 20th printing (2013), paperback ISBN 978-0-521-35691-6; hardback 978-0-521-35610-7. Read: chapters on prophecy/letter/apocalypse, the seven messages, Rome, Lamb, millennium, new Jerusalem."
+	},
+	{
+		"id": "beale-revelation",
+		"kind": "book",
+		"who": "Beale, G. K., with David H. Campbell",
+		"title": "Revelation: A Shorter Commentary",
+		"publisher": "Wm. B. Eerdmans Publishing Company",
+		"year": "2015",
+		"isbn": "9780802866219",
+		"note": "Read the Introduction (authorship, date, genre, four interpretive approaches) and the commentary on 20:1-6."
+	},
+	{
+		"id": "irenaeus-adv-haer-5",
+		"kind": "online",
+		"who": "Irenaeus of Lyon",
+		"title": "Against Heresies, book 5 (Ante-Nicene Fathers, vol. 1; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/anf01.ix.html",
+		"expect": "Irenaeus",
+		"note": "Public-domain English translation (1885). Book 5, chapter 30, section 3 wording ('no very long time since, but almost in our day, towards the end of Domitian's reign') checked with the Christian Open Library on 2026-12-22. Same URL as irenaeus-adv-haer; this entry covers book 5."
+	},
+	{
+		"id": "eusebius-church-history",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History (Nicene and Post-Nicene Fathers, series 2, vol. 1; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iii.html",
+		"expect": "Eusebius",
+		"note": "Public-domain English translation (1890). Book 3 chapters 18 and 39 and book 7 chapter 25 read through the Christian Open Library on 2026-12-22. CCEL pages are shells; confirm the expect string on the live page."
+	},
+	{
+		"id": "catholic-resources-revelation",
+		"kind": "online",
+		"who": "Just, Felix",
+		"title": "Lectionary readings from the Book of Revelation",
+		"url": "https://catholic-resources.org/Lectionary/Overview-Revelation.htm",
+		"expect": "Lectionary Readings from the Book of Revelation",
+		"note": "Page loaded (HTTP 200) and read 2026-12-22: Sunday readings, 87 to 90 percent never read at Sunday Mass."
+	},
+	{
+		"id": "cathen-purgatory",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Purgatory",
+		"url": "https://www.newadvent.org/cathen/12575a.htm",
+		"expect": "CATHOLIC ENCYCLOPEDIA: Purgatory",
+		"note": "Public-domain encyclopedia of 1907-12 (Catholic apologetic); use for the Catholic reading of the Fathers and for councils, not for historians' judgements. Read 2026-12-22."
+	},
+	{
+		"id": "walls-hhp",
+		"kind": "book",
+		"who": "Walls, Jerry L.",
+		"title": "Heaven, Hell, and Purgatory: Rethinking the Things That Matter Most",
+		"publisher": "Brazos Press",
+		"year": "2015",
+		"isbn": "9781587433566",
+		"note": "Copyright page of the epub read 2026-12-22 (2015, ISBN 978-1-4412-2257-2). Chapter 4 read."
+	},
+	{
+		"id": "schaff-creeds2",
+		"kind": "online",
+		"who": "Schaff, Philip, ed.",
+		"title": "The Creeds of Christendom, vol. 2 (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/creeds2.html",
+		"expect": "Creeds of Christendom",
+		"note": "Trent session 6 canon 30 and session 25 decree on purgatory, English text, read via the Christian Open Library copy of CCEL (Schaff, vol. 2, pp. 117, 198-199). Nineteenth-century collection; use for the texts only."
+	},
+	{
+		"id": "luther-smalcald",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Smalcald Articles (trans. F. Bente and W. H. T. Dau, 1921; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/luther/smalcald",
+		"expect": "Smalcald Articles",
+		"note": "Part II, article II (Of the Mass), on purgatory; dated 1537 on the text's title page. Read 2026-12-22."
+	},
+	{
+		"id": "tertullian-monogamy",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "On Monogamy (Ante-Nicene Fathers, vol. 4; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/anf04.iii.html",
+		"expect": "Tertullian, Part Fourth",
+		"note": "Chapter 10 read 2026-12-22 (widow prays for her husband's soul)."
+	},
+	{
+		"id": "tertullian-corona",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "The Chaplet, or De Corona (Ante-Nicene Fathers, vol. 3; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/anf03.iv.html",
+		"expect": "Its Founder, Tertullian",
+		"note": "Chapter 3 read 2026-12-22 (offerings for the dead on the anniversary)."
+	},
+	{
+		"id": "cyprian-epistles",
+		"kind": "online",
+		"who": "Cyprian",
+		"title": "Epistles (Ante-Nicene Fathers, vol. 5; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/anf05.iv.html",
+		"expect": "Hippolytus",
+		"note": "Epistle 65 (Oxford numbering Ep. 1) read 2026-12-22; no offering for the repose of one who named a cleric guardian."
 	}
 ]
