@@ -37,6 +37,9 @@
  "Act of Uniformity": {
   "title": "Act of Uniformity 1662",
   "priority": 1,
+  "by_article": {
+   "english-reformation": "Act of Uniformity 1558"
+  },
   "checked": "2026-12-22"
  },
  "Adolf von Harnack": {
@@ -195,7 +198,10 @@
   "title": "Anthropology",
   "priority": 1,
   "checked": "2026-12-22",
-  "before": "(?:[Tt]heological|[Cc]hristian) $"
+  "before": "(?:[Tt]heological|[Cc]hristian) $",
+  "by_article": {
+   "theological-anthropology": ""
+  }
  },
  "Antioch": {
   "title": "Antioch",

@@ -4266,5 +4266,205 @@
 		"expect": "war",
 		"skipUrlCheck": true,
 		"note": "Jehovah's Witnesses' own statement of their position; read 2026-12-22. Site returns an empty page to the checking script, so the link is not checked automatically."
+	},
+	{
+		"id": "cathen-trent",
+		"kind": "online",
+		"who": "Kirsch, J. P.",
+		"title": "Council of Trent (The Catholic Encyclopedia, vol. 15, 1912)",
+		"url": "https://www.newadvent.org/cathen/15030c.htm",
+		"expect": "Trent",
+		"note": "Public-domain encyclopedia of 1912 (Catholic perspective); used for dates of the periods and sessions, the Protestant ambassadors' demands, closing on 4 December 1563 and confirmation on 26 January 1564. Whole article read 2026-12-23."
+	},
+	{
+		"id": "fortescue-orthodox",
+		"kind": "online",
+		"who": "Fortescue, Adrian",
+		"title": "The Orthodox Eastern Church (London: Catholic Truth Society, 1908; Internet Archive)",
+		"url": "https://archive.org/details/orthodoxeasternc00fortuoft",
+		"expect": "Orthodox",
+		"note": "Public-domain book by a Roman Catholic priest, 1908; section 'Orthodox Symbolic Books' read via the Christian Open Library 2026-12-23: the Orthodox acknowledge as oecumenical only the first seven councils. Describes the 1908 position, not a current statement."
+	},
+	{
+		"id": "elizabeth-statutes-1559",
+		"kind": "online",
+		"who": "England and Wales",
+		"title": "Anno Primo Reginae Elizabethae (statutes of the 1559 Parliament, including the Acts of Supremacy and Uniformity), EEBO-TCP text, Internet Archive scan",
+		"url": "https://archive.org/details/bim_early-english-books-1475-1640_anno-primo-regin-elizab_england-statutes-3_1559",
+		"expect": "Elizab",
+		"note": "Sixteenth-century printed statutes; read the 1559 Act restoring the crown's ancient jurisdiction (oath naming the queen 'onely Supreame gouernoure') through the Christian Open Library EEBO-TCP transcription, 2026-12-23. The Act of Uniformity (1 Eliz. c. 2) text read in the 1572 printing in the same library."
+	},
+	{
+		"id": "cathen-more",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "St. Thomas More",
+		"url": "https://www.newadvent.org/cathen/14689c.htm",
+		"expect": "Tower Hill",
+		"note": "Public-domain encyclopedia of 1907-12; Catholic perspective; used for More's refusal of the supremacy and execution on 6 July 1535. Read 2026-12-23."
+	},
+	{
+		"id": "schaff-hcc7",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 7: Modern Christianity: The German Reformation (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc7.html",
+		"expect": "History of the Christian Church",
+		"note": "Public-domain nineteenth-century history; dated, so used only for events and dates. Sections on the Leipzig disputation (37), the bull Exsurge Domine and excommunication (47-48), the Peasants' War (75) and the Apology read 2026-12-23 via the Christian Open Library copy of the CCEL text."
+	},
+	{
+		"id": "schaff-creeds1",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1: The History of Creeds (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/creeds1.html",
+		"expect": "Creeds of Christendom",
+		"note": "Public-domain nineteenth-century work. Lutheran Confessions (pp. 221-222: the nine symbols, Book of Concord first published 1580) and the Form of Concord (pp. 311-312) read 2026-12-23 via the Christian Open Library copy."
+	},
+	{
+		"id": "luther-works-phila1",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Works of Martin Luther, vol. 1 (Philadelphia Edition, 1915; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/31604",
+		"expect": "Works of Martin Luther",
+		"note": "Public domain. Introduction on the indulgence of 1515, the letter to Archbishop Albrecht of 31 October 1517, and the Ninety-Five Theses (thesis 1) read 2026-12-23."
+	},
+	{
+		"id": "luther-works-phila2",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Works of Martin Luther, vol. 2 (Philadelphia Edition, 1915; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/34904",
+		"expect": "Works of Martin Luther",
+		"note": "Public domain. To the Christian Nobility (first wall, priesthood of believers) and The Babylonian Captivity of the Church (three sacraments for the time being, transubstantiation, the Mass as sacrifice) read 2026-12-23."
+	},
+	{
+		"id": "luther-catechisms",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Catechetical Writings, vol. 1, trans. J. N. Lenker (1907; Internet Archive)",
+		"url": "https://archive.org/details/lutherscatecheti00luth",
+		"expect": "Luther",
+		"note": "Public domain scan copied by the Christian Open Library. Foreword to the Small Catechism (the visitation and the ignorance he found) read 2026-12-23."
+	},
+	{
+		"id": "elca-jewish-declaration",
+		"kind": "online",
+		"who": "Evangelical Lutheran Church in America",
+		"title": "Declaration of the Evangelical Lutheran Church in America to the Jewish Community (1994)",
+		"url": "https://resources.elca.org/wp-content/uploads/Declaration_Of_The_ELCA_To_The_Jewish_Community.pdf",
+		"expect": "Luther",
+		"note": "Official ELCA PDF; read the passages acknowledging Luther's anti-Judaic diatribes and rejecting this violent invective, 2026-12-23. The PDF text is compressed, so the checking script cannot look for a word on the page (the address returns HTTP 200); the link is not checked automatically.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "wood-radical-reassessed",
+		"kind": "online",
+		"who": "Wood, A. Skevington",
+		"title": "The Radical Reformation Reassessed (Themelios 6.2)",
+		"url": "https://www.thegospelcoalition.org/themelios/article/the-radical-reformation-reassessed/",
+		"expect": "Radical Reformation",
+		"note": "Journal survey of 1970-1980 literature; read 2026-12-23 for Williams's term and his three groupings, and the caution about systematizing. Page gives no publication year."
+	},
+	{
+		"id": "schaff-hcc8-radicals",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Modern Christianity. The Swiss Reformation (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc8.html",
+		"expect": "History of the Christian Church",
+		"note": "Public-domain 1893 history, dated; read 2026-12-23 via Christian Open Library copy: ch. 3 sections 24-26 (Zurich radicals, baptismal controversy, persecution, Speyer 1529) and ch. 16 section 139 (Luther and the Anabaptists)."
+	},
+	{
+		"id": "schaff-hcc7-german",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 7: Modern Christianity. The German Reformation (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc7.html",
+		"expect": "History of the Christian Church",
+		"note": "Public-domain 1888 history, dated; ch. 7 section 102 read 2026-12-23 via Christian Open Library copy."
+	},
+	{
+		"id": "schaff-herzog-vol10",
+		"kind": "online",
+		"who": "Jackson, Samuel Macauley, ed.",
+		"title": "The New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. 10 (1911; Internet Archive scan)",
+		"url": "https://archive.org/details/00829574.10.emory.edu",
+		"expect": "Schaff",
+		"note": "Articles Sattler, Schwenckfeld, Simons read 2026-12-23 via Christian Open Library text of this scan (OCR)."
+	},
+	{
+		"id": "schaff-herzog-vol5",
+		"kind": "online",
+		"who": "Jackson, Samuel Macauley, ed.",
+		"title": "The New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. 5 (1909; Internet Archive scan)",
+		"url": "https://archive.org/details/00829574.5.emory.edu",
+		"expect": "Schaff",
+		"note": "Article Hut, Hans read 2026-12-23 via Christian Open Library text of this scan (OCR)."
+	},
+	{
+		"id": "schaff-herzog-vol4",
+		"kind": "online",
+		"who": "Jackson, Samuel Macauley, ed.",
+		"title": "The New Schaff-Herzog Encyclopedia of Religious Knowledge, vol. 4 (1909; Internet Archive scan)",
+		"url": "https://archive.org/details/00829574.4.emory.edu",
+		"expect": "Schaff",
+		"note": "Article Franck, Sebastian read 2026-12-23 via Christian Open Library text of this scan (OCR)."
+	},
+	{
+		"id": "smith-mennonites",
+		"kind": "online",
+		"who": "Smith, C. Henry",
+		"title": "The Mennonites: A Brief History of Their Origin and Later Development in Both Europe and America (1920; Internet Archive scan)",
+		"url": "https://archive.org/details/mennonitesbrie00smit",
+		"expect": "Mennonites",
+		"note": "Public-domain Mennonite history of 1920, dated; chapter 1 (seven Schleitheim articles, Hut) and the Hutter passage in the same author's 1929 book read 2026-12-23 via Christian Open Library (OCR)."
+	},
+	{
+		"id": "newman-antipedobaptism",
+		"kind": "online",
+		"who": "Newman, Albert Henry",
+		"title": "A History of Anti-Pedobaptism from the Rise of Pedobaptism to A.D. 1609 (1897; Internet Archive scan)",
+		"url": "https://archive.org/details/ahistoryofantipe00newmuoft",
+		"expect": "Pedobaptism",
+		"note": "Passage on Sattler and the Schleitheim Confession of 24 February 1527 read 2026-12-23 via Christian Open Library (OCR)."
+	},
+	{
+		"id": "vanbraght-martyrs",
+		"kind": "online",
+		"who": "Van Braght, Thieleman J.",
+		"title": "Martyrs Mirror (English translation by Joseph F. Sohm, 1886; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/65855",
+		"expect": "Martyrs Mirror",
+		"note": "Title page (Dutch edition of 1660), Sattler trial and sentence (21 May 1527), and the edict of Honorius and Theodosius (413) read 2026-12-23 via Christian Open Library copy."
+	},
+	{
+		"id": "bookofconcord-augsburg",
+		"kind": "online",
+		"who": "Book of Concord (online)",
+		"title": "The Augsburg Confession",
+		"url": "https://bookofconcord.org/augsburg-confession/",
+		"expect": "Anabaptists",
+		"note": "Articles V, IX and XVI read on the page 2026-12-23 (older English translation; Kolb-Wengert is not used)."
+	},
+	{
+		"id": "saet-anabaptist-theology",
+		"kind": "online",
+		"who": "St Andrews Encyclopaedia of Theology",
+		"title": "Anabaptist Theology",
+		"url": "https://www.saet.ac.uk/Christianity/AnabaptistTheology",
+		"expect": "Anabaptist",
+		"skipUrlCheck": true,
+		"note": "University encyclopedia; read 2026-12-23 for Bender's Anabaptist Vision and the 1975 polygenesis article. The site answers browsers but refuses scripted requests, so the URL check is skipped."
+	},
+	{
+		"id": "schaff-hcc8",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Modern Christianity. The Swiss Reformation (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc8.html",
+		"expect": "History of the Christian Church",
+		"note": "Public-domain history of 1893; dated, so use it for dates and events. Sections 10, 11, 20, 24, 26, 27, 31, 42, 46 and 47 (Zwingli at Zurich 1519, communion 1525, Anabaptists and Manz, Marburg, Bern 1528, 1529 war, Kappel) read 2026-12-23 through the Christian Open Library copy of CCEL."
 	}
 ]
