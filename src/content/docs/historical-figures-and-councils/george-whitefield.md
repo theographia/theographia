@@ -57,7 +57,7 @@ Several questions remain disputed.
 1. **Was Whitefield a founder of Methodism?** He remained a priest of the Church of England and never formed a separate church of his own. Yet he shaped the revival from which Methodism grew, and he led the Calvinistic wing that Wesley's followers opposed. Both descriptions capture part of the truth.
 2. **Was his Calvinism a barrier to his appeal?** His defense of predestination divided him from Wesley and from many Anglican hearers. At the same time, his free offer of Christ and his stress on conversion gave his preaching a broad evangelical appeal.
 3. **How should his support for slavery be weighed?** Historians agree that he owned enslaved people and worked for slavery's legalization. They differ over how far this should shape the judgment of his preaching and legacy, though few now treat it as a minor inconsistency.
-4. **Was the revival mainly his achievement?** Whitefield was one of several leaders, alongside the Wesleys, Jonathan Edwards, and many local ministers. His particular contribution was the scale and mobility of his preaching, not the whole of the revival.
+4. **Was the revival mainly his achievement?** Whitefield was one of several leaders, alongside the Wesleys, [Jonathan Edwards](https://en.wikipedia.org/wiki/Jonathan_Edwards_%28theologian%29 "Jonathan Edwards on Wikipedia"), and many local ministers. His particular contribution was the scale and mobility of his preaching, not the whole of the revival.
 
 ## Historical Context
 

@@ -30,9 +30,9 @@ Knox's doctrine of Scripture stood at the center of his program. He held that th
 
 This freedom was not license to disobey lawful authority. Knox distinguished between obedience to a ruler in civil matters and obedience to God in religion. When the two conflicted, he held that the apostles' answer governed:
 
-But Peter and the other apostles replied, “We must obey God rather than men” (Acts 5:29, BSB).
+But [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") and the other apostles replied, “We must obey God rather than men” (Acts 5:29, BSB).
 
-His appeal to Scripture also underlay his concern for education: the *First Book of Discipline* (1560) proposed a school in every parish and funding for universities so that people could read the Word of God. His confidence in Scripture's authority appears in Paul's words to Timothy:
+His appeal to Scripture also underlay his concern for education: the *First Book of Discipline* (1560) proposed a school in every parish and funding for universities so that people could read the Word of God. His confidence in Scripture's authority appears in Paul's words to [Timothy](https://en.wikipedia.org/wiki/Saint_Timothy "Timothy on Wikipedia"):
 
 > All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness, so that the man of God may be complete, fully equipped for every good work.
 >
