@@ -16,7 +16,7 @@ This article describes what Puritans believed, what they did, and how they have 
 
 ### Who was a Puritan?
 
-The word is hard to define, because opponents used it loosely and it covered people who disagreed with one another. Most Puritans stayed inside the Church of England and tried to change it. They differed over how [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) should be governed:
+The word is hard to define, because opponents used it loosely and it covered people who disagreed with one another. [J. I. Packer](https://en.wikipedia.org/wiki/J._I._Packer "J. I. Packer on Wikipedia") counts at least five overlapping groups that were given the name between 1564 and 1642. William Perkins, whom he calls a father figure among the movement's practical writers, rejected it as vile.[^packer-quest] Most Puritans stayed inside the Church of England and tried to change it. They differed over how [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) should be governed:
 
 - **Moderate Puritans** could live with bishops if worship and preaching were reformed.
 - **[Presbyterians](/denominations-and-traditions/reformed-christianity/)**, such as [Thomas Cartwright](https://en.wikipedia.org/wiki/Thomas_Cartwright_%28theologian%29 "Thomas Cartwright on Wikipedia"), wanted the church to be led by elders and ministers instead of bishops.[^odcc]
@@ -29,7 +29,7 @@ What they shared was Reformed [theology](/systematic-theology/christian-theology
 
 Puritans asked for clear support from Scripture for everything done in public worship.[^odcc] Others in the Church of England held that the church could keep old customs that the Bible did not forbid. The difference seems small, but it explains most of the early quarrels. Kneeling at communion, a ring at weddings, and a white robe called a surplice all became matters of conscience.
 
-Preaching was the center of their worship. A Puritan minister explained a passage of the Bible and then applied it to his hearers. Puritans also gave Sunday, which they called the Sabbath, wholly to worship and rest. The New Dictionary of Theology calls this one of the most lasting results of their teaching.[^ndt-davie]
+Preaching was the center of their worship. A Puritan minister explained a passage of the Bible and then applied it to his hearers. Puritans also gave Sunday, which they called the Sabbath, wholly to worship and rest. The New Dictionary of Theology calls this one of the most lasting results of their teaching.[^ndt-davie] Packer goes further and says that Puritans created the English Sunday, a day kept free of business and organized games. Protestants on the Continent never generally adopted it.[^packer-quest]
 
 ### Conversion and assurance
 
@@ -47,7 +47,7 @@ The idea of [covenant](/biblical-studies/covenant-in-the-bible/), a binding agre
 
 ### All of life
 
-[William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia") of [Cambridge](https://en.wikipedia.org/wiki/Cambridge "Cambridge on Wikipedia"), the first of their theologians to be known across [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia"), called theology "the art of living well."[^ndt-davie] Puritans wrote about marriage, children, work, money, and hard cases of conscience. They taught that ordinary work done for God is a true calling. Paul's words were a kind of motto:
+[William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia") of [Cambridge](https://en.wikipedia.org/wiki/Cambridge "Cambridge on Wikipedia"), the first of their theologians to be known across [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia"), called theology "the art of living well."[^ndt-davie] Puritans wrote about marriage, children, work, money, and hard cases of conscience. They taught that ordinary work done for God is a true calling. On marriage, Packer says, their advice was to look less for passion than for a person whom one could love steadily as a best friend for life.[^packer-quest] Paul's words were a kind of motto:
 
 > So whether you eat or drink or whatever you do, do it all to the glory of God.
 >
@@ -103,10 +103,10 @@ Relations with Native Americans were mixed at best. The colony's seal showed a N
 
 ### What remains
 
-Puritanism as a movement ended in the later seventeenth century, but much came from it.
+Scholars give different dates for the end of Puritanism. Some choose 1662, when the hope of reforming the Church of England failed. Others choose 1689, when Dissenters were given legal toleration, or the death of the minister John Howe in 1705.[^beeke-jones] Much came from the movement.
 
 - **Churches.** Congregationalists, English Presbyterians, and many Baptists have roots in it.
-- **Evangelicalism.** Its stress on conversion passed into the revivals of the eighteenth century. McGrath calls Jonathan Edwards (1703–1758) the most significant American Puritan theologian.[^mcgrath-historical-theology]
+- **Evangelicalism.** Its stress on conversion passed into the revivals of the eighteenth century. McGrath calls Jonathan Edwards (1703–1758) the most significant American Puritan theologian.[^mcgrath-historical-theology] Joel Beeke and Mark Jones answer that he was a Puritan in belief and devotion but came too late to be one in the strict historical sense.[^beeke-jones]
 - **Books.** Charles Spurgeon loved the Puritans in the nineteenth century, and J. I. Packer and Martyn Lloyd-Jones led a new interest in them in the twentieth.[^ndt-davie]
 - **Education.** The colonists founded Harvard in 1636 to train ministers.[^macculloch-history]
 
@@ -136,10 +136,12 @@ Puritanism as a movement ended in the later seventeenth century, but much came f
 
 **Studies and reference**
 
+- Beeke, Joel R., and Mark Jones. *A Puritan Theology: Doctrine for Life*. Grand Rapids: Reformation Heritage Books, 2012.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Chichester: Wiley-Blackwell, 2013.
+- Packer, J. I. *A Quest for Godliness: The Puritan Vision of the Christian Life*. Wheaton, IL: Crossway, 1994.
 - Shelley, Bruce L. *Church History in Plain Language*. Updated 3rd ed. Nashville: Thomas Nelson, 2008.
 
 **Early texts and church documents**
@@ -158,3 +160,5 @@ Puritanism as a movement ended in the later seventeenth century, but much came f
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 [^bunyan-pilgrim]: Bunyan, John. [*The Pilgrim's Progress*](https://www.gutenberg.org/files/39452/39452-h/39452-h.htm). 1678. Project Gutenberg.
 [^winthrop-charity]: Winthrop, John. [*A Modell of Christian Charity*](https://history.hanover.edu/texts/winthmod.html) (1630). Hanover Historical Texts Project.
+[^packer-quest]: Packer, J. I. *A Quest for Godliness: The Puritan Vision of the Christian Life*. Wheaton, IL: Crossway, 1994.
+[^beeke-jones]: Beeke, Joel R., and Mark Jones. *A Puritan Theology: Doctrine for Life*. Grand Rapids: Reformation Heritage Books, 2012.
