@@ -46,7 +46,7 @@ Christians have read these chapters in several ways: as a record of six ordinary
 
 ### Four positions
 
-A survey of the views held among [evangelical](https://en.wikipedia.org/wiki/Evangelicalism "evangelical on Wikipedia") [Protestants](/denominations-and-traditions/protestant-christianity/) describes four.[^stump-four-views]
+A survey of the views held among [evangelical](/denominations-and-traditions/evangelical-christianity/) [Protestants](/denominations-and-traditions/protestant-christianity/) describes four.[^stump-four-views]
 
 - **Evolutionary creation**, also called theistic evolution, accepts the conclusions of the physical and the life sciences, and holds that evolution is the means by which God created. Among its well-known advocates are the geneticist [Francis Collins](https://en.wikipedia.org/wiki/Francis_Collins "Francis Collins on Wikipedia") and the [BioLogos](https://en.wikipedia.org/wiki/BioLogos "BioLogos on Wikipedia") organization, which he founded in 2007.
 - **Old-earth creationism** accepts the great age of the universe and the earth, but not the common descent of all living things. God created new kinds of creature at various times over a long history.

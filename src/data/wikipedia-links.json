@@ -198,7 +198,10 @@
   "title": "Ambrose",
   "priority": 1,
   "planned": "THG-0625",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "origen-of-alexandria": ""
+  }
  },
  "Ambrosiaster": {
   "title": "Ambrosiaster",

@@ -92,7 +92,7 @@ The Trinity is a point of difference between historic Christianity and several o
 ### Disputed questions
 
 1. **Is the doctrine biblical?** Christians who hold it say that it faithfully expresses what the Bible teaches. Critics say that it goes beyond the text, and some scholars say that it reflects later philosophical development.
-2. **Subordination.** Whether the Son is eternally subordinate to the Father in role, though not in being, is debated among contemporary [evangelicals](https://en.wikipedia.org/wiki/Evangelicalism "evangelicals on Wikipedia") and others. One side holds that the Son is eternally under the Father's authority while equal in being, and the other that his submission belonged to his work on earth. [Millard Erickson](https://en.wikipedia.org/wiki/Millard_Erickson "Millard Erickson on Wikipedia"), who has written on the dispute, takes the second view.[^erickson-ct]
+2. **Subordination.** Whether the Son is eternally subordinate to the Father in role, though not in being, is debated among contemporary [evangelicals](/denominations-and-traditions/evangelical-christianity/) and others. One side holds that the Son is eternally under the Father's authority while equal in being, and the other that his submission belonged to his work on earth. [Millard Erickson](https://en.wikipedia.org/wiki/Millard_Erickson "Millard Erickson on Wikipedia"), who has written on the dispute, takes the second view.[^erickson-ct]
 3. **The Filioque.** East and West differ about whether and how the Spirit proceeds from the Son.
 4. **Persons and analogies.** How far human analogies, whether psychological or social, are helpful or misleading is debated.
 
