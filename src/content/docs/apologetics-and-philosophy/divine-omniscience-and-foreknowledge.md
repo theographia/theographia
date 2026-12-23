@@ -26,7 +26,7 @@ The [Psalms](https://en.wikipedia.org/wiki/Psalms "Psalms on Wikipedia") speak o
 >
 > Psalm 139:4 (BSB)
 
-In the second half of [Isaiah](/historical-figures-and-councils/isaiah/), knowledge of the future marks the God of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") off from the idols, and it is joined to his power to do what he intends:
+In the second half of [Isaiah](https://en.wikipedia.org/wiki/Book_of_Isaiah "Isaiah on Wikipedia"), knowledge of the future marks the God of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") off from the idols, and it is joined to his power to do what he intends:
 
 > I declare the end from the beginning, and from ancient times what is still to come. I say, ‘My purpose will stand, and all My good pleasure I will accomplish.’
 >

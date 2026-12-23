@@ -2683,7 +2683,11 @@
    "old-testament-hebrew-bible": "Book of Isaiah",
    "gospel-of-luke": "Book of Isaiah",
    "mary-mother-of-jesus": "Book of Isaiah",
-   "atonement": "Book of Isaiah"
+   "atonement": "Book of Isaiah",
+   "angels-and-demons": "Book of Isaiah",
+   "satan-and-spiritual-evil": "Book of Isaiah",
+   "divine-omniscience-and-foreknowledge": "Book of Isaiah",
+   "biblical-studies-scope-and-methods": "Book of Isaiah"
   }
  },
  "Islam": {
@@ -9760,7 +9764,7 @@
   "after": "(?:\\s+(?:[A-Z]|son))",
   "checked": "2026-12-23",
   "by_article": {
-   "purgatory": "Judas Maccabeus"
+   "purgatory": ""
   }
  },
  "Eden": {
@@ -9939,10 +9943,6 @@
   "title": "Eid al-Adha",
   "priority": 1,
   "checked": "2026-12-23"
- },
- "Gordon McConville": {
-  "title": "Gordon McConville",
-  "priority": 1
  },
  "Handel": {
   "title": "George Frideric Handel",

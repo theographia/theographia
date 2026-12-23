@@ -8,7 +8,7 @@ id: "THG-0588"
 
 Abraham is the man whom [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia"), Christians, and [Muslims](https://en.wikipedia.org/wiki/Muslims "Muslims on Wikipedia") all look back to, and the three do not tell quite the same story about him. In [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") he is a childless man of seventy-five when [God](/systematic-theology/doctrine-of-god/) tells him to leave home. God promises him land, a great family, and a blessing that will reach every people on earth. The rest of his story asks how such a promise can come true.[^levenson-abraham]
 
-Jews call him "our father." Christians call him the father of all who have faith. Muslims honor him as a prophet and a friend of God.[^levenson-abraham] This article retells the biblical story, describes how the three religions have understood it, and explains what historians can and cannot say. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). The [covenant](/biblical-studies/covenant-in-the-bible/) is treated more fully in Covenant in the Bible.
+Jews call him "our father." Christians call him the father of all who have faith. Muslims honor him as a prophet and a friend of God.[^levenson-abraham] This article retells the biblical story, describes how the three religions have understood it, and explains what historians can and cannot say. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). The [covenant](/biblical-studies/covenant-in-the-bible/) is treated more fully in Covenant in [the Bible](/systematic-theology/scripture-and-its-authority/).
 
 ## Core Concepts
 
@@ -57,7 +57,7 @@ When Sarah dies, Abraham buys a cave at [Machpelah](https://en.wikipedia.org/wik
 
 ### Did Abraham live?
 
-Nothing outside [the Bible](/systematic-theology/scripture-and-its-authority/) from his own time mentions him.[^levenson-abraham]
+Nothing outside the Bible from his own time mentions him.[^levenson-abraham]
 
 - **Earlier confidence.** In the middle of the twentieth century many American scholars dated him to about 2000 to 1500 BC. They thought that names and customs in Genesis matched records from that age.[^levenson-abraham]
 - **Doubt.** In the 1970s [Thomas Thompson](https://en.wikipedia.org/wiki/Thomas_L._Thompson "Thomas Thompson on Wikipedia") and [John Van Seters](https://en.wikipedia.org/wiki/John_Van_Seters "John Van Seters on Wikipedia") argued that the parallels were weak and that such customs lasted for many centuries.[^longman-genesis] Many scholars now think that the stories reached their present form long after the time that they describe. They do not think that the historical Abraham can be recovered.[^levenson-abraham]
