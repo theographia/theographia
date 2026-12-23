@@ -8,13 +8,13 @@ id: "THG-0221"
 
 What becomes of people who have never heard of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/)? The question is as old as the Christian mission, and it has become more pressing as people of different religions live side by side. Since the 1980s Christian answers have usually been sorted into three. *Exclusivism* holds that [salvation](/systematic-theology/salvation-soteriology/) comes only through Christ and, in its stricter forms, only to those who believe in him in this life. *Inclusivism* holds that salvation comes only through Christ, but may reach people who do not know him. *Pluralism* holds that the great religions are different and valid ways to the same end, and that Christ is one way among several.
 
-The first two agree that Jesus is the savior of the world, and disagree about who may be saved by him. The third gives up that claim, or changes its meaning, and has been rejected by the main Christian churches, though some theologians within them defend it. This article explains the three positions, the biblical texts, the history, and the criticism of the scheme. It builds on [Christian Ethics](/systematic-theology/christian-ethics/) and is closely related to Salvation (Soteriology), [Christology](/systematic-theology/christology/), and [Apologetics](/apologetics-and-philosophy/apologetics/).
+The first two agree that Jesus is the savior of the world, and disagree about who may be saved by him. The third gives up that claim, or changes its meaning, and has been rejected by the main Christian churches, though some theologians within them defend it. This article explains the three positions, the biblical texts, the history, and the criticism of the scheme. It builds on [Christian Ethics](/systematic-theology/christian-ethics/) and is closely related to [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/), [Christology](/systematic-theology/christology/), and [Apologetics](/apologetics-and-philosophy/apologetics/).
 
 ## Core Concepts
 
 ### Several questions in one
 
-The debate runs together questions that can be kept apart. Is what other religions teach true? Can their followers be saved? If so, is it through their religion or in spite of it? And how should Christians treat them? A person may hold that another religion is mistaken in important ways, that God may save its followers, and that they are owed full respect and freedom. The word *pluralism* also causes confusion. It is often used simply for the fact that many religions exist together in one society, or for the belief that they should be free to do so. In this article it means the theological view.
+The debate runs together questions that can be kept apart. Is what other religions teach true? Can their followers be saved? If so, is it through their religion or in spite of it? And how should Christians treat them? A person may hold that another religion is mistaken in important ways, that [God](/systematic-theology/doctrine-of-god/) may save its followers, and that they are owed full respect and freedom. The word *pluralism* also causes confusion. It is often used simply for the fact that many religions exist together in one society, or for the belief that they should be free to do so. In this article it means the theological view.
 
 The threefold scheme was made current by Alan Race, an [Anglican](/denominations-and-traditions/anglican-communion/) priest, in a book of 1983.[^ndt-davie]
 
@@ -36,7 +36,7 @@ They differ about those who have never heard. Some hold that without conscious f
 
 ### Inclusivism
 
-Inclusivists agree that all who are saved are saved by Christ. They hold that his work can benefit people who do not know of it, as it benefited the faithful of Israel before his birth. They point to the breadth of God's purpose:
+Inclusivists agree that all who are saved are saved by Christ. They hold that his work can benefit people who do not know of it, as it benefited the faithful of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") before his birth. They point to the breadth of God's purpose:
 
 > This is good and pleasing in the sight of God our Savior, who wants everyone to be saved and to come to the knowledge of the truth. For there is one God, and there is one mediator between God and men, the man Christ Jesus,
 >
@@ -50,7 +50,7 @@ They also point to [Cornelius](https://en.wikipedia.org/wiki/Cornelius_the_Centu
 
 Exclusivists answer that Cornelius was sent a preacher because he still needed to hear and believe.
 
-The best-known inclusivist theologian is the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) [Karl Rahner](https://en.wikipedia.org/wiki/Karl_Rahner "Karl Rahner on Wikipedia"), who spoke of *anonymous Christians*: people who have accepted God's [grace](/systematic-theology/grace/) in Christ without knowing it by that name. The phrase drew criticism from both sides. [Hans Küng](https://en.wikipedia.org/wiki/Hans_K%C3%BCng "Hans Küng on Wikipedia") asked why [Buddhists](https://en.wikipedia.org/wiki/Buddhism "Buddhists on Wikipedia") should not speak in the same way of "anonymous Buddhists."[^okholm-salvation] Among evangelical [Protestants](/denominations-and-traditions/protestant-christianity/), [Clark Pinnock](https://en.wikipedia.org/wiki/Clark_Pinnock "Clark Pinnock on Wikipedia") and [John Sanders](https://en.wikipedia.org/wiki/John_E._Sanders "John Sanders on Wikipedia") have defended forms of inclusivism.
+The best-known inclusivist theologian is the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) [Karl Rahner](https://en.wikipedia.org/wiki/Karl_Rahner "Karl Rahner on Wikipedia"), who spoke of *anonymous Christians*: people who have accepted God's [grace](/systematic-theology/grace/) in Christ without knowing it by that name. The phrase drew criticism from both sides. [Hans Küng](https://en.wikipedia.org/wiki/Hans_K%C3%BCng "Hans Küng on Wikipedia") asked why [Buddhists](https://en.wikipedia.org/wiki/Buddhism "Buddhists on Wikipedia") should not speak in the same way of "anonymous Buddhists."[^okholm-salvation] Among [evangelical](https://en.wikipedia.org/wiki/Evangelicalism "evangelical on Wikipedia") [Protestants](/denominations-and-traditions/protestant-christianity/), [Clark Pinnock](https://en.wikipedia.org/wiki/Clark_Pinnock "Clark Pinnock on Wikipedia") and [John Sanders](https://en.wikipedia.org/wiki/John_E._Sanders "John Sanders on Wikipedia") have defended forms of inclusivism.
 
 ### Pluralism
 

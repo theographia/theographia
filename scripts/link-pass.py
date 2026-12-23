@@ -9,6 +9,7 @@ parenthesis), or of a phrase listed in src/data/link-aliases.json, becomes a lin
 already links to the target. Skipped: headings, quotations and BSB lines, tables, notes, italics, existing
 links, the Key Scripture References / Related Articles / Selected Bibliography sections, division index pages,
 very common single words, and look-alikes (Society of Jesus, Martin Luther King, and so on).
+A sentence that points to an article by its title ("See X", "the article on X") always gets its link.
 Safe to rerun: it only adds a link where the target is not yet linked in that article.
 """
 import re, glob, json, sys
@@ -34,6 +35,10 @@ for ph, v in ALIASES.items():
     url, skip, skipb = (v, None, None) if isinstance(v, str) else (v[0], v[1], v[2] if len(v) > 2 else None)
     targets.setdefault(url, []).append((ph, skip, skipb))
 live = {a['url'] for a in arts.values()}
+CUE = r'(?:\b[Ss]ee(?= $| also| the (?:article|planned)| \[| [A-Z])|\b[Aa]rticles? on|\bbuilds on|\brelated to|\bfollows the article)\b'
+SPANS = r'\[[^\]]*\]\([^)]*(?:\([^)]*\))?[^)]*\)|\[\^[^\]]+\]|`[^`]*`|<[^>]+>|(?<!\*)\*[^*\s][^*]*\*(?!\*)'
+titles = sorted(((t, a['url']) for a in arts.values() for t in {a['title'], re.sub(r'\s*\(.*?\)', '', a['title']).strip()}),
+                key=lambda x: -len(x[0]))  # longest first
 total = 0; changed = 0
 for f, a in sorted(arts.items()):
     if not a['text'].startswith('---'): continue
@@ -49,6 +54,7 @@ for f, a in sorted(arts.items()):
             # name, move it: unlink the later one and link the earlier one (first-mention rule).
             lm = re.search(r'\[([^\]]+)\]\(' + re.escape(url) + r'\)', body)
             if not lm or lm.group(1) not in [ph for ph, _, _ in phrases]: continue
+            # A pointer that names the article ("See Doctrine of God") keeps its own link; it is added back below.
             head_part = body[:lm.start()]
             best = None
             for ph, skip, skipb in phrases:
@@ -91,6 +97,27 @@ for f, a in sorted(arts.items()):
                 done = True; n += 1
             new.append(ln)
         body = '\n'.join(new)
+    # Pointers: where a sentence sends the reader to an article by its title ("See X and Y", "the article on X",
+    # "It builds on X"), the title is always a link, even if the same article is linked earlier on the page.
+    lines = body.split('\n')
+    for i, ln in enumerate(lines):
+        if ln.lstrip().startswith(('#','>','|','[^','<')) or not re.search(CUE, ln): continue
+        for title, url in titles:
+            if url == a['url']: continue
+            pos = 0
+            while True:
+                x = re.compile(r'(?<![\w\[/\-"“])' + re.escape(title) + r'(?![\w\]\-(\'’]|\s+(?:Army|\())').search(ln, pos)
+                if not x: break
+                pos = x.end()
+                spans = [(y.start(), y.end()) for y in re.finditer(SPANS, ln)]
+                if any(s_ <= x.start() < e for s_, e in spans): continue
+                # Text of links kept, addresses and notes dropped, so that a full stop ends the sentence.
+                pre = re.sub(r'\[\^[^\]]+\]', '', re.sub(r'\]\([^)]*(?:\([^)]*\))?[^)]*\)', ']', ln[:x.start()]))
+                if not re.search(CUE + r'[^.;:]*$', pre) or re.search(r'planned[^.;]*$', pre): continue
+                ln = ln[:x.start()] + f'[{title}]({url})' + ln[x.end():]
+                pos = x.start() + len(title) + len(url) + 4; n += 1
+        lines[i] = ln
+    body = '\n'.join(lines)
     if n:
         total += n; changed += 1
         if APPLY: open(f, 'w', encoding='utf-8').write(head + '\n---\n' + body + rest)

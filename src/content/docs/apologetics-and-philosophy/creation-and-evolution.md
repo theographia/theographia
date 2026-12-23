@@ -6,9 +6,9 @@ id: "THG-0065"
 
 ## Quick Summary
 
-In 1871, the year in which [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin "Charles Darwin on Wikipedia") published his book on human descent, an English clergyman, [Charles Kingsley](https://en.wikipedia.org/wiki/Charles_Kingsley "Charles Kingsley on Wikipedia"), wrote that God had turned out to be wiser than Christians had supposed: not only could he make all things, he could "make all things make themselves." Three years later an American theologian, [Charles Hodge](https://en.wikipedia.org/wiki/Charles_Hodge "Charles Hodge on Wikipedia"), asked what Darwin's theory was, and answered, "It is Atheism." Christians have been divided over [evolution](https://en.wikipedia.org/wiki/Evolution "evolution on Wikipedia") ever since. The doctrine of [creation](/systematic-theology/creation/) says that everything other than God exists because God made it. The theory of evolution says that living things, human beings included, have descended with change from common ancestors over a very long time.
+In 1871, the year in which [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin "Charles Darwin on Wikipedia") published his book on human descent, an English clergyman, [Charles Kingsley](https://en.wikipedia.org/wiki/Charles_Kingsley "Charles Kingsley on Wikipedia"), wrote that [God](/systematic-theology/doctrine-of-god/) had turned out to be wiser than Christians had supposed: not only could he make all things, he could "make all things make themselves." Three years later an American theologian, [Charles Hodge](https://en.wikipedia.org/wiki/Charles_Hodge "Charles Hodge on Wikipedia"), asked what Darwin's theory was, and answered, "It is Atheism." Christians have been divided over [evolution](https://en.wikipedia.org/wiki/Evolution "evolution on Wikipedia") ever since. The doctrine of [creation](/systematic-theology/creation/) says that everything other than God exists because God made it. The theory of evolution says that living things, human beings included, have descended with change from common ancestors over a very long time.
 
-Scientists regard evolution as firmly established, and it is the framework of modern biology. The questions that divide Christians are how it is related to [the Bible](/systematic-theology/scripture-and-its-authority/) and to the belief that God made the world, and what follows for the doctrines of [human nature](/systematic-theology/theological-anthropology/) and [sin](/systematic-theology/sin/). This article describes those questions and the main answers. It builds on the [Doctrine of God](/systematic-theology/doctrine-of-god/) and is closely related to Creation and Theological Anthropology.
+Scientists regard evolution as firmly established, and it is the framework of modern biology. The questions that divide Christians are how it is related to [the Bible](/systematic-theology/scripture-and-its-authority/) and to the belief that God made the world, and what follows for the doctrines of [human nature](/systematic-theology/theological-anthropology/) and [sin](/systematic-theology/sin/). This article describes those questions and the main answers. It builds on the [Doctrine of God](/systematic-theology/doctrine-of-god/) and is closely related to [Creation](/systematic-theology/creation/) and [Theological Anthropology](/systematic-theology/theological-anthropology/).
 
 ## Core Concepts
 
@@ -46,7 +46,7 @@ Christians have read these chapters in several ways: as a record of six ordinary
 
 ### Four positions
 
-A survey of the views held among evangelical [Protestants](/denominations-and-traditions/protestant-christianity/) describes four.[^stump-four-views]
+A survey of the views held among [evangelical](https://en.wikipedia.org/wiki/Evangelicalism "evangelical on Wikipedia") [Protestants](/denominations-and-traditions/protestant-christianity/) describes four.[^stump-four-views]
 
 - **Evolutionary creation**, also called theistic evolution, accepts the conclusions of the physical and the life sciences, and holds that evolution is the means by which God created. Among its well-known advocates are the geneticist [Francis Collins](https://en.wikipedia.org/wiki/Francis_Collins "Francis Collins on Wikipedia") and the [BioLogos](https://en.wikipedia.org/wiki/BioLogos "BioLogos on Wikipedia") organization, which he founded in 2007.
 - **Old-earth creationism** accepts the great age of the universe and the earth, but not the common descent of all living things. God created new kinds of creature at various times over a long history.
@@ -57,7 +57,7 @@ All four affirm that God is the creator. They differ about what science has show
 
 ### Adam, sin, and death
 
-The hardest theological questions concern human beings. [Paul](/historical-figures-and-councils/paul-the-apostle/) compares Adam with Christ:
+The hardest theological questions concern human beings. [Paul](/historical-figures-and-councils/paul-the-apostle/) compares [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") with Christ:
 
 > Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned.
 >
@@ -65,7 +65,7 @@ The hardest theological questions concern human beings. [Paul](/historical-figur
 
 Was there a first man, and does the doctrine of sin depend on him? Christian scholars have given different answers.[^barrett-historical-adam]
 
-- Some hold that Adam and Eve were the first human beings and the parents of all others.
+- Some hold that [Adam and Eve](https://en.wikipedia.org/wiki/Adam_and_Eve "Adam and Eve on Wikipedia") were the first human beings and the parents of all others.
 - Some hold that they were real persons, chosen from or placed at the head of a larger early population. [C. John Collins](https://en.wikipedia.org/wiki/C._John_Collins "C. John Collins on Wikipedia") allows for this, while insisting that they must have been historical.
 - [John Walton](https://en.wikipedia.org/wiki/John_H._Walton "John Walton on Wikipedia") holds that Genesis presents them as *archetypes*, figures who stand for everyone, and that it does not speak of the biological origin of humanity, though he believes that they existed.
 - [Denis Lamoureux](https://en.wikipedia.org/wiki/Denis_Lamoureux "Denis Lamoureux on Wikipedia") holds that there was no historical Adam, and that Genesis and Paul used the understanding of their time to teach the truth that all are sinners.
@@ -81,7 +81,7 @@ Related questions are how to understand death and suffering in nature before the
 
 ## Historical Context
 
-**Before Darwin.** By 1830, when Charles Lyell published his *Principles of Geology*, geologists were explaining the earth's surface by forces that had worked over vast stretches of time.[^mcgrath-science-religion] Some Christian writers, such as the Irish Catholic priest Gerald Molloy, argued that an old earth agreed with Genesis.[^molloy-geology] William Paley's argument that the fitness of living things proves a designer was widely accepted, and Darwin had read it.[^mcgrath-science-religion]
+**Before Darwin.** By 1830, when [Charles Lyell](https://en.wikipedia.org/wiki/Charles_Lyell "Charles Lyell on Wikipedia") published his *Principles of Geology*, geologists were explaining the earth's surface by forces that had worked over vast stretches of time.[^mcgrath-science-religion] Some Christian writers, such as the Irish Catholic priest Gerald Molloy, argued that an old earth agreed with Genesis.[^molloy-geology] William Paley's argument that the fitness of living things proves a designer was widely accepted, and Darwin had read it.[^mcgrath-science-religion]
 
 **The *Origin of Species*.** Darwin's book appeared in 1859 and gave a natural explanation, natural selection, for the very facts on which Paley had relied. In 1860 [Samuel Wilberforce](https://en.wikipedia.org/wiki/Samuel_Wilberforce "Samuel Wilberforce on Wikipedia"), bishop of [Oxford](https://en.wikipedia.org/wiki/Oxford "Oxford on Wikipedia"), and the biologist [T. H. Huxley](https://en.wikipedia.org/wiki/Thomas_Henry_Huxley "T. H. Huxley on Wikipedia") clashed over it at a meeting in Oxford. The story that Huxley crushed an ignorant bishop is largely a later legend: [Wilberforce](/historical-figures-and-councils/william-wilberforce/) had written a serious review, from which Darwin learned, and the story in its familiar form dates from 1898.[^mcgrath-science-religion]
 

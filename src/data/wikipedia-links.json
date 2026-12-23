@@ -208,7 +208,7 @@
  "American Civil War": {
   "title": "American Civil War",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "American Revolution": {
   "title": "American Revolution",
@@ -403,7 +403,7 @@
  "Assyria": {
   "title": "Assyria",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Assyrian Church of the East": {
   "title": "Assyrian Church of the East",
@@ -414,7 +414,7 @@
  "Assyrians": {
   "title": "Assyrians",
   "priority": 1,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "by_article": {
    "deuterocanonical-books-individual-texts": "Assyria"
   }
@@ -542,12 +542,12 @@
  "Babylonia": {
   "title": "Babylonia",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Babylonians": {
   "title": "Babylonia",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Baghdad": {
   "title": "Baghdad",
@@ -795,7 +795,7 @@
  "British Parliament": {
   "title": "Parliament of the United Kingdom",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Bruce Metzger": {
   "title": "Bruce M. Metzger",
@@ -826,7 +826,7 @@
  "Byzantine Empire": {
   "title": "Byzantine Empire",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "C. F. W. Walther": {
   "title": "C. F. W. Walther",
@@ -1040,7 +1040,7 @@
  "Chicago-Lambeth Quadrilateral": {
   "title": "Chicago–Lambeth Quadrilateral",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Chile": {
   "title": "Chile",
@@ -1455,13 +1455,14 @@
  "Dead Sea": {
   "title": "Dead Sea",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "after": " [Ss]crolls"
  },
  "Dead Sea Scrolls": {
   "title": "Dead Sea Scrolls",
   "priority": 1,
   "planned": "THG-0349",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Decius": {
   "title": "Decius",
@@ -1714,12 +1715,12 @@
  "English Civil War": {
   "title": "English Civil War",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "English Civil Wars": {
   "title": "English Civil War",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Enuma Elish": {
   "title": "Enūma Eliš",
@@ -1817,7 +1818,7 @@
   "title": "Ethiopian Orthodox Tewahedo Church",
   "priority": 1,
   "planned": "THG-0516",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Europe": {
   "title": "Europe",
@@ -1968,7 +1969,7 @@
   "title": "First Vatican Council",
   "priority": 1,
   "planned": "THG-0319",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "First World War": {
   "title": "World War I",
@@ -1989,7 +1990,8 @@
  "Forty-Two Articles": {
   "title": "Thirty-nine Articles",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0037"
  },
  "Fourth Crusade": {
   "title": "Fourth Crusade",
@@ -2040,7 +2042,7 @@
  "Franks": {
   "title": "Franks",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Frederick Douglass": {
   "title": "Frederick Douglass",
@@ -2580,7 +2582,8 @@
  "India": {
   "title": "India",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "before": "West $"
  },
  "Industrial Revolution": {
   "title": "Industrial Revolution",
@@ -2656,7 +2659,7 @@
  "Islam": {
   "title": "Islam",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Italy": {
   "title": "Italy",
@@ -3166,7 +3169,7 @@
  "Kingdom of Aksum": {
   "title": "Kingdom of Aksum",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Kingdom of Judah": {
   "title": "Kingdom of Judah",
@@ -3340,7 +3343,7 @@
   "title": "Lollardy",
   "priority": 1,
   "planned": "THG-0281",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "London": {
   "title": "London",
@@ -3419,7 +3422,7 @@
  "Lyon": {
   "title": "Lyon",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Lystra": {
   "title": "Lystra",
@@ -3789,13 +3792,13 @@
   "title": "Moravian Church",
   "priority": 1,
   "planned": "THG-0545",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Moravians": {
   "title": "Moravian Church",
   "priority": 1,
   "planned": "THG-0545",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "before": "Czechs and $"
  },
  "Morna Hooker": {
@@ -3822,7 +3825,7 @@
  "Mount Sinai": {
   "title": "Mount Sinai",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Muslims": {
   "title": "Muslims",
@@ -4020,7 +4023,7 @@
  "Nubia": {
   "title": "Nubia",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Numidia": {
   "title": "Numidia",
@@ -4167,7 +4170,7 @@
  "Paul III": {
   "title": "Pope Paul III",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Paul Ricoeur": {
   "title": "Paul Ricœur",
@@ -4230,7 +4233,7 @@
    "history-of-christianity": "Sasanian Empire",
    "church-of-the-east-tradition": "Sasanian Empire"
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Persian Empire": {
   "title": "",
@@ -4240,7 +4243,7 @@
    "christian-denominations-and-traditions": "Sasanian Empire",
    "church-of-the-east-tradition": "Sasanian Empire"
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Perugia": {
   "title": "Perugia",
@@ -4420,7 +4423,7 @@
   "title": "Pietism",
   "priority": 1,
   "planned": "THG-0305",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Pilate": {
   "title": "Pontius Pilate",
@@ -4648,7 +4651,7 @@
  "Ptolemaic Kingdom": {
   "title": "Ptolemaic Kingdom",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Pulcheria": {
   "title": "Pulcheria",
@@ -4697,7 +4700,7 @@
  "Raymond E. Brown": {
   "title": "Raymond E. Brown",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Red Sea": {
   "title": "Red Sea",
@@ -4967,7 +4970,7 @@
  "Sasanian Empire": {
   "title": "Sasanian Empire",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Savannah": {
   "title": "Savannah, Georgia",
@@ -4995,9 +4998,10 @@
   "checked": "2026-12-22"
  },
  "scholasticism": {
-  "title": "scholasticism",
+  "title": "Scholasticism",
   "priority": 1,
-  "planned": "THG-0273"
+  "planned": "THG-0273",
+  "checked": "2026-12-23"
  },
  "Scholasticism": {
   "title": "Scholasticism",
@@ -5028,7 +5032,7 @@
  "Scottish Parliament": {
   "title": "Parliament of Scotland",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Sebastian Brock": {
   "title": "Sebastian Brock",
@@ -5098,7 +5102,7 @@
  "Seleucid Empire": {
   "title": "Seleucid Empire",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Seneca": {
   "title": "Seneca the Younger",
@@ -5222,7 +5226,7 @@
  "Slavs": {
   "title": "Slavs",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Slovakia": {
   "title": "Slovakia",
@@ -5404,7 +5408,7 @@
   "title": "Syriac Orthodox Church",
   "priority": 1,
   "planned": "THG-0515",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Søren Kierkegaard": {
   "title": "Søren Kierkegaard",
@@ -5424,7 +5428,7 @@
  "Tang dynasty": {
   "title": "Tang dynasty",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Tarsus": {
   "title": "Tarsus, Mersin",
@@ -5799,7 +5803,7 @@
   "title": "Waldensians",
   "priority": 1,
   "planned": "THG-0280",
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Wales": {
   "title": "Wales",
@@ -6229,7 +6233,8 @@
  "Coptic Orthodox Church of Alexandria": {
   "title": "Coptic Orthodox Church",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0513"
  },
  "Coverdale's Bible": {
   "title": "Coverdale Bible",
@@ -6253,7 +6258,8 @@
  "Cranmer": {
   "title": "Thomas Cranmer",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0666"
  },
  "Denmark-Norway": {
   "title": "Denmark–Norway",
@@ -6513,7 +6519,8 @@
  "Las Casas": {
   "title": "Bartolomé de las Casas",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0679"
  },
  "Leon Morris": {
   "title": "Leon Morris",
@@ -6568,7 +6575,8 @@
  "Moscow Patriarchate": {
   "title": "Russian Orthodox Church",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0511"
  },
  "Müntzer": {
   "title": "Thomas Müntzer",
@@ -6801,7 +6809,8 @@
  "Society of Friends": {
   "title": "Quakers",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0544"
  },
  "Swiss Brethren": {
   "title": "Swiss Brethren",
@@ -6831,7 +6840,8 @@
  "Ten Articles": {
   "title": "Thirty-nine Articles",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0037"
  },
  "The Watchtower": {
   "title": "The Watchtower",
@@ -6891,7 +6901,8 @@
  "Warfield": {
   "title": "B. B. Warfield",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "planned": "THG-0708"
  },
  "Welsh Bible": {
   "title": "Bible translations into Welsh",
@@ -7069,8 +7080,9 @@
   "checked": "2026-12-23"
  },
  "al-Mahdi": {
-  "title": "al-Mahdi",
-  "priority": 1
+  "title": "Al-Mahdi",
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "J. L. Mackie": {
   "title": "J. L. Mackie",
@@ -7173,8 +7185,9 @@
   "checked": "2026-12-23"
  },
  "analytic philosophy": {
-  "title": "analytic philosophy",
-  "priority": 1
+  "title": "Analytic philosophy",
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Summa Contra Gentiles": {
   "title": "Summa contra Gentiles",
@@ -7455,6 +7468,9 @@
  "Socrates": {
   "title": "Socrates",
   "priority": 1,
+  "by_article": {
+   "arian-controversy": "Socrates of Constantinople"
+  },
   "checked": "2026-12-23"
  },
  "Heraclitus": {
@@ -7514,6 +7530,1473 @@
  },
  "Werner Elert": {
   "title": "Werner Elert",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jews": {
+  "title": "Jews",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "of": true
+ },
+ "Jewish": {
+  "title": "Jews",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jew": {
+  "title": "Jews",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jewish Christians": {
+  "title": "Jewish Christianity",
+  "priority": 1,
+  "planned": "THG-0232",
+  "checked": "2026-12-23"
+ },
+ "Jewish Christian": {
+  "title": "Jewish Christianity",
+  "priority": 1,
+  "planned": "THG-0232",
+  "checked": "2026-12-23"
+ },
+ "Jewish Christianity": {
+  "title": "Jewish Christianity",
+  "priority": 1,
+  "planned": "THG-0232",
+  "checked": "2026-12-23"
+ },
+ "Israel": {
+  "title": "Israelites",
+  "priority": 1,
+  "after": " (?:today|and Palestine)",
+  "before": "(?:state of|modern) $",
+  "checked": "2026-12-23",
+  "of": true
+ },
+ "Israelites": {
+  "title": "Israelites",
+  "priority": 1,
+  "after": " (?:today|and Palestine)",
+  "before": "(?:state of|modern) $",
+  "checked": "2026-12-23"
+ },
+ "Israelite": {
+  "title": "Israelites",
+  "priority": 1,
+  "after": " (?:today|and Palestine)",
+  "before": "(?:state of|modern) $",
+  "checked": "2026-12-23"
+ },
+ "Greek": {
+  "title": "Greek language",
+  "priority": 1,
+  "after": " (?:philosoph|church|Christ|fathers|and Roman|and Slav|rule|ways|thought|culture|religion|gods|world|cit|myth|historian|poet|writers|theolog|mythology)",
+  "by_article": {
+   "christian-denominations-and-traditions": "Greek Orthodox Church",
+   "oriental-orthodox-churches": "Greek Orthodox Church",
+   "purgatory": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Greek philosophy": {
+  "title": "Ancient Greek philosophy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Greek philosophers": {
+  "title": "Ancient Greek philosophy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Greek and Roman philosophers": {
+  "title": "Ancient Greek philosophy",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hebrew": {
+  "title": "Hebrew language",
+  "priority": 1,
+  "after": " (?:prophets|people|names)",
+  "checked": "2026-12-23"
+ },
+ "Syriac": {
+  "title": "Syriac language",
+  "priority": 1,
+  "after": " (?:church|tradition|writers|fathers|theolog|poet|world|and)",
+  "by_article": {
+   "christology": "Syriac Orthodox Church",
+   "christian-denominations-and-traditions": "Syriac Orthodox Church",
+   "council-of-chalcedon-451": "Syriac Orthodox Church",
+   "eastern-orthodox-church": "Syriac Orthodox Church",
+   "sacraments-and-ordinances": "Syriac Orthodox Church",
+   "ecumenical-councils": "Syriac Orthodox Church",
+   "catholic-church-catholicism": "Syriac Christianity"
+  },
+  "checked": "2026-12-23"
+ },
+ "Syriac Christianity": {
+  "title": "Syriac Christianity",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syriac Christians": {
+  "title": "Syriac Christianity",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syriac churches": {
+  "title": "Syriac Christianity",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Latin Vulgate": {
+  "title": "Vulgate",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Latin Bible": {
+  "title": "Vulgate",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Latin West": {
+  "title": "Greek East and Latin West",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Greek East": {
+  "title": "Greek East and Latin West",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "West": {
+  "title": "Western Christianity",
+  "priority": 1,
+  "before": "(?:American|Middle|modern|Church of the) $",
+  "after": " (?:coast|bank)",
+  "by_article": {
+   "systematic-theology": "",
+   "sojourner-truth": "",
+   "john-newton": "",
+   "pauline-letters": "",
+   "global-christianity": "Western world"
+  },
+  "checked": "2026-12-23",
+  "of": true
+ },
+ "Western Christianity": {
+  "title": "Western Christianity",
+  "priority": 1,
+  "before": "(?:American|Middle|modern) $",
+  "after": " (?:coast|bank)",
+  "by_article": {
+   "systematic-theology": "",
+   "sojourner-truth": "",
+   "john-newton": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Western Christians": {
+  "title": "Western Christianity",
+  "priority": 1,
+  "before": "(?:American|Middle|modern) $",
+  "after": " (?:coast|bank)",
+  "by_article": {
+   "systematic-theology": "",
+   "sojourner-truth": "",
+   "john-newton": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Western churches": {
+  "title": "Western Christianity",
+  "priority": 1,
+  "before": "(?:American|Middle|modern) $",
+  "after": " (?:coast|bank)",
+  "by_article": {
+   "systematic-theology": "",
+   "sojourner-truth": "",
+   "john-newton": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Western church": {
+  "title": "Western Christianity",
+  "priority": 1,
+  "before": "(?:American|Middle|modern) $",
+  "after": " (?:coast|bank)",
+  "by_article": {
+   "systematic-theology": "",
+   "sojourner-truth": "",
+   "john-newton": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Western Church": {
+  "title": "Western Christianity",
+  "priority": 1,
+  "before": "(?:American|Middle|modern) $",
+  "after": " (?:coast|bank)",
+  "by_article": {
+   "systematic-theology": "",
+   "sojourner-truth": "",
+   "john-newton": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "East": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Eastern Christianity": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Eastern Christians": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Eastern churches": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Eastern church": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Eastern Church": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Eastern Christian": {
+  "title": "Eastern Christianity",
+  "priority": 1,
+  "before": "(?:Near|Middle|Far|toward the|North|South) $",
+  "by_article": {
+   "global-christianity": "",
+   "john-knox": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Byzantine": {
+  "title": "Byzantine Empire",
+  "priority": 1,
+  "after": " text",
+  "by_article": {
+   "catholic-church-catholicism": "Byzantine Rite",
+   "textual-criticism-of-the-bible": "Byzantine text-type"
+  },
+  "checked": "2026-12-23"
+ },
+ "evangelical": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "evangelicals": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Evangelical": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Evangelicals": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Evangelicalism": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "evangelicalism": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "evangelical Protestants": {
+  "title": "Evangelicalism",
+  "priority": 1,
+  "planned": "THG-0571",
+  "by_article": {
+   "francis-of-assisi": "",
+   "jan-hus": "",
+   "lutheran-reformation": "",
+   "english-reformation": "",
+   "martin-luther": "",
+   "lutheran-christianity": "",
+   "radical-reformation": "",
+   "swiss-and-reformed-reformations": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Pietist": {
+  "title": "Pietism",
+  "priority": 1,
+  "planned": "THG-0305",
+  "checked": "2026-12-23"
+ },
+ "Pietists": {
+  "title": "Pietism",
+  "priority": 1,
+  "planned": "THG-0305",
+  "checked": "2026-12-23"
+ },
+ "Muslim": {
+  "title": "Islam",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Islamic": {
+  "title": "Islam",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Qur'an": {
+  "title": "Quran",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Quran": {
+  "title": "Quran",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hindu": {
+  "title": "Hinduism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rabbinic Judaism": {
+  "title": "Rabbinic Judaism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "rabbinic Judaism": {
+  "title": "Rabbinic Judaism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Last Supper": {
+  "title": "Last Supper",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Articles of Religion": {
+  "title": "Thirty-nine Articles",
+  "priority": 1,
+  "planned": "THG-0037",
+  "checked": "2026-12-23"
+ },
+ "Anglican Articles": {
+  "title": "Thirty-nine Articles",
+  "priority": 1,
+  "planned": "THG-0037",
+  "checked": "2026-12-23"
+ },
+ "Dead Sea scrolls": {
+  "title": "Dead Sea Scrolls",
+  "priority": 1,
+  "planned": "THG-0349",
+  "checked": "2026-12-23"
+ },
+ "Adam and Eve": {
+  "title": "Adam and Eve",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Adam": {
+  "title": "Adam",
+  "priority": 1,
+  "after": " and Christ",
+  "checked": "2026-12-23"
+ },
+ "Noah": {
+  "title": "Noah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Samuel": {
+  "title": "Samuel",
+  "priority": 1,
+  "before": "(?:[12]|father) $",
+  "by_article": {
+   "old-testament-prophets": "Books of Samuel",
+   "old-testament-hebrew-bible": "Books of Samuel",
+   "biblical-studies-scope-and-methods": "Books of Samuel",
+   "deuterocanonical-books-and-apocrypha": "Books of Samuel",
+   "deuterocanonical-books-individual-texts": "Books of Samuel",
+   "pentateuch-torah": "Books of Samuel",
+   "john-wesley": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Kings": {
+  "title": "Books of Kings",
+  "priority": 1,
+  "before": "[12] $",
+  "checked": "2026-12-23"
+ },
+ "Chronicles": {
+  "title": "Books of Chronicles",
+  "priority": 1,
+  "before": "[12] $",
+  "checked": "2026-12-23"
+ },
+ "Saul": {
+  "title": "Saul",
+  "priority": 1,
+  "by_article": {
+   "paul-the-apostle": "",
+   "acts-of-the-apostles": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Jacob": {
+  "title": "Jacob",
+  "priority": 1,
+  "after": " (?:Baradaeus|and his)",
+  "by_article": {
+   "oriental-orthodox-churches": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Joseph": {
+  "title": "Joseph (Genesis)",
+  "priority": 1,
+  "by_article": {
+   "john-newton": "",
+   "jesus-of-nazareth": "",
+   "christian-ethics": "",
+   "restorationist-christianity": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Joseph of Arimathea": {
+  "title": "Joseph of Arimathea",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Titus": {
+  "title": "Epistle to Titus",
+  "priority": 1,
+  "after": " \\d",
+  "checked": "2026-12-23",
+  "planned": "THG-0448"
+ },
+ "1 Enoch": {
+  "title": "Book of Enoch",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0500"
+ },
+ "Jubilees": {
+  "title": "Book of Jubilees",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Samaritan": {
+  "title": "Samaritans",
+  "priority": 1,
+  "by_article": {
+   "textual-criticism-of-the-bible": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Samaritans": {
+  "title": "Samaritans",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Good Samaritan": {
+  "title": "Parable of the Good Samaritan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Prodigal Son": {
+  "title": "Parable of the Prodigal Son",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Civil War": {
+  "title": "American Civil War",
+  "priority": 1,
+  "by_article": {
+   "anglican-communion": "English Civil War"
+  },
+  "checked": "2026-12-23"
+ },
+ "Prayer Book": {
+  "title": "Book of Common Prayer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "African American": {
+  "title": "African Americans",
+  "priority": 1,
+  "by_article": {
+   "john-wesley": "",
+   "wesleyan-and-methodist-traditions": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "African Americans": {
+  "title": "African Americans",
+  "priority": 1,
+  "by_article": {
+   "john-wesley": "",
+   "wesleyan-and-methodist-traditions": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Sinai": {
+  "title": "Mount Sinai",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Babel": {
+  "title": "Tower of Babel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hagar": {
+  "title": "Hagar",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aaron": {
+  "title": "Aaron",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Abel": {
+  "title": "Cain and Abel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cain": {
+  "title": "Cain and Abel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Elijah": {
+  "title": "Elijah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Elisha": {
+  "title": "Elisha",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Judas Iscariot": {
+  "title": "Judas Iscariot",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Caiaphas": {
+  "title": "Caiaphas",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nicodemus": {
+  "title": "Nicodemus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lazarus": {
+  "title": "Lazarus of Bethany",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bethlehem": {
+  "title": "Bethlehem",
+  "priority": 1,
+  "by_article": {
+   "jan-hus": "Bethlehem Chapel"
+  },
+  "checked": "2026-12-23"
+ },
+ "Nazareth": {
+  "title": "Nazareth",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jezebel": {
+  "title": "Jezebel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Deborah": {
+  "title": "Deborah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Huldah": {
+  "title": "Huldah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mordecai": {
+  "title": "Mordecai",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Holofernes": {
+  "title": "Holofernes",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Herod the Great": {
+  "title": "Herod the Great",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Herod Agrippa": {
+  "title": "Herod Agrippa",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "King Hezekiah": {
+  "title": "Hezekiah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Seleucid": {
+  "title": "Seleucid Empire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Seleucids": {
+  "title": "Seleucid Empire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ptolemaic": {
+  "title": "Ptolemaic Kingdom",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hasmonean": {
+  "title": "Hasmonean dynasty",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Carolingian": {
+  "title": "Carolingian Empire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Frankish": {
+  "title": "Franks",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sasanian": {
+  "title": "Sasanian Empire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mongol": {
+  "title": "Mongol Empire",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aksumite": {
+  "title": "Kingdom of Aksum",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Assyrian": {
+  "title": "Assyria",
+  "priority": 1,
+  "after": " \\[?(?:Church|church|Christ)",
+  "by_article": {
+   "church-of-the-east-tradition": "Assyrians"
+  },
+  "checked": "2026-12-23"
+ },
+ "Babylonian": {
+  "title": "Babylonia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Persian": {
+  "title": "Achaemenid Empire",
+  "priority": 1,
+  "by_article": {
+   "oriental-orthodox-churches": "Sasanian Empire",
+   "church-of-the-east-tradition": "Sasanian Empire"
+  },
+  "checked": "2026-12-23"
+ },
+ "Benedictines": {
+  "title": "Benedictines",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cistercians": {
+  "title": "Cistercians",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cluny": {
+  "title": "Cluny Abbey",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cîteaux": {
+  "title": "Cîteaux Abbey",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Clermont": {
+  "title": "Council of Clermont",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Cathars": {
+  "title": "Catharism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lollard": {
+  "title": "Lollardy",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0281"
+ },
+ "Waldensian": {
+  "title": "Waldensians",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0280"
+ },
+ "Muratorian Fragment": {
+  "title": "Muratorian fragment",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Letter of Aristeas": {
+  "title": "Letter of Aristeas",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Council in Trullo": {
+  "title": "Quinisext Council",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Leipzig Disputation": {
+  "title": "Leipzig Debate",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Augsburg Interim": {
+  "title": "Augsburg Interim",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Apology of the Augsburg Confession": {
+  "title": "Apology of the Augsburg Confession",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Consensus Tigurinus": {
+  "title": "Consensus Tigurinus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Confession of Dositheus": {
+  "title": "Synod of Jerusalem (1672)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Code of Canon Law": {
+  "title": "1983 Code of Canon Law",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Code of Canons of the Eastern Churches": {
+  "title": "Code of Canons of the Eastern Churches",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Codex Theodosianus": {
+  "title": "Codex Theodosianus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lambeth Quadrilateral": {
+  "title": "Chicago–Lambeth Quadrilateral",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Larger Catechism": {
+  "title": "Westminster Larger Catechism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Shorter Catechism": {
+  "title": "Westminster Shorter Catechism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Westminster Shorter Catechism": {
+  "title": "Westminster Shorter Catechism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Westminster Standards": {
+  "title": "Westminster Standards",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Presbyterian Church in America": {
+  "title": "Presbyterian Church in America",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Presbyterian Church in the United States of America": {
+  "title": "Presbyterian Church in the United States of America",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Anglican Church in North America": {
+  "title": "Anglican Church in North America",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Assemblies of God of Brazil": {
+  "title": "Assembleias de Deus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Apostolic Faith Mission": {
+  "title": "Apostolic Faith Mission of South Africa",
+  "priority": 1,
+  "by_article": {
+   "pentecostal-and-charismatic-christianity": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Foursquare Church": {
+  "title": "Foursquare Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Brethren in Christ": {
+  "title": "Brethren in Christ Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ancient Church of the East": {
+  "title": "Ancient Church of the East",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Syriac Orthodox Church of Antioch": {
+  "title": "Syriac Orthodox Church",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0515"
+ },
+ "Syro-Malabar": {
+  "title": "Syro-Malabar Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Melkite": {
+  "title": "Melkite Greek Catholic Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Chaldean": {
+  "title": "Chaldean Catholic Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ethiopian Orthodox": {
+  "title": "Ethiopian Orthodox Tewahedo Church",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0516"
+ },
+ "Evangelical Church in Germany": {
+  "title": "Evangelical Church in Germany",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nederduitse Gereformeerde Kerk": {
+  "title": "Dutch Reformed Church in South Africa (NGK)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "New Revised Standard Version": {
+  "title": "New Revised Standard Version",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Wycliffite Bible": {
+  "title": "Wycliffe's Bible",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Letter of Jeremiah": {
+  "title": "Letter of Jeremiah",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0419"
+ },
+ "Gospel of Mary": {
+  "title": "Gospel of Mary",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bart Ehrman": {
+  "title": "Bart D. Ehrman",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Raymond Brown": {
+  "title": "Raymond E. Brown",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dale Allison": {
+  "title": "Dale Allison",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jon Levenson": {
+  "title": "Jon D. Levenson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ernst Käsemann": {
+  "title": "Ernst Käsemann",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Walter Bauer": {
+  "title": "Walter Bauer",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rodney Stark": {
+  "title": "Rodney Stark",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Craig Bartholomew": {
+  "title": "Craig Bartholomew",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eduard Schwartz": {
+  "title": "Eduard Schwartz",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Andrew Melville": {
+  "title": "Andrew Melville",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Charles Lyell": {
+  "title": "Charles Lyell",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Perkins": {
+  "title": "William Perkins (theologian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "William Caxton": {
+  "title": "William Caxton",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Saadia Gaon": {
+  "title": "Saadia Gaon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rabbi Akiba": {
+  "title": "Rabbi Akiva",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Didymus the Blind": {
+  "title": "Didymus the Blind",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Thomas of Celano": {
+  "title": "Thomas of Celano",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jacques de Vitry": {
+  "title": "James of Vitry",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Caspar Schwenkfeld": {
+  "title": "Caspar Schwenckfeld",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gottfried Thomasius": {
+  "title": "Gottfried Thomasius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Charles IV": {
+  "title": "Charles IV, Holy Roman Emperor",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Humphrey Munmouth": {
+  "title": "Humphrey Monmouth",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pope Leo III": {
+  "title": "Pope Leo III",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pope Paul III": {
+  "title": "Pope Paul III",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Theodotus of Byzantium": {
+  "title": "Theodotus of Byzantium",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "James Stephen": {
+  "title": "James Stephen (British politician)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Thomas Lindsay": {
+  "title": "Thomas Martin Lindsay",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Peter Harrison": {
+  "title": "Peter Harrison (historian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jerry Walls": {
+  "title": "Jerry Walls",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Douglas Stuart": {
+  "title": "Douglas Stuart (biblical scholar)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "David Garland": {
+  "title": "David E. Garland",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John McGuckin": {
+  "title": "John McGuckin",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Coffey": {
+  "title": "John Coffey (historian)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Frances Dana Barker Gage": {
+  "title": "Frances Dana Barker Gage",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "San Damiano": {
+  "title": "San Damiano, Assisi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "La Verna": {
+  "title": "La Verna",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Greccio": {
+  "title": "Greccio",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gubbio": {
+  "title": "Gubbio",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Troas": {
+  "title": "Alexandria Troas",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pisidian Antioch": {
+  "title": "Antioch of Pisidia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Shechem": {
+  "title": "Shechem",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Delphi": {
+  "title": "Delphi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ottoman Turks": {
+  "title": "Ottoman Turks",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Corn Laws": {
+  "title": "Corn Laws",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Union Army": {
+  "title": "Union army",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "United States Constitution": {
+  "title": "Constitution of the United States",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Parliament": {
+  "title": "Parliament of the United Kingdom",
+  "priority": 1,
+  "by_article": {
+   "english-reformation": "Parliament of England",
+   "protestant-reformation": "Parliament of England",
+   "westminster-assembly-1643-1653": "Parliament of England",
+   "anglican-communion": "Parliament of England",
+   "jan-hus": "Parliament of England",
+   "john-knox": "Parliament of Scotland"
+  },
+  "before": "(?:Acts? of|World\\'s) $",
+  "checked": "2026-12-23"
+ },
+ "Peace of Kappel": {
+  "title": "Second War of Kappel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mühlberg": {
+  "title": "Battle of Mühlberg",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tang": {
+  "title": "Tang dynasty",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Great Persecution": {
+  "title": "Diocletianic Persecution",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Deuteronomistic History": {
+  "title": "Deuteronomist",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Moravian": {
+  "title": "Moravian Church",
+  "priority": 1,
+  "planned": "THG-0545",
+  "by_article": {
+   "radical-reformation": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Catholic Encyclopedia": {
+  "title": "Catholic Encyclopedia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jewish Encyclopedia": {
+  "title": "The Jewish Encyclopedia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dictionary of National Biography": {
+  "title": "Dictionary of National Biography",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Just War Theory": {
+  "title": "Just war theory",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Catholic Charismatic Renewal": {
+  "title": "Catholic Charismatic Renewal",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pontifical Council for Promoting Christian Unity": {
+  "title": "Dicastery for Promoting Christian Unity",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "United Bible Societies": {
+  "title": "United Bible Societies",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Order of Friars Minor": {
+  "title": "Order of Friars Minor",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Order of Saint Augustine": {
+  "title": "Order of Saint Augustine",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Vatican I": {
+  "title": "First Vatican Council",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0319"
+ },
+ "Ugaritic": {
+  "title": "Ugaritic",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Two-Gospel hypothesis": {
+  "title": "Two-gospel hypothesis",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Old Princeton": {
+  "title": "Princeton theology",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Malankara": {
+  "title": "Malankara Church",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nubian": {
+  "title": "Nubia",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nordic": {
+  "title": "Nordic countries",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rus'": {
+  "title": "Kievan Rus'",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Slavic": {
+  "title": "Slavs",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Lyons": {
+  "title": "Lyon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Berlin": {
+  "title": "Berlin",
+  "priority": 1,
+  "by_article": {
+   "old-testament-poetry-and-wisdom": ""
+  },
+  "checked": "2026-12-23"
+ },
+ "Glasgow": {
+  "title": "Glasgow",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Perth": {
+  "title": "Perth, Scotland",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rochester": {
+  "title": "Rochester, New York",
+  "priority": 1,
+  "by_article": {
+   "john-knox": "Rochester, Kent"
+  },
+  "checked": "2026-12-23"
+ },
+ "Northampton": {
+  "title": "Northampton, Massachusetts",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Letter of James": {
+  "title": "Epistle of James",
+  "priority": 1,
+  "planned": "THG-0451",
+  "checked": "2026-12-23"
+ },
+ "letter of James": {
+  "title": "Epistle of James",
+  "priority": 1,
+  "planned": "THG-0451",
+  "checked": "2026-12-23"
+ },
+ "Anglican Articles of Religion": {
+  "title": "Thirty-nine Articles",
+  "priority": 1,
+  "planned": "THG-0037",
+  "checked": "2026-12-23"
+ },
+ "Babylonian exile": {
+  "title": "Babylonian captivity",
+  "priority": 1,
+  "planned": "THG-0470",
+  "checked": "2026-12-23"
+ },
+ "Baptist War": {
+  "title": "Baptist War",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ignatius Zakka": {
+  "title": "Ignatius Zakka I",
   "priority": 1,
   "checked": "2026-12-23"
  }
