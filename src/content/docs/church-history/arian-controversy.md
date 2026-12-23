@@ -37,7 +37,7 @@ Anatolios notes that the parties named themselves only as the true church and ca
 
 ### The Scripture at issue
 
-Williams judges it probable that the first disagreements between Arius and Alexander centered on Psalm 45:7-8, Proverbs 8:22, and [Isaiah](/historical-figures-and-councils/isaiah/) 1:2, and agrees with those who say the controversy was essentially about how to interpret [Scripture](/systematic-theology/scripture-and-its-authority/).[^williams-arius] Alexander noted that Arius's side appealed to Proverbs 8:22, and [Eusebius of Nicomedia](https://en.wikipedia.org/wiki/Eusebius_of_Nicomedia "Eusebius of Nicomedia on Wikipedia") quoted it in a letter.[^williams-arius] In the BSB the verse reads:
+Williams judges it probable that the first disagreements between Arius and Alexander centered on Psalm 45:7-8, Proverbs 8:22, and [Isaiah](https://en.wikipedia.org/wiki/Book_of_Isaiah "Isaiah on Wikipedia") 1:2, and agrees with those who say the controversy was essentially about how to interpret [Scripture](/systematic-theology/scripture-and-its-authority/).[^williams-arius] Alexander noted that Arius's side appealed to Proverbs 8:22, and [Eusebius of Nicomedia](https://en.wikipedia.org/wiki/Eusebius_of_Nicomedia "Eusebius of Nicomedia on Wikipedia") quoted it in a letter.[^williams-arius] In the BSB the verse reads:
 
 > The LORD created me as His first course, before His works of old.
 >

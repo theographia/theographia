@@ -231,7 +231,10 @@
   "priority": 1,
   "planned": "THG-0404",
   "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "isaiah": "Amos (prophet)"
+  }
  },
  "Amsterdam": {
   "title": "Amsterdam",
@@ -2671,7 +2674,16 @@
   "planned": "THG-0594",
   "checked": "2026-12-22",
   "by_article": {
-   "gospel-of-matthew": "Book of Isaiah"
+   "gospel-of-matthew": "Book of Isaiah",
+   "john-knox": "Book of Isaiah",
+   "arian-controversy": "Book of Isaiah",
+   "biblical-story-of-creation-fall-and-restoration": "Book of Isaiah",
+   "covenant-in-the-bible": "Book of Isaiah",
+   "old-testament-prophets": "Book of Isaiah",
+   "old-testament-hebrew-bible": "Book of Isaiah",
+   "gospel-of-luke": "Book of Isaiah",
+   "mary-mother-of-jesus": "Book of Isaiah",
+   "atonement": "Book of Isaiah"
   }
  },
  "Islam": {
@@ -3908,7 +3920,10 @@
  "Neapolis": {
   "title": "Kavala",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "justin-martyr": ""
+  }
  },
  "Near East": {
   "title": "Near East",
@@ -7601,7 +7616,10 @@
   "after": " (?:today|and Palestine)",
   "before": "(?:state of|modern) $",
   "checked": "2026-12-23",
-  "of": true
+  "of": true,
+  "by_article": {
+   "isaiah": "Kingdom of Israel (Samaria)"
+  }
  },
  "Israelites": {
   "title": "Israelites",
@@ -7620,7 +7638,7 @@
  "Greek": {
   "title": "Greek language",
   "priority": 1,
-  "after": " (?:philosoph|church|Christ|fathers|and Roman|and Slav|rule|ways|thought|culture|religion|gods|world|cit|myth|historian|poet|writers|theolog|mythology)",
+  "after": " (?:philosoph|think|church|Christ|fathers|and Roman|and Slav|rule|ways|thought|culture|religion|gods|world|cit|myth|historian|poet|writers|theolog|mythology)",
   "by_article": {
    "christian-denominations-and-traditions": "Greek Orthodox Church",
    "oriental-orthodox-churches": "Greek Orthodox Church",
@@ -9740,7 +9758,10 @@
   "title": "Judas Iscariot",
   "priority": 2,
   "after": "(?:\\s+(?:[A-Z]|son))",
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "purgatory": "Judas Maccabeus"
+  }
  },
  "Eden": {
   "title": "Garden of Eden",
@@ -9896,6 +9917,143 @@
  },
  "the evangelist Mark": {
   "title": "Mark the Evangelist",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ahaz": {
+  "title": "Ahaz",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Antoninus Pius": {
+  "title": "Antoninus Pius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Crescens": {
+  "title": "Crescens the Cynic",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eid al-Adha": {
+  "title": "Eid al-Adha",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Gordon McConville": {
+  "title": "Gordon McConville",
+  "priority": 1
+ },
+ "Handel": {
+  "title": "George Frideric Handel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Haran": {
+  "title": "Harran",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hebron": {
+  "title": "Hebron",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ishmael": {
+  "title": "Ishmael",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Van Seters": {
+  "title": "John Van Seters",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Kaaba": {
+  "title": "Kaaba",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Machpelah": {
+  "title": "Cave of the Patriarchs",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Manasseh": {
+  "title": "Manasseh of Judah",
+  "priority": 1,
+  "after": "(?:\\s+and\\s+Ephraim)",
+  "checked": "2026-12-23"
+ },
+ "Marcus Aurelius": {
+  "title": "Marcus Aurelius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mecca": {
+  "title": "Mecca",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Muhammad": {
+  "title": "Muhammad",
+  "priority": 2,
+  "after": "(?:\\s+[A-Z])",
+  "checked": "2026-12-23"
+ },
+ "Nablus": {
+  "title": "Nablus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nahum Sarna": {
+  "title": "Nahum M. Sarna",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Psalm 22": {
+  "title": "Psalm 22",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rusticus": {
+  "title": "Junius Rusticus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sennacherib": {
+  "title": "Sennacherib",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sodom": {
+  "title": "Sodom and Gomorrah",
+  "priority": 1,
+  "after": "(?:\\s+and\\s+Gomorrah)",
+  "checked": "2026-12-23"
+ },
+ "Thomas Thompson": {
+  "title": "Thomas L. Thompson",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tremper Longman": {
+  "title": "Tremper Longman",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Trypho": {
+  "title": "Dialogue with Trypho",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ur of the Chaldeans": {
+  "title": "Ur of the Chaldees",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Uzziah": {
+  "title": "Uzziah",
   "priority": 1,
   "checked": "2026-12-23"
  }

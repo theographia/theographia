@@ -43,7 +43,7 @@ Theologians describe God's character through attributes. Several schemes are use
   Traditionally this has been taken to mean that God does not change in his being, knowledge, or purposes. Some contemporary theologians argue that God changes in relationship, in that God responds to creatures, and they distinguish between God's unchanging character and God's responsive action.[^erickson-ct]
 
 - **Power, knowledge, and presence.** God is described as all-powerful (omnipotent), all-knowing (omniscient), and present everywhere (omnipresent). Theologians discuss what these mean precisely, for example whether omnipotence includes the ability to do what is logically contradictory ([Millard Erickson](https://en.wikipedia.org/wiki/Millard_Erickson "Millard Erickson on Wikipedia") answers that it does not),[^erickson-ct] and how God's knowledge of the future is related to human freedom.
-- **Holiness.** God's holiness is central in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and is the theme of the vision of Isaiah in the temple. See Isaiah 6:3.
+- **Holiness.** God's holiness is central in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and is the theme of the vision of Isaiah in the temple. See [Isaiah](/historical-figures-and-councils/isaiah/) 6:3.
 
 - **Mercy, justice, and love.** The Old Testament gives a classic statement of God's character when God declares his name to Moses:
 

@@ -79,7 +79,7 @@ He held that the sacraments belong to Christ and that their validity does not de
 
 ### The City of God
 
-Alaric's [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") captured Rome in 410, and some pagans blamed the abandonment of the old gods. In *The City of God* Augustine answered that Rome's history had been full of misfortunes and vices before [Christianity](/church-history/history-of-christianity/), and he described history as the story of two communities, the city of God and the earthly city, which are formed by different loves and are mingled until the [last judgment](/systematic-theology/eschatology/).[^augustine-cityofgod-ccel][^ndt-davie] He took the phrase "city of God" from the Psalms, and he quotes this verse first:
+Alaric's [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") [captured Rome](https://en.wikipedia.org/wiki/Sack_of_Rome_%28410%29 "captured Rome on Wikipedia") in 410, and some pagans blamed the abandonment of the old gods. In *The City of God* Augustine answered that Rome's history had been full of misfortunes and vices before [Christianity](/church-history/history-of-christianity/), and he described history as the story of two communities, the city of God and the earthly city, which are formed by different loves and are mingled until the [last judgment](/systematic-theology/eschatology/).[^augustine-cityofgod-ccel][^ndt-davie] He took the phrase "city of God" from the Psalms, and he quotes this verse first:
 
 > Glorious things are ascribed to you, O city of God. Selah
 >

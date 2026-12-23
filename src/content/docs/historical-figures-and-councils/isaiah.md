@@ -6,21 +6,21 @@ id: "THG-0594"
 
 ## Quick Summary
 
-"Here am I. Send me!" With these words, spoken in a vision of God's throne, Isaiah became a prophet (Isaiah 6:8, BSB). He lived in Jerusalem in the second half of the eighth century BC, when the armies of Assyria were swallowing one small kingdom after another. For about forty years he brought messages from God to the kings and leading people of Judah.[^bo-isaiah]
+"Here am I. Send me!" With these words, spoken in a vision of God's throne, Isaiah became a prophet (Isaiah 6:8, BSB). He lived in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") in the second half of the eighth century BC, when the armies of [Assyria](https://en.wikipedia.org/wiki/Assyria "Assyria on Wikipedia") were swallowing one small kingdom after another. For about forty years he brought messages from [God](/systematic-theology/doctrine-of-god/) to the kings and leading people of Judah.[^bo-isaiah]
 
-The book that bears his name is quoted in the New Testament more than almost any other, and it is heard in synagogues and churches all over the world.[^bo-isaiah] Most modern scholars think that Isaiah himself spoke only part of it. This article is about the man: what is known of his life, what he taught, and how he has been remembered. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). The prophets in general are treated in [Old Testament Prophets](/biblical-studies/old-testament-prophets/).
+The book that bears his name is quoted in the [New Testament](/biblical-studies/new-testament/) more than almost any other, and it is heard in synagogues and churches all over the world.[^bo-isaiah] Most modern scholars think that Isaiah himself spoke only part of it. This article is about the man: what is known of his life, what he taught, and how he has been remembered. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). The prophets in general are treated in [Old Testament Prophets](/biblical-studies/old-testament-prophets/).
 
 ## Core Concepts
 
 ### What is known of his life
 
-Everything reliable comes from the Bible, chiefly from the book of Isaiah and from 2 Kings 18-20. He was the son of Amoz. (This is not the prophet Amos.) He was married to a woman called "the prophetess," and he had at least two sons, whose names were messages in themselves. One was Shear-jashub, "a remnant will return." The other was Maher-shalal-hash-baz, which means something like "quick to the plunder."[^hahn-isaiah]
+Everything reliable comes from [the Bible](/systematic-theology/scripture-and-its-authority/), chiefly from the book of Isaiah and from 2 Kings 18-20. He was the son of Amoz. (This is not the prophet [Amos](https://en.wikipedia.org/wiki/Amos_%28prophet%29 "Amos on Wikipedia").) He was married to a woman called "the prophetess," and he had at least two sons, whose names were messages in themselves. One was Shear-jashub, "a remnant will return." The other was Maher-shalal-hash-baz, which means something like "quick to the plunder."[^hahn-isaiah]
 
-He could speak to kings face to face, and so he may have come from a leading family.[^hahn-isaiah] He had a circle of disciples who kept his words (Isaiah 8:16). Once, for three years, he went about stripped and barefoot like a prisoner of war. It was a sign that Egypt, on which some of his people relied, would be defeated.[^mcconville-isaiah]
+He could speak to kings face to face, and so he may have come from a leading family.[^hahn-isaiah] He had a circle of disciples who kept his words (Isaiah 8:16). Once, for three years, he went about stripped and barefoot like a prisoner of war. It was a sign that [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), on which some of his people relied, would be defeated.[^mcconville-isaiah]
 
 ### The vision in the Temple
 
-In the year that King Uzziah died, about 740 BC, Isaiah saw the Lord on a high throne.[^odcc] Winged seraphim called to one another:
+In the year that King [Uzziah](https://en.wikipedia.org/wiki/Uzziah "Uzziah on Wikipedia") died, about 740 BC, Isaiah saw the Lord on a high throne.[^odcc] Winged seraphim called to one another:
 
 > And they were calling out to one another: “Holy, holy, holy is the LORD of Hosts; all the earth is full of His glory.”
 >
@@ -35,31 +35,31 @@ Isaiah cried out that he was a man of unclean lips. One of the seraphim touched 
 - **God rules all nations.** Even mighty Assyria is only a stick in God's hand, and it will be judged in its turn (Isaiah 10:5-15). J. Blake Couey notes that this passage almost certainly goes back to Isaiah himself.[^bo-isaiah]
 - **Trust betrayed.** In a song, God is a farmer who does everything for his vineyard and gets only bad grapes. The vineyard is his own people (Isaiah 5:1-7).
 - **A remnant.** Disaster will come, but some will be left.[^odcc]
-- **Hope.** The book looks for a just king from the family of David, and for a day when nations "will beat their swords into plowshares" (Isaiah 2:4, BSB).
+- **Hope.** The book looks for a just king from the family of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia"), and for a day when nations "will beat their swords into plowshares" (Isaiah 2:4, BSB).
 
 ### Ahaz and the sign of Immanuel
 
-About 735 BC the kings of Israel and Syria marched against Jerusalem to force King Ahaz into their league against Assyria.[^bo-isaiah] Isaiah told Ahaz to stay calm: "If you do not stand firm in your faith, then you will not stand at all" (Isaiah 7:9, BSB). Ahaz would not ask for a sign. Isaiah gave him one anyway. A young woman would have a son called Immanuel, "God with us," and before the boy was old enough to choose between good and bad the two kings would be gone.
+About 735 BC the kings of [Israel](https://en.wikipedia.org/wiki/Kingdom_of_Israel_%28Samaria%29 "Israel on Wikipedia") and [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia") marched against Jerusalem to force King [Ahaz](https://en.wikipedia.org/wiki/Ahaz "Ahaz on Wikipedia") into their league against Assyria.[^bo-isaiah] Isaiah told Ahaz to stay calm: "If you do not stand firm in your faith, then you will not stand at all" (Isaiah 7:9, BSB). Ahaz would not ask for a sign. Isaiah gave him one anyway. A young woman would have a son called Immanuel, "God with us," and before the boy was old enough to choose between good and bad the two kings would be gone.
 
-The Hebrew word for the mother, *almah*, means a young woman old enough to marry. The Greek translation used a word that means "virgin," and the Gospel of Matthew quotes it when it tells of the birth of Jesus.[^witherington-isaiah]
+The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") word for the mother, *almah*, means a young woman old enough to marry. The [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation used a word that means "virgin," and the [Gospel of Matthew](/biblical-studies/gospel-of-matthew/) quotes it when it tells of the birth of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^witherington-isaiah]
 
-- **Jewish readers** have usually taken the child to be one born in Isaiah's own time.
+- **[Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") readers** have usually taken the child to be one born in Isaiah's own time.
 - **Christians** have traditionally seen a prophecy of the virgin birth.
 - **Many Christian scholars** today hold both together. The sign was first for Ahaz, and it found a fuller meaning in Christ.
 
 Ahaz chose to call on Assyria for help. Judah became its subject.
 
-Two chapters later comes a poem about a royal child who is called "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace" (Isaiah 9:6, BSB). Christians hear it at Christmas as a prophecy of Christ. Many scholars and Jewish readers connect it first with a king of Isaiah's own day, often Hezekiah.
+Two chapters later comes a poem about a royal child who is called "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace" (Isaiah 9:6, BSB). Christians hear it at [Christmas](https://en.wikipedia.org/wiki/Christmas "Christmas on Wikipedia") as a prophecy of Christ. Many scholars and Jewish readers connect it first with a king of Isaiah's own day, often Hezekiah.
 
 ### Hezekiah and the siege of 701
 
-King Hezekiah, the son of Ahaz, rebelled against Assyria. In 701 BC King Sennacherib destroyed much of Judah and shut Hezekiah up in Jerusalem. The Bible tells how Isaiah promised that the city would not fall, and how the angel of the LORD struck down the Assyrian camp (Isaiah 36-37). Sennacherib's own record boasts of the tribute that Hezekiah paid, which 2 Kings also mentions.[^mcconville-isaiah] It does not claim that he took the city. After this Isaiah disappears from history.
+[King Hezekiah](https://en.wikipedia.org/wiki/Hezekiah "King Hezekiah on Wikipedia"), the son of Ahaz, rebelled against Assyria. In 701 BC King [Sennacherib](https://en.wikipedia.org/wiki/Sennacherib "Sennacherib on Wikipedia") destroyed much of Judah and shut Hezekiah up in Jerusalem. The Bible tells how Isaiah promised that the city would not fall, and how the angel of the LORD struck down the Assyrian camp (Isaiah 36-37). Sennacherib's own record boasts of the tribute that Hezekiah paid, which 2 Kings also mentions.[^mcconville-isaiah] It does not claim that he took the city. After this Isaiah disappears from history.
 
 ## Historical Context
 
 ### Who wrote the book of Isaiah?
 
-The book has sixty-six chapters. The first thirty-nine are set mostly in the time of Assyria. From chapter 40 the scene changes. Jerusalem lies in ruins, the people are in Babylon, and Cyrus, the king of Persia who freed them in the sixth century, is mentioned by name.[^hahn-isaiah]
+The book has sixty-six chapters. The first thirty-nine are set mostly in the time of Assyria. From chapter 40 the scene changes. Jerusalem lies in ruins, the people are in [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia"), and [Cyrus](https://en.wikipedia.org/wiki/Cyrus_the_Great "Cyrus on Wikipedia"), the king of Persia who freed them in the sixth century, is mentioned by name.[^hahn-isaiah]
 
 - **More than one prophet.** Most scholars think that chapters 40 to 55 come from an unknown prophet near the end of the exile, about 540 BC, who is often called Second Isaiah. Chapters 56 to 66 are usually placed after the return.[^odcc] J. Gordon McConville, an evangelical scholar, accepts that the book grew over a long time. He argues that chapters 40 to 55 call for a response that only people in exile could have given.[^mcconville-isaiah]
 - **One prophet.** Until the eighteenth century nearly all readers took Isaiah to be the author of the whole. Some still do. John Oswalt points to words and themes that run all through the book, and he holds that Isaiah was shown the future.[^oswalt-isaiah]
@@ -69,13 +69,13 @@ Even in chapters 1 to 39, scholars debate which words are Isaiah's own. Some hav
 
 ### The story of his death
 
-The Bible does not tell how Isaiah died. Later Jewish tradition says that wicked King Manasseh had him sawn in two. The story is told in a work called the *Martyrdom and Ascension of Isaiah*, and Hebrews 11:37 may refer to it.[^hahn-isaiah] Historians regard it as legend.[^bo-isaiah]
+The Bible does not tell how Isaiah died. Later Jewish tradition says that wicked King [Manasseh](https://en.wikipedia.org/wiki/Manasseh_of_Judah "Manasseh on Wikipedia") had him sawn in two. The story is told in a work called the *Martyrdom and Ascension of Isaiah*, and Hebrews 11:37 may refer to it.[^hahn-isaiah] Historians regard it as legend.[^bo-isaiah]
 
 ### In Jewish tradition
 
-The rabbis placed Isaiah next to Moses among the prophets. They said that he had reduced all the commandments to two, justice and charity.[^jewish-enc-isaiah] More of the readings from the Prophets in the synagogue come from Isaiah than from any other book.[^bo-isaiah] They include words of comfort that are read after the fast for the destruction of the Temple.
+The rabbis placed Isaiah next to [Moses](/historical-figures-and-councils/moses/) among the prophets. They said that he had reduced all the commandments to two, justice and charity.[^jewish-enc-isaiah] More of the readings from the Prophets in the synagogue come from Isaiah than from any other book.[^bo-isaiah] They include words of comfort that are read after the fast for the destruction of the Temple.
 
-Among the Dead Sea Scrolls were at least twenty-one copies of Isaiah.[^bo-isaiah] One of them is almost complete, and it is about a thousand years older than the Hebrew copies known before.
+Among the [Dead Sea Scrolls](https://en.wikipedia.org/wiki/Dead_Sea_Scrolls "Dead Sea Scrolls on Wikipedia") were at least twenty-one copies of Isaiah.[^bo-isaiah] One of them is almost complete, and it is about a thousand years older than the Hebrew copies known before.
 
 ### In Christian tradition
 
@@ -85,9 +85,9 @@ The writers of the New Testament found Jesus throughout Isaiah: in the child cal
 >
 > Isaiah 53:5 (BSB)
 
-Christians have read this chapter as a prophecy of the death of Jesus. Jews have more often taken the servant to be the people of Israel, or a prophet or other righteous person.[^hb-isaiah-52-13] The book has been called "the Fifth Gospel."[^mcconville-isaiah] Its words are sung in the "Holy, holy, holy" of the Eucharist and in Handel's *Messiah*. Catholics and Orthodox honor Isaiah as a saint.
+Christians have read this chapter as a prophecy of the death of Jesus. Jews have more often taken the servant to be the people of Israel, or a prophet or other righteous person.[^hb-isaiah-52-13] The book has been called "the Fifth Gospel."[^mcconville-isaiah] Its words are sung in the "Holy, holy, holy" of the [Eucharist](/systematic-theology/sacraments-and-ordinances/) and in Handel's *Messiah*. [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) honor Isaiah as a saint.
 
-The Qur'an does not name him, but later Muslim collections of stories about the prophets do.[^bo-isaiah]
+The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") does not name him, but later [Muslim](https://en.wikipedia.org/wiki/Islam "Muslim on Wikipedia") collections of stories about the prophets do.[^bo-isaiah]
 
 ## Key Scripture References
 

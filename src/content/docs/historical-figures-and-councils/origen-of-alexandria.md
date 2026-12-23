@@ -34,7 +34,7 @@ He is also an important witness to the [New Testament](/biblical-studies/new-tes
 
 ### Reading for the deeper sense
 
-Origen believed that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) had inspired every part of Scripture. So every part must have a meaning worthy of God, even where the surface seems pointless or impossible.[^ndt-davie] Who, he asked, is so simple as to think that God planted trees in Eden like a farmer?[^origen-principles-4] Such details, he said, are figures that point to mysteries.
+Origen believed that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) had inspired every part of Scripture. So every part must have a meaning worthy of God, even where the surface seems pointless or impossible.[^ndt-davie] Who, he asked, is so simple as to think that God planted trees in [Eden](https://en.wikipedia.org/wiki/Garden_of_Eden "Eden on Wikipedia") like a farmer?[^origen-principles-4] Such details, he said, are figures that point to mysteries.
 
 He compared Scripture to a human being, with body, soul, and spirit:[^origen-principles-4][^kelly-ecd]
 
