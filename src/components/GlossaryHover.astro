@@ -12,7 +12,7 @@ const { title } = Astro.props;
 <script>
 	type Entry = { term: string; def: string; anchor: string; article: string | null; url: string | null; match: string[] | null; skip: string[] | null; cs: boolean };
 	const MAX = 150; // a safety stop, not a target
-	const SKIP = 'a, h1, h2, h3, h4, h5, h6, blockquote, sup, code, pre, figure, button, .theo-infobox, .theo-term, section.footnotes, [data-footnotes]';
+	const SKIP = 'script, style, a, h1, h2, h3, h4, h5, h6, blockquote, sup, code, pre, figure, button, .theo-infobox, .theo-term, section.footnotes, [data-footnotes]';
 
 	async function run() {
 		const marker = document.querySelector<HTMLElement>('[data-glossary-page]');
@@ -200,6 +200,24 @@ const { title } = Astro.props;
 				ul.appendChild(li);
 			}
 			box.hidden = false;
+			// Say how many terms there are, and offer the whole list when the box cuts it short.
+			box.querySelector('[data-keyterms-count]')!.textContent = `(${ordered.length})`;
+			const all = box.querySelector<HTMLButtonElement>('[data-keyterms-all]')!;
+			const label = () => {
+				const open = box.classList.contains('is-open');
+				all.textContent = open ? 'Show fewer terms' : `Show all ${ordered.length} terms`;
+				all.setAttribute('aria-expanded', String(open));
+			};
+			const measure = () => {
+				if (!box.classList.contains('is-open') && ul.clientHeight) all.hidden = ul.scrollHeight <= ul.clientHeight + 4 && ul.scrollWidth <= ul.clientWidth + 4;
+			};
+			all.addEventListener('click', () => {
+				box.classList.toggle('is-open');
+				ul.scrollTop = 0;
+				label();
+			});
+			label();
+			new ResizeObserver(measure).observe(ul);
 		});
 	}
 	if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
