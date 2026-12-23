@@ -486,12 +486,12 @@
  "Matthew": [
   "/biblical-studies/gospel-of-matthew/",
   "\\s+\\d|\\s+(?:the|Timothy)\\b|\\s+[A-Z]\\w+|\\.",
-  "(?:Saint|St\\.?|and|by|apostle|called|named) $"
+  "(?:Saint|St\\.?|and|by|apostle|called|named|evangelist|[Aa]postles) $"
  ],
  "Mark": [
   "/biblical-studies/gospel-of-mark/",
-  "\\s+\\d|\\s+(?:the|Timothy)\\b|\\s+[A-Z]\\w+|\\.|\\s+of\\b",
-  "(?:Saint|St\\.?|John|and|by|called|named) $"
+  "\\s+\\d|\\s+(?:the|Timothy)\\b|\\s+[A-Z]\\w+|\\.|\\s+of\\b|, Archbishop",
+  "(?:Saint|St\\.?|John|and|by|called|named|evangelist|[Aa]postles) $"
  ],
  "Jerome": [
   "/historical-figures-and-councils/jerome/",

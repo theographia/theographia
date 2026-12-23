@@ -122,7 +122,7 @@ Luke's songs are still said or sung every day in churches that keep morning and 
 - [Gospel of John](/biblical-studies/gospel-of-john/)
 - [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)
 - [New Testament](/biblical-studies/new-testament/)
-- Gospel of Matthew
+- [Gospel of Matthew](/biblical-studies/gospel-of-matthew/)
 
 ## Selected Bibliography
 

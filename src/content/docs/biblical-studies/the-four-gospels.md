@@ -125,7 +125,7 @@ All four Gospels are received as Scripture in the canon, even though a harmonize
 - [Biblical Canon](/biblical-studies/biblical-canon/)
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
 - [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/)
-- Gospel of Matthew
+- [Gospel of Matthew](/biblical-studies/gospel-of-matthew/)
 - [Gospel of John](/biblical-studies/gospel-of-john/)
 ## Selected Bibliography
 
