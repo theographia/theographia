@@ -79,7 +79,7 @@ Twentieth-century and more recent theologians have debated whether the classical
 1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with [creation](/systematic-theology/creation/) in Christ or in love. Positions differ on whether this is compatible with God's changelessness.
 2. **God and time.** Is God timeless or everlasting?
 3. **Foreknowledge and freedom.** How divine knowledge of the future relates to human freedom is answered differently in Reformed, Arminian, Catholic, and open-theist accounts.
-4. **God and evil.** The question of why a good and powerful God permits evil is planned as a separate article on the problem of evil.
+4. **God and evil.** The question of why a good and powerful God permits evil is taken up in the article on the [problem of evil](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/).
 5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.
 
 ## Historical Context

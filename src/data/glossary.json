@@ -707,7 +707,15 @@
 	{
 		"term": "Manichaeism",
 		"definition": "A dualist religion of the third century that taught a struggle between light and darkness. Augustine belonged to it for about nine years.",
-		"article": "Augustine of Hippo"
+		"article": "Augustine of Hippo",
+		"match": [
+			"Manichaeism",
+			"Manichees",
+			"Manichaean",
+			"Manichean",
+			"Manichaeans",
+			"Manicheans"
+		]
 	},
 	{
 		"term": "Marcionism",
@@ -3788,7 +3796,9 @@
 		"varies": true,
 		"match": [
 			"social Trinity",
-			"social trinitarianism"
+			"social trinitarianism",
+			"social trinitarians",
+			"social trinitarian"
 		]
 	},
 	{
@@ -8139,6 +8149,286 @@
 		"match": [
 			"plantation",
 			"plantations"
+		]
+	},
+	{
+		"term": "Problem of evil",
+		"definition": "The question of how the suffering and wrongdoing in the world can be reconciled with belief in a God who is wholly good and all-powerful. It is asked both as an argument against God and as a question put to him by believers.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"problem of evil"
+		],
+		"skip": [
+			"Problem of Evil and Theodicy"
+		]
+	},
+	{
+		"term": "Moral evil",
+		"definition": "The wrong that persons do, such as cruelty or murder, and the vices from which it comes. It is distinguished from natural evil.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"moral evil",
+			"moral evils"
+		]
+	},
+	{
+		"term": "Natural evil",
+		"definition": "Pain, disease, and disaster for which no human being is morally responsible. It is also called physical evil.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"natural evil",
+			"natural evils",
+			"physical evil"
+		]
+	},
+	{
+		"term": "Horrendous evils",
+		"definition": "A term of the philosopher Marilyn McCord Adams for evils so terrible that they give reason to doubt whether the life of anyone caught up in them could be a great good to that person on the whole.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"horrendous evils",
+			"horrendous evil"
+		]
+	},
+	{
+		"term": "Free will defense",
+		"definition": "The argument, developed by Alvin Plantinga, that God and evil may both exist because it is possible that God could not create free beings who do good without also allowing that they might do wrong.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"free will defense"
+		]
+	},
+	{
+		"term": "Soul-making theodicy",
+		"definition": "The view, associated with John Hick, that God permits hardship because human beings are made unfinished and grow into maturity through struggle and free choice.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"soul-making theodicy",
+			"soul-making"
+		]
+	},
+	{
+		"term": "Skeptical theism",
+		"definition": "The view that human beings should not expect to be able to see God's reasons for permitting evil, so that our failure to find a reason is weak evidence that there is none.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"skeptical theism",
+			"skeptical theist",
+			"skeptical theists"
+		]
+	},
+	{
+		"term": "Logical problem of evil",
+		"definition": "The argument that the existence of God and the existence of evil contradict each other, so that both cannot be true.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"logical problem of evil"
+		]
+	},
+	{
+		"term": "Evidential problem of evil",
+		"definition": "The argument that the amount and kinds of evil in the world, though they do not disprove God's existence, make it unlikely.",
+		"article": "The Problem of Evil and Theodicy",
+		"match": [
+			"evidential problem of evil",
+			"evidential argument from evil"
+		]
+	},
+	{
+		"term": "Divine hiddenness",
+		"definition": "The question of why God is not more evident to human beings. In recent philosophy it is also the name of an argument that a loving God would not leave willing people without belief in him.",
+		"article": "Divine Hiddenness",
+		"match": [
+			"divine hiddenness",
+			"hiddenness of God"
+		]
+	},
+	{
+		"term": "Nonresistant nonbelief",
+		"definition": "J. L. Schellenberg's term for the state of a person who is able to have a relationship with God and is not shutting him out, but who does not believe that he exists.",
+		"article": "Divine Hiddenness",
+		"match": [
+			"nonresistant nonbelief",
+			"nonresistant nonbeliever",
+			"nonresistant nonbelievers"
+		]
+	},
+	{
+		"term": "Epistemic distance",
+		"definition": "John Hick's term for the gap in knowledge between God and human beings that leaves them free to respond to him without being forced by what they see.",
+		"article": "Divine Hiddenness",
+		"match": [
+			"epistemic distance"
+		]
+	},
+	{
+		"term": "Dark night of the soul",
+		"definition": "A time in the life of prayer in which a person loses all sense of God's presence and is purified by it. The phrase comes from the Spanish Carmelite John of the Cross.",
+		"article": "Divine Hiddenness",
+		"match": [
+			"dark night of the soul",
+			"dark night"
+		]
+	},
+	{
+		"term": "Desertion (spiritual)",
+		"definition": "In Puritan writing, a time when God withdraws from believers the comfort of his presence, though not his love.",
+		"article": "Divine Hiddenness",
+		"match": [
+			"desertion"
+		]
+	},
+	{
+		"term": "Apologia",
+		"definition": "A Greek word for a speech made in defense, as in a court of law. It is the root of the word apologetics and is used in 1 Peter 3:15.",
+		"article": "Apologetics",
+		"match": [
+			"apologia"
+		]
+	},
+	{
+		"term": "Classical apologetics",
+		"definition": "A method that first argues that God exists and then gives historical evidence that he has revealed himself in Christ.",
+		"article": "Apologetics",
+		"match": [
+			"classical apologetics"
+		]
+	},
+	{
+		"term": "Evidential apologetics",
+		"definition": "A method that argues directly from historical evidence, above all for the resurrection of Jesus, without first proving that God exists.",
+		"article": "Apologetics",
+		"match": [
+			"evidential apologetics",
+			"evidentialist",
+			"evidentialists"
+		]
+	},
+	{
+		"term": "Cumulative case",
+		"definition": "An argument that Christianity makes the best sense of many different kinds of evidence taken together, and does not rest on a single proof.",
+		"article": "Apologetics",
+		"match": [
+			"cumulative case"
+		]
+	},
+	{
+		"term": "Presuppositional apologetics",
+		"definition": "A method, associated with Cornelius Van Til, which holds that there is no neutral ground between belief and unbelief and argues that reason and meaning themselves depend on the God of the Bible.",
+		"article": "Apologetics",
+		"match": [
+			"presuppositional apologetics",
+			"presuppositional",
+			"presuppositionalism",
+			"presuppositionalist",
+			"presuppositionalists"
+		]
+	},
+	{
+		"term": "Reformed epistemology",
+		"definition": "The view, developed by Alvin Plantinga, Nicholas Wolterstorff, and William Alston, that belief in God can be reasonable without resting on arguments or evidence.",
+		"article": "Apologetics",
+		"match": [
+			"Reformed epistemology"
+		]
+	},
+	{
+		"term": "General divine action",
+		"definition": "God's creating and sustaining of the whole world, as distinct from his particular acts at particular times.",
+		"article": "Miracles and Divine Action",
+		"match": [
+			"general divine action"
+		]
+	},
+	{
+		"term": "Special divine action",
+		"definition": "God's particular acts at particular times and places, such as miracles and revelations.",
+		"article": "Miracles and Divine Action",
+		"match": [
+			"special divine action"
+		]
+	},
+	{
+		"term": "Divine action",
+		"definition": "What God does in the world, whether in upholding the ordinary course of things or in particular events such as miracles.",
+		"article": "Miracles and Divine Action",
+		"match": [
+			"divine action"
+		]
+	},
+	{
+		"term": "Laws of nature",
+		"definition": "The regular patterns according to which things in the physical world behave, as described by science. Whether a miracle breaks such a law depends partly on how the law is understood.",
+		"article": "Miracles and Divine Action",
+		"match": [
+			"laws of nature",
+			"law of nature"
+		]
+	},
+	{
+		"term": "Demythologization",
+		"definition": "Rudolf Bultmann's program of restating the message of the New Testament without what he regarded as its mythical picture of the world.",
+		"article": "Miracles and Divine Action",
+		"match": [
+			"demythologization",
+			"demythologizing"
+		]
+	},
+	{
+		"term": "Philosophical theology",
+		"definition": "The use of philosophical methods to clarify and examine the teaching of a particular faith.",
+		"article": "Philosophical Theology",
+		"match": [
+			"philosophical theology"
+		]
+	},
+	{
+		"term": "Philosophy of religion",
+		"definition": "The philosophical study of religious ideas in general. It may be done from any standpoint, religious or not.",
+		"article": "Philosophical Theology",
+		"match": [
+			"philosophy of religion",
+			"philosopher of religion",
+			"philosophers of religion"
+		]
+	},
+	{
+		"term": "Analytic theology",
+		"definition": "A movement, named after a book of 2009, that applies the methods of analytic philosophy, with its stress on clear definition and careful argument, to Christian doctrine.",
+		"article": "Philosophical Theology",
+		"match": [
+			"analytic theology"
+		]
+	},
+	{
+		"term": "Analogy (language about God)",
+		"definition": "The view that words such as \"good\" are used of God and of creatures in senses that are neither exactly the same nor wholly different.",
+		"article": "Philosophical Theology",
+		"match": [
+			"analogy"
+		],
+		"skip": [
+			"Analogy of Religion"
+		]
+	},
+	{
+		"term": "Logical positivism",
+		"definition": "A twentieth-century movement in philosophy, linked with the Vienna Circle, which held that a statement about the world has meaning only if it can be tested by experience.",
+		"article": "Philosophical Theology",
+		"match": [
+			"logical positivism",
+			"logical positivist",
+			"logical positivists"
+		]
+	},
+	{
+		"term": "Protestant scholasticism",
+		"definition": "The careful and systematic theology taught in Lutheran and Reformed schools in the generations after the Reformers.",
+		"article": "Philosophical Theology",
+		"match": [
+			"Protestant scholasticism",
+			"Protestant scholastics",
+			"Protestant scholastic"
 		]
 	}
 ]

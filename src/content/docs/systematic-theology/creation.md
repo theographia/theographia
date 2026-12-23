@@ -36,7 +36,7 @@ Christian theology has taught since the second century that God created the worl
 
 The creation account in Genesis says repeatedly that what God made was good, and concludes that it was "very good" (Genesis 1:31).
 
-Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to [sin](/systematic-theology/sin/) and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the [sacraments](/systematic-theology/sacraments-and-ordinances/), and care for the natural world. A planned article on the problem of evil will discuss how the goodness of creation is related to the existence of evil.
+Christians hold that the material world is not evil in itself; most trace moral evil, and many traditions also trace natural evil, to [sin](/systematic-theology/sin/) and its effects, though they differ on the latter. This conviction underlies the Christian attitude toward the body, work, the [sacraments](/systematic-theology/sacraments-and-ordinances/), and care for the natural world. The article on the [problem of evil](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/) discusses how the goodness of creation is related to the existence of evil.
 
 ### The distinction between Creator and creature
 

@@ -10,7 +10,7 @@ id: "THG-0048"
 
 In Christian teaching, providence is God's continuing care for and rule over the world that he has made. The English word comes from the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") *providentia*, "foresight," and it translates the Greek *pronoia*, which was a word of Greek philosophy before Christians used it. Christians hold that God does not create the world and then leave it, but sustains every creature, acts in the course of events, and guides all things toward the end that he intends.
 
-All the major traditions confess the doctrine, and they describe it differently. The main questions are how God's action in the world relates to the ordinary causes that operate in it, how God's rule relates to human freedom, whether God foreknows and wills every event or leaves some events open, and how God can be said to govern a world in which there is great suffering and evil. The last of these questions is treated in the planned article on The Problem of Evil and Theodicy.
+All the major traditions confess the doctrine, and they describe it differently. The main questions are how God's action in the world relates to the ordinary causes that operate in it, how God's rule relates to human freedom, whether God foreknows and wills every event or leaves some events open, and how God can be said to govern a world in which there is great suffering and evil. The last of these questions is treated in the article on [The Problem of Evil and Theodicy](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/).
 
 This article describes the biblical basis, the main terms, the history, and the main positions. It builds on [Doctrine of God](/systematic-theology/doctrine-of-god/) and it follows the article on [Creation](/systematic-theology/creation/).
 
@@ -58,7 +58,7 @@ The tradition has developed a vocabulary that different churches use in differen
 
 ### Providence, freedom, and evil
 
-Three questions are most often asked. The first is the relation of divine action to human freedom, which is discussed above and in the article on [Grace](/systematic-theology/grace/) and the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). The second is the relation of providence to the natural order. Many Christian thinkers hold that the regularities that science describes, and even chance events, are consistent with God's providence, and that God works through them. Others hold that this goes too far or not far enough. The third is the problem of evil. If God is good and rules all things, why does he allow suffering? The traditions have given answers from the free-will defense, which stresses human freedom, to the view that God's purposes are beyond human understanding, and to the claim that God shares in suffering in Christ. These are discussed in the planned article on The Problem of Evil and Theodicy.
+Three questions are most often asked. The first is the relation of [divine action](/apologetics-and-philosophy/miracles-and-divine-action/) to human freedom, which is discussed above and in the article on [Grace](/systematic-theology/grace/) and the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/). The second is the relation of providence to the natural order. Many Christian thinkers hold that the regularities that science describes, and even chance events, are consistent with God's providence, and that God works through them. Others hold that this goes too far or not far enough. The third is the problem of evil. If God is good and rules all things, why does he allow suffering? The traditions have given answers from the free-will defense, which stresses human freedom, to the view that God's purposes are beyond human understanding, and to the claim that God shares in suffering in Christ. These are discussed in the article on The Problem of Evil and Theodicy.
 
 ### Providence and prayer
 
@@ -105,7 +105,7 @@ All the major traditions confess that God sustains the world and guides it towar
 - [Grace](/systematic-theology/grace/)
 - [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/)
 - [Paul the Apostle](/historical-figures-and-councils/paul-the-apostle/)
-- The Problem of Evil and Theodicy
+- [The Problem of Evil and Theodicy](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/)
 - God's Decree and Contingency
 
 ## Selected Bibliography

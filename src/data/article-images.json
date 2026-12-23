@@ -684,5 +684,40 @@
 		"credit": "José Guadalupe Posada; Art Institute of Chicago",
 		"license": "Public domain (CC0)",
 		"source": "https://www.artic.edu/artworks/39916"
+	},
+	"THG-0066": {
+		"file": "thg-0066.jpg",
+		"caption": "Job, by an unknown Spanish or Italian painter (c. 1618-30). The Latin words mean \"Do not condemn me.\"",
+		"credit": "Unknown artist, Seville or Naples; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/87515"
+	},
+	"THG-0025": {
+		"file": "thg-0025.jpg",
+		"caption": "Saint Catherine Disputing with the Philosophers, drawing by Livio Agresti (1562/63).",
+		"credit": "Livio Agresti; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/223800"
+	},
+	"THG-0076": {
+		"file": "thg-0076.jpg",
+		"caption": "The Raising of Lazarus, by Benjamin West (1780).",
+		"credit": "Benjamin West; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/100919"
+	},
+	"THG-0075": {
+		"file": "thg-0075.jpg",
+		"caption": "The Three Crosses, by Rembrandt (1653). The Gospels say that darkness fell over the land as Jesus died.",
+		"credit": "Rembrandt van Rijn; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/80077"
+	},
+	"THG-0024": {
+		"file": "thg-0024.jpg",
+		"caption": "The Dream of Saint Jerome, by Matteo di Giovanni (1476). Jerome dreamed that he was punished for preferring pagan authors to the Bible.",
+		"credit": "Matteo di Giovanni; Art Institute of Chicago",
+		"license": "Public domain (CC0)",
+		"source": "https://www.artic.edu/artworks/16179"
 	}
 }

@@ -4691,5 +4691,311 @@
 		"url": "https://www.markgoodacre.org/Q/monopoly.htm",
 		"expect": "Marcan Priority",
 		"note": "Read in full-text search 2026-12-23: states that Marcan Priority alongside Luke's use of Matthew originated with Farrer's 1955 article 'On Dispensing with Q', that Goodacre argues Q can be dispensed with, and that Goulder emphasised the Minor Agreements. Author's own site; page returns 200 to curl."
+	},
+	{
+		"id": "plantinga-gfe",
+		"kind": "book",
+		"who": "Plantinga, Alvin",
+		"title": "God, Freedom, and Evil",
+		"publisher": "Eerdmans",
+		"year": "1977",
+		"isbn": "9780802817310",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "peckham-theodicy",
+		"kind": "book",
+		"who": "Peckham, John C.",
+		"title": "Theodicy of Love: Cosmic Conflict and the Problem of Evil",
+		"publisher": "Baker Academic",
+		"year": "2018",
+		"isbn": "9781540960269",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "moltmann-crucified",
+		"kind": "book",
+		"who": "Moltmann, Jürgen",
+		"title": "The Crucified God",
+		"publisher": "Fortress Press",
+		"year": "2015",
+		"isbn": "9781506402956",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "craig-reasonable",
+		"kind": "book",
+		"who": "Craig, William Lane",
+		"title": "Reasonable Faith: Christian Truth and Apologetics",
+		"publisher": "Crossway",
+		"year": "2008",
+		"isbn": "9781433501159",
+		"note": "3rd edition. In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "cowan-five-views",
+		"kind": "book",
+		"who": "Cowan, Steven B., ed.",
+		"title": "Five Views on Apologetics",
+		"publisher": "Zondervan",
+		"year": "2000",
+		"isbn": "9780310224761",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "forrest-apologetics",
+		"kind": "book",
+		"who": "Forrest, Benjamin K., Joshua D. Chatraw, and Alister E. McGrath, eds.",
+		"title": "The History of Apologetics: A Biographical and Methodological Introduction",
+		"publisher": "Zondervan",
+		"year": "2020",
+		"isbn": "9780310559412",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "keener-miracles",
+		"kind": "book",
+		"who": "Keener, Craig S.",
+		"title": "Miracles: The Credibility of the New Testament Accounts",
+		"publisher": "Baker",
+		"year": "2011",
+		"isbn": "9780801039522",
+		"note": "In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "lewis-collection",
+		"kind": "book",
+		"who": "Lewis, C. S.",
+		"title": "C. S. Lewis Collection: Signature Classics and Other Major Works",
+		"publisher": "HarperCollins",
+		"year": "2017",
+		"isbn": "9780062663283",
+		"note": "Contains Miracles. In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "schneider-orthodox-philosophy",
+		"kind": "book",
+		"who": "Schneider, Christoph, ed.",
+		"title": "Theology and Philosophy in Eastern Orthodoxy: Essays on Orthodox Christianity and Contemporary Thought",
+		"publisher": "Wipf & Stock",
+		"year": "2019",
+		"isbn": "9781608994212",
+		"note": "Pickwick is the Wipf & Stock imprint named on the title page. In Jonathan's Calibre library; passages read 2026-12-23."
+	},
+	{
+		"id": "sep-evil",
+		"kind": "online",
+		"who": "Tooley, Michael",
+		"title": "The Problem of Evil (Stanford Encyclopedia of Philosophy, Spring 2026 Edition)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/evil/",
+		"expect": "The Problem of Evil",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "sep-skeptical-theism",
+		"kind": "online",
+		"who": "Perrine, Timothy",
+		"title": "Skeptical Theism (Stanford Encyclopedia of Philosophy, Spring 2026 Edition)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/skeptical-theism/",
+		"expect": "Skeptical Theism",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "sep-miracles",
+		"kind": "online",
+		"who": "McGrew, Timothy, and Robert Larmer",
+		"title": "Miracles (Stanford Encyclopedia of Philosophy, Spring 2026 Edition)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/miracles/",
+		"expect": "Miracles",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "sep-theology-philosophy",
+		"kind": "online",
+		"who": "Wood, William",
+		"title": "Philosophy and Christian Theology (Stanford Encyclopedia of Philosophy, Spring 2026 Edition)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/christiantheology-philosophy/",
+		"expect": "Philosophy and Christian Theology",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "sep-divine-simplicity",
+		"kind": "online",
+		"who": "Vallicella, William F.",
+		"title": "Divine Simplicity (Stanford Encyclopedia of Philosophy, Spring 2026 Edition)",
+		"url": "https://plato.stanford.edu/archives/spr2026/entries/divine-simplicity/",
+		"expect": "Divine Simplicity",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "iep-evil-log",
+		"kind": "online",
+		"who": "Beebe, James R.",
+		"title": "Logical Problem of Evil (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/evil-log/",
+		"expect": "Logical Problem of Evil",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "iep-evil-evi",
+		"kind": "online",
+		"who": "Trakakis, Nick",
+		"title": "The Evidential Problem of Evil (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/evil-evi/",
+		"expect": "Evidential Problem of Evil",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "iep-hiddenness",
+		"kind": "online",
+		"who": "Teeninga, Luke",
+		"title": "Divine Hiddenness Argument against God's Existence (Internet Encyclopedia of Philosophy)",
+		"url": "https://iep.utm.edu/divine-hiddenness-argument-against-gods-existence/",
+		"expect": "Divine Hiddenness",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "leibniz-theodicy",
+		"kind": "online",
+		"who": "Leibniz, Gottfried Wilhelm",
+		"title": "Theodicy (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/17147",
+		"expect": "Theodicy",
+		"note": "Part 1, sections 8, 9 and 21 read 2026-12-23."
+	},
+	{
+		"id": "hume-dialogues",
+		"kind": "online",
+		"who": "Hume, David",
+		"title": "Dialogues Concerning Natural Religion (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/4583",
+		"expect": "Natural Religion",
+		"note": "Part 10, which holds the Epicurus passage, and part 11 read 2026-12-23."
+	},
+	{
+		"id": "hume-enquiry",
+		"kind": "online",
+		"who": "Hume, David",
+		"title": "An Enquiry Concerning Human Understanding (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/9662",
+		"expect": "Human Understanding",
+		"note": "Section 10, Of Miracles, read 2026-12-23."
+	},
+	{
+		"id": "augustine-enchiridion",
+		"kind": "online",
+		"who": "Augustine of Hippo",
+		"title": "Handbook on Faith, Hope, and Love (New Advent)",
+		"url": "https://www.newadvent.org/fathers/1302.htm",
+		"expect": "Handbook on Faith",
+		"note": "Public-domain translation. Chapters 11 and 96 read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-adv-haer4",
+		"kind": "online",
+		"who": "Irenaeus of Lyon",
+		"title": "Against Heresies, book 4, chapter 38 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103438.htm",
+		"expect": "Against Heresies",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "hopko-sickness",
+		"kind": "online",
+		"who": "Hopko, Thomas",
+		"title": "Sickness, The Orthodox Faith, vol. 4 (Orthodox Church in America)",
+		"url": "https://www.oca.org/orthodoxy/the-orthodox-faith/spirituality/sickness-suffering-and-death/sickness",
+		"expect": "Sickness",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "pascal-pensees-8",
+		"kind": "online",
+		"who": "Pascal, Blaise",
+		"title": "Pensées, Section VIII (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/pascal/pensees.ix.html",
+		"expect": "partly hidden",
+		"note": "Fragments 585-588 read 2026-12-23."
+	},
+	{
+		"id": "john-cross-dark-night",
+		"kind": "online",
+		"who": "John of the Cross",
+		"title": "The Dark Night of the Soul (trans. David Lewis, 1908; Internet Archive)",
+		"url": "https://archive.org/details/darknightofsoul00sain",
+		"expect": "night",
+		"note": "Book 2, chapters 6 and 8, read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "watson-divinity",
+		"kind": "online",
+		"who": "Watson, Thomas",
+		"title": "A Body of Practical Divinity (London, 1692; Internet Archive scan)",
+		"url": "https://archive.org/details/bim_early-english-books-1641-1700_a-body-of-practical-divi_watson-thomas_1692",
+		"expect": "Watson",
+		"note": "Page 432, checked word for word in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "dei-filius",
+		"kind": "online",
+		"who": "First Vatican Council",
+		"title": "Dei Filius (Dogmatic Constitution on the Catholic Faith, 1870; Papal Encyclicals Online)",
+		"url": "https://www.papalencyclicals.net/councils/ecum20.htm",
+		"expect": "First Vatican Council",
+		"note": "Session 3, chapter 3, read 2026-12-23."
+	},
+	{
+		"id": "warfield-counterfeit",
+		"kind": "online",
+		"who": "Warfield, Benjamin B.",
+		"title": "Counterfeit Miracles (1918; Internet Archive)",
+		"url": "https://archive.org/details/counterfeitmir00warf",
+		"expect": "Counterfeit",
+		"note": "Pages 5-6 and 22-24 read in the Christian Open Library text 2026-12-23."
+	},
+	{
+		"id": "cathen-miracle",
+		"kind": "online",
+		"who": "The Catholic Encyclopedia",
+		"title": "Miracle",
+		"url": "https://www.newadvent.org/cathen/10338a.htm",
+		"expect": "Miracle",
+		"note": "Read 2026-12-23."
+	},
+	{
+		"id": "justin-apology1",
+		"kind": "online",
+		"who": "Justin Martyr",
+		"title": "First Apology (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0126.htm",
+		"expect": "First Apology",
+		"note": "Chapters 1-7 read 2026-12-23."
+	},
+	{
+		"id": "origen-celsus",
+		"kind": "online",
+		"who": "Origen",
+		"title": "Against Celsus, book 1 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/04161.htm",
+		"expect": "Contra Celsum",
+		"note": "Preface read 2026-12-23."
+	},
+	{
+		"id": "tertullian-prescription",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "The Prescription Against Heretics (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0311.htm",
+		"expect": "Prescription",
+		"note": "Chapter 7 read 2026-12-23."
+	},
+	{
+		"id": "butler-analogy",
+		"kind": "online",
+		"who": "Butler, Joseph",
+		"title": "The Analogy of Religion (1873 edition; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/53346",
+		"expect": "Analogy of Religion",
+		"note": "Introduction read in the Christian Open Library text 2026-12-23."
 	}
 ]

@@ -45,7 +45,7 @@ Theology has several branches, and they overlap and depend on one another.
 
 - **Biblical theology** traces the themes of the Bible as they appear in its books, authors, and periods, and keeps close to the way the texts themselves are arranged. Systematic theology depends on its results and arranges them by topic. See [Biblical Theology](/systematic-theology/biblical-theology/).
 - **Historical theology** studies how Christian teaching has developed over time and how it has been understood in each period. Systematic theology draws on it and then asks what should be taught now. See [Historical Theology](/systematic-theology/historical-theology/).
-- **Philosophical theology** and **apologetics** use philosophical tools to analyze and defend Christian claims, and they are the subject of the division of this site called Apologetics and Philosophy.
+- **[Philosophical theology](/apologetics-and-philosophy/philosophical-theology/)** and **[apologetics](/apologetics-and-philosophy/apologetics/)** use philosophical tools to analyze and defend Christian claims, and they are the subject of the division of this site called Apologetics and Philosophy.
 - **Practical theology** asks how teaching is to be put into practice in worship, preaching, pastoral care, and mission.
 
 In practice, the branches cannot be fully separated, and many writers work in more than one.

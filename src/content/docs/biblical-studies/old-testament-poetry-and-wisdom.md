@@ -74,7 +74,7 @@ Job is a long poem with a prose frame. The prose opening and ending tell of a ma
 >
 > Job 38:4 (BSB)
 
-Readers have taken Job in different ways: as a challenge to the doctrine that suffering is always deserved, as a lesson in trust when no answer is given, or as a study of the limits of human understanding. The book is a major source for later reflection on the problem of evil, which the planned article on The Problem of Evil and Theodicy takes up. Its date, unity, and background are debated; many scholars regard the dialogue as the older part and the speeches of Elihu as a later addition, while others hold that the whole was composed together.[^crenshaw-wisdom]
+Readers have taken Job in different ways: as a challenge to the doctrine that suffering is always deserved, as a lesson in trust when no answer is given, or as a study of the limits of human understanding. The book is a major source for later reflection on the [problem of evil](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/). Its date, unity, and background are debated; many scholars regard the dialogue as the older part and the speeches of Elihu as a later addition, while others hold that the whole was composed together.[^crenshaw-wisdom]
 
 ### Ecclesiastes
 

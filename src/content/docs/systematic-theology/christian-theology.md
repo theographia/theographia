@@ -56,11 +56,11 @@ Theology presupposes that God can be known, and most of the tradition holds that
 Theology is usually arranged around a set of topics, sometimes called loci. The order varies by author and tradition, but the following areas appear in many treatments.
 
 - **God.** The existence, nature, and [attributes of God](/systematic-theology/doctrine-of-god/), and the doctrine of the [Trinity](/systematic-theology/trinity/): one God in three persons, Father, Son, and Holy Spirit. The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") opens with a statement that later Trinitarian and Christological doctrine takes as a starting point. See John 1:1-3.
-- **Creation and [providence](/systematic-theology/providence/).** The world as made by God, God's continuing care for it, and the problem of evil.
+- **Creation and [providence](/systematic-theology/providence/).** The world as made by God, God's continuing care for it, and the [problem of evil](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/).
 - **Humanity and sin.** Human beings as made in God's image, the reality and effects of sin, and differing accounts of how sin is passed on and how far it binds the will.
 - **Jesus Christ.** The [incarnation](/systematic-theology/incarnation/), the [person of Christ](/systematic-theology/christology/) as both God and man, and the meaning of his life, death, and resurrection (the doctrine of the [atonement](/systematic-theology/atonement/)). The earliest summary of the gospel preserved in the New Testament centers on these events. See 1 Corinthians 15:3-5.
 - **The Holy Spirit.** The person and work of the Spirit in creation, in Scripture, in the church, and in the believer.
-- **Salvation.** How God saves: [grace](/systematic-theology/grace/), faith, [justification](/systematic-theology/justification/), sanctification, and the question of how divine action and human response relate. Catholic, Orthodox, [Lutheran](/denominations-and-traditions/lutheran-christianity/), Reformed, [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/), and other traditions give distinct accounts.
+- **Salvation.** How God saves: [grace](/systematic-theology/grace/), faith, [justification](/systematic-theology/justification/), sanctification, and the question of how [divine action](/apologetics-and-philosophy/miracles-and-divine-action/) and human response relate. Catholic, Orthodox, [Lutheran](/denominations-and-traditions/lutheran-christianity/), Reformed, [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/), and other traditions give distinct accounts.
 - **The church and the [sacraments](/systematic-theology/sacraments-and-ordinances/).** What the church is, how it is ordered, and the meaning of baptism, the Lord's Supper or Eucharist, and other rites.
 - **The [last things](/systematic-theology/eschatology/).** Death, resurrection, judgment, and the final state of creation, a subject called eschatology.
 - **Christian life and ethics.** How belief shapes conduct, vocation, and public life.
@@ -75,7 +75,7 @@ Theology is commonly divided into branches, which overlap.
 - **Historical theology** traces how doctrines were formed, debated, and expressed across the centuries.
 - **Systematic theology** (also called dogmatic theology) sets out Christian teaching as a connected whole, topic by topic, and tests how its parts cohere.[^erickson-ct]
 - **Practical theology** deals with ministry, preaching, worship, pastoral care, and the church's work in society.
-- **Philosophical theology** and **apologetics** examine questions of God, knowledge, and evil with philosophical tools and defend or explain Christian claims to others.
+- **[Philosophical theology](/apologetics-and-philosophy/philosophical-theology/)** and **[apologetics](/apologetics-and-philosophy/apologetics/)** examine questions of God, knowledge, and evil with philosophical tools and defend or explain Christian claims to others.
 
 These divisions are conveniences. A single work often does several of these things at once.
 
