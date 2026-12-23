@@ -9103,5 +9103,57 @@
 		"match": [
 			"Old Latin"
 		]
+	},
+	{
+		"term": "The Twelve",
+		"definition": "The twelve disciples whom Jesus chose to be with him and to send out. They are also called the apostles.",
+		"article": "Gospel of Mark",
+		"match": [
+			"The Twelve",
+			"the Twelve"
+		]
+	},
+	{
+		"term": "Abba",
+		"definition": "An Aramaic word for father. Jesus uses it in prayer in Mark 14:36, and Paul says that Christians use it too.",
+		"article": "Gospel of Mark",
+		"match": [
+			"Abba"
+		]
+	},
+	{
+		"term": "Hebraica veritas",
+		"definition": "Latin for 'the Hebrew truth', Jerome's name for the Hebrew text of the Old Testament, which he preferred to the Greek.",
+		"article": "Jerome",
+		"match": [
+			"Hebraica veritas",
+			"Hebrew truth"
+		]
+	},
+	{
+		"term": "Armor of God",
+		"definition": "The picture in Ephesians 6 of truth, righteousness, faith and other gifts as armor for the struggle against evil.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"armor of God",
+			"Armor of God"
+		]
+	},
+	{
+		"term": "Evil one",
+		"definition": "A New Testament name for the devil. The Greek of the Lord's Prayer in Matthew 6:13 can mean either evil or the evil one.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"evil one"
+		]
+	},
+	{
+		"term": "Fallen angel",
+		"definition": "An angel who turned against God. Most Christian traditions say that the devil and the demons are fallen angels.",
+		"article": "Satan and Spiritual Evil",
+		"match": [
+			"fallen angel",
+			"fallen angels"
+		]
 	}
 ]

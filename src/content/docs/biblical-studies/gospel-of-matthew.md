@@ -56,11 +56,11 @@ Matthew's Jesus asks for more than the letter of the Law. He forbids not only mu
 
 Matthew is the only one of the four Gospels that uses the word *church*.[^odcc] When [Peter](/historical-figures-and-councils/peter-the-apostle/) confesses that Jesus is the Messiah, Jesus answers, "you are Peter, and on this rock I will build My church" (Matthew 16:18, BSB). In [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") the name Peter is close to the word for rock. Peter then receives the keys of the kingdom of heaven.
 
-- **[Catholics](/denominations-and-traditions/catholic-church-catholicism/)** see here the beginning of the office that the popes hold as Peter's successors.
-- **[Orthodox](/denominations-and-traditions/eastern-orthodox-church/)** Christians honor Peter as first among the apostles, and they do not accept that his place passed to the bishop of [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") alone.
-- **[Protestants](/denominations-and-traditions/protestant-christianity/)** have often said that the rock is Peter's faith, or Christ himself. Many Protestant scholars now agree that the rock is Peter, and deny that the verse says anything about successors.
+- **[Catholics](/denominations-and-traditions/catholic-church-catholicism/)** see here the beginning of the office that the popes hold as Peter's successors.[^pastor-aeternus]
+- **[Orthodox](/denominations-and-traditions/eastern-orthodox-church/)** Christians honor Peter as a leader of the apostles. They differ from Catholics over what place this gives to [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia").[^ravenna-2007]
+- **[Protestants](/denominations-and-traditions/protestant-christianity/)** have often said that the rock is Peter's faith, or Christ himself. Many Protestant scholars now agree that the rock is Peter, and deny that the verse says anything about successors. France is one of them.[^france-matthew]
 
-Brown, a Catholic scholar, compares the keys to those given to a royal steward in [Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia") 22. He leaves open whether "binding and loosing" means forgiving [sins](/systematic-theology/sin/) or deciding what must be observed.[^brown-nt]
+Brown, a Catholic scholar, compares the keys to those given to a royal steward in [Isaiah](https://en.wikipedia.org/wiki/Book_of_Isaiah "Isaiah on Wikipedia") 22. He asks whether "binding and loosing" means forgiving [sins](/systematic-theology/sin/) or deciding what must be observed, and leans a little toward the second.[^brown-nt]
 
 ### Judgment and mercy
 
@@ -80,10 +80,10 @@ There are hints of this from the start. Wise men from the East come to worship t
 
 ### Who wrote it?
 
-The book does not name its author. In the early second century [Papias](https://en.wikipedia.org/wiki/Papias_of_Hierapolis "Papias on Wikipedia") wrote that Matthew arranged the sayings of the Lord in the Hebrew language, and that each person translated them as he was able.[^eusebius-ch3] [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) and later writers took this to mean our Gospel, and they named the apostle Matthew, the tax collector, as its author.[^irenaeus-ah3-1]
+The book does not name its author. In the early second century [Papias](https://en.wikipedia.org/wiki/Papias_of_Hierapolis "Papias on Wikipedia") wrote that Matthew arranged the sayings of the Lord in the Hebrew language, and that each person translated them as he was able.[^eusebius-ch3][^brown-nt] [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) also says that Matthew wrote a Gospel for the Hebrews in their own language.[^irenaeus-ah3-1] Later writers took this to be our Gospel, and its author to be the apostle Matthew, the tax collector.[^brown-nt]
 
 - **The usual view today.** Most scholars think that the Gospel was written in Greek by a Christian whose name we do not know, and that he was probably a Jew. An eyewitness, they argue, would not have relied so heavily on [Mark](/biblical-studies/gospel-of-mark/), who was not one. Brown adds that something written by Matthew may lie behind the book, but that this cannot be known.[^brown-nt]
-- **The traditional view.** Others defend the apostle, or a close link with him. France notes that a tax collector would have been used to keeping written records.[^france-matthew]
+- **The traditional view.** Others defend the apostle, or a close link with him. France notes that a tax collector would have been used to keeping written records, but he does not claim that this proves the case.[^france-matthew]
 
 Some readers find the author's picture of himself in the saying about a scribe who brings out of his storeroom "new treasures as well as old" (Matthew 13:52, BSB).[^brown-nt]
 
@@ -93,15 +93,15 @@ About eighty percent of Mark reappears in Matthew. Most scholars conclude that M
 
 ### When and where?
 
-Most scholars date the book between 80 and 90, and allow ten years on either side.[^brown-nt] They point to its use of Mark and to a parable in which a king burns a city (Matthew 22:7), which seems to look back on the fall of Jerusalem in the year 70. France argues for the sixties. He observes that the story about the Temple tax would have confused readers after 70, when the Romans took that tax for a pagan temple.[^france-matthew]
+Most scholars date the book between 80 and 90, and allow ten years on either side.[^brown-nt] They point to its use of Mark and to a parable in which a king burns a city (Matthew 22:7), which seems to look back on the fall of Jerusalem in the year 70. France thinks that there is a good case for the sixties, though he calls any date tentative. He observes that the story about the Temple tax would have confused readers after 70, when the Romans took that tax for a pagan temple.[^france-matthew]
 
-[Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") in Syria is the place most often suggested. It was a large city with many Jews, and it had an early church of both Jews and Gentiles.[^brown-nt]
+[Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") in [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia") is the place most often suggested. It was a large city with many Jews, and it had an early church of both Jews and Gentiles.[^brown-nt]
 
 ### Matthew and Judaism
 
 After the Temple fell, Jewish teachers who stood close to the [Pharisees](https://en.wikipedia.org/wiki/Pharisees "Pharisees on Wikipedia") worked to rebuild Jewish life around the Law. Many scholars read Matthew's quarrels with the Pharisees against this background.[^brown-nt] Anna Case-Winters, a [Presbyterian](/denominations-and-traditions/reformed-christianity/) theologian, calls it a conflict within Judaism, between Jews who followed Jesus and Jews who did not.[^case-winters-matthew] Others think that Matthew's group had already left the synagogue.[^brown-nt]
 
-One verse has done terrible harm. As [Pilate](https://en.wikipedia.org/wiki/Pontius_Pilate "Pilate on Wikipedia") washes his hands, the crowd says, "His blood be on us and on our children" (Matthew 27:25, BSB). Christians later used these words to blame all Jews for the death of Jesus, and to excuse cruelty toward them. Brown explains that the words are a legal formula that takes responsibility for a death, and not a curse. He thinks that Matthew linked them with the fall of Jerusalem.[^brown-nt] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) taught that the death of Jesus cannot be charged against all Jews of that time or against Jews today.[^vatican-nostra-aetate]
+One verse has done terrible harm. As [Pilate](https://en.wikipedia.org/wiki/Pontius_Pilate "Pilate on Wikipedia") washes his hands, "all the people" answer, "His blood be on us and on our children" (Matthew 27:25, BSB). Christians later used these words to blame all Jews for the death of Jesus, and to excuse cruelty toward them. Brown explains that the words are a legal formula that takes responsibility for a death, and not a curse. He thinks that Matthew saw the fall of Jerusalem as the punishment that followed.[^brown-nt] In 1965 the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) taught that the death of Jesus cannot be charged against all Jews of that time or against Jews today.[^vatican-nostra-aetate]
 
 ### In the life of the church
 
@@ -159,7 +159,9 @@ Matthew stood first in the great early copies of [the Bible](/systematic-theolog
 **Early texts and church documents**
 
 - Eusebius of Caesarea. [*Church History*, book 3](https://www.newadvent.org/fathers/250103.htm), chapter 39. New Advent.
+- First Vatican Council. [*Pastor Aeternus*](https://www.papalencyclicals.net/councils/ecum20.htm) (1870), chapters 1 and 2. Papal Encyclicals Online.
 - Irenaeus of Lyon. [*Against Heresies*, book 3, chapter 1](https://www.newadvent.org/fathers/0103301.htm). New Advent.
+- Joint International Commission for the Theological Dialogue between the Roman Catholic Church and the Orthodox Church. [Ravenna Document](http://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese.html) (2007), sections 41 to 43. Dicastery for Promoting Christian Unity.
 - Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.
 
 **Translation used**
@@ -174,3 +176,5 @@ Matthew stood first in the great early copies of [the Bible](/systematic-theolog
 [^case-winters-matthew]: Case-Winters, Anna. *Matthew*. Belief: A Theological Commentary on the Bible. Louisville: Westminster John Knox Press, 2015.
 [^vatican-nostra-aetate]: Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.
 [^hays-gospels]: Hays, Richard B. *Echoes of Scripture in the Gospels*. Waco, TX: Baylor University Press, 2016.
+[^pastor-aeternus]: First Vatican Council. [*Pastor Aeternus*](https://www.papalencyclicals.net/councils/ecum20.htm) (1870), chapters 1 and 2. Papal Encyclicals Online.
+[^ravenna-2007]: Joint International Commission for the Theological Dialogue between the Roman Catholic Church and the Orthodox Church. [Ravenna Document](http://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese.html) (2007), sections 41 to 43. Dicastery for Promoting Christian Unity.

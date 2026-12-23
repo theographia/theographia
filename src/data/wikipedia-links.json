@@ -2669,7 +2669,10 @@
   "title": "Isaiah",
   "priority": 1,
   "planned": "THG-0594",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "gospel-of-matthew": "Book of Isaiah"
+  }
  },
  "Islam": {
   "title": "Islam",

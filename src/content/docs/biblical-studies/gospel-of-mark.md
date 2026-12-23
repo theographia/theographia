@@ -6,7 +6,7 @@ id: "THG-0432"
 
 ## Quick Summary
 
-The Gospel of Mark ends with frightened women running from an empty tomb. At least, the oldest copies end there, and readers have wondered about it ever since. Mark is the shortest of the [four Gospels](/biblical-studies/the-four-gospels/), and most scholars think that it was the first to be written.[^brown-nt] It has no birth story, no [Sermon on the Mount](https://en.wikipedia.org/wiki/Sermon_on_the_Mount "Sermon on the Mount on Wikipedia"), and no [Lord's Prayer](https://en.wikipedia.org/wiki/Lord%27s_Prayer "Lord's Prayer on Wikipedia"). It begins with [John the Baptist](https://en.wikipedia.org/wiki/John_the_Baptist "John the Baptist on Wikipedia") in the desert and moves at speed toward the cross.
+The Gospel of Mark ends with frightened women running from an empty tomb. At least, the two oldest great copies end there, and readers have wondered about it ever since. Mark is the shortest of the [four Gospels](/biblical-studies/the-four-gospels/), and most scholars think that it was the first to be written.[^brown-nt] It has no birth story, no [Sermon on the Mount](https://en.wikipedia.org/wiki/Sermon_on_the_Mount "Sermon on the Mount on Wikipedia"), and no [Lord's Prayer](https://en.wikipedia.org/wiki/Lord%27s_Prayer "Lord's Prayer on Wikipedia"). It begins with [John the Baptist](https://en.wikipedia.org/wiki/John_the_Baptist "John the Baptist on Wikipedia") in the desert and moves at speed toward the cross.
 
 For much of Christian history Mark was the least noticed of the four. [Augustine](/historical-figures-and-councils/augustine-of-hippo/) treated it as a shorter version of Matthew.[^brown-nt] Since the nineteenth century it has become one of the most closely studied books of [the Bible](/systematic-theology/scripture-and-its-authority/). This article describes its contents, its portrait of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), and the questions that scholars ask about it. It builds on [The Four Gospels](/biblical-studies/the-four-gospels/).
 
@@ -33,7 +33,7 @@ One habit has been called the "sandwich." Mark begins one story, breaks off to t
 
 The first line tells the reader the answer: "This is the beginning of the gospel of Jesus Christ, the Son of God" (Mark 1:1, BSB). Some old copies leave out "the Son of God." The people in the story do not know what the reader knows. The demons recognize Jesus, and he orders them to be quiet. He tells people whom he has healed to say nothing. He prefers to call himself the Son of Man.[^odcc]
 
-In 1901 the German scholar [William Wrede](https://en.wikipedia.org/wiki/William_Wrede "William Wrede on Wikipedia") gave this pattern a name, the **messianic secret**. He held that Jesus had not been thought of as the Messiah during his life, and that Mark or Christians before him used the secret to explain why.[^edwards-mark] Few scholars now accept the theory as Wrede stated it. [Larry Hurtado](https://en.wikipedia.org/wiki/Larry_Hurtado "Larry Hurtado on Wikipedia") thinks that the theme is largely Mark's own way of showing the mystery of who Jesus is, though it may go back in part to Jesus himself.[^hurtado-mark]
+In 1901 the German scholar [William Wrede](https://en.wikipedia.org/wiki/William_Wrede "William Wrede on Wikipedia") gave this pattern a name, the **messianic secret**. He held that Jesus had not been thought of as the Messiah during his life, and that Mark or Christians before him used the secret to explain why.[^edwards-mark] Few scholars now accept the theory as Wrede stated it.[^brown-nt] [Larry Hurtado](https://en.wikipedia.org/wiki/Larry_Hurtado "Larry Hurtado on Wikipedia") thinks that the theme is largely Mark's own way of showing the mystery of who Jesus is, though it may go back in part to Jesus himself.[^hurtado-mark]
 
 The secret is told in full only at [the cross](/systematic-theology/atonement/). Mark lets a Roman officer say it:
 
@@ -67,20 +67,20 @@ For Mark, no one can understand Jesus apart from his death.[^brown-nt] Each time
 >
 > Mark 10:45 (BSB)
 
-Jesus dies with a cry from Psalm 22, "My God, My God, why have You forsaken Me?" (Mark 15:34, BSB). At that moment the curtain of the Temple is torn in two.
+On the cross Jesus cries out in the words of Psalm 22, "My God, My God, why have You forsaken Me?" (Mark 15:34, BSB). After another loud cry he dies, and the curtain of the Temple is torn in two (15:37-38).
 
 ## Historical Context
 
 ### Who wrote it?
 
-The book does not name its author. [Papias](https://en.wikipedia.org/wiki/Papias_of_Hierapolis "Papias on Wikipedia"), writing early in the second century, passed on a report from an older teacher. It said that Mark had been the interpreter of Peter, and that he wrote down accurately, but not in order, what he remembered of Peter's teaching.[^eusebius-ch3] [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) says much the same.[^irenaeus-ah3-1] This Mark is usually taken to be [John Mark](https://en.wikipedia.org/wiki/John_Mark "John Mark on Wikipedia"), whose mother had a house in Jerusalem, and who traveled for a time with [Paul](/historical-figures-and-councils/paul-the-apostle/) and [Barnabas](https://en.wikipedia.org/wiki/Barnabas "Barnabas on Wikipedia").[^brown-nt]
+The book does not name its author. [Papias](https://en.wikipedia.org/wiki/Papias_of_Hierapolis "Papias on Wikipedia"), writing early in the second century, passed on a report from an older teacher. It said that Mark had been the interpreter of Peter, and that he wrote down accurately, but not in order, what he remembered of the things that Christ had said and done, which he had learned from Peter.[^eusebius-ch3] [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) says much the same.[^irenaeus-ah3-1] This Mark is usually taken to be [John Mark](https://en.wikipedia.org/wiki/John_Mark "John Mark on Wikipedia"), whose mother had a house in Jerusalem, and who traveled for a time with [Paul](/historical-figures-and-councils/paul-the-apostle/) and [Barnabas](https://en.wikipedia.org/wiki/Barnabas "Barnabas on Wikipedia").[^brown-nt]
 
 - **In favor.** It is hard to see why anyone would have chosen so minor a figure if he had not written the book.[^odcc][^edwards-mark] [Richard Bauckham](https://en.wikipedia.org/wiki/Richard_Bauckham "Richard Bauckham on Wikipedia") points out that Peter is the first and the last disciple whom Mark names. He takes this as a sign that Peter was the main witness behind the Gospel.[^bauckham-eyewitnesses]
 - **Against.** Brown finds little in the book itself to support a direct link with Peter. The writer seems unsure of the geography of [Palestine](https://en.wikipedia.org/wiki/Palestine_%28region%29 "Palestine on Wikipedia"), and some of his material had already been shaped by others. Brown allows that the author may have been an otherwise unknown Christian named Mark.[^brown-nt] Hurtado says that we shall probably never know.[^hurtado-mark]
 
 ### When and where?
 
-Most scholars date Mark in the late sixties or just after the year 70.[^brown-nt] The question turns partly on chapter 13, in which Jesus foretells the destruction of the Temple. Edwards thinks that the chapter does not fit the actual siege closely enough to have been written after it.[^edwards-mark] Others think that it reflects the shock of the event. A few scholars, and some older [Catholic](/denominations-and-traditions/catholic-church-catholicism/) writers, suggest an earlier date.
+Most scholars date Mark in the late sixties or just after the year 70.[^brown-nt] The question turns partly on chapter 13, in which Jesus foretells the destruction of the Temple. Edwards thinks that the chapter does not fit the actual siege closely enough to have been written after it.[^edwards-mark] Others think that it reflects the shock of the event. A few scholars suggest an earlier date.
 
 Since the second century many have said that Mark wrote in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). He explains [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") customs, translates [Aramaic](https://en.wikipedia.org/wiki/Aramaic "Aramaic on Wikipedia") words, and uses some terms borrowed from [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"). His stress on suffering would fit a church that had been through the persecution of [Nero](https://en.wikipedia.org/wiki/Nero "Nero on Wikipedia") in the sixties. Others suggest [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia") or Galilee.[^brown-nt]
 
@@ -90,7 +90,7 @@ Nearly all of Mark also appears in [Matthew](/biblical-studies/gospel-of-matthew
 
 ### The endings of Mark
 
-In the oldest full copies of the [New Testament](/biblical-studies/new-testament/) the book stops at 16:8:
+In the two oldest great copies of the Bible, both from the fourth century, the book stops at 16:8:
 
 > So the women left the tomb and ran away, trembling and bewildered. And in their fear they did not say a word to anyone.
 >
@@ -98,7 +98,7 @@ In the oldest full copies of the [New Testament](/biblical-studies/new-testament
 
 Most later copies go on for twelve more verses, in which the risen Jesus appears and sends out his followers. [Eusebius](https://en.wikipedia.org/wiki/Eusebius "Eusebius on Wikipedia") and [Jerome](/historical-figures-and-councils/jerome/) knew that most of the Greek copies they had seen did not include them. The style is also unlike the rest of the book. Nearly all scholars therefore think that another writer added them at an early date.[^edwards-mark] A shorter ending is found in a few copies.
 
-Did Mark mean to stop at 16:8? Edwards reports that most recent interpreters think so, but he doubts it himself, and suggests that the original ending may have been lost.[^edwards-mark] Those who think the ending is deliberate say that it leaves readers to carry on the story themselves. The Catholic and [Orthodox churches](/denominations-and-traditions/eastern-orthodox-church/) receive the longer ending as Scripture whoever wrote it, and so do many [Protestants](/denominations-and-traditions/protestant-christianity/). Most modern Bibles print it with a note.
+Did Mark mean to stop at 16:8? Edwards reports that most recent interpreters think so, but he doubts it himself, and suggests that the original ending may have been lost.[^edwards-mark] Those who think the ending is deliberate say that it leaves readers to carry on the story themselves. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) receives the longer ending as Scripture whoever wrote it.[^cathen-mark] Many [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Protestant](/denominations-and-traditions/protestant-christianity/) Christians do the same. Most modern Bibles print it with a note.
 
 ### In the life of the church
 
@@ -153,6 +153,7 @@ The symbol of Mark is a lion. Tradition says that he was the first to preach in 
 - Edwards, James R. *The Gospel according to Mark*. Pillar New Testament Commentary. Grand Rapids: Eerdmans, 2002.
 - Hays, Richard B. *Echoes of Scripture in the Gospels*. Waco, TX: Baylor University Press, 2016.
 - Hurtado, Larry W. *Mark*. Understanding the Bible Commentary Series. Grand Rapids: Baker Books, 2011.
+- [Gospel of St. Mark](https://www.newadvent.org/cathen/09674b.htm). *The Catholic Encyclopedia*, vol. 9. New York: Robert Appleton, 1910. New Advent.
 
 **Early texts and church documents**
 
@@ -171,3 +172,4 @@ The symbol of Mark is a lion. Tradition says that he was the first to preach in 
 [^eusebius-ch3]: Eusebius of Caesarea. [*Church History*, book 3](https://www.newadvent.org/fathers/250103.htm), chapter 39. New Advent.
 [^irenaeus-ah3-1]: Irenaeus of Lyon. [*Against Heresies*, book 3, chapter 1](https://www.newadvent.org/fathers/0103301.htm). New Advent.
 [^bauckham-eyewitnesses]: Bauckham, Richard. *Jesus and the Eyewitnesses: The Gospels as Eyewitness Testimony*. Grand Rapids: Eerdmans, 2006.
+[^cathen-mark]: [Gospel of St. Mark](https://www.newadvent.org/cathen/09674b.htm). *The Catholic Encyclopedia*, vol. 9. New York: Robert Appleton, 1910. New Advent.

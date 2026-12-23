@@ -6,7 +6,7 @@ id: "THG-0626"
 
 ## Quick Summary
 
-Jerome once dreamed that he stood before the throne of God and was asked who he was. "I am a Christian," he said. "You lie," came the answer. "You are a follower of Cicero and not of Christ."[^jerome-letter-22] The dream sums up a life pulled between the love of fine books and the wish for holiness.
+Jerome once dreamed that he was dragged before the judgment seat of God and asked who he was. "I am a Christian," he said. "You lie," came the answer. "You are a follower of Cicero and not of Christ."[^jerome-letter-22] The dream sums up a life pulled between the love of fine books and the wish for holiness.
 
 Jerome (c. 345–420) was the greatest biblical scholar of the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") church in his day.[^odcc][^gallagher-canon-lists] He revised the Latin [Gospels](/biblical-studies/the-four-gospels/) and made a new translation of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) from [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia"). His work became the heart of the Vulgate, [the Bible](/systematic-theology/scripture-and-its-authority/) of [Western Europe](https://en.wikipedia.org/wiki/Western_Europe "Western Europe on Wikipedia") for more than a thousand years.[^macculloch-history] He was also a monk, a letter writer, and a fierce fighter with his pen. This article describes his life, his translation, and the disputes around it. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -24,15 +24,15 @@ The Bible that later became the Vulgate was not all his. It joined his translati
 
 Jerome was one of very few Christian scholars of his time who set out to learn Hebrew. "The Hebrew truth" became his motto.[^gallagher-canon-lists] He first took lessons in the desert from a man who had been a [Jew](https://en.wikipedia.org/wiki/Jews "Jew on Wikipedia") before he became a Christian. He wrote later of the harsh sounds, the despair, and the many times he gave up and began again.[^jerome-letter-125] In [Palestine](https://en.wikipedia.org/wiki/Palestine_%28region%29 "Palestine on Wikipedia") he went on learning from Jewish teachers.[^cathen-jerome]
 
-Many Christians were alarmed. The Septuagint was the Bible that the apostles had used, as [Augustine](/historical-figures-and-councils/augustine-of-hippo/) reminded him. Augustine asked for a careful translation from the Greek instead. He told of a bishop who read Jerome's version of [Jonah](https://en.wikipedia.org/wiki/Book_of_Jonah "Jonah on Wikipedia") in church. The name of the plant that shaded the prophet had been changed, and the uproar was so great that the bishop almost lost his congregation.[^augustine-letter-71]
+Many Christians were alarmed. The Septuagint was the Bible that the apostles had used, as [Augustine](/historical-figures-and-councils/augustine-of-hippo/) reminded him. Augustine asked for a careful translation from the Greek instead. He told of a bishop who read Jerome's version of [Jonah](https://en.wikipedia.org/wiki/Book_of_Jonah "Jonah on Wikipedia") in church. One word had been changed, probably the name of the plant that shaded the prophet, and the uproar was so great that the bishop almost lost his congregation.[^augustine-letter-71][^fredriksen-augustine-jews]
 
 Jerome's debt to Jewish teachers did not soften his words about Jews. Like other church fathers, he attacked them while drawing on their learning.[^fredriksen-augustine-jews]
 
 ### Which books belong?
 
-Study of the Hebrew Bible led Jerome to a view of the canon that was unusual in the West. In a preface to [Samuel](https://en.wikipedia.org/wiki/Books_of_Samuel "Samuel on Wikipedia") and [Kings](https://en.wikipedia.org/wiki/Books_of_Kings "Kings on Wikipedia") he listed the books of the Jewish Scriptures. Whatever was not on the list, he wrote, "must be placed amongst the Apocryphal writings." He named Wisdom, [Sirach](https://en.wikipedia.org/wiki/Book_of_Sirach "Sirach on Wikipedia"), Judith, Tobit, and the books of Maccabees.[^jerome-prefaces-samuel]
+Study of the Hebrew Bible led Jerome to favor the shorter Jewish list of books. Western writers were divided on this. Hilary of Poitiers and Rufinus gave lists close to the Jewish one, while Augustine and others included more books.[^gallagher-canon-lists] In a preface to [Samuel](https://en.wikipedia.org/wiki/Books_of_Samuel "Samuel on Wikipedia") and [Kings](https://en.wikipedia.org/wiki/Books_of_Kings "Kings on Wikipedia") he listed the books of the Jewish Scriptures. Whatever was not on the list, he wrote, "must be placed amongst the Apocryphal writings." He named Wisdom, [Sirach](https://en.wikipedia.org/wiki/Book_of_Sirach "Sirach on Wikipedia"), Judith, Tobit, and the books of Maccabees.[^jerome-prefaces-samuel]
 
-In practice he sometimes quoted these books, and he translated two of them.[^odcc][^cathen-jerome] Augustine and councils in North Africa counted them as Scripture, and the Western church followed Augustine. At [the Reformation](/church-history/protestant-reformation/) [Protestants](/denominations-and-traditions/protestant-christianity/) returned to Jerome's position. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) confirmed the longer list for [Catholics](/denominations-and-traditions/catholic-church-catholicism/). More is said in Deuterocanonical Books and Apocrypha.
+In practice he often used these books, and he translated two of them. The *Catholic Encyclopedia* therefore holds that he never flatly accepted or rejected them.[^odcc][^cathen-jerome] In time the Western church followed Augustine. At [the Reformation](/church-history/protestant-reformation/) [Protestants](/denominations-and-traditions/protestant-christianity/) returned to Jerome's position. The [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) confirmed the longer list for [Catholics](/denominations-and-traditions/catholic-church-catholicism/). More is said in Deuterocanonical Books and Apocrypha.
 
 ### How to translate
 
@@ -48,9 +48,9 @@ He gave the scholar a new place in this way of life. In his view, patient work w
 
 ### Early years
 
-Jerome was born at [Stridon](https://en.wikipedia.org/wiki/Stridon "Stridon on Wikipedia"), a town near the borders of [Dalmatia](https://en.wikipedia.org/wiki/Dalmatia_%28Roman_province%29 "Dalmatia on Wikipedia") and [Pannonia](https://en.wikipedia.org/wiki/Pannonia "Pannonia on Wikipedia").[^cathen-jerome] The year is disputed. Most scholars suggest about 345, and an ancient writer implies 330. He studied in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), where he was baptized, and then lived for a time with a group of ascetic friends at [Aquileia](https://en.wikipedia.org/wiki/Aquileia "Aquileia on Wikipedia") in northern [Italy](https://en.wikipedia.org/wiki/Italy "Italy on Wikipedia").[^odcc]
+Jerome was born at [Stridon](https://en.wikipedia.org/wiki/Stridon "Stridon on Wikipedia"), a town near the borders of [Dalmatia](https://en.wikipedia.org/wiki/Dalmatia_%28Roman_province%29 "Dalmatia on Wikipedia") and [Pannonia](https://en.wikipedia.org/wiki/Pannonia "Pannonia on Wikipedia").[^cathen-jerome] The year is disputed. An ancient writer implies 330, and a few modern scholars accept this. Most prefer a later date, often in the 340s. He studied in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), where he was baptized, and then lived for a time with a group of ascetic friends at [Aquileia](https://en.wikipedia.org/wiki/Aquileia "Aquileia on Wikipedia") in northern [Italy](https://en.wikipedia.org/wiki/Italy "Italy on Wikipedia").[^odcc]
 
-About 374 he set out for the East. He lived as a hermit in the desert of [Chalcis](https://en.wikipedia.org/wiki/Qinnasrin "Chalcis on Wikipedia") in Syria for four or five years.[^odcc] He described himself there with only "scorpions and wild beasts" for company, while his mind still wandered to the dances of Rome.[^jerome-letter-22] He then became a priest at [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") and spent some time in [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia").[^odcc]
+About 374 he set out for the East. He lived as a hermit in the desert of [Chalcis](https://en.wikipedia.org/wiki/Qinnasrin "Chalcis on Wikipedia") in [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia") for four or five years.[^odcc] He described himself there with only "scorpions and wild beasts" for company, while his mind still wandered to the pleasures of Rome.[^jerome-letter-22] He then became a priest at [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") and spent some time in [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia").[^odcc]
 
 ### Rome and the ascetic women
 
@@ -70,7 +70,7 @@ In 410 the [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") [ca
 
 Jerome's worst quarrel was with [Rufinus](https://en.wikipedia.org/wiki/Tyrannius_Rufinus "Rufinus on Wikipedia"), a friend from his school days. Both had admired [Origen](/historical-figures-and-councils/origen-of-alexandria/), and Jerome had translated some of his sermons. When Origen's teaching came under attack in the 390s, Jerome turned against it. In 398 Rufinus published a Latin version of Origen's *On First Principles* and recalled Jerome's earlier praise. The two friends became bitter enemies.[^odcc]
 
-With Augustine he had a long and sometimes tense exchange of letters. They disagreed about the rebuke of [Peter](/historical-figures-and-councils/peter-the-apostle/) by [Paul](/historical-figures-and-councils/paul-the-apostle/) in Galatians 2. Jerome followed Origen in thinking that the two apostles had only acted out a quarrel to teach the others. Augustine replied that if the Bible reports a pretense as fact, no part of it can be trusted.[^fredriksen-augustine-jews] In his last years Jerome joined Augustine in writing against the followers of [Pelagius](https://en.wikipedia.org/wiki/Pelagius "Pelagius on Wikipedia").[^cathen-jerome]
+With Augustine he had a long and sometimes tense exchange of letters. They disagreed about the rebuke of [Peter](/historical-figures-and-councils/peter-the-apostle/) by [Paul](/historical-figures-and-councils/paul-the-apostle/) in Galatians 2. Jerome followed Origen in thinking that the two apostles had only acted out a quarrel to teach the others. Augustine objected that if the Bible reports a pretense as fact, no part of it can be trusted.[^fredriksen-augustine-jews] In his last years Jerome also wrote against the followers of [Pelagius](https://en.wikipedia.org/wiki/Pelagius "Pelagius on Wikipedia").[^cathen-jerome]
 
 ### Legend and art
 
@@ -90,13 +90,13 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 
 - **Catholics** honor him as a saint and as one of the four great teachers, or doctors, of the Western church.[^odcc] In 1546 the Council of Trent declared the Vulgate to be the authentic Latin edition for public use.[^schaff-creeds2-trent] The Second Vatican Council quoted his saying that "ignorance of the Scriptures is ignorance of Christ."[^dei-verbum]
 - **Orthodox** Christians also count him as a saint. The Greek Old Testament, and not the Hebrew, remained the Bible of their worship.
-- **Protestants** have valued his return to the original languages and his short list of Old Testament books. The Reformers did not share his view of virginity and relics.
+- **Protestants** have valued his return to the original languages and his short list of Old Testament books. The Reformers rejected his view that virginity is a higher state than marriage, and his defense of relics.
 - **Scholars** praise his learning. The *Catholic Encyclopedia* placed him first among ancient interpreters of the Bible, and also said that his commentaries were hasty and uneven.[^cathen-jerome] Diarmaid MacCulloch calls him "brilliant but quarrelsome."[^macculloch-history]
 
 ### Questions still discussed
 
-1. **How good was his Hebrew?** Some scholars have thought that he leaned heavily on Greek versions and on earlier writers. Most now think that he had a real working knowledge of the language.
-2. **Was he right to leave the Septuagint?** The Greek sometimes preserves an older form of the text than the Hebrew copies that Jerome had.[^cathen-jerome] The Dead Sea Scrolls have given this point new weight.
+1. **How good was his Hebrew?** Some have doubted it. Brotzman and Tully say that he became quite proficient, with the help of Jewish teachers.[^brotzman-otc]
+2. **Was he right to leave the Septuagint?** The Greek sometimes preserves an older form of the text than the Hebrew copies that Jerome had.[^cathen-jerome] The Dead Sea Scrolls have given this point new weight, because some of them agree with the Greek.[^brotzman-otc]
 3. **How should his treatment of opponents be judged?** His admirers and critics agree that he was often unfair.
 
 ## Related Articles
@@ -113,6 +113,7 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 
 **Studies and reference**
 
+- Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Fredriksen, Paula. *Augustine and the Jews: A Christian Defense of Jews and Judaism*. New Haven: Yale University Press, 2010.
 - Gallagher, Edmon L., and John D. Meade. *The Biblical Canon Lists from Early Christianity: Texts and Analysis*. Oxford: Oxford University Press, 2017.
@@ -159,3 +160,4 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 [^jerome-letter-127]: Jerome. [Letter 127, to Principia](https://www.newadvent.org/fathers/3001127.htm) (412), section 12. New Advent.
 [^schaff-creeds2-trent]: Schaff, Philip, ed. [*The Creeds of Christendom*, vol. 2: Council of Trent, Fourth Session](https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html). Christian Classics Ethereal Library.
 [^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (1965), section 25. Vatican website.
+[^brotzman-otc]: Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
