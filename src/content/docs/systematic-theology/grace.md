@@ -8,7 +8,7 @@ id: "THG-0131"
 
 The major Christian traditions hold that [salvation](/systematic-theology/salvation-soteriology/) is God's free gift and not a human achievement, and since the early fifth century, when [Augustine](/historical-figures-and-councils/augustine-of-hippo/) answered the teacher [Pelagius](https://en.wikipedia.org/wiki/Pelagius "Pelagius on Wikipedia"), they have argued about what that leaves for human freedom and effort to do. The question divided the churches again in the sixteenth-century [Reformation](/church-history/protestant-reformation/).
 
-In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) and the new life that he gives. The word translates the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *charis*, which has the sense of a gift freely given. Christians hold that salvation, and everything good in the Christian life, comes from God's initiative and not from human merit.
+In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) and the new life that he gives. The word translates the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *charis*, which has the sense of favor or goodness shown to those who have not earned it.[^mounce] Christians hold that salvation, and everything good in the Christian life, comes from God's initiative and not from human merit.
 
 All the major traditions hold this central claim, and they differ on how to describe grace: whether it is a divine attitude, a divine power at work in the person, or a divine gift received through particular means; how it relates to human freedom and effort; whether it can be resisted; and how it is conveyed in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and the [sacraments](/systematic-theology/sacraments-and-ordinances/). These differences go back to the disputes in the [early church](/church-history/early-christianity-first-third-centuries/) over Pelagius and Augustine and to the divisions of the sixteenth-century Reformation.
 
@@ -110,6 +110,7 @@ All the major traditions agree that salvation and everything good in the Christi
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Traditions and confessions**
 
@@ -147,3 +148,4 @@ All the major traditions agree that salvation and everything good in the Christi
 [^trent-waterworth]: Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Trans. J. Waterworth, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Grace."

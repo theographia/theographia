@@ -8,7 +8,7 @@ id: "THG-0163"
 
 Christians of every major tradition agree that the church belongs to Christ, yet they have divided over what makes a church a true church. The [New Testament](/biblical-studies/new-testament/) itself offers no single definition but many images: the body of Christ, the people of God, the temple of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), the bride of Christ, and the flock of the shepherd.
 
-Ecclesiology is the part of Christian [theology](/systematic-theology/christian-theology/) that treats the church: what it is, how it is related to Christ and the Holy Spirit, how it is ordered, and what it is for. The word comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *ekklesia*, which means an assembly or gathering and which the New Testament uses for the community of those who follow [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/).
+Ecclesiology is the part of Christian [theology](/systematic-theology/christian-theology/) that treats the church: what it is, how it is related to Christ and the Holy Spirit, how it is ordered, and what it is for. The word comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *ekklesia*, which means an assembly or gathering and which the New Testament uses for the community of those who follow [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/).[^mounce]
 
 All the major Christian traditions agree that it is called together by the Spirit, and that it is sent into the world to worship [God](/systematic-theology/doctrine-of-god/) and to bear witness to the gospel. They differ on what makes a church a true church, on who has authority in it, on the nature and number of the [sacraments](/systematic-theology/sacraments-and-ordinances/), and on the relation of the visible church to the company of all believers. These differences lie behind the divisions among [Catholic](/denominations-and-traditions/catholic-church-catholicism/), [Orthodox](/denominations-and-traditions/eastern-orthodox-church/), [Protestant](/denominations-and-traditions/protestant-christianity/), and other churches, which are surveyed in the article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/).
 
@@ -112,6 +112,7 @@ The traditions agree that the church belongs to Christ, is called together by th
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Traditions and confessions**
 
@@ -149,3 +150,4 @@ The traditions agree that the church belongs to Christ, is called together by th
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
 [^chc2]: Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge University Press, 2007.
 [^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Church."

@@ -8,7 +8,7 @@ id: "THG-0002"
 
 When [Moses](/historical-figures-and-councils/moses/) asks God's name at the burning bush, the answer is “I AM WHO I AM” (Exodus 3:14, BSB), a text often cited in discussions of how [God](/systematic-theology/doctrine-of-god/) makes himself known. Christians hold that God can be known only because God has chosen to be known, and in Christian [theology](/systematic-theology/christian-theology/) *revelation* names that act of making himself known.
 
-The word translates the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") *revelatio*, "an unveiling," and the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *apokalypsis*. It is the starting point of most Christian teaching.
+The word translates the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") *revelatio*, "an unveiling," and the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *apokalypsis*.[^mounce] It is the starting point of most Christian teaching.
 
 This article is about the doctrine of revelation. It is not about the biblical book called Revelation, or the Apocalypse, which has its own place among the [New Testament](/biblical-studies/new-testament/) articles.
 
@@ -126,6 +126,7 @@ The traditions agree that God has spoken in Christ, that knowledge of God depend
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Eastern and Western traditions**
 
@@ -160,3 +161,4 @@ The traditions agree that God has spoken in Christ, that knowledge of God depend
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^britannica-neoorthodoxy]: Encyclopaedia Britannica. [Neoorthodoxy](https://www.britannica.com/topic/neoorthodoxy).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Revelation."
