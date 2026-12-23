@@ -38,7 +38,7 @@ Another famous saying, "I believe because it is absurd," is not quite what he wr
 
 ### Against Marcion
 
-His longest work is *Against Marcion*, in five books. [Marcion](https://en.wikipedia.org/wiki/Marcion_of_Sinope "Marcion on Wikipedia") taught that the God of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) was not the Father of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). Tertullian answers that there is one God, both just and good, and that Jesus is the Messiah whom [the prophets](/biblical-studies/old-testament-prophets/) promised.[^odcc] In the fourth book he works through Marcion's shortened version of [Luke](/biblical-studies/gospel-of-luke/) to show that even this text proves the point.[^tertullian-marcion4]
+His longest work is *Against Marcion*, in five books. [Marcion](/church-history/marcion-and-the-canon-controversy/) taught that the God of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) was not the Father of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/). Tertullian answers that there is one God, both just and good, and that Jesus is the Messiah whom [the prophets](/biblical-studies/old-testament-prophets/) promised.[^odcc] In the fourth book he works through Marcion's shortened version of [Luke](/biblical-studies/gospel-of-luke/) to show that even this text proves the point.[^tertullian-marcion4]
 
 ### The Trinity
 

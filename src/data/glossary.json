@@ -720,7 +720,7 @@
 	{
 		"term": "Marcionism",
 		"definition": "The teaching of Marcion in the second century that rejected the Old Testament and its God. The church rejected it and helped to prompt a clearer definition of the canon.",
-		"article": "Biblical Canon"
+		"article": "Marcion and the Canon Controversy"
 	},
 	{
 		"term": "Mary",
@@ -1991,7 +1991,7 @@
 	{
 		"term": "Dead Sea Scrolls",
 		"definition": "Jewish manuscripts found from 1947 in caves near Qumran by the Dead Sea, dating from about the third century BC to the first century AD. They include the oldest known copies of Old Testament books.",
-		"article": "Textual Criticism of the Bible",
+		"article": "Dead Sea Scrolls",
 		"match": [
 			"Dead Sea Scrolls",
 			"Dead Sea Scroll"
@@ -3411,7 +3411,7 @@
 	{
 		"term": "Marcion",
 		"definition": "A second-century teacher who rejected the Old Testament and accepted only an edited Luke and ten letters of Paul. The church condemned his teaching, and his canon sharpened debate about Scripture.",
-		"article": "Biblical Canon",
+		"article": "Marcion and the Canon Controversy",
 		"match": [
 			"Marcion"
 		]
@@ -3419,7 +3419,7 @@
 	{
 		"term": "Athanasius",
 		"definition": "Bishop of Alexandria (about AD 296-373) who defended Nicene teaching against Arianism. His Easter letter of 367 gives the first surviving list of exactly the twenty-seven New Testament books.",
-		"article": "Biblical Canon",
+		"article": "Athanasius of Alexandria",
 		"match": [
 			"Athanasius"
 		]
@@ -3485,7 +3485,7 @@
 	{
 		"term": "Qumran",
 		"definition": "The site near the Dead Sea beside the caves where the Dead Sea Scrolls were found. The settlement is widely linked with a Jewish community of the Second Temple period, often identified as Essenes.",
-		"article": "Old Testament (Hebrew Bible)",
+		"article": "Dead Sea Scrolls",
 		"varies": true,
 		"match": [
 			"Qumran"
@@ -7373,7 +7373,8 @@
 		"match": [
 			"Essene",
 			"Essenes"
-		]
+		],
+		"article": "Dead Sea Scrolls"
 	},
 	{
 		"term": "Altar",
@@ -9379,6 +9380,73 @@
 		"match": [
 			"Meletian schism",
 			"Meletians"
+		]
+	},
+	{
+		"term": "Community Rule",
+		"definition": "A rule book found among the Dead Sea Scrolls. It says how members joined the group, how they were ranked, and how offenses were punished.",
+		"article": "Dead Sea Scrolls",
+		"match": [
+			"Community Rule"
+		]
+	},
+	{
+		"term": "Damascus Document",
+		"definition": "A law book known from the Dead Sea Scrolls and from two medieval copies found in Cairo. It gives rules for members who lived in towns and had families.",
+		"article": "Dead Sea Scrolls",
+		"match": [
+			"Damascus Document"
+		]
+	},
+	{
+		"term": "War Scroll",
+		"definition": "One of the Dead Sea Scrolls. It describes a last war between the sons of light and the sons of darkness.",
+		"article": "Dead Sea Scrolls",
+		"match": [
+			"War Scroll"
+		]
+	},
+	{
+		"term": "Teacher of Righteousness",
+		"definition": "The unnamed priest whom the Dead Sea Scrolls honor as the early leader of their community. His enemy is called the Wicked Priest.",
+		"article": "Dead Sea Scrolls",
+		"match": [
+			"Teacher of Righteousness"
+		]
+	},
+	{
+		"term": "Pesher",
+		"definition": "A kind of commentary found among the Dead Sea Scrolls that explains a prophet's words as speaking of the writer's own time. The plural is pesharim.",
+		"article": "Dead Sea Scrolls",
+		"match": [
+			"pesher",
+			"pesharim"
+		]
+	},
+	{
+		"term": "Antitheses (Marcion)",
+		"definition": "The lost book in which Marcion set sayings of the Old Testament against sayings of Jesus and Paul.",
+		"article": "Marcion and the Canon Controversy",
+		"match": [
+			"Antitheses"
+		]
+	},
+	{
+		"term": "Festal letter",
+		"definition": "A letter sent each year by the bishop of Alexandria to announce the date of Easter. The one that Athanasius wrote for 367 lists the books of the Bible.",
+		"article": "Athanasius of Alexandria",
+		"match": [
+			"festal letter",
+			"Festal Letter",
+			"festal letters"
+		]
+	},
+	{
+		"term": "Life of Antony",
+		"definition": "Athanasius's account of the hermit Antony of Egypt. It helped to spread monastic life in East and West.",
+		"article": "Athanasius of Alexandria",
+		"match": [
+			"Life of Antony"
 		]
 	}
 ]

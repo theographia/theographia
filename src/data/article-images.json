@@ -971,5 +971,26 @@
 		"credit": "Workshop of Michael Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
 		"license": "Public domain",
 		"source": "https://data.rijksmuseum.nl/200637884"
+	},
+	"THG-0609": {
+		"file": "thg-0609.jpg",
+		"caption": "Athanasius in a French engraving of the seventeenth century. The book in his hand reads, in Greek, \"against the Arians.\"",
+		"credit": "Gerard Edelinck after Jean Baptiste de Champaigne; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200187612"
+	},
+	"THG-0349": {
+		"file": "thg-0349.jpg",
+		"caption": "Columns of the Great Isaiah Scroll from Cave 1 at Qumran, the oldest complete copy of the book.",
+		"credit": "Photograph by Ardon Bar Hama; Wikimedia Commons",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg"
+	},
+	"THG-0239": {
+		"file": "thg-0239.jpg",
+		"caption": "\"Marcion the heretic,\" an imagined portrait in the Nuremberg Chronicle of 1493.",
+		"credit": "Workshop of Michael Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200641026"
 	}
 }
