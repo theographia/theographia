@@ -8319,5 +8319,23 @@
 		"year": "2012",
 		"isbn": "9780691128900",
 		"note": "In Jonathan's Calibre library (epub). Chapter 2 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "irenaeus-haer-3-13",
+		"kind": "online",
+		"who": "Irenaeus of Lyons",
+		"title": "Against Heresies, book 3, chapter 13 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0103313.htm",
+		"expect": "that Paul was the only apostle who had knowledge",
+		"note": "Read in part. Read 2026-12-23."
+	},
+	{
+		"id": "tertullian-marcion2",
+		"kind": "online",
+		"who": "Tertullian",
+		"title": "Against Marcion, book 2 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/03122.htm",
+		"expect": "Wherein Tertullian shows that the creator",
+		"note": "Read in part. Read 2026-12-23."
 	}
 ]

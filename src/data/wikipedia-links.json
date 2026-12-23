@@ -1280,7 +1280,7 @@
  "Constantius": {
   "title": "Constantius II",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Coptic Orthodox Church": {
   "title": "Coptic Orthodox Church",
@@ -2836,7 +2836,8 @@
   "planned": "THG-0595",
   "checked": "2026-12-22",
   "by_article": {
-   "septuagint-greek-old-testament": "Book of Jeremiah"
+   "septuagint-greek-old-testament": "Book of Jeremiah",
+   "dead-sea-scrolls": "Book of Jeremiah"
   }
  },
  "Jerome": {
@@ -4927,7 +4928,10 @@
  "Rome": {
   "title": "Rome",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "dead-sea-scrolls": "Ancient Rome"
+  }
  },
  "Royal Navy": {
   "title": "Royal Navy",
@@ -5670,7 +5674,10 @@
   "planned": "THG-0607",
   "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)|\\s+I\\b",
   "before": "\\d $",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "marcion-and-the-canon-controversy": "First Epistle to Timothy"
+  }
  },
  "Timur": {
   "title": "Timur",
@@ -8102,7 +8109,8 @@
    "deuterocanonical-books-individual-texts": "Books of Samuel",
    "pentateuch-torah": "Books of Samuel",
    "john-wesley": "",
-   "jerome": "Books of Samuel"
+   "jerome": "Books of Samuel",
+   "dead-sea-scrolls": "Books of Samuel"
   },
   "checked": "2026-12-23"
  },
@@ -10362,110 +10370,127 @@
  },
  "Melitians": {
   "title": "Melitius of Lycopolis",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Pope Julius": {
   "title": "Pope Julius I",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Constantius II": {
   "title": "Constantius II",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Constans": {
   "title": "Constans",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Emperor Julian": {
   "title": "Julian (emperor)",
-  "priority": 1
- },
- "Khaled Anatolios": {
-  "title": "Khaled Anatolios",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Bedouin": {
   "title": "Bedouin",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Geza Vermes": {
   "title": "Géza Vermes",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Genesis Apocryphon": {
   "title": "Genesis Apocryphon",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Pliny the Elder": {
   "title": "Pliny the Elder",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Norman Golb": {
   "title": "Norman Golb",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "John J. Collins": {
   "title": "John J. Collins",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Maccabean": {
   "title": "Maccabees",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "James H. Charlesworth": {
   "title": "James H. Charlesworth",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Museum of the Bible": {
   "title": "Museum of the Bible",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Nahash": {
   "title": "Nahash of Ammon",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Sinope": {
   "title": "Sinop, Turkey",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Black Sea": {
   "title": "Black Sea",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Cerdo": {
-  "title": "Cerdo (gnostic)",
-  "priority": 1
+  "title": "Cerdo (Gnostic)",
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "John Barton": {
   "title": "John Barton (theologian)",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Hans von Campenhausen": {
   "title": "Hans von Campenhausen",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Matthias Klinghardt": {
   "title": "Matthias Klinghardt",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Manichaeans": {
   "title": "Manichaeism",
-  "priority": 1
- },
- "Lee Martin McDonald": {
-  "title": "Lee Martin McDonald",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Cyril of Jerusalem": {
   "title": "Cyril of Jerusalem",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Wicked Priest": {
   "title": "Wicked Priest",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  },
  "Afghanistan": {
   "title": "Afghanistan",
-  "priority": 1
+  "priority": 1,
+  "checked": "2026-12-23"
  }
 }

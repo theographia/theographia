@@ -9448,5 +9448,39 @@
 		"match": [
 			"Life of Antony"
 		]
+	},
+	{
+		"term": "Demiurge",
+		"definition": "From the Greek for \"craftsman.\" In Marcion's teaching and in Gnosticism, the lesser god who made the material world, as opposed to the highest God.",
+		"article": "Marcion and the Canon Controversy",
+		"match": [
+			"Demiurge",
+			"demiurge"
+		]
+	},
+	{
+		"term": "Asceticism",
+		"definition": "A strict way of life for religious reasons, such as fasting, poverty, or giving up marriage.",
+		"match": [
+			"asceticism",
+			"ascetic",
+			"ascetics"
+		]
+	},
+	{
+		"term": "Tetragrammaton",
+		"definition": "The four Hebrew letters, written YHWH, that spell the name of God in the Old Testament. Jews traditionally do not pronounce it, and most English Bibles print it as \"the LORD.\"",
+		"article": "Doctrine of God",
+		"match": [
+			"Tetragrammaton"
+		]
+	},
+	{
+		"term": "Temple Scroll",
+		"definition": "The longest of the Dead Sea Scrolls. It restates laws from the books of Moses and describes how the Temple should be built.",
+		"article": "Dead Sea Scrolls",
+		"match": [
+			"Temple Scroll"
+		]
 	}
 ]
