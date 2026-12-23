@@ -20,7 +20,7 @@ The New Testament was written in Koine Greek, the common Greek of the eastern [M
 
 ### Contents
 
-- **The Gospels.** [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Luke on Wikipedia"), and John tell of the life, teaching, death, and resurrection of Jesus. Matthew, Mark, and Luke are called the Synoptic Gospels because they share a great deal of material and can be viewed together. John has a different structure and emphasis. The Gospels are not biographies in the modern sense but are accounts written to proclaim and teach. Two of them state their purpose:
+- **The Gospels.** [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Luke on Wikipedia"), and John tell of the life, teaching, death, and resurrection of Jesus. Matthew, Mark, and Luke are called the Synoptic Gospels because they share a great deal of material and can be viewed together. John has a different structure and emphasis. The Gospels are not biographies in the modern sense but are accounts written to proclaim and teach, and scholars debate how close they come to the ancient kind of biography.[^brown-nt] Two of them state their purpose:
 
   > Many have undertaken to compose an account of the things that have been fulfilled among us, just as they were handed down to us by the initial eyewitnesses and servants of the word. Therefore, having carefully investigated everything from the beginning, it seemed good also to me to write an orderly account for you, most excellent Theophilus, so that you may know the certainty of the things you have been taught.
   >
@@ -30,9 +30,9 @@ The New Testament was written in Koine Greek, the common Greek of the eastern [M
   >
   > John 20:30-31 (BSB)
 
-- **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the [early church](/church-history/early-christianity-first-third-centuries/) from [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") into the wider Roman world, with a focus on the apostles [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") and [Paul](/historical-figures-and-councils/paul-the-apostle/).
-- **The letters.** Thirteen letters bear the name of Paul: [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia"), 1 and [2 Corinthians](https://en.wikipedia.org/wiki/Second_Epistle_to_the_Corinthians "2 Corinthians on Wikipedia"), [Galatians](/biblical-studies/letter-to-the-galatians/), [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia"), [Philippians](https://en.wikipedia.org/wiki/Epistle_to_the_Philippians "Philippians on Wikipedia"), [Colossians](https://en.wikipedia.org/wiki/Epistle_to_the_Colossians "Colossians on Wikipedia"), 1 and [2 Thessalonians](https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians "2 Thessalonians on Wikipedia"), 1 and [2 Timothy](https://en.wikipedia.org/wiki/Second_Epistle_to_Timothy "2 Timothy on Wikipedia"), Titus, and [Philemon](https://en.wikipedia.org/wiki/Epistle_to_Philemon "Philemon on Wikipedia"). [Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia") is anonymous. The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). See [Pauline Letters](/biblical-studies/pauline-letters/).
-- **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia"). It uses symbolic imagery and has been read in many ways.
+- **Acts.** The Acts of the Apostles, which begins as a sequel to the Gospel of Luke, tells of the spread of the [early church](/church-history/early-christianity-first-third-centuries/) from [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") into the wider Roman world, with a focus on the apostles [Peter](https://en.wikipedia.org/wiki/Saint_Peter "Peter on Wikipedia") and [Paul](/historical-figures-and-councils/paul-the-apostle/).[^brown-nt]
+- **The letters.** Thirteen letters bear the name of Paul: [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia"), 1 and [2 Corinthians](https://en.wikipedia.org/wiki/Second_Epistle_to_the_Corinthians "2 Corinthians on Wikipedia"), [Galatians](/biblical-studies/letter-to-the-galatians/), [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia"), [Philippians](https://en.wikipedia.org/wiki/Epistle_to_the_Philippians "Philippians on Wikipedia"), [Colossians](https://en.wikipedia.org/wiki/Epistle_to_the_Colossians "Colossians on Wikipedia"), 1 and [2 Thessalonians](https://en.wikipedia.org/wiki/Second_Epistle_to_the_Thessalonians "2 Thessalonians on Wikipedia"), 1 and [2 Timothy](https://en.wikipedia.org/wiki/Second_Epistle_to_Timothy "2 Timothy on Wikipedia"), Titus, and [Philemon](https://en.wikipedia.org/wiki/Epistle_to_Philemon "Philemon on Wikipedia"). [Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia") is anonymous.[^brown-nt] The "general" or "catholic" letters are James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. The letters were written to churches and individuals in particular situations, and they address belief, worship, conduct, and the unity of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). See [Pauline Letters](/biblical-studies/pauline-letters/).
+- **Revelation.** The book of Revelation, or the Apocalypse, is a prophetic and visionary work addressed to churches in [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia"). It uses symbolic imagery and has been read in many ways.[^brown-nt]
 
 The letters were written to be read aloud in congregations and passed from church to church, as one letter of Paul states:
 
@@ -42,14 +42,14 @@ The letters were written to be read aloud in congregations and passed from churc
 
 ### Authorship, dating, and sources
 
-The writers of the New Testament books did not always identify themselves, and the ancient titles of the Gospels, for example, do not appear in the text. Traditions have held that the books come from apostles (the first leaders Jesus sent out) or their associates. Many modern scholars hold that this is true of some books and doubtful or disputed for others. The following are widely discussed.
+The writers of the New Testament books did not always identify themselves, and the ancient titles of the Gospels, for example, do not appear in the text. Traditions have held that the books come from apostles (the first leaders Jesus sent out) or their associates. Many modern scholars hold that this is true of some books and doubtful or disputed for others.[^brown-nt] The following are widely discussed.
 
-- **Paul's letters.** Many scholars consider Romans, 1 and 2 Corinthians, Galatians, Philippians, [1 Thessalonians](https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians "1 Thessalonians on Wikipedia"), and Philemon to be certainly by Paul. Ephesians, Colossians, and 2 Thessalonians are debated, and the pastoral letters (1 and 2 Timothy and Titus) are disputed by many critical scholars and defended by others. Paul's letters are generally regarded as the earliest writings in the New Testament.
+- **Paul's letters.** Many scholars consider Romans, 1 and 2 Corinthians, Galatians, Philippians, [1 Thessalonians](https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians "1 Thessalonians on Wikipedia"), and Philemon to be certainly by Paul. Ephesians, Colossians, and 2 Thessalonians are debated, and the pastoral letters (1 and 2 Timothy and Titus) are disputed by many critical scholars and defended by others.[^brown-nt] Paul's letters are generally regarded as the earliest writings in the New Testament.
 - **The Synoptic problem.** Why Matthew, Mark, and Luke agree and differ as they do is a long-debated question. A widely held view is that Mark was written first and that Matthew and Luke used it, along with other material. Other solutions have defenders.[^bibleodyssey-synoptic]
-- **The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.
+- **The [Gospel of John](https://en.wikipedia.org/wiki/Gospel_of_John "Gospel of John on Wikipedia") and the Johannine letters.** They are connected in language and thought, and the question of their authorship and relation to the other Gospels is much discussed.[^brown-nt]
 - **Dates.** Scholars commonly date the New Testament writings between the middle of the first century and the early second century, with debate about individual books.[^bibleodyssey-nt-religious-text]
 
-Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate. How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+Christian traditions hold that the books were written under the Spirit's inspiration and received by the church as its authoritative witness to Christ, though traditions differ on how Scripture, church and tradition relate, and Christians hold several views of what inspiration means for reading the books.[^brown-nt] How this relates to the findings of historical study is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Major themes
 
@@ -62,13 +62,13 @@ Christian traditions hold that the books were written under the Spirit's inspira
 
 ### Relation to the Old Testament
 
-The New Testament writers continually refer to the Scriptures of Israel, quoting and interpreting them, and their message is told as the fulfillment of Israel's story. The New Testament cannot be understood apart from the Old. Jews do not accept the Christian reading, and the New Testament also reflects disputes between early Christians and other Jews that have been misused, in later centuries, to support hostility toward Jews. Many Christian scholars and churches now stress the need to read these texts in their first-century setting.
+The New Testament writers continually refer to the Scriptures of Israel, quoting and interpreting them, and their message is told as the fulfillment of Israel's story. The New Testament cannot be understood apart from the Old. Jews do not accept the Christian reading, and the New Testament also reflects disputes between early Christians and other Jews that later Christians used to support hostility toward Jews, and some writers trace that hostility to the New Testament itself.[^dyrness-gdt] Many Christian scholars and churches now stress the need to read these texts in their first-century setting.
 
 ### Disputed questions
 
-1. **Historical reliability.** Scholars differ in how they judge the Gospels as sources for the life of Jesus, from those who give them high confidence to those who are more skeptical. The study of the historical Jesus has produced a range of portraits.
-2. **Authorship of disputed books.** Whether certain letters are by the apostles to whom they are attributed, and the status of pseudonymous writing in the ancient world, are discussed by scholars of every tradition.
-3. **Diversity and unity.** Some scholars stress the differences among the New Testament writers, and others stress their common witness.
+1. **Historical reliability.** Scholars differ in how they judge the Gospels as sources for the life of Jesus, from those who give them high confidence to those who are more skeptical.[^ndt-davie] The study of the historical Jesus has produced a range of portraits.
+2. **Authorship of disputed books.** Whether certain letters are by the apostles to whom they are attributed, and the status of pseudonymous writing in the ancient world, are widely discussed.[^brown-nt]
+3. **Diversity and unity.** Some scholars stress the differences among the New Testament writers,[^brown-nt] and others stress their common witness.
 4. **Interpretation of difficult texts.** Passages on matters such as divorce, the role of women in the church, wealth and poverty, and the end of the age have been understood in different ways in different traditions.
 
 ## Historical Context
@@ -77,7 +77,7 @@ The New Testament writers continually refer to the Scriptures of Israel, quoting
 
 **Composition.** The earliest Christian writings were letters, and the Gospels were written some decades after the events they describe, drawing on oral tradition and perhaps on earlier written sources. The writers addressed local needs, and some writings were exchanged among neighboring churches early, as the letter of Paul to the Colossians shows.[^brown-nt][^metzger-canon]
 
-**Gathering of the collection.** Over the second to fourth centuries, the church recognized a group of writings as authoritative, and a list of twenty-seven books became standard. This process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). The New Testament writers themselves began this process; the second letter of Peter, for example, refers to Paul's letters alongside "the rest of the Scriptures":
+**Gathering of the collection.** Over the second to fourth centuries, the church recognized a group of writings as authoritative, and a list of twenty-seven books became standard.[^metzger-canon] This process is described in the article on [Biblical Canon](/biblical-studies/biblical-canon/). The New Testament writers themselves began this process; the second letter of Peter, for example, refers to Paul's letters alongside "the rest of the Scriptures":
 
 > Consider also that our Lord’s patience brings salvation, just as our beloved brother Paul also wrote you with the wisdom God gave him. He writes this way in all his letters, speaking in them about such matters. Some parts of his letters are hard to understand, which ignorant and unstable people distort, as they do the rest of the Scriptures, to their own destruction.
 >
@@ -126,7 +126,14 @@ Christians and scholars agree that the New Testament is a collection of twenty-s
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
+
 [^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. Doubleday, 1997.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
 [^bibleodyssey-synoptic]: Bible Odyssey (Society of Biblical Literature). [*Did the Authors of the Canonical Gospels Know Each Other?*](https://www.bibleodyssey.org/articles/did-the-authors-of-the-canonical-gospels-know-each-other/).
 [^bibleodyssey-nt-religious-text]: Bible Odyssey (Society of Biblical Literature). [*In What Ways Is the New Testament a "Religious Text"?*](https://www.bibleodyssey.org/articles/in-what-ways-is-the-new-testament-a-religious-text/).
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.

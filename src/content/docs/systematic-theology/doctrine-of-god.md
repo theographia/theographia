@@ -18,7 +18,7 @@ This article describes the main elements of the doctrine and the principal disag
 
 ### Naming and speaking of God
 
-The Bible uses many names and images for God. The name given to [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia") at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things. Christians in the [early church](/church-history/early-christianity-first-third-centuries/) and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures, and the traditions describe this in different terms.
+The Bible uses many names and images for God. The name given to [Moses](https://en.wikipedia.org/wiki/Moses "Moses on Wikipedia") at the burning bush, rendered in English as the LORD, is central to Israel's faith, and God is called Father, King, Shepherd, Rock, and many other things.[^ndt-davie][^karkkainen-god] Christians in the [early church](/church-history/early-christianity-first-third-centuries/) and in later centuries asked how such language is to be understood, since God is not a creature. The usual answer is that such language is true of God but not in exactly the same sense as it is of creatures,[^ndt-davie] and the traditions describe this in different terms.
 
 - **Analogy.** Western writers, especially [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia"), taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
 - **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
@@ -32,17 +32,17 @@ The prophet [Isaiah](https://en.wikipedia.org/wiki/Isaiah "Isaiah on Wikipedia")
 
 ### Attributes of God
 
-Theologians describe God's character through attributes. Several schemes are used, and the scheme itself is part of what is debated. A common arrangement distinguishes attributes that are said to belong to God alone, such as eternity and unlimited power, from attributes that are shared in a limited way with human beings, such as love and justice. Other writers do not draw this line.
+Theologians describe God's character through attributes. Several schemes are used, and the scheme itself is part of what is debated. A common arrangement distinguishes attributes that are said to belong to God alone, such as eternity and presence everywhere, from attributes that are shared in a limited way with human beings, such as love and justice. The division is found especially in [Reformed](/denominations-and-traditions/reformed-christianity/) writers, and others classify the attributes differently.[^erickson-ct][^ndt-davie]
 
 - **Eternity.** God has no beginning or end. The psalmist addresses God as God "from everlasting to everlasting" (Psalm 90:2).
 
-  How God's eternity relates to time is debated. One view holds that God is outside time altogether, and another holds that God is everlasting, existing through endless time.
+  How God's eternity relates to time is debated. One view holds that God is outside time altogether, and another holds that God is everlasting, existing through endless time.[^ndt-davie]
 
 - **Immutability.** The letter of James speaks of the unchanging character of God. See James 1:17.
 
-  Traditionally this has been taken to mean that God does not change in his being, knowledge, or purposes. Some contemporary theologians argue that God changes in relationship, in that God responds to creatures, and they distinguish between God's unchanging character and God's responsive action.
+  Traditionally this has been taken to mean that God does not change in his being, knowledge, or purposes. Some contemporary theologians argue that God changes in relationship, in that God responds to creatures, and they distinguish between God's unchanging character and God's responsive action.[^erickson-ct]
 
-- **Power, knowledge, and presence.** God is described as all-powerful (omnipotent), all-knowing (omniscient), and present everywhere (omnipresent). Theologians discuss what these mean precisely, for example whether omnipotence includes the ability to do what is logically contradictory, and how God's knowledge of the future is related to human freedom.
+- **Power, knowledge, and presence.** God is described as all-powerful (omnipotent), all-knowing (omniscient), and present everywhere (omnipresent). Theologians discuss what these mean precisely, for example whether omnipotence includes the ability to do what is logically contradictory ([Millard Erickson](https://en.wikipedia.org/wiki/Millard_Erickson "Millard Erickson on Wikipedia") answers that it does not),[^erickson-ct] and how God's knowledge of the future is related to human freedom.
 - **Holiness.** God's holiness is central in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and is the theme of the vision of Isaiah in the temple. See Isaiah 6:3.
 
 - **Mercy, justice, and love.** The Old Testament gives a classic statement of God's character when God declares his name to Moses:
@@ -65,34 +65,34 @@ Classical theism, the main line of thought in early and [medieval Christianity](
 
 ### Eastern and Western emphases
 
-- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The [First Vatican Council](https://en.wikipedia.org/wiki/First_Vatican_Council "First Vatican Council on Wikipedia") taught that God is one, eternal, immense, and without change, creator of all.
-- **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with [Gregory Palamas](https://en.wikipedia.org/wiki/Gregory_Palamas "Gregory Palamas on Wikipedia") in the fourteenth century.
-- **[Reformed](/denominations-and-traditions/reformed-christianity/) and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology** stress the sovereignty and majesty of God, and God's righteousness and [grace](/systematic-theology/grace/). The Reformed tradition has developed detailed accounts of God's decrees and [providence](/systematic-theology/providence/), and Lutheran theology has stressed the hidden and the revealed God and the cross as the place where God is known.
-- **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Arminian traditions** stress God's love and holiness, and the freedom of human response to God's grace.
+- **Catholic theology** draws heavily on Thomas Aquinas, who treated the existence and attributes of God by combining Scripture and philosophy. The [First Vatican Council](https://en.wikipedia.org/wiki/First_Vatican_Council "First Vatican Council on Wikipedia") taught that God is one, eternal, immense, and without change, creator of all. The [Fourth Lateran Council](https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran "Fourth Lateran Council on Wikipedia") (1215) had already said much the same.[^karkkainen-god]
+- **Orthodox theology** distinguishes God's essence, which is unknowable, from God's energies, by which God is present and active and in which human beings participate. This distinction is associated with [Gregory Palamas](https://en.wikipedia.org/wiki/Gregory_Palamas "Gregory Palamas on Wikipedia") in the fourteenth century.[^karkkainen-god][^ndt-davie]
+- **Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) theology** stress the sovereignty and majesty of God, and God's righteousness and [grace](/systematic-theology/grace/). The Reformed tradition has developed detailed accounts of God's decrees and [providence](/systematic-theology/providence/), and [Luther](/historical-figures-and-councils/martin-luther/) looked to the cross as the place where God is known.[^karkkainen-god]
+- **[Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and Arminian traditions** stress God's love and holiness, which [John Wesley](/historical-figures-and-councils/john-wesley/) placed at the center of the story of salvation,[^dyrness-gdt] and the freedom of human response to God's grace.
 
 ### Contemporary discussions
 
-Twentieth-century and more recent theologians have debated whether the classical account of God is faithful to the Bible. Some argue that it was shaped too much by Greek philosophy and fails to do justice to a God who is involved in history and suffers with creatures. Defenders reply that the early church used philosophy critically and that the classical attributes protect the claims that God is the creator and is not dependent on the world. Other discussions concern *open theism*, which holds that God does not determine or foreknow all future free choices, *process theology*, which understands God as in a dynamic relation with the world, and the question of how God can be spoken of in feminist, liberation, and other contextual theologies. Traditions differ in how far they regard them as consistent with the faith.
+Twentieth-century and more recent theologians have debated whether the classical account of God is faithful to the Bible. Some argue that it was shaped too much by Greek philosophy and fails to do justice to a God who is involved in history and suffers with creatures.[^karkkainen-god] Defenders reply that the early church used philosophy critically[^ndt-davie] and that the classical attributes protect the claims that God is the creator and is not dependent on the world. Other discussions concern *open theism*, which holds that God does not determine or foreknow all future free choices,[^erickson-ct] *process theology*, which understands God as in a dynamic relation with the world, and the question of how God can be spoken of in feminist, liberation, and other contextual theologies.[^karkkainen-god] Traditions differ in how far they regard them as consistent with the faith.
 
 ### Disputed questions
 
-1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with [creation](/systematic-theology/creation/) in Christ or in love. Positions differ on whether this is compatible with God's changelessness.
+1. **Can God suffer?** The tradition has typically denied that God suffers as creatures do, and many modern writers hold that God suffers with [creation](/systematic-theology/creation/) in Christ or in love. Positions differ on whether this is compatible with God's changelessness.[^ndt-davie][^matz-impassibility]
 2. **God and time.** Is God timeless or everlasting?
 3. **Foreknowledge and freedom.** How divine knowledge of the future relates to human freedom is answered differently in Reformed, Arminian, Catholic, and open-theist accounts.
 4. **God and evil.** The question of why a good and powerful God permits evil is taken up in the article on the [problem of evil](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/).
-5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.
+5. **Language about God.** Whether the maleness of much biblical language about God is theologically significant, and how it should be used, is discussed in the churches.[^karkkainen-god]
 
 ## Historical Context
 
-**The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and it denies that other gods are equal to him. The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.
+**The Bible and early Judaism.** The Old Testament presents a God who creates and rules all things and who enters into [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and it denies that other gods are equal to him.[^karkkainen-god] The New Testament speaks of this same God as the Father of Jesus Christ and as made known in Christ and the Spirit.[^ndt-davie]
 
-**The early church.** Christian writers of the second and third centuries presented the God of the Bible as the one creator, against those who said that the creator was lower than the true God, and they used the language of Greek philosophy, with care, to speak of God's nature. The fourth-century councils addressed the doctrine of the Trinity and the identity of the Son, which also shaped how the attributes were understood.
+**The early church.** Christian writers of the second and third centuries presented the God of the Bible as the one creator, against those who said that the creator was lower than the true God, and they used the language of Greek philosophy, with care, to speak of God's nature.[^kelly-ecd][^karkkainen-god] The fourth-century councils addressed the doctrine of the Trinity and the identity of the Son, which also shaped how the attributes were understood.
 
-**The Middle Ages.** In the West, [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia"), Thomas Aquinas, [Bonaventure](https://en.wikipedia.org/wiki/Bonaventure "Bonaventure on Wikipedia"), and others gave systematic treatments of God's existence and attributes. In the East, [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia"), [Maximus the Confessor](https://en.wikipedia.org/wiki/Maximus_the_Confessor "Maximus the Confessor on Wikipedia"), and Gregory Palamas gave the tradition its characteristic emphases.
+**The Middle Ages.** In the West, [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia"), Thomas Aquinas, [Bonaventure](https://en.wikipedia.org/wiki/Bonaventure "Bonaventure on Wikipedia"), and others gave systematic treatments of God's existence and attributes. In the East, [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia"), [Maximus the Confessor](https://en.wikipedia.org/wiki/Maximus_the_Confessor "Maximus the Confessor on Wikipedia"), and Gregory Palamas gave the tradition its characteristic emphases. John of Damascus listed eighteen attributes of God, and his list was used for centuries.[^karkkainen-god]
 
-**The Reformation and after.** The Reformers drew on the tradition and stressed God's grace and Scripture. In the following centuries, Protestant scholastic writers gave detailed accounts of the divine attributes. The Enlightenment brought challenges to traditional claims about God, and in response, thinkers such as Schleiermacher and later Barth gave new accounts of God and Scripture.
+**The Reformation and after.** The Reformers drew on the tradition and stressed God's grace and Scripture. In the following centuries, Protestant scholastic writers gave detailed accounts of the divine attributes. The Enlightenment brought challenges to traditional claims about God, and in response, thinkers such as Schleiermacher and later Barth gave new accounts of God and Scripture. Schleiermacher started from the human sense of absolute dependence, and Barth from God's own revelation of himself.[^karkkainen-god]
 
-**The modern period.** In the twentieth century, writers in various traditions asked whether talk of God could be meaningful, discussed the suffering of God in the wake of the world wars, and developed new theologies of God's relation to the world. Since then, the doctrine has also been discussed in dialogue with the natural sciences and with other religions.
+**The modern period.** In the twentieth century, writers in various traditions asked whether talk of God could be meaningful, discussed the suffering of God, above all after the [Second World War](https://en.wikipedia.org/wiki/World_War_II "Second World War on Wikipedia") and [the Holocaust](https://en.wikipedia.org/wiki/The_Holocaust "the Holocaust on Wikipedia"), and developed new theologies of God's relation to the world.[^karkkainen-god][^ndt-davie] Since then, the doctrine has also been discussed in dialogue with the natural sciences and with other religions.
 
 ## Key Scripture References
 
@@ -145,7 +145,19 @@ Christians agree that there is one God, creator and sustainer, holy, loving, jus
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
 
+**Also cited in the notes**
+
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
+- Kärkkäinen, Veli-Matti. *The Doctrine of God: A Global Introduction*. Grand Rapids: Baker Academic, 2004.
+- Matz, Robert J., and A. Chadwick Thornhill, eds. *Divine Impassibility: Four Views of God's Emotions and Suffering*. Downers Grove, IL: IVP Academic, 2019.
+
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.
+[^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^karkkainen-god]: Kärkkäinen, Veli-Matti. *The Doctrine of God: A Global Introduction*. Baker Academic, 2004.
+[^matz-impassibility]: Matz, Robert J., and A. Chadwick Thornhill, eds. *Divine Impassibility: Four Views of God's Emotions and Suffering*. IVP Academic, 2019.

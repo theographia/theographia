@@ -38,7 +38,7 @@ The New Testament presents Jesus as human and as having a unique relationship wi
 
   The [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") passage speaks of the Son as a descendant of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead. See Romans 1:3-4.
 
-Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. Christians commonly hold that the later doctrine expresses what the earlier witness implied.
+Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. [Larry Hurtado](https://en.wikipedia.org/wiki/Larry_Hurtado "Larry Hurtado on Wikipedia") argues that devotion to Jesus burst out within the first years after his death.[^hurtado-lord] Bart Ehrman holds that Jesus was first seen as a man whom God exalted, and only later as a divine being who came to earth.[^ehrman-how-jesus] Christians commonly hold that the later doctrine expresses what the earlier witness implied.
 
 ### Key terms
 
@@ -46,21 +46,21 @@ Scholars differ on how these texts should be read, for example on whether the ea
 - **Nature** (Greek *physis*): what something is. Christ is said to have a divine nature and a human nature.
 - **Person** (Greek *hypostasis* or *prosōpon*): who someone is. Christ is one person.
 - **Hypostatic union.** The union of the divine and human natures in the one person of the Son.
-- **Kenosis.** The "emptying" of the Son, a term drawn from the letter to the Philippians, whose meaning is debated: whether it describes a laying aside of divine attributes or a taking on of humility and servanthood.
-- **Communication of properties** (*communicatio idiomatum*): the practice of attributing to the one person what belongs to either nature, so that one can say that the Son of God died, though the divine nature does not die.
+- **Kenosis.** The "emptying" of the Son, a term drawn from the letter to the Philippians, whose meaning is debated: whether it describes a laying aside of divine attributes or a taking on of humility and servanthood.[^ndt-davie]
+- **Communication of properties** (*communicatio idiomatum*): the practice of attributing to the one person what belongs to either nature, so that one can say that the Son of God died,[^ndt-davie] though the divine nature does not die.
 
 ### Positions the church rejected
 
 In the first centuries, various proposals were judged to fail to hold together the full divinity and full humanity of Christ. The summaries below follow how the church's teachers described them, and historians debate how closely these descriptions match the views of the people involved.
 
 - **Docetism.** Christ only appeared to be human.
-- **Ebionism.** The name given by early Christian writers to Jewish Christian groups said to regard Jesus as the human Messiah, born in the ordinary way, who was chosen by God for his obedience to the Law. Our knowledge of them comes mostly from their opponents, and scholars debate how uniform they were.
-- **Adoptionism** (also called dynamic monarchianism). The view, associated with figures such as Theodotus of Byzantium and [Paul](/historical-figures-and-councils/paul-the-apostle/) of [Samosata](https://en.wikipedia.org/wiki/Samsat "Samosata on Wikipedia"), that Jesus was a man on whom God's power or Spirit came, so that he was in some sense adopted as Son. It is distinct from Ebionism, and from the later Spanish adoptionism of the eighth century, which spoke of Christ as Son of God by adoption in his humanity.
+- **Ebionism.** The name given by early Christian writers to Jewish Christian groups said to regard Jesus as the human Messiah, born in the ordinary way, who was chosen by God for his obedience to the Law. Our knowledge of them comes mostly from their opponents, and some of the early accounts rest on hearsay.[^ndt-davie][^kelly-ecd]
+- **Adoptionism** (also called dynamic monarchianism). The view, associated with figures such as Theodotus of Byzantium and [Paul](/historical-figures-and-councils/paul-the-apostle/) of [Samosata](https://en.wikipedia.org/wiki/Samsat "Samosata on Wikipedia"), that Jesus was a man on whom God's power or Spirit came, so that he was in some sense adopted as Son.[^kelly-ecd][^karkkainen-christology] It is distinct from Ebionism, and from the later Spanish adoptionism of the eighth century, which spoke of Christ as Son of God by adoption in his humanity.
 - **[Arianism](/church-history/arian-controversy/).** The Son is a creature, though the highest, and was not eternally God.
 - **Apollinarianism.** Christ had a human body and a lower (animal) soul, but the divine Word took the place of the rational human mind.[^kelly-ecd]
 - **Nestorianism.** Christ is two persons, one divine and one human, joined together. [Nestorius](https://en.wikipedia.org/wiki/Nestorius "Nestorius on Wikipedia"), Patriarch of Constantinople, was accused of this, though he and his followers denied it.[^kelly-ecd][^odcc]
-- **Eutychianism.** Eutyches, a monk of [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), was condemned in 448 and 451 for teaching, as his opponents understood him, that after the union Christ has one nature, and that his humanity is not of the same kind as ours, being absorbed into or transformed by the divinity. Scholars debate how far he held what was charged.
-- **Monophysitism** is the label that Chalcedonian writers gave to those who spoke of a single nature in Christ. It should not be applied without qualification to the Oriental Orthodox churches, which prefer the term *miaphysite*. They confess that Christ is fully divine and fully human, with a human nature and soul, united in one incarnate nature without mixture, confusion, or change, and they reject Eutyches.
+- **Eutychianism.** Eutyches, a monk of [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), was condemned in 448 and 451 for teaching, as his opponents understood him, that after the union Christ has one nature, and that his humanity is not of the same kind as ours, being absorbed into or transformed by the divinity.[^kelly-ecd] Scholars debate how far he held what was charged.
+- **Monophysitism** is the label that Chalcedonian writers gave to those who spoke of a single nature in Christ. It should not be applied without qualification to the Oriental Orthodox churches, which prefer the term *miaphysite*. They confess that Christ is fully divine and fully human, with a human nature and soul, united in one incarnate nature without mixture, confusion, or change, and they reject Eutyches.[^ndt-davie]
 
 ### The councils
 
@@ -72,31 +72,31 @@ In the first centuries, various proposals were judged to fail to hold together t
 
 ### Differences among the churches
 
-- **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.
-- **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with [Cyril of Alexandria](https://en.wikipedia.org/wiki/Cyril_of_Alexandria "Cyril of Alexandria on Wikipedia"), and they reject the teaching of Eutyches. Dialogues with the Catholic and Eastern Orthodox churches in recent decades have concluded in many cases that the churches hold the same faith in different terms, though official reunions have not followed.
+- **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.[^karkkainen-christology]
+- **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, Syriac, Armenian, Malankara) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with [Cyril of Alexandria](https://en.wikipedia.org/wiki/Cyril_of_Alexandria "Cyril of Alexandria on Wikipedia"), and they reject the teaching of Eutyches. Dialogue with the Eastern Orthodox has concluded that the two families hold the same faith in different terms, and there is growing agreement with the Catholic Church, though full communion has been restored only in some places.[^ndt-davie]
 - **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms, and modern dialogues have made declarations with the Catholic Church that recognize a shared faith.
 - **Protestant churches.** The Reformers accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). Some groups that arose from the Protestant era, such as historic [Unitarians](https://en.wikipedia.org/wiki/Unitarianism "Unitarians on Wikipedia"), reject the incarnation, and the historic churches do not generally count them as holding the same teaching on this point.
 
 ### Modern discussions
 
-In the modern period, Christology has been shaped by historical study of Jesus and by new philosophical questions. Some theologians proposed a Christology "from below," beginning with the human Jesus of history, and others a Christology "from above," beginning with the eternal Son. Many theologians combine the two. Modern discussions include the meaning of kenosis, the question of how Christ could be fully human and know and act as God, the relevance of Christ's maleness, the contributions of liberation, feminist, Black, and Asian theologies, which have asked how Christ is understood in different contexts, and the relation of Christ to other religions. [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia") made Christ central to all of theology, and theologians such as [Wolfhart Pannenberg](https://en.wikipedia.org/wiki/Wolfhart_Pannenberg "Wolfhart Pannenberg on Wikipedia") and [Jürgen Moltmann](https://en.wikipedia.org/wiki/J%C3%BCrgen_Moltmann "Jürgen Moltmann on Wikipedia") emphasized the resurrection and the cross.
+In the modern period, Christology has been shaped by historical study of Jesus and by new philosophical questions. Some theologians proposed a Christology "from below," beginning with the human Jesus of history, and others a Christology "from above," beginning with the eternal Son.[^karkkainen-christology] Many theologians combine the two. Modern discussions include the meaning of kenosis, the question of how Christ could be fully human and know and act as God, the relevance of Christ's maleness, the contributions of liberation, feminist, Black, and Asian theologies, which have asked how Christ is understood in different contexts,[^karkkainen-christology] and the relation of Christ to other religions. [Karl Barth](https://en.wikipedia.org/wiki/Karl_Barth "Karl Barth on Wikipedia") made Christ central to all of theology, and theologians such as [Wolfhart Pannenberg](https://en.wikipedia.org/wiki/Wolfhart_Pannenberg "Wolfhart Pannenberg on Wikipedia") and [Jürgen Moltmann](https://en.wikipedia.org/wiki/J%C3%BCrgen_Moltmann "Jürgen Moltmann on Wikipedia") emphasized the resurrection and the cross.[^karkkainen-christology]
 
 ### Disputed questions
 
-1. **How early was Jesus understood as divine?** Scholars differ, and Christian traditions hold that the doctrine is faithful to the biblical witness.
+1. **How early was Jesus understood as divine?** Scholars differ, as described above, and Christian traditions hold that the doctrine is faithful to the biblical witness.[^hurtado-lord][^ehrman-how-jesus]
 2. **What does Chalcedon mean?** Different churches understand its terms in different ways, and some regard its philosophical vocabulary as a limit as well as an aid.
-3. **The nature of the incarnation.** Whether the Son in becoming human gave up or limited some divine attributes is discussed.
+3. **The nature of the incarnation.** Whether the Son in becoming human gave up or limited some divine attributes is discussed.[^ndt-davie]
 4. **The scope of Christ's saving work and its relation to other religions.** This is treated in other articles.
 
 ## Historical Context
 
 **The New Testament and the second century.** Many scholars hold that the earliest Christians gave Jesus a devotion that included prayer, hymns, and baptism in his name, and they confessed him as Lord; how far this should be called worship, and how it fits with Jewish monotheism, is debated. Writers of the second century, such as [Ignatius](/historical-figures-and-councils/ignatius-of-antioch/) and [Irenaeus](https://en.wikipedia.org/wiki/Irenaeus "Irenaeus on Wikipedia"), stressed that the Word became flesh against those who denied his humanity.[^kelly-ecd][^pelikan-ct1]
 
-**The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") and [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia"), emphasized respectively the unity of the person and the distinction of the natures, and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
+**The fourth and fifth centuries.** The Arian controversy led to the council of Nicaea, and further disputes over how the divine and human are united in Christ followed. Two schools of thought, associated with [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") and [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia"), emphasized respectively the unity of the person and the distinction of the natures,[^karkkainen-christology] and the tension between them produced the controversies that led to Ephesus and Chalcedon. After Chalcedon, the churches divided in the East.
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Theologians in the West, such as [Anselm](https://en.wikipedia.org/wiki/Anselm_of_Canterbury "Anselm on Wikipedia") and [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas "Thomas Aquinas on Wikipedia"), treated the incarnation in light of the need for human [salvation](/systematic-theology/salvation-soteriology/), and in the East the tradition of [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia") and others developed the doctrine in relation to icons and the deification of humanity.[^odcc][^ware-orthodox]
 
-**The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.
+**The Reformation and after.** The Reformers accepted the early doctrine and debated its implications for the sacraments. In the modern period, Christology has been affected by the Enlightenment, historical criticism, and new philosophical and cultural contexts.[^karkkainen-christology]
 
 ## Key Scripture References
 
@@ -149,9 +149,17 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 **Also cited in the notes**
 
 - Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Grand Rapids: Baker Academic, 2003.
+- Hurtado, Larry W. *Lord Jesus Christ: Devotion to Jesus in Earliest Christianity*. Grand Rapids: Eerdmans, 2005.
+- Ehrman, Bart D. *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee*. New York: HarperOne, 2014.
 
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^percival-councils]: Percival, Henry R., ed. The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library).
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^karkkainen-christology]: Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Baker Academic, 2003.
+[^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ: Devotion to Jesus in Earliest Christianity*. Eerdmans, 2005.
+[^ehrman-how-jesus]: Ehrman, Bart D. *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee*. HarperOne, 2014.
