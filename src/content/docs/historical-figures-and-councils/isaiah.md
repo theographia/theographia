@@ -34,16 +34,16 @@ Isaiah cried out that he was a man of unclean lips. One of the seraphim touched 
 - **Trust in God and not in alliances.** He urged the kings of Judah to keep out of the wars of the great powers.[^odcc]
 - **God rules all nations.** Even mighty Assyria is only a stick in God's hand, and it will be judged in its turn (Isaiah 10:5-15). J. Blake Couey notes that this passage almost certainly goes back to Isaiah himself.[^bo-isaiah]
 - **Trust betrayed.** In a song, God is a farmer who does everything for his vineyard and gets only bad grapes. The vineyard is his own people (Isaiah 5:1-7).
-- **A remnant.** Disaster will come, but some will be left.[^odcc]
-- **Hope.** The book looks for a just king from the family of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia"), and for a day when nations "will beat their swords into plowshares" (Isaiah 2:4, BSB).
+- **A remnant.** Disaster will come, but some will be left. The people are called to repentance.[^odcc]
+- **Hope.** Beyond judgment there is [salvation](/systematic-theology/salvation-soteriology/), for Zion (Jerusalem) and for the nations. The book looks for a just king from the family of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia"), and for a day when nations "will beat their swords into plowshares" (Isaiah 2:4, BSB).
 
 ### Ahaz and the sign of Immanuel
 
 About 735 BC the kings of [Israel](https://en.wikipedia.org/wiki/Kingdom_of_Israel_%28Samaria%29 "Israel on Wikipedia") and [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia") marched against Jerusalem to force King [Ahaz](https://en.wikipedia.org/wiki/Ahaz "Ahaz on Wikipedia") into their league against Assyria.[^bo-isaiah] Isaiah told Ahaz to stay calm: "If you do not stand firm in your faith, then you will not stand at all" (Isaiah 7:9, BSB). Ahaz would not ask for a sign. Isaiah gave him one anyway. A young woman would have a son called Immanuel, "God with us," and before the boy was old enough to choose between good and bad the two kings would be gone.
 
-The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") word for the mother, *almah*, means a young woman old enough to marry. The [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation used a word that means "virgin," and the [Gospel of Matthew](/biblical-studies/gospel-of-matthew/) quotes it when it tells of the birth of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^witherington-isaiah]
+The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") word for the mother, *almah*, means a young woman old enough to marry. The old [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation, the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), used a word that means "virgin," and the [Gospel of Matthew](/biblical-studies/gospel-of-matthew/) quotes it when it tells of the birth of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^witherington-isaiah]
 
-- **[Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") readers** have usually taken the child to be one born in Isaiah's own time.
+- **[Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") readers** have usually taken the child to be one born in Isaiah's own time. One old tradition names Hezekiah.[^hahn-isaiah]
 - **Christians** have traditionally seen a prophecy of the virgin birth.
 - **Many Christian scholars** today hold both together. The sign was first for Ahaz, and it found a fuller meaning in Christ.
 
@@ -53,7 +53,7 @@ Two chapters later comes a poem about a royal child who is called "Wonderful Cou
 
 ### Hezekiah and the siege of 701
 
-[King Hezekiah](https://en.wikipedia.org/wiki/Hezekiah "King Hezekiah on Wikipedia"), the son of Ahaz, rebelled against Assyria. In 701 BC King [Sennacherib](https://en.wikipedia.org/wiki/Sennacherib "Sennacherib on Wikipedia") destroyed much of Judah and shut Hezekiah up in Jerusalem. The Bible tells how Isaiah promised that the city would not fall, and how the angel of the LORD struck down the Assyrian camp (Isaiah 36-37). Sennacherib's own record boasts of the tribute that Hezekiah paid, which 2 Kings also mentions.[^mcconville-isaiah] It does not claim that he took the city. After this Isaiah disappears from history.
+[King Hezekiah](https://en.wikipedia.org/wiki/Hezekiah "King Hezekiah on Wikipedia"), the son of Ahaz, rebelled against Assyria. In 701 BC King [Sennacherib](https://en.wikipedia.org/wiki/Sennacherib "Sennacherib on Wikipedia") destroyed much of Judah and shut Hezekiah up in Jerusalem. The Bible tells how Isaiah promised that the city would not fall, and how the angel of the LORD struck down the Assyrian camp (Isaiah 36-37). Sennacherib's own record boasts of the tribute that Hezekiah paid, which 2 Kings also mentions. It does not claim that he took the city.[^mcconville-isaiah] After this Isaiah disappears from history.
 
 ## Historical Context
 
@@ -85,7 +85,7 @@ The writers of the New Testament found Jesus throughout Isaiah: in the child cal
 >
 > Isaiah 53:5 (BSB)
 
-Christians have read this chapter as a prophecy of the death of Jesus. Jews have more often taken the servant to be the people of Israel, or a prophet or other righteous person.[^hb-isaiah-52-13] The book has been called "the Fifth Gospel."[^mcconville-isaiah] Its words are sung in the "Holy, holy, holy" of the [Eucharist](/systematic-theology/sacraments-and-ordinances/) and in Handel's *Messiah*. [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) honor Isaiah as a saint.
+Christians have read this chapter as a prophecy of the death of Jesus. Some early Jewish teachers applied the passage to the Messiah. Medieval Jewish commentators more often took the servant to be the people of Israel, or a prophet such as [Jeremiah](https://en.wikipedia.org/wiki/Jeremiah "Jeremiah on Wikipedia").[^hb-isaiah-52-13] The book has been called "the Fifth Gospel."[^mcconville-isaiah] Its words are sung in the liturgy, in the "Holy, holy, holy" of the [Eucharist](/systematic-theology/sacraments-and-ordinances/), and in Handel's *Messiah*. [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) honor Isaiah as a saint.
 
 The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") does not name him, but later [Muslim](https://en.wikipedia.org/wiki/Islam "Muslim on Wikipedia") collections of stories about the prophets do.[^bo-isaiah]
 
@@ -114,7 +114,7 @@ The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") does not
 
 ### Still debated
 
-1. **How much of the book is his?** The answer depends partly on whether one thinks that a prophet could speak in detail about events long after his death. McConville, who believes in such prophecy, still finds that the book reads otherwise.[^mcconville-isaiah]
+1. **How much of the book is his?** The answer depends partly on whether one thinks that a prophet could speak in detail about events long after his death. McConville, who does not rule out such prophecy, still finds that the book reads otherwise.[^mcconville-isaiah]
 2. **Who is the child in chapters 7 and 9?** Hezekiah, a son of Isaiah, and a future king have all been suggested. Christians see Christ, either directly or as the final meaning.
 3. **Did Isaiah promise that Jerusalem could never fall?** Some later people of Judah may have thought so. A century later Jeremiah had to tell them that it would.
 

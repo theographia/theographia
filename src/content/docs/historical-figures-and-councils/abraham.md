@@ -8,7 +8,7 @@ id: "THG-0588"
 
 Abraham is the man whom [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia"), Christians, and [Muslims](https://en.wikipedia.org/wiki/Muslims "Muslims on Wikipedia") all look back to, and the three do not tell quite the same story about him. In [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") he is a childless man of seventy-five when [God](/systematic-theology/doctrine-of-god/) tells him to leave home. God promises him land, a great family, and a blessing that will reach every people on earth. The rest of his story asks how such a promise can come true.[^levenson-abraham]
 
-Jews call him "our father." Christians call him the father of all who have faith. Muslims honor him as a prophet and a friend of God.[^levenson-abraham] This article retells the biblical story, describes how the three religions have understood it, and explains what historians can and cannot say. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). The [covenant](/biblical-studies/covenant-in-the-bible/) is treated more fully in Covenant in [the Bible](/systematic-theology/scripture-and-its-authority/).
+Jews call him "our father." Christians call him the father of all who have faith. Muslims honor him as a prophet and a friend of God.[^levenson-abraham] This article retells the biblical story, describes how the three religions have understood it, and explains what historians can and cannot say. It builds on [Old Testament (Hebrew Bible)](/biblical-studies/old-testament-hebrew-bible/). God's later promises to Israel are treated in [Covenant in the Bible](/biblical-studies/covenant-in-the-bible/).
 
 ## Core Concepts
 
@@ -26,17 +26,17 @@ The last line of the promise has been read in two ways. Many Christians, followi
 
 ### Covenant and circumcision
 
-God makes a covenant with Abram twice. In Genesis 15 God promises him descendants as many as the stars, and one sentence sums up his answer: "Abram believed the LORD, and it was credited to him as righteousness" (Genesis 15:6, BSB). In Genesis 17 God gives him circumcision as the sign of the covenant and changes his name to Abraham. Genesis explains the new name as "father of a multitude." [Nahum Sarna](https://en.wikipedia.org/wiki/Nahum_M._Sarna "Nahum Sarna on Wikipedia"), a Jewish scholar, says that this is a play on words and not the origin of the name.[^sarna-genesis] Sarai becomes [Sarah](https://en.wikipedia.org/wiki/Sarah "Sarah on Wikipedia").
+God makes a covenant with Abram twice. In Genesis 15 God promises him descendants as many as the stars, and one sentence sums up his answer: "Abram believed the LORD, and it was credited to him as righteousness" (Genesis 15:6, BSB). In Genesis 17 God gives him circumcision as the sign of the covenant and changes his name to Abraham. Genesis explains the new name as "father of a multitude." [Nahum Sarna](https://en.wikipedia.org/wiki/Nahum_M._Sarna "Nahum Sarna on Wikipedia"), a Jewish scholar, says that this is a play on words and not the origin of the name.[^sarna-genesis] Sarai becomes [Sarah](https://en.wikipedia.org/wiki/Sarah "Sarah on Wikipedia"). Together these promises are known as the Abrahamic covenant.
 
 ### Two sons
 
-Sarah has no children. She gives Abraham her Egyptian slave [Hagar](https://en.wikipedia.org/wiki/Hagar "Hagar on Wikipedia"), who bears [Ishmael](https://en.wikipedia.org/wiki/Ishmael "Ishmael on Wikipedia"). Sarah treats her harshly, and Hagar runs away, but God meets her in the desert and speaks to her. When Sarah is about ninety, three visitors come to Abraham's tent and promise her a son. She laughs. The child is named [Isaac](https://en.wikipedia.org/wiki/Isaac "Isaac on Wikipedia"), from the word for laughter (Genesis 16-21).
+Sarah has no children. She gives Abraham her Egyptian slave [Hagar](https://en.wikipedia.org/wiki/Hagar "Hagar on Wikipedia"), who bears [Ishmael](https://en.wikipedia.org/wiki/Ishmael "Ishmael on Wikipedia"). Sarah treats her harshly, and Hagar runs away, but God meets her in the desert and speaks to her. When Sarah is about ninety, three visitors come to Abraham's tent and promise her a son. She laughs. The story is a theophany, an appearance of God, since one of the three speaks as the LORD. The child is named [Isaac](https://en.wikipedia.org/wiki/Isaac "Isaac on Wikipedia"), from the word for laughter (Genesis 16-21).
 
 Sarah then has Hagar and Ishmael sent away. Abraham is troubled, and God tells him that Ishmael too will become a nation. The covenant itself will pass through Isaac. God hears the boy crying in the desert and saves him and his mother.
 
 ### The friend who argues
 
-Before God judges the city of [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah "Sodom on Wikipedia"), he tells Abraham. Abraham pleads for the city, and asks whether God would destroy the good along with the wicked. "Will not the Judge of all the earth do what is right?" (Genesis 18:25, BSB). God agrees to spare the city if only ten good people can be found there. Ten are not found.
+Before God judges the city of [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah "Sodom on Wikipedia"), he tells Abraham. Abraham pleads for the city, and asks whether God would destroy the good along with the wicked. "Will not the Judge of all the earth do what is right?" (Genesis 18:25, BSB). God agrees to spare the city if only ten good people can be found there. Ten are not found. His plea is the first long intercession in [the Bible](/systematic-theology/scripture-and-its-authority/).
 
 ### The binding of Isaac
 
@@ -45,13 +45,13 @@ The hardest story in his life is in Genesis 22. God tests Abraham by telling him
 Readers have long wrestled with it.
 
 - **As a supreme act of trust.** This is the older view in all three religions. Sarna notes that Genesis tells the reader from the start that it is only a test, so that no one will think that God wants human sacrifice.[^sarna-genesis]
-- **As a pattern of Christ.** Christians have seen in the father who gives up his beloved son a picture of the death of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^levenson-abraham]
-- **As a story against child sacrifice.** Many modern readers think that this was part of its purpose.
-- **As a failure.** Some modern writers condemn Abraham. Richard Middleton, a Christian scholar, offers a milder form of this view. He asks why the man who argued for Sodom did not argue for his son, and he concludes that God would have welcomed a protest.[^middleton-abraham] [Jon Levenson](https://en.wikipedia.org/wiki/Jon_D._Levenson "Jon Levenson on Wikipedia"), a Jewish scholar, warns against judging the story by modern ideas alone. He observes that Jews and Christians who honored it have not taken it as a rule to follow.[^levenson-abraham]
+- **As a pattern of Christ.** Christians have seen in the father who gives up his beloved son a picture of the death of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/).[^levenson-abraham] Reading one event as a pattern of a later one is called typology.
+- **As a story against child sacrifice.** Many modern readers think that this was part of its purpose. Sarna and Levenson both reject this reading. Levenson points out that God rewards Abraham for being willing.[^sarna-genesis][^levenson-abraham]
+- **As a failure.** Some modern writers condemn Abraham. Richard Middleton, a Christian scholar, offers a milder form of this view. He asks why the man who argued for Sodom did not argue for his son, and he concludes that God would have welcomed a protest like the psalms of lament.[^middleton-abraham] [Jon Levenson](https://en.wikipedia.org/wiki/Jon_D._Levenson "Jon Levenson on Wikipedia"), a Jewish scholar, warns against judging the story by modern ideas alone. He observes that Jews and Christians who honored it have not taken it as a rule to follow.[^levenson-abraham]
 
 ### Death and burial
 
-When Sarah dies, Abraham buys a cave at [Machpelah](https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs "Machpelah on Wikipedia") near [Hebron](https://en.wikipedia.org/wiki/Hebron "Hebron on Wikipedia") to bury her. It is the only land in Canaan that he ever owns.[^levenson-abraham] He finds a wife for Isaac from his own family in [Mesopotamia](https://en.wikipedia.org/wiki/Mesopotamia "Mesopotamia on Wikipedia"). Genesis says that he died at the age of 175, and that Isaac and Ishmael buried him together (Genesis 25:7-10). The traditional site is holy to Jews, Christians, and Muslims.[^levenson-abraham]
+When Sarah dies, Abraham buys a cave at [Machpelah](https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs "Machpelah on Wikipedia") near [Hebron](https://en.wikipedia.org/wiki/Hebron "Hebron on Wikipedia") to bury her. It is the first land that he owns in Canaan.[^levenson-abraham] He finds a wife for Isaac from his own family in [Mesopotamia](https://en.wikipedia.org/wiki/Mesopotamia "Mesopotamia on Wikipedia"). Genesis says that he died at the age of 175, and that Isaac and Ishmael buried him together (Genesis 25:7-10). The traditional site is holy to Jews, Christians, and Muslims.[^levenson-abraham]
 
 ## Historical Context
 
@@ -60,14 +60,14 @@ When Sarah dies, Abraham buys a cave at [Machpelah](https://en.wikipedia.org/wik
 Nothing outside the Bible from his own time mentions him.[^levenson-abraham]
 
 - **Earlier confidence.** In the middle of the twentieth century many American scholars dated him to about 2000 to 1500 BC. They thought that names and customs in Genesis matched records from that age.[^levenson-abraham]
-- **Doubt.** In the 1970s [Thomas Thompson](https://en.wikipedia.org/wiki/Thomas_L._Thompson "Thomas Thompson on Wikipedia") and [John Van Seters](https://en.wikipedia.org/wiki/John_Van_Seters "John Van Seters on Wikipedia") argued that the parallels were weak and that such customs lasted for many centuries.[^longman-genesis] Many scholars now think that the stories reached their present form long after the time that they describe. They do not think that the historical Abraham can be recovered.[^levenson-abraham]
-- **Defense.** Others hold that the stories rest on real memories. [Tremper Longman](https://en.wikipedia.org/wiki/Tremper_Longman "Tremper Longman on Wikipedia"), an evangelical scholar, places Abraham in the first centuries after 2000 BC, and adds that no exact date is possible.[^longman-genesis]
+- **Doubt.** In the 1970s [Thomas Thompson](https://en.wikipedia.org/wiki/Thomas_L._Thompson "Thomas Thompson on Wikipedia") and [John Van Seters](https://en.wikipedia.org/wiki/John_Van_Seters "John Van Seters on Wikipedia") argued that the parallels were weak and that such customs lasted for many centuries.[^longman-genesis][^levenson-abraham] Many scholars now think that the stories reached their present form long after the time that they describe. They do not think that the historical Abraham can be recovered.[^levenson-abraham]
+- **Defense.** Others hold that the stories of the patriarchs rest on real memories, kept for centuries in oral tradition. [Tremper Longman](https://en.wikipedia.org/wiki/Tremper_Longman "Tremper Longman on Wikipedia"), an evangelical scholar, places Abraham in the first centuries after 2000 BC, and adds that no exact date is possible.[^longman-genesis]
 
 Traditional Jews, Christians, and Muslims accept him as a real person on the authority of their Scriptures.
 
 ### Abraham in Judaism
 
-Later Jewish writers filled out the story. They told how the young Abraham worked out that there is only one God, smashed his father's idols, and faced death for his faith. None of this is in Genesis.[^levenson-abraham] The rabbis said that he kept the whole Law before it was given to [Moses](/historical-figures-and-councils/moses/). To this day Jews pray to "the God of Abraham, the God of Isaac, and the God of Jacob," and people who convert to [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia") are called children of Abraham.[^levenson-abraham]
+Later Jewish writers filled out the story, much of it in midrash, the retelling and explaining of Scripture. They made him the founder of monotheism. They told how the young Abraham worked out that there is only one God, smashed his father's idols, and faced death for his faith. None of this is in Genesis.[^levenson-abraham] The rabbis said that he kept the whole [Torah](/biblical-studies/pentateuch-torah/) before it was given to [Moses](/historical-figures-and-councils/moses/). To this day Jews pray to "the God of Abraham, the God of Isaac, and the God of Jacob," and people who convert to [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia") are called children of Abraham.[^levenson-abraham]
 
 ### Abraham in Christianity
 
@@ -81,7 +81,7 @@ Paul made Abraham central to his case that Gentiles could belong to God's people
 
 The [letter of James](https://en.wikipedia.org/wiki/Epistle_of_James "letter of James on Wikipedia") uses the same man to make another point: "Was not our father Abraham justified by what he did when he offered his son Isaac on the altar?" (James 2:21, BSB). Christians have often discussed how the two fit together. Levenson thinks that James was answering a mistaken version of Paul's teaching, and not Paul himself.[^levenson-abraham] See [Justification](/systematic-theology/justification/).
 
-From the second century, some Christian writers used Abraham against the Jews. They claimed that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) had taken over the promise. Paul himself had written that God's gifts to [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") cannot be taken back (Romans 11:29). In recent decades the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) and many [Protestant](/denominations-and-traditions/protestant-christianity/) churches have returned to that verse.[^vatican-nostra-aetate]
+From about AD 100, some Christian writers used Abraham against the Jews.[^levenson-abraham] They claimed that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) had taken over the promise. This idea is now called supersessionism. Paul himself had written that God's gifts to [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") cannot be taken back (Romans 11:29). In 1965 the [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) returned to that thought at the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/).[^vatican-nostra-aetate] Many [Protestant](/denominations-and-traditions/protestant-christianity/) churches have made statements of their own since then.
 
 ### Abraham in Islam
 
@@ -105,7 +105,7 @@ The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") names Ab
 
 ### What is shared
 
-Jews, Christians, and Muslims agree that God called Abraham, that he trusted God, and that he turned from idols to the one God. For this reason the three are often called the "Abrahamic religions."
+Jews, Christians, and Muslims agree that God called Abraham, and that he trusted and obeyed God. For this reason the three are often called the "Abrahamic religions." The picture of Abraham as the enemy of idols is strong in Judaism and Islam, and less so in Christianity.[^levenson-abraham]
 
 ### What is not
 

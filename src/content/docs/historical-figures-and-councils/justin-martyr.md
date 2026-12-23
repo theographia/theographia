@@ -28,7 +28,7 @@ Three works are certainly or probably his.
 - **Second Apology.** A shorter plea, written after some Christians were executed in Rome. Its date and its link to the first are uncertain.
 - **Dialogue with [Trypho](https://en.wikipedia.org/wiki/Dialogue_with_Trypho "Trypho on Wikipedia").** A long discussion with a [Jew](https://en.wikipedia.org/wiki/Jews "Jew on Wikipedia") about whether [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) is the Messiah. It is set in [Ephesus](https://en.wikipedia.org/wiki/Ephesus "Ephesus on Wikipedia") about 135, but it was written later.[^odcc][^forrest-apologetics]
 
-Many other works were once credited to him. Most are now thought to be by other writers.
+Many other works were once credited to him. Scholars now think that they are by other writers.[^odcc]
 
 ### In defense of the Christians
 
@@ -42,9 +42,9 @@ Greek thinkers used the term *Logos*, "word" or "reason," for the power that ord
 
 "Whatever things were rightly said among all men, are the property of us Christians."[^justin-apology2]
 
-He went further. Those who lived by reason before Christ, such as [Socrates](https://en.wikipedia.org/wiki/Socrates "Socrates on Wikipedia") among the Greeks and [Abraham](/historical-figures-and-councils/abraham/) among the Jews, were Christians in a way, even if people called them atheists.[^justin-apology1] But the philosophers had only a part, and they contradicted one another. In Christ the whole Word has come.[^justin-apology2]
+He went further. Those who lived by reason before Christ, such as [Socrates](https://en.wikipedia.org/wiki/Socrates "Socrates on Wikipedia") among the Greeks and [Abraham](/historical-figures-and-councils/abraham/) among other peoples, were Christians in a way, even if people called them atheists.[^justin-apology1] But the philosophers had only a part, and they contradicted one another. In Christ the whole Word has come.[^justin-apology2]
 
-Christians still argue about this idea. Some have found in it a reason for respect toward other religions and cultures. Others fear that it makes too much of human reason. Justin himself did not think that all beliefs were equal. He said that the myths of the pagans were the work of [demons](/systematic-theology/angels-and-demons/).
+Christians still argue about this idea. Some have found in it a reason for respect toward other religions and cultures. Others fear that it makes too much of human reason. Justin himself did not think that all beliefs were equal. He said that the myths of the pagans were the work of [demons](/systematic-theology/angels-and-demons/).[^justin-apology1]
 
 ### Christ and the Father
 
@@ -84,7 +84,7 @@ Marcus Aurelius was himself a philosopher. He and Justin both claimed to live by
 
 The *Dialogue* is unusual for its time. Justin and Trypho listen to each other, and they part as friends. Trypho says that he has enjoyed the talk, and each wishes the other well.[^justin-dialogue-9] Whether Trypho was a real person or a figure made up for the book is debated.
 
-Justin argued that the Law of Moses had been for a time only, and that the prophets had foretold Christ. He goes through [Psalm 22](https://en.wikipedia.org/wiki/Psalm_22 "Psalm 22 on Wikipedia") line by line as a picture of [the cross](/systematic-theology/atonement/).[^justin-dialogue-7] He also accuses the Jewish teachers of cutting passages about Christ out of the Greek Bible.[^justin-dialogue-6] Scholars reject that charge. One of his examples is still found in the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), and others seem to have been added by Christians to their own copies. He allowed that Jews who believed in Jesus might keep the Law, as long as they did not force it on others. He admitted that some Christians were less generous.[^justin-dialogue-3]
+Justin argued that the Law of Moses had been for a time only, and that the prophets had foretold Christ. He goes through [Psalm 22](https://en.wikipedia.org/wiki/Psalm_22 "Psalm 22 on Wikipedia") line by line as a picture of [the cross](/systematic-theology/atonement/).[^justin-dialogue-7] He also accuses the Jewish teachers of cutting passages about Christ out of the Greek Bible.[^justin-dialogue-6] Scholars reject that charge.[^forrest-apologetics] One of his examples is still found in the [Hebrew Bible](/biblical-studies/old-testament-hebrew-bible/), and others seem to have been added by Christians to their own copies. He allowed that Jews who believed in Jesus might keep the Law, as long as they did not force it on others. He admitted that some Christians were less generous.[^justin-dialogue-3]
 
 Other parts of the book are harsh. Justin calls Christians "the true spiritual Israel."[^justin-dialogue-2] He says that circumcision was given to mark the Jews out for punishment, and that the ruin of their land after the wars with Rome was just, because they had killed Christ.[^justin-dialogue-2] Such claims were repeated by later writers and did lasting damage. Many churches have now rejected them, and the [Second Vatican Council](/church-history/second-vatican-council-1962-1965/) taught that Jews should not be presented as rejected by [God](/systematic-theology/doctrine-of-god/).[^vatican-nostra-aetate]
 
@@ -115,8 +115,8 @@ Catholics, Orthodox, and Anglicans honor Justin as a saint. His feast is June 1 
 
 ### Questions still debated
 
-1. **Did philosophy change his faith?** Some have said that he dressed Greek ideas in Christian words. Gerald Bray points out that Justin first tried to convince his pagan readers of the truth of the Jewish Scriptures.[^forrest-apologetics]
-2. **Who were his readers?** The *Apologies* are addressed to emperors. It is not known whether an emperor ever read them, and Christians may have been the real audience.
+1. **Did philosophy change his faith?** Some have said that he dressed Greek ideas in Christian words. Gerald Bray points out that Justin first tried to convince his pagan readers of the truth of the Jewish Scriptures. He also says that Greek philosophy had pride of place in his defense of the faith.[^forrest-apologetics]
+2. **Who were his readers?** The *Apologies* are addressed to the emperor and to the Roman Senate. It is not known whether they ever arrived, and Christians may have been the real audience.[^odcc][^forrest-apologetics]
 3. **How fair is he to Judaism?** Bray judges that his knowledge of it was not very deep, but that he took it more seriously than most Christians of his day did.[^forrest-apologetics]
 
 ## Related Articles
@@ -148,7 +148,7 @@ Catholics, Orthodox, and Anglicans honor Justin as a saint. His feast is June 1 
 - Justin Martyr. [*Dialogue with Trypho*, chapters 55-68](https://www.newadvent.org/fathers/01285.htm). New Advent.
 - Justin Martyr. [*Dialogue with Trypho*, chapters 69-88](https://www.newadvent.org/fathers/01286.htm). New Advent.
 - Justin Martyr. [*Dialogue with Trypho*, chapters 89-108](https://www.newadvent.org/fathers/01287.htm). New Advent.
-- Justin Martyr. [*First Apology*](https://www.newadvent.org/fathers/0126.htm). New Advent. Chapters 6, 13, 17, 46, 54 and 61-67.
+- Justin Martyr. [*First Apology*](https://www.newadvent.org/fathers/0126.htm). New Advent. Chapters 4, 6, 7, 13, 17, 26, 46, 54 and 61-67.
 - Justin Martyr. [*Second Apology*](https://www.newadvent.org/fathers/0127.htm). New Advent. Chapters 3, 10, 12 and 13.
 - Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (1965), section 4. Vatican website.
 
@@ -161,7 +161,7 @@ Catholics, Orthodox, and Anglicans honor Justin as a saint. His feast is June 1 
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^justin-apology2]: Justin Martyr. [*Second Apology*](https://www.newadvent.org/fathers/0127.htm). New Advent. Chapters 3, 10, 12 and 13.
 [^forrest-apologetics]: Forrest, Benjamin K., Joshua D. Chatraw, and Alister E. McGrath, eds. *The History of Apologetics: A Biographical and Methodological Introduction*. Grand Rapids: Zondervan Academic, 2020. Chapter on Justin Martyr by Gerald Bray.
-[^justin-apology1]: Justin Martyr. [*First Apology*](https://www.newadvent.org/fathers/0126.htm). New Advent. Chapters 6, 13, 17, 46, 54 and 61-67.
+[^justin-apology1]: Justin Martyr. [*First Apology*](https://www.newadvent.org/fathers/0126.htm). New Advent. Chapters 4, 6, 7, 13, 17, 26, 46, 54 and 61-67.
 [^justin-dialogue-5]: Justin Martyr. [*Dialogue with Trypho*, chapters 55-68](https://www.newadvent.org/fathers/01285.htm). New Advent.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^justin-dialogue-7]: Justin Martyr. [*Dialogue with Trypho*, chapters 89-108](https://www.newadvent.org/fathers/01287.htm). New Advent.
