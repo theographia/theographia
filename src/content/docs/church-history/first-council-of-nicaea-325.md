@@ -6,27 +6,27 @@ id: "THG-0248"
 
 ## Quick Summary
 
-In the early summer of 325, some two hundred or more bishops gathered at a town by a lake in what is now northwestern Turkey. Many of them had lived through the last great persecution. Now a Roman emperor had invited them, and he took his seat among them on a golden chair.[^odcc][^eusebius-constantine-3-10]
+In the early summer of 325, some two hundred or more bishops gathered at a town by a lake in what is now northwestern [Turkey](https://en.wikipedia.org/wiki/Turkey "Turkey on Wikipedia"). Many of them had lived through the last great persecution. Now a Roman emperor had invited them, and he took his seat among them on a golden chair.[^odcc][^eusebius-constantine-3-10]
 
-The First Council of Nicaea was the first council called to speak for the whole church, and it is counted as the first ecumenical council. The Emperor [Constantine](https://en.wikipedia.org/wiki/Constantine_the_Great) summoned it, mainly to settle a dispute over the teaching of Arius, a priest of Alexandria who held that the Son of God had been made by the Father.[^odcc][^williams-arius] The council condemned that teaching. It issued a creed which says that the Son is *homoousios*, "of one substance," with the Father.[^nicaea-creed]
+The First Council of Nicaea was the first council called to speak for the whole church, and it is counted as the first ecumenical council. The [Emperor Constantine](https://en.wikipedia.org/wiki/Constantine_the_Great "Emperor Constantine on Wikipedia") summoned it, mainly to settle a dispute over the teaching of [Arius](/church-history/arian-controversy/), a priest of [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") who held that the Son of God had been made by the Father.[^odcc][^williams-arius] The council condemned that teaching. It issued a creed which says that the Son is *homoousios*, "of one substance," with the Father.[^nicaea-creed]
 
-This article describes the meeting, the creed, the other decisions, and what came after. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/). The wider dispute is the subject of the article on the [Arian Controversy](/church-history/arian-controversy/).
+This article describes the meeting, [the creed](/systematic-theology/creeds-of-the-early-church/), the other decisions, and what came after. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/). The wider dispute is the subject of the article on the [Arian Controversy](/church-history/arian-controversy/).
 
 ## Core Concepts
 
 ### Who was there
 
-The town of Nicaea is now called Iznik. The council had first been planned for Ancyra (modern Ankara), and Constantine moved it. The traditional date for the opening is 20 May 325, though some sources point to June.[^odcc][^kelly-ecd]
+The town of Nicaea is now called [Iznik](https://en.wikipedia.org/wiki/%C4%B0znik "Iznik on Wikipedia"). The council had first been planned for Ancyra (modern Ankara), and Constantine moved it. The traditional date for the opening is 20 May 325, though some sources point to June.[^odcc][^kelly-ecd]
 
-No one knows exactly how many bishops came. [Eusebius of Caesarea](https://en.wikipedia.org/wiki/Eusebius), who was present, wrote of more than 250.[^eusebius-constantine-3-9] Later tradition settled on 318, the number of Abraham's servants in Genesis 14:14. Modern estimates run from about 200 to 250, though MacCulloch thinks that 318 may not be far wrong.[^odcc][^williams-arius][^macculloch-history] Nearly all of them came from the Greek-speaking East. The bishop of Rome, Sylvester, did not come, but he sent two priests.[^odcc] [Athanasius](https://en.wikipedia.org/wiki/Athanasius_of_Alexandria), later the great defender of the council, was there as a deacon of the bishop of Alexandria.[^odcc]
+No one knows exactly how many bishops came. [Eusebius of Caesarea](https://en.wikipedia.org/wiki/Eusebius "Eusebius of Caesarea on Wikipedia"), who was present, wrote of more than 250.[^eusebius-constantine-3-9] Later tradition settled on 318, the number of Abraham's servants in Genesis 14:14. Modern estimates run from about 200 to 250, though MacCulloch thinks that 318 may not be far wrong.[^odcc][^williams-arius][^macculloch-history] Nearly all of them came from the Greek-speaking [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia"). The bishop of [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), [Sylvester](https://en.wikipedia.org/wiki/Pope_Sylvester_I "Sylvester on Wikipedia"), did not come, but he sent two priests.[^odcc] [Athanasius](https://en.wikipedia.org/wiki/Athanasius_of_Alexandria "Athanasius on Wikipedia"), later the great defender of the council, was there as a deacon of the bishop of Alexandria.[^odcc]
 
-The minutes of the council, if any were kept, are lost. What survives is the creed, twenty canons (church rules), a letter to the church of Alexandria, and accounts by people who were there or who wrote later.[^odcc] It is not certain who presided. Hosius (or Ossius) of Cordoba, the emperor's adviser on church matters, is the likeliest choice.[^odcc]
+The minutes of the council, if any were kept, are lost. What survives is the creed, twenty canons (church rules), a letter to the church of Alexandria, and accounts by people who were there or who wrote later.[^odcc] It is not certain who presided. [Hosius](https://en.wikipedia.org/wiki/Hosius_of_Corduba "Hosius on Wikipedia") (or Ossius) of Cordoba, the emperor's adviser on church matters, is the likeliest choice.[^odcc]
 
 ### The question
 
-Arius and his bishop, Alexander, had fallen out over how the Son is related to the Father. Arius wanted to protect the belief that there is only one God, who alone has no beginning. The Son, he said, was brought into being by the Father's will before all ages. A saying of his party ran, "There was once when he was not."[^anatolios-nicaea][^williams-arius] For Alexander this put the Son on the side of the creatures. If God is eternally Father, he replied, then the Son is eternal too.[^anatolios-nicaea]
+Arius and his bishop, Alexander, had fallen out over how the Son is related to the Father. Arius wanted to protect the belief that there is only one [God](/systematic-theology/doctrine-of-god/), who alone has no beginning. The Son, he said, was brought into being by the Father's will before all ages. A saying of his party ran, "There was once when he was not."[^anatolios-nicaea][^williams-arius] For Alexander this put the Son on the side of the creatures. If God is eternally Father, he replied, then the Son is eternal too.[^anatolios-nicaea]
 
-Both sides quoted Scripture. A key text for Arius was Proverbs 8:22, where Wisdom, understood as the Son, says that the Lord "created" her.[^williams-arius] Behind the argument lay questions about worship and salvation: do Christians pray to a creature, and can a creature unite them to God?[^kelly-ecd]
+Both sides quoted [Scripture](/systematic-theology/scripture-and-its-authority/). A key text for Arius was Proverbs 8:22, where Wisdom, understood as the Son, says that the Lord "created" her.[^williams-arius] Behind the argument lay questions about worship and [salvation](/systematic-theology/salvation-soteriology/): do Christians pray to a creature, and can a creature unite them to God?[^kelly-ecd]
 
 ### The creed
 
@@ -38,15 +38,15 @@ The bishops first rejected a statement of faith from Arius's supporters. Eusebiu
 
 At the end stood a list of condemnations, or anathemas. They were aimed at anyone who said that "there was a time when the Son of God was not," that he was made out of nothing, or that he is a creature or can change.[^nicaea-creed]
 
-The word *homoousios* was a surprising choice. It is not in the Bible, and an earlier use of it had been linked with Paul of Samosata, who was condemned in the third century.[^macculloch-history] To some it sounded as if Father and Son were one and the same person. Constantine himself supported the word, perhaps on the advice of Hosius. According to Eusebius of Caesarea, the emperor explained what it did not mean, and this helped doubtful bishops to accept it.[^williams-arius][^macculloch-history] [Ambrose of Milan](https://en.wikipedia.org/wiki/Ambrose) later said that it was chosen because Arius's friends had made clear that they could not accept it.[^williams-arius] What it ruled out was plainer than what it affirmed. Scholars still discuss how much the bishops agreed on its meaning.[^kelly-ecd][^anatolios-nicaea]
+The word *homoousios* was a surprising choice. It is not in the Bible, and an earlier use of it had been linked with [Paul of Samosata](https://en.wikipedia.org/wiki/Paul_of_Samosata "Paul of Samosata on Wikipedia"), who was condemned in the third century.[^macculloch-history] To some it sounded as if Father and Son were one and the same person. Constantine himself supported the word, perhaps on the advice of Hosius. According to Eusebius of Caesarea, the emperor explained what it did not mean, and this helped doubtful bishops to accept it.[^williams-arius][^macculloch-history] Ambrose of Milan later said that it was chosen because Arius's friends had made clear that they could not accept it.[^williams-arius] What it ruled out was plainer than what it affirmed. Scholars still discuss how much the bishops agreed on its meaning.[^kelly-ecd][^anatolios-nicaea]
 
-Only two bishops, Secundus of Ptolemais and Theonas of Marmarica, refused to sign. They were removed and sent into exile along with Arius.[^odcc][^williams-arius] [Rowan Williams](https://en.wikipedia.org/wiki/Rowan_Williams) sees here a troubling precedent, because the state now added its own penalty to a decision of the church.[^williams-arius]
+Only two bishops, [Secundus of Ptolemais](https://en.wikipedia.org/wiki/Secundus_of_Ptolemais "Secundus of Ptolemais on Wikipedia") and Theonas of Marmarica, refused to sign. They were removed and sent into exile along with Arius.[^odcc][^williams-arius] [Rowan Williams](https://en.wikipedia.org/wiki/Rowan_Williams "Rowan Williams on Wikipedia") sees here a troubling precedent, because the state now added its own penalty to a decision of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^williams-arius]
 
-This creed is not quite the "Nicene Creed" said in churches today. That longer text is linked with the Council of Constantinople in 381. It keeps the key words of 325, drops the anathemas, and says more about the Holy Spirit. See [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).[^odcc]
+This creed is not quite the "Nicene Creed" said in churches today. That longer text is linked with the [Council of Constantinople](https://en.wikipedia.org/wiki/First_Council_of_Constantinople "Council of Constantinople on Wikipedia") in 381. It keeps the key words of 325, drops the anathemas, and says more about the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). See [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/).[^odcc]
 
 ### Easter
 
-Christians did not all celebrate Easter on the same day. Some churches in the East fixed it by the Jewish date of Passover, and Alexandria and Rome made their own calculation. The council's letter reports that the Eastern churches agreed from then on to keep the feast at the same time as Rome and Alexandria.[^nicaea-synodal-letter]
+Christians did not all celebrate [Easter](https://en.wikipedia.org/wiki/Easter "Easter on Wikipedia") on the same day. Some churches in the East fixed it by the [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") date of [Passover](https://en.wikipedia.org/wiki/Passover "Passover on Wikipedia"), and Alexandria and Rome made their own calculation. The council's letter reports that the Eastern churches agreed from then on to keep the feast at the same time as Rome and Alexandria.[^nicaea-synodal-letter]
 
 Constantine sent out a letter of his own about this decision. Its language about Jews is harsh. Christians, he wrote, ought not "to have anything in common with the Jews," and he called them murderers of the Lord.[^constantine-easter] The letter is an early case of imperial support for a separation of church and synagogue that later had grave results for Jews.
 
@@ -55,18 +55,18 @@ Constantine sent out a letter of his own about this decision. Its language about
 The twenty canons deal with the everyday order of a church that had just come out of persecution. Among other things they say that:
 
 - no one may be made a bishop without the consent of the metropolitan, the chief bishop of the province (canon 6);[^nicaea-canon-6]
-- the bishop of Alexandria keeps his authority over Egypt and Libya, "since the like is customary for the Bishop of Rome also," and Antioch too keeps its privileges (canon 6);[^nicaea-canon-6]
-- clergy of the strict Novatianist group, who called themselves "the pure," may keep their rank if they rejoin the church (canon 8);[^nicaea-canon-8]
+- the bishop of Alexandria keeps his authority over [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") and [Libya](https://en.wikipedia.org/wiki/Libya "Libya on Wikipedia"), "since the like is customary for the Bishop of Rome also," and [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") too keeps its privileges (canon 6);[^nicaea-canon-6]
+- clergy of the strict [Novatianist](https://en.wikipedia.org/wiki/Novatianism "Novatianist on Wikipedia") group, who called themselves "the pure," may keep their rank if they rejoin the church (canon 8);[^nicaea-canon-8]
 - the dying must not be refused communion (canon 13);[^nicaea-canon-13]
 - people should stand, not kneel, for prayer on Sundays and in the days of Pentecost (canon 20).[^nicaea-canon-20]
 
-Canon 6 has been argued over ever since, because Catholics and others have read it differently on the authority of Rome.[^nicaea-canon-6]
+Canon 6 has been argued over ever since, because [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and others have read it differently on the authority of Rome.[^nicaea-canon-6]
 
 The council also dealt gently with a split in Egypt led by a bishop named Meletius. He kept his title but lost his power to ordain, and the clergy he had ordained could be received back.[^nicaea-synodal-letter]
 
 ## Historical Context
 
-**Before the council.** Persecution in the East ended only a short time before. Constantine defeated his rival Licinius in 324 and became sole emperor. He found the Greek-speaking churches divided over Arius, and he at first treated the matter as a small quarrel. A council at Antioch early in 325 had already condemned Arius's views and put Eusebius of Caesarea under provisional censure.[^kelly-ecd][^odcc]
+**Before the council.** Persecution in the East ended only a short time before. Constantine defeated his rival [Licinius](https://en.wikipedia.org/wiki/Licinius "Licinius on Wikipedia") in 324 and became sole emperor. He found the Greek-speaking churches divided over Arius, and he at first treated the matter as a small quarrel. A council at Antioch early in 325 had already condemned Arius's views and put Eusebius of Caesarea under provisional censure.[^kelly-ecd][^odcc]
 
 **The emperor's part.** Eusebius describes Constantine entering in purple and gold "like some heavenly messenger of God," and waiting for the bishops' signal before he sat down.[^eusebius-constantine-3-10] For men who had known prison under earlier emperors, this was a great change. Historians differ on how far he steered the result. MacCulloch notes that few bishops were likely to resist a proposal from the ruler of the world they knew. Williams shows that the word had already been debated before the council met.[^macculloch-history][^williams-arius]
 
@@ -93,7 +93,7 @@ The council also dealt gently with a split in Egypt led by a bishop named Meleti
 
 **What Nicaea did not do.** A popular story says that the council chose the books of the Bible. Nothing in the creed, the canons or the letter deals with this. The [Biblical Canon](/biblical-studies/biblical-canon/) took shape over a much longer time.[^percival-councils][^bruce-canon] Nor did the council invent belief in the divinity of Christ. Arius himself called the Son God in some sense, and the dispute was over what that meant.[^williams-arius]
 
-**The churches today.** Catholic, Orthodox, [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), Assyrian, Anglican, Lutheran, Reformed and many other churches hold to the faith of Nicaea. Most of the Protestant churches among them receive it because they judge it faithful to Scripture, and not because a council cannot err. Some groups reject it. Jehovah's Witnesses, for example, teach that the Son is God's first creation.
+**The churches today.** Catholic, Orthodox, [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/), Assyrian, Anglican, Lutheran, Reformed and many other churches hold to the faith of Nicaea. Most of the Protestant churches among them receive it because they judge it faithful to Scripture, and not because a council cannot err. Some groups reject it. Jehovah's Witnesses, for example, reject the doctrine of the Trinity.[^jw-trinity]
 
 **Jews and Muslims.** Jews and Muslims do not accept the claim that Jesus is God's eternal Son. For them the creed goes beyond the faith in one God that they share with Christians.
 
@@ -136,6 +136,7 @@ The council also dealt gently with a split in Egypt led by a bishop named Meleti
 - Leo XIV and Bartholomew I. [Joint Declaration](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html), 29 November 2025. The Holy See.
 - Leo XIV. [Address at the ecumenical prayer service near Iznik](https://www.vatican.va/content/leo-xiv/en/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html), 28 November 2025. The Holy See.
 - Percival, Henry R., ed. [*The Seven Ecumenical Councils of the Undivided Church*](https://ccel.org/ccel/schaff/npnf214.html). Nicene and Post-Nicene Fathers, 2nd series, vol. 14. Christian Classics Ethereal Library.
+- Watch Tower Bible and Tract Society. [Is the Trinity Doctrine in the Bible?](https://www.jw.org/en/bible-teachings/questions/trinity/) jw.org.
 
 **Translation used**
 
@@ -159,3 +160,4 @@ The council also dealt gently with a split in Egypt led by a bishop named Meleti
 [^bruce-canon]: Bruce, F. F. *The Canon of Scripture*. InterVarsity Press, 1988.
 [^leo-bartholomew-2025]: Leo XIV and Bartholomew I. [Joint Declaration](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html), 29 November 2025. The Holy See.
 [^leo-iznik-2025]: Leo XIV. [Address at the ecumenical prayer service near Iznik](https://www.vatican.va/content/leo-xiv/en/speeches/2025/november/documents/20251128-turchia-incontro-ecumenico.html), 28 November 2025. The Holy See.
+[^jw-trinity]: Watch Tower Bible and Tract Society. [Is the Trinity Doctrine in the Bible?](https://www.jw.org/en/bible-teachings/questions/trinity/) jw.org.

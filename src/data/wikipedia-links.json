@@ -201,7 +201,7 @@
   "title": "Ambrose",
   "priority": 1,
   "planned": "THG-0625",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "by_article": {
    "origen-of-alexandria": ""
   }
@@ -244,7 +244,7 @@
  "Ancyra": {
   "title": "Ankara",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Andreas Karlstadt": {
   "title": "Andreas Karlstadt",
@@ -483,7 +483,7 @@
  "August Hermann Francke": {
   "title": "August Hermann Francke",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Austin Farrer": {
   "title": "Austin Farrer",
@@ -2177,7 +2177,8 @@
   "by_article": {
    "wesleyan-and-methodist-traditions": "Province of Georgia",
    "george-whitefield": "Province of Georgia",
-   "john-wesley": "Province of Georgia"
+   "john-wesley": "Province of Georgia",
+   "pietism-and-the-evangelical-revivals": "Georgia (U.S. state)"
   },
   "checked": "2026-12-22"
  },
@@ -2830,7 +2831,10 @@
   "title": "Jeremiah",
   "priority": 1,
   "planned": "THG-0595",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "septuagint-greek-old-testament": "Book of Jeremiah"
+  }
  },
  "Jerome": {
   "title": "Jerome",
@@ -4013,7 +4017,7 @@
  "Nikolaus von Zinzendorf": {
   "title": "Nicolaus Zinzendorf",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Ninety-Five Theses": {
   "title": "Ninety-five Theses",
@@ -4402,7 +4406,7 @@
  "Philipp Jakob Spener": {
   "title": "Philipp Spener",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Philipp Melanchthon": {
   "title": "Philipp Melanchthon",
@@ -10172,6 +10176,185 @@
  },
  "Psalm 46": {
   "title": "Psalm 46",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Spener": {
+  "title": "Philipp Spener",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Francke": {
+  "title": "August Hermann Francke",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Zinzendorf": {
+  "title": "Nicolaus Zinzendorf",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nikolaus Ludwig von Zinzendorf": {
+  "title": "Nicolaus Zinzendorf",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Johann Arndt": {
+  "title": "Johann Arndt",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tranquebar": {
+  "title": "Tharangambadi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Bartholomäus Ziegenbalg": {
+  "title": "Bartholomäus Ziegenbalg",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tamil": {
+  "title": "Tamil language",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Herrnhut": {
+  "title": "Herrnhut",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jan Hus": {
+  "title": "Jan Hus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aldersgate Street": {
+  "title": "Aldersgate",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "New Jersey": {
+  "title": "New Jersey",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Theodorus Frelinghuysen": {
+  "title": "Theodorus Jacobus Frelinghuysen",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Religious Affections": {
+  "title": "Religious Affections",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Johann Albrecht Bengel": {
+  "title": "Johann Albrecht Bengel",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Iznik": {
+  "title": "İznik",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ankara": {
+  "title": "Ankara",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hosius": {
+  "title": "Hosius of Corduba",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sylvester": {
+  "title": "Pope Sylvester I",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Theonas of Marmarica": {
+  "title": "Theonas of Marmarica",
+  "priority": 1
+ },
+ "Paul of Samosata": {
+  "title": "Paul of Samosata",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ambrose of Milan": {
+  "title": "Ambrose",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Rowan Williams": {
+  "title": "Rowan Williams",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Novatianist": {
+  "title": "Novatianism",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Licinius": {
+  "title": "Licinius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Leo XIV": {
+  "title": "Pope Leo XIV",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Patriarch Bartholomew": {
+  "title": "Bartholomew I of Constantinople",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ptolemy II": {
+  "title": "Ptolemy II Philadelphus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eugene Ulrich": {
+  "title": "Eugene Ulrich",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Nahal Hever": {
+  "title": "Nahal Hever",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Aquila": {
+  "title": "Aquila of Sinope",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Symmachus": {
+  "title": "Symmachus (translator)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Complutensian Polyglot": {
+  "title": "Complutensian Polyglot Bible",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Sixtus V": {
+  "title": "Pope Sixtus V",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Golden Calf": {
+  "title": "Golden calf",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ptolemies": {
+  "title": "Ptolemaic dynasty",
   "priority": 1,
   "checked": "2026-12-23"
  }

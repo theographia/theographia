@@ -98,7 +98,7 @@ The churches agree that the early councils produced the statements of faith on w
 - [Christology](/systematic-theology/christology/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
-- First Council of Nicaea (325)
+- [First Council of Nicaea (325)](/church-history/first-council-of-nicaea-325/)
 
 ## Selected Bibliography
 
