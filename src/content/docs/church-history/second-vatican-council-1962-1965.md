@@ -6,7 +6,7 @@ id: "THG-0320"
 
 ## Quick Summary
 
-On January 25, 1959, less than three months after his election, an elderly pope whom many expected to be a caretaker announced that he would call a council of the whole Catholic Church.[^shelley-plain][^macculloch-history] The Second Vatican Council, often called Vatican II, met in Rome in four autumn sessions from 1962 to 1965. More than two thousand bishops took part, from 136 nations. The council issued sixteen documents.[^dyrness-gdt] It allowed Mass in the languages of the people, spoke of the church as the people of God, encouraged the reading of the Bible, opened a new relationship with other Christians and with Jews, and declared that every person has a right to religious freedom. Catholics count it as the twenty-first ecumenical council. It is widely seen as the most important event in Catholic life in the twentieth century.[^dyrness-gdt]
+On January 25, 1959, less than three months after his election, an elderly pope whom many expected to be a caretaker announced that he would call a council of the whole [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/).[^shelley-plain][^macculloch-history] The Second Vatican Council, often called Vatican II, met in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") in four autumn sessions from 1962 to 1965. More than two thousand bishops took part, from 136 nations. The council issued sixteen documents.[^dyrness-gdt] It allowed Mass in the languages of the people, spoke of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as the people of God, encouraged the reading of [the Bible](/systematic-theology/scripture-and-its-authority/), opened a new relationship with other Christians and with [Jews](https://en.wikipedia.org/wiki/Jews "Jews on Wikipedia"), and declared that every person has a right to religious freedom. Catholics count it as the twenty-first ecumenical council. It is widely seen as the most important event in Catholic life in the twentieth century.[^dyrness-gdt]
 
 This article describes how the council came about, what it taught, and how it has been received. It builds on [Modern Christianity (1700–Present)](/church-history/modern-christianity-1700-present/).
 
@@ -14,19 +14,19 @@ This article describes how the council came about, what it taught, and how it ha
 
 ### Why a council?
 
-Angelo Roncalli was seventy-six when he became Pope John XXIII in 1958.[^macculloch-history] He gave the council a one-word aim, *aggiornamento*, Italian for "bringing up to date."[^shelley-plain] He also hoped that it would serve the unity of Christians.[^dyrness-gdt]
+Angelo Roncalli was seventy-six when he became [Pope John XXIII](https://en.wikipedia.org/wiki/Pope_John_XXIII "Pope John XXIII on Wikipedia") in 1958.[^macculloch-history] He gave the council a one-word aim, *aggiornamento*, Italian for "bringing up to date."[^shelley-plain] He also hoped that it would serve the unity of Christians.[^dyrness-gdt]
 
 His opening speech, on October 11, 1962, set the tone. He disagreed with "prophets of gloom" who saw only ruin in the modern world. The substance of the faith is one thing, he said, and the way it is presented is another. In the past the church had often condemned errors with severity. Now she preferred "the medicine of mercy."[^john23-opening] He did not want the council to issue condemnations, and it did not.[^dyrness-gdt]
 
 ### The four sessions
 
-**1962.** Officials of the Curia, the pope's central administration, had prepared the drafts and the lists of candidates for the working committees. At the first working meeting Cardinal Achille Liénart of Lille asked for time so that the bishops could choose for themselves, and they agreed.[^shelley-plain] Later in the session most of the bishops voted to set aside the draft on revelation. The vote fell short of the two-thirds required, and the pope stepped in and sent the text to a new committee.[^shelley-plain]
+**1962.** Officials of the Curia, the pope's central administration, had prepared the drafts and the lists of candidates for the working committees. At the first working meeting Cardinal Achille Liénart of Lille asked for time so that the bishops could choose for themselves, and they agreed.[^shelley-plain] Later in the session most of the bishops voted to set aside the draft on [revelation](/systematic-theology/revelation/). The vote fell short of the two-thirds required, and the pope stepped in and sent the text to a new committee.[^shelley-plain]
 
-**1963.** John XXIII died on June 3. His successor, Paul VI, continued the council. The Constitution on the Sacred Liturgy and a decree on the media were the first documents to be finished.[^dyrness-gdt]
+**1963.** John XXIII died on June 3. His successor, [Paul VI](https://en.wikipedia.org/wiki/Pope_Paul_VI "Paul VI on Wikipedia"), continued the council. The Constitution on the Sacred Liturgy and a decree on the media were the first documents to be finished.[^dyrness-gdt]
 
 **1964.** The bishops approved the documents on the church, on ecumenism, and on the Eastern Catholic churches.[^dyrness-gdt]
 
-**1965.** Eleven more documents followed in the last session, including those on revelation, religious freedom, and the church in the modern world. On December 7 the pope and Patriarch Athenagoras of Constantinople expressed regret for the excommunications exchanged in 1054.[^paul6-athenagoras] The council closed the next day.[^dyrness-gdt]
+**1965.** Eleven more documents followed in the last session, including those on revelation, religious freedom, and the church in the modern world. On December 7 the pope and [Patriarch Athenagoras](https://en.wikipedia.org/wiki/Athenagoras_I_of_Constantinople "Patriarch Athenagoras on Wikipedia") of Constantinople expressed regret for the excommunications exchanged in 1054.[^paul6-athenagoras] The council closed the next day.[^dyrness-gdt]
 
 Observers from other churches attended every session, though they could not address the assembly. A small number of lay people were also invited as guests, among them some women, most of them nuns.[^dyrness-gdt][^macculloch-history]
 
@@ -41,13 +41,13 @@ There are four constitutions, nine decrees, and three declarations.[^dyrness-gdt
 
 ### Worship
 
-The council wanted all the faithful to be led to a full, conscious, and active part in the liturgy, which is their right and duty because of their baptism. It kept Latin as the language of the Latin rites but allowed a wider use of the mother tongue.[^sacrosanctum-concilium] In the years that followed the change went much further than that sentence suggests. The Mass was said almost everywhere in local languages, and usually with the priest facing the people.[^macculloch-history]
+The council wanted all the faithful to be led to a full, conscious, and active part in the liturgy, which is their right and duty because of their [baptism](/systematic-theology/sacraments-and-ordinances/). It kept [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") as the language of the Latin rites but allowed a wider use of the mother tongue.[^sacrosanctum-concilium] In the years that followed the change went much further than that sentence suggests. The Mass was said almost everywhere in local languages, and usually with the priest facing the people.[^macculloch-history]
 
 ### The church
 
 *Lumen Gentium* describes the church first as a mystery and then as the people of God, before it turns to the hierarchy. All the baptized share in the priesthood of Christ, though the ordained priesthood differs from theirs in kind and not only in degree. All are called to holiness, and not only monks, nuns, and clergy.[^lumen-gentium]
 
-The First Vatican Council in 1870 had defined the pope's authority and infallibility. The second repeated this teaching and set beside it the authority of the bishops as a body, a teaching known as *collegiality*. Together with the pope, and never without him, the bishops hold supreme authority over the whole church.[^lumen-gentium] An explanatory note, added with the pope's approval to reassure a worried minority, spelled out the limits.[^macculloch-history]
+The [First Vatican Council](https://en.wikipedia.org/wiki/First_Vatican_Council "First Vatican Council on Wikipedia") in 1870 had defined the pope's authority and infallibility. The second repeated this teaching and set beside it the authority of the bishops as a body, a teaching known as *collegiality*. Together with the pope, and never without him, the bishops hold supreme authority over the whole church.[^lumen-gentium] An explanatory note, added with the pope's approval to reassure a worried minority, spelled out the limits.[^macculloch-history]
 
 The document also says that the church of Christ "subsists in" the Catholic Church, while many elements of holiness and truth are found outside its visible bounds.[^lumen-gentium] Many readers noticed that it does not simply say "is." In 2007 the Vatican's doctrinal office explained that the phrase expresses the lasting identity of Christ's church in the Catholic Church, and that Christ's church is still present and at work in other churches and communities.[^cdf-subsistit]
 
@@ -61,7 +61,7 @@ The document also says that the church of Christ "subsists in" the Catholic Chur
 
 ### Jews and other religions
 
-*Nostra Aetate* says that the death of Jesus cannot be blamed on all the Jews of that time or on the Jews of today, and that Jews should not be presented as rejected or cursed by God. It deplores all hatred of Jews. The Catholic Church, it says, rejects nothing that is true and holy in other religions, though it must always proclaim Christ. It speaks with respect of Muslims, who worship the one God.[^vatican-nostra-aetate]
+*Nostra Aetate* says that the death of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) cannot be blamed on all the Jews of that time or on the Jews of today, and that Jews should not be presented as rejected or cursed by [God](/systematic-theology/doctrine-of-god/). It deplores all hatred of Jews. The Catholic Church, it says, rejects nothing that is true and holy in other religions, though it must always proclaim Christ. It speaks with respect of [Muslims](https://en.wikipedia.org/wiki/Muslims "Muslims on Wikipedia"), who worship the one God.[^vatican-nostra-aetate]
 
 ### Religious freedom and the modern world
 
@@ -71,11 +71,11 @@ The document also says that the church of Christ "subsists in" the Catholic Chur
 
 ## Historical Context
 
-**Before the council.** In the nineteenth and early twentieth centuries popes had often spoken of the modern world as an enemy, from the *Syllabus of Errors* (1864) to the campaign against "Modernism" under Pius X.[^macculloch-history] Two world wars had since thrown Catholics together with other Christians. The council also met during the Cold War, and as Europe's colonies were becoming independent.[^dyrness-gdt]
+**Before the council.** In the nineteenth and early twentieth centuries popes had often spoken of the modern world as an enemy, from the *Syllabus of Errors* (1864) to the campaign against "Modernism" under Pius X.[^macculloch-history] Two world wars had since thrown Catholics together with other Christians. The council also met during the [Cold War](https://en.wikipedia.org/wiki/Cold_War "Cold War on Wikipedia"), and as Europe's colonies were becoming independent.[^dyrness-gdt]
 
-**A world church.** The First Vatican Council had about 750 members, most of them European. Vatican II brought together some 2,650 bishops from 136 nations.[^dyrness-gdt] The German theologian Karl Rahner later called it the beginning of a truly "world church."[^dyrness-gdt]
+**A world church.** The First Vatican Council had about 750 members, most of them European. Vatican II brought together some 2,650 bishops from 136 nations.[^dyrness-gdt] The German theologian [Karl Rahner](https://en.wikipedia.org/wiki/Karl_Rahner "Karl Rahner on Wikipedia") later called it the beginning of a truly "world church."[^dyrness-gdt]
 
-**Two groups.** The bishops came to be described as "progressives" and "conservatives." The first looked to cardinals from Germany, France, Belgium, and the Netherlands. The second was led by members of the Curia such as Cardinal Alfredo Ottaviani.[^shelley-plain][^macculloch-history] The two sides clashed on almost every issue.[^shelley-plain]
+**Two groups.** The bishops came to be described as "progressives" and "conservatives." The first looked to cardinals from [Germany](https://en.wikipedia.org/wiki/Germany "Germany on Wikipedia"), [France](https://en.wikipedia.org/wiki/France "France on Wikipedia"), Belgium, and the [Netherlands](https://en.wikipedia.org/wiki/Netherlands "Netherlands on Wikipedia"). The second was led by members of the Curia such as Cardinal Alfredo Ottaviani.[^shelley-plain][^macculloch-history] The two sides clashed on almost every issue.[^shelley-plain]
 
 **After the council.** Paul VI put the reforms into effect. He also kept the rule that priests in the Latin church do not marry, and in 1968 he restated the ban on artificial birth control, which many lay Catholics did not accept.[^macculloch-history] The number of priests stayed near 400,000 between 1960 and 2002, while the number of Catholics almost doubled.[^dyrness-gdt] People still argue over how far the council caused the troubles of those years and how far they came from wider changes in society.
 

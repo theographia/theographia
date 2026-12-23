@@ -97,7 +97,7 @@ Historians and evangelicals agree that Spurgeon was one of the most influential 
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
 - [Atonement](/systematic-theology/atonement/)
 - Modern Protestant Missions
-- Evangelical Christianity
+- [Evangelical Christianity](/denominations-and-traditions/evangelical-christianity/)
 
 ## Selected Bibliography
 

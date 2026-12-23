@@ -436,6 +436,9 @@
  "Vatican Council II": "/church-history/second-vatican-council-1962-1965/",
  "evangelicalism": "/denominations-and-traditions/evangelical-christianity/",
  "Evangelicalism": "/denominations-and-traditions/evangelical-christianity/",
- "evangelicals": "/denominations-and-traditions/evangelical-christianity/",
+ "evangelicals": [
+  "/denominations-and-traditions/evangelical-christianity/",
+  "\\s+burned"
+ ],
  "evangelical Protestants": "/denominations-and-traditions/evangelical-christianity/"
 }

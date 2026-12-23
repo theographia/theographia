@@ -507,7 +507,7 @@
 	{
 		"term": "Evangelical",
 		"definition": "Describing a movement, strong since the eighteenth-century revivals, that stresses the Bible, the cross of Christ, conversion, and active mission. The word also has older and wider senses. For the movement as a whole, see Evangelicalism.",
-		"article": "Modern Christianity (1700–Present)",
+		"article": "Evangelical Christianity",
 		"varies": true,
 		"match": [
 			"evangelical"
@@ -1799,7 +1799,7 @@
 	{
 		"term": "Second Vatican Council",
 		"definition": "The Catholic council held in Rome from 1962 to 1965, also called Vatican II. It renewed the liturgy, gave new weight to Scripture and the laity, and opened the church to ecumenical dialogue.",
-		"article": "Catholic Church (Catholicism)",
+		"article": "Second Vatican Council (1962–1965)",
 		"match": [
 			"Second Vatican Council",
 			"Vatican II"
@@ -2408,7 +2408,7 @@
 	{
 		"term": "Evangelicalism",
 		"definition": "A movement within Protestantism that stresses the authority of the Bible, the need for personal conversion, the cross of Christ and active sharing of the faith. Its roots are traced to the Reformation, Pietism, Puritanism and the eighteenth-century revivals, and its boundaries are debated.",
-		"article": "Protestant Christianity",
+		"article": "Evangelical Christianity",
 		"match": [
 			"evangelicalism",
 			"evangelicals"
@@ -3599,7 +3599,7 @@
 	{
 		"term": "Hexapla",
 		"definition": "Origen's six-column edition of the Old Testament (third century AD), setting the Hebrew text and several Greek translations side by side. It survives only in fragments and quotations.",
-		"article": "Textual Criticism of the Bible",
+		"article": "Origen of Alexandria",
 		"match": [
 			"Hexapla"
 		]
@@ -8822,6 +8822,42 @@
 		"match": [
 			"power of the keys",
 			"keys of the kingdom"
+		]
+	},
+	{
+		"term": "Aggiornamento",
+		"definition": "Italian for 'bringing up to date'. Pope John XXIII used it for the renewal of the Catholic Church that he hoped the Second Vatican Council would bring.",
+		"article": "Second Vatican Council (1962–1965)",
+		"match": [
+			"aggiornamento"
+		]
+	},
+	{
+		"term": "Collegiality",
+		"definition": "The teaching that the Catholic bishops form one body which, together with the pope and under him, shares responsibility for the whole church. The Second Vatican Council set it out in Lumen Gentium.",
+		"article": "Second Vatican Council (1962–1965)",
+		"match": [
+			"collegiality"
+		]
+	},
+	{
+		"term": "Curia",
+		"definition": "The offices and officials through which the pope governs the Catholic Church.",
+		"article": "Second Vatican Council (1962–1965)",
+		"match": [
+			"Curia",
+			"Roman Curia"
+		],
+		"cs": true
+	},
+	{
+		"term": "Preexistence of souls",
+		"definition": "The idea that souls exist before they are joined to bodies. Origen is linked with it, and it was condemned in the sixth century.",
+		"article": "Origen of Alexandria",
+		"match": [
+			"preexistence of souls",
+			"pre-existence of souls",
+			"preexistence of the soul"
 		]
 	}
 ]
