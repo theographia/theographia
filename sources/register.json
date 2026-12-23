@@ -4504,5 +4504,153 @@
 		"url": "https://ccel.org/ccel/calvin/calcom08",
 		"expect": "Psalms",
 		"note": "Public-domain text. Read 2026-12-23 via the Christian Open Library copy of CCEL and the CCEL text: the 'sudden conversion' passage, the Basel burnings and the purpose of the first Institutes, the return to Geneva, and the date line 'Geneva, July 22, 1557'."
+	},
+	{
+		"id": "cambridge-wesley",
+		"kind": "book",
+		"who": "Maddox, Randy L., and Jason E. Vickers, eds.",
+		"title": "The Cambridge Companion to John Wesley",
+		"publisher": "Cambridge University Press",
+		"year": "2010",
+		"isbn": "9780521714037",
+		"note": "Paperback edition (copyright page: first published 2010; ISBN 978-0-521-71403-7), read as the epub in Jonathan's Calibre library via Drive; chapters 1-17 (esp. Collins ch. 2, Hempton ch. 3, Wallace ch. 4, Rivers ch. 8, Cracknell ch. 14, Stephens ch. 15, Dickerson ch. 16, Lancaster ch. 17) read 2026-12-23. ISBN confirmed in Open Library (title, Cambridge University Press, 2010)."
+	},
+	{
+		"id": "wesley-works-7",
+		"kind": "online",
+		"who": "Wesley, John",
+		"title": "The Works of the Rev. John Wesley, vol. 7 (1856; Internet Archive copy)",
+		"url": "https://archive.org/details/worksofrevjohnwe07wesluoft",
+		"expect": "Wesley",
+		"skipUrlCheck": true,
+		"note": "Letters to Sarah Crosby (14 Feb 1761; 13 June 1771) read 2026-12-23 in the Christian Open Library's copy of this scan; text is uncorrected OCR, so the page address may return a script-hostile page."
+	},
+	{
+		"id": "tyerman-whitefield",
+		"kind": "online",
+		"who": "Tyerman, Luke",
+		"title": "The Life of the Rev. George Whitefield (1876), Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/44280",
+		"expect": "Whitefield",
+		"note": "Public-domain text read through the Christian Open Library (work 3197, copied from Project Gutenberg #44280); the volume read runs to mid-1742. Passages read 2026-12-23: boyhood and Oxford, ordination 1736 and 1739, Georgia 1738, Kingswood open-air preaching 1739, Georgia slavery ban, letters of Jan and April 1740 on enslaved people, Bethesda 1740, letters between Whitefield and Wesley 1740-41, first Scottish visit 1741."
+	},
+	{
+		"id": "belcher-whitefield",
+		"kind": "online",
+		"who": "Belcher, Joseph",
+		"title": "George Whitefield: A Biography, with Special Reference to His Labors in America (1857), Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/44140",
+		"expect": "Whitefield",
+		"note": "Public-domain text read through the Christian Open Library (work 6095, copied from Project Gutenberg #44140). Passages read 2026-12-23: death at Newburyport on 30 September 1770 (letter from Boston of 1 October 1770, chapter XVII), 'chaplain to the Countess of Huntingdon', and the contents list naming a sermon by John Wesley on his death (the sermon itself not opened)."
+	},
+	{
+		"id": "whitefield-last-will",
+		"kind": "online",
+		"who": "Whitefield, George",
+		"title": "The Last Will, and Testament, of the Late Reverend and Renowned George Whitefield (1771)",
+		"url": "https://quod.lib.umich.edu/e/evans/N09649.0001.001",
+		"expect": "Whitefield",
+		"skipUrlCheck": true,
+		"note": "Evans-TCP transcription read through the Christian Open Library (2026-12-23); the bequest to the Countess of Huntingdon of the Orphan House and 'all other buildings, lands, negroes' in Georgia was read there and matches the text in Gillies's Memoirs (Internet Archive). The quod.lib.umich.edu page returns an empty page to scripts, hence skipUrlCheck. The library's title is cut off after 'George'; the full title as printed should be checked against the Evans-TCP record."
+	},
+	{
+		"id": "macculloch-history-us",
+		"kind": "book",
+		"who": "MacCulloch, Diarmaid",
+		"title": "Christianity: The First Three Thousand Years",
+		"publisher": "Viking",
+		"year": "2010",
+		"isbn": "9780670021260",
+		"note": "US edition (Viking, 2010; the same work as A History of Christianity, Allen Lane, 2009), read as an epub in Jonathan's Calibre library; its copyright page gives the title Christianity: the first three thousand years. ISBN confirmed in Open Library by title, publisher and year. Passages read 2026-12-23: chapter 20 on Pietism, the Moravians, the Great Awakenings, Whitefield, Wesley and the Evangelical Revival."
+	},
+	{
+		"id": "dnb-knox",
+		"kind": "online",
+		"who": "Mackay, Aeneas James George",
+		"title": "Knox, John (1505-1572), Dictionary of National Biography, 1885-1900, vol. 31 (Wikisource)",
+		"url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Knox,_John_(1505-1572)",
+		"expect": "Haddington",
+		"note": "Public-domain DNB entry (1892) read in full at Wikisource, 2026-12-23. Used for dates and events, not for judgements; its 1505 birth year is not followed."
+	},
+	{
+		"id": "knox-works-laing6",
+		"kind": "online",
+		"who": "Knox, John",
+		"title": "The Works of John Knox, vol. 6 (1864), Internet Archive",
+		"url": "https://archive.org/details/worksofjohnknox06knox",
+		"expect": "Knox",
+		"note": "Preface read through the Christian Open Library text (uncorrected OCR) 2026-12-23: Geneva register of the English congregation, Knox and Goodman elected ministers on 16 December 1556, 1557 and 1558. Edited by David Laing (named as editor in the Catholic Encyclopedia and the DNB). The Internet Archive page may not load for scripts; add skipUrlCheck if so."
+	},
+	{
+		"id": "lindsay-reformation",
+		"kind": "online",
+		"who": "Lindsay, Thomas M.",
+		"title": "A History of the Reformation, vol. 2 (1907), Project Gutenberg",
+		"url": "https://www.gutenberg.org/ebooks/40798",
+		"expect": "Reformation",
+		"note": "Chapter VI, The Reformation in Scotland, read through the Christian Open Library 2026-12-23: Knox's English years and the judgement that the kneeling rubric of the 1552 Prayer Book is most probably due to his remonstrances."
+	},
+	{
+		"id": "hetherington-appendix",
+		"kind": "online",
+		"who": "Hetherington, William Maxwell",
+		"title": "History of the Church of Scotland (1844), appendix: Act of 1690 ratifying the Confession of Faith and settling Presbyterian church government, Internet Archive",
+		"url": "https://archive.org/details/historyofchurcho00heth",
+		"expect": "Church of Scotland",
+		"note": "Text of the 1690 Act read through the Christian Open Library (uncorrected OCR) 2026-12-23: it confirms the 1592 Act and rescinds the acts restoring bishops. The Internet Archive page may not load for scripts; add skipUrlCheck if so."
+	},
+	{
+		"id": "parker-tyndale-doctrinal",
+		"kind": "online",
+		"who": "Tyndale, William",
+		"title": "Doctrinal Treatises and Introductions to Different Portions of the Holy Scriptures (Parker Society edition, edited by Henry Walter, Cambridge, 1848; Internet Archive)",
+		"url": "https://archive.org/details/doctrinaltreatis00tynduoft",
+		"expect": "Doctrinal",
+		"note": "Full text read from the Internet Archive plain-text copy, 2026-12-23: the editor's Life (biographical notice, pp. xiii-lxxvi), Tyndale's preface to the Pentateuch as quoted there, and The Obedience of a Christian Man (chapters on obedience of subjects to rulers, penance, contrition, confession, justification by faith). Modernized spelling."
+	},
+	{
+		"id": "parker-tyndale-practice",
+		"kind": "online",
+		"who": "Tyndale, William",
+		"title": "Expositions and Notes on Sundry Portions of the Holy Scriptures, together with the Practice of Prelates (Parker Society edition, edited by Henry Walter, Cambridge, 1849; Internet Archive)",
+		"url": "https://archive.org/details/expositionsnotes00tynduoft",
+		"expect": "Expositions",
+		"note": "Read 2026-12-23: the editor's introductory notice to the Practice of Prelates (Tyndale argued that Catharine of Aragon was Henry VIII's lawful wife; later editors suppressed the passages) and Tyndale's passage on Wolsey and the divorce."
+	},
+	{
+		"id": "ellis-tyndale",
+		"kind": "online",
+		"who": "Ellis, James J.",
+		"title": "William Tyndale (New York: Thomas Whittaker, 1890; Project Gutenberg eBook 70856)",
+		"url": "https://www.gutenberg.org/ebooks/70856",
+		"expect": "Tyndale",
+		"note": "Popular Victorian biography in the Men with a Mission series, public domain; whole text read 2026-12-23 from the Gutenberg plain-text file. Used for the 1515 M.A., Little Sodbury, Caxton 1477, quotations from Demaus, Tunstall at St Paul's Cross, Archbishop Warham's purchases, Vaughan's interview, More's Confutation on the sacrament. Older secondary work: used only for attributed statements."
+	},
+	{
+		"id": "luther-tabletalk",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "Table Talk (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/luther/tabletalk",
+		"expect": "Table Talk",
+		"note": "English edition of 1848 as held by the Christian Open Library. Passage read 2026-12-23: Wickliffe and Huss assailed the immoral conduct of papists; Luther chiefly opposes their doctrine."
+	},
+	{
+		"id": "kostlin-luther",
+		"kind": "online",
+		"who": "Köstlin, Julius",
+		"title": "Life of Luther (Scribner's edition, 1911; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/7970",
+		"expect": "Luther",
+		"note": "Public-domain text read via the Christian Open Library 2026-12-23: Luther's 1520 letter to Spalatin (all are Hussites without knowing it)."
+	},
+	{
+		"id": "cnb-holidays",
+		"kind": "online",
+		"who": "Czech National Bank",
+		"title": "Bank holidays in the Czech Republic",
+		"url": "https://www.cnb.cz/en/public/media-service/schedules-and-other-info/bank-holidays-in-the-czech-republic/",
+		"expect": "Hus",
+		"note": "Page read 2026-12-23: 2026 list includes 6 July, Burning at Stake of Jan Hus."
 	}
 ]
