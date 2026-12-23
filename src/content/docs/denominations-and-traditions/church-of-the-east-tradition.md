@@ -40,7 +40,7 @@ The traditional point of difference is the title of [Mary](https://en.wikipedia.
 
 ### Worship and spirituality
 
-The church's liturgy is in the East Syriac rite, and it has three anaphoras (eucharistic prayers): those of the Apostles Addai and Mari, of Theodore, and of Nestorius.[^gedsh-liturgy] The anaphora of Addai and Mari, one of the oldest in use, has been the subject of discussion because the surviving text does not include the words of institution in the form familiar in other traditions. The Catholic Church, in a decision of 2001, recognized it as valid.[^pccu-chaldean-assyrian-2001] The church uses a "holy leaven" in the bread of the [Eucharist](/systematic-theology/sacraments-and-ordinances/), which it holds to be handed on from the time of the apostles.[^pccu-chaldean-assyrian-2001] Images never became as prominent as in the Byzantine tradition. Monasticism, which spread early in Mesopotamia, had a major role, and the church's writers, such as [Isaac of Nineveh](https://en.wikipedia.org/wiki/Isaac_the_Syrian "Isaac of Nineveh on Wikipedia") in the seventh century, wrote works on prayer that were translated into Greek and [Arabic](https://en.wikipedia.org/wiki/Arabic "Arabic on Wikipedia") and read far beyond his own church.[^odcc]
+The church's liturgy is in the East Syriac rite, and it has three anaphoras (eucharistic prayers): those of the Apostles Addai and Mari, of Theodore, and of Nestorius.[^gedsh-liturgy] The anaphora of Addai and Mari, one of the oldest in use, has been the subject of discussion because the surviving text does not include the words of institution in the form familiar in other traditions. The Catholic Church, in a decision of 2001, recognized it as valid.[^pccu-chaldean-assyrian-2001] The church uses a "holy leaven" in the bread of the [Eucharist](/systematic-theology/sacraments-and-ordinances/), which it holds to be handed on from the time of the apostles.[^pccu-chaldean-assyrian-2001] Images never became as prominent as in the Byzantine tradition.[^macculloch-history] Monasticism, which spread early in Mesopotamia, had a major role, and the church's writers, such as [Isaac of Nineveh](https://en.wikipedia.org/wiki/Isaac_the_Syrian "Isaac of Nineveh on Wikipedia") in the seventh century, wrote works on prayer that were translated into Greek and [Arabic](https://en.wikipedia.org/wiki/Arabic "Arabic on Wikipedia") and read far beyond his own church.[^odcc]
 
 ### Mission
 
@@ -94,6 +94,7 @@ The Church of the East and the Catholic Church have stated that they confess the
 **The Church of the East**
 
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Brock, Sebastian P., Aaron M. Butts, George A. Kiraz, and Lucas Van Rompay, eds. [*Gorgias Encyclopedic Dictionary of the Syriac Heritage*](https://gedsh.bethmardutho.org/). Piscataway, NJ: Gorgias Press, 2011. Electronic edition by Beth Mardutho.
 
 **Doctrine**
@@ -136,3 +137,4 @@ The Church of the East and the Catholic Church have stated that they confess the
 [^gedsh-nisibis]: Becker, Adam H. ["Nisibis, School of."](https://gedsh.bethmardutho.org/Nisibis-School-of) *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, electronic edition.
 [^gedsh-theodore]: Van Rompay, Lucas. ["Theodore of Mopsuestia."](https://gedsh.bethmardutho.org/Theodore-of-Mopsuestia) *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, electronic edition.
 [^wcc-assyrian]: World Council of Churches. [Holy Apostolic Catholic Assyrian Church of the East](https://www.oikoumene.org/member-churches/holy-apostolic-catholic-assyrian-church-of-the-east).
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. Allen Lane, 2009.
