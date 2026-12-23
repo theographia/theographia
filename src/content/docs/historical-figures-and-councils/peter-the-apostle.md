@@ -22,7 +22,7 @@ He came from [Bethsaida](https://en.wikipedia.org/wiki/Bethsaida "Bethsaida on W
 
 He has three names in the New Testament. *Simon*, or *Symeon*, was his given name. Jesus called him *Kepha*, the [Aramaic](https://en.wikipedia.org/wiki/Aramaic "Aramaic on Wikipedia") word for "rock," which appears in [Paul's letters](/biblical-studies/pauline-letters/) as *Cephas*. *Petros*, or Peter, is the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation.[^bibleodyssey-peter][^hahn-catholic-dict]
 
-In [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia") and [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), Jesus calls him from his nets. [Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Luke on Wikipedia") adds a great catch of fish, and in John it is Andrew who first brings him to Jesus.[^odcc]
+In [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia") and [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), Jesus calls him from his nets. [Luke](/biblical-studies/gospel-of-luke/) adds a great catch of fish, and in John it is Andrew who first brings him to Jesus.[^odcc]
 
 ### The leading disciple
 

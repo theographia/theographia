@@ -440,5 +440,15 @@
   "/denominations-and-traditions/evangelical-christianity/",
   "\\s+burned"
  ],
- "evangelical Protestants": "/denominations-and-traditions/evangelical-christianity/"
+ "evangelical Protestants": "/denominations-and-traditions/evangelical-christianity/",
+ "Thirty-Nine Articles": "/systematic-theology/thirty-nine-articles-of-religion/",
+ "Thirty-nine Articles": "/systematic-theology/thirty-nine-articles-of-religion/",
+ "Anglican Articles of Religion": "/systematic-theology/thirty-nine-articles-of-religion/",
+ "Anglican Articles": "/systematic-theology/thirty-nine-articles-of-religion/",
+ "Luke's Gospel": "/biblical-studies/gospel-of-luke/",
+ "Luke": [
+  "/biblical-studies/gospel-of-luke/",
+  "\\s+\\d|\\s+(?:the|Timothy)\\b|\\s+[A-Z]\\w+|\\.",
+  "(?:Saint|St\\.?|and|Mark,|Matthew,|by) $"
+ ]
 }

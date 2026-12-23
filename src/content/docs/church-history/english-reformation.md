@@ -26,7 +26,7 @@ The break was at first a matter of authority and not of doctrine. Henry kept the
 
 ### Edward VI and the Protestant reform
 
-Henry's son Edward VI was a boy of nine at his accession in 1547, and the government was in the hands of regents who favored the reformed religion. Under Cranmer's leadership, [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) was changed. Images were removed, the Mass was replaced by a communion service in English, and priests were allowed to marry. Cranmer wrote the first *Book of Common Prayer* in 1549 and the more clearly Protestant revision of 1552, and the [Forty-Two Articles](https://en.wikipedia.org/wiki/Thirty-nine_Articles "Forty-Two Articles on Wikipedia"), drafted in 1552, were published in 1553.[^schaff-creeds] These made the English church Protestant in its doctrine and worship. Edward died in 1553, at the age of fifteen.[^macculloch-reformation]
+Henry's son Edward VI was a boy of nine at his accession in 1547, and the government was in the hands of regents who favored the reformed religion. Under Cranmer's leadership, [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) was changed. Images were removed, the Mass was replaced by a communion service in English, and priests were allowed to marry. Cranmer wrote the first *Book of Common Prayer* in 1549 and the more clearly Protestant revision of 1552, and the [Forty-Two Articles](/systematic-theology/thirty-nine-articles-of-religion/), drafted in 1552, were published in 1553.[^schaff-creeds] These made the English church Protestant in its doctrine and worship. Edward died in 1553, at the age of fifteen.[^macculloch-reformation]
 
 ### Mary I and the Catholic restoration
 

@@ -80,7 +80,7 @@ Other prophets speak of an inward renewal and a covenant of peace, as in Ezekiel
 
 The New Testament speaks of a new covenant in several places.
 
-- **The [Last Supper](https://en.wikipedia.org/wiki/Last_Supper "Last Supper on Wikipedia").** In the [Gospel of Luke](https://en.wikipedia.org/wiki/Gospel_of_Luke "Gospel of Luke on Wikipedia"), Jesus gives a cup to the disciples with these words:
+- **The [Last Supper](https://en.wikipedia.org/wiki/Last_Supper "Last Supper on Wikipedia").** In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), Jesus gives a cup to the disciples with these words:
 
   > In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood, which is poured out for you.
   >
