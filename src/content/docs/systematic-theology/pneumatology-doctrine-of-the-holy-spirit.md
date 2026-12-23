@@ -8,7 +8,7 @@ id: "THG-0101"
 
 A single [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") word, *Filioque*, "and the Son," which the [Western church](https://en.wikipedia.org/wiki/Western_Christianity "Western church on Wikipedia") came to add to the creed's statement that the Spirit proceeds from the Father, was one of the causes of the separation of [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and West. Churches also still differ on how far the Spirit's gifts, such as healing and speaking in tongues, are to be expected in ordinary church life today.
 
-Pneumatology is the part of Christian [theology](/systematic-theology/christian-theology/) that treats the Holy Spirit: who the Spirit is, how the Spirit is related to the Father and the Son, and what the Spirit does in [creation](/systematic-theology/creation/), in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and in the lives of believers. The name comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *pneuma*, which means breath, wind, or spirit.
+Pneumatology is the part of Christian [theology](/systematic-theology/christian-theology/) that treats the Holy Spirit: who the Spirit is, how the Spirit is related to the Father and the Son, and what the Spirit does in [creation](/systematic-theology/creation/), in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and in the lives of believers. The name comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *pneuma*, which means breath, wind, or spirit.[^mounce]
 
 The historic churches confess the Holy Spirit as the third person of the [Trinity](/systematic-theology/trinity/), worshiped and glorified together with the Father and the Son. The great majority of Christians hold this, and they differ on how the Spirit is related to the Son within the life of God, on how the Spirit works through the church and its [sacraments](/systematic-theology/sacraments-and-ordinances/), and on how far the Spirit's gifts are to be expected in ordinary church life today.
 
@@ -106,6 +106,7 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Traditions and confessions**
 
@@ -139,3 +140,4 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 [^pew-global-christianity]: Pew Research Center. [Global Christianity: movements and denominations](https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/).
 [^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
 [^goarch-spirituality]: Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Breath" and "Spirit."

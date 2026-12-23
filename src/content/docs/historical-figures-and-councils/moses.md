@@ -56,7 +56,7 @@ No other person from the Old Testament is mentioned as often in the New.[^hahn-c
 - **A type, or foreshadowing, of Christ.** Christian writers have compared the two as deliverers, lawgivers, and mediators.[^hahn-catholic-dict] [Paul](/historical-figures-and-councils/paul-the-apostle/) treats the crossing of the sea as a picture of [baptism](/systematic-theology/sacraments-and-ordinances/) (1 Corinthians 10:1-2).
 - **A contrast.** "For the law was given through Moses; grace and truth came through Jesus Christ" (John 1:17, BSB). [Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia") says that Moses was faithful as a servant in God's house, and Christ as the Son over it (Hebrews 3:5-6).
 
-Christians have long discussed what the law of Moses means for them. Many [Protestant](/denominations-and-traditions/protestant-christianity/) and [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teachers have divided it into moral, civil, and ceremonial laws, and have said that only the moral law still binds Christians. The [Anglican](/denominations-and-traditions/anglican-communion/) [Thirty-Nine Articles](/systematic-theology/thirty-nine-articles-of-religion/) take this view.[^articles-1801] The contrast between law and [grace](/systematic-theology/grace/) has sometimes been used to belittle [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"). Many scholars now stress that Jews understood the law as a gift, given to a people whom God had already rescued.
+Christians have long discussed what the law of Moses means for them. Many [Protestant](/denominations-and-traditions/protestant-christianity/) and [Catholic](/denominations-and-traditions/catholic-church-catholicism/) teachers have divided it into moral, civil, and ceremonial laws, and have said that only the moral law still binds Christians. The [Anglican](/denominations-and-traditions/anglican-communion/) [Thirty-Nine Articles](/systematic-theology/thirty-nine-articles-of-religion/) take this view.[^articles-1801] The books themselves do not sort the laws in this way. William Mounce's dictionary of biblical words, an evangelical work, notes that the different kinds are mixed together.[^mounce] The contrast between law and [grace](/systematic-theology/grace/) has sometimes been used to belittle [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"). Many scholars now stress that Jews understood the law as a gift, given to a people whom God had already rescued.
 
 ### Moses in Islam
 
@@ -137,6 +137,7 @@ The story has often given words to people who were oppressed. Enslaved [African 
 - Meyers, Carol. [Moses and the Exodus](https://www.pbs.org/wgbh/nova/article/moses-exodus/). Interview, NOVA, PBS, 2008.
 - [Moses](https://www.bibleodyssey.org/articles/moses/). Bible Odyssey, Society of Biblical Literature.
 - [Moses](https://www.jewishencyclopedia.com/articles/11049-moses). *The Jewish Encyclopedia*, 1906.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - [Oral Law](https://www.jewishencyclopedia.com/articles/11750-oral-law). *The Jewish Encyclopedia*, 1906.
 
 **Early texts and church documents**
@@ -160,3 +161,4 @@ The story has often given words to people who were oppressed. Enslaved [African 
 [^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4, 17 and 19.
 [^nova-meyers]: Meyers, Carol. [Moses and the Exodus](https://www.pbs.org/wgbh/nova/article/moses-exodus/). Interview, NOVA, PBS, 2008.
 [^winthrop-charity]: Winthrop, John. [*A Modell of Christian Charity*](https://history.hanover.edu/texts/winthmod.html) (1630). Hanover Historical Texts Project.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Law."

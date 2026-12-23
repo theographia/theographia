@@ -6,7 +6,7 @@ id: "THG-0430"
 
 ## Quick Summary
 
-The [New Testament](/biblical-studies/new-testament/) opens with four accounts of one life, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has kept all four, though they agree closely in places and differ in others. The four Gospels, [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](/biblical-studies/gospel-of-luke/), and John, each tell of the life, teaching, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/), and each was written to proclaim him as the Christ and to instruct and encourage believers. They open the New Testament. The word *gospel* translates the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *euangelion*, "good news." It names first the message that Jesus and his followers proclaimed, and then, from the second century, the written books that tell it.
+The [New Testament](/biblical-studies/new-testament/) opens with four accounts of one life, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has kept all four, though they agree closely in places and differ in others. The four Gospels, [Matthew](https://en.wikipedia.org/wiki/Gospel_of_Matthew "Matthew on Wikipedia"), [Mark](https://en.wikipedia.org/wiki/Gospel_of_Mark "Mark on Wikipedia"), [Luke](/biblical-studies/gospel-of-luke/), and John, each tell of the life, teaching, death, and resurrection of [Jesus of Nazareth](/historical-figures-and-councils/jesus-of-nazareth/), and each was written to proclaim him as the Christ and to instruct and encourage believers. They open the New Testament. The word *gospel* translates the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *euangelion*, "good news."[^mounce] It names first the message that Jesus and his followers proclaimed, and then, from the second century, the written books that tell it.
 
 Matthew, Mark, and Luke share much of their material in similar order and wording and are called the Synoptic Gospels, meaning that they can be "seen together." John has a different structure, different episodes, and a distinct manner of speaking about Jesus. Why they agree and differ as they do has been studied for centuries, and the answers affect how the Gospels are read as sources for the life of Jesus.
 
@@ -136,6 +136,7 @@ All four Gospels are received as Scripture in the canon, even though a harmonize
 - Green, Joel B., Scot McKnight, and I. Howard Marshall, eds. *Dictionary of Jesus and the Gospels*. Downers Grove: InterVarsity Press, 1992.
 - Goodacre, Mark. ["A Monopoly on Marcan Priority? Fallacies at the Heart of Q"](https://www.markgoodacre.org/Q/monopoly.htm). *The Case Against Q* (author's website).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Text, canon, and history**
 
@@ -155,3 +156,4 @@ All four Gospels are received as Scripture in the canon, even though a harmonize
 [^goodacre-monopoly]: Goodacre, Mark. ["A Monopoly on Marcan Priority? Fallacies at the Heart of Q"](https://www.markgoodacre.org/Q/monopoly.htm). *The Case Against Q*, author's website.
 [^eusebius-church-history]: Eusebius of Caesarea. [*Church History*](https://ccel.org/ccel/schaff/npnf201.iii.html). Nicene and Post-Nicene Fathers, series 2, vol. 1. Christian Classics Ethereal Library.
 [^irenaeus-adv-haer]: Irenaeus of Lyon. [*Against Heresies*, book 3](https://ccel.org/ccel/schaff/anf01.ix.html). Ante-Nicene Fathers, vol. 1. Christian Classics Ethereal Library.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Gospel."

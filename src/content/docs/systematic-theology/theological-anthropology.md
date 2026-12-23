@@ -59,7 +59,7 @@ Christian theology has drawn on this to teach that every human being has a value
 
 ### Body, soul, and spirit
 
-The Bible uses a range of words for human beings, such as the Hebrew *nephesh* ("life" or "person"), *ruach* ("breath" or "spirit"), and *basar* ("flesh"), and the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *psyche*, *pneuma*, and *soma*. Many modern scholars hold that the Hebrew Bible presents the human being as a unity, in which these words refer to the whole person in different aspects and not to separable parts.[^ndt-davie] The New Testament speaks of the survival of death and of the resurrection of the body. Christians have understood this in several ways.
+The Bible uses a range of words for human beings, such as the Hebrew *nephesh* ("life" or "person"), *ruach* ("breath" or "spirit"), and *basar* ("flesh"), and the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *psyche*, *pneuma*, and *soma*.[^mounce] Many modern scholars hold that the Hebrew Bible presents the human being as a unity, in which these words refer to the whole person in different aspects and not to separable parts.[^ndt-davie] The New Testament speaks of the survival of death and of the resurrection of the body. Christians have understood this in several ways.
 
 - **Dichotomy.** The human being is composed of two elements, body and soul (or spirit), and the soul survives death. This has been the most common view in the history of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^erickson-ct]
 - **Trichotomy.** The human being has three parts, body, soul, and spirit. It has been held in some Eastern writers and in some modern [Protestant](/denominations-and-traditions/protestant-christianity/) groups, and has been criticized by many theologians as resting on a particular reading of a few texts.[^erickson-ct]
@@ -130,6 +130,7 @@ All the major traditions share the claims that human beings are creatures made b
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Traditions and confessions**
 
@@ -170,3 +171,4 @@ All the major traditions share the claims that human beings are creatures made b
 [^karkkainen-humanity]: Kärkkäinen, Veli-Matti. *Creation and Humanity*. Eerdmans, 2015.
 [^middleton-image]: Middleton, J. Richard. *The Liberating Image: The Imago Dei in Genesis 1*. Brazos Press, 2005.
 [^humani-generis]: Pius XII. [Humani Generis (1950)](https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html).
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Soul," "Breath," "Flesh," "Life," and "Body."

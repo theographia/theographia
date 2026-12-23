@@ -12,7 +12,7 @@ In the late second century, teachers called Gnostics claimed that the apostles h
 
 ### What tradition means
 
-The [New Testament](/biblical-studies/new-testament/) uses the Greek verb *paradidōmi*, "to hand over" or "pass on," and its noun *paradosis* for several different things. [Paul](/historical-figures-and-councils/paul-the-apostle/) uses them of the faith itself:
+The [New Testament](/biblical-studies/new-testament/) uses the Greek verb *paradidōmi*, "to hand over" or "pass on," and its noun *paradosis* for several different things.[^mounce] [Paul](/historical-figures-and-councils/paul-the-apostle/) uses them of the faith itself:
 
 > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 >
@@ -99,6 +99,7 @@ Catholic, Orthodox, and Protestant writers agree that the gospel was received fr
 - Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Chichester: Wiley-Blackwell.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
 
 **Church documents and confessions**
@@ -131,3 +132,4 @@ Catholic, Orthodox, and Protestant writers agree that the gospel was received fr
 [^vincent-commonitory]: Vincent of Lérins. [*The Commonitory*](https://ccel.org/ccel/schaff/npnf211.iii.html). Nicene and Post-Nicene Fathers, 2nd series, vol. 11. Christian Classics Ethereal Library.
 [^irenaeus-adv-haer]: Irenaeus of Lyon. [*Against Heresies*, book 3](https://ccel.org/ccel/schaff/anf01.ix.html). Ante-Nicene Fathers, vol. 1. Christian Classics Ethereal Library.
 [^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Betray" and "Tradition."

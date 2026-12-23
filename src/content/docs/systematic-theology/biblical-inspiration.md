@@ -20,7 +20,7 @@ The most quoted text is from the second letter to [Timothy](https://en.wikipedia
 >
 > 2 Timothy 3:16-17 (BSB)
 
-The Greek word behind "God-breathed" is *theopneustos*, a word that occurs nowhere else in the New Testament. To call Scripture "inspired" in this sense is to say that it comes from God, not only that it inspires its readers.[^ndt-davie] Older English versions, such as the [King James Version](https://en.wikipedia.org/wiki/King_James_Version "King James Version on Wikipedia"), render the same word "given by inspiration of God." The verse says where Scripture comes from and what it is for. It does not say how the breathing worked. In its setting, "Scripture" most naturally refers to [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia")'s sacred writings, the books of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and Christians have applied it to the New Testament writings as these came to be recognized as Scripture (see [Biblical Canon](/biblical-studies/biblical-canon/)).
+The Greek word behind "God-breathed" is *theopneustos*, a word that occurs nowhere else in the New Testament.[^mounce] To call Scripture "inspired" in this sense is to say that it comes from God, not only that it inspires its readers.[^ndt-davie] Older English versions, such as the [King James Version](https://en.wikipedia.org/wiki/King_James_Version "King James Version on Wikipedia"), render the same word "given by inspiration of God." The verse says where Scripture comes from and what it is for. It does not say how the breathing worked. In its setting, "Scripture" most naturally refers to [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia")'s sacred writings, the books of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/), and Christians have applied it to the New Testament writings as these came to be recognized as Scripture (see [Biblical Canon](/biblical-studies/biblical-canon/)).
 
 The second key text is in the second letter of [Peter](/historical-figures-and-councils/peter-the-apostle/):
 
@@ -136,6 +136,7 @@ Christian traditions agree that the Bible is a human book and also God's word, a
 - Berkhof, Louis. *Systematic Theology*. Grand Rapids: Eerdmans, 1996.
 - Hodge, Charles. [*Systematic Theology*, vol. 1](https://ccel.org/ccel/hodge/theology1.html).
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Wright, N. T. *Scripture and the Authority of God*. New York: HarperOne, 2011.
@@ -151,3 +152,4 @@ Christian traditions agree that the Bible is a human book and also God's word, a
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^wright-sag]: Wright, N. T. *Scripture and the Authority of God: How to Read the Bible Today*. New York: HarperOne, 2011.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Greek-English section, entry "theopneustos."

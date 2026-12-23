@@ -6,7 +6,7 @@ id: "THG-0025"
 
 ## Quick Summary
 
-Christians in the second century were called atheists, because they would not worship the gods of [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia"), a philosopher who had become a Christian, answered the charge in a book addressed to the emperor: he pleaded guilty as far as "gods of this sort" were concerned, and then set out what Christians do believe.[^justin-apology1] Apologetics is the work that Justin was doing, the reasoned defense of the Christian faith against objections and its commendation to those who do not share it. The name comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") word *apologia*, the speech a person makes in his own defense, and has nothing to do with saying sorry.
+Christians in the second century were called atheists, because they would not worship the gods of [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). [Justin Martyr](https://en.wikipedia.org/wiki/Justin_Martyr "Justin Martyr on Wikipedia"), a philosopher who had become a Christian, answered the charge in a book addressed to the emperor: he pleaded guilty as far as "gods of this sort" were concerned, and then set out what Christians do believe.[^justin-apology1] Apologetics is the work that Justin was doing, the reasoned defense of the Christian faith against objections and its commendation to those who do not share it. The name comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") word *apologia*, the speech a person makes in his own defense, and has nothing to do with saying sorry.[^mounce]
 
 Christians agree that they should be able to give an account of what they believe. They disagree about how far argument can go, where it should begin, and whether it can bring anyone to faith. This article describes the biblical roots of apologetics, its tasks and methods, its history, and the criticisms made of it. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [Faith and Reason](/apologetics-and-philosophy/faith-and-reason/) and [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 
@@ -114,6 +114,7 @@ Christians agree that believers should be ready to explain their hope, and that 
 - Cowan, Steven B., ed. *Five Views on Apologetics*. Grand Rapids: Zondervan, 2000.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 
 **Modern approaches**
 
@@ -141,3 +142,4 @@ Christians agree that believers should be ready to explain their hope, and that 
 [^origen-celsus]: Origen. [*Against Celsus*](https://www.newadvent.org/fathers/04161.htm), book 1, preface. New Advent.
 [^forrest-apologetics]: Forrest, Benjamin K., Joshua D. Chatraw, and Alister E. McGrath, eds. *The History of Apologetics: A Biographical and Methodological Introduction*. Grand Rapids: Zondervan Academic, 2020.
 [^butler-analogy]: Butler, Joseph. [*The Analogy of Religion*](https://www.gutenberg.org/ebooks/53346), introduction. Project Gutenberg.
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Greek-English section, entry "apologia."
