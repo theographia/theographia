@@ -8,7 +8,7 @@ id: "THG-0397"
 
 The Book of [Isaiah](/historical-figures-and-councils/isaiah/) begins with a city under judgment and ends with a new heaven and a new earth. In between are some of the best-known words in [the Bible](/systematic-theology/scripture-and-its-authority/): swords beaten into plowshares, a child called Immanuel, "Comfort, comfort My people," and a servant who is "pierced for our transgressions."
 
-It is the first of the great prophetic books, with sixty-six chapters. It carries the name of Isaiah, who lived in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") in the eighth century BC, but much of it speaks to people who lived two centuries later. This article describes what is in the book, what it teaches, how scholars think it was written, and how it has been read. It builds on [Old Testament Prophets](/biblical-studies/old-testament-prophets/). For the life of the prophet, see [Isaiah](/historical-figures-and-councils/isaiah/).
+It is the first of the great prophetic books, with sixty-six chapters. It carries the name of Isaiah, who lived in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") in the eighth century BC, but much of it speaks to people who lived a century and a half or more after him. This article describes what is in the book, what it teaches, how scholars think it was written, and how it has been read. It builds on [Old Testament Prophets](/biblical-studies/old-testament-prophets/). For the life of the prophet, see [Isaiah](/historical-figures-and-councils/isaiah/).
 
 ## Core Concepts
 
@@ -31,7 +31,7 @@ One picture of God holds the book together. In chapter 6 Isaiah sees him in the 
 >
 > Isaiah 52:7 (BSB)
 
-Both halves of the book call him "the Holy One of Israel." [John Oswalt](https://en.wikipedia.org/wiki/John_N._Oswalt "John Oswalt on Wikipedia") counts the title thirteen times in chapters 1-39, sixteen times in chapters 40-66, and only seven times in the rest of the Bible.[^oswalt-isaiah]
+Both halves of the book call him "the Holy One of Israel." The title comes about twenty-five times, spread over both halves, and only about six times in the rest of the Bible.[^oswalt-isaiah]
 
 ### One God and no other
 
@@ -63,11 +63,11 @@ Abernethy notes that a different helper of God stands out in each main part of t
 
 In 1892 the German scholar [Bernhard Duhm](https://en.wikipedia.org/wiki/Bernhard_Duhm "Bernhard Duhm on Wikipedia") marked out four poems about the servant of the Lord: Isaiah 42:1-4, 49:1-6, 50:4-9, and 52:13-53:12. He thought that another writer had made them. Most scholars now read them as part of the chapters around them, but the name "Servant Songs" has stayed. The last poem is the one about the suffering servant.[^mcconville-isaiah][^odcc]
 
-The book itself calls Israel God's servant (Isaiah 41:8). Yet in 49:6 the servant has a task *for* [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), and in chapter 53 he suffers for the [sins](/systematic-theology/sin/) of others. Several answers have been given.
+The book itself calls Israel God's servant (Isaiah 41:8), even within these poems (Isaiah 49:3). Yet in 49:6 the servant has a task *for* [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), and in chapter 53 he suffers for the [sins](/systematic-theology/sin/) of others. Several answers have been given.
 
 - **The people of Israel**, or the faithful part of it. Rashi and [Ibn Ezra](https://en.wikipedia.org/wiki/Abraham_ibn_Ezra "Ibn Ezra on Wikipedia"), the great medieval [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") commentators, read chapter 53 in this way, though Ibn Ezra knew of others who saw the Messiah in it.[^hb-isaiah-52-13]
 - **One person of the time**, such as the prophet himself.
-- **The Messiah.** The [New Testament](/biblical-studies/new-testament/) sees [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the servant, and most Christians have followed it. Oswalt argues that no description of Israel or of a prophet fits chapter 53.[^oswalt-isaiah-2]
+- **The Messiah.** Some early Jewish teachers took chapter 53 in this way. The [New Testament](/biblical-studies/new-testament/) sees [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in the servant, and most Christians have followed it. Oswalt argues that no description of Israel or of a prophet fits chapter 53.[^oswalt-isaiah-2]
 
 Some readers combine these. They see the servant as Israel's calling, which one person at last fulfills.
 
@@ -75,12 +75,12 @@ Some readers combine these. They see the servant as Israel's calling, which one 
 
 ### Three settings
 
-The book speaks to three different times. Oswalt, who holds that one man wrote it, and those who disagree with him, describe them in much the same way.[^oswalt-isaiah]
+The book speaks to three different times. [John Oswalt](https://en.wikipedia.org/wiki/John_N._Oswalt "John Oswalt on Wikipedia"), who holds that one man wrote it, and scholars who disagree with him all describe three settings, though their exact dates differ.[^oswalt-isaiah][^bo-how-many-isaiahs]
 
 | Chapters | Setting | Rough dates |
 |---|---|---|
 | 1-39 | Judah under threat from Assyria | 740-700 BC |
-| 40-55 | Exile in Babylon, as Cyrus of Persia rises | 550-539 BC |
+| 40-55 | Exile in Babylon, as Cyrus of Persia rises | c. 550-539 BC |
 | 56-66 | Back in Judah under Persian rule | after 538 BC |
 
 ### How was it written?
@@ -89,13 +89,13 @@ For most of its history the book was taken to be the work of one prophet. Around
 
 - **The reasons for several authors.** Chapter 40 takes the ruin of Jerusalem as a fact. Cyrus is named. The style changes. The speaker calls on his hearers to act now, and people in Isaiah's own day could not have done so.[^mcconville-isaiah][^hahn-isaiah]
 - **The reasons for one author.** The book names no other prophet. The same titles and themes run through it. The New Testament quotes both halves as Isaiah's (John 12:38-41). And the book itself says that God, unlike the idols, tells the future in advance.[^oswalt-isaiah-2]
-- **A long growth.** Since the 1970s many scholars have moved away from the picture of three separate books. This approach is a form of redaction criticism. It holds that Isaiah's words were kept, added to, and arranged over centuries by people who wanted the whole to be read together.[^mcconville-isaiah][^oswalt-isaiah-2] [H. G. M. Williamson](https://en.wikipedia.org/wiki/Hugh_G._M._Williamson "H. G. M. Williamson on Wikipedia") describes some of the limits of the three-part division.[^bo-how-many-isaiahs]
+- **A long growth.** Since the 1970s many scholars have moved away from the picture of three separate books. This approach grew partly out of redaction criticism. It holds that Isaiah's words were kept, added to, and arranged over centuries by people who wanted the whole to be read together.[^mcconville-isaiah][^oswalt-isaiah-2] [H. G. M. Williamson](https://en.wikipedia.org/wiki/Hugh_G._M._Williamson "H. G. M. Williamson on Wikipedia") describes some of the limits of the three-part division.[^bo-how-many-isaiahs]
 
 Most critical scholars, Jewish and Christian, hold some form of the last view. Many evangelical scholars, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Jewish ones, defend a single author.
 
 ### The text
 
-In 1947 a scroll with the whole book was found in a cave near the [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea "Dead Sea on Wikipedia"). It was copied by about 100 BC.[^oswalt-isaiah] The oldest complete [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") copies known until then were about a thousand years younger. There are many small differences, but it is plainly the same book, and all sixty-six chapters are there with no gap before chapter 40. At least twenty-one copies of Isaiah were among the scrolls.[^bo-isaiah]
+In 1947 a scroll with nearly the whole text of the book was found in a cave near the [Dead Sea](https://en.wikipedia.org/wiki/Dead_Sea "Dead Sea on Wikipedia"). It was copied by about 100 BC.[^oswalt-isaiah] The oldest complete [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") copies known until then were about a thousand years younger. There are many small differences, but it is plainly the same book, and all sixty-six chapters are there, with only small gaps. At least twenty-one copies of Isaiah were among the scrolls.[^bo-isaiah]
 
 The old [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation, the [Septuagint](https://en.wikipedia.org/wiki/Septuagint "Septuagint on Wikipedia"), is much freer. The New Testament often quotes Isaiah from it.
 
@@ -134,7 +134,7 @@ Because of all this it has been called the "Fifth Gospel."[^mcconville-isaiah]
 ### The main disagreements
 
 1. **One author or many?** For some this is a question about history only. For others it touches whether God reveals the future. J. Gordon McConville accepts that God could do so, and still thinks that the book was written over a long time.[^mcconville-isaiah]
-2. **Is it about Jesus?** Christians say yes, though they differ on whether the prophets knew it. Jews read the same chapters as promises to Israel, some fulfilled in the return from exile and some still to come.
+2. **Is it about Jesus?** Christians say yes, though they differ on whether the prophets knew it. Jews read the same chapters as promises to Israel, some fulfilled in the return from exile and some still to come. Many of them find the hope of the Messiah in chapter 11.
 3. **What does it say about justice today?** People who work for the poor and for peace have often taken their words from Isaiah.
 
 ### Widely agreed

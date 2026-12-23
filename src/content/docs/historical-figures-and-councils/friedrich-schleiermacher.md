@@ -49,15 +49,15 @@ Schleiermacher rejected the older language of two natures in one person as confu
 
 Schleiermacher is also called the father of modern [hermeneutics](/biblical-studies/biblical-interpretation-hermeneutics/), the study of how we interpret.[^ndt-davie] He asked how one mind can understand another through words, in any book and not only in the Bible. A reader must study the language of a text, and must also try to grasp the thought of the person who wrote it.
 
-He gave public lectures on the life of Jesus, among the first by a theologian at a university. In them he relied above all on the [Gospel of John](/biblical-studies/gospel-of-john/).[^karkkainen-christology]
+He also gave well-known lectures on the life of Jesus, and took the [Gospel of John](/biblical-studies/gospel-of-john/) as his historical outline.[^karkkainen-christology]
 
 ## Historical Context
 
 ### Early life
 
-He was born in [Breslau](https://en.wikipedia.org/wiki/Wroc%C5%82aw "Breslau on Wikipedia") in Silesia, now Wrocław in Poland. His father was a [Reformed](/denominations-and-traditions/reformed-christianity/) chaplain in the [Prussian army](https://en.wikipedia.org/wiki/Prussian_Army "Prussian army on Wikipedia"). The parents were deeply moved by the [Moravians](https://en.wikipedia.org/wiki/Moravian_Church "Moravians on Wikipedia"), a [Pietist](https://en.wikipedia.org/wiki/Pietism "Pietist on Wikipedia") community, and sent their son to Moravian schools.[^odcc]
+He was born in [Breslau](https://en.wikipedia.org/wiki/Wroc%C5%82aw "Breslau on Wikipedia") in [Silesia](https://en.wikipedia.org/wiki/Silesia "Silesia on Wikipedia"), now Wrocław in Poland. His father was a [Reformed](/denominations-and-traditions/reformed-christianity/) chaplain in the [Prussian army](https://en.wikipedia.org/wiki/Prussian_Army "Prussian army on Wikipedia"). The parents were deeply moved by the [Moravians](https://en.wikipedia.org/wiki/Moravian_Church "Moravians on Wikipedia"), a [Pietist](https://en.wikipedia.org/wiki/Pietism "Pietist on Wikipedia") community, and sent their son to Moravian schools.[^odcc]
 
-There he learned a warm love of Christ, and there he also began to doubt. He wrote to his father that he could no longer accept that Christ had died in the place of sinners. The father nearly broke with him, though later they made peace.[^olson-journey] He left to study at the [University of Halle](https://en.wikipedia.org/wiki/Martin_Luther_University_Halle-Wittenberg "University of Halle on Wikipedia"), where he read Kant and [Plato](https://en.wikipedia.org/wiki/Plato "Plato on Wikipedia").[^ndt-davie] Long afterward he told his sister that he was still a Pietist, only of a higher order.[^olson-journey]
+There he learned a warm love of Christ, and there he also began to doubt. He wrote to his father that he doubted whether Christ had died in the place of sinners. The father nearly broke with him, though later they made peace.[^olson-journey] He left to study at the [University of Halle](https://en.wikipedia.org/wiki/Martin_Luther_University_Halle-Wittenberg "University of Halle on Wikipedia"), where he read Kant and [Plato](https://en.wikipedia.org/wiki/Plato "Plato on Wikipedia").[^ndt-davie] Long afterward he told his sister that he was still a Pietist, only of a higher order.[^olson-journey]
 
 ### Berlin and *On Religion*
 
@@ -71,9 +71,9 @@ He taught at [Halle](https://en.wikipedia.org/wiki/Halle_%28Saale%29 "Halle on W
 
 [Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel "Hegel on Wikipedia"), the philosopher, became his colleague in Berlin. The two did not get on. Hegel looked for God in reason and history, and Schleiermacher in piety.[^macculloch-history][^olson-journey]
 
-For the rest of his life he preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia.
+From about 1809 until his death Schleiermacher preached at Trinity Church in Berlin. His sermons stirred people to resist [Napoleon](https://en.wikipedia.org/wiki/Napoleon "Napoleon on Wikipedia").[^odcc] The church had both Reformed and [Lutheran](/denominations-and-traditions/lutheran-christianity/) pastors,[^schleiermacher-faith] and he was a leading supporter of the union of the two churches in Prussia.
 
-*The Christian Faith* came out in 1821–22, and in a revised form in 1830–31. Many rank it as the most important work of Protestant theology between Calvin's *Institutes* and Barth's *Church Dogmatics*.[^ndt-davie]
+*The Christian Faith* came out in 1821–22, and in a revised form in 1830–31. One standard dictionary ranks it, together with [Karl Barth](/historical-figures-and-councils/karl-barth/)'s *Church Dogmatics*, as the most important Protestant work of theology since Calvin's *Institutes*.[^ndt-davie]
 
 He died of pneumonia on 12 February 1834, while sharing Communion with his family. Great crowds stood in the streets of Berlin for his funeral.[^olson-journey]
 
@@ -84,7 +84,7 @@ He founded no school, but he set a direction. [Albrecht Ritschl](https://en.wiki
 ## Key Scripture References
 
 - **Acts 17:27-28.** God is "not far from each one of us" (BSB), a favorite text of those who begin from human experience.
-- **John 1:14.** "The Word became flesh" (BSB). He called this verse the basic text for all theology.
+- **John 1:14.** "The Word became flesh" (BSB). He called this verse the basic text for all dogmatics, the study of doctrine.[^schleiermacher-faith]
 - **2 Corinthians 5:17-19.** New creation, and God reconciling the world in Christ.
 - **Galatians 2:20.** Christ living in the believer.
 - **1 Corinthians 15:12-19.** Paul on the resurrection, often quoted against him.
@@ -100,7 +100,7 @@ Conservative Protestants, Catholics, and Orthodox add that he gave up too much. 
 ### The case for him
 
 - His "feeling" is not turned in on itself. It is an awareness of One on whom we depend, and so it points beyond the self.[^ndt-davie]
-- He put Christ and redemption at the center of the whole system.
+- He put Christ and redemption at the center of the whole system. He held that God was present in Christ as in no other human being.[^schleiermacher-faith]
 - He wanted a faith that need not fear honest study.
 - Barth himself kept returning to him with great respect.[^ndt-davie]
 
@@ -108,7 +108,7 @@ Liberal theologians honor him for freeing the heart of Christianity from forms t
 
 ### Today
 
-Scholars have come back to him since the late twentieth century, helped by new editions and translations.[^odcc] The old picture of a man who swapped God for emotion is now widely thought to be unfair. The question that he raised is still open: does theology begin with God's word to us, or with our experience of God?
+Scholars have come back to him since the late twentieth century, helped by a new edition of his works.[^ndt-davie][^odcc] The old picture of a man who swapped God for emotion is now widely thought to be unfair. The question that he raised is still open: does theology begin with God's word to us, or with our experience of God?
 
 ## Related Articles
 
