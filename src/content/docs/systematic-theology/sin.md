@@ -201,7 +201,7 @@ The major traditions agree that all human beings sin, that sin has damaged human
 [^jp2-sollicitudo]: John Paul II. [*Sollicitudo rei socialis*](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30121987_sollicitudo-rei-socialis.html) (1987), section 36. Vatican website.
 [^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008. On structural sin in liberation theology and Catholic social teaching.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. On Walter Rauschenbusch and the social gospel.
-[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Sin," "Transgression," "Lawless," and "Unrighteousness."
+[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Sin," "Transgression," "Wicked," and "Unrighteousness."
 [^wesley-plain-account]: Wesley, John. [*A Plain Account of Christian Perfection*](https://ccel.org/ccel/wesley/perfection). 1766. Christian Classics Ethereal Library.
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 [^chc2]: Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge University Press, 2007.

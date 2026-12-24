@@ -20,7 +20,7 @@ Christians share a good deal here. The older churches and the main [Protestant](
 >
 > Luke 1:38 (BSB)
 
-She visits her relative Elizabeth and speaks the song of praise known as the Magnificat, in which God lifts up the humble and fills the hungry (Luke 1:46-55). Matthew tells the story from Joseph's side. An angel tells Joseph in a dream not to be afraid to take her as his wife, and Matthew sees in the birth the fulfillment of Isaiah's words about a virgin who will bear a son called Immanuel (Matthew 1:18-25). He follows the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation of [Isaiah](/biblical-studies/book-of-isaiah/), which has "virgin." The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") word means a young woman.[^mounce] Jewish readers have not taken the verse as a prophecy of Jesus.[^macculloch-history]
+She visits her relative Elizabeth and speaks the song of praise known as the Magnificat, in which God lifts up the humble and fills the hungry (Luke 1:46-55). Matthew tells the story from Joseph's side. An angel tells Joseph in a dream not to be afraid to take her as his wife, and Matthew sees in the birth the fulfillment of Isaiah's words about a virgin who will bear a son called Immanuel (Matthew 1:18-25). He follows the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") translation of [Isaiah](/biblical-studies/book-of-isaiah/), which has "virgin." The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia") word means a young woman of marriageable age.[^odcc] In the second century, [Justin Martyr](/historical-figures-and-councils/justin-martyr/)'s Jewish opponent Trypho already answers that the verse speaks of a young woman and refers to [King Hezekiah](https://en.wikipedia.org/wiki/Hezekiah "King Hezekiah on Wikipedia").[^justin-dialogue-5]
 
 **The ministry.** Mary is seldom mentioned while Jesus is teaching. In [John's Gospel](/biblical-studies/gospel-of-john/) she tells him at a wedding in [Cana](https://en.wikipedia.org/wiki/Cana "Cana on Wikipedia") that the wine has run out, and she says to the servants, "Do whatever He tells you" (John 2:5, BSB). In [Mark](/biblical-studies/gospel-of-mark/), his family comes looking for him, and he says that whoever does the will of God is his "brother and sister and mother" (Mark 3:35, BSB). Some readers have seen distance between Jesus and his family in such passages. The historian [Stephen Shoemaker](https://en.wikipedia.org/wiki/Stephen_J._Shoemaker "Stephen Shoemaker on Wikipedia") notes that the sources differ: some present Mary as a model disciple, and others suggest that Jesus was estranged from his family.[^bibleodyssey-mary] [Raymond Brown](https://en.wikipedia.org/wiki/Raymond_E._Brown "Raymond Brown on Wikipedia") observes that Luke, retelling the scene found in Mark, removes the unfavorable contrast and leaves only praise of the mother and brothers.[^brown-nt]
 
@@ -130,7 +130,6 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 - Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - McGuckin, John Anthony. *The Eastern Orthodox Church: A New History*. New Haven: Yale University Press, 2020.
-- Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Shoemaker, Stephen J. [Mary, the Mother of Jesus](https://www.bibleodyssey.org/articles/mary-the-mother-of-jesus/). Bible Odyssey, Society of Biblical Literature.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 
@@ -159,6 +158,8 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 [^mcguckin-eastern]: McGuckin, John Anthony. *The Eastern Orthodox Church: A New History*. New Haven: Yale University Press, 2020.
 [^protevangelium-james]: [*Protevangelium of James*](https://www.newadvent.org/fathers/0847.htm). Second century. New Advent.
 [^jerome-helvidius]: Jerome. [*The Perpetual Virginity of Mary*](https://www.newadvent.org/fathers/3007.htm) (c. 383). New Advent.
+[^justin-dialogue-5]: Justin Martyr. [*Dialogue with Trypho*](https://www.newadvent.org/fathers/01285.htm), chapter 67. New Advent.
+
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 [^ineffabilis-deus]: Pius IX. [*Ineffabilis Deus*](https://www.newadvent.org/library/docs_pi09id.htm) (1854). New Advent.
 [^oca-dormition]: Hopko, Thomas. [Dormition of the Theotokos](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/dormition-of-the-theotokos). In *The Orthodox Faith*, vol. 2. Orthodox Church in America.
@@ -169,5 +170,4 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 [^mater-populi-fidelis]: Dicastery for the Doctrine of the Faith. [*Mater Populi Fidelis*](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20251104_mater-populi-fidelis_en.html) (November 4, 2025), section 22. Vatican website.
 [^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4 and 19.
 [^bennett-quran]: Bennett, Matthew Aaron. *The Qur'an and the Christian*. Grand Rapids: Kregel Academic, 2022.
-[^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Virgin."
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.

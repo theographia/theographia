@@ -179,7 +179,7 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Westminster John Knox Press, 2001.
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
-[^damascene-orthodox-faith]: John of Damascus. [*An Exact Exposition of the Orthodox Faith*](https://ccel.org/ccel/schaff/npnf209.iii.html), book 2, chapter 30, in *Nicene and Post-Nicene Fathers*, 2nd series, vol. 9. Christian Classics Ethereal Library.
+[^damascene-orthodox-faith]: John of Damascus. [*An Exact Exposition of the Orthodox Faith*](https://ccel.org/ccel/schaff/npnf209.iii.iv.ii.xxx.html), book 2, chapter 30, in *Nicene and Post-Nicene Fathers*, 2nd series, vol. 9. Christian Classics Ethereal Library.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. Continuum, 2001.
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
