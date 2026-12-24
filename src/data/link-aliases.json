@@ -592,5 +592,11 @@
   "/church-history/constantine-and-the-constantinian-turn/",
   "\\s+(?:[A-Z]|the Great|of )",
   "(?:[A-Z][a-z]+|[A-Z]\\.|Donation of|Life of|Arch of) $"
- ]
+ ],
+ "Quakers": "/denominations-and-traditions/quakers-religious-society-of-friends/",
+ "Quaker": "/denominations-and-traditions/quakers-religious-society-of-friends/",
+ "Quakerism": "/denominations-and-traditions/quakers-religious-society-of-friends/",
+ "Religious Society of Friends": "/denominations-and-traditions/quakers-religious-society-of-friends/",
+ "Society of Friends": "/denominations-and-traditions/quakers-religious-society-of-friends/",
+ "Augustana": "/systematic-theology/augsburg-confession/"
 }

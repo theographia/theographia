@@ -9146,5 +9146,204 @@
 		"url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=69540",
 		"expect": "resume",
 		"note": "25 May 2026. Catholic news service. Read 2026-12-24."
+	},
+	{
+		"id": "schaff-hcc7-diet",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 7, § 117: The Diet of Augsburg (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc7.ii.ix.i.html",
+		"expect": "most memorable day in the history of Lutheranism",
+		"note": "Public-domain nineteenth-century work. Read 2026-12-24."
+	},
+	{
+		"id": "schaff-hcc7-negotiations",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 7, § 118: The Negotiations, the Recess, the Peace of Nürnberg (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc7.ii.ix.ii.html",
+		"expect": "Recess of the Diet",
+		"note": "Public-domain nineteenth-century work. Read 2026-12-24."
+	},
+	{
+		"id": "schaff-hcc7-augsburg",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 7, § 119: The Augsburg Confession (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc7.ii.ix.iii.html",
+		"expect": "chief doctrinal standard of the Lutheran Church",
+		"note": "Public-domain nineteenth-century work. Read 2026-12-24."
+	},
+	{
+		"id": "schaff-hcc8-calvin",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 8: Calvin and the Augsburg Confession (Christian Classics Ethereal Library)",
+		"url": "https://www.ccel.org/ccel/schaff/hcc8.iv.xv.xvi.html",
+		"expect": "Augsburg Confession",
+		"note": "Public-domain nineteenth-century work. Read 2026-12-24."
+	},
+	{
+		"id": "benedict-cyril-2007",
+		"kind": "online",
+		"who": "Benedict XVI",
+		"title": "Saint Cyril of Alexandria (General Audience, 3 October 2007)",
+		"url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20071003.html",
+		"expect": "Synod of the Oak",
+		"note": "Vatican website. Read 2026-12-24."
+	},
+	{
+		"id": "cathen-cyril",
+		"kind": "online",
+		"who": "Chapman, John",
+		"title": "St. Cyril of Alexandria (Catholic Encyclopedia, 1908; New Advent)",
+		"url": "https://www.newadvent.org/cathen/04592b.htm",
+		"expect": "Theophilus died",
+		"note": "Public-domain Catholic reference work; favorable to its subject. Read 2026-12-24."
+	},
+	{
+		"id": "barclay-apology",
+		"kind": "online",
+		"who": "Barclay, Robert",
+		"title": "An Apology for the True Christian Divinity (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/56487",
+		"expect": "Barclay",
+		"note": "Latin 1676, English 1678; public domain. The fifteen propositions and parts of propositions 2, 11 and 15 read in the Gutenberg text. Read 2026-12-24."
+	},
+	{
+		"id": "fox-autobiography",
+		"kind": "online",
+		"who": "Fox, George",
+		"title": "George Fox: An Autobiography, ed. Rufus M. Jones (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/43031",
+		"expect": "Fox",
+		"note": "Fox's Journal, edited and shortened by Rufus Jones (1903); public domain. Passages read in the Gutenberg text. Read 2026-12-24."
+	},
+	{
+		"id": "dubois-slave-trade",
+		"kind": "online",
+		"who": "Du Bois, W. E. B.",
+		"title": "The Suppression of the African Slave Trade to the United States of America (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/17700",
+		"expect": "Slave",
+		"note": "First published 1896; public domain. Chapter 3, section 13 read. Read 2026-12-24."
+	},
+	{
+		"id": "turner-slavery-pa",
+		"kind": "online",
+		"who": "Turner, Edward Raymond",
+		"title": "Slavery in Pennsylvania (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/44579",
+		"expect": "Slavery in Pennsylvania",
+		"note": "First published 1911; public domain. Chapter 5 read in part. Read 2026-12-24."
+	},
+	{
+		"id": "bym-worship",
+		"kind": "online",
+		"who": "Quakers in Britain",
+		"title": "How Quakers worship",
+		"url": "https://www.quaker.org.uk/faith/our-faith/how-quakers-worship",
+		"expect": "meeting for worship",
+		"note": "Official site of Britain Yearly Meeting. Read 2026-12-24."
+	},
+	{
+		"id": "bym-god",
+		"kind": "online",
+		"who": "Quakers in Britain",
+		"title": "Quakers and God",
+		"url": "https://www.quaker.org.uk/faith/our-faith/quakers-and-god",
+		"expect": "belief in God",
+		"note": "Official site of Britain Yearly Meeting; seven members speak for themselves. Read 2026-12-24."
+	},
+	{
+		"id": "bym-beginnings",
+		"kind": "online",
+		"who": "Quakers in Britain",
+		"title": "The beginnings of Quakerism",
+		"url": "https://www.quaker.org.uk/faith/our-history/the-beginnings-of-quakerism",
+		"expect": "that of God in everyone",
+		"note": "Official site of Britain Yearly Meeting. Read 2026-12-24."
+	},
+	{
+		"id": "bym-values",
+		"kind": "online",
+		"who": "Quakers in Britain",
+		"title": "Our values",
+		"url": "https://www.quaker.org.uk/faith/our-values",
+		"expect": "testimonies",
+		"note": "Official site of Britain Yearly Meeting. Read 2026-12-24."
+	},
+	{
+		"id": "qfp-1",
+		"kind": "online",
+		"who": "Britain Yearly Meeting",
+		"title": "Quaker Faith and Practice, chapter 1: Advices and Queries",
+		"url": "https://qfp.quaker.org.uk/chapter/1/",
+		"expect": "rooted in Christianity",
+		"note": "Fifth edition online. Read 2026-12-24."
+	},
+	{
+		"id": "qfp-24",
+		"kind": "online",
+		"who": "Britain Yearly Meeting",
+		"title": "Quaker Faith and Practice, chapter 24: Our Peace Testimony",
+		"url": "https://qfp.quaker.org.uk/chapter/24/",
+		"expect": "All bloody principles",
+		"note": "Fifth edition online; prints the declaration to Charles II (24.04). Read 2026-12-24."
+	},
+	{
+		"id": "fwcc-map",
+		"kind": "online",
+		"who": "Friends World Committee for Consultation",
+		"title": "Map: Finding Quakers Around the World",
+		"url": "https://fwcc.world/resources/map/",
+		"expect": "400,000 Quakers",
+		"note": "States about 400,000 Quakers in 87 countries (2017 map); an updated map is planned for 2027. Read 2026-12-24."
+	},
+	{
+		"id": "fwcc-map-2017",
+		"kind": "online",
+		"who": "Friends World Committee for Consultation",
+		"title": "Finding Quakers Around the World (map, 2017; PDF)",
+		"url": "https://fwcc.world/wp-content/uploads/2022/03/fwccworldmap2017.pdf",
+		"expect": "",
+		"note": "PDF; read by hand: 367,243 Friends worldwide, Africa 49 percent, Kenya 119,285, United States 76,360. Its total is lower than the round figure on the FWCC website. Read 2026-12-24."
+	},
+	{
+		"id": "fwcc-tradition",
+		"kind": "online",
+		"who": "Friends World Committee for Consultation",
+		"title": "Quaker Tradition and Practice",
+		"url": "https://fwcc.world/quaker-tradition-practice/",
+		"expect": "semi-programmed",
+		"note": "Official FWCC page. Read 2026-12-24."
+	},
+	{
+		"id": "richmond-1887",
+		"kind": "online",
+		"who": "Conference of Friends, Richmond, Indiana",
+		"title": "Declaration of Faith Issued by the Richmond Conference in 1887 (QuakerInfo.com)",
+		"url": "https://quakerinfo.com/rdf.shtml",
+		"expect": "spiritual experience",
+		"note": "Text of the 1887 declaration. Sections on the Holy Spirit, Baptism and the Supper read. Read 2026-12-24."
+	},
+	{
+		"id": "nobel-peace-1947",
+		"kind": "online",
+		"who": "Nobel Foundation",
+		"title": "The Nobel Peace Prize 1947",
+		"url": "https://www.nobelprize.org/prizes/peace/1947/summary/",
+		"expect": "Friends Service Council",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "cyril-commentaries",
+		"kind": "book",
+		"who": "Cyril of Alexandria",
+		"title": "Commentaries on Romans, Corinthians, and Hebrews",
+		"publisher": "InterVarsity Press",
+		"year": "2022",
+		"isbn": "9780830829187",
+		"note": "The catalog shortens the title and names the parent publisher; the title page has 1-2 Corinthians and IVP Academic. Trans. David R. Maxwell, ed. Joel C. Elowsky (Ancient Christian Texts). In Jonathan's Google Drive library; the translator's introduction read. Read 2026-12-24."
 	}
 ]

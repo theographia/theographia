@@ -72,7 +72,7 @@ The early [Fathers](/church-history/early-christianity-first-third-centuries/) d
 - **[Cyprian](https://en.wikipedia.org/wiki/Cyprian "Cyprian on Wikipedia")**, in the third century, said that Christ began from one man to show that the church is one, though the other apostles had equal honor and authority. Another version of the passage, which may also be his, speaks of a primacy given to Peter.[^kelly-ecd]
 - **[Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on Wikipedia")** could say that where Peter is, there is the church, but in his fuller discussion the rock is Peter's faith.[^kelly-ecd]
 - **[John Chrysostom](https://en.wikipedia.org/wiki/John_Chrysostom "John Chrysostom on Wikipedia")** explained the rock as "the faith of his confession," and added that Christ here makes Peter a shepherd.[^chrysostom-matthew-54]
-- **[Cyril of Alexandria](https://en.wikipedia.org/wiki/Cyril_of_Alexandria "Cyril of Alexandria on Wikipedia")** could say that Christ founded his church on Peter himself, and elsewhere that the rock is Christ.[^kelly-ecd]
+- **[Cyril of Alexandria](/historical-figures-and-councils/cyril-of-alexandria/)** could say that Christ founded his church on Peter himself, and elsewhere that the rock is Christ.[^kelly-ecd]
 - **[Augustine](/historical-figures-and-councils/augustine-of-hippo/)**, in one of his sermons on John, said that the rock is Christ, whom Peter had confessed.[^augustine-tractate-124]
 
 ### How the churches understand Peter
