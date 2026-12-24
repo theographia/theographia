@@ -117,7 +117,7 @@ Jews and Christians share the same writings, and both traditions agree that the 
 - Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
-- Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009. Entries "Pentateuch," "Genesis," "Exodus," "Leviticus," "Levi, Levites," "Holiness Code," "Numbers," and "Deuteronomy."
+- Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 - Provan, Iain, V. Philips Long, and Tremper Longman III. *A Biblical History of Israel*. 2nd ed. Louisville: Westminster John Knox Press, 2015.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. The opening chapters on Israel.
 
@@ -137,6 +137,6 @@ Jews and Christians share the same writings, and both traditions agree that the 
 [^bibleodyssey-dss-hebrew-bible]: Bible Odyssey (Society of Biblical Literature). [*The Dead Sea Scrolls and the Hebrew Bible*](https://www.bibleodyssey.org/articles/the-dead-sea-scrolls-and-the-hebrew-bible/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
-[^hahn-catholic-dict]: Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009. Entries "Pentateuch," "Genesis," "Exodus," "Leviticus," "Levi, Levites," "Holiness Code," "Numbers," and "Deuteronomy."
+[^hahn-catholic-dict]: Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 [^provan-history]: Provan, Iain, V. Philips Long, and Tremper Longman III. *A Biblical History of Israel*. 2nd ed. Louisville: Westminster John Knox Press, 2015.
 [^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009. The opening chapters on Israel.

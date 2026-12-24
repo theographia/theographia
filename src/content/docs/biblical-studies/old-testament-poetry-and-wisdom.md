@@ -30,13 +30,13 @@ The two halves pair day with night and speech with knowledge, and the pairing gi
 
 The Book of Psalms is a collection of 150 poems, which [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") and Christian tradition has used as the prayer book of the people of God. The collection is arranged in five books (Psalms 1 to 41, 42 to 72, 73 to 89, 90 to 106, and 107 to 150), each closing with a short doxology, a form of praise.[^je-psalms] Many psalms carry headings that name a person, such as [David](/historical-figures-and-councils/david/), [Asaph](https://en.wikipedia.org/wiki/Asaph_%28biblical_figure%29 "Asaph on Wikipedia"), or the [sons of Korah](https://en.wikipedia.org/wiki/Korahites "sons of Korah on Wikipedia"), give a musical direction, or name an occasion. Traditional readers took the phrase "of David" to mean authorship. The 1906 *Jewish Encyclopedia*, reflecting critical scholarship of its day, treated the headings as later additions, noted that "of David" may also have marked a collection or a melody, and described the Psalter as a compilation of collections made at various times. How far individual psalms go back to David himself is debated, and traditions differ on the question.[^je-psalms]
 
-The German scholar [Hermann Gunkel](https://en.wikipedia.org/wiki/Hermann_Gunkel "Hermann Gunkel on Wikipedia"), in the early twentieth century, grouped the psalms by form and by the setting in life they presuppose, and the main types he identified are still widely used:
+The German scholar [Hermann Gunkel](https://en.wikipedia.org/wiki/Hermann_Gunkel "Hermann Gunkel on Wikipedia"), in the early twentieth century, grouped the psalms by form and by the setting in life they presuppose, and the main types he identified are still widely used:[^goldingay-psalms]
 
-- **Lament** (individual and communal): a cry to God out of distress, usually with a plea, an expression of trust, and a vow of praise. Laments are the most numerous kind of psalm.
+- **Lament** (individual and communal): a cry to God out of distress, usually with a plea, an expression of trust, and a vow of praise. Laments are among the most common kinds of psalm.[^longman-psalms]
 - **Praise or hymn**: a call to praise God for who he is, as creator and king.
 - **Thanksgiving**: a report to the community of how God answered a prayer.
 - **Royal psalms**: psalms about the king, the Davidic line, and the nations, including some that Jewish and Christian readers have linked with the hope for an anointed king.
-- **Wisdom and [Torah](/biblical-studies/pentateuch-torah/) psalms**: psalms that reflect on the two ways of life, and that praise the law of God, as Psalm 1 does.
+- **Wisdom and [Torah](/biblical-studies/pentateuch-torah/) psalms**: psalms that reflect on the two ways of life, and that praise the law of God, as Psalm 1 does.[^longman-psalms]
 
 Psalm 1 is placed at the head of the collection and serves as a doorway into it. It speaks of the person who is blessed because of a delight in the law of God:
 
@@ -68,7 +68,7 @@ Proverbs is a collection of collections. It opens with a long section of speeche
 
 ### Job
 
-Job is a long poem with a prose frame. The prose opening and ending tell of a man who is upright and who loses his children, his property, and his health. The center of the book is a series of speeches in which Job and three friends argue, a fourth speaker (Elihu) adds his own view, and God answers out of the whirlwind. The friends hold that suffering follows [sin](/systematic-theology/sin/), and they urge Job to repent. Job denies that his suffering is deserved and demands an answer from God. God does not explain Job's suffering. He speaks about the creation and its order, and at the close he says that the friends have not spoken rightly about him (Job 42:7). The divine speeches begin with a question:
+Job is a long poem with a prose frame. The prose opening and ending tell of a man who is upright and who loses his children, his property, and his health. The center of the book is a series of speeches in which Job and three friends argue, a fourth speaker (Elihu) adds his own view, and God answers out of the whirlwind. The friends hold that suffering follows [sin](/systematic-theology/sin/), and they urge Job to repent. Job denies that his suffering is deserved and demands an answer from God.[^hahn-catholic-dict] God does not explain Job's suffering. He speaks about the creation and its order, and at the close he says that the friends have not spoken the truth about God (Job 42:7). The divine speeches begin with a question:
 
 > Where were you when I laid the foundations of the earth? Tell Me, if you have understanding.
 >
@@ -78,13 +78,13 @@ Readers have taken Job in different ways: as a challenge to the doctrine that su
 
 ### Ecclesiastes
 
-Ecclesiastes presents the words of "the Teacher" (in Hebrew, *Qohelet*), who is identified in the opening verse as a son of David, king in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), and who has traditionally been taken to be Solomon. Many modern scholars consider the book to be later and anonymous, written in a form of Hebrew that they date after the exile (the [Babylonian exile](https://en.wikipedia.org/wiki/Babylonian_captivity "Babylonian exile on Wikipedia") of the sixth century BC), and treat the royal identity as a literary device. The book's repeated word is *hebel*, which means breath or vapor, and which the BSB translates as "futility":
+Ecclesiastes presents the words of "the Teacher" (in Hebrew, *Qohelet*), who is identified in the opening verse as a son of David, king in [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), and who has traditionally been taken to be Solomon. Many modern scholars consider the book to be later and anonymous, and treat the royal identity as a literary device. The date is uncertain; some place it in the third century BC.[^hahn-catholic-dict] The book's repeated word is *hebel*, which means breath or vapor, and which the BSB translates as "futility":
 
 > “Futility of futilities,” says the Teacher, “futility of futilities! Everything is futile!”
 >
 > Ecclesiastes 1:2 (BSB)
 
-The Teacher examines wealth, pleasure, work, and wisdom itself, and finds that none of them can secure what a person hopes for, since death comes to the wise and to the foolish alike. He also recommends enjoying food, work, and companionship as gifts of God. Readers have disagreed about how the book fits together. Some take the Teacher's questioning as the book's own message, others take the closing verses, which urge the fear of God and the keeping of his commandments, as the editor's conclusion that frames the rest, and others read the whole book as one voice that holds doubt and faith together.
+The Teacher examines wealth, pleasure, work, and wisdom itself, and finds that none of them can secure what a person hopes for, since death comes to the wise and to the foolish alike. He also recommends enjoying food, work, and companionship as gifts of God. Readers have disagreed about how the book fits together. Some critics have seen several authors, with later ones balancing the pessimism of the first. Many recent scholars read the whole book as the work of one author, who holds doubt and faith together on purpose. The closing verses urge the fear of God and the keeping of his commandments.[^hahn-catholic-dict]
 
 ### The Song of Songs
 
@@ -96,7 +96,7 @@ Lamentations is a set of five poems, four of them acrostics, that mourn the dest
 
 ## Historical Context
 
-The poetry and wisdom books come from many periods. Some psalms, such as those in praise of the king, probably come from the time of the monarchy, and others, such as the lament by the rivers of Babylon ([Psalm 137](https://en.wikipedia.org/wiki/Psalm_137 "Psalm 137 on Wikipedia")), come from the exile. Proverbs has a core that is probably older than the rest, and the book reached its present form after the exile. Ecclesiastes and probably Song of Songs are generally dated by critical scholars to the [Persian](https://en.wikipedia.org/wiki/Achaemenid_Empire "Persian on Wikipedia") or Hellenistic periods, while traditional readers hold to a Solomonic origin. Job cannot be dated with certainty. These dates are the judgment of scholars, and the books themselves give little help in fixing them.
+The poetry and wisdom books come from many periods. Some psalms, such as those in praise of the king, probably come from the time of the monarchy, and others, such as the lament by the rivers of Babylon ([Psalm 137](https://en.wikipedia.org/wiki/Psalm_137 "Psalm 137 on Wikipedia")), come from the exile. Most of Proverbs is probably older than the exile (the [Babylonian exile](https://en.wikipedia.org/wiki/Babylonian_captivity "Babylonian exile on Wikipedia") of the sixth century BC), though its final editing may have come afterwards.[^hahn-catholic-dict] Ecclesiastes and probably Song of Songs are dated by many critical scholars to the centuries after the exile, while traditional readers hold to a Solomonic origin. Job cannot be dated with certainty.[^hahn-catholic-dict] These dates are the judgment of scholars, and the books themselves give little help in fixing them.
 
 In the Jewish tradition the books belong to the Writings, and several have a place in the liturgy: Psalms in daily and festival prayer,[^je-psalms] and five short books, the Song of Songs, [Ruth](https://en.wikipedia.org/wiki/Book_of_Ruth "Ruth on Wikipedia"), Lamentations, Ecclesiastes, and [Esther](https://en.wikipedia.org/wiki/Book_of_Esther "Esther on Wikipedia"), read on festivals and fast days as the *Megillot* (scrolls), a practice that, apart from Esther, took shape after the Talmudic period.[^je-megillot] Rabbinic sources record discussion about whether certain books, including Ecclesiastes and the Song of Songs, should be counted as Scripture, and the discussion ended in their acceptance.[^je-canon]
 
@@ -148,6 +148,9 @@ Readers agree that these books are written largely in poetry built on paired lin
 - Lowth, Robert. [*Lectures on the Sacred Poetry of the Hebrews*](https://archive.org/details/lecturesonsacred00lowtrich). 1829 English edition, Internet Archive.
 - Berlin, Adele. *Lamentations: A Commentary*. Louisville: Westminster John Knox Press, 2004.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Goldingay, John. *Psalms, Volume 1: Psalms 1-41*. Baker Commentary on the Old Testament Wisdom and Psalms. Grand Rapids: Baker Academic, 2006.
+- Longman, Tremper, III. *Psalms: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Nottingham: Inter-Varsity Press, 2014.
+- Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 
 **Reference and reading**
 
@@ -178,3 +181,6 @@ Readers agree that these books are written largely in poetry built on paired lin
 [^sbjt-psalter-shape]: Bradley L. Baugham. [*Hearing the Canonical Voice of the Psalter*](https://cf.sbts.edu/equip/uploads/2022/07/SBJT-25.3-Baugham-Hearing-the-Canonical-Voice-of-the-Psalter.pdf).
 [^yale-psalm-book-hymnal]: Yale Divinity Library. [*From Psalm Book to Hymnal*](https://divinity-adhoc.library.yale.edu/Exhibits/hymnexh.htm).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^goldingay-psalms]: Goldingay, John. *Psalms, Volume 1: Psalms 1-41*. Baker Commentary on the Old Testament Wisdom and Psalms. Grand Rapids: Baker Academic, 2006.
+[^longman-psalms]: Longman, Tremper, III. *Psalms: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Nottingham: Inter-Varsity Press, 2014.
+[^hahn-catholic-dict]: Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.

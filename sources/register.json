@@ -8837,5 +8837,43 @@
 		"url": "https://www.oikoumene.org/about-the-wcc/history",
 		"expect": "1948",
 		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "collins-hb-prophecy",
+		"kind": "book",
+		"who": "Collins, John J.",
+		"title": "Introduction to the Hebrew Bible: Prophecy",
+		"publisher": "Fortress Press",
+		"year": "2018",
+		"isbn": "9781506446455",
+		"edition": "3rd ed.",
+		"note": "The volume on prophecy from the third edition. Searched and read in part 2026-12-23 (general introduction, Amos, Hosea, Jeremiah, Ezekiel, Jonah, the Twelve)."
+	},
+	{
+		"id": "je-yezer",
+		"kind": "online",
+		"who": "Jewish Encyclopedia",
+		"title": "Yeẓer ha-Ra (The Jewish Encyclopedia, 1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/15083-yezer-ha-ra",
+		"expect": "Evil inclination",
+		"note": "Public-domain encyclopedia. Read 2026-12-23."
+	},
+	{
+		"id": "je-haftarah",
+		"kind": "online",
+		"who": "Jewish Encyclopedia",
+		"title": "Haftarah (The Jewish Encyclopedia, 1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/7017-haftarah",
+		"expect": "Prophets",
+		"note": "Public-domain encyclopedia. Opening read 2026-12-23."
+	},
+	{
+		"id": "augustine-trinity-5",
+		"kind": "online",
+		"who": "Augustine of Hippo",
+		"title": "On the Trinity, Book V (New Advent)",
+		"url": "https://www.newadvent.org/fathers/130105.htm",
+		"expect": "unspoken",
+		"note": "Public-domain translation. Chapter 9 read 2026-12-23."
 	}
 ]

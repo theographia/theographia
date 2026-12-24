@@ -309,6 +309,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | kemeny-church-state | Kemeny, P. C. | *Church, State and Public Justice: Five Views* | IVP Academic | 2007 | 9780830827961 | In Jonathan's Calibre library (epub). Ronald Sider's chapter read in part. Read 2026-12-23. |
 | weinandy-suffer | Weinandy, Thomas G. | *Does God Suffer?* | University of Notre Dame Press | 2000 | 9780268008901 | In Jonathan's Calibre library (epub). Section on Nestorius and the communication of idioms read. Read 2026-12-23. |
 | sanders-judaism | Sanders, E. P. | *Judaism: Practice and Belief, 63 BCE-66 CE* | Augsburg Fortress | 2016 | 9781506406107 | In Jonathan's Calibre library (epub). The book says Fortress Press; the catalog gives the parent company. Passages on hopes for a messiah read. Read 2026-12-23. |
+| collins-hb-prophecy | Collins, John J. | *Introduction to the Hebrew Bible: Prophecy*, 3rd ed. | Fortress Press | 2018 | 9781506446455 | The volume on prophecy from the third edition. Searched and read in part 2026-12-23 (general introduction, Amos, Hosea, Jeremiah, Ezekiel, Jonah, the Twelve). |
 
 ## Online texts and documents
 
@@ -980,3 +981,6 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | mwc-assembly-news | Mennonite World Conference | Assembly News #1 | https://mwc-cmm.org/en/resources/assembly-news-1/ | Read for the first gathering of 1925. The site refuses scripts. Read 2026-12-23. |
 | voss-ubs5 | Voss, Florian | The Fifth Edition of the UBS Greek New Testament (The Bible Translator 65.2, 2014) | https://translation.bible/wp-content/uploads/2024/07/voss-2014-the-fifth-edition-of-the-ubs-greek-new-testament.pdf | PDF, read in part. Read 2026-12-23. |
 | wcc-history | World Council of Churches | History (World Council of Churches) | https://www.oikoumene.org/about-the-wcc/history | Read. Read 2026-12-23. |
+| je-yezer | Jewish Encyclopedia | Yeẓer ha-Ra (The Jewish Encyclopedia, 1906) | https://www.jewishencyclopedia.com/articles/15083-yezer-ha-ra | Public-domain encyclopedia. Read 2026-12-23. |
+| je-haftarah | Jewish Encyclopedia | Haftarah (The Jewish Encyclopedia, 1906) | https://www.jewishencyclopedia.com/articles/7017-haftarah | Public-domain encyclopedia. Opening read 2026-12-23. |
+| augustine-trinity-5 | Augustine of Hippo | On the Trinity, Book V (New Advent) | https://www.newadvent.org/fathers/130105.htm | Public-domain translation. Chapter 9 read 2026-12-23. |
