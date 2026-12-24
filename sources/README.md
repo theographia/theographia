@@ -1052,6 +1052,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | socrates-6 | Socrates Scholasticus | Church History, book 6 (New Advent) | https://www.newadvent.org/fathers/26016.htm | Read 2026-12-24. |
 | chrysostom-matthew-50 | John Chrysostom | Homily 50 on Matthew (New Advent) | https://www.newadvent.org/fathers/200150.htm | Read 2026-12-24. |
 | chrysostom-acts-29 | John Chrysostom | Homily 29 on the Acts of the Apostles (New Advent) | https://www.newadvent.org/fathers/210129.htm | Read 2026-12-24. |
+| schaff-hcc3-chrysostom | Schaff, Philip | History of the Christian Church, vol. 3: John Chrysostom (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xiii.x.html | Public-domain nineteenth-century history, dated. Section read 2026-12-24 in the owner's library copy; key wording checked on the CCEL page. |
+| chrysostom-lazarus-2 | John Chrysostom | Four Discourses on Lazarus, discourse 2 (trans. F. Allen, 1869) | https://www.ccel.org/ccel/pearse/morefathers/files/chrysostom_four_discourses_02_discourse2.htm | Read 2026-12-24. |
+| chrysostom-ephesians-20 | John Chrysostom | Homily 20 on Ephesians (New Advent) | https://www.newadvent.org/fathers/230120.htm | Read 2026-12-24. |
 | chrysostom-priesthood | John Chrysostom | On the Priesthood, book 5 (New Advent) | https://www.newadvent.org/fathers/19225.htm | Read 2026-12-24. |
 | royal-king-faith | The Royal Family | The King and faith | https://www.royal.uk/the-king-and-faith | Read 2026-12-24. |
 | church-lords-spiritual | The Church of England in Parliament | Lords Spiritual | https://churchinparliament.org/about-the-lords-spiritual/ | Read 2026-12-24. |
