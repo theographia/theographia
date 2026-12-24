@@ -9889,5 +9889,65 @@
 		"match": [
 			"Martyrs of Palestine"
 		]
+	},
+	{
+		"term": "Inner Light",
+		"definition": "The Quaker name for the work of Christ in every person, which shows what is wrong and leads toward God. It is also called the Inward Light.",
+		"article": "Quakers (Religious Society of Friends)",
+		"match": [
+			"Inner Light",
+			"Inward Light"
+		]
+	},
+	{
+		"term": "Yearly meeting",
+		"definition": "A regional or national body of Quakers that meets once a year, and the widest level of authority in the Society of Friends.",
+		"article": "Quakers (Religious Society of Friends)",
+		"match": [
+			"yearly meeting",
+			"yearly meetings"
+		]
+	},
+	{
+		"term": "Unprogrammed worship",
+		"definition": "Quaker worship in silence, with no planned order and no pastor. Anyone may speak if the Spirit moves them.",
+		"article": "Quakers (Religious Society of Friends)",
+		"match": [
+			"unprogrammed"
+		]
+	},
+	{
+		"term": "Programmed worship",
+		"definition": "Quaker worship with a planned order, usually including songs, Bible readings and a sermon by a pastor.",
+		"article": "Quakers (Religious Society of Friends)",
+		"match": [
+			"programmed"
+		]
+	},
+	{
+		"term": "Variata",
+		"definition": "The altered Latin edition of the Augsburg Confession that Philip Melanchthon published in 1540. It changed the wording on the Lord's Supper.",
+		"article": "Augsburg Confession",
+		"match": [
+			"Variata"
+		]
+	},
+	{
+		"term": "Confutation",
+		"definition": "The Catholic answer to the Augsburg Confession, read before Charles V on 3 August 1530.",
+		"article": "Augsburg Confession",
+		"match": [
+			"Confutation",
+			"Confutatio"
+		]
+	},
+	{
+		"term": "Both kinds",
+		"definition": "Receiving both the bread and the cup in communion. In the late medieval West lay people were given only the bread.",
+		"article": "Augsburg Confession",
+		"match": [
+			"both kinds",
+			"Both kinds"
+		]
 	}
 ]

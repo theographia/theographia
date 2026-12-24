@@ -1027,5 +1027,26 @@
 		"credit": "Jan Luyken; Rijksmuseum",
 		"license": "Public domain",
 		"source": "https://data.rijksmuseum.nl/200225036"
+	},
+	"THG-0628": {
+		"file": "thg-0628.jpg",
+		"caption": "Athanasius and Cyril of Alexandria, from the Menologion of Basil II, a Byzantine book of saints made about 985.",
+		"credit": "Vatican Library, via Wikimedia Commons (public domain)",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Athanasius_and_Cyril_of_Alexandria_(Menologion_of_Basil_II).jpg"
+	},
+	"THG-0033": {
+		"file": "thg-0033.jpg",
+		"caption": "An old print of the reading of the Augsburg Confession before Charles V in 1530.",
+		"credit": "Wikimedia Commons (public domain)",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Augsburger-Reichstag.jpg"
+	},
+	"THG-0544": {
+		"file": "thg-0544.jpg",
+		"caption": "A Quaker meeting, painted by an unknown British artist about 1790.",
+		"credit": "Museum of Fine Arts, Boston, via Wikimedia Commons (public domain)",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Painting_of_a_Quaker_Meeting.jpg"
 	}
 }

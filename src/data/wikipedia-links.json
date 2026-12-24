@@ -2357,7 +2357,7 @@
  "Habsburg": {
   "title": "House of Habsburg",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-24"
  },
  "Haddington": {
   "title": "Haddington",
@@ -7543,7 +7543,8 @@
   "priority": 1,
   "by_article": {
    "arian-controversy": "Socrates of Constantinople",
-   "nestorius": "Socrates of Constantinople"
+   "nestorius": "Socrates of Constantinople",
+   "cyril-of-alexandria": "Socrates of Constantinople"
   },
   "checked": "2026-12-23"
  },
@@ -10317,7 +10318,7 @@
  "Novatianist": {
   "title": "Novatianism",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-24"
  },
  "Licinius": {
   "title": "Licinius",
@@ -10821,5 +10822,140 @@
   "title": "John Cassian",
   "priority": 1,
   "checked": "2026-12-23"
+ },
+ "George Fox": {
+  "title": "George Fox",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Robert Barclay": {
+  "title": "Robert Barclay",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "William Penn": {
+  "title": "William Penn",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "John Woolman": {
+  "title": "John Woolman",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Hypatia": {
+  "title": "Hypatia",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Kenya": {
+  "title": "Kenya",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Nuremberg": {
+  "title": "Nuremberg",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Coburg": {
+  "title": "Coburg",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Habsburgs": {
+  "title": "House of Habsburg",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Pendle Hill": {
+  "title": "Pendle Hill",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Nobel Peace Prize": {
+  "title": "Nobel Peace Prize",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Margaret Fell": {
+  "title": "Margaret Fell",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Mary Dyer": {
+  "title": "Mary Dyer",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Elias Hicks": {
+  "title": "Elias Hicks",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Theophilus of Alexandria": {
+  "title": "Theophilus I of Alexandria",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "American Friends Service Committee": {
+  "title": "American Friends Service Committee",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Swarthmoor Hall": {
+  "title": "Swarthmoor Hall",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Synod of the Oak": {
+  "title": "Synod of the Oak",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Friends General Conference": {
+  "title": "Friends General Conference",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Friends United Meeting": {
+  "title": "Friends United Meeting",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Evangelical Friends Church International": {
+  "title": "Evangelical Friends Church International",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Friends World Committee for Consultation": {
+  "title": "Friends World Committee for Consultation",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Seekers": {
+  "title": "Seekers",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Elector John": {
+  "title": "John, Elector of Saxony",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Orestes": {
+  "title": "Orestes (prefect of Egypt)",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Reutlingen": {
+  "title": "Reutlingen",
+  "priority": 1,
+  "checked": "2026-12-24"
+ },
+ "Schwabach Articles": {
+  "title": "Articles of Schwabach",
+  "priority": 1,
+  "checked": "2026-12-24"
  }
 }
