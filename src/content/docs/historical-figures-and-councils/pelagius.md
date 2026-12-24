@@ -8,7 +8,7 @@ id: "THG-0627"
 
 "Give what You command, and command what You will."[^augustine-confessions-10] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) wrote that prayer in his *Confessions*. When Pelagius heard it he was upset. If [God](/systematic-theology/doctrine-of-god/) must supply the obedience that he demands, Pelagius thought, then people are puppets, and nobody can be blamed for anything.[^kelly-ecd]
 
-Pelagius was a Christian teacher from [Britain](https://en.wikipedia.org/wiki/Roman_Britain "Roman Britain on Wikipedia") who worked in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") around the year 400. He taught that God has made human beings able to choose good, that Adam's [sin](/systematic-theology/sin/) did not ruin that ability, and that a Christian who tries can live without sin. Church councils in Africa condemned these ideas, and the bishop of Rome joined them in 418. The teaching linked to his name is called Pelagianism.[^odcc][^ndt-davie]
+Pelagius was a Christian teacher from [Britain](https://en.wikipedia.org/wiki/Roman_Britain "Roman Britain on Wikipedia") who worked in [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") around the year 400. He taught that God has made human beings able to choose good, that Adam's [sin](/systematic-theology/sin/) did not ruin that ability, and that a Christian who tries can live without sin. Church councils in Africa condemned these ideas. One pope agreed with them, the next reopened the case, and in 418 he condemned Pelagius too. The teaching linked to his name is called Pelagianism.[^odcc][^ndt-davie]
 
 This article describes his life, his teaching, his trials and his later reputation. It builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/).
 
@@ -16,7 +16,7 @@ This article describes his life, his teaching, his trials and his later reputati
 
 ### Life
 
-**A teacher in Rome.** Little is known of his early life. His enemies called him a monk, but it is not certain that he ever was one.[^kelly-ecd] He was a layman, he lived strictly, and he gave spiritual advice to well-born Christians in Rome.[^ndt-davie] [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/Diarmaid_MacCulloch "Diarmaid MacCulloch on Wikipedia") explains the need he met. [Christianity](/church-history/history-of-christianity/) had become respectable, and rich families were joining [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Pelagius asked whether their lives had really changed.[^macculloch-history]
+**A teacher in Rome.** Little is known of his early life. He was often called a monk, but it is not certain that he ever was one.[^kelly-ecd] He was a layman, he lived strictly, and he gave spiritual advice to well-born Christians in Rome.[^ndt-davie] [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/Diarmaid_MacCulloch "Diarmaid MacCulloch on Wikipedia") explains the need he met. [Christianity](/church-history/history-of-christianity/) had become respectable, and rich families were joining [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/). Pelagius asked whether their lives had really changed.[^macculloch-history]
 
 **Flight.** In 409 or 410, as the [Goths](https://en.wikipedia.org/wiki/Goths "Goths on Wikipedia") threatened Rome, he left [Italy](https://en.wikipedia.org/wiki/Italy "Italy on Wikipedia") with his follower Caelestius. They went to [Africa](https://en.wikipedia.org/wiki/Africa "Africa on Wikipedia"). Pelagius soon moved on to [Palestine](https://en.wikipedia.org/wiki/Palestine_%28region%29 "Palestine on Wikipedia").[^odcc]
 
@@ -24,7 +24,7 @@ This article describes his life, his teaching, his trials and his later reputati
 
 ### His writings
 
-Because he was condemned, much of what he wrote was lost, or was copied under other people's names. Three works are certainly his: a commentary on the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), a letter to a young noblewoman named Demetrias, and a statement of faith sent to the pope. The commentary came down to later readers in altered versions, one of them under the name of [Jerome](/historical-figures-and-councils/jerome/).[^odcc] Other works, such as *On Nature*, are known mainly from what Augustine quotes in order to answer them.[^chc2]
+Because he was condemned, much of what he wrote was lost, or was copied under other people's names. Three works are certainly his: a commentary on the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/), a letter to a young noblewoman named Demetrias, and a statement of faith sent to the pope. The commentary came down to later readers in altered versions, one of them under the name of [Jerome](/historical-figures-and-councils/jerome/).[^odcc] Another work, *On Nature*, so troubled Augustine that he wrote *Nature and Grace* to answer it.[^chc2]
 
 ### What he taught
 
@@ -52,7 +52,7 @@ So "Pelagian" can mean what Pelagius taught, what his friends taught, or what th
 
 ### Augustine's answer
 
-Augustine taught that the whole human race fell in Adam. People still choose, but without grace they do not choose God. Grace must come first, from inside, and heal the will before it can love what is right.[^mcgrath-historical-theology] He used the phrase "lump of sin" for the human race, a mass that cannot move itself toward [salvation](/systematic-theology/salvation-soteriology/).[^kelly-ecd]
+Augustine taught that the whole human race fell in Adam. People still choose, but without grace they do not choose God. Grace must come first, and it must heal the will before a person can turn to God.[^mcgrath-historical-theology] He used the phrase "lump of sin" for the human race, a mass that cannot move itself toward [salvation](/systematic-theology/salvation-soteriology/).[^kelly-ecd]
 
 The argument drove Augustine further. By the end he taught that God chose, before time began, those who would be saved.[^macculloch-history] See [Grace](/systematic-theology/grace/) and [Election and Predestination](/systematic-theology/election-and-predestination/).
 
@@ -109,7 +109,7 @@ Other texts to compare include Leviticus 19:2; Psalm 51:5; Ezekiel 18:20; Ezekie
 
 **Catholics.** The Catechism says that Pelagius thought a person could lead a good life by free will without needing God's grace, and that he reduced Adam's fault to a bad example.[^ccc-fall] Pope Francis warned in 2018 of a new Pelagianism among Christians who trust in their own strength and feel better than others.[^gaudete-exsultate]
 
-**Eastern Orthodox.** Kallistos Ware notes that the West has discussed these questions in its own way ever since Augustine. He uses the word *synergy*, "working together," for the way God's grace and human freedom meet. The two are not equal, he says, and what God does matters far more. Without God's help, he adds, full fellowship with God is impossible.[^ware-orthodox]
+**Eastern Orthodox.** Kallistos Ware notes that the West has discussed these questions in its own way ever since Augustine. He uses the word *synergy*, "working together," for the way God's grace and human freedom meet. The two are not equal, he says, and what God does matters far more. Ware says that most Orthodox theologians do not accept inherited guilt, though they do believe that all people inherit a weakened and mortal nature. Without God's help, he adds, full fellowship with God is impossible.[^ware-orthodox]
 
 **Protestants.** The Reformers sided with Augustine. [Luther](/historical-figures-and-councils/martin-luther/) told Erasmus that his view was worse than that of the Pelagians, since they at least asked for great efforts, while Erasmus sold grace for almost nothing.[^allison-historical] The Church of England's Articles say that original sin does not consist in copying Adam, "as the Pelagians do vainly talk."[^articles-1801] Followers of Arminius are sometimes called Pelagians by their critics. But Arminius himself taught that fallen people cannot think, will or do what is truly good by themselves, and that grace must come first.[^allison-historical] One dictionary suggests that revival preachers such as Charles Finney stood closer to Pelagius than Arminius did.[^dyrness-gdt]
 
