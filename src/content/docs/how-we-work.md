@@ -1,42 +1,40 @@
 ---
 title: How we work
-description: How Theographia articles are written, checked, and sourced, and what has not yet been verified.
+description: How Theographia articles are organized, how they are drafted with AI from real sources, and the care taken to make them accurate.
 tableOfContents: false
 ---
 
-Theographia is a scholarly Christian encyclopedia written for scholars and general readers alike. This page says plainly how its articles are made, so that readers can judge them.
+Theographia is a Christian encyclopedia for scholars and general readers alike. It covers the Bible, theology, church history, people and councils, apologetics and philosophy, and the many traditions of the Christian church.
 
-## Who writes the articles
+## How the articles are set up
 
-Every article is drafted by an AI model (Claude, made by Anthropic) working for the site's owner, Jonathan McGill. The articles follow a fixed outline: a quick summary, a topic-specific main section, historical context, key Scripture references, related articles, and a selected bibliography. Titles and article numbers come from a planned index of 755 articles and do not change.
+Every article follows the same general pattern, so that you can find your way around quickly:
 
-## How each article is checked
+- **Quick Summary:** the main points in a few sentences.
+- **The main article:** the central ideas, followed by the historical context.
+- **Key Scripture References:** the Bible passages that matter most for the topic.
+- **Where Things Stand:** what is widely agreed and what is still debated.
+- **Related Articles and Selected Bibliography:** where to read more.
 
-Each article goes through these steps before it is published:
+Small numbers in the text lead to notes that name the sources. Words with a pop-up definition come from the [Glossary](/glossary/). A link with a small arrow (↗) leaves this site for a Wikipedia article on a background topic, such as a city or a ruler. Those links are there for convenience and are not used as sources.
 
-1. **Identity check.** The title, number, and category match the index.
-2. **Research from named sources.** Articles cite only works from the site's source register. Each work in the register was checked once for author, title, publisher, year, and a stable address where one exists.
-3. **Drafting.** Traditions are presented in their own terms. What a tradition teaches is kept apart from what historians can show.
-4. **Review.** A second pass looks for errors in claims, dates, attributions, quotations, cross-references, and fairness. This review is done by AI, not by an independent human scholar.
-5. **Build and automatic checks.** Links and the source register are checked by script.
+## How the articles are written
 
-## How to read an article
+The articles are drafted with AI (Claude, made by Anthropic), under the direction of the site's owner, Jonathan McGill. The AI is not left to write from memory alone. It is given real resources to work from, including:
 
-These points apply to every article, so the articles do not repeat them.
+- standard reference works, such as theological and Bible dictionaries;
+- books by recognized scholars from many Christian traditions;
+- the writings of the church fathers, the Reformers, and other historic authors;
+- creeds, confessions, and church documents, from official or trusted sources where possible.
 
-- **Fairness.** Each tradition is described in its own terms, and what a tradition teaches is kept apart from what historians can show.
-- **Bibliography.** The works listed are those the article's general outline draws on. Chapter and page references are not given.
-- **Links to Wikipedia.** A link with a small arrow (↗) leaves this site for a Wikipedia article on a background topic, such as a city or a ruler. It is there for convenience. Theographia does not check those pages and does not use them as sources.
-- **Related articles.** A linked title is published. A title without a link is planned.
+Bible quotations come from the Berean Standard Bible (BSB), a public-domain translation, and are copied from its text.
 
-## Scripture
+## Accuracy and fairness
 
-Bible quotations come only from the Berean Standard Bible (BSB), a public-domain translation, copied exactly from a Bible text service and labeled "(BSB)". They are never quoted from memory.
+We make a genuine effort to get things right. Sources are opened and read before they are cited. After drafting, each article goes through an AI review that looks for errors in facts, dates, quotations, and sources, and published articles are corrected and improved as better sources are found.
 
-## What is not yet verified
+We also try to be fair. Each tradition is described in its own terms, and what a tradition teaches is kept apart from what historians can show. Where Christians or scholars disagree, the articles aim to say so.
 
-- **No article has had independent human review.** The review described above is done by AI.
-- **Notes cite whole works.** Numbered notes point to a work, not to a page. They have not been checked against the books page by page.
-- **Unverified claims are listed.** Each batch of articles is published with a list of claims or sources that could not be checked. Claims with no verified source are softened or removed.
+## Found a mistake?
 
-If you find a mistake, please [email jmcgill56@gmail.com](mailto:jmcgill56@gmail.com?subject=Theographia%20error%20report) with the article title and what is wrong. It will be corrected, and the article's note will say what changed.
+Even careful work can contain errors. If you find one, please [email us](mailto:jmcgill56@gmail.com?subject=Theographia%20error%20report) with the article title and what is wrong, and it will be corrected.
