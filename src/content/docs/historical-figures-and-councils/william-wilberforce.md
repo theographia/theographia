@@ -48,12 +48,12 @@ His legislative record is also open to criticism. He introduced abolition bills 
 
 ### Assessments and disputed questions
 
-Evangelical Anglicans and many British Christians honor Wilberforce as a model of faith applied to public life. Historians generally agree that he was a central figure in the abolition of the British slave trade and a significant force in the later campaign against slavery, while insisting that he was one leader among many. His reputation has also become a subject of debate about race, empire, and the uses of national heroes. The disputed questions include:
+Evangelical Anglicans and many British Christians honor Wilberforce as a model of faith applied to public life. The historian [John Coffey](https://en.wikipedia.org/wiki/John_Coffey_%28historian%29 "John Coffey on Wikipedia") treats him as central to the abolition of the British slave trade, while stressing that the campaign was not the work of one man.[^coffey-slave-trade] His reputation has also become a subject of debate about race, empire, and the uses of national heroes. The disputed questions include:
 
-1. **How much credit should he receive?** He was the parliamentary leader for decades, but the movement depended on Quakers, Clarkson, women, Black abolitionists, and enslaved people who resisted bondage. His fame has sometimes obscured their work.
+1. **How much credit should he receive?** He was the parliamentary leader for decades, but the movement depended on Quakers, Clarkson, women, Black abolitionists, and enslaved people who resisted bondage.[^coffey-slave-trade] His fame has sometimes obscured their work.
 2. **Was gradualism prudence or complicity?** Wilberforce and his allies accepted gradual steps because they believed immediate abolition could not pass. Critics argue that gradualism delayed freedom and accepted compensation for owners and apprenticeship for the enslaved.
-3. **Does his domestic conservatism undermine his achievement?** He opposed many reforms that would have helped working people in Britain, and he distrusted democratic pressure. Defenders see a man of his class and time whose moral courage on slavery was real; critics see a selective reformer.
-4. **What role did his faith play?** His evangelical conversion gave him a sense of vocation and perseverance, but Christians were divided over slavery, and his faith did not make him a radical in other areas.
+3. **Does his domestic conservatism undermine his achievement?** He was criticized for not helping the poor in Britain, he supported the Corn Laws, which raised the price of grain, and he approved the harsh laws that followed the Peterloo massacre,[^hull-wilberforce] and he distrusted democratic pressure. Defenders see a man of his class and time whose moral courage on slavery was real; critics see a selective reformer.
+4. **What role did his faith play?** His evangelical conversion gave him a sense of vocation and perseverance, but Christians, especially in America, were divided over slavery,[^coffey-slave-trade] and his faith did not make him a radical in other areas.
 
 ## Historical Context
 

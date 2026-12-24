@@ -16,7 +16,7 @@ Together they preserve the thought and experience of [Jewish](https://en.wikiped
 
 Tobit is the story of a pious [Israelite](https://en.wikipedia.org/wiki/Israelites "Israelite on Wikipedia") of the tribe of Naphtali who lives in [Nineveh](https://en.wikipedia.org/wiki/Nineveh "Nineveh on Wikipedia") after the northern kingdom has been taken into exile by [Assyria](https://en.wikipedia.org/wiki/Assyria "Assyria on Wikipedia"). He gives alms and buries the dead, and he is blinded by an accident. Meanwhile a young woman in Media named Sarah has lost seven husbands, each killed on the wedding night by a demon. Tobit sends his son Tobias to a distant city to recover some money, and Tobias is accompanied by a companion who is the angel [Raphael](https://en.wikipedia.org/wiki/Raphael_%28archangel%29 "Raphael on Wikipedia") in disguise. On the journey, Tobias catches a fish whose heart, liver, and gall are later used to drive away the demon and to heal his father's eyes. Tobias marries Sarah, and the story ends with Tobit's thanksgiving prayer and a prediction of the restoration of [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia").[^wills-apocrypha]
 
-The book's themes are faithfulness to the law in exile, almsgiving, marriage and family, and the care of God, who works through an angel. It was written probably in the third or second century BC, in [Aramaic](https://en.wikipedia.org/wiki/Aramaic "Aramaic on Wikipedia") or [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia"), and fragments in both languages were found among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/). Many scholars regard Tobit as a work of edifying fiction, since it has historical and geographical features that do not fit the period it describes, while other readers accept it as history with some errors of detail. It has been cherished in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and its blessing of marriage has made it a favorite reading at weddings in some traditions.
+The book's themes are faithfulness to the law in exile, almsgiving, marriage and family, and the care of God, who works through an angel. It was written probably in the third or second century BC, in [Aramaic](https://en.wikipedia.org/wiki/Aramaic "Aramaic on Wikipedia") or [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia"), and fragments in both languages were found among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/).[^wills-apocrypha] Many scholars regard Tobit as a work of edifying fiction, since it has historical and geographical features that do not fit the period it describes,[^desilva-apocrypha] while other readers accept it as history with some errors of detail. It has been cherished in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), and its blessing of marriage has made it a favorite reading at weddings in some traditions.
 
 ### Judith
 
@@ -36,7 +36,7 @@ The way the book speaks of wisdom in chapter 7, as a radiance from God and an im
 >
 > Hebrews 1:3 (BSB)
 
-Whether the author of Hebrews knew the Wisdom of Solomon, or drew from the same stream of Jewish thought, is a question on which scholars differ.
+D. A. deSilva holds that the author of Hebrews drew on the Wisdom of Solomon.[^desilva-apocrypha] Lawrence Wills cautions that such parallels in the New Testament may come from a shared culture and not from direct borrowing.[^wills-apocrypha]
 
 ### Sirach
 
@@ -48,7 +48,7 @@ The book is a collection of advice on family life, friendship, money, speech, th
 >
 > Proverbs 1:7 (BSB)
 
-A well-known poem in chapter 24 identifies the wisdom that comes forth from God with the [Torah](/biblical-studies/pentateuch-torah/), the law of [Moses](/historical-figures-and-councils/moses/). Near its end comes a long praise of famous men (chapters 44 to 50) from Enoch to the high priest Simon, followed by a closing prayer and a poem on the search for wisdom (chapter 51). Sirach is not part of the Hebrew Bible, but the rabbis knew and sometimes quoted it. In the church it has been used for centuries as a source of moral teaching.
+A well-known poem in chapter 24 identifies the wisdom that comes forth from God with the [Torah](/biblical-studies/pentateuch-torah/), the law of [Moses](/historical-figures-and-councils/moses/). Near its end comes a long praise of famous men (chapters 44 to 50) from Enoch to the high priest Simon, followed by a closing prayer and a poem on the search for wisdom (chapter 51). Sirach is not part of the Hebrew Bible, but the rabbis knew and sometimes quoted it.[^desilva-apocrypha] In the church it has been used for centuries as a source of moral teaching.
 
 ### Baruch and the Letter of Jeremiah
 
@@ -80,7 +80,7 @@ The verse does not name its source, and traditions differ about whether it is an
 
 ### Further books in Orthodox Bibles
 
-The Orthodox churches also receive some writings that the Catholic Church does not list as canonical, with variations from one church to another. **1 Esdras** is a Greek version of the end of 2 Chronicles, most of [Ezra](https://en.wikipedia.org/wiki/Book_of_Ezra "Ezra on Wikipedia"), and part of [Nehemiah](https://en.wikipedia.org/wiki/Book_of_Nehemiah "Nehemiah on Wikipedia"), with a story of a contest among three royal guards, and it is placed in an appendix in the [Latin Vulgate](https://en.wikipedia.org/wiki/Vulgate "Latin Vulgate on Wikipedia"). **3 Maccabees** tells of a threat to the Jews of Egypt under a [Ptolemaic](https://en.wikipedia.org/wiki/Ptolemaic_Kingdom "Ptolemaic on Wikipedia") king and of their rescue, and is a story of deliverance unrelated to the Maccabean revolt. **4 Maccabees**, printed in an appendix in some Greek Bibles, is a philosophical sermon about the power of reason over the passions, with the martyrs of 2 Maccabees as examples. The **[Prayer of Manasseh](https://en.wikipedia.org/wiki/Prayer_of_Manasseh "Prayer of Manasseh on Wikipedia")** is a penitential prayer of the wicked king whom the book of [Chronicles](https://en.wikipedia.org/wiki/Books_of_Chronicles "Chronicles on Wikipedia") says prayed in captivity (2 Chronicles 33:11 to 13), and **[Psalm 151](https://en.wikipedia.org/wiki/Psalm_151 "Psalm 151 on Wikipedia")** is an extra psalm in the Greek Psalter, a Hebrew form of which was found at Qumran. Another work, **2 Esdras**, an apocalypse written after the destruction of Jerusalem in AD 70, is found in the Latin appendix and in some Slavonic and Ethiopic Bibles.
+The Orthodox churches also receive some writings that the Catholic Church does not list as canonical, with variations from one church to another. **1 Esdras** is a Greek version of the end of 2 Chronicles, nearly all of [Ezra](https://en.wikipedia.org/wiki/Book_of_Ezra "Ezra on Wikipedia"), and part of [Nehemiah](https://en.wikipedia.org/wiki/Book_of_Nehemiah "Nehemiah on Wikipedia"), with a story of a contest among three royal guards, and it is placed in an appendix in the [Latin Vulgate](https://en.wikipedia.org/wiki/Vulgate "Latin Vulgate on Wikipedia").[^desilva-apocrypha] **3 Maccabees** tells of a threat to the Jews of Egypt under a [Ptolemaic](https://en.wikipedia.org/wiki/Ptolemaic_Kingdom "Ptolemaic on Wikipedia") king and of their rescue, and is a story of deliverance unrelated to the Maccabean revolt.[^desilva-apocrypha] **4 Maccabees**, printed in an appendix in some Greek Bibles, is a philosophical sermon about the power of reason over the passions, with the martyrs of 2 Maccabees as examples.[^desilva-apocrypha] The **[Prayer of Manasseh](https://en.wikipedia.org/wiki/Prayer_of_Manasseh "Prayer of Manasseh on Wikipedia")** is a penitential prayer of the wicked king whom the book of [Chronicles](https://en.wikipedia.org/wiki/Books_of_Chronicles "Chronicles on Wikipedia") says prayed in captivity (2 Chronicles 33:11 to 13),[^desilva-apocrypha] and **[Psalm 151](https://en.wikipedia.org/wiki/Psalm_151 "Psalm 151 on Wikipedia")** is an extra psalm in the Greek Psalter, a Hebrew form of which was found at Qumran.[^desilva-apocrypha] Another work, **2 Esdras**, an apocalypse written after the destruction of Jerusalem in AD 70, is found in the Latin appendix and in Slavonic Bibles.[^desilva-apocrypha]
 
 ## Historical Context
 
@@ -129,6 +129,7 @@ The books fall roughly into edifying stories, wisdom writings, additions to book
 - Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
+- deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. 2nd ed. Grand Rapids: Baker Academic, 2018.
 
 **Reference and background**
 
@@ -146,3 +147,4 @@ The books fall roughly into edifying stories, wisdom writings, additions to book
 [^bibleodyssey-daniel-additions]: HarperCollins Bible Dictionary (via Bible Odyssey). [*Daniel, Additions to*](https://www.bibleodyssey.org/dictionary/daniel-additions-to/).
 [^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. Doubleday, 1997.
 [^athanasius-letter39]: Athanasius of Alexandria. Festal Letter 39, for 367 (Nicene and Post-Nicene Fathers, 2nd series, vol. 4; Christian Classics Ethereal Library).
+[^desilva-apocrypha]: deSilva, David A. *Introducing the Apocrypha: Message, Context, and Significance*. 2nd ed. Grand Rapids: Baker Academic, 2018.

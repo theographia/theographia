@@ -52,7 +52,7 @@ Theologians commonly separate three things that can be confused.
 
 ### Models of inspiration
 
-The following labels are used in theological writing. They describe tendencies and are not the names of fixed schools, and the first two are mostly used by critics to mark out positions that they reject.
+The following labels are used in theological writing. They describe tendencies and are not the names of fixed schools, and most who hold the verbal view take care to distance themselves from the first of them.[^erickson-ct]
 
 - **Dictation or mechanical inspiration.** The authors were passive instruments, and God supplied the words as a secretary receives them. McGrath mentions [Philo of Alexandria](https://en.wikipedia.org/wiki/Philo "Philo of Alexandria on Wikipedia"), a [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") philosopher, as an example of a writer who described prophets as passive instruments.[^mcgrath-ct] Berkhof rejected this view as mechanical, and the [Chicago Statement](https://en.wikipedia.org/wiki/Chicago_Statement_on_Biblical_Inerrancy "Chicago Statement on Wikipedia") denies that God overrode the personalities of the writers, as described below.[^berkhof-st][^chicago-inerrancy]
 - **Dynamic inspiration.** God moves the authors and guides their thought, but the choice of words is theirs. Berkhof used the label "dynamical" for a view that reduces inspiration to a general illumination of the authors, like that of [Friedrich Schleiermacher](/historical-figures-and-councils/friedrich-schleiermacher/), and he rejected it.[^berkhof-st] Other writers use "dynamic" more neutrally for any view that places the [divine action](/apologetics-and-philosophy/miracles-and-divine-action/) in the authors' thoughts and purposes and not in each word.
@@ -71,8 +71,8 @@ The Chicago Statement on Biblical Inerrancy (1978) came from a consultation of m
 - Article VI affirms that inspiration applies to the whole of Scripture and all its parts, down to the very words of the original.
 - Article VII says that the mode of inspiration remains largely a mystery.
 - Article VIII says that God used the distinctive personalities and literary styles of the writers and denies that he overrode their personalities.
-- Article IX says that inspiration did not confer [omniscience](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/), but guaranteed true and trustworthy utterance on all matters the authors were moved to speak and write about.
-- Article X applies inspiration to the autographic text, that is, the autographs or the original manuscripts written by the authors. Copies and translations are the word of God to the extent that they faithfully represent the original.
+- Article IX says that inspiration did not confer [omniscience](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/), but that it did guarantee that the writers spoke truly on everything they were moved to say.[^chicago-inerrancy]
+- Article X applies inspiration to the autographic text, that is, the autographs or the original manuscripts written by the authors. Copies and translations are the word of God to the extent that they faithfully represent the original.[^chicago-inerrancy]
 
 Together these articles combine a verbal view, an organic account, and an open stance on the mode.
 
@@ -86,7 +86,7 @@ Most of the traditions that affirm inspiration also say what it does not mean. T
 
 ## Historical Context
 
-The New Testament does not give a theory, and the [early church](/church-history/early-christianity-first-third-centuries/) did not first develop one. Its Scripture was the Old Testament, read by Christians as pointing to Christ, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) gradually came to treat the apostolic writings as Scripture beside it. The questions about which books and about authority are treated in [Biblical Canon](/biblical-studies/biblical-canon/) and in [Scripture and Tradition](/systematic-theology/scripture-and-tradition/).
+The New Testament does not give a theory, and the [early church](/church-history/early-christianity-first-third-centuries/) did not first develop one. Its Scripture was the Old Testament, read by Christians as pointing to Christ, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) gradually came to treat the apostolic writings as Scripture beside it.[^mcdonald-canon] The questions about which books and about authority are treated in [Biblical Canon](/biblical-studies/biblical-canon/) and in [Scripture and Tradition](/systematic-theology/scripture-and-tradition/).
 
 Detailed accounts of the mode of inspiration came later. At the Reformation, the Reformers appealed to Scripture as an authority above the church's teaching, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) (1546) responded by receiving the books of the Old and New Testaments, including the deuterocanonical books (books that Protestant churches place outside the canon), together with unwritten traditions, with equal reverence.[^schaff-creeds2-trent] The Westminster Confession (1646-47) and the Church of England's [Articles of Religion](/systematic-theology/thirty-nine-articles-of-religion/) (1571) state the Reformed and Anglican doctrine of Scripture, and they are concerned more with its authority than with the manner of its composition.[^westminster-confession-ccel][^cofe-articles-religion]
 
@@ -130,6 +130,8 @@ Christian traditions agree that the Bible is a human book and also God's word, a
 - Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (1965).
 - International Council on Biblical Inerrancy. [The Chicago Statement on Biblical Inerrancy](https://archive.etsjets.org/files/documents/Chicago_Statement.pdf) (1978).
 - Westminster Assembly. [Westminster Confession of Faith](https://www.ccel.org/creeds/westminster.htm).
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- McDonald, Lee Martin. *The Biblical Canon: Its Origin, Transmission, and Authority*. Peabody, MA: Hendrickson, 2007.
 
 **Studies**
 
@@ -153,3 +155,5 @@ Christian traditions agree that the Bible is a human book and also God's word, a
 [^wright-sag]: Wright, N. T. *Scripture and the Authority of God: How to Read the Bible Today*. New York: HarperOne, 2011.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Greek-English section, entry "theopneustos."
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+[^mcdonald-canon]: McDonald, Lee Martin. *The Biblical Canon: Its Origin, Transmission, and Authority*. Peabody, MA: Hendrickson, 2007.

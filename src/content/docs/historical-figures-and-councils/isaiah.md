@@ -33,7 +33,7 @@ Isaiah cried out that he was a man of unclean lips. One of the seraphim touched 
 - **Justice.** Sacrifices are worthless when the hands that offer them are stained with blood. "Learn to do right; seek justice and correct the oppressor" (Isaiah 1:17, BSB).
 - **Trust in God and not in alliances.** He urged the kings of Judah to keep out of the wars of the great powers.[^odcc]
 - **God rules all nations.** Even mighty Assyria is only a stick in God's hand, and it will be judged in its turn (Isaiah 10:5-15). J. Blake Couey notes that this passage almost certainly goes back to Isaiah himself.[^bo-isaiah]
-- **Trust betrayed.** In a song, God is a farmer who does everything for his vineyard and gets only bad grapes. The vineyard is his own people (Isaiah 5:1-7).
+- **Trust betrayed.** In a song, God is a farmer who does everything for his vineyard and gets only bad grapes. The vineyard is his own people (Isaiah 5:1-7).[^witherington-isaiah]
 - **A remnant.** Disaster will come, but some will be left. The people are called to repentance.[^odcc]
 - **Hope.** Beyond judgment there is [salvation](/systematic-theology/salvation-soteriology/), for Zion (Jerusalem) and for the nations. The book looks for a just king from the family of [David](/historical-figures-and-councils/david/), and for a day when nations "will beat their swords into plowshares" (Isaiah 2:4, BSB).
 
@@ -49,7 +49,7 @@ The [Hebrew](https://en.wikipedia.org/wiki/Hebrew_language "Hebrew on Wikipedia"
 
 Ahaz chose to call on Assyria for help. Judah became its subject.
 
-Two chapters later comes a poem about a royal child who is called "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace" (Isaiah 9:6, BSB). Christians hear it at [Christmas](https://en.wikipedia.org/wiki/Christmas "Christmas on Wikipedia") as a prophecy of Christ. Many scholars and Jewish readers connect it first with a king of Isaiah's own day, often Hezekiah.
+Two chapters later comes a poem about a royal child who is called "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace" (Isaiah 9:6, BSB). Christians hear it at [Christmas](https://en.wikipedia.org/wiki/Christmas "Christmas on Wikipedia") as a prophecy of Christ. Some scholars connect it first with the crowning of a king of Judah, perhaps Hezekiah.[^hahn-isaiah]
 
 ### Hezekiah and the siege of 701
 
@@ -79,7 +79,7 @@ Among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/) were at least 
 
 ### In Christian tradition
 
-The writers of the New Testament found Jesus throughout Isaiah: in the child called Immanuel, in the voice crying in the wilderness, and in the servant who suffers.
+The writers of the New Testament found Jesus throughout Isaiah: in the child called Immanuel, in the Lord whose way is prepared in the wilderness (the voice there is [John the Baptist](https://en.wikipedia.org/wiki/John_the_Baptist "John the Baptist on Wikipedia")), and in the servant who suffers.[^witherington-isaiah]
 
 > But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.
 >
@@ -115,8 +115,8 @@ The [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on Wikipedia") does not
 ### Still debated
 
 1. **How much of the book is his?** The answer depends partly on whether one thinks that a prophet could speak in detail about events long after his death. McConville, who does not rule out such prophecy, still finds that the book reads otherwise.[^mcconville-isaiah]
-2. **Who is the child in chapters 7 and 9?** Hezekiah, a son of Isaiah, and a future king have all been suggested. Christians see Christ, either directly or as the final meaning.
-3. **Did Isaiah promise that Jerusalem could never fall?** Some later people of Judah may have thought so. A century later Jeremiah had to tell them that it would.
+2. **Who is the child in chapters 7 and 9?** For chapter 7, both Hezekiah and a son of Isaiah have been suggested. The child of chapter 9 is a king of David's line.[^hahn-isaiah] Christians see Christ, either directly or as the final meaning.
+3. **Did Isaiah promise that Jerusalem could never fall?** Some later people of Judah may have thought so.[^witherington-isaiah] A century later Jeremiah had to tell them that it would.
 
 ## Related Articles
 
