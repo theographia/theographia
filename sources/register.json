@@ -9010,5 +9010,141 @@
 		"year": "2003",
 		"isbn": "9780310245681",
 		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "pew-2025-christians",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Christian population change (How the Global Religious Landscape Changed From 2010 to 2020)",
+		"url": "https://www.pewresearch.org/religion/2025/06/09/christian-population-change/",
+		"expect": "2.3 billion",
+		"note": "Published 9 June 2025. Its 2010 figures were revised and differ from Pew's 2011 report. Read 2026-12-24."
+	},
+	{
+		"id": "pew-2025-landscape",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "How the Global Religious Landscape Changed From 2010 to 2020",
+		"url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+		"expect": "30.7%",
+		"note": "Overview of the report; regional shares of Christians in 2020, and why the 2010 estimates were revised. Read 2026-12-24."
+	},
+	{
+		"id": "pew-2025-africa",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Religion in sub-Saharan Africa (2010-2020)",
+		"url": "https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/",
+		"expect": "62%",
+		"note": "Part of the report of 9 June 2025. Read 2026-12-24."
+	},
+	{
+		"id": "pew-2025-mideast",
+		"kind": "online",
+		"who": "Pew Research Center",
+		"title": "Religion in the Middle East and North Africa (2010-2020)",
+		"url": "https://www.pewresearch.org/religion/2025/06/09/religion-in-the-middle-east-and-north-africa/",
+		"expect": "3%",
+		"note": "Part of the report of 9 June 2025. Read 2026-12-24."
+	},
+	{
+		"id": "lifeway-sbc-2026",
+		"kind": "online",
+		"who": "Lifeway Research",
+		"title": "Southern Baptists See Attendance and Baptism Gains Amid Membership Declines",
+		"url": "https://research.lifeway.com/2026/05/05/southern-baptists-see-attendance-and-baptism-gains-amid-membership-declines/",
+		"expect": "12,331,954",
+		"note": "Annual Church Profile for 2025, published 5 May 2026. Read 2026-12-24."
+	},
+	{
+		"id": "gafcon-2025",
+		"kind": "online",
+		"who": "GAFCON",
+		"title": "The Future Has Arrived (statement of 16 October 2025)",
+		"url": "https://gafcon.org/communique-updates/the-future-has-arrived/",
+		"expect": "Instruments of Communion",
+		"note": "GAFCON's own statement; partisan source for its own position. Read 2026-12-24."
+	},
+	{
+		"id": "gafcon-abuja-2026",
+		"kind": "online",
+		"who": "GAFCON",
+		"title": "The Abuja Affirmation",
+		"url": "https://gafcon.org/communique-updates/the-abuja-affirmation/",
+		"expect": "347 Anglican bishops",
+		"note": "GAFCON's own statement of 7 March 2026. Read 2026-12-24."
+	},
+	{
+		"id": "anglican-journal-acc19",
+		"kind": "online",
+		"who": "Puddister, Matthew (Anglican Journal)",
+		"title": "ACC-19 receives Nairobi-Cairo Proposals, calls for further dialogue",
+		"url": "https://anglicanjournal.com/acc-19-receives-nairobi-cairo-proposals-calls-for-further-dialogue/",
+		"expect": "ACC-19",
+		"note": "23 July 2026. News magazine of the Anglican Church of Canada. Read 2026-12-24."
+	},
+	{
+		"id": "aljazeera-mullally-2026",
+		"kind": "online",
+		"who": "Al Jazeera and Reuters",
+		"title": "Sarah Mullally enthroned as first female archbishop of Canterbury",
+		"url": "https://www.aljazeera.com/news/2026/3/26/sarah-mullally-enthroned-as-first-female-archbishop-of-canterbury",
+		"expect": "first woman",
+		"note": "26 March 2026. Read 2026-12-24."
+	},
+	{
+		"id": "vaticannews-sspx-dec-2026",
+		"kind": "online",
+		"who": "Vatican News",
+		"title": "Holy See definitively clarifies situation of Priestly Fraternity of St. Pius X",
+		"url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html",
+		"expect": "Gravis vulneris",
+		"note": "Report of the declaration Gravis vulneris, December 2026. Read 2026-12-24."
+	},
+	{
+		"id": "vaticannews-statistics-2026",
+		"kind": "online",
+		"who": "Vatican News",
+		"title": "Catholics increase worldwide as number of priests edges upward",
+		"url": "https://www.vaticannews.va/en/church/news/2026-10/fides-agency-2026-annual-church-statistics.html",
+		"expect": "1.422 billion",
+		"note": "Fides report for 2026; figures for 2024. Read 2026-12-24."
+	},
+	{
+		"id": "ubs6-gnt",
+		"kind": "online",
+		"who": "German Bible Society",
+		"title": "Greek New Testament (GNT / UBS), Publications",
+		"url": "https://www.die-bibel.de/en/greek-new-testament-gnt-ubs-publications",
+		"expect": "sixth edition",
+		"note": "Publisher's page on the sixth edition. Read 2026-12-24. The site refuses the checking script (403), so the link is not tested automatically.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "rns-umc-2025",
+		"kind": "online",
+		"who": "Shimron, Yonat (Religion News Service)",
+		"title": "United Methodists Ratify Plan to Unify Denomination While Decentering US Church",
+		"url": "https://wordandway.org/2025/11/10/united-methodists-ratify-plan-to-unify-denomination-while-decentering-us-church/",
+		"expect": "7,600",
+		"note": "RNS report as printed by Word&Way, 10 November 2025. Read 2026-12-24."
+	},
+	{
+		"id": "gmc-2026",
+		"kind": "online",
+		"who": "Global Methodist Church",
+		"title": "Global Methodist Church Concludes Historic 2026 General Conference in Johannesburg",
+		"url": "https://www.globalmethodist.org/global-methodist-church-concludes-historic-2026-general-conference-in-johannesburg",
+		"expect": "7,250",
+		"note": "The church's own report, September 2026. Read 2026-12-24."
+	},
+	{
+		"id": "cwn-coptic-dialogue-2026",
+		"kind": "online",
+		"who": "Catholic World News (Catholic Culture)",
+		"title": "Coptic Orthodox Church resumes dialogue following Pope Leo's assurances",
+		"url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=69540",
+		"expect": "resume",
+		"note": "25 May 2026. Catholic news service. Read 2026-12-24."
 	}
 ]

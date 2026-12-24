@@ -101,7 +101,7 @@ On the Jewish people the council appealed to Paul: "For God’s gifts and His ca
 
 **The older Mass.** Benedict allowed wider use of the 1962 Latin Mass in 2007.[^summorum-pontificum] In 2021 Pope Francis restricted it again and called the reformed books the only expression of the Roman Rite's "law of prayer."[^traditionis-custodes]
 
-**Refusal.** Archbishop Marcel Lefebvre's Society of Saint Pius X rejects parts of the council's teaching on ecumenism, religious freedom, and collegiality.[^ewtn-sspx-2026] In 1988 he consecrated four bishops without the pope's permission, and John Paul II declared him and them excommunicated.[^ecclesia-dei] Benedict lifted the penalties on the four in 2009.[^benedict-2009] On July 1, 2026, the society again consecrated four bishops without permission. The next day the Vatican declared the two consecrating bishops and the four new ones excommunicated, and the society's clergy to be in schism.[^vaticannews-sspx-2026] The society rejects the sentence as unjust and invalid and says that it means to remain faithful to the church.[^ewtn-sspx-2026]
+**Refusal.** Archbishop Marcel Lefebvre's Society of Saint Pius X rejects parts of the council's teaching on ecumenism, religious freedom, and collegiality.[^ewtn-sspx-2026] In 1988 he consecrated four bishops without the pope's permission, and John Paul II declared him and them excommunicated.[^ecclesia-dei] Benedict lifted the penalties on the four in 2009.[^benedict-2009] On July 1, 2026, the society again consecrated four bishops without permission. The next day the Vatican declared the two consecrating bishops and the four new ones excommunicated, and the society's clergy to be in schism.[^vaticannews-sspx-2026] The society rejected the sentence as unjust and invalid and said that it meant to remain faithful to the church.[^ewtn-sspx-2026] In a declaration that Pope Leo XIV approved on November 25, 2026, the doctrinal office confirmed the decree and ruled out any further challenge to it. It called the society's clergy schismatic and said that they cannot validly absolve sins or assist at marriages, but that the standing of its lay members and religious is more complex. The Vatican says that it remains open to dialogue.[^vaticannews-sspx-dec-2026]
 
 ## Related Articles
 
@@ -123,6 +123,7 @@ On the Jewish people the council appealed to Paul: "For God’s gifts and His ca
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Shelley, Bruce L. *Church History in Plain Language*. Updated 3rd ed. Nashville: Thomas Nelson, 2008.
 - Vatican News. [Excommunication Decreed for Lefebvrite Episcopal Ordinations](https://www.vaticannews.va/en/vatican-city/news/2026-07/holy-see-decrees-excommunication-lefebrians-consecrations.html). July 2, 2026.
+- Vatican News. ["Holy See Definitively Clarifies Situation of Priestly Fraternity of St. Pius X."](https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html) December 2026.
 
 **Church documents**
 
@@ -167,3 +168,4 @@ On the Jewish people the council appealed to Paul: "For God’s gifts and His ca
 [^benedict-2009]: Benedict XVI. [Letter on the remission of the excommunication of the four bishops consecrated by Archbishop Lefebvre](https://www.vatican.va/content/benedict-xvi/en/letters/2009/documents/hf_ben-xvi_let_20090310_remissione-scomunica.html). March 10, 2009. Vatican website.
 [^vaticannews-sspx-2026]: Vatican News. [Excommunication Decreed for Lefebvrite Episcopal Ordinations](https://www.vaticannews.va/en/vatican-city/news/2026-07/holy-see-decrees-excommunication-lefebrians-consecrations.html). July 2, 2026.
 [^mattei-vatican2]: De Mattei, Roberto. *The Second Vatican Council: An Unwritten Story*. Translated by Patrick T. Brannan, Michael J. Miller, and Kenneth D. Whitehead. Fitzwilliam, NH: Loreto Publications, 2012; ebook 2013.
+[^vaticannews-sspx-dec-2026]: Vatican News. ["Holy See Definitively Clarifies Situation of Priestly Fraternity of St. Pius X."](https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html) December 2026.
