@@ -38,7 +38,7 @@ This was not only advice about private charity. In Constantinople he cut the exp
 
 ### Marriage and the household
 
-John also preached at length on family life. In his twentieth homily on [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia") he taught that the husband is head of the household and the wife should submit, holding that a home needs a single ruling authority. He put at least as much weight on the husband's duty. A husband must love as Christ loved the church, ready to suffer or die for his wife, and must not hold her by fear and threats as if she were a slave. He still asked a wife to fear her husband, by which he meant not contradicting or rebelling, but as a free woman and not as a slave. He also insisted, against those who condemned marriage, that Paul's comparison of it with Christ and the church shows it to be good.[^chrysostom-ephesians-20]
+John also preached at length on family life. In his twentieth homily on [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia") he taught that the husband is head of the household and the wife should submit, holding that a home needs a single ruling authority. He put at least as much weight on the husband's duty. A husband must love as Christ loved the church, ready to suffer or die for his wife, and must not hold her by fear and threats as if she were a slave. He still asked a wife to fear her husband, meaning that she should not contradict or rebel against him, but with the fear of a free woman, not of a slave. He also insisted, against those who condemned marriage, that Paul's comparison of it with Christ and the church shows it to be good.[^chrysostom-ephesians-20]
 
 Schaff adds that John regarded a second marriage as lawful but short of the best.[^schaff-hcc3-chrysostom]
 
@@ -72,7 +72,7 @@ The opposition came to include Theophilus, several other bishops, and the empres
 
 In 403 Theophilus assembled a meeting of bishops at a suburb called the Oak, packed with John's opponents, which condemned him on a long list of charges.[^odcc] He was removed, but popular uproar brought him back almost at once.[^socrates-6] The peace did not last. A silver statue of the empress was set up near the great church, and John denounced the noisy celebrations held around it.[^socrates-6] In 404 he was banished.[^odcc]
 
-He was taken to Cucusus, a remote town on the edge of Armenia, and from there kept in touch with friends by letter. Some 240 of his letters survive, nearly all from these years, among them seventeen long ones to Olympias, a widow and deaconess. Schaff found in them no anxiety to be recalled, but friendship, concern for the churches, hope of heaven, and the conviction that the one real misfortune is to leave the path of virtue.[^schaff-hcc3-chrysostom] The *Catholic Encyclopedia*, by contrast, says that he never gave up hope of returning.[^cathen-chrysostom] [Pope Innocent I](https://en.wikipedia.org/wiki/Pope_Innocent_I "Pope Innocent I on Wikipedia") and the Western church took his side but could not get him restored.[^odcc][^cathen-chrysostom] Ordered to a still more distant place, he died on the way, at Comana in Pontus, on 14 September 407. In 438 his remains were brought back to Constantinople.[^cathen-chrysostom][^hart-dht]
+He was taken to Cucusus, a remote town on the edge of Armenia, and from there kept in touch with friends by letter.[^cathen-chrysostom] Some 240 of his letters survive, nearly all from these years, among them seventeen long ones to Olympias, a widow and deaconess. Schaff found in them no anxiety to be recalled, but friendship, concern for the churches, hope of heaven, and the conviction that the one real misfortune is to leave the path of virtue.[^schaff-hcc3-chrysostom] The *Catholic Encyclopedia*, by contrast, says that he never gave up hope of returning.[^cathen-chrysostom] [Pope Innocent I](https://en.wikipedia.org/wiki/Pope_Innocent_I "Pope Innocent I on Wikipedia") and the Western church took his side but could not get him restored.[^odcc][^cathen-chrysostom] Ordered to a still more distant place, he died on the way, at Comana in Pontus, on 14 September 407. In 438 his remains were brought back to Constantinople.[^cathen-chrysostom][^hart-dht]
 
 ### The sermons against Judaizing Christians
 
@@ -100,7 +100,7 @@ The usual eucharistic service of the [Eastern Orthodox](/denominations-and-tradi
 - **Romans 9-11:** Paul on Israel, on which John preached in his homilies on Romans.
 - **2 Timothy 3:16-17:** the usefulness of Scripture for teaching and correction.
 
-Paul's rebuke of the Corinthians shows a text John turned on his hearers:[^olson-story]
+John turned Paul's rebuke of the Corinthians on his own hearers:[^olson-story]
 
 > For as you eat, each of you goes ahead without sharing his meal. While one remains hungry, another gets drunk.
 >
@@ -108,7 +108,7 @@ Paul's rebuke of the Corinthians shows a text John turned on his hearers:[^olson
 
 ## Where Things Stand
 
-John is honoured by the Eastern Orthodox, Roman Catholic, and other churches as one of the great preachers and teachers of the early church, and he is counted a Doctor of the Church.[^odcc] His sermons are still read for their biblical exposition and their demand for justice to the poor.[^hart-dht] His sermons against Judaizing Christians, with their language about Jews, are part of the same record.
+John is honoured by the Eastern Orthodox, Roman Catholic, and other churches as one of the great preachers and teachers of the early church, and he is counted a Doctor of the Church.[^odcc] His sermons are still read for their biblical exposition and their demand for justice to the poor.[^odcc][^hart-dht] His sermons against Judaizing Christians, with their language about Jews, are part of the same record.
 
 ## Related Articles
 

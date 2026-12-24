@@ -12,7 +12,7 @@ Its Supreme Governor is a king, some of its bishops sit in [Parliament](https://
 
 ### An established church
 
-"Established" means that the church has a position in the law and public life of the nation. The monarch holds the title Supreme Governor of the Church of England, is anointed at the coronation by the [Archbishop of Canterbury](https://en.wikipedia.org/wiki/Archbishop_of_Canterbury "Archbishop of Canterbury on Wikipedia"), and takes an oath to maintain the church's settlement. On the Prime Minister's advice the monarch appoints archbishops, bishops, and deans. Measures passed by the church's synod are subject to Parliament's veto and needs royal assent.[^royal-king-faith]
+"Established" means that the church has a position in the law and public life of the nation. The monarch holds the title Supreme Governor of the Church of England, is anointed at the coronation by the [Archbishop of Canterbury](https://en.wikipedia.org/wiki/Archbishop_of_Canterbury "Archbishop of Canterbury on Wikipedia"), and takes an oath to maintain the church's settlement. On the Prime Minister's advice the monarch appoints archbishops, bishops, and deans. Measures passed by the church's synod are subject to Parliament's veto and need royal assent.[^royal-king-faith]
 
 The older title, "Supreme Head," was Henry VIII's; [Elizabeth I](https://en.wikipedia.org/wiki/Elizabeth_I "Elizabeth I on Wikipedia") took the milder "Supreme Governor."[^royal-king-faith][^odcc]
 
@@ -92,7 +92,7 @@ The last of these is a frequent touchstone for a church that contains deep diffe
 
 The church remains established and remains large on paper and in buildings, while regular attendance is a small part of the population. Its own figures for 2025 give a worshipping community, meaning those who attend regularly, of about 1.03 million and an average weekly attendance of 707,000, up for a fifth year but still below the level before the COVID-19 pandemic.[^cofe-attendance] Women have been bishops since 2015, and in 2026 Sarah Mullally was installed as the first woman to be Archbishop of Canterbury.[^aljazeera-mullally-2026]
 
-The sharpest present dispute concerns same-sex relationships. Prayers of blessing for same-sex couples may be used within regular services, but in January 2026 the bishops said that separate services built around them would need formal authorization, and that clergy may not yet enter same-sex civil marriages. A new working group is to report to the General Synod within two years of the Synod elected in 2026.[^cofe-llf]
+The sharpest present dispute concerns same-sex relationships. Prayers of blessing for same-sex couples may be used within regular services, but in January 2026 the bishops said that separate services built around them would need formal authorization, and that clergy may not yet enter same-sex civil marriages. A new working group is to report to the General Synod within two years of the 2026 Synod elections.[^cofe-llf]
 
 ## Related Articles
 
