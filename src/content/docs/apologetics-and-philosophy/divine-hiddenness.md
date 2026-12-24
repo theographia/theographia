@@ -48,7 +48,7 @@ The [Gospel of John](/biblical-studies/gospel-of-john/) holds the two together. 
 
 ### The argument from nonresistant nonbelief
 
-The best-known form of the philosophical argument was put forward by [J. L. Schellenberg](https://en.wikipedia.org/wiki/J._L._Schellenberg "J. L. Schellenberg on Wikipedia") in 1993 and has been restated by him several times since. It runs in outline as follows.
+The best-known form of the philosophical argument was put forward by [J. L. Schellenberg](https://en.wikipedia.org/wiki/J._L._Schellenberg "J. L. Schellenberg on Wikipedia") in 1993 and has been restated by him several times since.[^iep-hiddenness] It runs in outline as follows.
 
 1. If there is a God, he is perfectly loving.
 2. A perfectly loving God would always be open to a relationship with any person capable of one.
@@ -65,10 +65,10 @@ Others have argued from different facts. [Theodore Drange](https://en.wikipedia.
 
 Replies can be grouped by the step they reject.
 
-- **There is no nonresistant nonbelief.** Some hold that all unbelief has its root in sin, which leads people to suppress or overlook what they could know. They appeal to Romans 1 and to the [Reformed](/denominations-and-traditions/reformed-christianity/) teaching about the effects of sin on the mind. Schellenberg answers that there are people in isolated places who have never met the question and so have nothing to resist.
+- **There is no nonresistant nonbelief.** Some hold that all unbelief has its root in sin. Ebrahim Azadegan, for example, argues that wrong desires can blind people when they weigh the evidence for God.[^iep-hiddenness] Many who take this view appeal to Romans 1. Schellenberg has pointed out, in reply to a related objection, that there are people in isolated places who have never met the question and so have nothing to resist.[^iep-hiddenness]
 - **Explicit belief is not needed for a relationship.** A person may respond to God, for example in following conscience, without knowing him by name.
-- **God has good reasons for hiddenness.** The reasons proposed resemble those offered for other evils. If God were too obvious, people might obey from fear or self-interest and have no real moral choice, a view defended by [Richard Swinburne](https://en.wikipedia.org/wiki/Richard_Swinburne "Richard Swinburne on Wikipedia"). [John Hick](https://en.wikipedia.org/wiki/John_Hick "John Hick on Wikipedia") spoke of an "epistemic distance" that leaves room for a free response. Others suggest that hiddenness deepens longing for God, or that it gives believers a share in making him known to others.
-- **We are not in a position to know.** Skeptical theists hold that our failure to see God's reason is no good evidence that he has none.
+- **God has good reasons for hiddenness.** The reasons proposed resemble those offered for other evils. If God were too obvious, people might obey from fear or self-interest and have no real moral choice, a view defended by [Richard Swinburne](https://en.wikipedia.org/wiki/Richard_Swinburne "Richard Swinburne on Wikipedia").[^iep-hiddenness] [John Hick](https://en.wikipedia.org/wiki/John_Hick "John Hick on Wikipedia") spoke of an "epistemic distance" that leaves room for a free response.[^iep-hiddenness] Others suggest that hiddenness deepens longing for God, or that it gives believers a share in making him known to others.[^iep-hiddenness]
+- **We are not in a position to know.** Skeptical theists hold that our failure to see God's reason is no good evidence that he has none.[^iep-hiddenness]
 - **The argument has the wrong idea of God.** [Michael Rea](https://en.wikipedia.org/wiki/Michael_C._Rea "Michael Rea on Wikipedia") and others object that it treats God's love as if it were an ideal human parent's love, when God is not one person among others but beyond our measure. Nick Trakakis makes a similar point from [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) thought.[^iep-hiddenness]
 
 ### Hiddenness in Christian theology

@@ -8990,5 +8990,25 @@
 		"url": "https://bookofconcord.org/solid-declaration/free-will/",
 		"expect": "dim spark",
 		"note": "Paragraph 9 read 2026-12-23."
+	},
+	{
+		"id": "merrick-inerrancy",
+		"kind": "book",
+		"who": "Merrick, J.; Garrett, Stephen M.",
+		"title": "Five Views on Biblical Inerrancy",
+		"publisher": "Zondervan",
+		"year": "2013",
+		"isbn": "9780310331360",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "gundry-canaanite",
+		"kind": "book",
+		"who": "Cowles, C. S.; Merrill, Eugene H.; Gard, Daniel L.; Longman, Tremper, III",
+		"title": "Show Them No Mercy: Four Views on God and Canaanite Genocide",
+		"publisher": "Zondervan",
+		"year": "2003",
+		"isbn": "9780310245681",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
 	}
 ]

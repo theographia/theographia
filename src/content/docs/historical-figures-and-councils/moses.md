@@ -16,7 +16,7 @@ Outside the Bible, no ancient source confirms that he lived.[^bibleodyssey-moses
 
 **Birth and flight.** [Exodus](https://en.wikipedia.org/wiki/Book_of_Exodus "Exodus on Wikipedia") opens with the people of Israel enslaved in Egypt, and with an order that their newborn sons be killed. Moses, of the tribe of Levi, was hidden by his mother and found by Pharaoh's daughter, who raised him (Exodus 1-2). As a man he killed an Egyptian who was beating a Hebrew. He fled to [Midian](https://en.wikipedia.org/wiki/Midian "Midian on Wikipedia"), where he married [Zipporah](https://en.wikipedia.org/wiki/Zipporah "Zipporah on Wikipedia"), the daughter of a priest, and kept sheep.[^hahn-catholic-dict]
 
-**The burning bush.** At [Mount Horeb](https://en.wikipedia.org/wiki/Mount_Horeb "Mount Horeb on Wikipedia"), Moses saw a bush that burned and was not consumed. [God](/systematic-theology/doctrine-of-god/) spoke to him from it and sent him to bring Israel out of Egypt. Moses raised one objection after another: he was nobody, the people would not believe him, and he was a poor speaker (Exodus 3-4). God gave him signs, the help of his brother [Aaron](https://en.wikipedia.org/wiki/Aaron "Aaron on Wikipedia"), and a name:
+**The burning bush.** At [Mount Horeb](https://en.wikipedia.org/wiki/Mount_Horeb "Mount Horeb on Wikipedia"), Moses saw a bush that burned and was not consumed. [God](/systematic-theology/doctrine-of-god/) spoke to him from it and sent him to bring Israel out of Egypt.[^hahn-catholic-dict] Moses raised one objection after another: he was nobody, the people would not believe him, and he was a poor speaker (Exodus 3-4). God gave him signs, the help of his brother [Aaron](https://en.wikipedia.org/wiki/Aaron "Aaron on Wikipedia"), and a name:
 
 > God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”
 >
@@ -28,17 +28,17 @@ The words can also be translated "I will be who I will be." They explain the per
 
 **[Sinai](https://en.wikipedia.org/wiki/Mount_Sinai "Sinai on Wikipedia").** At Mount Sinai God made a [covenant](/biblical-studies/covenant-in-the-bible/) with Israel, and Moses acted as the go-between. He received the Ten Commandments and many other laws, and he oversaw the making of the tabernacle, the tent in which Israel worshiped.[^hahn-catholic-dict] While he was on the mountain, the people made a golden calf and worshiped it. Moses broke the tablets of the law in anger. Then he pleaded for the people, and asked that he himself be blotted out of God's book if they could not be forgiven (Exodus 32).
 
-**The wilderness and death.** Israel remained in the desert for forty years, after losing the courage to enter the land. The people complained often, and even Moses' brother and sister spoke against him (Numbers 12). Because of a failure of faith at Meribah, he was told that he would not enter the land himself (Numbers 20:1-13). [Deuteronomy](https://en.wikipedia.org/wiki/Book_of_Deuteronomy "Deuteronomy on Wikipedia") presents his last speeches. He died in [Moab](https://en.wikipedia.org/wiki/Moab "Moab on Wikipedia") at the age of 120, after seeing the land from a mountain, and "no one to this day knows the location of his grave" (Deuteronomy 34:6, BSB).
+**The wilderness and death.** Israel remained in the desert for forty years, after losing the courage to enter the land. The people complained often, and even Moses' brother and sister spoke against him (Numbers 12). Because of a failure of faith at Meribah, he was told that he would not enter the land himself (Numbers 20:1-13).[^hahn-catholic-dict] [Deuteronomy](https://en.wikipedia.org/wiki/Book_of_Deuteronomy "Deuteronomy on Wikipedia") presents his last speeches. He died in [Moab](https://en.wikipedia.org/wiki/Moab "Moab on Wikipedia") at the age of 120, after seeing the land from a mountain, and "no one to this day knows the location of his grave" (Deuteronomy 34:6, BSB).
 
 ### Lawgiver and mediator
 
 Moses is tied so closely to the law that the first five books of the Bible are called the Law of Moses. The laws cover worship, justice, food, property, and the care of the poor. The Bible does not present them as his own ideas. He passes on what he has been told. In this he differs from the lawgivers of Greek cities such as [Solon](https://en.wikipedia.org/wiki/Solon "Solon on Wikipedia") of [Athens](https://en.wikipedia.org/wiki/Athens "Athens on Wikipedia"), whose laws were regarded as the work of human beings.[^macculloch-history]
 
-He is also the people's defender before God. Several times in the story God is ready to destroy Israel and Moses pleads for mercy (Exodus 32; Numbers 14). Later writers made him a model of prayer for others.
+He is also the people's defender before God. Several times in the story God is ready to destroy Israel and Moses pleads for mercy (Exodus 32; Numbers 14).[^hahn-catholic-dict] Later writers made him a model of prayer for others.
 
 ### Prophet and servant
 
-The Bible presents Moses as the greatest of [the prophets](/biblical-studies/old-testament-prophets/). Others receive visions and dreams, but with Moses God speaks "face to face, clearly and not in riddles" (Numbers 12:8, BSB). Deuteronomy looks forward to a prophet like him whom God will raise up (Deuteronomy 18:15). The same book ends by saying that no prophet like him had since appeared:
+The Bible presents Moses as the greatest of [the prophets](/biblical-studies/old-testament-prophets/). Others receive visions and dreams, but with Moses God speaks "face to face, clearly and not in riddles" (Numbers 12:8, BSB). Deuteronomy looks forward to a prophet like him whom God will raise up (Deuteronomy 18:15).[^hahn-catholic-dict] The same book ends by saying that no prophet like him had since appeared:
 
 > Since that time, no prophet has risen in Israel like Moses, whom the LORD knew face to face—
 >
@@ -52,7 +52,7 @@ Jews call him *Moshe Rabbenu*, "Moses our teacher."[^jewish-enc-moses] In rabbin
 
 No other person from the Old Testament is mentioned as often in the New.[^hahn-catholic-dict] Christians read him in several ways.
 
-- **A witness to Christ.** At the Transfiguration Moses and [Elijah](https://en.wikipedia.org/wiki/Elijah "Elijah on Wikipedia") appear beside [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) (Matthew 17:1-8). In [Acts](/biblical-studies/acts-of-the-apostles/), [Peter](/historical-figures-and-councils/peter-the-apostle/) applies the promise of a prophet like Moses to Jesus (Acts 3:22).
+- **A witness to Christ.** At the Transfiguration Moses and [Elijah](https://en.wikipedia.org/wiki/Elijah "Elijah on Wikipedia") appear beside [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) (Matthew 17:1-8).[^hahn-catholic-dict] In [Acts](/biblical-studies/acts-of-the-apostles/), [Peter](/historical-figures-and-councils/peter-the-apostle/) applies the promise of a prophet like Moses to Jesus (Acts 3:22).[^hahn-catholic-dict]
 - **A type, or foreshadowing, of Christ.** Christian writers have compared the two as deliverers, lawgivers, and mediators.[^hahn-catholic-dict] [Paul](/historical-figures-and-councils/paul-the-apostle/) treats the crossing of the sea as a picture of [baptism](/systematic-theology/sacraments-and-ordinances/) (1 Corinthians 10:1-2).
 - **A contrast.** "For the law was given through Moses; grace and truth came through Jesus Christ" (John 1:17, BSB). [Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia") says that Moses was faithful as a servant in God's house, and Christ as the Son over it (Hebrews 3:5-6).
 
@@ -82,7 +82,7 @@ There are three broad answers.
 
 ### Hard passages
 
-Some parts of the story trouble modern readers. The firstborn of Egypt die, and after a war with Midian, Moses orders the killing of the captive boys and of every woman who was not a virgin (Numbers 31). Some Christians defend such acts as God's judgment in a particular time. Others read them as the way an ancient people told its story, or give them a spiritual meaning. These passages should not be hidden when Moses is held up as an example.
+Some parts of the story trouble modern readers. The firstborn of Egypt die, and after a war with Midian, Moses orders the killing of the captive boys and of every woman who was not a virgin (Numbers 31). Some Christians defend such acts as God's judgment in a particular time.[^gundry-canaanite] Others read them as the way an ancient people told its story, or give them a spiritual meaning. These passages should not be hidden when Moses is held up as an example.
 
 ### Later influence
 
@@ -139,6 +139,7 @@ The story has often given words to people who were oppressed. Enslaved [African 
 - [Moses](https://www.jewishencyclopedia.com/articles/11049-moses). *The Jewish Encyclopedia*, 1906.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - [Oral Law](https://www.jewishencyclopedia.com/articles/11750-oral-law). *The Jewish Encyclopedia*, 1906.
+- Cowles, C. S., Eugene H. Merrill, Daniel L. Gard, and Tremper Longman III. *Show Them No Mercy: Four Views on God and Canaanite Genocide*. Grand Rapids: Zondervan, 2003.
 
 **Early texts and church documents**
 
@@ -162,3 +163,4 @@ The story has often given words to people who were oppressed. Enslaved [African 
 [^nova-meyers]: Meyers, Carol. [Moses and the Exodus](https://www.pbs.org/wgbh/nova/article/moses-exodus/). Interview, NOVA, PBS, 2008.
 [^winthrop-charity]: Winthrop, John. [*A Modell of Christian Charity*](https://history.hanover.edu/texts/winthmod.html) (1630). Hanover Historical Texts Project.
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Law."
+[^gundry-canaanite]: Cowles, C. S., Eugene H. Merrill, Daniel L. Gard, and Tremper Longman III. *Show Them No Mercy: Four Views on God and Canaanite Genocide*. Grand Rapids: Zondervan, 2003.

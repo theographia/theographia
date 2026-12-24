@@ -20,13 +20,13 @@ The boundaries are disputed, but three neighboring fields can be told apart.
 - **Philosophy of religion** examines religious ideas in general, from any standpoint, and can be done by people of any faith or none.
 - **Philosophical theology** examines the ideas of a particular faith. Christian philosophical theology takes Christian belief as its starting point and studies it with the methods of philosophy.[^ndt-davie]
 
-It also differs from **[systematic theology](/systematic-theology/systematic-theology/)**, which sets out the whole of Christian teaching in order, chiefly from [Scripture](/systematic-theology/scripture-and-its-authority/) and the church's confession. The two overlap wherever a theologian stops to ask exactly what a word such as "person" or "cause" means.
+It also differs from **[systematic theology](/systematic-theology/systematic-theology/)**, which sets out the main themes of Christian teaching in order, often following the pattern of the [creeds](/systematic-theology/creeds-of-the-early-church/).[^mcgrath-ct] The two overlap wherever a theologian stops to ask exactly what a word such as "person" or "cause" means.
 
 The questions it takes up include the attributes of God, God's relation to time and to the world, the meaning of religious language, [providence](/systematic-theology/providence/) and human freedom, evil, [miracles](/apologetics-and-philosophy/miracles-and-divine-action/), [the soul](/systematic-theology/theological-anthropology/), and life after death.[^ndt-davie]
 
 ### Biblical texts
 
-The Bible is not a work of philosophy, but parts of it have shaped the discussion. When [Moses](/historical-figures-and-councils/moses/) asked God's name, the answer he received became for many later writers a statement about God's being:
+[The Bible](/systematic-theology/scripture-and-its-authority/) is not a work of philosophy, but parts of it have shaped the discussion. When [Moses](/historical-figures-and-councils/moses/) asked God's name, the answer he received became for many later writers a statement about God's being:
 
 > God said to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: ‘I AM has sent me to you.’”
 >
@@ -38,7 +38,7 @@ The [Gospel of John](/biblical-studies/gospel-of-john/) opens with a term, *Logo
 >
 > John 1:1 (BSB)
 
-In [Athens](https://en.wikipedia.org/wiki/Athens "Athens on Wikipedia") [Paul](/historical-figures-and-councils/paul-the-apostle/) quotes Greek poets to an audience that includes [Epicurean](https://en.wikipedia.org/wiki/Epicureanism "Epicurean on Wikipedia") and Stoic philosophers (Acts 17:28). But he also asks, "Where is the philosopher of this age?" (1 Corinthians 1:20, BSB), and the letter to the [Colossians](https://en.wikipedia.org/wiki/Epistle_to_the_Colossians "Colossians on Wikipedia") gives the one direct mention of philosophy in the [New Testament](/biblical-studies/new-testament/) as a warning:
+In [Athens](https://en.wikipedia.org/wiki/Athens "Athens on Wikipedia") [Paul](/historical-figures-and-councils/paul-the-apostle/) quotes Greek poets to an audience that includes [Epicurean](https://en.wikipedia.org/wiki/Epicureanism "Epicurean on Wikipedia") and Stoic philosophers (Acts 17:28).[^brown-nt] But he also asks, "Where is the philosopher of this age?" (1 Corinthians 1:20, BSB), and the letter to the [Colossians](https://en.wikipedia.org/wiki/Epistle_to_the_Colossians "Colossians on Wikipedia") gives the one direct mention of philosophy in the [New Testament](/biblical-studies/new-testament/) as a warning:
 
 > See to it that no one takes you captive through philosophy and empty deception, which are based on human tradition and the spiritual forces of the world rather than on Christ.
 >
@@ -50,17 +50,17 @@ Interpreters differ on whether Paul condemns philosophy as such or only a philos
 
 William Wood sorts Christian views of philosophy and theology into four groups.[^sep-theology-philosophy]
 
-- **Integration.** There is one search for the truth about God, and it uses every source of knowledge, revelation included. Many church fathers called [Christianity](/church-history/history-of-christianity/) itself the "true philosophy," and [Anselm of Canterbury](/historical-figures-and-councils/anselm-of-canterbury/) moved between argument and prayer without a break.
+- **Integration.** There is one search for the truth about God, and it uses every source of knowledge, revelation included. Many church fathers called [Christianity](/church-history/history-of-christianity/) itself the "true philosophy," and [Anselm of Canterbury](/historical-figures-and-councils/anselm-of-canterbury/) moved between argument and prayer without a break.[^sep-theology-philosophy]
 - **Cooperation.** The two are distinct but cannot truly conflict. Philosophy works from what reason and experience teach everyone, and theology works from what God has revealed. [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) is the classic example. He called the other sciences the handmaids of sacred doctrine, which uses reason "not, indeed, to prove faith," but to make its teaching clearer, since "grace does not destroy nature but perfects it."[^aquinas-summa]
-- **Disjunction.** The two have different aims and hardly overlap. [Martin Luther](/historical-figures-and-councils/martin-luther/) and [John Calvin](/historical-figures-and-councils/john-calvin/) rejected the way late medieval teachers had joined them. They allowed philosophy a proper use in earthly matters, but held that the saving knowledge of God comes from his word and is received in faith, not reached by speculation.
-- **Conflict.** Christian teaching contradicts sound reason. Few Christians have held this. Wood argues that Tertullian, who is often quoted as an example, did not, and that the saying "I believe because it is absurd" is not what he wrote.
+- **Disjunction.** The two have different aims and hardly overlap. [Martin Luther](/historical-figures-and-councils/martin-luther/) and [John Calvin](/historical-figures-and-councils/john-calvin/) rejected the way late medieval teachers had joined them. They allowed philosophy a proper use in earthly matters, but held that the saving knowledge of God comes from his word and is received in faith, not reached by speculation.[^sep-theology-philosophy]
+- **Conflict.** Christian teaching contradicts sound reason. Few Christians have held this. Wood argues that Tertullian, who is often quoted as an example, did not, and that the saying "I believe because it is absurd" is not what he wrote.[^sep-theology-philosophy]
 
 ### Examples of its work
 
 - **Divine simplicity.** [Augustine](/historical-figures-and-councils/augustine-of-hippo/), Anselm, and Aquinas taught that God has no parts. God does not merely *have* goodness or wisdom, as a creature does, but *is* his goodness and wisdom, so that he depends on nothing outside himself. Some modern philosophers object that this would make God's attributes all the same thing, or would make God a property and not a person. Defenders reply that the objection treats God as one more object in the world.[^sep-divine-simplicity]
 - **Speaking about God.** If God is beyond all creatures, can human words be true of him? One answer is analogy: words such as "good" apply to God and to creatures neither in exactly the same sense nor in wholly different ones. This view is linked with Aquinas. [John Duns Scotus](https://en.wikipedia.org/wiki/Duns_Scotus "John Duns Scotus on Wikipedia") held that some words must have one meaning common to both, or no reasoning about God would be possible. The dispute is still alive.[^sep-theology-philosophy]
 - **The [Trinity](/systematic-theology/trinity/).** How can the Father, the Son, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) be three and yet one God? Some recent writers, called social trinitarians, begin from three centers of knowledge and love, and must show that these are one God. Others, who look back to Western writers such as Augustine, begin from the one God who acts with one will, and must show that the three are truly distinct.[^sep-theology-philosophy]
-- **The [incarnation](/systematic-theology/incarnation/).** Philosophers have asked how one person can be both fully divine and fully human without contradiction, for example how Christ could know all things and yet grow in wisdom.
+- **The [incarnation](/systematic-theology/incarnation/).** Philosophers have asked how one person can be both fully divine and fully human without contradiction, for example how Christ could know all things and yet grow in wisdom (Luke 2:52).[^sep-theology-philosophy]
 
 In all these cases the usual aim is modest. Philosophical argument does not prove such doctrines. It tries to show what they do and do not say, and to answer the charge that they are nonsense.
 
@@ -69,7 +69,7 @@ In all these cases the usual aim is modest. Philosophical argument does not prov
 - **[Catholic](/denominations-and-traditions/catholic-church-catholicism/).** Philosophy has had a settled place in Catholic theology and in the training of priests. John Paul II's encyclical *Fides et Ratio* (1998) defends philosophy as a partner of faith, while stating that [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has no official philosophy of its own.[^fides-et-ratio]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** The Greek fathers used philosophical terms freely, but Orthodox theology has insisted that God in his essence is beyond every concept. Christoph Schneider argues that Orthodox theology can accept neither a philosophy that serves as the foundation of faith nor one treated as a neutral tool, since every philosophy already has beliefs of its own. He looks for a Christian philosophy governed by the doctrines of Christ and the Trinity.[^schneider-orthodox-philosophy]
 - **[Reformed](/denominations-and-traditions/reformed-christianity/).** Many Reformed theologians have been wary of speculation beyond what Scripture says. In the twentieth century, however, Reformed thinkers such as [Alvin Plantinga](https://en.wikipedia.org/wiki/Alvin_Plantinga "Alvin Plantinga on Wikipedia") and [Nicholas Wolterstorff](https://en.wikipedia.org/wiki/Nicholas_Wolterstorff "Nicholas Wolterstorff on Wikipedia") became leaders in the field.[^ndt-davie]
-- **Other [Protestants](/denominations-and-traditions/protestant-christianity/).** Attitudes vary widely. [Karl Barth](/historical-figures-and-councils/karl-barth/) and many influenced by him have distrusted any philosophy that sets terms for theology, while others have taken over a particular philosophy, such as [existentialism](https://en.wikipedia.org/wiki/Existentialism "existentialism on Wikipedia") or [process thought](https://en.wikipedia.org/wiki/Process_philosophy "process thought on Wikipedia"), as the framework of their theology.
+- **Other [Protestants](/denominations-and-traditions/protestant-christianity/).** Attitudes vary widely. [Karl Barth](/historical-figures-and-councils/karl-barth/) and many influenced by him have distrusted any philosophy that sets terms for theology, though Barth himself used ideas learned from Kant and [Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel "Hegel on Wikipedia"), while others have taken over a particular philosophy, such as [existentialism](https://en.wikipedia.org/wiki/Existentialism "existentialism on Wikipedia") or [process thought](https://en.wikipedia.org/wiki/Process_philosophy "process thought on Wikipedia"), as the framework of their theology.[^ndt-davie]
 
 ## Historical Context
 
@@ -118,6 +118,8 @@ Most Christian traditions make some use of philosophy in explaining what they be
 - Vallicella, William F. [*Divine Simplicity*](https://plato.stanford.edu/archives/spr2026/entries/divine-simplicity/). Stanford Encyclopedia of Philosophy.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 
 **Catholic and Orthodox works**
 
@@ -143,3 +145,5 @@ Most Christian traditions make some use of philosophy in explaining what they be
 [^anselm-proslogium]: Anselm of Canterbury. [*Proslogium*](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp), trans. Sidney Norton Deane, chapter 1. Fordham Internet Medieval Sourcebook.
 [^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 [^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
+[^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.

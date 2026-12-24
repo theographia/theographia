@@ -14,7 +14,7 @@ In 1978 a consultation in [Chicago](https://en.wikipedia.org/wiki/Chicago "Chica
 
 In ordinary use *infallible* means unable to err, and *inerrant* means not in fact erring. The [Chicago Statement](https://en.wikipedia.org/wiki/Chicago_Statement_on_Biblical_Inerrancy "Chicago Statement on Wikipedia") says the two "may be distinguished, but not separated," and defines inerrancy as being "free from all falsehood, fraud, or deceit."[^chicago-inerrancy] In its short statement it also says Scripture has "infallible divine authority in all matters upon which it touches." The theologian [J. I. Packer](https://en.wikipedia.org/wiki/J._I._Packer "J. I. Packer on Wikipedia") glossed the historic [Protestant](/denominations-and-traditions/protestant-christianity/) view as receiving the Scriptures as inerrant, "i.e. totally true in all they affirm."[^packer-concise]
 
-Traditions use the words differently. Some speak of infallibility as reliability for the purpose Scripture serves, namely teaching the way of [salvation](/systematic-theology/salvation-soteriology/), and treat inerrancy as a further and more demanding claim about every statement. Others use the two as near equivalents. The broader doctrine of the Bible's place in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) is treated in Scripture and Its Authority, and how [God](/systematic-theology/doctrine-of-god/) is said to have given the text in [Biblical Inspiration](/systematic-theology/biblical-inspiration/).
+Traditions use the words differently. Some speak of infallibility as reliability for the purpose Scripture serves, namely teaching the way of [salvation](/systematic-theology/salvation-soteriology/), and treat inerrancy as a further and more demanding claim about every statement.[^erickson-ct] Others use the two as near equivalents.[^merrick-inerrancy] The broader doctrine of the Bible's place in [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) is treated in Scripture and Its Authority, and how [God](/systematic-theology/doctrine-of-god/) is said to have given the text in [Biblical Inspiration](/systematic-theology/biblical-inspiration/).
 
 ### Arguments from Scripture
 
@@ -42,7 +42,7 @@ Defenders of inerrancy usually reason from what the Bible says about itself. The
   >
   > 2 Timothy 3:16-17 (BSB)
 
-  Defenders argue that what God breathes cannot be false. The verse itself names Scripture's purposes as instruction and training in righteousness; the step from those purposes to freedom from every error is an inference that defenders draw.
+  Defenders argue that what God breathes cannot be false.[^merrick-inerrancy] The verse itself names Scripture's purposes as instruction and training in righteousness; the step from those purposes to freedom from every error is an inference that defenders draw.
 
 - **Titus 1:2.** God "cannot lie":
 
@@ -58,10 +58,10 @@ The article on [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblic
 
 The Chicago Statement was produced in 1978 by the International Council on Biblical Inerrancy, a group of scholars and church leaders who met for a three-day consultation. It has a short statement, nineteen articles of affirmation and denial, and the council said it did "not propose that this Statement be given creedal weight" (a *creed* being a short formal statement of belief that binds a church).[^chicago-inerrancy] Its main points are these.
 
-- **Autographs.** An *autograph* is the original manuscript written by the author. Article X says inspiration "applies only to the autographic text." Copies and translations are the Word of God "to the extent that they faithfully represent the original," and the loss of the autographs does not undo inerrancy.
-- **Whole Scripture, in all matters.** Article VI affirms inspiration of the whole of Scripture "down to the very words of the original." Article XII denies that inerrancy can be limited to "spiritual, religious, or redemptive themes, exclusive of assertions in the fields of history and science." The short statement says Scripture is without error "no less in what it states about God's acts in creation, about the events of world history" than in its witness to saving [grace](/systematic-theology/grace/).
-- **Human authors.** Article VIII holds that God used the "distinctive personalities and literary styles" of the writers, and Article IX says inspiration did not confer [omniscience](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/) but "guaranteed true and trustworthy utterance on all matters of which the Biblical authors were moved to speak and write." Article VII calls the mode of inspiration "largely a mystery."
-- **Genre and imprecision.** Article XIII refuses to judge Scripture by "standards of truth and error that are alien to its usage or purpose." Inerrancy is not negated by "a lack of modern technical precision," "observational descriptions of nature," "the use of hyperbole and round numbers," "variant selections of material in parallel accounts," or "free citations." Article XVIII calls for grammatico-historical exegesis (reading in light of the original language and setting), "taking account of its literary forms and devices."
+- **Autographs.** An *autograph* is the original manuscript written by the author. Article X says inspiration "applies only to the autographic text." Copies and translations are the Word of God "to the extent that they faithfully represent the original," and the loss of the autographs does not undo inerrancy.[^chicago-inerrancy]
+- **Whole Scripture, in all matters.** Article VI affirms inspiration of the whole of Scripture "down to the very words of the original." Article XII denies that inerrancy can be limited to "spiritual, religious, or redemptive themes, exclusive of assertions in the fields of history and science." The short statement says Scripture is without error "no less in what it states about God's acts in creation, about the events of world history" than in its witness to saving [grace](/systematic-theology/grace/).[^chicago-inerrancy]
+- **Human authors.** Article VIII holds that God used the "distinctive personalities and literary styles" of the writers, and Article IX says inspiration did not confer [omniscience](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/) but "guaranteed true and trustworthy utterance on all matters of which the Biblical authors were moved to speak and write." Article VII calls the mode of inspiration "largely a mystery."[^chicago-inerrancy]
+- **Genre and imprecision.** Article XIII refuses to judge Scripture by "standards of truth and error that are alien to its usage or purpose." Inerrancy is not negated by "a lack of modern technical precision," "observational descriptions of nature," "the use of hyperbole and round numbers," "variant selections of material in parallel accounts," or "free citations." Article XVIII calls for grammatico-historical exegesis (reading in light of the original language and setting), "taking account of its literary forms and devices."[^chicago-inerrancy]
 - **Unresolved difficulties.** Article XIV says that unsolved discrepancies do not undermine the claim.
 - **Authority.** Articles I and II place the Bible above the church and tradition as "the supreme written norm."
 - **Status.** Article XIX calls the confession of inerrancy "vital" but denies that it is "necessary for salvation."
@@ -78,7 +78,7 @@ According to [Alister McGrath](https://en.wikipedia.org/wiki/Alister_McGrath "Al
 
 ### Practical questions
 
-Three questions come up whenever the doctrine is applied. *Genre*: the same sentence means different things as history, poetry, parable, or apocalypse, so the claim "without error" depends on what the text is doing; see [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/). *Text*: the autographs are lost and manuscripts differ in places, so the doctrine concerns a text that [textual criticism](/biblical-studies/textual-criticism-of-the-bible/) must reconstruct. *Parallel accounts*: where the [Gospels](/biblical-studies/the-four-gospels/) report the same event differently, some readers harmonize the accounts, and the Chicago Statement allows for "variant selections of material in parallel accounts" without requiring that every difference be reconciled.
+Three questions come up whenever the doctrine is applied. *Genre*: the same sentence means different things as history, poetry, parable, or apocalypse, so the claim "without error" depends on what the text is doing; see [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/). *Text*: the autographs are lost and manuscripts differ in places, so the doctrine concerns a text that [textual criticism](/biblical-studies/textual-criticism-of-the-bible/) must reconstruct. *Parallel accounts*: where the [Gospels](/biblical-studies/the-four-gospels/) report the same event differently, some readers harmonize the accounts,[^merrick-inerrancy] and the Chicago Statement allows for "variant selections of material in parallel accounts" while Article XIV affirms the "unity and internal consistency of Scripture."[^chicago-inerrancy]
 
 ## Historical Context
 
@@ -113,6 +113,8 @@ Christians who use these words agree that the Bible is trustworthy and that the 
 - International Council on Biblical Inerrancy. [The Chicago Statement on Biblical Inerrancy](https://archive.etsjets.org/files/documents/Chicago_Statement.pdf) (1978).
 - Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (1965).
 - Westminster Assembly. [Westminster Confession of Faith](https://www.ccel.org/creeds/westminster.htm). Christian Classics Ethereal Library.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Merrick, J., and Stephen M. Garrett, eds. *Five Views on Biblical Inerrancy*. Grand Rapids: Zondervan, 2013.
 
 **Studies and systematic treatments**
 
@@ -132,3 +134,5 @@ Christians who use these words agree that the Bible is trustworthy and that the 
 [^wright-sag]: Wright, N. T. *Scripture and the Authority of God: How to Read the Bible Today*. New York: HarperOne, 2011.
 [^packer-concise]: Packer, J. I. *Concise Theology*. Nottingham: Inter-Varsity Press, 2011.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+[^merrick-inerrancy]: Merrick, J., and Stephen M. Garrett, eds. *Five Views on Biblical Inerrancy*. Grand Rapids: Zondervan, 2013.
