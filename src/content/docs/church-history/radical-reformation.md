@@ -18,7 +18,7 @@ The American church historian [George Huntston Williams](https://en.wikipedia.or
 
 Williams distinguished three main groups.[^wood-radical-reassessed]
 
-**Anabaptists.** The name, from [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") for "rebaptizers," was given by opponents, because these Christians baptized again those who had been baptized as infants. They regarded infant [baptism](/systematic-theology/sacraments-and-ordinances/) as no true baptism, and they held that baptism belongs to those who have come to faith and who promise to follow Christ. They gathered congregations of such believers, which they thought should be free of control by the state. Most of what is now called Anabaptist belongs to this stream; see [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/).
+**Anabaptists.** The name, from [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") for "rebaptizers," was given by opponents, because these Christians baptized again those who had been baptized as infants.[^macculloch-reformation] They regarded infant [baptism](/systematic-theology/sacraments-and-ordinances/) as no true baptism, and they held that baptism belongs to those who have come to faith and who promise to follow Christ.[^ndt-davie] They gathered congregations of such believers, which they thought should be free of control by the state. Most of what is now called Anabaptist belongs to this stream; see [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/).
 
 **Spiritualists.** These writers stressed the inward work of the Holy Spirit in the believer over the authority of outward forms, whether of the church, its sacraments, or even the written text of [Scripture](/systematic-theology/scripture-and-its-authority/). Among them were Andreas Bodenstein von [Karlstadt](https://en.wikipedia.org/wiki/Andreas_Karlstadt "Karlstadt on Wikipedia"), an early colleague and later opponent of Luther at Wittenberg, [Caspar Schwenckfeld](https://en.wikipedia.org/wiki/Caspar_Schwenckfeld "Caspar Schwenckfeld on Wikipedia"), a Silesian knight, and [Sebastian Franck](https://en.wikipedia.org/wiki/Sebastian_Franck "Sebastian Franck on Wikipedia"). Franck held that the whole outward church had been corrupted soon after the apostles and that inner illumination by the Spirit was enough, and he belonged to no party; Schwenckfeld, a knight of [Silesia](https://en.wikipedia.org/wiki/Silesia "Silesia on Wikipedia"), lived in exile from the church he had helped to found there and placed little weight on the sacraments as means of [grace](/systematic-theology/grace/); and Karlstadt, after he left [Wittenberg](https://en.wikipedia.org/wiki/Wittenberg "Wittenberg on Wikipedia"), dressed as a peasant and appealed to popular religion.[^schaff-herzog-vol4][^schaff-herzog-vol10][^macculloch-reformation] Schwenckfelders still existed as a small sect in later centuries.[^macculloch-reformation] The idea of an "inner light" reappears among English groups of the seventeenth century such as the [Ranters](https://en.wikipedia.org/wiki/Ranters "Ranters on Wikipedia") and the [Quakers](https://en.wikipedia.org/wiki/Quakers "Quakers on Wikipedia"), and historians discuss how far such later movements descend from the sixteenth-century spiritualists, a question on which they are cautious.[^macculloch-reformation]
 
@@ -28,8 +28,8 @@ Williams distinguished three main groups.[^wood-radical-reassessed]
 
 Taken together, the movements are distinguished by a few themes, though not every group held every one.
 
-- **A church of believers.** The church is a gathered community of those who have knowingly joined it, and not a whole society into which one is born. This is sometimes called the "believers' church" idea. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).
-- **Believers' baptism.** Baptism is the sign of a personal commitment, and the baptism of infants is not baptism. Radicals pointed to the order of the Great Commission, in which disciples are made and then baptized:
+- **A church of believers.** The church is a gathered community of those who have knowingly joined it, and not a whole society into which one is born.[^ndt-davie] This is sometimes called the "believers' church" idea. See [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/).
+- **Believers' baptism.** Baptism is the sign of a personal commitment, and in the Anabaptist view the baptism of infants is not baptism.[^ndt-davie] Radicals pointed to the order of the Great Commission, in which disciples are made and then baptized:
 
 > Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”
 >
@@ -37,9 +37,9 @@ Taken together, the movements are distinguished by a few themes, though not ever
 
 - **Restitution of the early church.** Many radicals believed that the church had fallen from its apostolic purity, not at some point in the [Middle Ages](/church-history/medieval-christianity/) only, but long before, and that the task was to restore the church of the [New Testament](/biblical-studies/new-testament/). Sebastian Franck thought that the church had been corrupted almost at once after the apostles, and the Swiss radicals appealed to the example of the disciples at [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), who sold their goods and held all things in common, and accepted the New Testament as their only rule of faith and practice.[^schaff-hcc8-radicals][^schaff-herzog-vol4]
 - **Discipleship.** Faith had to show itself in a changed life, and communities practiced mutual discipline, which usually followed the steps that [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) gave for settling a quarrel between believers (see the article on [Anabaptist Traditions](/denominations-and-traditions/anabaptist-traditions/)).
-- **Separation from the state.** Radicals denied that civil authorities should rule over faith, and many of them refused to hold office, to swear oaths, or to bear the sword. They took Jesus' words on oaths literally. See Matthew 5:33-37.
+- **Separation from the state.** Many radicals denied that civil authorities should rule over faith, and many of them refused to hold office, to swear oaths, or to bear the sword.[^ndt-davie][^macculloch-reformation] They took Jesus' words on oaths literally. See Matthew 5:33-37.
 
-- **Sharing of goods.** Some groups, notably the [Hutterites](https://en.wikipedia.org/wiki/Hutterites "Hutterites on Wikipedia"), made the sharing of property a rule of life, appealing to the early church at Jerusalem:
+- **Sharing of goods.** Some groups, notably the [Hutterites](https://en.wikipedia.org/wiki/Hutterites "Hutterites on Wikipedia"), made the sharing of property a rule of life,[^macculloch-reformation] appealing to the early church at Jerusalem:
 
 > All the believers were together and had everything in common. Selling their possessions and goods, they shared with anyone who was in need.
 >
@@ -109,6 +109,7 @@ Historians agree that these movements wanted a more thorough reform than the mai
 - Newman, Albert Henry. [*A History of Anti-Pedobaptism from the Rise of Pedobaptism to A.D. 1609*](https://archive.org/details/ahistoryofantipe00newmuoft). 1897.
 - Jackson, Samuel Macauley, ed. *The New Schaff-Herzog Encyclopedia of Religious Knowledge*, vols. 4, 5, and 10. 1909-1911.
 - St Andrews Encyclopaedia of Theology. [Anabaptist Theology](https://www.saet.ac.uk/Christianity/AnabaptistTheology).
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
 **Primary texts**
 
@@ -141,3 +142,4 @@ Historians agree that these movements wanted a more thorough reform than the mai
 [^lwf-mennonite-dialogue]: Lutheran World Federation. [Lutheran-Mennonite dialogue](https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue).
 [^anabaptistworld-swiss]: Anabaptist World. [Swiss forgive, don't forget](https://anabaptistworld.org/swiss-forgive-dont-forget/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.

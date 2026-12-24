@@ -54,9 +54,9 @@ Sojourner Truth is honored as an abolitionist, a women's rights advocate, and a 
 
 The main disputed questions are:
 
-1. **What did Truth actually say at Akron?** Robinson's 1851 report is generally considered more reliable than Gage's 1863 reconstruction, but no verbatim record exists.
-2. **How reliable is the *Narrative*?** Truth dictated her story to Olive Gilbert, who shaped the text. Historians use it carefully, alongside other evidence, without dismissing it as merely another person's invention.
-3. **How should her religion be understood?** Some later accounts treat her mainly as a feminist or abolitionist symbol. The *Narrative* itself suggests that her faith and her call to preach were central to her identity and her arguments.
+1. **What did Truth actually say at Akron?** Robinson's report was printed about a month after the speech.[^nps-truth-akron] Gage's version came twelve years later. It adds details about her life and has her speak in a Southern manner, although Truth came from New York and her first language was Dutch.[^nps-truth]
+2. **How reliable is the *Narrative*?** Truth dictated her story to Olive Gilbert, who shaped the text.[^truth-narrative] Historians use it carefully, alongside other evidence, without dismissing it as merely another person's invention.
+3. **How should her religion be understood?** Some later accounts treat her mainly as a feminist or abolitionist symbol. The *Narrative* itself suggests that her faith and her call to preach were central to her identity and her arguments.[^truth-narrative]
 4. **What does her legacy mean?** Communities across the world claim her as a pioneer of freedom and equality, while scholars ask how her image has been used and sometimes simplified by later movements.
 
 ## Historical Context

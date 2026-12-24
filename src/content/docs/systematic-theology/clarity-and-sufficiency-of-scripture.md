@@ -12,7 +12,7 @@ An Ethiopian official, reading the prophet [Isaiah](/historical-figures-and-coun
 
 ### The two claims
 
-The two doctrines answer different questions. Clarity asks whether readers can understand Scripture. Sufficiency asks whether Scripture is enough. Both are treated within the wider doctrine in Scripture and Its Authority. Related questions about the Bible's origin and truthfulness are taken up in [Biblical Inspiration](/systematic-theology/biblical-inspiration/) and [Biblical Inerrancy and Infallibility](/systematic-theology/biblical-inerrancy-and-infallibility/).
+The two doctrines answer different questions. Clarity asks whether readers can understand Scripture. Sufficiency asks whether Scripture is enough.[^allison-baker-dict] Both are treated within the wider doctrine in Scripture and Its Authority. Related questions about the Bible's origin and truthfulness are taken up in [Biblical Inspiration](/systematic-theology/biblical-inspiration/) and [Biblical Inerrancy and Infallibility](/systematic-theology/biblical-inerrancy-and-infallibility/).
 
 ### What clarity does and does not claim
 
@@ -26,7 +26,7 @@ Defenders of clarity are careful about its limits. Chapter 1 of the Westminster 
 
 Sufficiency is also bounded. The Westminster Confession says that "the whole counsel of God, concerning all things necessary for his own glory, man's salvation, faith, and life" is either expressly set down in Scripture or deducible from it "by good and necessary consequence," and that nothing is to be added "whether by new revelations of the Spirit or traditions of men."[^westminster-confession-ccel] The same chapter admits that some "circumstances concerning the worship of God and government of the Church" are ordered by "the light of nature and Christian prudence." In other words, Scripture is not claimed to settle the time of a service or the design of a building. Article VI of the Church of England's [Articles of Religion](/systematic-theology/thirty-nine-articles-of-religion/) (1571) is narrower still: it says that whatever "is not read therein, nor may be proved thereby" is not to be required of anyone "as an article of the Faith."[^cofe-articles-religion] Berkhof makes the same point: sufficiency means there is no unwritten word of God equally binding on [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/), not that everything Christ said and did was recorded.[^berkhof-st]
 
-So sufficiency is about necessary doctrine and the limit of binding [revelation](/systematic-theology/revelation/), not about whether the Bible speaks to every subject. Which practices count as "necessary" is itself disputed, even among those who hold the doctrine.
+So sufficiency is about necessary doctrine and the limit of binding [revelation](/systematic-theology/revelation/), not about whether the Bible speaks to every subject.[^allison-baker-dict][^allison-historical] Which practices count as "necessary" is itself disputed, even among those who hold the doctrine.
 
 ### The texts defenders cite
 
@@ -44,13 +44,13 @@ For sufficiency, the usual text is Paul's advice to [Timothy](https://en.wikiped
 >
 > 2 Timothy 3:15-17 (BSB)
 
-Defenders of sufficiency point to "wise for salvation" and "complete, fully equipped." Others note that the passage calls Scripture "useful" and does not say that it is the only authority, and that the "Holy Scriptures" Timothy knew from infancy were the [Jewish Scriptures](/biblical-studies/old-testament-hebrew-bible/), since the [New Testament](/biblical-studies/new-testament/) did not yet exist as a collection. Some also cite the warning against adding to or subtracting from God's commands:
+Defenders of sufficiency point to "wise for salvation" and "complete, fully equipped."[^allison-historical] Others note that the passage calls Scripture "useful" and does not say that it is the only authority, and that the "Holy Scriptures" Timothy knew from infancy were the [Jewish Scriptures](/biblical-studies/old-testament-hebrew-bible/), since the [New Testament](/biblical-studies/new-testament/) did not yet exist as a collection. Some also cite the warning against adding to or subtracting from God's commands:
 
 > You must not add to or subtract from what I command you, so that you may keep the commandments of the LORD your God that I am giving you.
 >
 > Deuteronomy 4:2 (BSB)
 
-A similar warning ends the book of Revelation (Revelation 22:18-19). These verses speak of the commandments or the book in view, and whether the principle extends to all later teaching is part of the debate.
+A similar warning ends the book of Revelation (Revelation 22:18-19).[^allison-historical] These verses speak of the commandments or the book in view, and whether the principle extends to all later teaching is part of the debate.
 
 Two texts are cited against a strong claim of clarity, or at least as needing to be taken into account:
 
@@ -117,6 +117,8 @@ Christians widely agree that Scripture is meant to be understood by ordinary bel
 - Berkhof, Louis. *Systematic Theology*. Grand Rapids: Eerdmans, 1996.
 - Packer, J. I. *Concise Theology*. Nottingham: Inter-Varsity Press, 2011.
 - Vanhoozer, Kevin J. *The Drama of Doctrine*. Louisville: Westminster John Knox, 2005.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Allison, Gregg R. *Historical Theology: An Introduction to Christian Doctrine*. Grand Rapids: Zondervan, 2011.
 
 **Catholic and Orthodox**
 
@@ -142,3 +144,5 @@ Christians widely agree that Scripture is meant to be understood by ordinary bel
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 [^cathen-vincent-lerins]: de Ghellinck, J. [Vincent of Lerins, Saint](https://www.catholic.com/encyclopedia/vincent-of-lerins-saint). Catholic Encyclopedia (Catholic Answers).
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^allison-historical]: Allison, Gregg R. *Historical Theology: An Introduction to Christian Doctrine*. Grand Rapids: Zondervan, 2011.

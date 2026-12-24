@@ -49,7 +49,7 @@ Some of the Fathers, beginning with [Irenaeus](/historical-figures-and-councils/
 
 The traditions differ on the effect of sin on the image. The medieval [Catholic](/denominations-and-traditions/catholic-church-catholicism/) tradition distinguished human nature, which keeps the image, from the supernatural gift of grace that was lost in the fall and restored in Christ.[^erickson-ct][^karkkainen-humanity] [Luther](/historical-figures-and-councils/martin-luther/) and many [Lutherans](/denominations-and-traditions/lutheran-christianity/) spoke of the image as lost in the fall, though something of it remains, and [Calvin](/historical-figures-and-councils/john-calvin/) and the [Reformed](/denominations-and-traditions/reformed-christianity/) tradition spoke of it as marred and defaced but not wholly destroyed.[^erickson-ct][^karkkainen-humanity] In many accounts, a distinction is drawn between a broad sense of the image, which every human being keeps, and a narrower sense of a right relation to God, which is restored in Christ.
 
-The doctrine has been used to ground the dignity of every human life. The law given to [Noah](https://en.wikipedia.org/wiki/Noah "Noah on Wikipedia") after the flood bases the prohibition of killing on it:
+The doctrine has been used to ground the dignity of every human life. The law given to [Noah](https://en.wikipedia.org/wiki/Noah "Noah on Wikipedia") after the flood bases the prohibition of killing on it:[^erickson-ct][^karkkainen-humanity]
 
 > Whoever sheds the blood of man, by man his blood will be shed; for in His own image God has made mankind.
 >
@@ -86,7 +86,7 @@ The Christian traditions hold that the human race is in a condition of sin, whic
 
 1. **Evolution and human origins.** Christians differ on how to relate the biblical account to the scientific account of human origins. Some hold that human beings were created directly, and others hold that God created human beings through an evolutionary process, a view that many Catholic and Protestant theologians accept. The Catholic Church, in the encyclical *Humani generis* (1950), allowed research into whether the human body came from earlier living matter, while teaching that each soul is created directly by God.[^humani-generis] The historicity of [Adam and Eve](https://en.wikipedia.org/wiki/Adam_and_Eve "Adam and Eve on Wikipedia") is a point on which Christians differ.
 2. **Mind and brain.** Neuroscience raises the question of whether the soul is a separate reality or whether the mind is a function of the brain. Christian thinkers have responded with defenses of dualism and with non-reductive views of the person.[^karkkainen-humanity]
-3. **Technology and enhancement.** Genetic engineering, human enhancement, and artificial intelligence have led theologians to ask what is essential to being human and what limits there should be.
+3. **Technology and enhancement.** Advances in genetics, human enhancement, and artificial intelligence have led theologians to ask what is essential to being human and what limits there should be.
 4. **Gender, sexuality, and identity.** Contemporary debates on these topics are a subject on which Christian traditions have different teaching, and the article on [Christian Ethics](/systematic-theology/christian-ethics/) describes the main positions.
 
 ## Historical Context

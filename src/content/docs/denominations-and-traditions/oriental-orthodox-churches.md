@@ -61,7 +61,7 @@ Since the 1960s, there have been official dialogues between the Oriental Orthodo
 ### Disputed questions
 
 1. **Is the difference only verbal?** Many theologians say that the difference is in large part a matter of language, and others hold that real differences in the understanding of the unity of Christ remain.
-2. **The later councils.** The Eastern Orthodox accept councils after Ephesus, and the Oriental Orthodox do not. The status of the Second Council of Constantinople (553) and of the Third (680-681) is a subject of the dialogue.
+2. **The later councils.** The Eastern Orthodox accept councils after Ephesus, and the Oriental Orthodox do not. In the agreed statement of 1990 both families affirm the first three councils. The Eastern Orthodox present the teaching of the four later ones as agreeing with the shared faith, and the Oriental Orthodox respond to this positively.[^orthodox-oriental-1990]
 3. **The name.** Churches and scholars differ on whether to use "non-Chalcedonian," "pre-Chalcedonian," or "Oriental Orthodox." This article uses the last, which is the name the churches use for the family.
 4. **Church and community life.** The Oriental Orthodox have lived for centuries as minorities, and they have faced discrimination and violence in some places and periods. Their present situation differs from country to country, and the question of the protection of Christian minorities in the Middle East is a matter of concern for many of them.
 
