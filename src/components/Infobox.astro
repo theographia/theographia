@@ -13,7 +13,7 @@ const div = DIVISIONS.find((d) => d.slug === division);
 const catUrl = `/category/${slugify(row.category)}/`;
 const subUrl = `/category/${slugify(row.category)}/${slugify(row.subcategory)}/`;
 const lists = [
-	{ label: 'Read first', items: row.prerequisites },
+	{ label: 'Read first', items: row.prerequisites.filter((t) => published.has(t)) },
 ].filter((l) => l.items.length);
 ---
 
@@ -39,7 +39,7 @@ const lists = [
 						<ul>
 							{l.items.map((t) => (
 								<li>
-									{published.has(t) ? <a href={published.get(t)}>{t}</a> : <span class="theo-planned" title="This article is planned">{t}</span>}
+									<a href={published.get(t)}>{t}</a>
 								</li>
 							))}
 						</ul>
