@@ -24,7 +24,7 @@ He gives a second reason elsewhere. He had seen how Christians faced death witho
 
 Three works are certainly or probably his.
 
-- **First Apology** (about 155). An open letter to the emperor [Antoninus Pius](https://en.wikipedia.org/wiki/Antoninus_Pius "Antoninus Pius on Wikipedia") and his sons. An *apology* here means a speech for the defense.
+- **First Apology** (about 155).[^odcc] An open letter to the emperor [Antoninus Pius](https://en.wikipedia.org/wiki/Antoninus_Pius "Antoninus Pius on Wikipedia") and his sons. An *apology* here means a speech for the defense.
 - **Second Apology.** A shorter plea, written after some Christians were executed in Rome. Its date and its link to the first are uncertain.
 - **Dialogue with [Trypho](https://en.wikipedia.org/wiki/Dialogue_with_Trypho "Trypho on Wikipedia").** A long discussion with a [Jew](https://en.wikipedia.org/wiki/Jews "Jew on Wikipedia") about whether [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) is the Messiah. It is set in [Ephesus](https://en.wikipedia.org/wiki/Ephesus "Ephesus on Wikipedia") about 135, but it was written later.[^odcc][^forrest-apologetics]
 

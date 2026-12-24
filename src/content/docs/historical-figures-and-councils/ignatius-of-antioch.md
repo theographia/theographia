@@ -6,7 +6,7 @@ id: "THG-0610"
 
 ## Quick Summary
 
-Imagine a condemned prisoner writing seven short letters while soldiers march him across [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia") toward [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). The letters urge Christians to hold together and warn against teachers who deny that Christ truly suffered, and one of them begs the Roman church not to rescue him from the death he expects. Ignatius of Antioch (died about 107-110, by traditional dating) was a bishop of [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") in Syria and one of the earliest Christian writers after the [New Testament](/biblical-studies/new-testament/). His seven letters, written on his journey to Roman execution, are the main evidence for his life and thought.
+Imagine a condemned prisoner writing seven short letters while soldiers march him across [Asia Minor](https://en.wikipedia.org/wiki/Anatolia "Asia Minor on Wikipedia") toward [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"). The letters urge Christians to hold together and warn against teachers who deny that Christ truly suffered, and one of them begs the Roman church not to rescue him from the death he expects. Ignatius of Antioch (died about 107-110, by traditional dating) was a bishop of [Antioch](https://en.wikipedia.org/wiki/Antioch "Antioch on Wikipedia") in Syria and one of the earliest Christian writers after the [New Testament](/biblical-studies/new-testament/).[^odcc] His seven letters, written on his journey to Roman execution, are the main evidence for his life and thought.
 
 Ignatius is the earliest Christian writer to use the phrase "the Catholic Church," and his letters are a central witness to early Christian teaching on bishops, the [Eucharist](/systematic-theology/sacraments-and-ordinances/), and martyrdom. [Catholics](/denominations-and-traditions/catholic-church-catholicism/) and [Orthodox Christians](/denominations-and-traditions/eastern-orthodox-church/) honor him as a bishop and martyr; [Protestants](/denominations-and-traditions/protestant-christianity/) value him as an early witness, while historians debate the date and authenticity of the letters and how far they describe the churches of his time. This article builds on [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/) and presents his letters, their setting, and their reception.[^anf1][^cathen-ignatius][^chc1]
 
@@ -104,6 +104,7 @@ Most historians and churches agree that Ignatius's seven letters are among the e
 **Primary sources**
 
 - Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
 
 **Biography and scholarship**
 
@@ -130,3 +131,4 @@ Most historians and churches agree that Ignatius's seven letters are among the e
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Chicago: University of Chicago Press, 1971.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."

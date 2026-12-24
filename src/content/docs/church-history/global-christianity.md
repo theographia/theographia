@@ -64,7 +64,7 @@ Christians are a minority in many countries and face restrictions or violence in
 
 ### Unity and difference
 
-The worldwide church is held together by shared [creeds](/systematic-theology/creeds-of-the-early-church/), by the Bible, and by shared [sacraments](/systematic-theology/sacraments-and-ordinances/), and divided by differences in doctrine, practice, and authority. The ecumenical movement, which works for closer relations among separated churches, has aimed at unity, and the [World Council of Churches](https://en.wikipedia.org/wiki/World_Council_of_Churches "World Council of Churches on Wikipedia"), founded in 1948, now includes many churches from the Global South. The Lausanne Congress on World Evangelization of 1974 gathered [evangelicals](/denominations-and-traditions/evangelical-christianity/) from around the world and gave a greater voice to leaders from Africa, Asia, and Latin America. The question of how churches from different cultures can live together and take decisions is among the questions that Christianity faces in the twenty-first century.
+The worldwide church is held together by shared [creeds](/systematic-theology/creeds-of-the-early-church/), by the Bible, and by shared [sacraments](/systematic-theology/sacraments-and-ordinances/), and divided by differences in doctrine, practice, and authority. The ecumenical movement, which works for closer relations among separated churches, has aimed at unity, and the [World Council of Churches](https://en.wikipedia.org/wiki/World_Council_of_Churches "World Council of Churches on Wikipedia"), founded in 1948, now includes many churches from the Global South.[^wcc-history] The Lausanne Congress on World Evangelization of 1974 gathered [evangelicals](/denominations-and-traditions/evangelical-christianity/) from around the world and gave a greater voice to leaders from Africa, Asia, and Latin America.[^ndt-davie] The question of how churches from different cultures can live together and take decisions is among the questions that Christianity faces in the twenty-first century.
 
 ### Migration, mission in reverse, and the West
 
@@ -108,6 +108,7 @@ The few figures given in the text are Pew Research Center estimates for 2010 and
 - Sanneh, Lamin. [Christian Missions and the Western Guilt Complex](https://www.religion-online.org/article/christian-missions-and-the-western-guilt-complex/). *The Christian Century*, 8 April 1987. Religion Online.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
+- World Council of Churches. [History](https://www.oikoumene.org/about-the-wcc/history).
 
 **General histories**
 
@@ -131,3 +132,4 @@ The few figures given in the text are Pew Research Center estimates for 2010 and
 [^pew-spirit-power]: Pew Research Center. [Spirit and Power: A 10-Country Survey of Pentecostals](https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/). 2006.
 [^sanneh-guilt]: Sanneh, Lamin. [Christian Missions and the Western Guilt Complex](https://www.religion-online.org/article/christian-missions-and-the-western-guilt-complex/). *The Christian Century*, 8 April 1987. Religion Online.
 [^bonk-dacb]: Bonk, Jonathan J. [Ecclesiastical Cartography and the Invisible Continent](https://dacb.org/about/bonk-article/). Dictionary of African Christian Biography, 2008.
+[^wcc-history]: World Council of Churches. [History](https://www.oikoumene.org/about-the-wcc/history).

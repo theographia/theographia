@@ -82,7 +82,7 @@ Historians have long qualified the older picture of Geneva as a "theocracy" rule
 - **Lutherans** have respected him as a fellow reformer and agree with him on justification by faith alone, but the Lutheran confessions of the sixteenth century reject his teaching on the Lord's Supper, the [person of Christ](/systematic-theology/christology/), and predestination. See [Lutheran Reformation](/church-history/lutheran-reformation/).
 - **[Anglicans](/denominations-and-traditions/anglican-communion/), [Baptists](/denominations-and-traditions/baptist-traditions/), and other Protestants** have drawn on his work in various ways. Many Particular Baptists shared his view of election and rejected his view of infant baptism, and the [Puritans](/church-history/puritanism/) of England and [New England](https://en.wikipedia.org/wiki/New_England "New England on Wikipedia") drew widely on his work.[^macculloch-reformation]
 - **The Catholic Church** in his own time judged his teaching to be heresy, and the [Council of Trent](/church-history/catholic-reformation-and-council-of-trent/) condemned teachings on justification and the sacraments that Reformed theologians held, though it named no Reformer. Catholic scholars today study him as a major figure in the history of Christian thought.
-- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches** did not take part in the Reformation, though one Patriarch of Constantinople, [Cyril Lucaris](https://en.wikipedia.org/wiki/Cyril_Lucaris "Cyril Lucaris on Wikipedia"), held Reformed views, and a confession in his name, written in Latin in 1629, taught Reformed doctrine on several points. Synods of the Greek church condemned its teaching in 1638, 1643, and 1672, though the last two denied that Lucaris had written it.[^schaff-creeds]
+- **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/) churches** did not take part in the Reformation, though one Patriarch of Constantinople, [Cyril Lucaris](https://en.wikipedia.org/wiki/Cyril_Lucaris "Cyril Lucaris on Wikipedia"), held Reformed views, and a confession in his name, written in Latin in 1629, taught Reformed doctrine on several points. Synods of the Greek church condemned its teaching in 1638, 1642, and 1672, though the last two denied that Lucaris had written it.[^schaff-creeds][^ware-orthodox][^odcc]
 - **Other voices** include people who have criticized the discipline of Geneva and the death of Servetus, and defenders who point to the legal and religious standards of his time.
 
 ### Disputed questions
@@ -134,6 +134,8 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 
 - Manetsch, Scott M. *Calvin's Company of Pastors: Pastoral Care and the Emerging Reformed Church, 1536-1609*. New York: Oxford University Press, 2013.
 - Muller, Richard A. *Calvin and the Reformed Tradition: On the Work of Christ and the Order of Salvation*. Grand Rapids: Baker Academic, 2012.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
 
 **The Reformed tradition and its setting**
 
@@ -166,3 +168,5 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 [^books-culture-calvinism]: Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
 [^schaff-creeds]: Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds3.html).
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."

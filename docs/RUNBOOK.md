@@ -76,7 +76,7 @@ After 3c, open `docs/AUDIT-BACKLOG.md` and take the first two unchecked articles
 
 ## 4. Mechanical audit (Gate E)
 1. Save every fetched verse in a file `verses.json` kept outside the repo (scratchpad): `{"John 3:16": "exact BSB text", ...}`.
-2. `python3 scripts/audit-articles.py --verses verses.json <the 5 files>` must print `PROBLEMS: 0`.
+2. `python3 scripts/audit-articles.py --verses verses.json <the 5 files>` must print `PROBLEMS: 0`. Also run `python3 scripts/date-check.py` and `python3 scripts/date-check.py --compare`: give each date they list a footnote or a reason, and settle any two articles that disagree. When sources disagree about a date, say so in the article.
 3. `python3 scripts/wikipedia-links.py --audit` must print 0. `npx astro build` must pass. `node scripts/check-citations.mjs` and `node scripts/check-citations.mjs --articles` must pass.
 
 ## 5. Review pass (Gate D, internal; this is the real check)

@@ -46,7 +46,7 @@ The choice matters. If miracles are violations of law, they can look like God br
 
 ### Hume's argument
 
-Hume's essay "Of Miracles," part of his *Enquiry Concerning Human Understanding* (1748), is the most discussed text on the subject. He did not claim to prove that miracles cannot happen. He argued about evidence. A wise person, he wrote, "proportions his belief to the evidence." The laws of nature rest on uniform experience, and the evidence for a miracle is only the word of witnesses. It follows that
+Hume's essay "Of Miracles," part of his *Enquiry Concerning Human Understanding* (1748), is the most discussed text on the subject.[^sep-miracles][^odcc] He did not claim to prove that miracles cannot happen. He argued about evidence. A wise person, he wrote, "proportions his belief to the evidence." The laws of nature rest on uniform experience, and the evidence for a miracle is only the word of witnesses. It follows that
 
 - no testimony is enough to establish a miracle unless its falsehood would be more miraculous than the event it reports, and
 - in fact no such testimony has ever existed. Witnesses have been too few or too little educated, people enjoy wonders, the reports come mostly from remote times and peoples, and the miracles claimed by rival religions cancel one another out.[^hume-enquiry]
@@ -130,6 +130,7 @@ Christian traditions agree that God upholds the world at every moment and that h
 - De Cruz, Helen. [*Religion and Science*](https://plato.stanford.edu/archives/sum2022/entries/religion-science/). Stanford Encyclopedia of Philosophy, Summer 2022 Edition.
 - Keener, Craig S. *Miracles: The Credibility of the New Testament Accounts*. Grand Rapids: Baker Academic, 2011.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
 
 **Primary texts**
 
@@ -155,3 +156,4 @@ Christian traditions agree that God upholds the world at every moment and that h
 [^dei-filius]: First Vatican Council. [*Dei Filius*](https://www.papalencyclicals.net/councils/ecum20.htm) (Dogmatic Constitution on the Catholic Faith, 1870), chapter 3. Papal Encyclicals Online.
 [^cathen-miracle]: "[Miracle](https://www.newadvent.org/cathen/10338a.htm)." *The Catholic Encyclopedia*. New York: Robert Appleton, 1911.
 [^warfield-counterfeit]: Warfield, Benjamin B. [*Counterfeit Miracles*](https://archive.org/details/counterfeitmir00warf). New York: Charles Scribner's Sons, 1918, pp. 5-6. Internet Archive.
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."

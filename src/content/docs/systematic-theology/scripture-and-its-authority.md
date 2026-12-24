@@ -47,7 +47,7 @@ The [New Testament](/biblical-studies/new-testament/) does not offer a full theo
 
 Traditions use the words *infallible* and *inerrant* in different ways, and the words do not mean the same thing in every context.
 
-- **Inerrancy** is the claim that Scripture, correctly interpreted, contains no error. Conservative Protestants commonly affirm it. Some, including signers of the [Chicago Statement](https://en.wikipedia.org/wiki/Chicago_Statement_on_Biblical_Inerrancy "Chicago Statement on Wikipedia") on Biblical Inerrancy of 1978, understand it to extend to all that Scripture affirms, including matters of history and the natural world, and they allow for the use of figures of speech, round numbers, and different literary forms.
+- **Inerrancy** is the claim that Scripture, correctly interpreted, contains no error. Conservative Protestants commonly affirm it. Some, including signers of the [Chicago Statement](https://en.wikipedia.org/wiki/Chicago_Statement_on_Biblical_Inerrancy "Chicago Statement on Wikipedia") on Biblical Inerrancy of 1978, understand it to extend to all that Scripture affirms, including matters of history and the natural world, and they allow for the use of figures of speech, round numbers, and different literary forms.[^chicago-inerrancy]
 - **Infallibility** in many Protestant and Catholic uses means that Scripture does not fail to accomplish God's purposes or lead its readers astray in matters of faith and life. In Catholic teaching, *Dei Verbum* states that Scripture teaches "solidly, faithfully and without error" the truth that God wanted recorded for the sake of our [salvation](/systematic-theology/salvation-soteriology/), and Catholic scholars differ over how widely that principle is to be read.[^dei-verbum]
 - Some [evangelical](/denominations-and-traditions/evangelical-christianity/) and other scholars prefer to speak of Scripture's *truthfulness* or *trustworthiness* or to use the term *infallibility* instead of *inerrancy*, in part because of debates over how much precision the term demands.
 - Other theologians hold that Scripture is the church's authoritative witness but contains human limitations and errors on matters that are not central to its message.
@@ -136,6 +136,7 @@ Most Christian traditions confess that the Bible is God's word in some real sens
 - Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Vol. 1, *Prolegomena*. Grand Rapids: Baker Academic, 2003.
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- International Council on Biblical Inerrancy. [The Chicago Statement on Biblical Inerrancy](https://archive.etsjets.org/files/documents/Chicago_Statement.pdf) (1978).
 
 **Catholic and Orthodox**
 
@@ -168,3 +169,4 @@ Most Christian traditions confess that the Bible is God's word in some real sens
 [^vanhoozer-dod]: Vanhoozer, Kevin J. *The Drama of Doctrine: A Canonical-Linguistic Approach to Christian Theology*. Westminster John Knox, 2005.
 [^metzger-canon]: Metzger, Bruce M. *The Canon of the New Testament: Its Origin, Development, and Significance*. Oxford University Press, 1997.
 [^schaff-creeds2-trent]: Philip Schaff, ed. [*Creeds of Christendom, vol. 2: Council of Trent, Fourth Session*](https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html).
+[^chicago-inerrancy]: International Council on Biblical Inerrancy. [The Chicago Statement on Biblical Inerrancy](https://archive.etsjets.org/files/documents/Chicago_Statement.pdf) (1978).

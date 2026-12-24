@@ -19,7 +19,7 @@ Readers divide it in various ways. Most agree on the main joints.[^mcconville-is
 - **Chapters 1-12.** Warnings to Judah and Jerusalem, Isaiah's vision of God, the sign of Immanuel, and hopes for a just king. A song of thanks closes the section.
 - **Chapters 13-27.** Words about other nations, from [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") to [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"). Chapters 24-27, which some call an early form of apocalyptic writing, look to the whole earth, and to a feast where [God](/systematic-theology/doctrine-of-god/) will "swallow up" death.
 - **Chapters 28-35.** A series of woes on those who trust in Egypt and not in God. The section ends with a desert in flower.
-- **Chapters 36-39.** Stories of King Hezekiah and the [Assyrian](https://en.wikipedia.org/wiki/Assyria "Assyrian on Wikipedia") attack in 701 BC, nearly the same as those in 2 Kings. The last chapter warns that Babylon will one day carry off everything.
+- **Chapters 36-39.** Stories of King Hezekiah and the [Assyrian](https://en.wikipedia.org/wiki/Assyria "Assyrian on Wikipedia") attack in 701 BC, nearly the same as those in 2 Kings.[^odcc] The last chapter warns that Babylon will one day carry off everything.
 - **Chapters 40-55.** Comfort for exiles in Babylon. God is about to bring them home.
 - **Chapters 56-66.** Words for a community that is back in its land and is troubled and divided. The book closes with new heavens and a new earth.
 
