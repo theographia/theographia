@@ -799,7 +799,8 @@
   "priority": 1,
   "checked": "2026-12-22",
   "by_article": {
-   "pietism-and-the-evangelical-revivals": "Kingdom of Great Britain"
+   "pietism-and-the-evangelical-revivals": "Kingdom of Great Britain",
+   "pelagius": ""
   }
  },
  "British Empire": {
@@ -1280,7 +1281,10 @@
  "Constantius": {
   "title": "Constantius II",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-23",
+  "by_article": {
+   "constantine-and-the-constantinian-turn": "Constantius Chlorus"
+  }
  },
  "Coptic Orthodox Church": {
   "title": "Coptic Orthodox Church",
@@ -1335,7 +1339,7 @@
  "Council of Orange": {
   "title": "Council of Orange (529)",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Council of Vienne": {
   "title": "Council of Vienne",
@@ -4623,7 +4627,7 @@
  "Pope Zosimus": {
   "title": "Pope Zosimus",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
  },
  "Portugal": {
   "title": "Portugal",
@@ -4949,7 +4953,10 @@
  "Rufinus": {
   "title": "Tyrannius Rufinus",
   "priority": 1,
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "by_article": {
+   "pelagius": ""
+  }
  },
  "Rule of Benedict": {
   "title": "Rule of Saint Benedict",
@@ -7535,7 +7542,8 @@
   "title": "Socrates",
   "priority": 1,
   "by_article": {
-   "arian-controversy": "Socrates of Constantinople"
+   "arian-controversy": "Socrates of Constantinople",
+   "nestorius": "Socrates of Constantinople"
   },
   "checked": "2026-12-23"
  },
@@ -10678,6 +10686,138 @@
  },
  "Acts of Paul": {
   "title": "Acts of Paul",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Averil Cameron": {
+  "title": "Averil Cameron",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "David Bentley Hart": {
+  "title": "David Bentley Hart",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jacob Burckhardt": {
+  "title": "Jacob Burckhardt",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Oliver O'Donovan": {
+  "title": "Oliver O'Donovan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ronald Sider": {
+  "title": "Ron Sider",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Maxentius": {
+  "title": "Maxentius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Emperor Galerius": {
+  "title": "Galerius",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Crispus": {
+  "title": "Crispus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Fausta": {
+  "title": "Flavia Maxima Fausta",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Helena": {
+  "title": "Helena, mother of Constantine I",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Byzantium": {
+  "title": "Byzantium",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Elaine Pagels": {
+  "title": "Elaine Pagels",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Pope Innocent I": {
+  "title": "Pope Innocent I",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Zosimus": {
+  "title": "Pope Zosimus",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Diospolis": {
+  "title": "Lod",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John of Antioch": {
+  "title": "John I of Antioch",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Upper Egypt": {
+  "title": "Upper Egypt",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Kurdistan": {
+  "title": "Kurdistan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Mar Dinkha IV": {
+  "title": "Dinkha IV",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Ibn Kathir": {
+  "title": "Ibn Kathir",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Razi": {
+  "title": "Fakhr al-Din al-Razi",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Church of England": {
+  "title": "Church of England",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0530"
+ },
+ "Germanicia": {
+  "title": "Kahramanmaraş",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Roman Britain": {
+  "title": "Roman Britain",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "John Wesley": {
+  "title": "John Wesley",
+  "priority": 1,
+  "checked": "2026-12-23",
+  "planned": "THG-0680"
+ },
+ "John Cassian": {
+  "title": "John Cassian",
   "priority": 1,
   "checked": "2026-12-23"
  }

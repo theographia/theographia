@@ -8591,5 +8591,183 @@
 		"year": "2018",
 		"isbn": "9780393292497",
 		"note": "In Jonathan's Calibre library (epub). Introduction to Samuel and notes on 2 Samuel 11 and 21:19 read. The copyright page gives 2019. Read 2026-12-23."
+	},
+	{
+		"id": "augustine-confessions-10",
+		"kind": "online",
+		"who": "Augustine of Hippo",
+		"title": "Confessions, book 10 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/110110.htm",
+		"expect": "give what You command, and command what You will",
+		"note": "Chapter 29 read. Read 2026-12-23."
+	},
+	{
+		"id": "augustine-gest-pelag",
+		"kind": "online",
+		"who": "Augustine of Hippo",
+		"title": "On the Proceedings of Pelagius (New Advent)",
+		"url": "https://www.newadvent.org/fathers/1505.htm",
+		"expect": "Acquittal Becomes Suspected",
+		"note": "Chapters 16 and 44-45 read. Read 2026-12-23."
+	},
+	{
+		"id": "carthage-418",
+		"kind": "online",
+		"who": "Council of Carthage",
+		"title": "Canons against Pelagius and Caelestius, 418 (African Code, canons 108-116; New Advent)",
+		"url": "https://www.newadvent.org/fathers/3816.htm",
+		"expect": "was created mortal",
+		"note": "Canons 108 to 116 read. Read 2026-12-23."
+	},
+	{
+		"id": "ephesus-canons-newadvent",
+		"kind": "online",
+		"who": "Council of Ephesus",
+		"title": "Council of Ephesus (431), acts and canons (New Advent)",
+		"url": "https://www.newadvent.org/fathers/3810.htm",
+		"expect": "Celestius",
+		"note": "Canons 1 and 4 read. Read 2026-12-23."
+	},
+	{
+		"id": "pelagius-demetrias",
+		"kind": "online",
+		"who": "Pelagius",
+		"title": "Letter to Demetrias (Epistolae, Columbia University)",
+		"url": "https://epistolae.ctl.columbia.edu/letter/1296.html",
+		"expect": "God of justice",
+		"note": "Sections 3 to 16 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "gaudete-exsultate",
+		"kind": "online",
+		"who": "Francis, Pope",
+		"title": "Gaudete et Exsultate (19 March 2018)",
+		"url": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html",
+		"expect": "pelagian",
+		"note": "Nos. 47 to 59 read. Read 2026-12-23."
+	},
+	{
+		"id": "nestorius-bazaar-intro",
+		"kind": "online",
+		"who": "Driver, G. R., and Leonard Hodgson",
+		"title": "Nestorius, The Bazaar of Heracleides (1925): Introduction (tertullian.org)",
+		"url": "https://www.tertullian.org/fathers/nestorius_bazaar_0_intro.htm",
+		"expect": "Kotchanes",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "nestorius-bazaar-2-2",
+		"kind": "online",
+		"who": "Nestorius",
+		"title": "The Bazaar of Heracleides, book 2, part 2, trans. G. R. Driver and Leonard Hodgson (1925; tertullian.org)",
+		"url": "https://www.tertullian.org/fathers/nestorius_bazaar_5_book2_part2.htm",
+		"expect": "may Nestorius be anathematized",
+		"note": "Pages 370 to 380 read. Read 2026-12-23."
+	},
+	{
+		"id": "socrates-7",
+		"kind": "online",
+		"who": "Socrates Scholasticus",
+		"title": "Church History, book 7 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/26017.htm",
+		"expect": "the earth purged of",
+		"note": "Chapters 29, 32 and 34 read. Read 2026-12-23."
+	},
+	{
+		"id": "lactantius-deaths",
+		"kind": "online",
+		"who": "Lactantius",
+		"title": "On the Deaths of the Persecutors (New Advent)",
+		"url": "https://www.newadvent.org/fathers/0705.htm",
+		"expect": "to be delineated on the shields",
+		"note": "Chapters 44 and 48 read. Read 2026-12-23."
+	},
+	{
+		"id": "maarif-38",
+		"kind": "online",
+		"who": "Shafi, Muhammad",
+		"title": "Ma'arif al-Qur'an on sura 38, verse 21 (Quran.com)",
+		"url": "https://quran.com/en/38:21/tafsirs/en-tafsir-maarif-ul-quran",
+		"expect": "Uriah",
+		"note": "Read. The page does not name the author. Read 2026-12-23."
+	},
+	{
+		"id": "torah-davidic",
+		"kind": "online",
+		"who": "Goldberg, Ben",
+		"title": "The Davidic Dynasty (Torah.org)",
+		"url": "https://torah.org/learning/the-davidic-dynasty/",
+		"expect": "offspring of Your servant David",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "allison-historical",
+		"kind": "book",
+		"who": "Allison, Gregg R.",
+		"title": "Historical Theology: An Introduction to Christian Doctrine",
+		"publisher": "Zondervan",
+		"year": "2011",
+		"isbn": "9780310230137",
+		"note": "In Jonathan's Calibre library (epub). Chapters on sin and providence read in part. Read 2026-12-23."
+	},
+	{
+		"id": "pagels-adam",
+		"kind": "book",
+		"who": "Pagels, Elaine",
+		"title": "Adam, Eve, and the Serpent",
+		"publisher": "Vintage",
+		"year": "1989",
+		"isbn": "9780679722328",
+		"note": "In Jonathan's Calibre library (epub). The epub is a 2020 reissue. Chapters 5 and 6 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "hart-atheist",
+		"kind": "book",
+		"who": "Hart, David Bentley",
+		"title": "Atheist Delusions: The Christian Revolution and Its Fashionable Enemies",
+		"publisher": "Yale University Press",
+		"year": "2009",
+		"isbn": "9780300111903",
+		"note": "In Jonathan's Calibre library (epub). Passages on Constantine read. Read 2026-12-23."
+	},
+	{
+		"id": "stevenson-new-eusebius",
+		"kind": "book",
+		"who": "Stevenson, J.",
+		"title": "A New Eusebius: Documents Illustrating the History of the Church to AD 337",
+		"publisher": "Baker Academic",
+		"year": "2012",
+		"isbn": "9780801039713",
+		"note": "In Jonathan's Calibre library (epub). Revised by W. H. C. Frend. The library copy gives 2013; the catalog gives 2012. Documents 249-250 and 276 read. Read 2026-12-23."
+	},
+	{
+		"id": "kemeny-church-state",
+		"kind": "book",
+		"who": "Kemeny, P. C.",
+		"title": "Church, State and Public Justice: Five Views",
+		"publisher": "IVP Academic",
+		"year": "2007",
+		"isbn": "9780830827961",
+		"note": "In Jonathan's Calibre library (epub). Ronald Sider's chapter read in part. Read 2026-12-23."
+	},
+	{
+		"id": "weinandy-suffer",
+		"kind": "book",
+		"who": "Weinandy, Thomas G.",
+		"title": "Does God Suffer?",
+		"publisher": "University of Notre Dame Press",
+		"year": "2000",
+		"isbn": "9780268008901",
+		"note": "In Jonathan's Calibre library (epub). Section on Nestorius and the communication of idioms read. Read 2026-12-23."
+	},
+	{
+		"id": "sanders-judaism",
+		"kind": "book",
+		"who": "Sanders, E. P.",
+		"title": "Judaism: Practice and Belief, 63 BCE-66 CE",
+		"publisher": "Augsburg Fortress",
+		"year": "2016",
+		"isbn": "9781506406107",
+		"note": "In Jonathan's Calibre library (epub). The book says Fortress Press; the catalog gives the parent company. Passages on hopes for a messiah read. Read 2026-12-23."
 	}
 ]

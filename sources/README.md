@@ -302,6 +302,13 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | tsumura-2samuel | Tsumura, David Toshio | *The Second Book of Samuel* | Eerdmans | 2019 | 9780802870964 | In Jonathan's Calibre library (epub). Comment on 2 Samuel 7 read in part. Read 2026-12-23. |
 | carr-resilience | Carr, David M. | *Holy Resilience: The Bible's Traumatic Origins* | Yale University Press | 2014 | 9780300210248 | In Jonathan's Calibre library (epub). Chapter 1 read in part. Read 2026-12-23. |
 | alter-hebrew-bible | Alter, Robert | *The Hebrew Bible: A Translation with Commentary* | W. W. Norton & Company | 2018 | 9780393292497 | In Jonathan's Calibre library (epub). Introduction to Samuel and notes on 2 Samuel 11 and 21:19 read. The copyright page gives 2019. Read 2026-12-23. |
+| allison-historical | Allison, Gregg R. | *Historical Theology: An Introduction to Christian Doctrine* | Zondervan | 2011 | 9780310230137 | In Jonathan's Calibre library (epub). Chapters on sin and providence read in part. Read 2026-12-23. |
+| pagels-adam | Pagels, Elaine | *Adam, Eve, and the Serpent* | Vintage | 1989 | 9780679722328 | In Jonathan's Calibre library (epub). The epub is a 2020 reissue. Chapters 5 and 6 read in part. Read 2026-12-23. |
+| hart-atheist | Hart, David Bentley | *Atheist Delusions: The Christian Revolution and Its Fashionable Enemies* | Yale University Press | 2009 | 9780300111903 | In Jonathan's Calibre library (epub). Passages on Constantine read. Read 2026-12-23. |
+| stevenson-new-eusebius | Stevenson, J. | *A New Eusebius: Documents Illustrating the History of the Church to AD 337* | Baker Academic | 2012 | 9780801039713 | In Jonathan's Calibre library (epub). Revised by W. H. C. Frend. The library copy gives 2013; the catalog gives 2012. Documents 249-250 and 276 read. Read 2026-12-23. |
+| kemeny-church-state | Kemeny, P. C. | *Church, State and Public Justice: Five Views* | IVP Academic | 2007 | 9780830827961 | In Jonathan's Calibre library (epub). Ronald Sider's chapter read in part. Read 2026-12-23. |
+| weinandy-suffer | Weinandy, Thomas G. | *Does God Suffer?* | University of Notre Dame Press | 2000 | 9780268008901 | In Jonathan's Calibre library (epub). Section on Nestorius and the communication of idioms read. Read 2026-12-23. |
+| sanders-judaism | Sanders, E. P. | *Judaism: Practice and Belief, 63 BCE-66 CE* | Augsburg Fortress | 2016 | 9781506406107 | In Jonathan's Calibre library (epub). The book says Fortress Press; the catalog gives the parent company. Passages on hopes for a messiah read. Read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -954,3 +961,15 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | eusebius-constantine-1-28 | Eusebius of Caesarea | Life of Constantine, book 1, chapter 28 (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iv.vi.i.xxviii.html | Read. Read 2026-12-23. |
 | eusebius-constantine-4-36 | Eusebius of Caesarea | Life of Constantine, book 4, chapter 36: letter of Constantine to Eusebius (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iv.vi.iv.xxxvi.html | Read. Read 2026-12-23. |
 | quran-38 | The Quran | The Quran, sura 38, verses 21-26 (The Clear Quran, trans. Mustafa Khattab; Quran.com) | https://quran.com/38/21-26 | Read. Read 2026-12-23. |
+| augustine-confessions-10 | Augustine of Hippo | Confessions, book 10 (New Advent) | https://www.newadvent.org/fathers/110110.htm | Chapter 29 read. Read 2026-12-23. |
+| augustine-gest-pelag | Augustine of Hippo | On the Proceedings of Pelagius (New Advent) | https://www.newadvent.org/fathers/1505.htm | Chapters 16 and 44-45 read. Read 2026-12-23. |
+| carthage-418 | Council of Carthage | Canons against Pelagius and Caelestius, 418 (African Code, canons 108-116; New Advent) | https://www.newadvent.org/fathers/3816.htm | Canons 108 to 116 read. Read 2026-12-23. |
+| ephesus-canons-newadvent | Council of Ephesus | Council of Ephesus (431), acts and canons (New Advent) | https://www.newadvent.org/fathers/3810.htm | Canons 1 and 4 read. Read 2026-12-23. |
+| pelagius-demetrias | Pelagius | Letter to Demetrias (Epistolae, Columbia University) | https://epistolae.ctl.columbia.edu/letter/1296.html | Sections 3 to 16 read in part. Read 2026-12-23. |
+| gaudete-exsultate | Francis, Pope | Gaudete et Exsultate (19 March 2018) | https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20180319_gaudete-et-exsultate.html | Nos. 47 to 59 read. Read 2026-12-23. |
+| nestorius-bazaar-intro | Driver, G. R., and Leonard Hodgson | Nestorius, The Bazaar of Heracleides (1925): Introduction (tertullian.org) | https://www.tertullian.org/fathers/nestorius_bazaar_0_intro.htm | Read. Read 2026-12-23. |
+| nestorius-bazaar-2-2 | Nestorius | The Bazaar of Heracleides, book 2, part 2, trans. G. R. Driver and Leonard Hodgson (1925; tertullian.org) | https://www.tertullian.org/fathers/nestorius_bazaar_5_book2_part2.htm | Pages 370 to 380 read. Read 2026-12-23. |
+| socrates-7 | Socrates Scholasticus | Church History, book 7 (New Advent) | https://www.newadvent.org/fathers/26017.htm | Chapters 29, 32 and 34 read. Read 2026-12-23. |
+| lactantius-deaths | Lactantius | On the Deaths of the Persecutors (New Advent) | https://www.newadvent.org/fathers/0705.htm | Chapters 44 and 48 read. Read 2026-12-23. |
+| maarif-38 | Shafi, Muhammad | Ma'arif al-Qur'an on sura 38, verse 21 (Quran.com) | https://quran.com/en/38:21/tafsirs/en-tafsir-maarif-ul-quran | Read. The page does not name the author. Read 2026-12-23. |
+| torah-davidic | Goldberg, Ben | The Davidic Dynasty (Torah.org) | https://torah.org/learning/the-davidic-dynasty/ | Read. Read 2026-12-23. |

@@ -18,7 +18,7 @@ The council also deposed [Dioscorus](https://en.wikipedia.org/wiki/Pope_Dioscoru
 
 The path to the council ran through five dates:
 
-- 431: the [Council of Ephesus](/church-history/council-of-ephesus-431/) condemns the teaching associated with [Nestorius](https://en.wikipedia.org/wiki/Nestorius "Nestorius on Wikipedia").
+- 431: the [Council of Ephesus](/church-history/council-of-ephesus-431/) condemns the teaching associated with [Nestorius](/historical-figures-and-councils/nestorius/).
 - 433: Cyril and John of Antioch agree on the Formula of Union.
 - 448: [Flavian](https://en.wikipedia.org/wiki/Flavian_of_Constantinople "Flavian on Wikipedia") condemns Eutyches at a local synod in Constantinople.
 - 449: a second council at Ephesus restores Eutyches and deposes Flavian.

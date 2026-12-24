@@ -583,5 +583,14 @@
   "/historical-figures-and-councils/david/",
   "\\s+[A-Z]|\\s+(?:du|ben|bar|de|van|von)\\b",
   "(?:[A-Z][a-z]+|[A-Z]\\.|[Cc]ity of|[Ss]tar of|Treasury of) $"
+ ],
+ "Pelagius": "/historical-figures-and-councils/pelagius/",
+ "Nestorius": "/historical-figures-and-councils/nestorius/",
+ "Emperor Constantine": "/church-history/constantine-and-the-constantinian-turn/",
+ "Constantine the Great": "/church-history/constantine-and-the-constantinian-turn/",
+ "Constantine": [
+  "/church-history/constantine-and-the-constantinian-turn/",
+  "\\s+(?:[A-Z]|the Great|of )",
+  "(?:[A-Z][a-z]+|[A-Z]\\.|Donation of|Life of|Arch of) $"
  ]
 }

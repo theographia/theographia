@@ -1006,5 +1006,26 @@
 		"credit": "Lucas van Leyden; Cleveland Museum of Art",
 		"license": "CC0",
 		"source": "https://clevelandart.org/art/1923.774"
+	},
+	"THG-0627": {
+		"file": "thg-0627.jpg",
+		"caption": "Pelagius, labeled \"the heretic,\" in the Nuremberg Chronicle of 1493. No portrait from his own time exists.",
+		"credit": "Workshop of Michel Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200641257"
+	},
+	"THG-0629": {
+		"file": "thg-0629.jpg",
+		"caption": "Nestorius as a Dutch artist imagined him in 1701, for a history of the church and of heretics.",
+		"credit": "Romeyn de Hooghe; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200204884"
+	},
+	"THG-0247": {
+		"file": "thg-0247.jpg",
+		"caption": "Constantine sees a shining cross in the sky before his army. Etching by Jan Luyken, 1701.",
+		"credit": "Jan Luyken; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200225036"
 	}
 }

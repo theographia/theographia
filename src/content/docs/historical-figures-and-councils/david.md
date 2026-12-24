@@ -48,7 +48,7 @@ The last king of David's line lost his throne when [Babylon](https://en.wikipedi
 
 ### David and the Psalms
 
-Almost half of the [Psalms](/biblical-studies/book-of-psalms/) carry a heading with the words *ledavid*. The phrase is usually translated "of David," but it could also mean "about David," "for David's use," or "in the tradition of David." [Tremper Longman](https://en.wikipedia.org/wiki/Tremper_Longman "Tremper Longman on Wikipedia") explains these choices and notes that "by David" is the traditional understanding. He thinks that the later editors who added the headings did mean to name David as the author.[^longman-psalms] Many other scholars doubt that David wrote most of these psalms. Whoever wrote them, readers have long heard David's voice in the Psalms, above all in [Psalm 51](https://en.wikipedia.org/wiki/Psalm_51 "Psalm 51 on Wikipedia"), a prayer for forgiveness that its heading connects with Bathsheba. See [Book of Psalms](/biblical-studies/book-of-psalms/).
+Almost half of the [Psalms](/biblical-studies/book-of-psalms/) carry a heading with the words *ledavid*. The phrase is usually translated "of David," but it could also mean "about David," "for David's use," or "in the tradition of David." [Tremper Longman](https://en.wikipedia.org/wiki/Tremper_Longman "Tremper Longman on Wikipedia") explains these choices and notes that "by David" is the traditional understanding. He thinks that the later editors who added the headings did mean to name David as the author.[^longman-psalms] Many other scholars doubt that David wrote these psalms. Several of them speak of the temple, which was not built until after his death.[^declaisse-psalms] Whoever wrote them, readers have long heard David's voice in the Psalms, above all in [Psalm 51](https://en.wikipedia.org/wiki/Psalm_51 "Psalm 51 on Wikipedia"), a prayer for forgiveness that its heading connects with Bathsheba. See [Book of Psalms](/biblical-studies/book-of-psalms/).
 
 ## Historical Context
 
@@ -89,11 +89,11 @@ Alter knows of no better portrait of a whole human life in ancient literature. T
 
 ## Where Things Stand
 
-**In Judaism.** David is the model king and the singer of the Psalms. Traditional Jewish prayer asks for the return of his royal line, and in traditional belief the Messiah will come from it. Jews do not believe that Jesus was that Messiah.
+**In Judaism.** David is the model king and the singer of the Psalms. Traditional Jewish prayer asks for the return of his royal line, and in traditional belief the Messiah will come from it.[^torah-davidic] In the time of Jesus, Jewish hopes took many forms. E. P. Sanders finds a king from David's line in the leading role in only one Jewish work of that age, the seventeenth of the *Psalms of Solomon*.[^sanders-judaism] Jews do not believe that Jesus was the Messiah.
 
 **In Christianity.** Christians see in Jesus the heir who makes the promise to David last forever. Matthew and Luke trace his family through David. Kärkkäinen notes that Jesus turned down the political power that many people linked with the title.[^karkkainen-christology] Christians have also taken David as a model of repentance. Preachers in many traditions use his fall as a warning that gifts and a sincere faith do not make anyone safe from grave sin.
 
-**In Islam.** David (Dawud) is honored as a prophet and king to whom God gave the Psalms.[^bennett-quran] The Quran tells of two men who brought him a dispute about sheep. David then realized that God had tested him, and he asked for forgiveness.[^quran-38] The passage does not mention Bathsheba. Many Muslim scholars reject the biblical story of adultery and murder, because they hold that prophets are protected from such sins.
+**In Islam.** David (Dawud) is honored as a prophet and king to whom God gave the Psalms.[^bennett-quran] The Quran tells of two men who brought him a dispute about sheep. David then realized that God had tested him, and he asked for forgiveness.[^quran-38] The passage does not mention Bathsheba. Many Muslim scholars reject the biblical story of adultery and murder. The commentary *Ma'arif al-Qur'an* calls it a fabrication, and it names Ibn Kathir and Razi among the scholars who turned it down. It prefers to leave David's fault unexplained, as the Quran does.[^maarif-38]
 
 **Questions still open.** Historians continue to argue about the size of David's kingdom and the date of the sources. Readers continue to ask how a man could be so devout and so destructive. The Bible gives no simple answer. It lets him be judged by the same God who chose him.
 
@@ -119,11 +119,15 @@ Alter knows of no better portrait of a whole human life in ancient literature. T
 - Long, V. Philips. *1 and 2 Samuel: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Downers Grove, IL: IVP Academic, 2020.
 - Longman, Tremper, III. *Psalms: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Nottingham: Inter-Varsity Press, 2014.
 - Provan, Iain, V. Philips Long, and Tremper Longman III. *A Biblical History of Israel*. 2nd ed. Louisville: Westminster John Knox Press, 2015.
+- Sanders, E. P. *Judaism: Practice and Belief, 63 BCE-66 CE*. Minneapolis: Fortress Press, 2016.
 - Tsumura, David Toshio. *The Second Book of Samuel*. New International Commentary on the Old Testament. Grand Rapids: Eerdmans, 2019.
+- deClaissé-Walford, Nancy, Rolf A. Jacobson, and Beth LaNeel Tanner. *The Book of Psalms*. New International Commentary on the Old Testament. Grand Rapids: Eerdmans, 2014.
 
 **Texts and documents**
 
+- Goldberg, Ben. ["The Davidic Dynasty."](https://torah.org/learning/the-davidic-dynasty/) *Exploring the Siddur*. Torah.org, 2024.
 - The Quran, sura 38, verses 21-26. [The Clear Quran](https://quran.com/38/21-26), translated by Mustafa Khattab. Quran.com.
+- [Commentary on sura 38, verse 21](https://quran.com/en/38:21/tafsirs/en-tafsir-maarif-ul-quran). *Ma'arif al-Qur'an*. Quran.com.
 
 **Translation used**
 
@@ -139,3 +143,7 @@ Alter knows of no better portrait of a whole human life in ancient literature. T
 [^alter-hebrew-bible]: Alter, Robert. *The Hebrew Bible: A Translation with Commentary*. New York: W. W. Norton, 2019.
 [^bennett-quran]: Bennett, Matthew Aaron. *The Qur'an and the Christian*. Grand Rapids: Kregel Academic, 2022.
 [^quran-38]: The Quran, sura 38, verses 21-26. [The Clear Quran](https://quran.com/38/21-26), translated by Mustafa Khattab. Quran.com.
+[^declaisse-psalms]: deClaissé-Walford, Nancy, Rolf A. Jacobson, and Beth LaNeel Tanner. *The Book of Psalms*. New International Commentary on the Old Testament. Grand Rapids: Eerdmans, 2014.
+[^torah-davidic]: Goldberg, Ben. ["The Davidic Dynasty."](https://torah.org/learning/the-davidic-dynasty/) *Exploring the Siddur*. Torah.org, 2024.
+[^sanders-judaism]: Sanders, E. P. *Judaism: Practice and Belief, 63 BCE-66 CE*. Minneapolis: Fortress Press, 2016.
+[^maarif-38]: [Commentary on sura 38, verse 21](https://quran.com/en/38:21/tafsirs/en-tafsir-maarif-ul-quran). *Ma'arif al-Qur'an*. Quran.com.

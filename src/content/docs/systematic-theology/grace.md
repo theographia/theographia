@@ -6,7 +6,7 @@ id: "THG-0131"
 
 ## Quick Summary
 
-The major Christian traditions hold that [salvation](/systematic-theology/salvation-soteriology/) is God's free gift and not a human achievement, and since the early fifth century, when [Augustine](/historical-figures-and-councils/augustine-of-hippo/) answered the teacher [Pelagius](https://en.wikipedia.org/wiki/Pelagius "Pelagius on Wikipedia"), they have argued about what that leaves for human freedom and effort to do. The question divided the churches again in the sixteenth-century [Reformation](/church-history/protestant-reformation/).
+The major Christian traditions hold that [salvation](/systematic-theology/salvation-soteriology/) is God's free gift and not a human achievement, and since the early fifth century, when [Augustine](/historical-figures-and-councils/augustine-of-hippo/) answered the teacher [Pelagius](/historical-figures-and-councils/pelagius/), they have argued about what that leaves for human freedom and effort to do. The question divided the churches again in the sixteenth-century [Reformation](/church-history/protestant-reformation/).
 
 In Christian teaching, grace is God's free and undeserved favor toward human beings, expressed above all in the gift of [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) and the new life that he gives. The word translates the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *charis*, which has the sense of favor or goodness shown to those who have not earned it.[^mounce] Christians hold that salvation, and everything good in the Christian life, comes from God's initiative and not from human merit.
 
