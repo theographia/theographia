@@ -326,12 +326,12 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | angell-dandelion-early | Angell, Stephen W., and Pink Dandelion, eds. | *Early Quakers and Their Theological Thought: 1647-1723* | Cambridge University Press | 2015 | 9781316355084 | PDF supplied by Jonathan. The number is that of the electronic edition, because the catalog misnames the publisher of the hardback read (9781107050525). Introduction and Gwyn's chapter on Fox and others read in part. Read 2026-12-24. |
 | moo-romans | Moo, Douglas J. | *The Epistle to the Romans* | Eerdmans | 1996 | 9780802823175 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
 | schreiner-romans | Schreiner, Thomas R. | *Romans* | Baker Books | 1998 | 9780801021497 | Copy in Jonathan's Calibre library; passages read 2026-12-24. Theme headings and part of the introduction read. |
-| fitzmyer-romans | Fitzmyer, Joseph A. | *Romans: A New Translation with Introduction and Commentary* | Yale University Press | 2008 | 9780300140781 | Copy in Jonathan's Calibre library; passages read 2026-12-24. First published by Doubleday, 1993. |
+| fitzmyer-romans | Fitzmyer, Joseph A. | *Romans: A New Translation with Introduction and Commentary* | Yale University Press | 1993 | 9780300140781 | Copy in Jonathan's Calibre library; passages read 2026-12-24. First published by Doubleday, 1993; the copy read is the first Yale impression, 2008. |
 | gaventa-romans | Gaventa, Beverly Roberts | *Romans: A Commentary* | Westminster John Knox Press | 2024 | 9780664221003 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
 | longenecker-romans | Longenecker, Richard N. | *The Epistle to the Romans* | Eerdmans | 2016 | 9780802824486 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
 | olson-story | Olson, Roger E. | *The Story of Christian Theology* | InterVarsity Press | 1999 | 9780830815050 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
 | dunn-neither | Dunn, James D. G. | *Neither Jew nor Greek: A Contested Identity* | Eerdmans | 2015 | 9780802839336 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
-| hart-dht | Hart, Trevor A., ed. | *The Dictionary of Historical Theology* | Paternoster | 2000 | 9781842270028 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
+| hart-dht | Hart, Trevor A., ed. | *The Dictionary of Historical Theology* | Paternoster (Authentic Media) | 2000 | 9781842270028 | Copy in Jonathan's Calibre library; passages read 2026-12-24. |
 
 ## Online texts and documents
 
@@ -1054,7 +1054,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | chrysostom-acts-29 | John Chrysostom | Homily 29 on the Acts of the Apostles (New Advent) | https://www.newadvent.org/fathers/210129.htm | Read 2026-12-24. |
 | chrysostom-priesthood | John Chrysostom | On the Priesthood, book 5 (New Advent) | https://www.newadvent.org/fathers/19225.htm | Read 2026-12-24. |
 | royal-king-faith | The Royal Family | The King and faith | https://www.royal.uk/the-king-and-faith | Read 2026-12-24. |
-| lords-spiritual | House of Lords Library | Lords Spiritual in the House of Lords explained | https://lordslibrary.parliament.uk/lords-spiritual-in-the-house-of-lords-explained/ | Read 2026-12-24. |
+| church-lords-spiritual | The Church of England in Parliament | Lords Spiritual | https://churchinparliament.org/about-the-lords-spiritual/ | Read 2026-12-24. |
 | cofe-synod | Church of England | Synod structure | https://www.churchofengland.org/national-bodies/general-synod/synod-structure | Read 2026-12-24. |
 | cofe-attendance | Church of England | Church attendance grows for fifth year in a row (figures for 2025) | https://www.churchofengland.org/news/church-attendance-grows-fifth-year-row-0 | Read 2026-12-24. |
 | cofe-llf | Church of England | House of Bishops shares letter to the Church as Living in Love and Faith approaches conclusion | https://www.churchofengland.org/media/news-and-press-releases/house-bishops-shares-letter-church-living-love-and-faith-approaches-conclusion | Read 2026-12-24. |

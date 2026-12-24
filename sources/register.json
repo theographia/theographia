@@ -9422,9 +9422,9 @@
 		"who": "Fitzmyer, Joseph A.",
 		"title": "Romans: A New Translation with Introduction and Commentary",
 		"publisher": "Yale University Press",
-		"year": "2008",
+		"year": "1993",
 		"isbn": "9780300140781",
-		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24. First published by Doubleday, 1993."
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24. First published by Doubleday, 1993; the copy read is the first Yale impression, 2008."
 	},
 	{
 		"id": "gaventa-romans",
@@ -9471,7 +9471,7 @@
 		"kind": "book",
 		"who": "Hart, Trevor A., ed.",
 		"title": "The Dictionary of Historical Theology",
-		"publisher": "Paternoster",
+		"publisher": "Paternoster (Authentic Media)",
 		"year": "2000",
 		"isbn": "9781842270028",
 		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
@@ -9531,11 +9531,11 @@
 		"note": "Read 2026-12-24."
 	},
 	{
-		"id": "lords-spiritual",
+		"id": "church-lords-spiritual",
 		"kind": "online",
-		"who": "House of Lords Library",
-		"title": "Lords Spiritual in the House of Lords explained",
-		"url": "https://lordslibrary.parliament.uk/lords-spiritual-in-the-house-of-lords-explained/",
+		"who": "The Church of England in Parliament",
+		"title": "Lords Spiritual",
+		"url": "https://churchinparliament.org/about-the-lords-spiritual/",
 		"expect": "Winchester",
 		"note": "Read 2026-12-24."
 	},

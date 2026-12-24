@@ -16,7 +16,7 @@ Its Supreme Governor is a king, some of its bishops sit in [Parliament](https://
 
 The older title, "Supreme Head," was Henry VIII's; [Elizabeth I](https://en.wikipedia.org/wiki/Elizabeth_I "Elizabeth I on Wikipedia") took the milder "Supreme Governor."[^royal-king-faith][^odcc]
 
-Twenty-six of its bishops and archbishops sit in the [House of Lords](https://en.wikipedia.org/wiki/House_of_Lords "House of Lords on Wikipedia"). Five sit by right of their office ([Canterbury](https://en.wikipedia.org/wiki/Canterbury "Canterbury on Wikipedia"), York, [London](https://en.wikipedia.org/wiki/London "London on Wikipedia"), Durham, and Winchester) and the rest are drawn from the other English dioceses.[^lords-spiritual]
+Twenty-six of its bishops and archbishops sit in the [House of Lords](https://en.wikipedia.org/wiki/House_of_Lords "House of Lords on Wikipedia"). Five sit by right of their office ([Canterbury](https://en.wikipedia.org/wiki/Canterbury "Canterbury on Wikipedia"), York, [London](https://en.wikipedia.org/wiki/London "London on Wikipedia"), Durham, and Winchester) and the rest are drawn from the other English dioceses.[^church-lords-spiritual]
 
 The [New Testament](/biblical-studies/new-testament/) asks Christians to pray for those who govern, a duty the church's public worship carries out for the sovereign:
 
@@ -114,7 +114,7 @@ The sharpest present dispute concerns same-sex relationships. Prayers of blessin
 
 [^royal-king-faith]: "The King and faith," The Royal Family (royal.uk).
 
-[^lords-spiritual]: House of Lords Library, "Lords Spiritual in the House of Lords explained."
+[^church-lords-spiritual]: The Church of England in Parliament, "Lords Spiritual."
 
 [^cofe-synod]: Church of England, "Synod structure."
 
