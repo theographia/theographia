@@ -55,7 +55,7 @@ The teaching for which Augustine is best known arose from his dispute with [Pela
 
 Augustine's own teaching, in outline, was as follows.
 
-- **Original sin.** The sin of [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") wounded the whole human race. Every person is born with a damaged will, with a tendency to disorder (which Augustine called concupiscence), and, in his view, with a share in the guilt of the first sin. He read a text in [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") in the Latin version that he used in a way that supported this view:[^kelly-ecd]
+- **Original sin.** The sin of [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") wounded the whole human race. Every person is born with a damaged will, with a tendency to disorder (which Augustine called concupiscence), and, in his view, with a share in the guilt of the first sin. He read a text in [Romans](/biblical-studies/letter-to-the-romans/) in the Latin version that he used in a way that supported this view:[^kelly-ecd]
 
   > Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned.
   >

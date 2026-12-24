@@ -1048,5 +1048,26 @@
 		"credit": "Museum of Fine Arts, Boston, via Wikimedia Commons (public domain)",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:Painting_of_a_Quaker_Meeting.jpg"
+	},
+	"THG-0624": {
+		"file": "thg-0624.jpg",
+		"caption": "John Chrysostom, an early Byzantine mosaic in Hagia Sophia.",
+		"credit": "Public domain, via Wikimedia Commons",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg"
+	},
+	"THG-0437": {
+		"file": "thg-0437.jpg",
+		"caption": "Saint Paul Writing His Epistles, attributed to Valentin de Boulogne, seventeenth century.",
+		"credit": "Public domain, via Wikimedia Commons",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Valentin_de_Boulogne_-_Saint_Paul_Writing_His_Epistles_-_BF.1991.4_-_Museum_of_Fine_Arts.jpg"
+	},
+	"THG-0530": {
+		"file": "thg-0530.jpg",
+		"caption": "Canterbury Cathedral, seat of the Archbishop of Canterbury.",
+		"credit": "Michael Rowe, public domain, via Wikimedia Commons",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:Canterbury_cathedral.jpg"
 	}
 }

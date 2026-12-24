@@ -9395,5 +9395,175 @@
 		"year": "2015",
 		"isbn": "9781316355084",
 		"note": "PDF supplied by Jonathan. The number is that of the electronic edition, because the catalog misnames the publisher of the hardback read (9781107050525). Introduction and Gwyn's chapter on Fox and others read in part. Read 2026-12-24."
+	},
+	{
+		"id": "moo-romans",
+		"kind": "book",
+		"who": "Moo, Douglas J.",
+		"title": "The Epistle to the Romans",
+		"publisher": "Eerdmans",
+		"year": "1996",
+		"isbn": "9780802823175",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+	},
+	{
+		"id": "schreiner-romans",
+		"kind": "book",
+		"who": "Schreiner, Thomas R.",
+		"title": "Romans",
+		"publisher": "Baker Books",
+		"year": "1998",
+		"isbn": "9780801021497",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24. Theme headings and part of the introduction read."
+	},
+	{
+		"id": "fitzmyer-romans",
+		"kind": "book",
+		"who": "Fitzmyer, Joseph A.",
+		"title": "Romans: A New Translation with Introduction and Commentary",
+		"publisher": "Yale University Press",
+		"year": "2008",
+		"isbn": "9780300140781",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24. First published by Doubleday, 1993."
+	},
+	{
+		"id": "gaventa-romans",
+		"kind": "book",
+		"who": "Gaventa, Beverly Roberts",
+		"title": "Romans: A Commentary",
+		"publisher": "Westminster John Knox Press",
+		"year": "2024",
+		"isbn": "9780664221003",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+	},
+	{
+		"id": "longenecker-romans",
+		"kind": "book",
+		"who": "Longenecker, Richard N.",
+		"title": "The Epistle to the Romans",
+		"publisher": "Eerdmans",
+		"year": "2016",
+		"isbn": "9780802824486",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+	},
+	{
+		"id": "olson-story",
+		"kind": "book",
+		"who": "Olson, Roger E.",
+		"title": "The Story of Christian Theology",
+		"publisher": "InterVarsity Press",
+		"year": "1999",
+		"isbn": "9780830815050",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+	},
+	{
+		"id": "dunn-neither",
+		"kind": "book",
+		"who": "Dunn, James D. G.",
+		"title": "Neither Jew nor Greek: A Contested Identity",
+		"publisher": "Eerdmans",
+		"year": "2015",
+		"isbn": "9780802839336",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+	},
+	{
+		"id": "hart-dht",
+		"kind": "book",
+		"who": "Hart, Trevor A., ed.",
+		"title": "The Dictionary of Historical Theology",
+		"publisher": "Paternoster",
+		"year": "2000",
+		"isbn": "9781842270028",
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+	},
+	{
+		"id": "cathen-chrysostom",
+		"kind": "online",
+		"who": "Catholic Encyclopedia",
+		"title": "St. John Chrysostom (New Advent)",
+		"url": "https://www.newadvent.org/cathen/08452b.htm",
+		"expect": "Cucusus",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "socrates-6",
+		"kind": "online",
+		"who": "Socrates Scholasticus",
+		"title": "Church History, book 6 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/26016.htm",
+		"expect": "Secundus",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "chrysostom-matthew-50",
+		"kind": "online",
+		"who": "John Chrysostom",
+		"title": "Homily 50 on Matthew (New Advent)",
+		"url": "https://www.newadvent.org/fathers/200150.htm",
+		"expect": "golden",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "chrysostom-acts-29",
+		"kind": "online",
+		"who": "John Chrysostom",
+		"title": "Homily 29 on the Acts of the Apostles (New Advent)",
+		"url": "https://www.newadvent.org/fathers/210129.htm",
+		"expect": "twice in every week",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "chrysostom-priesthood",
+		"kind": "online",
+		"who": "John Chrysostom",
+		"title": "On the Priesthood, book 5 (New Advent)",
+		"url": "https://www.newadvent.org/fathers/19225.htm",
+		"expect": "discourses",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "royal-king-faith",
+		"kind": "online",
+		"who": "The Royal Family",
+		"title": "The King and faith",
+		"url": "https://www.royal.uk/the-king-and-faith",
+		"expect": "Supreme Governor",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "lords-spiritual",
+		"kind": "online",
+		"who": "House of Lords Library",
+		"title": "Lords Spiritual in the House of Lords explained",
+		"url": "https://lordslibrary.parliament.uk/lords-spiritual-in-the-house-of-lords-explained/",
+		"expect": "Winchester",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "cofe-synod",
+		"kind": "online",
+		"who": "Church of England",
+		"title": "Synod structure",
+		"url": "https://www.churchofengland.org/national-bodies/general-synod/synod-structure",
+		"expect": "478",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "cofe-attendance",
+		"kind": "online",
+		"who": "Church of England",
+		"title": "Church attendance grows for fifth year in a row (figures for 2025)",
+		"url": "https://www.churchofengland.org/news/church-attendance-grows-fifth-year-row-0",
+		"expect": "707,000",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "cofe-llf",
+		"kind": "online",
+		"who": "Church of England",
+		"title": "House of Bishops shares letter to the Church as Living in Love and Faith approaches conclusion",
+		"url": "https://www.churchofengland.org/media/news-and-press-releases/house-bishops-shares-letter-church-living-love-and-faith-approaches-conclusion",
+		"expect": "Love and Faith",
+		"note": "Read 2026-12-24."
 	}
 ]

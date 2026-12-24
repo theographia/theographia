@@ -36,7 +36,7 @@ The New Testament presents Jesus as human and as having a unique relationship wi
   >
   > Philippians 2:5-8 (BSB)
 
-  The [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") passage speaks of the Son as a descendant of [David](/historical-figures-and-councils/david/) according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead.[^brown-nt] See Romans 1:3-4.
+  The [Romans](/biblical-studies/letter-to-the-romans/) passage speaks of the Son as a descendant of [David](/historical-figures-and-councils/david/) according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead.[^brown-nt] See Romans 1:3-4.
 
 Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. [Larry Hurtado](https://en.wikipedia.org/wiki/Larry_Hurtado "Larry Hurtado on Wikipedia") argues that devotion to Jesus burst out within the first years after his death.[^hurtado-lord] [Bart Ehrman](https://en.wikipedia.org/wiki/Bart_D._Ehrman "Bart Ehrman on Wikipedia") holds that Jesus was first seen as a man whom God exalted, and only later as a divine being who came to earth.[^ehrman-how-jesus] Christians commonly hold that the later doctrine expresses what the earlier witness implied.
 

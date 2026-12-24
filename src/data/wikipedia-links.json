@@ -10958,5 +10958,20 @@
   "title": "Articles of Schwabach",
   "priority": 1,
   "checked": "2026-12-24"
+ },
+ "Council of Arles": {
+  "title": "Synod of Arles",
+  "priority": 2,
+  "checked": "2026-12-24"
+ },
+ "Theodore of Tarsus": {
+  "title": "Theodore of Tarsus",
+  "priority": 2,
+  "checked": "2026-12-24"
+ },
+ "Thomas Becket": {
+  "title": "Thomas Becket",
+  "priority": 2,
+  "checked": "2026-12-24"
  }
 }

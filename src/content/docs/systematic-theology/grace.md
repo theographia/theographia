@@ -102,7 +102,7 @@ All the major traditions agree that salvation and everything good in the Christi
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)
 - [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)
-- Letter to the Romans
+- [Letter to the Romans](/biblical-studies/letter-to-the-romans/)
 
 ## Selected Bibliography
 
