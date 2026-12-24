@@ -9493,7 +9493,7 @@
 	},
 	{
 		"term": "Great Persecution",
-		"definition": "The last and widest Roman attack on the church, begun by the Emperor Diocletian in 303. Churches were torn down and Scriptures burned, and many Christians were jailed or killed.",
+		"definition": "The widest and harshest Roman attack on the church, begun by the Emperor Diocletian in 303. Churches were torn down and Scriptures burned, and many Christians were jailed or killed.",
 		"article": "Eusebius of Caesarea",
 		"match": [
 			"Great Persecution"
@@ -9538,7 +9538,9 @@
 		"definition": "A prophet at David's court. He brought David the promise of a lasting royal line, and later accused him over Bathsheba and Uriah.",
 		"article": "David",
 		"match": [
-			"Nathan"
+			"prophet Nathan",
+			"Nathan answered",
+			"Nathan brought"
 		]
 	},
 	{
@@ -9593,7 +9595,7 @@
 	},
 	{
 		"term": "Absalom",
-		"definition": "A son of King David who killed his brother Amnon and later led a revolt against his father.",
+		"definition": "A son of King David who killed his half-brother Amnon and later led a revolt against his father.",
 		"article": "David",
 		"match": [
 			"Absalom"
@@ -9627,7 +9629,7 @@
 	},
 	{
 		"term": "Royal apology",
-		"definition": "A kind of ancient writing that defends a king against charges, especially a king who gained the throne in a doubtful way.",
+		"definition": "A kind of ancient writing that answers charges against a king and argues that his rule is lawful.",
 		"article": "David",
 		"match": [
 			"royal defense",

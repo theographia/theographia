@@ -171,8 +171,16 @@
  "last things": "/systematic-theology/eschatology/",
  "the prophets": "/biblical-studies/old-testament-prophets/",
  "Old Testament prophets": "/biblical-studies/old-testament-prophets/",
- "covenant": "/biblical-studies/covenant-in-the-bible/",
- "covenants": "/biblical-studies/covenant-in-the-bible/",
+ "covenant": [
+  "/biblical-studies/covenant-in-the-bible/",
+  null,
+  "[Aa]rk of the $"
+ ],
+ "covenants": [
+  "/biblical-studies/covenant-in-the-bible/",
+  null,
+  "[Aa]rk of the $"
+ ],
  "Pentecostal": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
  "Charismatic": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
  "charismatic": "/denominations-and-traditions/pentecostal-and-charismatic-christianity/",
