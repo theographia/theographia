@@ -8894,7 +8894,8 @@
    "jan-hus": "Parliament of England",
    "john-knox": "Parliament of Scotland",
    "thirty-nine-articles-of-religion": "Parliament of England",
-   "puritanism": "Parliament of England"
+   "puritanism": "Parliament of England",
+   "quakers-religious-society-of-friends": "Parliament of England"
   },
   "before": "(?:Acts? of|World\\'s) $",
   "checked": "2026-12-23"
