@@ -38,7 +38,7 @@ Cyril, who became bishop of Alexandria in 412, belonged to the tradition that st
 
 The Emperor [Theodosius II](https://en.wikipedia.org/wiki/Theodosius_II "Theodosius II on Wikipedia") called a council to meet at Ephesus at Pentecost 431. Cyril arrived with a large number of bishops, and he opened the council on 22 June, before John, the bishop of Antioch, and the other eastern bishops had arrived, and before the delegates of the pope. The emperor's commissioner protested, and Nestorius, who was in the city, refused to appear until all the bishops had come. The council read the letters of Cyril and of Nestorius, found Nestorius's teaching to be wrong, and deposed him.[^schaff-hcc3-ephesus][^percival-councils]
 
-When John of Antioch and the bishops with him arrived, they protested at the way the council had been held, and they held a rival council, which deposed Cyril and Memnon, the bishop of Ephesus. When the papal delegates came, they joined the first council and confirmed its decision. The emperor, for a time, held Cyril, Memnon, and Nestorius in custody, and he finally accepted the deposition of Nestorius, who was allowed to retire to a monastery near Antioch and was later exiled to [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), where he is thought to have died around 451.[^schaff-hcc3-ephesus][^chc2]
+When [John of Antioch](https://en.wikipedia.org/wiki/John_I_of_Antioch "John of Antioch on Wikipedia") and the bishops with him arrived, they protested at the way the council had been held, and they held a rival council, which deposed Cyril and Memnon, the bishop of Ephesus. When the papal delegates came, they joined the first council and confirmed its decision. The emperor, for a time, held Cyril, Memnon, and Nestorius in custody, and he finally accepted the deposition of Nestorius, who was allowed to retire to a monastery near Antioch and was later exiled to [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"), where he is thought to have died around 451.[^schaff-hcc3-ephesus][^chc2]
 
 The proceedings at Ephesus were not those of a calm assembly, and historians say that politics, rivalry, and haste were present alongside the theological questions.[^macculloch-history][^schaff-hcc3-ephesus]
 
@@ -47,7 +47,7 @@ The proceedings at Ephesus were not those of a calm assembly, and historians say
 - **Approval of Cyril's letter.** The council approved Cyril's second letter to Nestorius, which affirms that the Word united human nature to himself in his person, and that the Virgin may be called *Theotokos* because she bore the Word made flesh. The council did not issue a separate definition of the title, and the churches that count it as ecumenical understand it as affirming the title.[^percival-councils][^chc2]
 - **The condemnation of Nestorius.** The council deposed him and condemned the teaching attributed to him.
 - **The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) as the norm.** One canon forbade anyone to compose a faith to rival that of Nicaea (325).[^percival-councils] It has later been cited in the debates between [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia") about the *Filioque* (the phrase "and from the Son," which the Western church added to the statement, in the later form of the creed associated with Constantinople (381), that the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) proceeds from the Father), for which see [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/) and [Trinity](/systematic-theology/trinity/).
-- **Pelagianism.** The council also dealt with the followers of [Pelagius](/historical-figures-and-councils/pelagius/), and it condemned the teaching of Caelestius, a follower of Pelagius who had come to the East. The question of [grace](/systematic-theology/grace/) and free will is treated in Grace.
+- **Pelagianism.** The council also dealt with the followers of [Pelagius](/historical-figures-and-councils/pelagius/), and it condemned the teaching of Caelestius, his associate, who had come to the East.[^odcc] The question of [grace](/systematic-theology/grace/) and free will is treated in Grace.
 - **Other canons.** It confirmed the independence of the church of [Cyprus](https://en.wikipedia.org/wiki/Cyprus "Cyprus on Wikipedia") from the see of Antioch.[^percival-councils][^chc2]
 
 ### The Formula of Union
@@ -68,9 +68,9 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 ### Disputed questions
 
 1. **What did Nestorius teach?** See above.
-2. **Politics and doctrine.** How far the council was shaped by the rivalry of Alexandria and Constantinople and by the emperor's wishes, and how far by the theological questions, is disputed.
-3. **The meaning of the title.** Churches that accept *Theotokos* explain it in different ways, as a safeguard for the doctrine of Christ, as an expression of devotion, or both.
-4. **Was the division necessary?** Modern dialogues between the Church of the East and the Catholic and Orthodox churches have raised the question of how far the separation arose from differences of language and politics, and how far from differences of faith.
+2. **Politics and doctrine.** [J. N. D. Kelly](https://en.wikipedia.org/wiki/John_Norman_Davidson_Kelly "J. N. D. Kelly on Wikipedia") says that in this controversy doctrine was unusually entangled with politics and personalities. He finds in Cyril both jealousy of Constantinople and real theological concern.[^kelly-ecd]
+3. **The meaning of the title.** Churches that accept *Theotokos* do not all draw the same conclusions from it. For [Kallistos Ware](https://en.wikipedia.org/wiki/Kallistos_Ware "Kallistos Ware on Wikipedia"), an Orthodox bishop, the title protects the doctrine of Christ, and devotion to Mary rests on that doctrine.[^ware-orthodox] Gregg Allison, an evangelical, accepts it as a statement about who her son is, but not as a sign of an exalted status for Mary.[^allison-baker-dict]
+4. **Was the division necessary?** Modern dialogues have raised the question of how far the separation of the Church of the East arose from differences of language and politics, and how far from differences of faith. In 1994 [Pope John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II "Pope John Paul II on Wikipedia") and Patriarch [Mar Dinkha IV](https://en.wikipedia.org/wiki/Dinkha_IV "Mar Dinkha IV on Wikipedia") declared that the divisions "were due in large part to misunderstandings."[^vatican-christological-1994]
 
 ## Historical Context
 
@@ -113,6 +113,7 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. Nicene and Post-Nicene Fathers, 2nd series, vol. 14. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html). (A nineteenth-century translation of the council documents.)
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 
 **Doctrine and reception**
 
@@ -142,3 +143,4 @@ The churches that count Ephesus as ecumenical agree that Christ is one person an
 [^vatican-christological-1994]: John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.

@@ -22,7 +22,7 @@ The Bible uses many names and images for God. The name given to [Moses](/histori
 
 - **Analogy.** Western writers, especially [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/), taught that words such as "good" and "wise" can be said of God and of creatures in related but not identical senses.[^aquinas-summa]
 - **Apophatic (negative) theology.** Eastern writers stress that God is beyond all concepts, and that it is often truer to say what God is not than what God is. They do not deny that God can be known and spoken of, but they hold that knowledge of God is always accompanied by mystery.[^louth-eo][^ware-orthodox]
-- **Metaphor and revealed names.** Many writers hold that God's self-revelation, especially in naming himself and in Christ, authorizes the use of certain names and images.
+- **Metaphor and revealed names.** Traditionalist writers hold that God's self-revelation, especially in naming himself and in Christ, authorizes certain names and images. Donald Bloesch, arguing against feminist proposals to change them, held that new images would give a different idea of God.[^karkkainen-god]
 
 The prophet [Isaiah](/historical-figures-and-councils/isaiah/) gives an expression of the difference between God and human beings:
 
@@ -43,9 +43,9 @@ Theologians describe God's character through attributes. Several schemes are use
   Traditionally this has been taken to mean that God does not change in his being, knowledge, or purposes. Some contemporary theologians argue that God changes in relationship, in that God responds to creatures, and they distinguish between God's unchanging character and God's responsive action.[^erickson-ct]
 
 - **Power, knowledge, and presence.** God is described as all-powerful (omnipotent), all-knowing (omniscient), and present everywhere (omnipresent). Theologians discuss what these mean precisely, for example whether omnipotence includes the ability to do what is logically contradictory ([Millard Erickson](https://en.wikipedia.org/wiki/Millard_Erickson "Millard Erickson on Wikipedia") answers that it does not),[^erickson-ct] and how God's knowledge of the future is related to human freedom.
-- **Holiness.** God's holiness is central in the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) and is the theme of the vision of Isaiah in the temple. See [Isaiah](/historical-figures-and-councils/isaiah/) 6:3.
+- **Holiness.** God is far above all he has made and wholly free from evil. This is the theme of the vision of Isaiah in the temple.[^allison-baker-dict] See [Isaiah](/historical-figures-and-councils/isaiah/) 6:3.
 
-- **Mercy, justice, and love.** The Old Testament gives a classic statement of God's character when God declares his name to Moses:
+- **Mercy, justice, and love.** The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) gives a classic statement of God's character when God declares his name to Moses:
 
   > Then the LORD passed in front of Moses and called out: “The LORD, the LORD God, is compassionate and gracious, slow to anger, abounding in loving devotion and faithfulness, maintaining loving devotion to a thousand generations, forgiving iniquity, transgression, and sin. Yet He will by no means leave the guilty unpunished; He will visit the iniquity of the fathers on their children and grandchildren to the third and fourth generations.”
   >
@@ -124,6 +124,7 @@ Christians agree that there is one God, creator and sustainer, holy, loving, jus
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 
 **Eastern and Western traditions**
 
@@ -161,3 +162,4 @@ Christians agree that there is one God, creator and sustainer, holy, loving, jus
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
 [^karkkainen-god]: Kärkkäinen, Veli-Matti. *The Doctrine of God: A Global Introduction*. Baker Academic, 2004.
 [^matz-impassibility]: Matz, Robert J., and A. Chadwick Thornhill, eds. *Divine Impassibility: Four Views of God's Emotions and Suffering*. IVP Academic, 2019.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.

@@ -87,7 +87,7 @@ Some theologians doubt that evil should be explained at all. They point out that
 - **[Catholic](/denominations-and-traditions/catholic-church-catholicism/).** The *Catechism of the Catholic Church* says that to the question of evil "no quick answer will suffice" and that the whole of the Christian faith is the answer. It teaches that God is in no way the cause of moral evil, that he permits it out of respect for his creatures' freedom, and that he knows how to bring good from it.[^ccc]
 - **[Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/).** [Thomas Hopko](https://en.wikipedia.org/wiki/Thomas_Hopko "Thomas Hopko on Wikipedia"), writing for the [Orthodox Church in America](https://en.wikipedia.org/wiki/Orthodox_Church_in_America "Orthodox Church in America on Wikipedia"), says that God is not the cause of sickness, suffering, and death, which came through the devil's deceit and human sin, but that God makes use of them to heal and save. In Christ, he adds, the forgiveness of sins, the healing of the body, the destruction of the devil, and the raising of the dead are one act.[^hopko-sickness]
 - **[Reformed](/denominations-and-traditions/reformed-christianity/).** The Reformed confessions teach that God governs all things and yet is not the author of sin. The [Westminster Confession](/church-history/westminster-assembly-1643-1653/) says that the sinfulness of an act proceeds only from the creature.[^westminster-confession-ccel] Critics, including many Arminians, ask how both statements can be true.
-- **Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/).** These traditions lay weight on a real human freedom to accept or refuse God, and commonly appeal to it in explaining evil.
+- **Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/).** These traditions lay weight on a real freedom, restored by [grace](/systematic-theology/grace/), to accept or refuse God, and commonly appeal to it in explaining evil.[^olson-arminian]
 - **Process and open [theology](/systematic-theology/christian-theology/).** Some modern thinkers revise the doctrine of God. Process theology holds that God persuades but does not compel, so that he cannot simply prevent evil. Open theism teaches a God who is deeply affected by what his creatures do, and questions the traditional view that he foreknows all of their free choices. Critics answer that a God without control of the world could not be trusted to overcome its evil.[^ndt-davie]
 
 ## Historical Context
@@ -138,6 +138,7 @@ Many philosophers now accept that evil does not strictly contradict the existenc
 - Perrine, Timothy. [*Skeptical Theism*](https://plato.stanford.edu/archives/spr2026/entries/skeptical-theism/). Stanford Encyclopedia of Philosophy.
 - Beebe, James R. [*Logical Problem of Evil*](https://iep.utm.edu/evil-log/). Internet Encyclopedia of Philosophy.
 - Trakakis, Nick. [*The Evidential Problem of Evil*](https://iep.utm.edu/evil-evi/). Internet Encyclopedia of Philosophy.
+- Olson, Roger E. *Arminian Theology: Myths and Realities*. Downers Grove, IL: InterVarsity Press, 2006.
 
 **Theological works**
 
@@ -173,3 +174,4 @@ Many philosophers now accept that evil does not strictly contradict the existenc
 [^augustine-enchiridion]: Augustine of Hippo. [*Handbook on Faith, Hope, and Love*](https://www.newadvent.org/fathers/1302.htm), chapter 11. New Advent.
 [^aquinas-summa]: Aquinas, Thomas. [*Summa Theologica*](https://www.ccel.org/ccel/aquinas/summa.html), Part I, question 2, article 3. Christian Classics Ethereal Library.
 [^maxwell-lisbon]: Maxwell, Kenneth. ["Lisbon 1755: The First 'Modern' Disaster."](https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf) University of Oxford, Modern Languages.
+[^olson-arminian]: Olson, Roger E. *Arminian Theology: Myths and Realities*. Downers Grove, IL: InterVarsity Press, 2006.
