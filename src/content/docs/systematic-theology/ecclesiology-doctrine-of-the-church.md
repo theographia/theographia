@@ -18,13 +18,13 @@ This article describes the biblical images of the church, the classical marks of
 
 ### Images of the church in the New Testament
 
-The New Testament does not give one definition of the church. It uses many images, among them the body of Christ, the people of God, the temple of the Spirit, the bride of Christ, and the flock of the shepherd. Several are central.
+The New Testament does not give one definition of the church. It uses many images. Among them are the body of Christ, the bride of Christ, and the temple of the Spirit,[^hahn-catholic-dict] and also the people of God (1 Peter 2:9-10) and the flock of the shepherd (John 10:16). Several are central.
 
 > And I tell you that you are Peter, and on this rock I will build My church, and the gates of Hades will not prevail against it.
 >
 > Matthew 16:18 (BSB)
 
-Christians understand this saying in different ways. Catholic teaching sees in it the basis for the office of [Peter](/historical-figures-and-councils/peter-the-apostle/) and his successors, while many Orthodox and Protestant interpreters take the rock to be Peter's confession of faith, or Christ himself, or Peter as the first among the apostles without a successor in a special office. The article on [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/) describes how such differences in reading arise.
+Christians understand this saying in different ways. Catholic teaching sees in it the basis for the office of [Peter](/historical-figures-and-councils/peter-the-apostle/) and his successors, as the Catechism explains.[^ccc] Orthodox theologians often see Peter's succession in every bishop, and not only in the bishop of Rome. They commonly grant Rome a special link with Peter, but as a primacy of honor and not a supreme jurisdiction.[^ware-orthodox] Many Protestant interpreters take the rock to be Peter's confession of faith, or Christ himself, or Peter as the first among the apostles without a successor in office. The article on [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/) describes how such differences in reading arise.
 
 [Paul](/historical-figures-and-councils/paul-the-apostle/) speaks of the church as the body of Christ.
 
@@ -39,9 +39,9 @@ The first letter of Peter applies to the church the language used of [Israel](ht
 The [Nicene Creed](/systematic-theology/creeds-of-the-early-church/), in the form used by most churches, confesses belief in one, holy, catholic, and apostolic church. The four marks, unity, holiness, catholicity, and apostolicity, have been interpreted differently.[^odcc]
 
 - **One.** The church is one because it has one Lord, one faith, and one baptism. The traditions differ on whether this unity requires one visible organization, with a single structure of authority, or whether it is spiritual and compatible with many separate church bodies.[^ccc]
-- **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the [early church](/church-history/early-christianity-first-third-centuries/), and later movements, held that the church must be a community of the pure. A major tradition, especially after Augustine's controversy with the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), a North African group that tied the validity of the sacraments to the holiness of the minister, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.
+- **Holy.** The church is holy because it belongs to God and is set apart by the Spirit, though its members are sinners. Some groups in the [early church](/church-history/early-christianity-first-third-centuries/), and later movements, held that the church must be a community of the pure. A major tradition, especially after Augustine's controversy with the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), a North African group that tied the validity of the sacraments to the holiness of the minister, held that the church on earth includes sinners and that the sacraments do not depend on the holiness of the minister.[^mcgrath-ct]
 - **Catholic.** The word means universal or whole. It points to the church's extension through all places and times, and to its fullness of faith. The word is also the name of the Roman Catholic Church, and the Orthodox, [Anglican](/denominations-and-traditions/anglican-communion/), and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches also use it of themselves in the creedal sense.
-- **Apostolic.** The church is founded on the apostles and keeps their teaching and mission. Churches differ on whether apostolicity is preserved chiefly by the faithful keeping of apostolic teaching or also by the historic succession of bishops, a question that a planned article on apostolic succession will treat.
+- **Apostolic.** The church is founded on the apostles and keeps their teaching and mission. Churches differ on whether apostolicity is preserved chiefly by the faithful keeping of apostolic teaching or also by the historic succession of bishops,[^allison-baker-dict] a question that a planned article on apostolic succession will treat.
 
 ### Ministry, order, and authority
 
@@ -51,7 +51,7 @@ The New Testament mentions apostles, elders or presbyters, overseers or bishops,
 - **[Presbyterian](/denominations-and-traditions/reformed-christianity/).** Authority is held by elders in representative assemblies, as in the Reformed and Presbyterian churches.
 - **Congregational.** Authority rests in the local congregation, as in [Baptist](/denominations-and-traditions/baptist-traditions/) and many other free churches.
 
-Most Protestant churches also teach the priesthood of all believers, drawing on texts such as 1 Peter 2:9, which holds that all Christians have access to God and a share in the church's ministry. They have generally not taken this to remove the need for ordained ministers, though they understand ordination differently from the Catholic and Orthodox churches.
+Most Protestant churches also teach the priesthood of all believers, drawing on texts such as 1 Peter 2:9, which holds that all Christians have access to God and a share in the church's ministry.[^allison-baker-dict] They have generally not taken this to remove the need for ordained ministers, though they understand ordination differently from the Catholic and Orthodox churches.
 
 ### Word, sacrament, and discipline
 
@@ -113,6 +113,9 @@ The traditions agree that the church belongs to Christ, is called together by th
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 
 **Traditions and confessions**
 
@@ -151,3 +154,6 @@ The traditions agree that the church belongs to Christ, is called together by th
 [^chc2]: Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge University Press, 2007.
 [^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Church."
+[^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^hahn-catholic-dict]: Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.

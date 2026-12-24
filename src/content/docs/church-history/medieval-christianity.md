@@ -18,13 +18,13 @@ This article gives an overview. It builds on [History of Christianity](/church-h
 
 ### The shape of the period
 
-Historians divide the Middle Ages in various ways. A common division is into the early Middle Ages (about 500 to 1000), the high Middle Ages (about 1000 to 1300), and the late Middle Ages (about 1300 to 1500). The older idea that the early centuries were a "dark age" of ignorance is not accepted by most historians today, who point to the continuity of Roman culture and the creative work of monks and scholars, as well as to real losses of learning and of political order in the West.
+Historians divide the Middle Ages in various ways. A common division is into the early Middle Ages (about 500 to 1000), the high Middle Ages (about 1000 to 1300), and the late Middle Ages (about 1300 to 1500). The older idea that the early centuries were a "dark age" of ignorance is misleading, in the view of historians such as Diarmaid MacCulloch, who point to the creative work of monks and scholars as well as to real losses of learning and of political order in the West.[^macculloch-history]
 
 Christianity in the period existed in three main regions.
 
 - **The Latin West.** The area of the former Western [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia") and of the peoples who settled it, where the church used [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") and recognized the bishop of Rome as its head. It is the region of the church that later divided into [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
-- **The Greek East.** The Byzantine Empire, with its capital at [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), and the churches that came from it among the Slavic and other peoples. This is the region of the church that became the [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/).
-- **The churches of Asia and Africa.** Communities in Egypt, [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia"), [Armenia](https://en.wikipedia.org/wiki/Armenia "Armenia on Wikipedia"), [Ethiopia](https://en.wikipedia.org/wiki/Ethiopia "Ethiopia on Wikipedia"), Persia, and India, some of which did not accept the council of [Chalcedon](/church-history/council-of-chalcedon-451/), and which lived for much of the period under Muslim rulers.
+- **The Greek East.** The Byzantine Empire, with its capital at [Constantinople](https://en.wikipedia.org/wiki/Constantinople "Constantinople on Wikipedia"), and the churches that came from it among the Slavic and other peoples.[^macculloch-history] This is the region of the church that became the [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/).
+- **The churches of Asia and Africa.** Communities in Egypt, [Syria](https://en.wikipedia.org/wiki/Syria_%28region%29 "Syria on Wikipedia"), [Armenia](https://en.wikipedia.org/wiki/Armenia "Armenia on Wikipedia"), [Ethiopia](https://en.wikipedia.org/wiki/Ethiopia "Ethiopia on Wikipedia"), Persia, and India, many of which did not accept the council of [Chalcedon](/church-history/council-of-chalcedon-451/). Those in Egypt, Syria, and Persia lived for much of the period under Muslim rulers, while Ethiopia remained a Christian kingdom.[^macculloch-history]
 
 ### The early Middle Ages in the West
 
@@ -36,7 +36,7 @@ In the late eighth and early ninth centuries, the Frankish king [Charlemagne](ht
 
 ### Monasticism
 
-Monastic life, which began in the deserts of [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") and Syria in the third and fourth centuries, grew into a large movement in the medieval West. Its roots are in passages of the [New Testament](/biblical-studies/new-testament/) that monks took as a call. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) says to a rich man:
+Monastic life, which began in the deserts of [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") and Syria in the third and fourth centuries,[^macculloch-history] grew into a large movement in the medieval West. Its roots are in passages of the [New Testament](/biblical-studies/new-testament/) that monks took as a call. [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) says to a rich man:
 
 > Jesus told him, “If you want to be perfect, go, sell your possessions and give to the poor, and you will have treasure in heaven. Then come, follow Me.”
 >
@@ -86,7 +86,7 @@ The medieval church also faced groups it regarded as heretics, among them the Ca
 
 The fourteenth and fifteenth centuries brought a series of crises. The [Black Death](https://en.wikipedia.org/wiki/Black_Death "Black Death on Wikipedia") of 1347 to 1351 killed a large part of Europe's population and raised questions of God's judgment. The papacy was based at [Avignon](https://en.wikipedia.org/wiki/Avignon "Avignon on Wikipedia"), in southern France, from 1309 to 1377, and from 1378 to 1417 the Western church was divided between rival popes, a division called the Western Schism, which the [Council of Constance](https://en.wikipedia.org/wiki/Council_of_Constance "Council of Constance on Wikipedia") ended. In this period, reformers such as John Wyclif in England, who died in 1384, and [Jan Hus](/historical-figures-and-councils/jan-hus/) in [Bohemia](https://en.wikipedia.org/wiki/Bohemia "Bohemia on Wikipedia"), who was burned at the stake in 1415 at [Constance](https://en.wikipedia.org/wiki/Konstanz "Constance on Wikipedia"), criticized the church's wealth and authority and called for a return to Scripture. Lay piety flourished in pilgrimage, in devotion to saints and relics, in confraternities, and in movements such as the Brethren of the Common Life, with their emphasis on inner devotion. In the East, the Byzantine Empire declined, and Constantinople fell to the Ottoman Turks in 1453.[^macculloch-history]
 
-These developments prepared the way for the Protestant Reformation of the sixteenth century, though historians disagree about whether the late medieval church was in decline or in a period of vigorous religious life, and many argue that it was both.
+These developments prepared the way for the Protestant Reformation of the sixteenth century, though historians disagree about the state of the late medieval church. Diarmaid MacCulloch, summing up recent research, concludes that it was in better health than Protestant accounts have often suggested, and that most lay people were content with it.[^macculloch-reformation]
 
 ### Christianity beyond the empires
 
@@ -94,7 +94,7 @@ In Asia, the [Church of the East](/denominations-and-traditions/church-of-the-ea
 
 ## Historical Context
 
-The period has been told in different ways by different traditions. Catholic writers have stressed the unity of Christendom, the achievements of its theology and art, and the development of the papacy. Orthodox writers stress the continuity of the Eastern church with the councils and the Fathers, and regard the Western developments in papal authority and the *Filioque* as departures. Protestant writers have often seen a growing corruption that led to the Reformation, while many Protestant and secular historians now stress the vitality and variety of medieval religion. Historians study the period using sources such as monastic chronicles, church records, saints' lives, sermons, and art.
+The period has been told in different ways by different traditions. Catholic writers have stressed the unity of Christendom, the achievements of its theology and art, and the development of the papacy. Orthodox writers stress the continuity of the Eastern church with the councils and the Fathers, and regard the Western developments in papal authority and the *Filioque* as departures.[^ware-orthodox] Protestant writers have often seen a growing corruption that led to the Reformation, while many Protestant and secular historians now stress the vitality and variety of medieval religion. Historians study the period using sources such as monastic chronicles, church records, saints' lives, sermons, and art.
 
 ## Key Scripture References
 
@@ -129,6 +129,7 @@ Historians agree that in this period Christianity became the common religion of 
 - Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012. The discussion of Valerie Saiving.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490–1700*. London: Allen Lane, 2003.
 
 **The Eastern church and the councils**
 
@@ -154,3 +155,4 @@ Historians agree that in this period Christianity became the common religion of 
 [^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012. The discussion of Valerie Saiving.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490–1700*. London: Allen Lane, 2003.

@@ -20,19 +20,19 @@ Three terms are used, and they do not mean the same thing to everyone.
 
 - **Deuterocanonical** is the Catholic term. It does not mean "less inspired." It records that these books were questioned in some places before [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) as a whole settled the matter, and it is used in contrast with the **protocanonical** books, the books whose place was not similarly questioned.[^cathen-scripture]
 - **Apocrypha** is the term used in most Protestant churches for the same books. In early Christian use the word could mean books that were hidden, secret, or spurious, and it was applied to heretical writings. In Protestant usage it generally refers to the books of the Greek and Latin Old Testaments that are not in the Hebrew Bible, and carries the sense of books that are good to read but not Scripture.[^cathen-apocrypha][^odcc][^cathen-scripture] Luther's Bible called them useful and good to read, though he is reported to have spoken harshly of 2 Maccabees.[^bruce-canon]
-- **Pseudepigrapha** is a different category. It names a large body of Jewish writings, such as [1 Enoch](https://en.wikipedia.org/wiki/Book_of_Enoch "1 Enoch on Wikipedia") and [Jubilees](https://en.wikipedia.org/wiki/Book_of_Jubilees "Jubilees on Wikipedia"), that were attributed to ancient figures and that are not in any of the standard canons, except that the [Ethiopian Orthodox Tewahedo Church](https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church "Ethiopian Orthodox Tewahedo Church on Wikipedia") receives Enoch and Jubilees. The Orthodox churches also use the term *anagignoskomena*, "things read," for some of the books discussed here.
+- **Pseudepigrapha** is a different category. It names a large body of Jewish writings, such as [1 Enoch](https://en.wikipedia.org/wiki/Book_of_Enoch "1 Enoch on Wikipedia") and [Jubilees](https://en.wikipedia.org/wiki/Book_of_Jubilees "Jubilees on Wikipedia"), that were attributed to ancient figures and that most churches do not count as Scripture. The [Ethiopian Orthodox Tewahedo Church](https://en.wikipedia.org/wiki/Ethiopian_Orthodox_Tewahedo_Church "Ethiopian Orthodox Tewahedo Church on Wikipedia") does receive Enoch and Jubilees.[^gallagher-canon-lists] The Orthodox churches also use the term *anagignoskomena*, "things read," for some of the books discussed here.
 
 ### What the books are
 
-The Catholic Old Testament has forty-six books, seven more than the Protestant thirty-nine in the usual count, and it also has additions to two books. The deuterocanonical writings in the Catholic list are:
+The Catholic Old Testament has forty-six books, seven more than the Protestant thirty-nine in the usual count, and it also has additions to two books.[^hahn-catholic-dict] The deuterocanonical writings in the Catholic list are:
 
 - **Tobit** and **Judith**, two stories of piety and deliverance;
 - **1 and 2 Maccabees**, accounts of the Jewish revolt against the [Seleucid](https://en.wikipedia.org/wiki/Seleucid_Empire "Seleucid on Wikipedia") king [Antiochus IV](https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes "Antiochus IV on Wikipedia") in the 160s BC;[^odcc]
 - **The [Wisdom of Solomon](https://en.wikipedia.org/wiki/Book_of_Wisdom "Wisdom of Solomon on Wikipedia")** and **Sirach** (also called Ecclesiasticus or the Wisdom of Jesus ben Sira), two works of [wisdom literature](/biblical-studies/old-testament-poetry-and-wisdom/);
 - **Baruch**, including the [Letter of Jeremiah](https://en.wikipedia.org/wiki/Letter_of_Jeremiah "Letter of Jeremiah on Wikipedia");
-- **additions to [Esther](https://en.wikipedia.org/wiki/Book_of_Esther "Esther on Wikipedia")**, and **additions to [Daniel](https://en.wikipedia.org/wiki/Book_of_Daniel "Daniel on Wikipedia")** (Susanna, the Prayer of Azariah and the Song of the Three Young Men, and Bel and the Dragon).
+- **additions to [Esther](https://en.wikipedia.org/wiki/Book_of_Esther "Esther on Wikipedia")**, and **additions to [Daniel](https://en.wikipedia.org/wiki/Book_of_Daniel "Daniel on Wikipedia")** (Susanna, the Prayer of Azariah and the Song of the Three Young Men, and Bel and the Dragon).[^hahn-catholic-dict]
 
-The Orthodox churches vary in their lists, but they generally add 1 Esdras, 3 Maccabees, the [Prayer of Manasseh](https://en.wikipedia.org/wiki/Prayer_of_Manasseh "Prayer of Manasseh on Wikipedia"), and [Psalm 151](https://en.wikipedia.org/wiki/Psalm_151 "Psalm 151 on Wikipedia"), and some Greek Bibles print 4 Maccabees as an appendix. The Ethiopian Orthodox canon is larger still. These differences in the Orthodox lists are among the reasons that the article on [Biblical Canon](/biblical-studies/biblical-canon/) speaks of the canon as a matter of history as well as of doctrine. The Scripture text used on this site, the Berean Standard Bible, covers only the sixty-six books of the Protestant canon, so the books discussed here are described and referenced, not quoted.
+The Orthodox churches vary in their lists, but they generally add 1 Esdras, 3 Maccabees, the [Prayer of Manasseh](https://en.wikipedia.org/wiki/Prayer_of_Manasseh "Prayer of Manasseh on Wikipedia"), and [Psalm 151](https://en.wikipedia.org/wiki/Psalm_151 "Psalm 151 on Wikipedia"),[^allison-baker-dict] and some Greek Bibles print 4 Maccabees as an appendix.[^hahn-catholic-dict] The Ethiopian Orthodox canon is larger still. These differences in the Orthodox lists are among the reasons that the article on [Biblical Canon](/biblical-studies/biblical-canon/) speaks of the canon as a matter of history as well as of doctrine. The Scripture text used on this site, the Berean Standard Bible, covers only the sixty-six books of the Protestant canon, so the books discussed here are described and referenced, not quoted.
 
 ### Origin and dates
 
@@ -78,10 +78,10 @@ The question became a point of dispute in the Reformation. [Martin Luther](/hist
 
 ### The churches today
 
-- **Catholic Church.** The forty-six books of the Old Testament, including the deuterocanonical books, are received as inspired and are read in the liturgy. Catholics teach that the church defined the canon, as stated at Trent.
+- **Catholic Church.** The forty-six books of the Old Testament, including the deuterocanonical books, are received as inspired and are read in the liturgy. Catholics teach that the church defined the canon, as stated at Trent.[^trent-waterworth][^hahn-catholic-dict]
 - **Orthodox churches.** The books are received in the Greek Old Testament and used in worship. The lists vary, and Orthodox writers have differed on whether the books stand in all respects on the same level as the rest of the Old Testament.[^odcc] The [Orthodox Church in America](https://en.wikipedia.org/wiki/Orthodox_Church_in_America "Orthodox Church in America on Wikipedia"), for example, describes them as a "longer canon" and as fully part of the Old Testament.[^oca-canon]
 - **Anglican and [Lutheran](/denominations-and-traditions/lutheran-christianity/) churches.** The books are set apart from the canon but are read, and Anglican lectionaries have included readings from them.[^bruce-canon][^odcc] The Church of England's Articles of Religion say that the church reads them for example of life and instruction of manners, but not to establish doctrine.[^cofe-articles-religion]
-- **Reformed, [Baptist](/denominations-and-traditions/baptist-traditions/), and most other Protestant churches.** The books are not Scripture and are not used for doctrine. Some Protestants read them for historical and devotional value and others do not read them at all.
+- **Reformed, [Baptist](/denominations-and-traditions/baptist-traditions/), and most other Protestant churches.** The books are not Scripture and are not used for doctrine. Some of the Reformers allowed that they could be read with profit,[^mcgrath-ct] and other Protestants dropped them altogether.[^macculloch-history]
 - **Ecumenical and scholarly use.** Many Bibles for general use, among them the [New Revised Standard Version](https://en.wikipedia.org/wiki/New_Revised_Standard_Version "New Revised Standard Version on Wikipedia") and its successors, are published in editions that include the books, and scholars of every tradition use them as evidence for the history of Judaism and the background of the New Testament.
 
 Behind the disagreement lies a difference about how Scripture is known. Catholic and Orthodox teaching hold that the church, guided by the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), recognizes which books are Scripture, and that its practice from early centuries counts. Protestant teaching generally holds that the books received by the Jewish community to whom the "very words of God" were entrusted, as [Paul](/historical-figures-and-councils/paul-the-apostle/) puts it, are the Old Testament, and that the church receives rather than makes the canon.
@@ -131,6 +131,11 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 - Bruce, F. F. *The Canon of Scripture*. Downers Grove, IL: InterVarsity Press, 1988.
 - Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Gallagher, Edmon L., and John D. Meade. *The Biblical Canon Lists from Early Christianity: Texts and Analysis*. Oxford: Oxford University Press, 2018.
+- Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 
 **Primary texts**
 
@@ -167,3 +172,8 @@ The churches agree on what these books are: ancient Jewish writings, most of the
 [^westminster-confession-ccel]: Westminster Assembly. [Westminster Confession of Faith](https://www.ccel.org/creeds/westminster.htm).
 [^trent-waterworth]: Council of Trent. The Canons and Decrees of the Sacred and Ecumenical Council of Trent (trans. J. Waterworth, 1848; Internet Archive).
 [^oca-canon]: Orthodox Church in America. [*Canon of Scripture*](https://www.oca.org/questions/scripture/canon-of-scripture).
+[^gallagher-canon-lists]: Gallagher, Edmon L., and John D. Meade. *The Biblical Canon Lists from Early Christianity: Texts and Analysis*. Oxford: Oxford University Press, 2018.
+[^hahn-catholic-dict]: Hahn, Scott. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+[^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.

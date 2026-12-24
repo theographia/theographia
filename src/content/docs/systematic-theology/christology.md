@@ -28,7 +28,7 @@ The New Testament presents Jesus as human and as having a unique relationship wi
 
   The Gospel also records the confession of Thomas (John 20:28), and the letter to the [Colossians](https://en.wikipedia.org/wiki/Epistle_to_the_Colossians "Colossians on Wikipedia") calls Christ the [image of God](/systematic-theology/theological-anthropology/) and the firstborn over all [creation](/systematic-theology/creation/) (Colossians 1:15).
 
-- **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died. The letter to the Hebrews stresses that he shares human weakness, though he was without [sin](/systematic-theology/sin/). See Hebrews 4:15.
+- **His humanity.** The New Testament says that he was born of a woman, grew, was hungry and weary, suffered, and died.[^erickson-ct] The letter to the Hebrews stresses that he shares human weakness, though he was without [sin](/systematic-theology/sin/). See Hebrews 4:15.
 
 - **Both together.** Several texts speak of the Son's descent and humiliation, and of his lineage and resurrection, as in the letter to the [Philippians](https://en.wikipedia.org/wiki/Epistle_to_the_Philippians "Philippians on Wikipedia") and the letter to the Romans. The Philippians passage reads:
 
@@ -36,7 +36,7 @@ The New Testament presents Jesus as human and as having a unique relationship wi
   >
   > Philippians 2:5-8 (BSB)
 
-  The [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") passage speaks of the Son as a descendant of [David](/historical-figures-and-councils/david/) according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead. See Romans 1:3-4.
+  The [Romans](https://en.wikipedia.org/wiki/Epistle_to_the_Romans "Romans on Wikipedia") passage speaks of the Son as a descendant of [David](/historical-figures-and-councils/david/) according to the flesh who was declared Son of God through [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) of holiness by his resurrection from the dead.[^brown-nt] See Romans 1:3-4.
 
 Scholars differ on how these texts should be read, for example on whether the earliest Christians understood Jesus as divine from the beginning or came to this understanding through a process. [Larry Hurtado](https://en.wikipedia.org/wiki/Larry_Hurtado "Larry Hurtado on Wikipedia") argues that devotion to Jesus burst out within the first years after his death.[^hurtado-lord] [Bart Ehrman](https://en.wikipedia.org/wiki/Bart_D._Ehrman "Bart Ehrman on Wikipedia") holds that Jesus was first seen as a man whom God exalted, and only later as a divine being who came to earth.[^ehrman-how-jesus] Christians commonly hold that the later doctrine expresses what the earlier witness implied.
 
@@ -74,8 +74,8 @@ In the first centuries, various proposals were judged to fail to hold together t
 
 - **Catholic, Eastern Orthodox, and most Protestant churches** accept Chalcedon. They express the doctrine in the language of one person in two natures, and in the Eastern tradition the doctrine is closely tied to the idea of the deification of humanity through the incarnation.[^karkkainen-christology]
 - **Oriental Orthodox churches** (Coptic, Ethiopian, Eritrean, [Syriac](https://en.wikipedia.org/wiki/Syriac_Orthodox_Church "Syriac on Wikipedia"), Armenian, [Malankara](https://en.wikipedia.org/wiki/Malankara_Church "Malankara on Wikipedia")) did not accept Chalcedon. They hold that Christ is one incarnate nature of God the Word, a formula associated with [Cyril of Alexandria](https://en.wikipedia.org/wiki/Cyril_of_Alexandria "Cyril of Alexandria on Wikipedia"), and they reject the teaching of Eutyches. Dialogue with the Eastern Orthodox has concluded that the two families hold the same faith in different terms, and there is growing agreement with the Catholic Church, though full communion has been restored only in some places.[^ndt-davie]
-- **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms, and modern dialogues have made declarations with the Catholic Church that recognize a shared faith.
-- **Protestant churches.** The [Reformers](/church-history/protestant-reformation/) accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). Some groups that arose from the Protestant era, such as historic [Unitarians](https://en.wikipedia.org/wiki/Unitarianism "Unitarians on Wikipedia"), reject the incarnation, and the historic churches do not generally count them as holding the same teaching on this point.
+- **The Church of the East** did not accept the council of Ephesus and has expressed the doctrine in different terms.[^ware-orthodox] In 1994 a common declaration with the Catholic Church recognized a shared faith.[^vatican-christological-1994]
+- **Protestant churches.** The [Reformers](/church-history/protestant-reformation/) accepted the early creeds and councils, and [Lutheran](/denominations-and-traditions/lutheran-christianity/) and [Reformed](/denominations-and-traditions/reformed-christianity/) theology differ over how the two natures are related in Christ, especially on the question of the presence of Christ's body in the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). Some groups that arose from the Protestant era, such as historic [Unitarians](https://en.wikipedia.org/wiki/Unitarianism "Unitarians on Wikipedia"), reject the incarnation,[^ndt-davie] and the historic churches do not generally count them as holding the same teaching on this point.
 
 ### Modern discussions
 
@@ -84,7 +84,7 @@ In the modern period, Christology has been shaped by historical study of Jesus a
 ### Disputed questions
 
 1. **How early was Jesus understood as divine?** Scholars differ, as described above, and Christian traditions hold that the doctrine is faithful to the biblical witness.[^hurtado-lord][^ehrman-how-jesus]
-2. **What does Chalcedon mean?** Different churches understand its terms in different ways, and some regard its philosophical vocabulary as a limit as well as an aid.
+2. **What does Chalcedon mean?** The Oriental Orthodox churches do not accept its definition, and some modern theologians find its Greek philosophical terms unhelpful.[^mcgrath-ct]
 3. **The nature of the incarnation.** Whether the Son in becoming human gave up or limited some divine attributes is discussed.[^ndt-davie]
 4. **The scope of Christ's saving work and its relation to other religions.** This is treated in other articles.
 
@@ -131,6 +131,10 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). (A nineteenth-century collection, used for the text of the creeds.)
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+- John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 
 **Traditions**
 
@@ -163,3 +167,7 @@ Most Christians confess that Jesus Christ is one person who is truly God and tru
 [^karkkainen-christology]: Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Baker Academic, 2003.
 [^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ: Devotion to Jesus in Earliest Christianity*. Eerdmans, 2005.
 [^ehrman-how-jesus]: Ehrman, Bart D. *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee*. HarperOne, 2014.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+[^vatican-christological-1994]: John Paul II and Mar Dinkha IV. [Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html).
+[^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.

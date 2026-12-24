@@ -316,6 +316,8 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | wilkens-ethics | Wilkens, Steve | *Christian Ethics: Four Views* | InterVarsity Press | 2017 | 9780830891573 | Read in the owner's library copy; passages read 2026-12-23. ISBN of the ebook. |
 | beilby-atonement | Beilby, James K.; Eddy, Paul R. | *The Nature of the Atonement: Four Views* | IVP Academic | 2006 | 9780830825707 | Read in the owner's library copy; passages read 2026-12-23. Introduction read. |
 | olson-arminian | Olson, Roger E. | *Arminian Theology: Myths and Realities* | InterVarsity Press | 2006 | 9780830828418 | Read in the owner's library copy; passages read 2026-12-23. |
+| merrick-inerrancy | Merrick, J.; Garrett, Stephen M. | *Five Views on Biblical Inerrancy* | Zondervan | 2013 | 9780310331360 | Read in the owner's library copy; passages read 2026-12-23. |
+| gundry-canaanite | Cowles, C. S.; Merrill, Eugene H.; Gard, Daniel L.; Longman, Tremper, III | *Show Them No Mercy: Four Views on God and Canaanite Genocide* | Zondervan | 2003 | 9780310245681 | Read in the owner's library copy; passages read 2026-12-23. |
 
 ## Online texts and documents
 
