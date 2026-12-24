@@ -81,7 +81,7 @@ The Catholic Church has judged Anglican ordinations to be invalid, a judgment st
 
 ## Where Things Stand
 
-Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the Supper of the Lord, and a common pattern of worship, and many of them regard the holding together of Catholic, Evangelical, and broad-church strands as characteristic of their tradition. They disagree on the weight of the Thirty-Nine Articles, on the nature of the bishop's office, and, more sharply, on the ordination of women and on sexuality. Since October 2025 GAFCON's leaders have claimed that it is the "Global Anglican Communion," ordered apart from Canterbury.[^gafcon-2025] The outcome is not settled. The communion matters as a test case of whether churches can be bound by shared worship and agreed ideals when they have no body that can make laws for them.
+Anglicans agree on the creeds, the Scriptures, the sacraments of baptism and the Supper of the Lord, and a common pattern of worship, and some of them hold that the co-existence of Catholic, Evangelical, and broad-church strands is essential to Anglicanism.[^ndt-davie] They disagree on the weight of the Thirty-Nine Articles, on the nature of the bishop's office, and, more sharply, on the ordination of women and on sexuality. Since October 2025 GAFCON's leaders have claimed that it is the "Global Anglican Communion," ordered apart from Canterbury.[^gafcon-2025] The outcome is not settled. The communion matters as a test case of whether churches can be bound by shared worship and agreed ideals when they have no body that can make laws for them.
 
 ## Related Articles
 
