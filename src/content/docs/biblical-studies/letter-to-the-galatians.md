@@ -18,7 +18,7 @@ Paul writes to "the churches of Galatia" (1:2) in the form of a [Greek](https://
 
 - **Greeting (1:1-5).** Paul insists at once that he is an apostle (one sent out), "sent not from men nor by man."
 - **No other gospel (1:6-10).** The astonishment and the warning.
-- **Paul's story (1:11-2:14).** His call, his visits to [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), the agreement with the leaders there, and the clash with [Peter](/historical-figures-and-councils/peter-the-apostle/) at Antioch, to show that his message came by [revelation](/systematic-theology/revelation/) and not from the Jerusalem church.
+- **Paul's story (1:11-2:14).** His call, his visits to [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia"), the agreement with the leaders there, and the clash with [Peter](/historical-figures-and-councils/peter-the-apostle/) at Antioch, to show that his message came by [revelation](/systematic-theology/revelation/) and not from the Jerusalem church.[^schreiner-galatians]
 - **The main statement (2:15-21).** People are not justified (put right with God) by works of the law but through faith in Christ.
 - **The argument from experience and [Scripture](/systematic-theology/scripture-and-its-authority/) (3:1-4:31).** [The Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), [Abraham](/historical-figures-and-councils/abraham/), the curse and purpose of the law, sonship, and the allegory of [Hagar](https://en.wikipedia.org/wiki/Hagar "Hagar on Wikipedia") and [Sarah](https://en.wikipedia.org/wiki/Sarah "Sarah on Wikipedia").
 - **Freedom and life in the Spirit (5:1-6:10).** Freedom, flesh and Spirit, and mutual service.
@@ -26,7 +26,7 @@ Paul writes to "the churches of Galatia" (1:2) in the form of a [Greek](https://
 
 ### The occasion and the opponents
 
-After Paul founded the Galatian churches, others arrived and taught that Gentile believers had to be circumcised and follow [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") practices, among them special days (4:10). Paul wrote:
+After Paul founded the Galatian churches, others arrived and taught that Gentile believers had to be circumcised and follow [Jewish](https://en.wikipedia.org/wiki/Jews "Jewish on Wikipedia") practices, among them special days (4:10).[^schreiner-galatians] Paul wrote:
 
 > I am amazed how quickly you are deserting the One who called you by the grace of Christ and are turning to a different gospel —which is not even a gospel. Evidently some people are troubling you and trying to distort the gospel of Christ.
 >
@@ -77,7 +77,7 @@ Schreiner argues that this section does not show a separate libertine group in G
 "Galatia" had two meanings in Paul's time. Celtic Gauls settled in north-central Asia Minor in the third century BC, and the area took their name. In 25 BC [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") made a larger province of Galatia that stretched south to include [Pisidian Antioch](https://en.wikipedia.org/wiki/Antioch_of_Pisidia "Pisidian Antioch on Wikipedia"), [Iconium](https://en.wikipedia.org/wiki/Konya "Iconium on Wikipedia"), [Lystra](https://en.wikipedia.org/wiki/Lystra "Lystra on Wikipedia"), and [Derbe](https://en.wikipedia.org/wiki/Derbe "Derbe on Wikipedia"), where [Acts](/biblical-studies/acts-of-the-apostles/) says Paul and [Barnabas](https://en.wikipedia.org/wiki/Barnabas "Barnabas on Wikipedia") planted churches (Acts 13-14).[^bruce-galatians]
 
 - **The North Galatian view** holds that Paul wrote to the ethnic Galatians of the north, in or near [Ancyra](https://en.wikipedia.org/wiki/Ankara "Ancyra on Wikipedia"). It was the usual view of the church fathers and of [Calvin](/historical-figures-and-councils/john-calvin/) and was defended by [J. B. Lightfoot](https://en.wikipedia.org/wiki/J._B._Lightfoot "J. B. Lightfoot on Wikipedia") in his commentary of 1865.[^odcc] Its supporters point to the Galatic region mentioned in Acts 16:6 and 18:23, which they take as two visits that fit Paul's "first" visit in Galatians 4:13, and to his use of "Galatians" in 3:1.
-- **The South Galatian view** holds that he wrote to the churches of Acts 13-14. W. M. Ramsay built the case on the geography and administration of the Roman province, and [F. F. Bruce](https://en.wikipedia.org/wiki/F._F._Bruce "F. F. Bruce on Wikipedia"), Dunn, and Schreiner all favor it.
+- **The South Galatian view** holds that he wrote to the churches of Acts 13-14. W. M. Ramsay's work on the region led scholars to reopen the question, and [F. F. Bruce](https://en.wikipedia.org/wiki/F._F._Bruce "F. F. Bruce on Wikipedia"), Dunn, and Schreiner all favor this view.[^schreiner-galatians][^bruce-galatians][^dunn-galatians]
 
 Bruce writes that so many able scholars hold each position that the evidence for neither seems conclusive, and Schreiner says the destination changes how the letter is fitted to Acts and to Paul's chronology more than it changes the interpretation.[^bruce-galatians][^schreiner-galatians]
 

@@ -22,7 +22,7 @@ Scholars often use the single phrase "Pentecostal and Charismatic" or the word "
 
 ### Baptism in the Holy Spirit
 
-The central teaching of classical Pentecostalism is that there is an experience of the Holy Spirit, called "baptism in the Holy Spirit," by which believers are filled with the Spirit and given power for witness and service. Pentecostals take it from the story of the day of Pentecost, when the first believers were filled with the Spirit and spoke in other tongues:
+The central teaching of classical Pentecostalism is that there is an experience of the Holy Spirit, called "baptism in the Holy Spirit," by which believers are filled with the Spirit and given power for witness and service.[^ndt-davie] Pentecostals take it from the story of the day of Pentecost, when the first believers were filled with the Spirit and spoke in other tongues:
 
 > When the day of Pentecost came, they were all together in one place. Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting. They saw tongues like flames of fire that separated and came to rest on each of them. And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them.
 >
@@ -54,7 +54,7 @@ See the planned articles on Gifts of the Holy Spirit and Discernment of Spirits.
 
 ### The full gospel and the Spirit-filled life
 
-Early Pentecostals summarized their message as the "full gospel": [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) as Savior, as the one who baptizes in the Holy Spirit, as healer, and as coming king. In the holiness bodies it also included Christ as sanctifier. Pentecostals have stressed prayer for the sick, and many teach that healing is provided for in the work of Christ, though they disagree about how this is to be understood and about why some are not healed. They have also stressed the soon return of Christ, and the sense that the outpouring of the Spirit is a sign of the last days, which they find in the words of [Joel](https://en.wikipedia.org/wiki/Book_of_Joel "Joel on Wikipedia") as [Peter](/historical-figures-and-councils/peter-the-apostle/) applied them at Pentecost:
+Early Pentecostals summarized their message as the "full gospel": [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/) as Savior, as the one who baptizes in the Holy Spirit, as healer, and as coming king. In the holiness bodies it also included Christ as sanctifier. Pentecostals have stressed prayer for the sick, and many teach that healing is provided for in the work of Christ,[^ndt-davie] though they disagree about how this is to be understood and about why some are not healed. They have also stressed the soon return of Christ, and the sense that the outpouring of the Spirit is a sign of the last days, which they find in the words of [Joel](https://en.wikipedia.org/wiki/Book_of_Joel "Joel on Wikipedia") as [Peter](/historical-figures-and-councils/peter-the-apostle/) applied them at Pentecost:
 
 > And afterward, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your old men will dream dreams, your young men will see visions. Even on My menservants and maidservants, I will pour out My Spirit in those days.
 >

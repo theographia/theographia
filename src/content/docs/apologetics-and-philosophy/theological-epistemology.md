@@ -32,7 +32,7 @@ Some recent scholars have tried to draw out the view of knowledge that the bibli
 
 Theologians usually name several sources and argue about their order.
 
-- **Revelation.** God makes himself known through the created world, which is called *general revelation*, and through his acts and words in the history of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and in Scripture, which is called *special revelation*.
+- **Revelation.** God makes himself known through the created world, which is called *general revelation*, and through his acts and words in the history of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), in [Jesus Christ](/historical-figures-and-councils/jesus-of-nazareth/), and in Scripture, which is called *special revelation*.[^allison-baker-dict]
 - **Reason.** The mind can reflect on the world and on what has been revealed. Some hold that it can also show that God exists. See [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 - **Experience.** Believers speak of meeting God in prayer, worship, and daily life.
 - **Tradition.** Knowledge of God is handed down in a community, which teaches its members how to read Scripture and how to pray.
@@ -53,7 +53,7 @@ Christians have drawn different conclusions. [Catholic](/denominations-and-tradi
 
 *Evidentialism* is the view that a belief is reasonable only so far as there is evidence for it. In 1877 the mathematician [W. K. Clifford](https://en.wikipedia.org/wiki/William_Kingdon_Clifford "W. K. Clifford on Wikipedia") argued that it is always wrong to believe anything on insufficient evidence, and many critics have concluded that belief in God fails the test.[^clifford-ethics-belief][^iep-religious-epistemology] Christians have replied in several ways.
 
-- **The evidence is there.** Some accept the standard and argue that it can be met, by arguments for God's existence and by historical evidence for the [resurrection of Jesus](https://en.wikipedia.org/wiki/Resurrection_of_Jesus "resurrection of Jesus on Wikipedia"). See [Apologetics](/apologetics-and-philosophy/apologetics/).
+- **The evidence is there.** Some accept the standard and argue that it can be met,[^iep-religious-epistemology] by arguments for God's existence and by historical evidence for the [resurrection of Jesus](https://en.wikipedia.org/wiki/Resurrection_of_Jesus "resurrection of Jesus on Wikipedia").[^craig-reasonable] See [Apologetics](/apologetics-and-philosophy/apologetics/).
 - **Many small reasons.** [John Henry Newman](https://en.wikipedia.org/wiki/John_Henry_Newman "John Henry Newman on Wikipedia") argued that in most matters people become rightly certain not by one formal proof but by the convergence of many probabilities, none of them decisive alone, weighed by a trained judgment that he called the *illative sense*.[^newman-grammar]
 - **Belief can be basic.** [Reformed](/denominations-and-traditions/reformed-christianity/) epistemology holds that belief in God may be reasonable without being inferred from anything else.
 - **Faith is not that kind of thing.** *Fideism* holds that faith does not rest on reason and may even stand against it. Few accept the label for themselves, and the Catholic Church has rejected the position.[^sep-fideism]
@@ -124,6 +124,7 @@ There is wide agreement among Christian thinkers that God is known because he gi
 - Johnson, Dru. *Biblical Knowing: A Scriptural Epistemology of Error*. Eugene, OR: Cascade Books, 2013.
 - Craig, William Lane. *Reasonable Faith: Christian Truth and Apologetics*. 3rd ed. Wheaton, IL: Crossway, 2008.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 
 **Primary texts**
 
@@ -155,3 +156,4 @@ There is wide agreement among Christian thinkers that God is known because he gi
 [^sep-kant-religion]: Stanford Encyclopedia of Philosophy. [*Kant's Philosophy of Religion*](https://plato.stanford.edu/archIves/spr2005/entries/kant-religion/).
 [^sep-epistemology-religion]: Forrest, Peter. [*The Epistemology of Religion*](https://plato.stanford.edu/archives/spr2026/entries/religion-epistemology/). Stanford Encyclopedia of Philosophy.
 [^barth-essential]: Johnson, Keith L. *The Essential Karl Barth: A Reader and Commentary*. Grand Rapids: Baker Academic, 2019. See the Conclusion, "The Tradition of Karl Barth."
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.

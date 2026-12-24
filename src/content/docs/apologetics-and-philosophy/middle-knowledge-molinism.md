@@ -16,11 +16,11 @@ Molina's aim was to show how God can guide everything that happens and still lea
 
 Medieval theologians had already distinguished two kinds of knowledge in God. Molina placed a third between them. The three are set in a logical order, not an order of time, since God does not learn one thing after another.[^iep-middle-knowledge]
 
-1. **Natural knowledge.** God knows all that must be true and all that could be true. He knows it by his own nature, and it does not depend on any decision of his. In this way he knows every world that he could create.
-2. **Middle knowledge.** God knows what every free creature he might create would freely do in every situation in which it might be placed. Like natural knowledge, this comes before his decision to create, so he does not make it true. Unlike natural knowledge, it might have been otherwise, since the creatures might have chosen otherwise.
+1. **Natural knowledge.** God knows all that must be true and all that could be true. He knows it by his own nature, and it does not depend on any decision of his. In this way he knows every world that he could create.[^iep-middle-knowledge]
+2. **Middle knowledge.** God knows what every free creature he might create would freely do in every situation in which it might be placed. Like natural knowledge, this comes before his decision to create, so he does not make it true. Unlike natural knowledge, it might have been otherwise, since the creatures might have chosen otherwise.[^iep-middle-knowledge]
 3. **Free knowledge.** God knows what actually was, is, and will be. This follows from his decision to create this world and not another.
 
-The statements that make up middle knowledge have the form "if this person were in this situation, he or she would freely do this." Philosophers call them *counterfactuals of creaturely freedom*.
+The statements that make up middle knowledge have the form "if this person were in this situation, he or she would freely do this." Philosophers call them *counterfactuals of creaturely freedom*.[^iep-middle-knowledge]
 
 ### What it is meant to explain
 
@@ -30,7 +30,7 @@ Defenders apply the idea to several questions.
 
 - **Foreknowledge.** Since God knows what each person would do and which situations he will bring about, he knows all that will happen.
 - **Grace.** For Molina, grace that achieves its purpose does so not because it is irresistible, but because God gives it where he knows that it will be freely accepted.[^cathen-molinism]
-- **Evil.** There may be worlds that God could not create, because the people in them would not have cooperated. Alvin Plantinga's free will defense uses a closely related idea. See [The Problem of Evil and Theodicy](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/).
+- **Evil.** There may be worlds that God could not create, because the people in them would not have cooperated.[^laing-middle-knowledge] Alvin Plantinga's free will defense uses a closely related idea. See [The Problem of Evil and Theodicy](/apologetics-and-philosophy/the-problem-of-evil-and-theodicy/).
 - **[Scripture](/systematic-theology/scripture-and-its-authority/) and prophecy.** Some have used middle knowledge to explain how the Bible can be at once the free work of its human authors and what God wished to say.[^laing-middle-knowledge]
 
 ### The biblical texts
@@ -52,7 +52,7 @@ Critics accept that such texts speak of what would have happened under other con
 ### Objections
 
 - **The grounding objection.** What makes it true that a person would freely do a certain thing in a situation that never comes about? Not God, or the person would not be free. Not the person, who at that logical point does not exist and may never do so. If nothing makes such statements true, critics say, there is nothing here for God to know. This is widely regarded as the most serious objection. Molinists answer in different ways: that not every truth needs something to make it true, that the demand would also rule out truths about the future, or that the truth is grounded in the idea of the person in God's mind.[^iep-middle-knowledge][^laing-middle-knowledge]
-- **Does it limit God?** If these truths do not depend on God, he must work with facts that he did not choose. [Reformed](/denominations-and-traditions/reformed-christianity/) critics see this as a threat to his sovereignty. Molinists reply that it is a limit only in the sense that logic is one, and that it follows from God's decision to make free creatures.
+- **Does it limit God?** If these truths do not depend on God, he must work with facts that he did not choose. Critics, many of them [Calvinists](/denominations-and-traditions/reformed-christianity/), say that this makes God weak or dependent on his creatures. Molinists reply that any limit is one God took on himself, when he freely chose to make free creatures.[^laing-middle-knowledge]
 - **Does it leave us free?** Some argue that if it was already true, before I existed, what I would do in this situation, I cannot do anything else. Molinists answer that it was true only because I would freely do it.[^iep-middle-knowledge]
 - **Is it needed?** Calvinists hold that God's decree already explains his knowledge of all things. Those who hold to simple foreknowledge say that God just knows the future. Open theists say that there are truths about what free persons *might* do, but none about what they certainly *would* do.[^beilby-foreknowledge]
 
