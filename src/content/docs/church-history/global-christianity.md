@@ -42,7 +42,7 @@ In Asia, Christians are a large majority in the [Philippines](https://en.wikiped
 
 ### Counting and defining
 
-Statements about the number of Christians depend on how Christians are counted. Surveys and censuses sometimes ask people to identify their religion, which includes many who rarely attend a church, and sometimes count only members or attenders recorded by the churches. In some countries, such as China, the government's restrictions on religion and the existence of unregistered churches make any number uncertain, and estimates vary widely. Scholars who study world Christianity use many sources, including national censuses, surveys, and church records, and the figures in popular reports are estimates and should be read as such. For that reason this article gives only a few figures, each attributed to its source and year, and otherwise the broad outline that these sources support.
+Statements about the number of Christians depend on how Christians are counted. Surveys and censuses ask people to identify their religion, which includes many who rarely attend a church, while churches' own figures may count only members or attenders. In China, thousands of churches have never registered with the government, and estimates of the number of Christians vary widely.[^dyrness-gdt] Researchers draw on many sources, including national censuses, surveys, and figures supplied by churches and Christian organizations,[^pew-exec-2011] and the figures in popular reports are estimates and should be read as such. For that reason this article gives only a few figures, each attributed to its source and year, and otherwise the broad outline that these sources support.
 
 World Christianity is also very varied. The main families are the Catholic Church, the largest single body; the [Orthodox churches](/denominations-and-traditions/eastern-orthodox-church/), which include the Eastern Orthodox and the [Oriental Orthodox](/denominations-and-traditions/oriental-orthodox-churches/); the Protestant and [Anglican](/denominations-and-traditions/anglican-communion/) churches; and a large and very diverse group of Pentecostal, charismatic, and independent churches. The article on [Christian Denominations and Traditions](/denominations-and-traditions/christian-denominations-and-traditions/) describes these. Scholars often count the independent churches, which are not part of an older denomination and were founded locally, as a separate category, since they have grown rapidly in many places.
 
@@ -50,7 +50,7 @@ World Christianity is also very varied. The main families are the Catholic Churc
 
 Lamin Sanneh argued that the translation of the Bible and Christian teaching into local languages explains much of the spread of Christianity outside Europe. In his account, missions are best seen as a translation movement: by using the words of ordinary speech they gave local culture a new dignity, and in Africa Christianity grew most where local languages were strong. He contrasted this with [Islam](https://en.wikipedia.org/wiki/Islam "Islam on Wikipedia"), which keeps its scripture in one sacred language. Missionaries who translated the Bible and wrote down languages for the first time gave local people a text that they could read and use for themselves, and this often produced movements that the missionaries had not planned and could not control. He wrote against a common view that treated missions mainly as a part of Western cultural domination.[^sanneh-guilt]
 
-Related to translation is the idea of inculturation, the effort to express the faith in the forms of a local culture, in music, art, architecture, and ways of worship, that Catholic and other churches have discussed since the middle of the twentieth century. Debates continue over how far local customs, such as the veneration of ancestors, can be included, and over where adaptation passes into compromise with teaching that Christians hold to be binding.
+Related to translation is the idea of inculturation, the effort to express the faith in the forms of a local culture, in music, art, architecture, and ways of worship, that Catholic and other churches have discussed since the middle of the twentieth century. Debates continue over how far local customs, such as the veneration of ancestors, can be included,[^dyrness-gdt] and over where adaptation passes into compromise with teaching that Christians hold to be binding.
 
 ### Pentecostal and charismatic growth
 
@@ -68,7 +68,7 @@ The worldwide church is held together by shared [creeds](/systematic-theology/cr
 
 ### Migration, mission in reverse, and the West
 
-Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and they found congregations that are among the most vibrant in the cities of the West. Churches in the Global South send missionaries to the West and to other parts of the world, so that the older picture of mission from the West to the rest has been replaced by mission from everywhere to everywhere. In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the Anglican Communion.
+Christians now migrate in large numbers, from Africa, Asia, and Latin America to Europe and North America, and the congregations they have founded in Europe and North America have multiplied.[^dyrness-gdt] Churches in the Global South also send missionaries to the West and to other parts of the world, so that mission no longer runs only from the West to the rest.[^dyrness-gdt] In Western countries, immigrant churches and the churches of older denominations meet and sometimes disagree about worship, authority, and moral questions, which has been a source of both enrichment and tension within worldwide communions such as the Anglican Communion.
 
 ## Historical Context
 
@@ -109,6 +109,7 @@ The few figures given in the text are Pew Research Center estimates for 2010 and
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 - World Council of Churches. [History](https://www.oikoumene.org/about-the-wcc/history).
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
 
 **General histories**
 
@@ -133,3 +134,4 @@ The few figures given in the text are Pew Research Center estimates for 2010 and
 [^sanneh-guilt]: Sanneh, Lamin. [Christian Missions and the Western Guilt Complex](https://www.religion-online.org/article/christian-missions-and-the-western-guilt-complex/). *The Christian Century*, 8 April 1987. Religion Online.
 [^bonk-dacb]: Bonk, Jonathan J. [Ecclesiastical Cartography and the Invisible Continent](https://dacb.org/about/bonk-article/). Dictionary of African Christian Biography, 2008.
 [^wcc-history]: World Council of Churches. [History](https://www.oikoumene.org/about-the-wcc/history).
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.

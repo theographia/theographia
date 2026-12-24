@@ -15,7 +15,7 @@ Near the end of the [Gospel of John](/biblical-studies/gospel-of-john/), Thomas 
 "Faith" and "reason" are used in more than one sense, and many disputes turn on which sense is meant.
 
 - **Faith as trust and as belief.** Christians use the word for personal trust in [God](/systematic-theology/doctrine-of-god/) and in Christ and for the belief that certain things are true. In much Christian usage these belong together: faith is not only agreement with statements but reliance on God, yet it is not without content.[^sep-faith]
-- **Reason as capacity and as method.** Reason is the human power to draw conclusions, weigh evidence, and judge arguments. It is also used for the disciplined use of that power in philosophy, the sciences, and historical study.
+- **Reason as capacity and as method.** Reason is the human power to draw conclusions, weigh evidence, and judge arguments.[^ndt-davie] It is also used for the disciplined use of that power in philosophy, the sciences, and historical study.
 
 The central issue is therefore not usually reason against faith. The dispute is about the order and reach of the two: what reason can know before faith, how faith and reason cooperate in theology, and whether reason has an independent authority by which [revelation](/systematic-theology/revelation/) may be judged.
 
@@ -73,7 +73,7 @@ Several writers do not fit neatly at either edge. [Blaise Pascal](https://en.wik
 2. **Is faith a kind of knowledge?** Calvin defined faith as "a firm and certain knowledge of God's benevolence towards us" (*Institutes* III.ii.7),[^sep-faith] while Aquinas treated belief as firm assent to what is not seen or demonstrated — unlike scientific knowledge, whose assent demonstration compels, and firmer than opinion, which lacks firm assent.[^aquinas-summa] Aquinas's "scientific knowledge" here means demonstrative knowledge, not modern empirical science.
 3. **What does sin do to reason?** Catholic teaching holds that human reason is capable of understanding the Creator's order, while [human nature](/systematic-theology/theological-anthropology/) bears the wound of original sin and is subject to error.[^ccc] The Westminster Confession (6.2, 6.4) teaches that by [the fall](/biblical-studies/biblical-story-of-creation-fall-and-restoration/) human beings became wholly defiled in all the faculties and parts of soul and body and are wholly inclined to all evil, and (10.1) that God enlightens the minds of [the elect](/systematic-theology/election-and-predestination/) spiritually and savingly to understand the things of God.[^westminster-confession-ccel]
 4. **What is the place of philosophy in theology?** Aquinas held that sacred doctrine may use the philosophers where they knew truth by natural reason, and that natural reason can minister to faith.[^aquinas-summa] Protestant theologians from Luther and Calvin to Barth have affirmed the priority of faith over natural theology.[^sep-fideism] Later summaries sometimes present [Tertullian](/historical-figures-and-councils/tertullian/) in the early church as simply anti-rational, but that presentation is not supported by contemporary scholarship.[^sep-fideism]
-5. **Can faith be reconciled with modern science and historical criticism?** Some see conflict, while many Catholic and Protestant scholars accept the natural sciences and historical study together with the faith. Conservative Protestants hold that Scripture is without error in all it affirms (the doctrine of [inerrancy](/systematic-theology/biblical-inerrancy-and-infallibility/)), including matters of history, and so they reject some conclusions of critical study.
+5. **Can faith be reconciled with modern science and historical criticism?** Some see conflict, while many Catholic and Protestant scholars accept the natural sciences and historical study together with the faith. Many conservative Protestants hold that Scripture is without error in all it affirms (the doctrine of [inerrancy](/systematic-theology/biblical-inerrancy-and-infallibility/)), including matters of history and science, as the [Chicago Statement](https://en.wikipedia.org/wiki/Chicago_Statement_on_Biblical_Inerrancy "Chicago Statement on Wikipedia") of 1978 says,[^chicago-inerrancy] and so they reject some conclusions of critical study.
 6. **Should theology begin from faith or from ground shared with non-believers?** Anselm's *Proslogium*, originally titled *Faith Seeking Understanding*, argues from within faith, as one who believes in order to understand.[^anselm-proslogium] Whether theology should instead begin from ground shared with non-believers remains a disputed question.
 
 ## Historical Context
@@ -125,6 +125,8 @@ The main traditions agree that faith is not contrary to reason but differ on how
 - Plantinga, Alvin. *Warranted Christian Belief*, chs. 6, 8–9. Oxford: Oxford University Press, 2000.
 - Evangelical Church in Germany (EKD). [The Barmen Declaration](https://www.ekd.de/en/The-Barmen-Declaration-303.htm?_hsenc=p2ANqtz-9saeEYJozaBE-UzEOIAmyCQCFFe7Y-FenGUgsCLyL_wV049fvxOrUUzF-FuCiz-r5KBR50TGF3Yp92scy6bVO9DdPJyA&_hsmi=309519418), thesis 1.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- International Council on Biblical Inerrancy. [The Chicago Statement on Biblical Inerrancy](https://archive.etsjets.org/files/documents/Chicago_Statement.pdf) (1978).
 
 **History and reference**
 
@@ -165,3 +167,5 @@ The main traditions agree that faith is not contrary to reason but differ on how
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^cofe-articles-religion]: Church of England. [*Articles of Religion*](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
 [^justin-apology1]: Justin Martyr. [*First Apology*](https://www.newadvent.org/fathers/0126.htm), chapter 46. New Advent.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^chicago-inerrancy]: International Council on Biblical Inerrancy. [The Chicago Statement on Biblical Inerrancy](https://archive.etsjets.org/files/documents/Chicago_Statement.pdf) (1978).

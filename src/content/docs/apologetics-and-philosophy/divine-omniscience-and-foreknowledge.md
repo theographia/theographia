@@ -50,18 +50,18 @@ Most interpreters through the centuries have read such texts as figures of speec
 
 The difficulty can be put as an argument. If God has always known that I will do a certain thing tomorrow, then it is a fact about the past that he knew it. I cannot change the past, and God cannot be mistaken. So it seems that I cannot do anything else. But if I cannot do anything else, then, on one common view of freedom, I am not free.[^sep-foreknowledge]
 
-The argument is known as *theological fatalism*. It does not say that God's knowing makes me act. It says that if his knowledge is already fixed and cannot fail, my act is already fixed as well.
+The argument is known as *theological fatalism*. It does not say that God's knowing makes me act. It says that if his knowledge is already fixed and cannot fail, my act is already fixed as well.[^sep-foreknowledge]
 
 ### The main answers
 
 - **Knowing is not causing.** [Augustine](/historical-figures-and-councils/augustine-of-hippo/) replied to [Cicero](https://en.wikipedia.org/wiki/Cicero "Cicero on Wikipedia"), who had given up foreknowledge to save freedom, that Christians hold to both. Our wills are themselves among the things God foreknows, so his foreknowing them does not take them away.[^augustine-cityofgod-ccel]
 - **God is outside time.** [Boethius](https://en.wikipedia.org/wiki/Boethius "Boethius on Wikipedia") argued that God lives in "an eternal present." He does not look ahead to what we will do but sees it as happening, and seeing someone act does not force the action.[^boethius-consolation] Aquinas compared God to a person on a height who sees the whole of a road at once, while a traveler on the road cannot see those who come after him.[^aquinas-summa]
 - **Some facts about the past depend on the future.** [William of Ockham](https://en.wikipedia.org/wiki/William_of_Ockham "William of Ockham on Wikipedia") held that God's past knowledge of my free act is not fixed in the way that other past facts are, because it is partly about what I have yet to do.[^sep-foreknowledge]
-- **Middle knowledge.** [Luis de Molina](https://en.wikipedia.org/wiki/Luis_de_Molina "Luis de Molina on Wikipedia") taught that God knows what every possible creature would freely do in every possible situation, and that he chose which world to create in the light of that knowledge. See [Middle Knowledge (Molinism)](/apologetics-and-philosophy/middle-knowledge-molinism/).
-- **Freedom does not require an open alternative.** Many in the Augustinian and [Reformed](/denominations-and-traditions/reformed-christianity/) traditions hold that people act freely when they do what they want to do, even if it was certain beforehand that they would. On this view God knows the future because he has decreed it.
+- **Middle knowledge.** [Luis de Molina](https://en.wikipedia.org/wiki/Luis_de_Molina "Luis de Molina on Wikipedia") taught that God knows what every possible creature would freely do in every possible situation, and that he chose which world to create in the light of that knowledge.[^sep-foreknowledge] See [Middle Knowledge (Molinism)](/apologetics-and-philosophy/middle-knowledge-molinism/).
+- **Freedom does not require an open alternative.** Many in the Augustinian and [Reformed](/denominations-and-traditions/reformed-christianity/) traditions hold that people act freely when they do what they want to do, even if it was certain beforehand that they would. On this view God knows the future because he has decreed it.[^beilby-foreknowledge]
 - **The future is partly open.** Open theists hold that God knows all that there is to know, but that free choices not yet made are not there to be known as settled facts. He knows them as possibilities.[^beilby-foreknowledge]
 
-Critics find a difficulty in each. If God is outside time, his timeless knowledge may seem as unalterable as the past. If knowledge is not cause, the argument from the fixed past still has to be met. If all is decreed, the origin of evil becomes harder to explain. If the future is open, it is harder to see how prophecy can be certain or providence secure.
+Critics find a difficulty in each. If God is outside time, his timeless knowledge may seem as unalterable as the past.[^sep-foreknowledge] If knowledge is not cause, the argument from the fixed past still has to be met. If all is decreed, the origin of evil becomes harder to explain. If the future is open, it is harder to see how prophecy can be certain or providence secure.
 
 ### How the traditions speak
 
