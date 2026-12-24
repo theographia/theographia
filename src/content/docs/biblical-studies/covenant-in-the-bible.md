@@ -21,7 +21,7 @@ Several features recur in the biblical covenants, though not every covenant has 
 - **A divine initiative.** In the covenants with Noah, Abraham, and David, God makes promises that do not depend on a negotiation.
 - **Promises and obligations.** The promises of God are joined, in many cases, to a call for faithfulness, obedience, or trust.
 - **A sign or seal.** The rainbow, circumcision, the Sabbath, and the blood of sacrifice are each associated with a covenant.
-- **A people and a relationship.** The covenant formula, in which God promises to be the God of his people and they are to be his people, expresses the relationship that the covenants establish.
+- **A people and a relationship.** God promises to be the God of his people, and they are to be his people (Exodus 6:7; Jeremiah 31:33). These words express the relationship that the covenants establish.[^hahn-catholic-dict]
 - **Blessings and curses.** In the covenant at Sinai and its renewals, faithfulness is linked to blessing and unfaithfulness to curse.
 
 ### The covenant with Noah
@@ -32,11 +32,11 @@ After the flood, God makes a covenant with Noah, his descendants, and every livi
 >
 > Genesis 9:11 (BSB)
 
-The sign of this covenant is the rainbow (Genesis 9:12-17). It is universal in its scope, because it includes all humanity and the animals, and it is not limited to Israel. Later Jewish tradition spoke of a set of commandments given to the descendants of Noah, often called the seven Noahide laws, as a way of describing what God asks of all human beings. Some Christian writers see in the covenant with Noah the background of God's care for [creation](/systematic-theology/creation/) in general, and the article on [Creation](/systematic-theology/creation/) takes up that theme.
+The sign of this covenant is the rainbow (Genesis 9:12-17). It is universal in its scope, because it includes all humanity and the animals, and it is not limited to Israel. Later Jewish tradition spoke of a set of commandments given to the descendants of Noah, often called the seven Noahide laws, as a way of describing what God asks of all human beings.[^je-noachian] Some Christian writers see in the covenant with Noah the background of God's care for [creation](/systematic-theology/creation/) in general, and the article on [Creation](/systematic-theology/creation/) takes up that theme.
 
 ### The covenant with Abraham
 
-The Book of Genesis tells of God's call of Abraham and of the promises of land, of descendants, and of blessing to the nations (Genesis 12:1-3). The promises are confirmed in a covenant in Genesis 15, where God makes a covenant with Abraham in a ceremony, and again in Genesis 17, where circumcision is made the sign:
+The Book of Genesis tells of God's call of Abraham and of the promises of land, of descendants, and of blessing to the nations (Genesis 12:1-3). The promises are confirmed in a covenant in Genesis 15, where God makes a covenant with Abraham in a ceremony, and again in Genesis 17, where circumcision is made the sign:[^allison-baker-dict]
 
 > I will establish My covenant as an everlasting covenant between Me and you and your descendants after you, to be your God and the God of your descendants after you.
 >
@@ -88,7 +88,7 @@ The New Testament speaks of a new covenant in several places.
 
   A similar saying appears in the [Gospels](/biblical-studies/the-four-gospels/) of [Matthew](/biblical-studies/gospel-of-matthew/) and [Mark](/biblical-studies/gospel-of-mark/) and in Paul's first letter to the Corinthians. Christians relate the saying to the [Eucharist](/systematic-theology/sacraments-and-ordinances/) or Lord's Supper (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)) and to the death of Jesus (see [Atonement](/systematic-theology/atonement/)).
 - **Paul.** Paul calls himself a servant of a new covenant (2 Corinthians 3:6), contrasts it with the reading of the old covenant (2 Corinthians 3:14), and in Romans 9:4 says that the covenants belong to the Israelites. In Romans 11:29 he writes that the gifts and call of God are irrevocable, a text that has been central to Christian thinking on the status of the Jewish people.[^dunn-paul]
-- **[Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia").** The letter to the Hebrews quotes Jeremiah 31 at length (Hebrews 8) and argues that Jesus is the mediator of a better covenant, and that the first covenant is becoming obsolete (Hebrews 8:13). Some Christian readers take this as a statement about the sacrificial system and the priesthood, and others as a wider statement about the old covenant. How the letter should be read in relation to Judaism is a question of debate.
+- **[Hebrews](https://en.wikipedia.org/wiki/Epistle_to_the_Hebrews "Hebrews on Wikipedia").** The letter to the Hebrews quotes Jeremiah 31 at length (Hebrews 8) and argues that Jesus is the mediator of a better covenant, and that the first covenant is becoming obsolete (Hebrews 8:13).[^brown-nt] Some Christian readers take this as a statement about the sacrificial system and the priesthood, and others as a wider statement about the old covenant. How the letter should be read in relation to Judaism is a question of debate.
 
 ### Ways of reading the covenants
 
@@ -98,14 +98,14 @@ The churches have organized the biblical covenants in several ways.
 - **Covenant theology.** The [Reformed](/denominations-and-traditions/reformed-christianity/) tradition developed a "federal" or covenant theology in the sixteenth and seventeenth centuries. In its common form, as in the [Westminster Confession](/church-history/westminster-assembly-1643-1653/) of 1646, it speaks of a covenant of works made with [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia") before [the fall](/biblical-studies/biblical-story-of-creation-fall-and-restoration/), and a covenant of [grace](/systematic-theology/grace/) made after the fall, administered in different ways under the Old and the New Testaments.[^westminster-confession] The name "federal" comes from *foedus*, the Latin word for covenant, and writers such as [Heinrich Bullinger](https://en.wikipedia.org/wiki/Heinrich_Bullinger "Heinrich Bullinger on Wikipedia") and [William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia") helped to develop the idea.[^macculloch-reformation] Some Reformed theologians find the covenant of works in Genesis 1 to 3 and in Hosea 6:7, a verse whose translation is disputed, because some read it as a reference to Adam and others as the name of a place.
 - **Dispensationalism.** From the nineteenth century, a tradition associated with [John Nelson Darby](https://en.wikipedia.org/wiki/John_Nelson_Darby "John Nelson Darby on Wikipedia"), and later with the [Scofield Reference Bible](https://en.wikipedia.org/wiki/Scofield_Reference_Bible "Scofield Reference Bible on Wikipedia") (1909), spoke of distinct dispensations and kept a separate role for Israel and for [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/).[^ndt-davie] Many [evangelicals](/denominations-and-traditions/evangelical-christianity/) hold some form of this view, and others reject it.
 - **[Lutheran](/denominations-and-traditions/lutheran-christianity/) emphasis.** The Lutheran confessions treat the distinction of law and gospel, and not a system of covenants, as the guide to reading Scripture rightly.[^schaff-creeds3]
-- **[Baptist](/denominations-and-traditions/baptist-traditions/) and other views.** Baptist and other [Protestant](/denominations-and-traditions/protestant-christianity/) writers differ on whether the covenant with Abraham, whose sign was given to the children, supports the baptism of infants, and the issue separates the Reformed and Presbyterian churches from the Baptists (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)).
+- **[Baptist](/denominations-and-traditions/baptist-traditions/) and other views.** Baptist and other [Protestant](/denominations-and-traditions/protestant-christianity/) writers differ on whether the covenant with Abraham, whose sign was given to the children, supports the baptism of infants, and the issue separates the Reformed and Presbyterian churches from the Baptists[^ndt-davie] (see [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/)).
 
 ### Disputed questions
 
-1. **How many covenants are there, and how are they related?** Some readers see one covenant of grace in different forms. Others stress the differences between the covenants, and others see a single covenant relationship between God and Israel that Christians join.
+1. **How many covenants are there, and how are they related?** Some readers see one covenant of grace in different forms.[^allison-baker-dict] Others stress the differences between the covenants, and others see a single covenant relationship between God and Israel that Christians join.
 2. **Are the covenants conditional or unconditional?** The covenants with Noah, Abraham, and David are described as everlasting, and the covenant at Sinai includes conditions. Scholars and traditions differ on how the two kinds of language fit together. Levenson, for example, following Moshe Weinfeld, distinguishes the Sinai covenant, which is like a treaty that calls for continued obedience, from the covenants with Noah, Abraham, and David, which are like a royal grant in which God alone is bound by oath, while the Bible itself speaks of the covenant from both points of view.[^levenson-sinai][^bibleodyssey-covenant]
-3. **Has the old covenant been replaced?** Some Christians have taught that the church has replaced Israel, a view often called supersessionism. Many churches in the twentieth century rejected it, appealing especially to Romans 9 to 11, and teach that God's covenant with the Jewish people has not been annulled. Jewish and Christian thinkers continue to discuss what this means.
-4. **The unity and diversity of the Bible.** Whether covenant is the central theme of the Bible, as some theologians hold, or one theme among others, is debated. See [Biblical Theology](/systematic-theology/biblical-theology/).
+3. **Has the old covenant been replaced?** Some Christians have taught that the church has replaced Israel, a view often called supersessionism.[^ndt-davie] Since [the Holocaust](https://en.wikipedia.org/wiki/The_Holocaust "the Holocaust on Wikipedia") some churches, especially in [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia") and [North America](https://en.wikipedia.org/wiki/North_America "North America on Wikipedia"), and a number of theologians have moved away from it, drawing on Romans 9 to 11, while many other Christians have not.[^ndt-davie] The Catholic Church, for example, teaches that God does not repent of his gifts to the Jewish people[^vatican-nostra-aetate] and that the Old Covenant has never been revoked.[^ccc] Jewish and Christian thinkers continue to discuss what this means.
+4. **The unity and diversity of the Bible.** Walther Eichrodt proposed covenant as the center of the Old Testament. Others have proposed a different center, or have doubted that there is one.[^dyrness-gdt] See [Biblical Theology](/systematic-theology/biblical-theology/).
 
 ## Historical Context
 
@@ -155,6 +155,11 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 - Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. See the entries "Theodicy," "Evil," "Impassibility of God and human suffering," "Process theology," and "Open theism/openness theology."
+- The Jewish Encyclopedia. ["Laws, Noachian."](https://www.jewishencyclopedia.com/articles/9679-laws-noachian) 1906.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+- Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (Declaration on the Relation of the Church to Non-Christian Religions, 1965).
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
 
 **The New Testament and later history**
 
@@ -190,3 +195,8 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^hahn-catholic-dict]: Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009. See the entry "Covenant."
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Covenant" and "Treaty."
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. See the entries "Theodicy," "Evil," "Impassibility of God and human suffering," "Process theology," and "Open theism/openness theology."
+[^je-noachian]: The Jewish Encyclopedia. ["Laws, Noachian."](https://www.jewishencyclopedia.com/articles/9679-laws-noachian) 1906.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+[^vatican-nostra-aetate]: Second Vatican Council. [*Nostra Aetate*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) (Declaration on the Relation of the Church to Non-Christian Religions, 1965).
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.

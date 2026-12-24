@@ -310,6 +310,12 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | weinandy-suffer | Weinandy, Thomas G. | *Does God Suffer?* | University of Notre Dame Press | 2000 | 9780268008901 | In Jonathan's Calibre library (epub). Section on Nestorius and the communication of idioms read. Read 2026-12-23. |
 | sanders-judaism | Sanders, E. P. | *Judaism: Practice and Belief, 63 BCE-66 CE* | Augsburg Fortress | 2016 | 9781506406107 | In Jonathan's Calibre library (epub). The book says Fortress Press; the catalog gives the parent company. Passages on hopes for a messiah read. Read 2026-12-23. |
 | collins-hb-prophecy | Collins, John J. | *Introduction to the Hebrew Bible: Prophecy*, 3rd ed. | Fortress Press | 2018 | 9781506446455 | The volume on prophecy from the third edition. Searched and read in part 2026-12-23 (general introduction, Amos, Hosea, Jeremiah, Ezekiel, Jonah, the Twelve). |
+| karkkainen-pneumatology | Kärkkäinen, Veli-Matti | *Pneumatology: The Holy Spirit in Ecumenical, International, and Contextual Perspective* | Baker Academic | 2002 | 9780801024481 | Read in the owner's library copy; passages read 2026-12-23. |
+| fretheim-pentateuch | Fretheim, Terence E. | *The Pentateuch* | Abingdon Press | 1996 | 9780687008421 | Read in the owner's library copy; passages read 2026-12-23. |
+| barton-muddiman-pentateuch | Barton, John; Muddiman, John | *The Pentateuch* | Oxford University Press | 2010 | 9780199580248 | Read in the owner's library copy; passages read 2026-12-23. Updated selection from The Oxford Bible Commentary (2001). The introduction to the Pentateuch read in part. |
+| wilkens-ethics | Wilkens, Steve | *Christian Ethics: Four Views* | InterVarsity Press | 2017 | 9780830891573 | Read in the owner's library copy; passages read 2026-12-23. ISBN of the ebook. |
+| beilby-atonement | Beilby, James K.; Eddy, Paul R. | *The Nature of the Atonement: Four Views* | IVP Academic | 2006 | 9780830825707 | Read in the owner's library copy; passages read 2026-12-23. Introduction read. |
+| olson-arminian | Olson, Roger E. | *Arminian Theology: Myths and Realities* | InterVarsity Press | 2006 | 9780830828418 | Read in the owner's library copy; passages read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -985,3 +991,8 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | je-haftarah | Jewish Encyclopedia | Haftarah (The Jewish Encyclopedia, 1906) | https://www.jewishencyclopedia.com/articles/7017-haftarah | Public-domain encyclopedia. Opening read 2026-12-23. |
 | augustine-trinity-5 | Augustine of Hippo | On the Trinity, Book V (New Advent) | https://www.newadvent.org/fathers/130105.htm | Public-domain translation. Chapter 9 read 2026-12-23. |
 | wesley-plain-account | Wesley, John | A Plain Account of Christian Perfection (Christian Classics Ethereal Library) | https://ccel.org/ccel/wesley/perfection | First published 1766. The passage on sin properly and improperly so called read 2026-12-23 through the Christian Open Library copy of CCEL. |
+| jw-holy-spirit | Watch Tower Bible and Tract Society (jw.org) | What Is the Holy Spirit? | https://www.jw.org/en/bible-teachings/questions/what-is-the-holy-spirit/ | Jehovah's Witnesses' own statement. Read 2026-12-23. |
+| moscow-social-concept | Russian Orthodox Church | Bases of the Social Concept of the Russian Orthodox Church (2000) | http://orthodoxeurope.org/page/3/14.aspx | Sections XII.2 and XII.8 read 2026-12-23. |
+| lds-articles-of-faith | The Church of Jesus Christ of Latter-day Saints | The Articles of Faith | https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng | Articles 8 and 9 read 2026-12-23. |
+| je-noachian | The Jewish Encyclopedia | Laws, Noachian (1906) | https://www.jewishencyclopedia.com/articles/9679-laws-noachian | Public-domain encyclopedia; read 2026-12-23. |
+| bookofconcord-free-will | Lutheran Church | Formula of Concord, Solid Declaration, article II, Free Will (1577) | https://bookofconcord.org/solid-declaration/free-will/ | Paragraph 9 read 2026-12-23. |

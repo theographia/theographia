@@ -8884,5 +8884,111 @@
 		"url": "https://ccel.org/ccel/wesley/perfection",
 		"expect": "Plain Account",
 		"note": "First published 1766. The passage on sin properly and improperly so called read 2026-12-23 through the Christian Open Library copy of CCEL."
+	},
+	{
+		"id": "karkkainen-pneumatology",
+		"kind": "book",
+		"who": "Kärkkäinen, Veli-Matti",
+		"title": "Pneumatology: The Holy Spirit in Ecumenical, International, and Contextual Perspective",
+		"publisher": "Baker Academic",
+		"year": "2002",
+		"isbn": "9780801024481",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "fretheim-pentateuch",
+		"kind": "book",
+		"who": "Fretheim, Terence E.",
+		"title": "The Pentateuch",
+		"publisher": "Abingdon Press",
+		"year": "1996",
+		"isbn": "9780687008421",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "barton-muddiman-pentateuch",
+		"kind": "book",
+		"who": "Barton, John; Muddiman, John",
+		"title": "The Pentateuch",
+		"publisher": "Oxford University Press",
+		"year": "2010",
+		"isbn": "9780199580248",
+		"note": "Read in the owner's library copy; passages read 2026-12-23. Updated selection from The Oxford Bible Commentary (2001). The introduction to the Pentateuch read in part."
+	},
+	{
+		"id": "wilkens-ethics",
+		"kind": "book",
+		"who": "Wilkens, Steve",
+		"title": "Christian Ethics: Four Views",
+		"publisher": "InterVarsity Press",
+		"year": "2017",
+		"isbn": "9780830891573",
+		"note": "Read in the owner's library copy; passages read 2026-12-23. ISBN of the ebook."
+	},
+	{
+		"id": "beilby-atonement",
+		"kind": "book",
+		"who": "Beilby, James K.; Eddy, Paul R.",
+		"title": "The Nature of the Atonement: Four Views",
+		"publisher": "IVP Academic",
+		"year": "2006",
+		"isbn": "9780830825707",
+		"note": "Read in the owner's library copy; passages read 2026-12-23. Introduction read."
+	},
+	{
+		"id": "olson-arminian",
+		"kind": "book",
+		"who": "Olson, Roger E.",
+		"title": "Arminian Theology: Myths and Realities",
+		"publisher": "InterVarsity Press",
+		"year": "2006",
+		"isbn": "9780830828418",
+		"note": "Read in the owner's library copy; passages read 2026-12-23."
+	},
+	{
+		"id": "jw-holy-spirit",
+		"kind": "online",
+		"who": "Watch Tower Bible and Tract Society (jw.org)",
+		"title": "What Is the Holy Spirit?",
+		"url": "https://www.jw.org/en/bible-teachings/questions/what-is-the-holy-spirit/",
+		"expect": "active force",
+		"skipUrlCheck": true,
+		"note": "Jehovah's Witnesses' own statement. Read 2026-12-23."
+	},
+	{
+		"id": "moscow-social-concept",
+		"kind": "online",
+		"who": "Russian Orthodox Church",
+		"title": "Bases of the Social Concept of the Russian Orthodox Church (2000)",
+		"url": "http://orthodoxeurope.org/page/3/14.aspx",
+		"expect": "Social Concept",
+		"note": "Sections XII.2 and XII.8 read 2026-12-23."
+	},
+	{
+		"id": "lds-articles-of-faith",
+		"kind": "online",
+		"who": "The Church of Jesus Christ of Latter-day Saints",
+		"title": "The Articles of Faith",
+		"url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng",
+		"expect": "Book of Mormon",
+		"note": "Articles 8 and 9 read 2026-12-23."
+	},
+	{
+		"id": "je-noachian",
+		"kind": "online",
+		"who": "The Jewish Encyclopedia",
+		"title": "Laws, Noachian (1906)",
+		"url": "https://www.jewishencyclopedia.com/articles/9679-laws-noachian",
+		"expect": "Noachian",
+		"note": "Public-domain encyclopedia; read 2026-12-23."
+	},
+	{
+		"id": "bookofconcord-free-will",
+		"kind": "online",
+		"who": "Lutheran Church",
+		"title": "Formula of Concord, Solid Declaration, article II, Free Will (1577)",
+		"url": "https://bookofconcord.org/solid-declaration/free-will/",
+		"expect": "dim spark",
+		"note": "Paragraph 9 read 2026-12-23."
 	}
 ]

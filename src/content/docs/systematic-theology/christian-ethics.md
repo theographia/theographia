@@ -40,7 +40,7 @@ The letters of the [New Testament](/biblical-studies/new-testament/) connect the
 
 Christian ethicists have used several approaches, often in combination.
 
-- **Command and law.** Ethics is obedience to God's revealed commands, found in Scripture and applied by the church. Divine command ethics stresses that the moral law rests on God's will.
+- **Command and law.** Ethics is obedience to God's revealed commands, found in Scripture and applied by the church. Divine command ethics stresses that the moral law rests on God's will.[^wilkens-ethics]
 - **Natural law.** [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) and the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) tradition teach that God has made a moral order accessible to human reason, so that all people can know basic goods and duties, and that this natural law is completed by divine law and grace. The Catholic tradition has developed a doctrine of natural law.[^aquinas-summa][^ccc] Many [Protestants](/denominations-and-traditions/protestant-christianity/) accept a version of it. The [Reformers](/church-history/protestant-reformation/) used the idea too, though [Calvin](/historical-figures-and-councils/john-calvin/) stressed how far [sin](/systematic-theology/sin/) has damaged human reason.[^ndt-davie] In the twentieth century [Karl Barth](/historical-figures-and-councils/karl-barth/), who rejected [natural theology](/apologetics-and-philosophy/natural-theology/), was a leading critic of building Christian teaching on what can be known apart from Christ.[^ndt-davie]
 - **Virtue.** Drawing on [Greek philosophy](https://en.wikipedia.org/wiki/Ancient_Greek_philosophy "Greek philosophy on Wikipedia"), above all [Aristotle](https://en.wikipedia.org/wiki/Aristotle "Aristotle on Wikipedia"), and the New Testament, many traditions describe the moral life as the formation of character. They speak of the cardinal virtues, prudence, justice, courage, and temperance, and of the theological virtues of faith, hope, and love. In recent decades, Protestant and Catholic ethicists have both returned to virtue, with some, among them [Stanley Hauerwas](https://en.wikipedia.org/wiki/Stanley_Hauerwas "Stanley Hauerwas on Wikipedia"), stressing that character is formed within the church's worship and practices.[^ndt-davie]
 - **Love and consequences.** Some ethicists make love the one principle, and ask what action best serves the neighbor. Critics reply that love needs content from Scripture and tradition, and that the approach can neglect rules and the rights of individuals. Joseph Fletcher's "situation ethics" was a much-debated example.[^ndt-davie]
@@ -52,23 +52,23 @@ The traditions teach that the moral life is a response to grace and not a way of
 
 ### Sources of moral knowledge
 
-Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law. Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the [Fathers](/church-history/early-christianity-first-third-centuries/), and the life of the church. The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
+Christians draw on Scripture, tradition, reason, and experience, and traditions give them different weights. Catholic teaching gives a role to the church's magisterium in interpreting the moral law.[^ccc] Protestant churches usually give final authority to Scripture, though they interpret it within their confessions. Orthodox churches look to Scripture, the councils, the [Fathers](/church-history/early-christianity-first-third-centuries/), and the life of the church.[^ware-orthodox] The question of how to apply ancient texts to modern problems belongs to [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/), and the question of authority is discussed in the article on [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
 
 ### Areas of moral concern
 
 The traditions have developed teaching on many areas of life. The most discussed include the following.
 
-- **Life and death.** Questions of abortion, euthanasia, and the use of medical technology, on which the Catholic and Orthodox churches and many Protestant churches hold that human life is to be protected from conception to natural death, while other Protestant churches and Christians hold a range of other positions.
+- **Life and death.** Questions of abortion, euthanasia, and the use of medical technology, on which the Catholic Church[^ccc] and the [Russian Orthodox Church](https://en.wikipedia.org/wiki/Russian_Orthodox_Church "Russian Orthodox Church on Wikipedia"),[^moscow-social-concept] among others, reject both abortion and euthanasia. Many Protestant churches also hold that human life is to be protected from conception to natural death, while other Protestant churches and Christians hold a range of other positions.
 - **War and peace.** Christians have held three main positions: pacifism, which rejects violence, the just war tradition, which sets conditions under which force may be used, and, in some periods, the crusade. Some early writers, such as [Tertullian](/historical-figures-and-councils/tertullian/) and [Lactantius](https://en.wikipedia.org/wiki/Lactantius "Lactantius on Wikipedia"), condemned military service, though there were Christians in the Roman army from the second century. [Augustine](/historical-figures-and-councils/augustine-of-hippo/) defended war undertaken for the good of society and for the sake of peace. Thomas Aquinas gave three conditions for a just war: the authority of the ruler, a just cause, and a right intention. Later writers added that it must be fought by proper means. The historic peace churches, such as the [Mennonites](/denominations-and-traditions/anabaptist-traditions/) and [Quakers](https://en.wikipedia.org/wiki/Quakers "Quakers on Wikipedia"), hold to nonviolence.[^odcc]
-- **Wealth and poverty.** The Bible speaks often of care for the poor and warns about riches. Traditions differ on how this applies to economic life and to the role of the state.
+- **Wealth and poverty.** The Bible speaks often of care for the poor and warns about riches.[^ccc] Traditions differ on how this applies to economic life and to the role of the state.
 - **Sexuality, marriage, and family.** The churches have historically taught that sexual relations belong within marriage between a man and a woman, a teaching still held by the Catholic and Orthodox churches and many Protestant churches. Some churches and Christians have in recent decades changed their teaching on questions of divorce, contraception, and same-sex relationships, and these are among the most disputed matters between and within [denominations](/denominations-and-traditions/christian-denominations-and-traditions/). On contraception, for example, the Catholic Church's official teaching rejects it and most Protestants accept it.[^ndt-davie]
-- **Church and state.** Christians have taught obedience to authority and also the right to resist injustice, and the traditions give varied accounts of how the church should relate to political life.
+- **Church and state.** Christians have taught both obedience to authority and the refusal of unjust commands. The Catholic Catechism, for example, teaches a duty to obey lawful authority and a duty to refuse orders that are contrary to the moral order,[^ccc] and the traditions give varied accounts of how the church should relate to political life.
 - **[Creation](/systematic-theology/creation/) and the environment.** Christians increasingly speak of care for creation as a moral duty, based on the doctrine of Creation.
 
 ### Disputed questions
 
 1. **Whether there is a distinctively Christian ethics** or whether Christians share a common human morality, with faith adding motive and power.
-2. **The relation of law and gospel,** and whether the commands of the Old Testament still bind Christians. Catholic and Reformed theology has often distinguished moral, ceremonial, and civil law.
+2. **The relation of law and gospel,** and whether the commands of the Old Testament still bind Christians. Many theologians have distinguished moral, ceremonial, and civil law, and hold that the moral commands still bind.[^ndt-davie]
 3. **The place of the church's teaching authority** against the individual conscience.
 4. **How far Christians should seek to shape public life** and by what means.
 
@@ -113,6 +113,9 @@ The major traditions agree that the moral life answers what God has done in Chri
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Wilkens, Steve, ed. *Christian Ethics: Four Views*. Downers Grove, IL: InterVarsity Press, 2017.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Russian Orthodox Church. [*Bases of the Social Concept of the Russian Orthodox Church*](http://orthodoxeurope.org/page/3/14.aspx). 2000.
 
 **Traditions and confessions**
 
@@ -142,3 +145,6 @@ The major traditions agree that the moral life answers what God has done in Chri
 [^veith-vocation]: Veith, Gene Edward. ["How Vocation Transformed Society."](https://learn.ligonier.org/articles/how-vocation-transformed-society) Ligonier.
 [^pluralism-social-gospel]: Harvard Pluralism Project. ["The Social Gospel."](https://pluralism.org/the-social-gospel) Pluralism Project, Harvard University.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+[^wilkens-ethics]: Wilkens, Steve, ed. *Christian Ethics: Four Views*. Downers Grove, IL: InterVarsity Press, 2017.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+[^moscow-social-concept]: Russian Orthodox Church. [*Bases of the Social Concept of the Russian Orthodox Church*](http://orthodoxeurope.org/page/3/14.aspx). 2000.
