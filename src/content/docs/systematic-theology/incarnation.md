@@ -42,9 +42,9 @@ Scholars interpret this passage differently. Many read it as describing the choi
 
 The classical formulation, which was set out at the [Council of Chalcedon](/church-history/council-of-chalcedon-451/) in 451, holds that Christ is one person who has two natures, divine and human, and that these natures are united without being mixed or changed and without being divided or separated.[^percival-councils][^kelly-ecd] The doctrine has several parts.
 
-- **The Son is truly God.** The one who became incarnate is the eternal Son, who is of one substance with the Father, as the [Council of Nicaea](/church-history/first-council-of-nicaea-325/) taught.
+- **The Son is truly God.** The one who became incarnate is the eternal Son, who is of one substance with the Father, as the [Council of Nicaea](/church-history/first-council-of-nicaea-325/) taught.[^kelly-ecd]
 - **The Son is truly human.** He took a full [human nature](/systematic-theology/theological-anthropology/), with body and soul, a human mind and will, and he was born, grew, hungered, suffered, and died.
-- **The two natures are united in one person.** The person of Christ is the eternal Son. It is not a union of two persons. The union is sometimes called the hypostatic union, from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *hypostasis*, "person."
+- **The two natures are united in one person.** The person of Christ is the eternal Son. It is not a union of two persons. The union is sometimes called the hypostatic union, from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") *hypostasis*, "person."[^allison-baker-dict]
 - **The incarnation is not a change in God.** The tradition holds that in becoming human the Son did not cease to be God and did not turn into something else. What is new is that the Son took on a human nature.
 - **The incarnation is permanent.** Christians hold that the risen Christ remains human, and that the Son did not lay aside his humanity after his resurrection.
 
@@ -124,6 +124,7 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Ch
 **Systematic treatments**
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 
 **History and primary texts**
 
@@ -165,3 +166,4 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Ch
 [^karkkainen-christology]: Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Baker Academic, 2003.
 [^hurtado-lord]: Hurtado, Larry W. *Lord Jesus Christ: Devotion to Jesus in Earliest Christianity*. Eerdmans, 2005.
 [^gregory-letter101]: Gregory of Nazianzus. [Letter 101, to Cledonius (Nicene and Post-Nicene Fathers, 2nd series, vol. 7; Christian Classics Ethereal Library)](https://ccel.org/ccel/schaff/npnf207.iv.html).
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.

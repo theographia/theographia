@@ -34,16 +34,16 @@ The New Testament also says that grace is not only forgiveness but also power fo
 
 The tradition has developed a number of terms, which different churches use in different ways.
 
-- **Common grace and saving grace.** Some traditions, especially the [Reformed](/denominations-and-traditions/reformed-christianity/), distinguish the grace by which God gives good gifts to all people, such as rain, order, and conscience, from the grace that saves.
-- **Prevenient grace.** Grace that comes before and prepares the human will for faith. It is taught in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) theology and in other traditions, though the term is used differently. In Wesleyan thought, prevenient grace is given to everyone and enables a free response, while in Reformed thought a similar idea is expressed by effectual calling.
+- **Common grace and saving grace.** Some traditions distinguish the grace by which God gives good gifts to all people, such as rain, order, and conscience, from the grace that saves.[^allison-baker-dict]
+- **Prevenient grace.** Grace that comes before and prepares the human will for faith. It is taught in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) theology and in other traditions, though the term is used differently.[^ccc] In Wesleyan thought, prevenient grace is given to everyone, enables a free response, and can be resisted. [Reformed](/denominations-and-traditions/reformed-christianity/) theology does not accept this. It teaches instead that God calls [the elect](/systematic-theology/election-and-predestination/) effectually, by a grace that brings about their faith.[^allison-baker-dict][^schaff-creeds3]
 - **Operating and cooperating grace.** Augustine distinguished the grace by which God operates that we may will from the grace by which, when we will, he cooperates with the willing person. [Aquinas](/historical-figures-and-councils/thomas-aquinas/) took up the distinction, dividing grace into operating and cooperating.[^aquinas-summa]
-- **Actual and habitual (sanctifying) grace.** Catholic theology distinguishes God's help in particular acts from the abiding gift of grace in [the soul](/systematic-theology/theological-anthropology/) that makes the person holy and pleasing to God.
+- **Actual and habitual (sanctifying) grace.** Catholic theology distinguishes God's help in particular acts from the abiding gift of grace in [the soul](/systematic-theology/theological-anthropology/) that makes the person holy and pleasing to God.[^ccc]
 - **Irresistible, resistible, and sufficient grace.** These terms are used in debates over whether human beings can reject the grace that God gives.
 - **Means of grace.** The channels God uses to give grace, such as the word, prayer, baptism, and the Lord's Supper. Traditions differ on how many there are and how they work.
 
 ### Grace and human freedom
 
-The most contested question is how divine grace and human freedom and effort are related. In the early fifth century, the British teacher Pelagius was understood by Augustine and others to teach that human beings can, by their natural capacities, choose good and keep God's commandments, and that grace is chiefly the instruction and example given in the law and in Christ. Augustine replied that because of [sin](/systematic-theology/sin/) human beings cannot turn to God by their own strength, and that even the beginning of faith is a gift. Several regional councils, and later the churches in [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), rejected Pelagianism, and Augustine's teaching on grace shaped Western theology. Some later writers, called Semi-Pelagian by their critics, held that the first step of faith lies with the person, and the [Council of Orange](https://en.wikipedia.org/wiki/Council_of_Orange_%28529%29 "Council of Orange on Wikipedia") (529) rejected this view and affirmed the necessity of grace from the beginning, though without adopting Augustine's teaching on [predestination](/systematic-theology/election-and-predestination/).
+The most contested question is how divine grace and human freedom and effort are related. In the early fifth century, the British teacher Pelagius was understood by Augustine and others to teach that human beings can, by their natural capacities, choose good and keep God's commandments, and that grace is chiefly free will itself, together with the instruction and example given in the law and in Christ.[^kelly-ecd] Augustine replied that because of [sin](/systematic-theology/sin/) human beings cannot turn to God by their own strength, and that even the beginning of faith is a gift. Several regional councils, and later the churches in [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), rejected Pelagianism, and Augustine's teaching on grace shaped Western theology. Some later writers, since called Semi-Pelagian, held that the first step of faith lies with the person, and the [Council of Orange](https://en.wikipedia.org/wiki/Council_of_Orange_%28529%29 "Council of Orange on Wikipedia") (529) rejected this view and affirmed the necessity of grace from the beginning, though without adopting Augustine's teaching on predestination.[^kelly-ecd]
 
 The major traditions have given different answers.
 
@@ -60,14 +60,14 @@ The question of whether salvation is by grace or by works is central to the [Pro
 
 ### Grace and the church
 
-Most traditions teach that grace is given through the life of the church, in the preaching of the word, in prayer, and in the sacraments. Catholic and Orthodox teaching holds that the sacraments confer grace, and the Catholic doctrine of the sacraments describes them as efficacious signs of grace. Protestant churches differ, with Lutherans and [Anglicans](/denominations-and-traditions/anglican-communion/) holding that the sacraments are means of grace, and some other Protestant groups holding that they are primarily signs and acts of obedience. The articles on the sacraments will describe these differences.
+Most traditions teach that grace is given through the life of the church, in the preaching of the word, in prayer, and in the sacraments. Catholic and Orthodox teaching holds that the sacraments confer grace, and the Catholic doctrine of the sacraments describes them as efficacious signs of grace.[^ccc] Protestant churches differ, with Lutherans and [Anglicans](/denominations-and-traditions/anglican-communion/) holding that the sacraments are means of grace, and some other Protestant groups holding that they are primarily signs and acts of obedience. The articles on the sacraments will describe these differences.
 
 ### Disputed questions
 
-1. **Monergism and synergism.** Whether God alone works in conversion, or God and the human being cooperate, is the main division between Reformed and Lutheran teaching on one side and Catholic, Orthodox, and Arminian teaching on the other, though each tradition qualifies the terms.
+1. **Monergism and synergism.** Whether God alone works in conversion, or God and the human being cooperate, is a main point of division. Reformed and Lutheran teaching stresses that God alone works,[^allison-baker-dict] while the Catholic Catechism speaks of a free response that grace itself prepares and calls forth,[^ccc] and Orthodox teaching speaks of the cooperation of grace and human freedom.[^ware-orthodox] Each tradition qualifies the terms.
 2. **Predestination.** Whether grace is given to all or to the elect is discussed in the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
 3. **Grace and nature.** Whether grace builds on nature or contradicts it, and how far human beings can know God without grace, is discussed.
-4. **Cheap grace.** Dietrich Bonhoeffer's criticism of the use of grace as an excuse for a lack of discipleship has been widely taken up, and Christians of all traditions have said that grace and obedience belong together.
+4. **Cheap grace.** Dietrich Bonhoeffer's criticism of the use of grace as an excuse for a lack of discipleship has been widely taken up,[^mcgrath-ct] and Christians of all traditions have said that grace and obedience belong together.
 
 ## Historical Context
 
@@ -111,6 +111,8 @@ All the major traditions agree that salvation and everything good in the Christi
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 
 **Traditions and confessions**
 
@@ -149,3 +151,5 @@ All the major traditions agree that salvation and everything good in the Christi
 [^erickson-ct]: Erickson, Millard J. *Christian Theology*. Baker Academic, 2013.
 [^britannica-barth]: Encyclopaedia Britannica. ["Karl Barth: Church Dogmatics."](https://www.britannica.com/biography/Karl-Barth/Church-Dogmatics)
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Grace."
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
