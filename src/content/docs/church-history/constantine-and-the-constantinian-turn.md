@@ -43,7 +43,7 @@ In 313 Constantine met [Licinius](https://en.wikipedia.org/wiki/Licinius "Licini
 
 ### What he did to the church
 
-Constantine wanted one church as well as one empire. When Christians in North Africa split over how to treat clergy who had handed over [Scriptures](/systematic-theology/scripture-and-its-authority/), the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia") appealed to him. He sent the case to bishops, then heard it himself in 316, and each time the verdict went against them. He used force, it did not work, and in 321 he gave up.[^odcc]
+Constantine wanted one church as well as one empire. When Christians in North Africa split over how to treat clergy who had handed over [Scriptures](/systematic-theology/scripture-and-its-authority/), the stricter party, called the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), appealed to him. He sent the case to bishops, then heard it himself in 316, and each time the verdict went against them. He used force, it did not work, and in 321 he gave up.[^odcc]
 
 In 325 he called some 250 bishops to [Nicaea](/church-history/first-council-of-nicaea-325/) to deal with [Arius](/church-history/arian-controversy/). He let them lead the debate, but he had summoned them, and he sent into exile those who would not agree.[^chc1] Later he changed his mind. He called the exiles back, and he banished [Athanasius](/historical-figures-and-councils/athanasius-of-alexandria/) in 336.[^chc1] He also wrote against smaller Christian groups, among them the Novatians, the [Marcionites](/church-history/marcion-and-the-canon-controversy/) and the Montanists. He banned their meetings and took their buildings.[^chc1]
 
