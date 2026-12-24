@@ -992,5 +992,19 @@
 		"credit": "Workshop of Michael Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
 		"license": "Public domain",
 		"source": "https://data.rijksmuseum.nl/200641026"
+	},
+	"THG-0617": {
+		"file": "thg-0617.jpg",
+		"caption": "Eusebius in a Dutch print made around 1700. The small scene below shows him visiting his teacher Pamphilus in prison.",
+		"credit": "After a drawing by Jan Goeree; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200224068"
+	},
+	"THG-0592": {
+		"file": "thg-0592.jpg",
+		"caption": "David plays the harp for King Saul, who grips his spear. Engraving by Lucas van Leyden, about 1508.",
+		"credit": "Lucas van Leyden; Cleveland Museum of Art",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1923.774"
 	}
 }

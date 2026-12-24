@@ -54,7 +54,7 @@ The Greek [Old Testament](/biblical-studies/old-testament-hebrew-bible/) joins a
 
 ### Did David write the psalms?
 
-Almost half the psalms have David's name in the title. Others name [Asaph](https://en.wikipedia.org/wiki/Asaph_%28biblical_figure%29 "Asaph on Wikipedia"), the [sons of Korah](https://en.wikipedia.org/wiki/Korahites "sons of Korah on Wikipedia"), [Solomon](https://en.wikipedia.org/wiki/Solomon "Solomon on Wikipedia"), and [Moses](/historical-figures-and-councils/moses/).[^longman-psalms] The Bible remembers [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") as a musician, and for many centuries most Jews and Christians spoke of him as the author of the book. [Jerome](/historical-figures-and-councils/jerome/) was already opposed to the idea that he wrote all of it.[^odcc]
+Almost half the psalms have David's name in the title. Others name [Asaph](https://en.wikipedia.org/wiki/Asaph_%28biblical_figure%29 "Asaph on Wikipedia"), the [sons of Korah](https://en.wikipedia.org/wiki/Korahites "sons of Korah on Wikipedia"), [Solomon](https://en.wikipedia.org/wiki/Solomon "Solomon on Wikipedia"), and [Moses](/historical-figures-and-councils/moses/).[^longman-psalms] The Bible remembers [David](/historical-figures-and-councils/david/) as a musician, and for many centuries most Jews and Christians spoke of him as the author of the book. [Jerome](/historical-figures-and-councils/jerome/) was already opposed to the idea that he wrote all of it.[^odcc]
 
 The Hebrew phrase in the titles, *ledavid*, can mean "by David." It can also mean "for David," "about David," or "in the tradition of David."[^longman-psalms]
 
