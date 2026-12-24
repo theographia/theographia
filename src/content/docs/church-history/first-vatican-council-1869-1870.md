@@ -22,7 +22,7 @@ Against the second error the council taught that God can be known with certainty
 >
 > Romans 1:20 (BSB)
 
-Some later theologians have questioned this teaching. The [Protestant](/denominations-and-traditions/protestant-christianity/) [Karl Barth](/historical-figures-and-councils/karl-barth/), for example, denied that human beings can reach God by reason apart from revelation.
+Some later theologians have questioned this teaching. The [Protestant](/denominations-and-traditions/protestant-christianity/) [Karl Barth](/historical-figures-and-councils/karl-barth/), for example, denied that human beings can reach God by reason apart from revelation.[^ndt-davie]
 
 ### *Pastor Aeternus*: the primacy of the pope
 
@@ -30,7 +30,7 @@ The second document was approved on 18 July 1870. Chapters one to three concern 
 
 - Christ gave [Peter](/historical-figures-and-councils/peter-the-apostle/) a "primacy of jurisdiction" over the whole church, directly and not through the church.[^pastor-aeternus]
 - That office passes to Peter's successors, the bishops of Rome.
-- The pope's authority is full, ordinary, and immediate. In plain words, he may act anywhere in the church by right of his office, and not only when a local bishop asks for help or fails to act.
+- The pope's authority is full, ordinary, and immediate.[^pastor-aeternus] In plain words, he may act anywhere in the church by right of his office, and not only when a local bishop asks for help or fails to act. The council added that this power does not take away from the bishops' own authority in their dioceses.[^pastor-aeternus]
 
 The council added that this authority does not stand in the way of the authority of the bishops, who truly shepherd their own flocks.[^pastor-aeternus] The effect in practice was still large. Governments were giving up their old share in choosing bishops, and the pope's direct rule over the church became much more real in the following half-century.[^chc8]
 
@@ -105,7 +105,7 @@ The decrees remain in force. The Second Vatican Council (1962–1965) repeated t
 
 ### Among other Christians
 
-- **The Orthodox** can recognize the bishop of Rome as first in honor among bishops. They reject both his direct rule over all churches and his infallibility. They hold that the whole church guards the truth, and that a council's teaching must be received by the church.
+- **The Orthodox** can recognize the bishop of Rome as first in honor among bishops. They reject both his direct rule over all churches and his infallibility. They hold that the whole church guards the truth, and many of their theologians add that a council's teaching must be received by the church as a whole.[^ware-orthodox]
 - **Protestants** deny that Christ gave the bishop of Rome this office. They hold that Scripture is the highest authority, and that popes and councils can be mistaken.
 - **Old Catholics** remain separate from Rome. They have been in full communion with the Church of England since the 1930s.[^odcc]
 
@@ -136,6 +136,7 @@ The decrees remain in force. The Second Vatican Council (1962–1965) repeated t
 - Kirch, Konrad. [Vatican Council](https://www.newadvent.org/cathen/15303a.htm). *The Catholic Encyclopedia*, vol. 15. New York: Robert Appleton, 1912. New Advent.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Shelley, Bruce L. *Church History in Plain Language*. Updated 3rd ed. Nashville: Thomas Nelson, 2008.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 
 **Early texts and church documents**
 
@@ -158,3 +159,4 @@ The decrees remain in force. The Second Vatican Council (1962–1965) repeated t
 [^syllabus-errors]: Pius IX. [*The Syllabus of Errors*](https://www.papalencyclicals.net/pius09/p9syll.htm) (1864), no. 80. Papal Encyclicals Online.
 [^lumen-gentium]: Second Vatican Council. [*Lumen Gentium*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) (1964). Vatican website.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
