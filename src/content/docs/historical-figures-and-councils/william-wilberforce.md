@@ -89,7 +89,7 @@ The passages below bear on the questions of duty, justice, and slavery raised by
 
 ## Where Things Stand
 
-Historians and churches agree that Wilberforce was a central figure in the abolition of the British slave trade and a significant campaigner against slavery itself. A fair summary is that he was a gifted advocate and a remarkably persistent campaigner, though not always an effective tactician, and that he did not win abolition alone. They disagree about how much credit he deserves beside the wider movement, whether his gradualism was wise or damaging, and how his conservative domestic politics should affect his reputation. His case matters because it shows how religious faith can sustain long public work and how the same faith can be shaped by class, empire, and the limits of its time.[^english-heritage-wilberforce][^historyparl-1833]
+Historians and churches agree that Wilberforce was a central figure in the abolition of the British slave trade and a significant campaigner against slavery itself. John Coffey calls him clearly the key player in the campaign, while showing that he relied on others and could be outmaneuvered, as he was in 1792.[^coffey-slave-trade] They disagree about how much credit he deserves beside the wider movement, whether his gradualism was wise or damaging, and how his conservative domestic politics should affect his reputation. His case matters because it shows how religious faith can sustain long public work and how the same faith can be shaped by class, empire, and the limits of its time.[^english-heritage-wilberforce][^historyparl-1833]
 
 ## Related Articles
 
