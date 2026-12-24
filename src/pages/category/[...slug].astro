@@ -20,21 +20,20 @@ const url = new Map(published.map((p) => [p.title, p.url]));
 const inCat = rows.filter((r) => r.category === category);
 const shown = subcategory ? inCat.filter((r) => r.subcategory === subcategory) : inCat;
 const subs = [...new Set(inCat.map((r) => r.subcategory))];
-const count = (rs: typeof rows) => `${rs.filter((r) => url.has(r.title)).length} of ${rs.length} published`;
 const title = subcategory ?? category;
 ---
 
 <StarlightPage frontmatter={{ title: `Category: ${title}`, description: `Articles in the category ${title}.`, tableOfContents: false }}>
 	{subcategory ? (
-		<p>Part of <a href={`/category/${slugify(category)}/`}>{category}</a>. {count(shown)}. Planned articles are shown without a link until they are written.</p>
+		<p>Part of <a href={`/category/${slugify(category)}/`}>{category}</a>. Planned articles are shown without a link until they are written.</p>
 	) : (
 		<>
-			<p>{count(inCat)}. Planned articles are shown without a link until they are written.</p>
+			<p>Choose a topic, or go straight to an article below.</p>
 			<h2 id="topics">Topics</h2>
 			<ul>
 				{subs.map((s) => (
 					<li>
-						<a href={`/category/${slugify(category)}/${slugify(s)}/`}>{s}</a> ({count(inCat.filter((r) => r.subcategory === s))})
+						<a href={`/category/${slugify(category)}/${slugify(s)}/`}>{s}</a>
 					</li>
 				))}
 			</ul>
