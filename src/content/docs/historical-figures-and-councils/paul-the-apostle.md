@@ -96,18 +96,18 @@ How Paul has been understood has changed over time, and the main readings are no
 
 ### Disputed questions
 
-1. **Which letters are by Paul?** Seven are widely accepted, three are debated, and many critical scholars regard the pastoral letters as written after his death.
+1. **Which letters are by Paul?** Seven are widely accepted, three are debated, and many critical scholars regard the pastoral letters as written after his death.[^brown-nt]
 2. **Conversion or call?** Whether Paul's experience should be called a conversion, and what changed in his understanding of the law, is debated.
 3. **What does justification mean?** Whether it is a declaration, a making righteous, or a statement about membership in God's people has divided the churches and scholars.
 4. **Paul and women.** Passages that speak of the roles of women, such as 1 Corinthians 14:34-35, are read differently by traditions and scholars, and some scholars regard some of them as later additions or as limited to their setting. Paul also names women as co-workers and leaders, as in Romans 16.
-5. **Paul and slavery.** Paul accepts the institution in places and in his letter to [Philemon](https://en.wikipedia.org/wiki/Epistle_to_Philemon "Philemon on Wikipedia") asks Philemon to receive Onesimus, traditionally understood as a runaway slave, as a brother. Readers disagree on what this shows, and the letters were used both to defend slavery and to oppose it.
-6. **Did Paul reach [Spain](https://en.wikipedia.org/wiki/Spain "Spain on Wikipedia")?** He planned a mission to Spain (Romans 15:24), and some early writers suggest that he went, but the evidence is slight.
+5. **Paul and slavery.** Paul accepts the institution in places and in his letter to [Philemon](https://en.wikipedia.org/wiki/Epistle_to_Philemon "Philemon on Wikipedia") asks Philemon to receive Onesimus, traditionally understood as a runaway slave, as a brother.[^brown-nt] Readers disagree on what this shows, and the letters were used both to defend slavery and to oppose it.
+6. **Did Paul reach [Spain](https://en.wikipedia.org/wiki/Spain "Spain on Wikipedia")?** He planned a mission to Spain (Romans 15:24), and some early writers suggest that he went, but it is uncertain whether he did.[^brown-nt]
 
 ## Historical Context
 
 **The first century.** Paul lived in the Judaism of the Second Temple period and in the Greek-speaking cities of the [Roman Empire](https://en.wikipedia.org/wiki/Roman_Empire "Roman Empire on Wikipedia"), which gave him a Jewish education and a [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") language and [rhetoric](https://en.wikipedia.org/wiki/Rhetoric "rhetoric on Wikipedia"). The movement he joined was Jewish in its beginnings, and the question of whether gentiles could join without keeping the law was one of the first major questions it faced (see [Early Christianity (First–Third Centuries)](/church-history/early-christianity-first-third-centuries/)).
 
-**The early church.** Paul's letters were collected within a generation or two of his death. A later letter in the New Testament speaks of them alongside other writings, and says that some things in them are hard to understand (2 Peter 3:15-16). In the second century [Marcion](/church-history/marcion-and-the-canon-controversy/) made Paul the only apostle he accepted and rejected the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) as Christian [Scripture](/systematic-theology/scripture-and-its-authority/), and the church rejected both choices while keeping the letters of Paul within a wider canon (see [Biblical Canon](/biblical-studies/biblical-canon/)). Writers of the third and fourth centuries, such as [Origen](/historical-figures-and-councils/origen-of-alexandria/) and [John Chrysostom](https://en.wikipedia.org/wiki/John_Chrysostom "John Chrysostom on Wikipedia"), wrote commentaries and homilies on the letters, and Chrysostom's admiration of Paul has been long remembered in the [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia").
+**The early church.** Paul's letters began to be collected within a generation or two of his death.[^brown-nt] A later letter in the New Testament speaks of them alongside other writings, and says that some things in them are hard to understand (2 Peter 3:15-16). In the second century [Marcion](/church-history/marcion-and-the-canon-controversy/) made Paul the only apostle he accepted and rejected the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) as Christian [Scripture](/systematic-theology/scripture-and-its-authority/),[^allison-baker-dict] and the church rejected both choices while keeping the letters of Paul within a wider canon (see [Biblical Canon](/biblical-studies/biblical-canon/)). Writers of the third and fourth centuries, such as [Origen](/historical-figures-and-councils/origen-of-alexandria/) and [John Chrysostom](https://en.wikipedia.org/wiki/John_Chrysostom "John Chrysostom on Wikipedia"), wrote commentaries and homilies on the letters, and Chrysostom's admiration of Paul has been long remembered in the [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia").
 
 **Augustine and the [Middle Ages](/church-history/medieval-christianity/).** In the West the reading of Romans by Augustine, in his dispute with [Pelagius](/historical-figures-and-councils/pelagius/), set the terms of later discussion of sin, grace, and free will (see [Augustine of Hippo](/historical-figures-and-councils/augustine-of-hippo/)). Medieval theologians wrote commentaries on the letters, and Thomas Aquinas's commentaries on Paul are among his works.
 
@@ -148,6 +148,8 @@ Scholars agree that Paul was a Jew who believed he was called to bring the genti
 
 - Fredriksen, Paula. *Paul: The Pagans' Apostle*. New Haven: Yale University Press, 2017.
 - Wright, N. T. *Paul: A Biography*. HarperOne, 2018.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 
 **Theology of Paul**
 
@@ -176,3 +178,5 @@ Scholars agree that Paul was a Jew who believed he was called to bring the genti
 [^wesley-journal]: Wesley, John. *The Journal of John Wesley*. Christian Classics Ethereal Library.
 [^jddj-pccu]: Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
 [^stendahl-hts]: Stendahl, Krister. [The Apostle Paul and the Introspective Conscience of the West, Harvard Theological Review 56 (1963)](https://www.cambridge.org/core/journals/harvard-theological-review/article/abs/apostle-paul-and-the-introspective-conscience-of-the-west/4172993A034F101DAD79981809A47F52).
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.

@@ -16,12 +16,12 @@ Christians agree that [creation](/systematic-theology/creation/) says something 
 
 The phrase has been used in several senses, and writers do not always say which they mean.
 
-- **Arguments for God.** Natural theology as a set of reasoned arguments that move from facts about the world, such as that things exist, change, are ordered, or are good, to the existence and some of the attributes of God.
+- **Arguments for God.** Natural theology as a set of reasoned arguments that move from facts about the world, such as that things exist, change, are ordered, or are good, to the existence and some of the attributes of God.[^allison-baker-dict]
 - **Knowledge of God from creation.** The wider claim that creation, conscience, and human experience are sources of some true knowledge of God, whether or not they are put in the form of argument.
 - **A preparation for faith.** The view, strong in [Catholic](/denominations-and-traditions/catholic-church-catholicism/) thought, that some truths about God can be known by reason and that they prepare for what is known by revelation.
 - **A way of seeing nature.** A view restated in recent decades, which its defenders regard as the older one, that natural theology is less a proof from neutral ground than an exploration of how the natural world looks when seen in the light of Christian faith.[^dew-natural-theology]
 
-It is distinct from **[apologetics](/apologetics-and-philosophy/apologetics/)**, the defense of the Christian faith against objections, though the two overlap, and from the **philosophy of religion**, which examines religious claims and arguments from any standpoint. It is also distinct from *general revelation*, the doctrine that God makes himself known through creation, which natural theology presupposes and which is discussed in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Revelation](/systematic-theology/revelation/).
+It is distinct from **[apologetics](/apologetics-and-philosophy/apologetics/)**, the defense of the Christian faith against objections, though the two overlap, and from the **philosophy of religion**, which examines religious claims and arguments from any standpoint. It is also distinct from *general revelation*, the doctrine that God makes himself known through creation, which natural theology presupposes[^allison-baker-dict] and which is discussed in [General and Special Revelation](/systematic-theology/general-and-special-revelation/) and [Revelation](/systematic-theology/revelation/).
 
 ### Biblical texts
 
@@ -53,7 +53,7 @@ Philosophers and theologians have stated many arguments. The main families are l
 - **From order and purpose (design or teleological arguments).** The world shows order and apparent purpose, and these are best explained by a mind that designed it. William Paley's *Natural Theology* (1802), with its comparison of the world to a watch, is the best-known form in English.[^odcc] The intuition is that a watch found lying on a heath implies a watchmaker, and the order of the world is held to imply a mind in the same way.
 - **From the idea of God (ontological arguments).** [Anselm of Canterbury](/historical-figures-and-councils/anselm-of-canterbury/), in his *Proslogion* (about 1077-1078), argued that God, understood as that than which nothing greater can be thought, must exist in reality and not only in thought. The argument has been defended and rejected ever since.[^anselm-proslogium] The intuition is that a God who existed only in thought would not be that than which nothing greater can be thought, since something greater could be thought: a God who also exists.
 - **From morality and conscience (moral arguments).** The sense of moral obligation and the existence of objective moral values point to a moral lawgiver. The intuition is that if some acts are really right or wrong whatever anyone thinks, the source of that obligation must be more than human opinion.
-- **From religious experience and desire.** The widespread human experience of the sacred, or of a longing that nothing in the world satisfies, is held to point beyond the world. The intuition is that a hunger that nothing in the world satisfies suggests that there is something beyond the world to satisfy it, as hunger points to food.
+- **From religious experience and desire.** The widespread human experience of the sacred, or of a longing that nothing in the world satisfies, is held to point beyond the world. C. S. Lewis, for example, argued from a desire that no natural happiness satisfies.[^mcgrath-ct]
 
 The Catholic *Catechism* calls such arguments "proofs for the existence of God" and says that it means "converging and convincing arguments" rather than proofs in the sense of the natural sciences. It names two points of departure: the physical world, and the human person with his conscience, longing for truth, beauty, and happiness.[^ccc]
 
@@ -61,7 +61,7 @@ The Catholic *Catechism* calls such arguments "proofs for the existence of God" 
 
 - **Catholic.** Natural theology has a settled and positive role. Reason can know that God exists and something of his nature, and these truths are often called preambles to faith. Revelation is nevertheless needed, both for the mysteries that reason cannot reach and so that the truths of reason can be known by all with certainty.[^ccc][^dei-verbum]
 - **Eastern Orthodox.** Orthodox theologians teach that creation reveals God, and that human beings can perceive him there. They are generally cautious about rational proofs, and they place weight on the knowledge of God given in prayer, worship, and the life of [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and on the teaching that God in his essence is beyond all concepts.[^ware-orthodox][^louth-eo]
-- **[Lutheran](/denominations-and-traditions/lutheran-christianity/).** Lutheran theologians have generally affirmed that people have some natural knowledge of God and of the moral law, while holding that this knowledge cannot save and that it is corrupted by sin. [Luther](/historical-figures-and-councils/martin-luther/) himself, and many Lutherans influenced by Barth in the twentieth century, were wary of reasoning about God apart from what is revealed in Christ.
+- **[Lutheran](/denominations-and-traditions/lutheran-christianity/).** Luther did not deny that people have some natural knowledge of God, but he held that it cannot save and that sin distorts it.[^ndt-davie] He was wary of reasoning about God apart from what is revealed in Christ, and so were many Lutherans influenced by Barth in the twentieth century.
 - **[Reformed](/denominations-and-traditions/reformed-christianity/).** The Reformed tradition, following [Calvin](/historical-figures-and-councils/john-calvin/) and its confessions, holds that God is truly revealed in creation and conscience, so that human beings are without excuse, but that sin darkens the understanding so that the knowledge of God cannot be reliably or savingly had apart from Scripture and the work of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Reformed thinkers have differed over whether this leaves a place for arguments from nature to God.[^calvin-inst-wjk][^schaff-creeds3]
 - **[Evangelical](/denominations-and-traditions/evangelical-christianity/) traditions.** Some evangelical writers, among them [Baptists](/denominations-and-traditions/baptist-traditions/) and [Wesleyans](/denominations-and-traditions/wesleyan-and-methodist-traditions/), make use of the classical arguments in apologetics and teaching, and hold that general knowledge of God from creation can prepare a hearer for the gospel, though not replace it.
 - **Barth and those who follow him.** Some twentieth-century [Protestant](/denominations-and-traditions/protestant-christianity/) theologians hold that Christian theology should begin and end with the revelation in Jesus Christ and that natural theology is a mistake or a distraction.[^barth-essential][^dew-natural-theology]
@@ -71,8 +71,8 @@ The Catholic *Catechism* calls such arguments "proofs for the existence of God" 
 - **Do the arguments work?** Philosophers disagree about whether any of the classical arguments is sound. Critics, including many who are Christians, say that the arguments rest on contested assumptions, such as that an infinite series of causes is impossible. Defenders reply that the arguments have been refined and that their premises are reasonable.
 - **What do they prove?** Even if an argument succeeds, it may establish no more than a first cause or a designer, not the God of [Abraham](/historical-figures-and-councils/abraham/), [Isaac](https://en.wikipedia.org/wiki/Isaac "Isaac on Wikipedia"), and [Jacob](https://en.wikipedia.org/wiki/Jacob "Jacob on Wikipedia") and the Father of Jesus Christ. Christian defenders reply that natural theology never claimed more than this and that it prepares for revelation.
 - **Does sin prevent it?** If sin darkens human understanding, then people cannot be expected to reason their way to God. Catholic teaching replies that reason is wounded but not destroyed, and Reformed teaching replies that the knowledge available is real but distorted.
-- **Is it faithful to the gospel?** Barth's objection is that natural theology makes God an object that we can know by our own powers, instead of the one who makes himself known in Christ.
-- **Science and religion.** Some critics hold that the natural sciences have made arguments from the design of living things unnecessary, while others hold that the findings of science, such as the origin of the universe and the fine-tuning of its laws, provide new material for natural theology.
+- **Is it faithful to the gospel?** Barth's objection is that natural theology makes God an object that we can know by our own powers, instead of the one who makes himself known in Christ.[^ndt-davie]
+- **Science and religion.** Some critics hold that the natural sciences have made arguments from the design of living things unnecessary, while others hold that the findings of science, such as the origin of the universe and the fine-tuning of its laws, provide new material for natural theology.[^mcgrath-science-religion]
 
 ## Historical Context
 
@@ -126,6 +126,9 @@ Christians agree that creation says something about its Creator, since the Bible
 - Stanford Encyclopedia of Philosophy. [*Natural Theology and Natural Religion*](https://plato.stanford.edu/archives/spr2026/entries/natural-theology/).
 - Christian History Institute. [*What Is Darwinism?*](https://christianhistoryinstitute.org/magazine/article/107-what-is-darwinism) *Christian History* 107.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+- McGrath, Alister E. *Science and Religion: A New Introduction*. 2nd ed. Chichester: Wiley-Blackwell, 2010.
 
 **Primary texts**
 
@@ -172,3 +175,6 @@ Christians agree that creation says something about its Creator, since the Bible
 [^justin-apology2]: Justin Martyr. [*Second Apology*](https://www.newadvent.org/fathers/0127.htm), chapter 13. New Advent.
 [^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapter 7. New Advent.
 [^tertullian-apology]: Tertullian. [*Apology*](https://www.newadvent.org/fathers/0301.htm), chapter 17. New Advent.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
+[^mcgrath-science-religion]: McGrath, Alister E. *Science and Religion: A New Introduction*. 2nd ed. Chichester: Wiley-Blackwell, 2010.
