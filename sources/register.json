@@ -4526,7 +4526,7 @@
 		"url": "https://archive.org/details/worksofrevjohnwe07wesluoft",
 		"expect": "Wesley",
 		"skipUrlCheck": true,
-		"note": "Letters to Sarah Crosby (14 Feb 1761; 13 June 1771) read 2026-12-23 in the Christian Open Library's copy of this scan; text is uncorrected OCR, so the page address may return a script-hostile page."
+		"note": "Letters to Sarah Crosby (14 Feb 1761; 13 June 1771) read 2026-12-23; A Short History of the People Called Methodists, section 19, read 2026-12-24 in the Christian Open Library's copy of this scan; text is uncorrected OCR, so the page address may return a script-hostile page."
 	},
 	{
 		"id": "tyerman-whitefield",
@@ -5614,8 +5614,8 @@
 		"kind": "online",
 		"who": "John of Damascus",
 		"title": "An Exact Exposition of the Orthodox Faith (Nicene and Post-Nicene Fathers, 2nd series, vol. 9; Christian Classics Ethereal Library)",
-		"url": "https://ccel.org/ccel/schaff/npnf209.iii.html",
-		"expect": "Exposition of the Orthodox",
+		"url": "https://ccel.org/ccel/schaff/npnf209.iii.iv.ii.xxx.html",
+		"expect": "Prescience and Predestination",
 		"note": "Book 2, chapter 30 read in the Christian Open Library text 2026-12-23."
 	},
 	{
@@ -6009,7 +6009,7 @@
 		"title": "Second Apology (New Advent)",
 		"url": "https://www.newadvent.org/fathers/0127.htm",
 		"expect": "Second Apology",
-		"note": "Chapter 13 read 2026-12-23."
+		"note": "Chapter 13 read 2026-12-23; chapters 8 and 10 read 2026-12-24."
 	},
 	{
 		"id": "tertullian-apology",
