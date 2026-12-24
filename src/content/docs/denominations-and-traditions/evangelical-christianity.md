@@ -17,7 +17,7 @@ This article explains the name, the shared beliefs, the history, and the main di
 "Evangelical" comes from the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") word for gospel, or good news. It has been used in several ways.[^odcc]
 
 - **Protestant.** Since [the Reformation](/church-history/protestant-reformation/) Protestants have used the word for their churches, which claim the gospel as the basis of their teaching.[^odcc] In German *evangelisch* still usually means "Protestant,"[^stanley-global] and some churches keep the word in their names in this sense.
-- **A party in the [Church of England](https://en.wikipedia.org/wiki/Church_of_England "Church of England on Wikipedia").** Anglican Evangelicals stress conversion and [salvation](/systematic-theology/salvation-soteriology/) by faith in the atoning death of Christ.
+- **A party in the [Church of England](/denominations-and-traditions/church-of-england/).** Anglican Evangelicals stress conversion and [salvation](/systematic-theology/salvation-soteriology/) by faith in the atoning death of Christ.
 - **The wider movement.** In English the word now most often means the movement, across many churches, that this article describes.
 
 The senses do not always go together. The older one survives in names such as the [Evangelical Lutheran Church in America](https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_America "Evangelical Lutheran Church in America on Wikipedia").

@@ -91,7 +91,7 @@ About the year 500 an unknown writer who used the name of [Dionysius the Areopag
 
 ### Exorcism
 
-Christians have prayed for the driving out of evil spirits from the beginning. Prayers of exorcism became part of preparing people for [baptism](/systematic-theology/sacraments-and-ordinances/), and they do not mean that the person is possessed. In the Catholic Church the solemn rite may be used only by a priest with his bishop's permission.[^odcc] [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches, and many churches in the global South, practice prayer for deliverance more freely.[^ndt-davie] In 1975 the bishops of the [Church of England](/denominations-and-traditions/anglican-communion/) said that exorcism must be done with the help of medicine, with little publicity, and only by experienced people whom the bishop has authorized.[^ndt-davie]
+Christians have prayed for the driving out of evil spirits from the beginning. Prayers of exorcism became part of preparing people for [baptism](/systematic-theology/sacraments-and-ordinances/), and they do not mean that the person is possessed. In the Catholic Church the solemn rite may be used only by a priest with his bishop's permission.[^odcc] [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches, and many churches in the global South, practice prayer for deliverance more freely.[^ndt-davie] In 1975 the bishops of the [Church of England](/denominations-and-traditions/church-of-england/) said that exorcism must be done with the help of medicine, with little publicity, and only by experienced people whom the bishop has authorized.[^ndt-davie]
 
 ## Key Scripture References
 

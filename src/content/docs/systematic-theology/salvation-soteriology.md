@@ -138,7 +138,7 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 - [Creation](/systematic-theology/creation/)
 - [New Testament](/biblical-studies/new-testament/)
 - [Acts of the Apostles](/biblical-studies/acts-of-the-apostles/)
-- Letter to the Romans
+- [Letter to the Romans](/biblical-studies/letter-to-the-romans/)
 
 ## Selected Bibliography
 

@@ -105,7 +105,7 @@ One verse has done terrible harm. As [Pilate](https://en.wikipedia.org/wiki/Pont
 
 ### In the life of the church
 
-Matthew stood first in the great early copies of [the Bible](/systematic-theology/scripture-and-its-authority/).[^brown-nt] [Origen](/historical-figures-and-councils/origen-of-alexandria/), [John Chrysostom](https://en.wikipedia.org/wiki/John_Chrysostom "John Chrysostom on Wikipedia"), and [Jerome](/historical-figures-and-councils/jerome/) wrote commentaries or sermons on it.[^odcc] Its form of the Lord's Prayer became the one used in worship. The ending "For Yours is the kingdom" is not in the oldest copies. It was added early for use in prayer.[^brown-nt]
+Matthew stood first in the great early copies of [the Bible](/systematic-theology/scripture-and-its-authority/).[^brown-nt] [Origen](/historical-figures-and-councils/origen-of-alexandria/), [John Chrysostom](/historical-figures-and-councils/john-chrysostom/), and [Jerome](/historical-figures-and-councils/jerome/) wrote commentaries or sermons on it.[^odcc] Its form of the Lord's Prayer became the one used in worship. The ending "For Yours is the kingdom" is not in the oldest copies. It was added early for use in prayer.[^brown-nt]
 
 ## Key Scripture References
 

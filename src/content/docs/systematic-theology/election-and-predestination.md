@@ -104,7 +104,7 @@ The traditions agree that salvation begins with God, that no one is saved by his
 - [John Calvin](/historical-figures-and-councils/john-calvin/)
 - [Ecclesiology (Doctrine of the Church)](/systematic-theology/ecclesiology-doctrine-of-the-church/)
 - Jacob Arminius
-- Letter to the Romans
+- [Letter to the Romans](/biblical-studies/letter-to-the-romans/)
 
 ## Selected Bibliography
 
