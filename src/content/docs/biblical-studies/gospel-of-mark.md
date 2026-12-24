@@ -129,7 +129,7 @@ The symbol of Mark is a lion. Tradition says that he was the first to preach in 
 ### Still debated
 
 1. **How close is Mark to Peter?** Views range from Peter's own memories to a general link with the preaching of the apostles.
-2. **What kind of book is it?** Many compare it to ancient lives of famous men. Others stress how far it is shaped by the Old Testament.
+2. **What kind of book is it?** Some scholars compare the Gospels to Greek and Roman biographies, though Raymond Brown finds considerable differences, in Mark above all.[^brown-nt] Richard Hays stresses how far Mark's story is shaped by the Old Testament.[^hays-gospels]
 3. **Did the secret begin with Jesus or with Mark?** Many scholars now say that both had a part in it.
 4. **Is the ending complete?** No copy of any other original ending has been found.
 

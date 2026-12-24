@@ -16,7 +16,7 @@ Lutherans define their teaching by the documents of the *Book of Concord*. It co
 
 ### Justification by faith
 
-The central teaching of the Lutheran tradition is justification by faith. Lutherans teach that God, for the sake of Christ's death and resurrection, forgives sinners and counts them righteous, and that this is received by faith and not earned by works:
+The central teaching of the Lutheran tradition is justification by faith. Lutherans teach that God, for the sake of Christ's death and resurrection, forgives sinners and counts them righteous, and that this is received by faith and not earned by works:[^bookofconcord-augsburg]
 
 > For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast.
 >
@@ -36,7 +36,7 @@ Lutherans hold that Scripture is the only rule and norm of faith and life, and t
 
 Lutherans teach that God gives faith and forgiveness through the "means of grace," the word proclaimed and the sacraments. The Augsburg Confession names baptism and the Lord's Supper as sacraments, and the *Apology of the Augsburg Confession* counts absolution, the announcement of forgiveness to the penitent, as truly a sacrament too, though most Lutherans have come to speak of two.[^bookofconcord-online][^olson-handbook] See [Sacraments and Ordinances](/systematic-theology/sacraments-and-ordinances/).
 
-- **Baptism.** Lutherans teach that baptism is God's work, in which he gives forgiveness, new birth, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). They baptize infants, as well as adults who come to faith, and they hold that the promise of baptism lasts through life. Paul's words are often cited:
+- **Baptism.** Lutherans teach that baptism is God's work, in which he gives forgiveness, new birth, and the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). They baptize infants,[^bookofconcord-augsburg] as well as adults who come to faith, and they hold that the promise of baptism lasts through life. Paul's words are often cited:
 
   > Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death? We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life.
   >
@@ -73,7 +73,7 @@ Lutheran churches have ordained pastors who are called to preach and administer 
 
 **Dialogue with other churches.** Lutherans have taken part in many ecumenical dialogues. Lutheran and Reformed churches in [Europe](https://en.wikipedia.org/wiki/Europe "Europe on Wikipedia") came into fellowship in the [Leuenberg Agreement](https://en.wikipedia.org/wiki/Communion_of_Protestant_Churches_in_Europe "Leuenberg Agreement on Wikipedia") (1973),[^odcc] and many Lutheran churches are in communion with [Anglican](/denominations-and-traditions/anglican-communion/) churches. The Joint Declaration on the Doctrine of Justification of 1999, signed by the Lutheran World Federation and the Catholic Church, declares that the mutual condemnations of the sixteenth century do not apply to the teaching set out in the Declaration, and that the churches hold a consensus on basic truths of justification.[^lwf-jddj][^jddj-pccu] Some Lutheran theologians have criticized it, as have some Catholic theologians.
 
-**Disputed questions.** Lutherans differ among themselves about the ordination of women, about how the Bible is to be read, about relations with other Christians and the practice of open communion, and in recent decades about sexuality and marriage. Some Lutheran churches, such as the ELCA, have changed their practice on the ordination of those in same-sex relationships and have permitted pastors to bless or officiate at same-sex marriages where state law allows, and others, such as the Missouri Synod, have held to the traditional teaching. Some groups have left the ELCA over these matters. The articles on [Christian Ethics](/systematic-theology/christian-ethics/) and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) describe wider debates.
+**Disputed questions.** Lutherans differ among themselves about the ordination of women, about how the Bible is to be read, about relations with other Christians and the practice of open communion, and in recent decades about sexuality and marriage. Some Lutheran churches, such as the ELCA, leave room for congregations to call pastors in same-sex relationships and to host same-sex weddings, and others, such as the Missouri Synod, have held to the traditional teaching. Some groups have left the ELCA over these matters.[^olson-handbook] The articles on [Christian Ethics](/systematic-theology/christian-ethics/) and [Modern Christianity (1700-Present)](/church-history/modern-christianity-1700-present/) describe wider debates.
 
 ## Key Scripture References
 
@@ -108,6 +108,7 @@ Lutherans agree that sinners are justified by grace through faith, that God give
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/), Articles IV and IX. Book of Concord online.
 
 **Primary texts**
 
@@ -141,3 +142,4 @@ Lutherans agree that sinners are justified by grace through faith, that God give
 [^mcgrath-reformation-thought]: McGrath, Alister E. *Reformation Thought: An Introduction*. 4th ed. Chichester: Wiley-Blackwell, 2012.
 [^mcgrath-dangerous-idea]: McGrath, Alister E. *Christianity's Dangerous Idea: The Protestant Revolution: A History from the Sixteenth Century to the Twenty-First*. New York: HarperOne, 2007.
 [^lwf-members-2019]: Lutheran World Federation. ["More Than 77 Million Lutherans in 148 LWF Member Churches"](https://lutheranworld.org/news/more-77-million-lutherans-148-lwf-member-churches).
+[^bookofconcord-augsburg]: [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/), Articles IV and IX. Book of Concord online.

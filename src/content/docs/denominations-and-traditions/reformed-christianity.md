@@ -34,7 +34,7 @@ Reformed churches hold that Scripture is the supreme authority for faith and lif
 
 ### Election and salvation
 
-Reformed teaching holds that God from eternity chose those who will be saved, by his [grace](/systematic-theology/grace/) and not because of any merit foreseen in them:
+Reformed teaching holds that God from eternity chose those who will be saved, by his [grace](/systematic-theology/grace/) and not because of any faith or good works foreseen in them:[^westminster-confession-ccel]
 
 > For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,
 >
@@ -48,7 +48,7 @@ Reformed theologians have often organized the biblical story around the idea of 
 
 ### The sacraments
 
-Reformed churches have two [sacraments](/systematic-theology/sacraments-and-ordinances/), baptism and the Lord's Supper, which they understand as signs and seals of the covenant of grace. Reformed Christians have baptized infants, on the ground that the promise of the covenant is made to believers and their children. They cite the covenant with Abraham and Peter's words at Pentecost:
+Reformed churches have two [sacraments](/systematic-theology/sacraments-and-ordinances/), baptism and the Lord's Supper, which they understand as signs and seals of the covenant of grace.[^westminster-confession-ccel] Reformed Christians have baptized infants, on the ground that the promise of the covenant is made to believers and their children. They cite the covenant with Abraham and Peter's words at Pentecost:
 
 > I will establish My covenant as an everlasting covenant between Me and you and your descendants after you, to be your God and the God of your descendants after you.
 >
@@ -80,7 +80,7 @@ The Reformed churches teach that Christ has appointed the offices in the church.
 
 **Unity and division.** The Reformed family has been divided many times. In 2010 two Reformed bodies, the World Alliance of Reformed Churches and the Reformed Ecumenical Council, joined to form the [World Communion of Reformed Churches](https://en.wikipedia.org/wiki/World_Communion_of_Reformed_Churches "World Communion of Reformed Churches on Wikipedia"), which includes many but not all Reformed churches.[^wcrc-timeline] In 1973 most Lutheran, Reformed, and united churches in Europe entered pulpit and table fellowship through the [Leuenberg Agreement](https://en.wikipedia.org/wiki/Communion_of_Protestant_Churches_in_Europe "Leuenberg Agreement on Wikipedia").[^cpce-leuenberg]
 
-**Disputed questions.** Reformed Christians differ on the [ordination of women](https://en.wikipedia.org/wiki/Ordination_of_women "ordination of women on Wikipedia"), on how Scripture is to be read, on the degree to which the older confessions bind the churches, on the relations of church and state, and in recent decades on questions of marriage and sexuality, over which several Presbyterian and Reformed churches have divided. They also differ on the proper style of worship and on how far the Reformed churches should cooperate with Christians of other traditions. They are not agreed on whether Reformed teaching on election is to be defended as taught by Scripture or approached with more reserve, and Catholic, Orthodox, Lutheran, and Arminian Christians have criticized it from different positions.
+**Disputed questions.** Reformed Christians differ on the [ordination of women](https://en.wikipedia.org/wiki/Ordination_of_women "ordination of women on Wikipedia"), on how Scripture is to be read, on the degree to which the older confessions bind the churches, on the relations of church and state, and in recent decades on questions of marriage and sexuality, over which several Presbyterian and Reformed churches have divided.[^olson-handbook] They also differ on the proper style of worship and on how far the Reformed churches should cooperate with Christians of other traditions. They are not agreed on whether Reformed teaching on election is to be defended as taught by Scripture or approached with more reserve, and Catholic, Orthodox, Lutheran, and Arminian Christians have criticized it from different positions.
 
 ## Key Scripture References
 
@@ -115,6 +115,7 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm), chapters 3 and 27. Christian Classics Ethereal Library.
 
 **Primary texts**
 
@@ -146,3 +147,4 @@ Reformed Christians agree on the sovereignty and glory of God, the authority of 
 [^olson-handbook]: Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 [^mcgrath-dangerous-idea]: McGrath, Alister E. *Christianity's Dangerous Idea: The Protestant Revolution: A History from the Sixteenth Century to the Twenty-First*. New York: HarperOne, 2007.
 [^wcrc-timeline]: World Communion of Reformed Churches. [WCRC History and Timeline](https://wcrc.eu/about/history/detail-timeline/).
+[^westminster-confession-ccel]: Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm), chapters 3 and 27. Christian Classics Ethereal Library.

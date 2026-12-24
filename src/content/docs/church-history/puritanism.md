@@ -16,7 +16,7 @@ This article describes what Puritans believed, what they did, and how they have 
 
 ### Who was a Puritan?
 
-The word is hard to define, because opponents used it loosely and it covered people who disagreed with one another. [J. I. Packer](https://en.wikipedia.org/wiki/J._I._Packer "J. I. Packer on Wikipedia") counts at least five overlapping groups that were given the name between 1564 and 1642. [William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia"), whom he calls a father figure among the movement's practical writers, rejected it as vile.[^packer-quest] Most Puritans stayed inside the Church of England and tried to change it. They differed over how [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) should be governed:
+The word is hard to define, because opponents used it loosely and it covered people who disagreed with one another. [J. I. Packer](https://en.wikipedia.org/wiki/J._I._Packer "J. I. Packer on Wikipedia") counts at least five overlapping groups that were given the name between 1564 and 1642. [William Perkins](https://en.wikipedia.org/wiki/William_Perkins_%28theologian%29 "William Perkins on Wikipedia"), whom he calls a father figure among the movement's practical writers, rejected it as vile.[^packer-quest] Most Puritans stayed inside the [Church of England](https://en.wikipedia.org/wiki/Church_of_England "Church of England on Wikipedia") and tried to change it. They differed over how [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) should be governed:
 
 - **Moderate Puritans** could live with bishops if worship and preaching were reformed.
 - **[Presbyterians](/denominations-and-traditions/reformed-christianity/)**, such as [Thomas Cartwright](https://en.wikipedia.org/wiki/Thomas_Cartwright_%28theologian%29 "Thomas Cartwright on Wikipedia"), wanted the church to be led by elders and ministers instead of bishops.[^odcc]
@@ -113,14 +113,14 @@ Scholars give different dates for the end of Puritanism. Some choose 1662, when 
 ### How they are judged
 
 - **Admirers** praise their knowledge of Scripture, their care for souls, and their belief that faith should shape the whole of life.
-- **Critics** point to their intolerance when they held power, to their distrust of the arts, and to a piety that could turn into fear.
+- **Critics** point to their intolerance when they held power, as when Massachusetts hanged four Quakers between 1659 and 1661,[^macculloch-history] to their distrust of the arts, and to a piety that could turn into fear.
 - **Catholics and many Anglicans** think that they threw away good customs because the Bible did not order them.
 
 ### Questions still debated
 
 1. **Is the word useful?** Some historians would drop it, because it was an insult with no fixed meaning. Most keep it with care.
-2. **Were they against pleasure?** They condemned many amusements, above all on Sundays. Their defenders reply that they valued marriage, food, and drink as gifts of God.
-3. **What did they give to America?** Some trace ideas of consent, self-government, and national mission to them. Others answer that religious freedom owes more to those whom they drove out.
+2. **Were they against pleasure?** They set Sunday apart for worship, without business or organized recreation.[^packer-quest] They disapproved of the stage, and Oliver Cromwell's government closed the theaters.[^macculloch-reformation] J. I. Packer, a defender, replies that they thought highly of marriage and did much to shape the Christian home in England.[^packer-quest]
+3. **What did they give to America?** Some trace ideas of consent, self-government, and national mission to them. MacCulloch argues that John Winthrop's words about "a city upon a hill" claimed no special destiny for the colony. Roger Williams, who fled Massachusetts to escape arrest, came to defend complete religious toleration in Rhode Island.[^macculloch-history]
 
 ## Related Articles
 
@@ -143,6 +143,7 @@ Scholars give different dates for the end of Puritanism. Some choose 1662, when 
 - McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Chichester: Wiley-Blackwell, 2013.
 - Packer, J. I. *A Quest for Godliness: The Puritan Vision of the Christian Life*. Wheaton, IL: Crossway, 1990; paperback 1994.
 - Shelley, Bruce L. *Church History in Plain Language*. Updated 3rd ed. Nashville: Thomas Nelson, 2008.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 
 **Early texts and church documents**
 
@@ -162,3 +163,4 @@ Scholars give different dates for the end of Puritanism. Some choose 1662, when 
 [^winthrop-charity]: Winthrop, John. [*A Modell of Christian Charity*](https://history.hanover.edu/texts/winthmod.html) (1630). Hanover Historical Texts Project.
 [^packer-quest]: Packer, J. I. *A Quest for Godliness: The Puritan Vision of the Christian Life*. Wheaton, IL: Crossway, 1990; paperback 1994.
 [^beeke-jones]: Beeke, Joel R., and Mark Jones. *A Puritan Theology: Doctrine for Life*. Grand Rapids: Reformation Heritage Books, 2012.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.

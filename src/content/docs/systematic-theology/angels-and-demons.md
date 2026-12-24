@@ -30,7 +30,7 @@ Heiser argues that cherubim and seraphim are never sent to people with messages,
 
 ### The divine council
 
-Several passages picture God as a king with a court. In [Job](https://en.wikipedia.org/wiki/Book_of_Job "Job on Wikipedia") the "sons of God" come to present themselves before him. In 1 Kings 22 he asks the host of heaven for proposals. One psalm says:
+Several passages picture God as a king with a court. In [Job](https://en.wikipedia.org/wiki/Book_of_Job "Job on Wikipedia") the "sons of God" come to present themselves before him. In 1 Kings 22 he asks the host of heaven for proposals.[^ddd] One psalm says:
 
 > God presides in the divine assembly; He renders judgment among the gods:
 >
@@ -124,7 +124,7 @@ Heiser's books brought the divine council to a wide readership, especially among
 
 1. **Are angels and demons real beings, pictures, or both?** Some modern writers take the "powers" of the New Testament to mean the inner life of institutions and nations.[^ndt-davie]
 2. **Who are the "sons of God" in Genesis 6?** They have been read as heavenly beings, as the family of Seth, and as human kings.[^heiser-unseen]
-3. **How much should Christians say about spiritual warfare?** Some give it a central place. Others fear that it leads to blaming demons for human wrongs.
+3. **How much should Christians say about spiritual warfare?** Some missiologists, such as C. Peter Wagner, see it at work on the mission field.[^ndt-davie] Others fear that it leads to blaming demons for human wrongs.
 
 ## Related Articles
 

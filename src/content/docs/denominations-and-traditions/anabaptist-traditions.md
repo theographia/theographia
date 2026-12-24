@@ -21,7 +21,7 @@ In the sixteenth century, members of the Anabaptist movement were put to death i
 
 ### Discipleship
 
-The center of Anabaptist teaching is the call to follow [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in daily life. Anabaptists have held that faith is not only belief in the saving work of Christ but a trust that changes the believer's way of life, and that the [Sermon on the Mount](https://en.wikipedia.org/wiki/Sermon_on_the_Mount "Sermon on the Mount on Wikipedia") and the other teachings of Jesus are meant to be obeyed, not merely admired. The German word *Nachfolge*, "following after," is often used for this idea, and Peter's words express it:
+The center of Anabaptist teaching is the call to follow [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) in daily life. In the view of the Mennonite historian [Harold S. Bender](https://en.wikipedia.org/wiki/Harold_S._Bender "Harold S. Bender on Wikipedia"), Anabaptists held that faith is not only belief in the saving work of Christ but a trust that changes the believer's way of life, and that the [Sermon on the Mount](https://en.wikipedia.org/wiki/Sermon_on_the_Mount "Sermon on the Mount on Wikipedia") and the other teachings of Jesus are meant to be obeyed, not merely admired.[^goshen-anabaptist-vision] The German word *Nachfolge*, "following after," is often used for this idea, and Peter's words express it:
 
 > For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps:
 >

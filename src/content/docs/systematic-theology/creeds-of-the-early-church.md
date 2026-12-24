@@ -28,7 +28,7 @@ Creeds have several uses, and the churches stress them differently.
 
 ### Roots in the New Testament
 
-The [New Testament](/biblical-studies/new-testament/) contains short confessions and summaries that are older than any creed. Several appear in the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/). In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
+The [New Testament](/biblical-studies/new-testament/) contains short confessions and summaries that are older than any creed.[^ndt-davie] Several appear in the letters of [Paul](/historical-figures-and-councils/paul-the-apostle/). In the First Letter to the Corinthians, Paul reminds his readers of a message that he had himself received and handed on:
 
 > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 >

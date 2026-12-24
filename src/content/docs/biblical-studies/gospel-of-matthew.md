@@ -42,7 +42,7 @@ Matthew also tells the story of Jesus so that it recalls the story of Israel and
 
 Chapters 5 to 7 are the longest and best known of the speeches. They open with the Beatitudes, a list of those whom [God](/systematic-theology/doctrine-of-god/) calls blessed: the poor in spirit, the gentle, the merciful, and the peacemakers among them. They also contain the Lord's Prayer, the command to love enemies, and the Golden Rule. [Luke](/biblical-studies/gospel-of-luke/) has a shorter sermon with four blessings where Matthew has eight.[^brown-nt]
 
-How should such demanding words be read? Some Christians have taken them as a plain rule of life, and the [Anabaptists](/denominations-and-traditions/anabaptist-traditions/) refused to swear oaths or take up arms because of them. Others have thought that the hardest sayings are advice for a few, or that they show people how much they need God's mercy.
+How should such demanding words be read? Many of the early [Anabaptists](/denominations-and-traditions/anabaptist-traditions/) took them as a plain rule of life, and the [Schleitheim Confession](https://en.wikipedia.org/wiki/Schleitheim_Confession "Schleitheim Confession on Wikipedia") of 1527 forbade serving in armies and swearing oaths.[^macculloch-reformation] Others have thought that the hardest sayings are meant only for a few, such as priests and members of religious orders, or that they show people how much they need God's mercy.[^case-winters-matthew]
 
 ### Jesus and the Law
 
@@ -64,7 +64,7 @@ Brown, a Catholic scholar, compares the keys to those given to a royal steward i
 
 ### Judgment and mercy
 
-No other Gospel speaks so often of a final sorting of good and bad. Wheat is parted from weeds, and wise bridesmaids from foolish ones. The last great scene of teaching is the judgment of the nations. The King tells the righteous that they fed and clothed him without knowing it, because "whatever you did for one of the least of these brothers of Mine, you did for Me" (Matthew 25:40, BSB).
+Matthew returns again and again to a final sorting of good and bad. Wheat is parted from weeds, and wise bridesmaids from foolish ones. The last great scene of teaching is the judgment of the nations. The King tells the righteous that they fed and clothed him without knowing it, because "whatever you did for one of the least of these brothers of Mine, you did for Me" (Matthew 25:40, BSB).
 
 ### A message for all nations
 
@@ -155,6 +155,7 @@ Matthew stood first in the great early copies of [the Bible](/systematic-theolog
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - France, R. T. *Matthew: An Introduction and Commentary*. Tyndale New Testament Commentaries. Nottingham: Inter-Varsity Press, 2008. First published 1985.
 - Hays, Richard B. *Echoes of Scripture in the Gospels*. Waco, TX: Baylor University Press, 2016.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 
 **Early texts and church documents**
 
@@ -178,3 +179,4 @@ Matthew stood first in the great early copies of [the Bible](/systematic-theolog
 [^hays-gospels]: Hays, Richard B. *Echoes of Scripture in the Gospels*. Waco, TX: Baylor University Press, 2016.
 [^pastor-aeternus]: First Vatican Council. [*Pastor Aeternus*](https://www.papalencyclicals.net/councils/ecum20.htm) (1870), chapters 1 and 2. Papal Encyclicals Online.
 [^ravenna-2007]: Joint International Commission for the Theological Dialogue between the Roman Catholic Church and the Orthodox Church. [Ravenna Document](http://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese.html) (2007), sections 41 to 43. Dicastery for Promoting Christian Unity.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
