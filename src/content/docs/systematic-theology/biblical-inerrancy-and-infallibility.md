@@ -6,7 +6,7 @@ id: "THG-0012"
 
 ## Quick Summary
 
-In 1978 a consultation in [Chicago](https://en.wikipedia.org/wiki/Chicago "Chicago on Wikipedia") issued a statement of nineteen articles that calls belief in the Bible's inerrancy "vital" and then says it is "not necessary for salvation," and its preface asks that the statement not be given creedal weight.[^chicago-inerrancy] That tension shows how much hangs on two small words. *Infallible* and *inerrant* are used to say that [the Bible](/systematic-theology/scripture-and-its-authority/) is truthful and trustworthy, and Christians who accept both words still disagree about what they cover, whether they are old or modern, and whether some other word serves better.
+In 1978 a consultation in [Chicago](https://en.wikipedia.org/wiki/Chicago "Chicago on Wikipedia") issued a statement of nineteen articles that calls belief in the Bible's inerrancy "vital" and then denies that confessing it is "necessary for salvation," and its preface asks that the statement not be given creedal weight.[^chicago-inerrancy] That tension shows how much hangs on two small words. *Infallible* and *inerrant* are used to say that [the Bible](/systematic-theology/scripture-and-its-authority/) is truthful and trustworthy, and Christians who accept both words still disagree about what they cover, whether they are old or modern, and whether some other word serves better.
 
 ## Core Concepts
 
@@ -64,7 +64,7 @@ The Chicago Statement was produced in 1978 by the International Council on Bibli
 - **Genre and imprecision.** Article XIII refuses to judge Scripture by "standards of truth and error that are alien to its usage or purpose." Inerrancy is not negated by "a lack of modern technical precision," "observational descriptions of nature," "the use of hyperbole and round numbers," "variant selections of material in parallel accounts," or "free citations." Article XVIII calls for grammatico-historical exegesis (reading in light of the original language and setting), "taking account of its literary forms and devices."
 - **Unresolved difficulties.** Article XIV says that unsolved discrepancies do not undermine the claim.
 - **Authority.** Articles I and II place the Bible above the church and tradition as "the supreme written norm."
-- **Status.** Article XIX calls the confession of inerrancy "vital" and also "not necessary for salvation."
+- **Status.** Article XIX calls the confession of inerrancy "vital" but denies that it is "necessary for salvation."
 
 ### Other positions
 
