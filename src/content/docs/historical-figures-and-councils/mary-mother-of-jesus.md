@@ -135,6 +135,7 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 
 **Early texts and church documents**
 
+- Justin Martyr. [*Dialogue with Trypho*](https://www.newadvent.org/fathers/01285.htm), chapter 67. New Advent.
 - Dicastery for the Doctrine of the Faith. [*Mater Populi Fidelis*](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20251104_mater-populi-fidelis_en.html) (November 4, 2025), section 22. Vatican website.
 - Hopko, Thomas. [Dormition of the Theotokos](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/dormition-of-the-theotokos). In *The Orthodox Faith*, vol. 2. Orthodox Church in America.
 - Irenaeus of Lyon. [*Against Heresies*, book 3, chapter 22](https://www.newadvent.org/fathers/0103322.htm). New Advent.
