@@ -52,16 +52,16 @@ How best to read these texts is part of what Christians and others discuss. The 
 The doctrine was expressed in [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") and [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") terms whose meaning was gradually clarified: Greek *trias* is first found in [Theophilus of Antioch](https://en.wikipedia.org/wiki/Theophilus_of_Antioch "Theophilus of Antioch on Wikipedia") about AD 180, and Latin *trinitas* appears first in [Tertullian](/historical-figures-and-councils/tertullian/),[^cathen-blessed-trinity][^odcc][^kelly-ecd] and during the first centuries the Church developed terminology such as "substance," "person" or "hypostasis," and "relation" to articulate the dogma.[^ccc]
 
 - **Substance or essence** (Greek *ousia*, Latin *substantia* or *essentia*): what God is, the one divine being that the three share.
-- **Person** (Greek *hypostasis* or *prosōpon*, Latin *persona*): who the three are, the distinct subjects Father, Son, and Spirit. It is not the same as "person" in modern [psychology](https://en.wikipedia.org/wiki/Psychology "psychology on Wikipedia"), and the church has cautioned that the term is used because no human word is adequate.
+- **Person** (Greek *hypostasis*, Latin *persona*): who the three are, the distinct subjects Father, Son, and Spirit.[^ccc][^mcgrath-christian-theology] It is not the same as "person" in modern [psychology](https://en.wikipedia.org/wiki/Psychology "psychology on Wikipedia"), and [Augustine](/historical-figures-and-councils/augustine-of-hippo/) said that the term is used only because something has to be said, since no human word is adequate.[^augustine-trinity-5]
 - **Consubstantial** (Greek *homoousios*): of the same substance. The Nicene Creed affirms that the Son is of the same substance as the Father.
-- **Relations.** The persons are distinguished by their relations to one another: the Father is unbegotten, the Son is begotten of the Father, and the Spirit proceeds. These are said to be eternal and not events in time.
+- **Relations.** The persons are distinguished by their relations to one another: the Father is unbegotten, the Son is begotten of the Father, and the Spirit proceeds.[^ccc][^mcgrath-christian-theology][^allison-baker-dict] These are said to be eternal and not events in time.
 - **Perichoresis.** A Greek term for the mutual indwelling of the three persons in one another. [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia") gave it its place in the doctrine, though the idea is older.[^odcc][^louth-eo]
 
 ### The main errors the church rejected
 
 In defining the doctrine, the church rejected several positions as inadequate. These descriptions are of how the church's teachers characterized them, and scholars debate how far the historical figures held the views attributed to them.
 
-- **Modalism** (often called Sabellianism): that Father, Son, and Spirit are three modes or manifestations of one person, so that the same person acts in different roles.
+- **Modalism** (often called Sabellianism): that Father, Son, and Spirit are three modes or manifestations of one person, so that the same person acts in different roles.[^allison-baker-dict][^kelly-ecd]
 - **[Arianism](/church-history/arian-controversy/)**: that the Son is a creature, the first and highest, and was not eternally God. Arius, a priest of [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") in the early fourth century, was associated with this view.[^kelly-ecd]
 - **Tritheism**: that there are three separate gods.
 - **Subordinationism**: views that make the Son and Spirit lower in divinity than the Father. Some early writers used language that later was judged to be subordinationist, and scholars discuss how it should be understood.[^odcc]
@@ -75,7 +75,7 @@ The council of [Nicaea](/church-history/first-council-of-nicaea-325/) (325) resp
 The Eastern and [Western churches](https://en.wikipedia.org/wiki/Western_Christianity "Western churches on Wikipedia") have emphasized different aspects of the doctrine, and scholars debate how great the difference is.
 
 - **Eastern emphasis.** Orthodox [theology](/systematic-theology/christian-theology/) often speaks of the unity of God as grounded in the Father, who is the source of the Son and the Spirit, and it speaks of the persons as dwelling in one another.[^ware-orthodox][^louth-eo]
-- **Western emphasis.** Western theology, following [Augustine](/historical-figures-and-councils/augustine-of-hippo/), often gives more attention to the unity of the divine being and considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
+- **Western emphasis.** Western theology, following Augustine, often gives more attention to the unity of the divine being and considers the persons as relations within it. Augustine's work *On the Trinity* uses analogies from the human mind to speak of the Trinity.[^kelly-ecd]
 
 These are tendencies of emphasis, not a strict division. Both traditions confess one divine being in three persons, and reference works still often say that Greek writers began from the three persons and Latin writers from the one substance.[^odcc] That contrast owes much to the French scholar Théodore de Régnon in the late nineteenth century, and [Alister McGrath](https://en.wikipedia.org/wiki/Alister_McGrath "Alister McGrath on Wikipedia"), for example, advises readers to avoid it as too simple for either the Cappadocians or Augustine.[^mcgrath-christian-theology]
 
@@ -138,6 +138,8 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 - Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. Vol. 1 of *The Christian Tradition: A History of the Development of Doctrine*. Chicago: University of Chicago Press, 1971.
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). (A nineteenth-century collection, used for the text of the creeds.)
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Augustine of Hippo. [*On the Trinity*, Book V](https://www.newadvent.org/fathers/130105.htm). New Advent.
 
 **Eastern and Western traditions**
 
@@ -178,3 +180,5 @@ The Catholic, Eastern Orthodox, Oriental Orthodox, and Church of the East tradit
 [^ccc]: Catholic Church. Catechism of the Catholic Church.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^jw-trinity]: Watch Tower Bible and Tract Society. [Is the Trinity Doctrine in the Bible?](https://www.jw.org/en/bible-teachings/questions/trinity/) jw.org.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^augustine-trinity-5]: Augustine of Hippo. [*On the Trinity*, Book V](https://www.newadvent.org/fathers/130105.htm). New Advent.
