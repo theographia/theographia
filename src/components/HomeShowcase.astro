@@ -82,7 +82,6 @@ const divisionText: Record<string, string> = {
 	'apologetics-and-philosophy': 'Reasoned questions about faith, evil, and knowledge of God.',
 	'denominations-and-traditions': 'The major churches and traditions, described fairly in their own terms.',
 };
-const countOf = (slug: string) => published.filter((p) => p.division === slug).length;
 
 const timelineRows = read('timeline.json') as { year: number; title: string }[];
 const dates = home.timeline.map((x) => {
@@ -264,14 +263,12 @@ const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US'
 		<div class="theo-div-grid">
 			{DIVISIONS.map((d) => {
 				const img = images[divisionPictures[d.slug]];
-				const n = countOf(d.slug);
 				return (
 					<a class={`theo-div-card theo-div-${d.slug}`} href={`/${d.slug}/`}>
 						{img && <img src={src(img.file)} alt="" loading="lazy" />}
 						<span class="theo-div-text">
 							<strong>{d.label}</strong>
 							<span>{divisionText[d.slug]}</span>
-							<span class="theo-div-count">{n} {n === 1 ? 'article' : 'articles'}</span>
 						</span>
 					</a>
 				);

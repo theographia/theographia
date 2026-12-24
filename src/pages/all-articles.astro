@@ -1,9 +1,8 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { getPublished, loadIndex } from '../lib/encyclopedia';
+import { getPublished } from '../lib/encyclopedia';
 
 const published = await getPublished();
-const total = loadIndex().length;
 const letter = (t: string) => t.replace(/^(The|A|An)\s+/i, '').charAt(0).toUpperCase();
 const sortKey = (t: string) => t.replace(/^(The|A|An)\s+/i, '');
 const sorted = [...published].sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
@@ -12,7 +11,7 @@ for (const p of sorted) groups.set(letter(p.title), [...(groups.get(letter(p.tit
 ---
 
 <StarlightPage frontmatter={{ title: 'All articles', description: 'Every published Theographia article, in alphabetical order.', tableOfContents: false }}>
-	<p>{published.length} of {total} planned articles are published. The rest are planned and not yet written; their titles are listed, without links, on the <a href="/category/theology-and-doctrine/">category pages</a>.</p>
+	<p>Every article in alphabetical order. You can also browse by subject on the <a href="/category/theology-and-doctrine/">category pages</a>.</p>
 	<p class="theo-alpha-nav">
 		{[...groups.keys()].map((l) => <a href={`#letter-${l}`}>{l}</a>)}
 	</p>

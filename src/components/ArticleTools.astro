@@ -17,7 +17,7 @@ const { title, id } = Astro.props;
 		<div class="theo-cites" data-cites></div>
 	</details>
 	<p class="theo-review">
-		<strong>{id}.</strong> AI-drafted and self-reviewed. It has not yet had an independent human review.
+		<strong>{id}.</strong> Drafted and reviewed with AI from cited sources. Found a mistake? <a href={`mailto:jmcgill56@gmail.com?subject=${encodeURIComponent(`Theographia error report: ${title}`)}`}>Let us know</a>.
 	</p>
 </section>
 
