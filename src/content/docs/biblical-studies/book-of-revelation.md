@@ -32,7 +32,7 @@ The seven messages go to [Ephesus](https://en.wikipedia.org/wiki/Ephesus "Ephesu
 
 ### Main images
 
-**The Lamb.** In the throne-room vision John is told that "the Lion of the tribe of Judah" has won the victory, and then he looks and sees something different.
+**The Lamb.** In the throne-room vision John is told that "the Lion of the tribe of Judah" (Revelation 5:5, BSB) has won the victory, and then he looks and sees something different.[^beale-revelation]
 
 > Then one of the elders said to me, “Do not weep! Behold, the Lion of the tribe of Judah, the Root of David, has triumphed to open the scroll and its seven seals.” Then I saw a Lamb who appeared to have been slain, standing in the center of the throne, encircled by the four living creatures and the elders. The Lamb had seven horns and seven eyes, which represent the seven spirits of God sent out into all the earth.
 >
@@ -56,9 +56,9 @@ The passage is the main basis of the three millennial views described in [Eschat
 
 Writers on Revelation commonly sort interpretations into four approaches, and each is best described in its own terms.[^hahn-catholic-dict][^beale-revelation]
 
-- **Preterist** (from the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") for "past"). The visions concern events of the first century. One form sees the clash of the church with imperial Rome, the other the fall of Jerusalem in AD 70 and the end of the old [covenant](/biblical-studies/covenant-in-the-bible/) order. 
-- **Historicist.** The visions chart the history of the church from the first century to the end, with the seals, trumpets, and bowls matched with successive ages.
-- **Futurist.** Apart from the messages to the churches, the book foretells the events around Christ's return: a time of tribulation, the return of Christ, judgment, and the final victory. One form, classic dispensationalism, expects a sequence that includes the rapture of the church and a seven-year tribulation, as Beale summarizes it.
+- **Preterist** (from the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") for "past"). The visions concern events of the first century. One form sees the clash of the church with imperial Rome, the other the fall of Jerusalem in AD 70 and the end of the old [covenant](/biblical-studies/covenant-in-the-bible/) order.[^hahn-catholic-dict] 
+- **Historicist.** The visions chart the history of the church from the first century to the end, with the seals, trumpets, and bowls matched with one period after another.[^beale-revelation][^hahn-catholic-dict]
+- **Futurist.** Most of the book is still to be fulfilled. After the messages to the seven churches come the events that surround the return of Christ, including a time of tribulation and the last judgment.[^beale-revelation][^hahn-catholic-dict] One form, classic dispensationalism, expects a sequence that includes the rapture of the church and a seven-year tribulation, as Beale summarizes it.[^beale-revelation]
 - **Idealist** (or symbolic). The book portrays the permanent conflict between good and evil, and the symbols speak to the church in every age.
 
 Many interpreters combine them. Hahn's dictionary proposes taking something from each, and Beale calls his own position an "eclectic redemptive-historical idealist" reading. Each view has critics. Beale argues against the other three: that "Babylon" is never used of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") in ancient Jewish or Christian writing, against the preterist reading of Babylon as Jerusalem; that each historicist interpreter fits the book to his or her own age; and that dispensational futurists have kept changing their identifications of the beast. Hahn likewise notes that historicists have not agreed on which events the visions describe, and he finds no single view, the idealist included, a sufficient account of the whole book. Defenders of each reading would answer these criticisms, most of which here are Beale's. The planned article on Daniel and Revelation: Approaches to Interpretation treats the question further.[^hahn-catholic-dict][^beale-revelation]

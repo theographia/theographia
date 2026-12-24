@@ -51,8 +51,8 @@ Under the Muslim caliphates, from the seventh century, the church lived as a pro
 ### Disputed questions
 
 1. **Was the church Nestorian?** The church and many scholars say that it is not, and that its doctrine was shaped by the Antiochene school and by later theologians, and that it should not be defined by Nestorius. Others note that the church honors Nestorius and that its liturgy names him. Scholars also dispute what Nestorius himself taught.[^gedsh-ecumenical][^odcc]
-2. **How wide was its reach?** The extent of the church's mission in Central Asia and China is known from monuments, manuscripts, and travelers' accounts, and scholars differ in how large its communities were, especially in China and Central Asia.
-3. **Does the doctrinal difference still divide?** Dialogues have found agreement on the faith in Christ, and the relation to the Catholic and other churches, including the question of the Chaldean Catholic Church, remains a matter of concern.
+2. **How wide was its reach?** The extent of the church's mission in Central Asia and China is known from monuments, manuscripts, and travelers' accounts, but the size of its communities is uncertain. The Xi'an stele says that there were monasteries in every prefecture of China, which a modern reference work calls "clearly exaggerated."[^gedsh-china]
+3. **Does the doctrinal difference still divide?** In 1994 the pope and the patriarch of the Assyrian Church of the East declared that they confess the same faith in Christ, though they said that full communion had not yet been reached.[^vatican-christological-1994]
 4. **Survival.** The question of how the small communities in the Middle East can survive, and what the church's relation to the [Assyrian](https://en.wikipedia.org/wiki/Assyrians "Assyrian on Wikipedia") people and their identity is, is a matter of continuing concern.
 
 ## Historical Context

@@ -21,7 +21,7 @@ The English word comes from [Greek](https://en.wikipedia.org/wiki/Greek_language
 Early in the twentieth century the German scholar [Hermann Gunkel](https://en.wikipedia.org/wiki/Hermann_Gunkel "Hermann Gunkel on Wikipedia") sorted the psalms by type. He thought that each type had grown out of a particular occasion in Israel's worship.[^declaisse-psalms] Scholars still use lists based on his.
 
 - **Prayers for help, or laments.** Someone in trouble calls on God, describes the pain, and asks for rescue. Most of them turn to trust or praise before the end. Psalm 88 is a famous exception.[^longman-psalms]
-- **Hymns of praise.** These honor God as creator, as Israel's rescuer, or as king. "The heavens declare the glory of God" (Psalm 19:1, BSB).
+- **Hymns of praise.** These honor God as creator, as Israel's rescuer, or as king.[^declaisse-psalms] "The heavens declare the glory of God" (Psalm 19:1, BSB).
 - **Songs of thanksgiving.** The trouble is over, and the singer keeps a promise to thank God.
 - **Songs of trust.** Psalm 23 is the best known.
 - **Royal psalms.** These are about the king, such as Psalm 2 or the wedding song in Psalm 45.
@@ -80,7 +80,7 @@ After the Temple was destroyed in AD 70 the psalms remained at the center of Jew
 
 ### In the New Testament and the church
 
-The [New Testament](/biblical-studies/new-testament/) quotes the Psalms again and again. On [the cross](/systematic-theology/atonement/) Jesus cries out in the words of [Psalm 22](https://en.wikipedia.org/wiki/Psalm_22 "Psalm 22 on Wikipedia"), "My God, my God, why have You forsaken me?" (Psalm 22:1, BSB). The first Christians read Psalm 110 as a prophecy of his place at God's side: "The LORD said to my Lord: 'Sit at My right hand'" (Psalm 110:1, BSB).
+The [New Testament](/biblical-studies/new-testament/) quotes the Psalms again and again.[^longman-psalms] On [the cross](/systematic-theology/atonement/) Jesus cries out in the words of [Psalm 22](https://en.wikipedia.org/wiki/Psalm_22 "Psalm 22 on Wikipedia"), "My God, my God, why have You forsaken me?" (Psalm 22:1, BSB). The first Christians read Psalm 110 as a prophecy of his place at God's side: "The LORD said to my Lord: 'Sit at My right hand'" (Psalm 110:1, BSB).
 
 Christians went on to pray the whole book. The [Rule of Benedict](https://en.wikipedia.org/wiki/Rule_of_Saint_Benedict "Rule of Benedict on Wikipedia"), in the sixth century, told monks to say all 150 psalms every week.[^benedict-rule] In Orthodox monasteries too the Psalter is read through each week. At [the Reformation](/church-history/protestant-reformation/), Calvin's [Geneva](https://en.wikipedia.org/wiki/Geneva "Geneva on Wikipedia") sang the psalms in verse, and [Reformed churches](/denominations-and-traditions/reformed-christianity/) carried them to [Scotland](https://en.wikipedia.org/wiki/Scotland "Scotland on Wikipedia") and [New England](https://en.wikipedia.org/wiki/New_England "New England on Wikipedia"). For a long time many Reformed churches sang little but psalms. [Luther](/historical-figures-and-councils/martin-luther/) turned [Psalm 46](https://en.wikipedia.org/wiki/Psalm_46 "Psalm 46 on Wikipedia") into the hymn "A Mighty Fortress Is Our God." [Lutherans](/denominations-and-traditions/lutheran-christianity/) sang new hymns as well as psalms.
 
@@ -110,7 +110,7 @@ Christians went on to pray the whole book. The [Rule of Benedict](https://en.wik
 
 ### The psalms that curse
 
-Some psalms ask God to strike down enemies. The end of Psalm 137, about the children of Babylon, is the most shocking. They are called imprecatory psalms.
+Some psalms ask God to strike down enemies. The end of Psalm 137, about the children of Babylon, is the most shocking. Psalms of this kind are called imprecatory.[^declaisse-psalms]
 
 - **Some churches leave these lines out** of public worship. Some modern Anglican prayer books print them in brackets, and they are commonly left out.[^odcc]
 - **Others keep them as honest prayer.** Longman argues that the psalmists hand their anger over to God and do not take revenge themselves, which is what Paul advises in Romans 12.[^longman-psalms]
@@ -118,7 +118,7 @@ Some psalms ask God to strike down enemies. The end of Psalm 137, about the chil
 
 ### Widely agreed
 
-Whatever their view of the authors, scholars agree that the psalms come from many hands and many times, that worship shaped the book, and that no other book of the Old Testament has been prayed so much.
+Most modern scholars hold that the psalms come from a variety of authors and from very different dates.[^odcc] It is also widely agreed that worship shaped the book, and few books of the Old Testament have been prayed so much.
 
 ## Related Articles
 

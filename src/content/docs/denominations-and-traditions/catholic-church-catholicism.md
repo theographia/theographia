@@ -28,7 +28,7 @@ The Catholic Church teaches that God's [revelation](/systematic-theology/revelat
 >
 > 2 Thessalonians 2:15 (BSB)
 
-The Catholic canon of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) includes the [deuterocanonical](/biblical-studies/deuterocanonical-books-and-apocrypha/) books (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. [Protestants](/denominations-and-traditions/protestant-christianity/) generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) share the Catholic respect for tradition but not for the authority of the pope (see [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)).
+The Catholic canon of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) includes the [deuterocanonical](/biblical-studies/deuterocanonical-books-and-apocrypha/) books[^ccc] (see [Deuterocanonical Books and Apocrypha](/biblical-studies/deuterocanonical-books-and-apocrypha/) and [Biblical Canon](/biblical-studies/biblical-canon/)), and the Latin Vulgate has had a long place in its history. [Protestants](/denominations-and-traditions/protestant-christianity/) generally hold that Scripture alone is the final authority and that tradition and councils are subject to it, and the [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) share the Catholic respect for tradition but regard the pope as at most first among equals, without power over the whole church[^ware-orthodox] (see [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)).
 
 ### The pope and the bishops
 
@@ -67,9 +67,9 @@ The church's moral teaching is set out in the Catechism and in its body of socia
 ### Structure and life
 
 - **The pope** is the bishop of Rome and head of the college of bishops. He is assisted by the [Roman Curia](https://en.wikipedia.org/wiki/Roman_Curia "Roman Curia on Wikipedia"). The Holy See and the State of Vatican City are distinct sovereign subjects of international law, united in the person of the pope; [Vatican City](https://en.wikipedia.org/wiki/Vatican_City "Vatican City on Wikipedia") came into existence with the [Lateran Treaty](https://en.wikipedia.org/wiki/Lateran_Treaty "Lateran Treaty on Wikipedia") of 1929.[^vatican-holy-see-general]
-- **Bishops** lead dioceses, and groups of dioceses are joined in provinces and in national and regional conferences of bishops. Priests serve in parishes, and deacons assist in the church's ministry.
+- **Bishops** lead dioceses, and groups of dioceses are joined in provinces. Bishops also belong to national or regional conferences.[^usccb-ecclesial-terms] Priests serve in parishes, and deacons assist in the church's ministry.
 - **Celibacy.** In the Latin Church, priests are usually celibate, and this is a discipline of the church that is not a doctrine. In the Eastern Catholic churches, married men may be ordained, though not as bishops.[^marienberg-catholicism][^odcc]
-- **Religious life.** Monks, nuns, and members of religious orders and congregations, such as the [Benedictines](https://en.wikipedia.org/wiki/Benedictines "Benedictines on Wikipedia"), Franciscans, Dominicans, and Jesuits, have had a large role in worship, education, mission, and charity.
+- **Religious life.** Members of religious orders and congregations publicly commit themselves to poverty, chastity, and obedience and share a common life.[^ccc] Among the best known are the [Benedictines](https://en.wikipedia.org/wiki/Benedictines "Benedictines on Wikipedia"), Franciscans, Dominicans, and Jesuits. They have had a large role in worship, education, mission, and charity.
 - **Law.** The Latin Church is governed by the [Code of Canon Law](https://en.wikipedia.org/wiki/1983_Code_of_Canon_Law "Code of Canon Law on Wikipedia") (revised in 1983), and the Eastern Catholic churches by the [Code of Canons of the Eastern Churches](https://en.wikipedia.org/wiki/Code_of_Canons_of_the_Eastern_Churches "Code of Canons of the Eastern Churches on Wikipedia") (1990).[^odcc]
 
 ### Eastern Catholic churches
@@ -79,7 +79,7 @@ The Eastern Catholic churches, which include the Maronite, [Melkite](https://en.
 ### Disputed questions
 
 1. **Authority.** Whether the pope has universal jurisdiction and whether his definitions are infallible are the main points of difference with the Orthodox and Protestants. Within the Catholic Church, the proper balance of the authority of the pope and the bishops, called collegiality, is also discussed.[^marienberg-catholicism]
-2. **Tradition and Scripture.** Protestants hold that the church's doctrines must be shown in Scripture, and Catholics hold that some doctrines, such as the Marian dogmas, are contained in Scripture as read in the apostolic tradition and developed over time.
+2. **Tradition and Scripture.** Protestants hold that the church's doctrines must be shown in Scripture, and they have criticized the Marian dogmas as lacking support there.[^ndt-davie] Catholics answer that [Scripture and Tradition](/systematic-theology/scripture-and-tradition/) together hand on revelation, and that the church's understanding of it can grow.[^ccc]
 3. **The abuse crisis.** Since the late 1980s, the sexual abuse of minors by priests and others in the church, most of it committed decades earlier, has come to light in many countries, and it has been shown that many bishops ignored or concealed crimes they knew about.[^marienberg-catholicism] Popes and bishops have acknowledged it and have introduced measures for the protection of children and for the accountability of bishops, and Catholics and others continue to discuss how adequate they have been.
 4. **Disagreement within the church.** Catholics differ on the interpretation of the Second Vatican Council, on the liturgy, and on the role of women, on questions of sexual morality, and on the structure of governance.[^marienberg-catholicism]
 
@@ -129,6 +129,7 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 - Second Vatican Council. *Unitatis redintegratio* (Decree on Ecumenism, 1964). [Vatican website](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html).
 - Council of Trent. *The Canons and Decrees of the Sacred and Ecumenical Council of Trent*. Translated by J. Waterworth. London: Dolman, 1848. [Internet Archive](https://archive.org/details/TheCanonsAndDecrees).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
 **History**
 
@@ -164,3 +165,4 @@ The Catholic Church teaches that there are seven sacraments, that the Eucharist 
 [^vatican-holy-see-general]: Holy See. [Holy See — State of Vatican City: General Information](https://www.vatican.va/roman_curia/secretariat_state/documents/informazione_generale/sp_ss_scv_info-generale_en.html).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^cathen-roman-catholic]: [Roman Catholic](https://www.newadvent.org/cathen/13121a.htm). *The Catholic Encyclopedia*.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.

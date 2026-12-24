@@ -14,13 +14,13 @@ The first two agree that Jesus is the savior of the world, and disagree about wh
 
 ### Several questions in one
 
-The debate runs together questions that can be kept apart. Is what other religions teach true? Can their followers be saved? If so, is it through their religion or in spite of it? And how should Christians treat them? A person may hold that another religion is mistaken in important ways, that [God](/systematic-theology/doctrine-of-god/) may save its followers, and that they are owed full respect and freedom. The word *pluralism* also causes confusion. It is often used simply for the fact that many religions exist together in one society, or for the belief that they should be free to do so. In this article it means the theological view.
+The debate runs together questions that can be kept apart. Is what other religions teach true? Can their followers be saved? If so, is it through their religion or in spite of it? And how should Christians treat them? A person may hold that another religion is mistaken in important ways, that [God](/systematic-theology/doctrine-of-god/) may save its followers, and that they are owed full respect and freedom. The word *pluralism* also causes confusion. It can mean simply the fact that there are many religions, or the principle that people of all religions should be treated alike. In this article it means the theological view.[^iep-religious-pluralism]
 
 The threefold scheme was made current by Alan Race, an [Anglican](/denominations-and-traditions/anglican-communion/) priest, in a book of 1983.[^ndt-davie]
 
 ### Exclusivism
 
-Exclusivists hold that the central claims of [Christianity](/church-history/history-of-christianity/) are true, that where other religions contradict them the others are mistaken, and that Christ is the only savior. They appeal to such texts as these:
+For exclusivists, the main teachings of [Christianity](/church-history/history-of-christianity/) are true, other religions are wrong wherever they disagree with them, and only Christ saves.[^ndt-davie] They appeal to such texts as these:
 
 > Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.
 >
@@ -77,7 +77,7 @@ Many scholars now think that three boxes are too few or are the wrong ones.[^ndt
 
 **The missionary movement.** Protestant missions of the nineteenth century brought close acquaintance with the religions of Asia and [Africa](https://en.wikipedia.org/wiki/Africa "Africa on Wikipedia"). The [World Missionary Conference](https://en.wikipedia.org/wiki/1910_World_Missionary_Conference "World Missionary Conference on Wikipedia") at [Edinburgh](https://en.wikipedia.org/wiki/Edinburgh "Edinburgh on Wikipedia") in 1910, and later meetings at [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem "Jerusalem on Wikipedia") in 1928 and at [Tambaram](https://en.wikipedia.org/wiki/Tambaram "Tambaram on Wikipedia") in [India](https://en.wikipedia.org/wiki/India "India on Wikipedia") in 1938, discussed how the gospel is related to them. The Dutch missionary scholar [Hendrik Kraemer](https://en.wikipedia.org/wiki/Hendrik_Kraemer "Hendrik Kraemer on Wikipedia") wrote a major defense of the uniqueness of Christ for Tambaram.[^ndt-davie] Earlier in the century the German theologian [Ernst Troeltsch](https://en.wikipedia.org/wiki/Ernst_Troeltsch "Ernst Troeltsch on Wikipedia") had been among the first to weigh the claims of other religions beside those of Christianity, and he moved toward relativism.[^odcc]
 
-**Since 1960.** The Second Vatican Council (1962-1965) devoted a separate declaration to other religions, *Nostra Aetate*. Hick's proposals from the 1970s, Race's book of 1983, and the evangelical debate that followed in the 1990s set the terms that are still in use.
+**Since 1960.** The Second Vatican Council (1962-1965) devoted a separate declaration to other religions, *Nostra Aetate*.[^vatican-nostra-aetate] In the 1970s Hick argued for his pluralist view, and Race's book of 1983 supplied the threefold scheme that has framed much of the discussion since, though many scholars now find it unsatisfactory.[^ndt-davie] Most evangelicals have remained exclusivists, while a few, such as Clark Pinnock and John Sanders, are closer to inclusivism.[^ndt-davie]
 
 ## Key Scripture References
 
