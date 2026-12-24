@@ -18,6 +18,8 @@ His method is usually called Antiochene, after the school of interpretation link
 
 He also held that [God](/systematic-theology/doctrine-of-god/), in speaking through Scripture, adapts himself to the limits of human hearers, an idea often called accommodation. The *New Dictionary of Theology* names him as an outstanding example of its use among the Church Fathers.[^ndt-davie]
 
+[Philip Schaff](https://en.wikipedia.org/wiki/Philip_Schaff "Philip Schaff on Wikipedia"), the nineteenth-century church historian, counted more than six hundred surviving homilies and described a preacher who prepared carefully but could also turn an unexpected event into a sermon on the spot. His hearers sometimes broke in with applause, and he rebuked them for it as unworthy of the house of God.[^schaff-hcc3-chrysostom]
+
 John expected his hearers to take this preaching home. In one sermon on Acts he complained that people who had heard prophets and apostles expounded twice every week showed little change, and he urged them to find in Scripture the remedies for their own faults.[^chrysostom-acts-29]
 
 ### Wealth, poverty, and the body of Christ
@@ -30,7 +32,15 @@ The theme for which John is best remembered outside biblical study is his preach
 
 In his fiftieth homily on Matthew he set this beside the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/). It is no use, he argued, to honour Christ's body at the altar with silk and gold while neglecting him as he stands cold and hungry outside. He did not forbid gifts of precious vessels to the church, but said that care for the needy should go with them or even come first, and that the person in need is more truly a temple than the building.[^chrysostom-matthew-50]
 
+He pressed the point further in sermons at Antioch on the parable of the rich man and Lazarus. The rich man of the story had taken nothing from the beggar at his gate, yet John held that withholding is itself a kind of theft: "not to impart our good things to others" is robbery. Wealth, he said, is like public money in the hands of a tax collector, held in trust to be passed on. Nor should a giver first inquire whether a hungry person deserves help, since need is reason enough.[^chrysostom-lazarus-2]
+
 This was not only advice about private charity. In Constantinople he cut the expenses of the bishop's household and ended its frequent banquets, and he set about reforming a clergy and court that did not all wish to be reformed.[^cathen-chrysostom][^odcc]
+
+### Marriage and the household
+
+John also preached at length on family life. In his twentieth homily on [Ephesians](https://en.wikipedia.org/wiki/Epistle_to_the_Ephesians "Ephesians on Wikipedia") he taught that the husband is head of the household and the wife should submit, holding that a home needs a single ruling authority. He put at least as much weight on the husband's duty. A husband must love as Christ loved the church, ready to suffer or die for his wife, and must not hold her by fear and threats as if she were a slave. The reverence he asked of a wife was that of a free woman. He also insisted, against those who condemned marriage, that Paul's comparison of it with Christ and the church shows it to be good.[^chrysostom-ephesians-20]
+
+Schaff adds that John regarded a second marriage as lawful but short of the best.[^schaff-hcc3-chrysostom]
 
 ### Priesthood and pastoral care
 
@@ -44,7 +54,7 @@ His early treatise *On the Priesthood* became a classic account of what it means
 
 ### Antioch
 
-John was born in Antioch in Syria. The historian Socrates, writing a generation later, names his parents as Secundus and Anthusa and calls the family noble.[^socrates-6] He studied [rhetoric](https://en.wikipedia.org/wiki/Rhetoric "rhetoric on Wikipedia") under Libanius, the most famous teacher of the art in that age, and was about to begin a legal career when he turned away from it.[^socrates-6][^odcc] Under the influence of the bishop Meletius he took up an ascetic life and was baptized.[^cathen-chrysostom]
+John was born in Antioch in Syria. The historian Socrates, writing a generation later, names his parents as Secundus and Anthusa and calls the family noble.[^socrates-6] Anthusa was widowed young and saw to his upbringing herself.[^schaff-hcc3-chrysostom] He studied [rhetoric](https://en.wikipedia.org/wiki/Rhetoric "rhetoric on Wikipedia") under Libanius, the most famous teacher of the art in that age, and was about to begin a legal career when he turned away from it.[^socrates-6][^odcc] Under the influence of the bishop Meletius he took up an ascetic life and was baptized.[^cathen-chrysostom]
 
 He then lived as a monk in the hills near the city and for a time alone in a cave, where he committed much of Scripture to memory, until damage to his health brought him back.[^ndt-davie] He was ordained deacon in 381, the year of the [First Council of Constantinople](https://en.wikipedia.org/wiki/First_Council_of_Constantinople "First Council of Constantinople on Wikipedia"), and priest in 386 under Bishop Flavian, who gave him special responsibility for preaching.[^odcc]
 
@@ -62,7 +72,7 @@ The opposition came to include Theophilus, several other bishops, and the empres
 
 In 403 Theophilus assembled a meeting of bishops at a suburb called the Oak, packed with John's opponents, which condemned him on a long list of charges.[^odcc] He was removed, but popular uproar brought him back almost at once.[^socrates-6] The peace did not last. A silver statue of the empress was set up near the great church, and John denounced the noisy celebrations held around it.[^socrates-6] In 404 he was banished.[^odcc]
 
-He was taken to Cucusus, a remote town in [Armenia](https://en.wikipedia.org/wiki/Armenia "Armenia on Wikipedia"), and from there kept in touch with friends by letter. [Pope Innocent I](https://en.wikipedia.org/wiki/Pope_Innocent_I "Pope Innocent I on Wikipedia") and the Western church took his side but could not get him restored.[^odcc][^cathen-chrysostom] Ordered to a still more distant place, he died on the way, at Comana in Pontus, on 14 September 407. In 438 his remains were brought back to Constantinople.[^cathen-chrysostom][^hart-dht]
+He was taken to Cucusus, a remote town in [Armenia](https://en.wikipedia.org/wiki/Armenia "Armenia on Wikipedia"), and from there kept in touch with friends by letter. Some 240 of his letters survive, nearly all from these years, among them seventeen long ones to Olympias, a widow and deaconess. Schaff found in them no anxiety to be recalled, only concern for the churches and the conviction that the one real misfortune is to leave the path of virtue.[^schaff-hcc3-chrysostom] [Pope Innocent I](https://en.wikipedia.org/wiki/Pope_Innocent_I "Pope Innocent I on Wikipedia") and the Western church took his side but could not get him restored.[^odcc][^cathen-chrysostom] Ordered to a still more distant place, he died on the way, at Comana in Pontus, on 14 September 407. In 438 his remains were brought back to Constantinople.[^cathen-chrysostom][^hart-dht]
 
 ### The sermons against Judaizing Christians
 
@@ -83,6 +93,8 @@ The usual eucharistic service of the [Eastern Orthodox](/denominations-and-tradi
 ## Key Scripture References
 
 - **Matthew 25:31-46:** the judgment of the nations, central to John's preaching on the poor.
+- **Luke 16:19-31:** the rich man and Lazarus, the text of John's sermons on wealth.
+- **Ephesians 5:22-33:** husbands and wives, the text of his twentieth homily on Ephesians.
 - **Acts 20:28:** the charge to overseers to shepherd the flock.
 - **1 Corinthians 11:17-34:** the Lord's Supper and the neglect of the poor.
 - **Romans 9-11:** Paul on Israel, on which John preached in his homilies on Romans.
@@ -111,7 +123,9 @@ John is honoured by the Eastern Orthodox, Roman Catholic, and other churches as 
 
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford University Press, 1997.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. IVP Academic, 2016.
-- John Chrysostom. *Homilies on Matthew* and *On the Priesthood* (New Advent).
+- John Chrysostom. *Homilies on Matthew*, *Homilies on Ephesians*, and *On the Priesthood* (New Advent).
+- John Chrysostom. *Four Discourses, Chiefly on the Parable of the Rich Man and Lazarus*. Translated by F. Allen, 1869.
+- Schaff, Philip. *History of the Christian Church*, vol. 3 (Christian Classics Ethereal Library).
 - Socrates Scholasticus. *Church History*, book 6 (New Advent).
 
 [^odcc]: Cross and Livingstone, eds., *The Oxford Dictionary of the Christian Church*, 3rd ed., s.vv. "Chrysostom, St John" and "Jews."
@@ -133,3 +147,9 @@ John is honoured by the Eastern Orthodox, Roman Catholic, and other churches as 
 [^dunn-neither]: James D. G. Dunn, *Neither Jew nor Greek: A Contested Identity* (Eerdmans, 2015).
 
 [^hart-dht]: Trevor A. Hart, ed., *The Dictionary of Historical Theology* (Paternoster, 2000), s.v. "John Chrysostom."
+
+[^schaff-hcc3-chrysostom]: Philip Schaff, *History of the Christian Church*, vol. 3, section on John Chrysostom (Christian Classics Ethereal Library).
+
+[^chrysostom-lazarus-2]: John Chrysostom, *Four Discourses on the Parable of the Rich Man and Lazarus*, discourse 2, trans. F. Allen (1869).
+
+[^chrysostom-ephesians-20]: John Chrysostom, Homily 20 on Ephesians (New Advent).

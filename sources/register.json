@@ -9513,6 +9513,33 @@
 		"note": "Read 2026-12-24."
 	},
 	{
+		"id": "schaff-hcc3-chrysostom",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "History of the Christian Church, vol. 3: John Chrysostom (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/hcc3/hcc3.iii.xiii.x.html",
+		"expect": "Golden-mouthed",
+		"note": "Public-domain nineteenth-century history, dated. Section read 2026-12-24 in the owner's library copy; key wording checked on the CCEL page."
+	},
+	{
+		"id": "chrysostom-lazarus-2",
+		"kind": "online",
+		"who": "John Chrysostom",
+		"title": "Four Discourses on Lazarus, discourse 2 (trans. F. Allen, 1869)",
+		"url": "https://www.tertullian.org/fathers/chrysostom_four_discourses_02_discourse2.htm",
+		"expect": "not to impart our good things",
+		"note": "Read 2026-12-24."
+	},
+	{
+		"id": "chrysostom-ephesians-20",
+		"kind": "online",
+		"who": "John Chrysostom",
+		"title": "Homily 20 on Ephesians (New Advent)",
+		"url": "https://www.newadvent.org/fathers/230120.htm",
+		"expect": "Husbands, love your wives",
+		"note": "Read 2026-12-24."
+	},
+	{
 		"id": "chrysostom-priesthood",
 		"kind": "online",
 		"who": "John Chrysostom",
