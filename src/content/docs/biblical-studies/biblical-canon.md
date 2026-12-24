@@ -16,7 +16,7 @@ The process by which these collections took shape was gradual, and historians de
 
 ### What "canon" means
 
-Writers use the word in two related senses. In one sense, a *closed canon* is a fixed list that no book can be added to or removed from. In another sense, the canon is the body of writings that actually functioned as Scripture in a community, whether or not a formal list existed. The history of the canon includes both: writings were used as authoritative before lists were drawn up, and lists were later made.
+Writers use the word in two related senses. In one sense, a *closed canon* is a fixed list that no book can be added to or removed from. In another sense, the canon is the body of writings that actually functioned as Scripture in a community, whether or not a formal list existed.[^mcdonald-canon] The history of the canon includes both: writings were used as authoritative before lists were drawn up, and lists were later made.[^mcdonald-canon]
 
 The terms *canonical* and *apocryphal* are also used differently. Protestants often use *Apocrypha* for the books in the Catholic and Orthodox Old Testaments that are not in the Hebrew Bible, while Catholics call the ones that they receive *deuterocanonical*. In Catholic usage, a [deuterocanonical](/biblical-studies/deuterocanonical-books-and-apocrypha/) book is one whose place was questioned in parts of the church before it was generally accepted, and it has no less authority than a protocanonical one. The terms go back to the Dominican Sixtus of Siena in the sixteenth century.[^cathen-scripture] Other ancient writings, such as various gospels and apocalypses not accepted in any major canon, are often called *noncanonical*. Jewish writings of this kind are often called *pseudepigrapha*, and early Christian ones *New Testament apocrypha*.
 
@@ -24,7 +24,7 @@ The terms *canonical* and *apocryphal* are also used differently. Protestants of
 
 The history of the Old Testament canon before the first century is uncertain. The following points are widely discussed.
 
-- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the [Torah](/biblical-studies/pentateuch-torah/) and then the Prophets. By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the [Psalms](/biblical-studies/book-of-psalms/), appear in Jewish and Christian sources. In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) refers to the Law, the Prophets, and the Psalms, which many take as a reference to a threefold collection:
+- **The Law and the Prophets.** The earliest parts of the Hebrew Scriptures to be treated as a fixed collection were the [Torah](/biblical-studies/pentateuch-torah/) and then the Prophets.[^mcdonald-canon] By the Second Temple period, references to "the Law and the Prophets" and to additional writings, such as the [Psalms](/biblical-studies/book-of-psalms/), appear in Jewish and Christian sources. In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), [Jesus](/historical-figures-and-councils/jesus-of-nazareth/) refers to the Law, the Prophets, and the Psalms, which some scholars take as a reference to a threefold collection, while others think that the third part was still unsettled:[^mcdonald-canon]
 
   > Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”
   >
@@ -60,16 +60,16 @@ The Bible itself refers to writings that are not in the canon. The letter of Jud
 >
 > Jude 1:14-15 (BSB)
 
-Scholars commonly connect this passage with the book of 1 Enoch, which is a Jewish work of the Second Temple period that most churches do not include in their canons, though the Ethiopian Orthodox Tewahedo Church does. The passage shows that the citation of a work and its canonical status are different questions. Christians have used noncanonical works for devotion and instruction, and traditions differ on how they should be regarded.
+Scholars commonly connect this passage with the book of 1 Enoch, which is a Jewish work of the Second Temple period that most churches do not include in their canons, though the Ethiopian Orthodox Tewahedo Church does.[^mcdonald-canon] The passage shows that the citation of a work and its canonical status are different questions. Christians have used noncanonical works for devotion and instruction, and traditions differ on how they should be regarded.
 
 ### Different understandings of the canon
 
 Traditions differ about what the formation of the canon means.
 
 - **Catholic and Orthodox view.** The church, guided by the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/), discerned and defined which books are Scripture, and the canon is received as part of the church's tradition. The Catholic Church holds that the church discerned the canon over time and that the Council of Trent defined it as a matter of faith. The [First Vatican Council](/church-history/first-vatican-council-1869-1870/) added that the books are canonical because God is their author, not because the church approved them.[^bruce-canon] The Orthodox churches emphasize the canon as received in the church's life and worship, without a single definition for every church.
-- **Protestant view.** Many Protestants hold that the books are Scripture because they are God's word, and that the church recognized or received them and did not make them canonical. Different Protestant confessions state the list and give reasons for it. Some Protestant writers say that the books bear their own marks of divine origin, and others stress the testimony of the Holy Spirit.
-- **Historical and critical views.** Some scholars describe the canon as the result of a long social and theological process shaped by debates, and they stress that other outcomes were possible. Others stress that the core of the canon was in use early and was not imposed by a single decision.
-- **Open or closed questions.** Some Christian groups hold that no further writings can be added. Others have accepted additional scriptures, such as the [Church of Jesus Christ of Latter-day Saints](https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints "Church of Jesus Christ of Latter-day Saints on Wikipedia"), whose canon is different from that of the historic churches.
+- **Protestant view.** Many Protestants hold that the books are Scripture because they are God's word, and that the church recognized or received them and did not make them canonical. Different Protestant confessions state the list and give reasons for it. [Calvin](/historical-figures-and-councils/john-calvin/), for example, held that Scripture authenticates itself and that the inward witness of the Holy Spirit confirms it to the reader.[^bruce-canon]
+- **Historical and critical views.** Some scholars describe the canon as the result of a long social and theological process shaped by debates, and they stress the historical circumstances that shaped it.[^mcdonald-canon] Others stress that the core of the canon was in use early and was not imposed by a single decision.[^metzger-canon]
+- **Open or closed questions.** Some Christian groups hold that no further writings can be added. Others have accepted additional scriptures. The [Church of Jesus Christ of Latter-day Saints](https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints "Church of Jesus Christ of Latter-day Saints on Wikipedia"), for example, also holds the Book of Mormon to be the word of God and believes that God will yet reveal more.[^lds-articles-of-faith]
 
 ### Revelation 22 and closure
 
@@ -79,7 +79,7 @@ The last chapter of the Bible includes a warning against adding to or taking fro
 >
 > Revelation 22:18-19 (BSB)
 
-Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Scholars generally observe that similar warnings appear elsewhere in ancient literature, including in the Old Testament.
+Many readers take the warning to refer to the book itself, and not to the whole Bible, since the New Testament had not been collected when it was written. Others see in it a principle that applies to the whole canon. Similar warnings appear elsewhere in ancient literature, including in [Deuteronomy](https://en.wikipedia.org/wiki/Book_of_Deuteronomy "Deuteronomy on Wikipedia") (4:2) and in the writings of Josephus.[^bruce-canon]
 
 ### Disputed questions
 
@@ -99,7 +99,7 @@ Many readers take the warning to refer to the book itself, and not to the whole 
 
 **The Reformation.** Luther's German Bible included the additional books as books useful for reading but not equal to Scripture.[^schaff-hcc7-luther-bible] The [Westminster Confession](/church-history/westminster-assembly-1643-1653/) lists the books of the Old Testament without them and says the Apocrypha are no part of the canon and of no authority in the church.[^westminster-confession-ccel] The [Church of England](/denominations-and-traditions/anglican-communion/) likewise held that they may be read for example of life and instruction in manners but not to establish doctrine.[^cofe-articles-religion] In 1546, the Council of Trent listed the books of the Old and New Testaments as canonical, including the deuterocanonical books.[^schaff-creeds2-trent]
 
-**The modern period.** The study of ancient manuscripts and of Jewish and Christian writings outside the canon, including the discoveries at Qumran and Nag Hammadi, has added to what is known about the formation of the canon.
+**The modern period.** The study of ancient manuscripts and of Jewish and Christian writings outside the canon, including the discoveries at Qumran and Nag Hammadi, has added to what is known about the formation of the canon.[^mcdonald-canon]
 
 ## Key Scripture References
 
@@ -145,6 +145,8 @@ Historians and the churches agree that the canon took shape gradually, that writ
 - Bible Odyssey (Society of Biblical Literature). [*The "Other" Bible from Qumran*](https://www.bibleodyssey.org/articles/the-other-bible-from-qumran/).
 - Athanasius of Alexandria. [*Festal Letter 39 (for 367)*](https://ccel.org/ccel/schaff/npnf204/npnf204.xxv.iii.iii.xxv.html).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- McDonald, Lee Martin. *The Biblical Canon: Its Origin, Transmission, and Authority*. Peabody, MA: Hendrickson, 2007.
+- The Church of Jesus Christ of Latter-day Saints. ["The Articles of Faith."](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng)
 
 **Translation used**
 
@@ -166,3 +168,5 @@ Historians and the churches agree that the canon took shape gradually, that writ
 [^schaff-hcc7-luther-bible]: Philip Schaff. [*History of the Christian Church, vol. 7: Luther's Translation of the Bible*](https://www.ccel.org/ccel/schaff/hcc7.ii.iv.iii.html).
 [^westminster-confession-ccel]: Westminster Assembly. [Westminster Confession of Faith](https://www.ccel.org/creeds/westminster.htm).
 [^cofe-articles-religion]: Church of England. [Articles of Religion](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion).
+[^mcdonald-canon]: McDonald, Lee Martin. *The Biblical Canon: Its Origin, Transmission, and Authority*. Peabody, MA: Hendrickson, 2007.
+[^lds-articles-of-faith]: The Church of Jesus Christ of Latter-day Saints. ["The Articles of Faith."](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng)

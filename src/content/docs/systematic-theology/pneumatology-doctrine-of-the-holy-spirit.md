@@ -18,13 +18,13 @@ This article describes the biblical witness, the main points of doctrine, the hi
 
 ### The Spirit in the Bible
 
-The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of the Spirit of God as present at creation, as empowering prophets, judges, and craftsmen, and as promised to all God's people in the age to come.
+The [Old Testament](/biblical-studies/old-testament-hebrew-bible/) speaks of the Spirit of God as present at creation, as empowering prophets, judges, and craftsmen, and as promised to all God's people in the age to come.[^karkkainen-pneumatology]
 
 > Now the earth was formless and void, and darkness was over the surface of the deep. And the Spirit of God was hovering over the surface of the waters.
 >
 > Genesis 1:2 (BSB)
 
-The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), in his ministry, and, after his resurrection, in the church. In the [Gospel of John](/biblical-studies/gospel-of-john/), Jesus promises the Spirit as one who will continue his teaching (John 14:26).
+The [New Testament](/biblical-studies/new-testament/) speaks of the Spirit's work in the conception and baptism of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/), in his ministry, and, after his resurrection, in the church. In the [Gospel of John](/biblical-studies/gospel-of-john/), Jesus promises the Spirit as one who will continue his teaching (John 14:26).[^karkkainen-pneumatology]
 
 The coming of the Spirit on the first Christians is described in the [book of Acts](/biblical-studies/acts-of-the-apostles/).
 
@@ -32,11 +32,11 @@ The coming of the Spirit on the first Christians is described in the [book of Ac
 >
 > Acts 2:1-4 (BSB)
 
-The letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) describe the Spirit as the one who dwells in believers, who produces Christian character, and who gives varied gifts to the church (Galatians 5:22-23; 1 Corinthians 12:4-7).
+The letters of [Paul](/historical-figures-and-councils/paul-the-apostle/) describe the Spirit as the one who dwells in believers, who produces Christian character, and who gives varied gifts to the church (Galatians 5:22-23; 1 Corinthians 12:4-7).[^karkkainen-pneumatology]
 
 ### The Spirit as a person
 
-Christians generally teach that the Spirit is not an impersonal force but a divine person. Reasons given include the language of the New Testament, in which the Spirit teaches, speaks, intercedes, and can be grieved, and the baptismal formula and benedictions that name the Spirit together with the Father and the Son. The article on the [Trinity](/systematic-theology/trinity/) describes how the church came to speak of one [God](/systematic-theology/doctrine-of-god/) in three persons. Some groups, including [Unitarians](https://en.wikipedia.org/wiki/Unitarianism "Unitarians on Wikipedia") and [Jehovah's Witnesses](https://en.wikipedia.org/wiki/Jehovah%27s_Witnesses "Jehovah's Witnesses on Wikipedia"), do not accept this teaching and understand the Spirit differently, for instance as God's active power. The historic churches regard the personal and divine status of the Spirit as part of the faith of the church.
+Christians generally teach that the Spirit is not an impersonal force but a divine person. Reasons given include the language of the New Testament, in which the Spirit teaches, speaks, intercedes, and can be grieved, and the baptismal formula and benedictions that name the Spirit together with the Father and the Son.[^erickson-ct] The article on the [Trinity](/systematic-theology/trinity/) describes how the church came to speak of one [God](/systematic-theology/doctrine-of-god/) in three persons. Some groups do not accept this teaching. [Unitarians](https://en.wikipedia.org/wiki/Unitarianism "Unitarians on Wikipedia") deny that the Holy Spirit is divine,[^ndt-davie] and [Jehovah's Witnesses](https://en.wikipedia.org/wiki/Jehovah%27s_Witnesses "Jehovah's Witnesses on Wikipedia") teach that the holy spirit is God's active force and not a person.[^jw-holy-spirit] The historic churches regard the personal and divine status of the Spirit as part of the faith of the church.
 
 ### The Spirit and the Trinity
 
@@ -52,18 +52,18 @@ Christian teaching describes the Spirit's work under several headings, which the
 
 - **Creation and [providence](/systematic-theology/providence/).** The Spirit is the giver of life and is active in all of creation.
 - **Inspiration.** The church confesses that the Spirit spoke through [the prophets](/biblical-studies/old-testament-prophets/) and inspired [the Scriptures](/systematic-theology/scripture-and-its-authority/), as discussed in the articles on [Revelation](/systematic-theology/revelation/) and [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/).
-- **Christ.** The Spirit is bound to the person and work of Jesus Christ, as the one by whom he was conceived and anointed, and who applies his work to believers. Some theologians speak of a "Spirit [Christology](/systematic-theology/christology/)" that gives the Spirit a larger place in the account of Jesus's life.
-- **[Salvation](/systematic-theology/salvation-soteriology/).** The Spirit brings people to faith, unites them to Christ, and makes them holy. The traditions differ on the order and nature of these actions, as the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and the article on [Grace](/systematic-theology/grace/) explain.
-- **The church.** The Spirit is said to form, gather, guide, and empower the church, to give gifts for ministry, and to be present in worship and the sacraments.
+- **Christ.** The Spirit is bound to the person and work of Jesus Christ, as the one by whom he was conceived and anointed, and who applies his work to believers. Some theologians speak of a "Spirit [Christology](/systematic-theology/christology/)" that gives the Spirit a larger place in the account of Jesus's life.[^karkkainen-christology]
+- **[Salvation](/systematic-theology/salvation-soteriology/).** The Spirit brings people to faith, unites them to Christ, and makes them holy.[^erickson-ct][^allison-baker-dict] The traditions differ on the order and nature of these actions, as the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/) and the article on [Grace](/systematic-theology/grace/) explain.
+- **The church.** The Spirit is said to form, gather, guide, and empower the church, to give gifts for ministry, and to be present in worship and the sacraments.[^ccc]
 - **The [last things](/systematic-theology/eschatology/).** The Spirit is spoken of in the New Testament as the first installment or pledge of the age to come.
 
 ### Gifts of the Spirit
 
-The New Testament lists gifts such as teaching, service, prophecy, healing, and speaking in tongues. Christians differ on whether all of these gifts are meant to be present throughout the history of the church. Some traditions, often called cessationist, hold that certain miraculous gifts were given for the age of the apostles and ceased. [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches hold that all the gifts are available today, and they often teach a distinct experience of being filled with the Spirit, sometimes called baptism in the Spirit, which they understand in different ways. Catholic, Orthodox, and many other Protestant churches hold that the Spirit continues to give varied gifts to the church, without this particular teaching. All agree that, according to the New Testament, gifts are for the common good and are to be tested and ordered by love.
+The New Testament lists gifts such as teaching, service, prophecy, healing, and speaking in tongues. Christians differ on whether all of these gifts are meant to be present throughout the history of the church. Some traditions, often called cessationist, hold that certain miraculous gifts were given for the age of the apostles and ceased.[^allison-baker-dict] [Pentecostal](/denominations-and-traditions/pentecostal-and-charismatic-christianity/) and charismatic churches hold that all the gifts are available today, and they often teach a distinct experience of being filled with the Spirit, sometimes called baptism in the Spirit, which they understand in different ways.[^allison-baker-dict][^karkkainen-pneumatology] The Catholic Catechism teaches that the Spirit still gives both extraordinary and simple gifts, which are to be received with gratitude and tested.[^ccc] Paul says that the gifts are for the common good (1 Corinthians 12:7), and that they are to be tested (1 Thessalonians 5:19-21) and ordered by love (1 Corinthians 13).
 
 ## Historical Context
 
-**The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The early Christians understood their life as life in the Spirit. The second and third centuries gave little detailed doctrine of the Spirit, apart from the baptismal faith and discussions of prophecy, including the controversy over the Montanist movement.
+**The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The early Christians understood their life as life in the Spirit. Detailed doctrine of the Spirit developed slowly. Early discussion included prophecy and the controversy over the Montanist movement.[^karkkainen-pneumatology]
 
 **The fourth century.** The [Arian](/church-history/arian-controversy/) controversy over the Son was followed by controversy over the Spirit, and Athanasius, [Basil of Caesarea](https://en.wikipedia.org/wiki/Basil_of_Caesarea "Basil of Caesarea on Wikipedia"), [Gregory of Nazianzus](https://en.wikipedia.org/wiki/Gregory_of_Nazianzus "Gregory of Nazianzus on Wikipedia"), and [Gregory of Nyssa](https://en.wikipedia.org/wiki/Gregory_of_Nyssa "Gregory of Nyssa on Wikipedia") defended the divinity of the Spirit. The Council of Constantinople (381) is traditionally connected with the creed's statement on the Spirit.[^kelly-ecd][^odcc]
 
@@ -107,6 +107,13 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
+- Kärkkäinen, Veli-Matti. *Pneumatology: The Holy Spirit in Ecumenical, International, and Contextual Perspective*. Grand Rapids: Baker Academic, 2002.
+- Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Watch Tower Bible and Tract Society. ["What Is the Holy Spirit?"](https://www.jw.org/en/bible-teachings/questions/what-is-the-holy-spirit/) JW.org.
+- Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Grand Rapids: Baker Academic, 2003.
+- Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website.
 
 **Traditions and confessions**
 
@@ -141,3 +148,10 @@ The historic churches agree that the Holy Spirit is the third person of the Trin
 [^pcpcu-filioque-1995]: Pontifical Council for Promoting Christian Unity. [The Greek and Latin Traditions Regarding the Procession of the Holy Spirit (1995)](https://www.ewtn.com/catholicism/library/greek-and-latin-traditions-regarding-the-procession-of-the-holy-spirit-29259).
 [^goarch-spirituality]: Greek Orthodox Archdiocese of America. [Spirituality](https://www.goarch.org/-/spirituality).
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Breath" and "Spirit."
+[^karkkainen-pneumatology]: Kärkkäinen, Veli-Matti. *Pneumatology: The Holy Spirit in Ecumenical, International, and Contextual Perspective*. Grand Rapids: Baker Academic, 2002.
+[^erickson-ct]: Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^jw-holy-spirit]: Watch Tower Bible and Tract Society. ["What Is the Holy Spirit?"](https://www.jw.org/en/bible-teachings/questions/what-is-the-holy-spirit/) JW.org.
+[^karkkainen-christology]: Kärkkäinen, Veli-Matti. *Christology: A Global Introduction*. Grand Rapids: Baker Academic, 2003.
+[^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website.

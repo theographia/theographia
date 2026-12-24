@@ -18,7 +18,7 @@ This article describes the biblical language, the principal models and their his
 
 ### The biblical language
 
-The New Testament speaks of the meaning of Christ's death in many ways and does not present a single theory. The main images and their sources include the following.
+The New Testament speaks of the meaning of Christ's death in many ways and does not present a single theory.[^beilby-atonement] The main images and their sources include the following.
 
 - **Ransom.** Jesus describes his mission in these terms:
 
@@ -48,7 +48,7 @@ The New Testament speaks of the meaning of Christ's death in many ways and does 
 
 ### The main models
 
-The following models are often distinguished. Each is named by later writers, and the divisions are not sharp. Many theologians, ancient and modern, combine them.
+The following models are often distinguished. They are commonly grouped under a few broad types, and some views do not fit neatly into one.[^beilby-atonement] Many theologians, ancient and modern, combine them.
 
 - **Ransom and Christus [Victor](https://en.wikipedia.org/wiki/Pope_Victor_I "Victor on Wikipedia").** In the [early church](/church-history/early-christianity-first-third-centuries/), many writers described Christ's death as a ransom or as a victory over sin, death, and [the devil](/systematic-theology/satan-and-spiritual-evil/). [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) spoke of Christ "recapitulating" or summing up humanity in himself, so reversing Adam's failure, and [Origen](/historical-figures-and-councils/origen-of-alexandria/) and [Gregory of Nyssa](https://en.wikipedia.org/wiki/Gregory_of_Nyssa "Gregory of Nyssa on Wikipedia") described a ransom paid to the devil. Others objected at the time: [Gregory of Nazianzus](https://en.wikipedia.org/wiki/Gregory_of_Nazianzus "Gregory of Nazianzus on Wikipedia") rejected the idea that anything was owed to the devil.[^kelly-ecd][^odcc] In the twentieth century, the Swedish theologian [Gustaf Aulén](https://en.wikipedia.org/wiki/Gustaf_Aul%C3%A9n "Gustaf Aulén on Wikipedia") called this the "classic" view and named it *Christus Victor*. His critics answered that victory was one image among many in the early writers and that he had overstated its place.[^mcgrath-christian-theology] The theme of victory over death and the devil is prominent in [Eastern Orthodox](/denominations-and-traditions/eastern-orthodox-church/) theology.[^ware-orthodox]
 - **Satisfaction.** [Anselm of Canterbury](/historical-figures-and-councils/anselm-of-canterbury/), in the eleventh century, argued in *Cur Deus Homo* that sin dishonors God, that human beings cannot repay what is owed, and that the God-man alone can make satisfaction on their behalf. The idea of satisfaction was developed by [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/) and became central in Western [Catholic](/denominations-and-traditions/catholic-church-catholicism/) thought.[^aquinas-summa][^odcc]
@@ -62,17 +62,17 @@ Traditions disagree on several related questions.
 
 - **For whom did Christ die?** The classical Reformed position, affirmed at the [Synod of Dort](https://en.wikipedia.org/wiki/Synod_of_Dort "Synod of Dort on Wikipedia") (1618-19), is that Christ died effectively for [the elect](/systematic-theology/election-and-predestination/), called limited or particular atonement.[^odcc][^allison-baker-dict] The Reformed were not all of one mind before Dort, and scholars disagree about Calvin's own view.[^ndt-davie] Others, including [Lutherans](/denominations-and-traditions/lutheran-christianity/), Arminians, Catholics, and Eastern Orthodox, hold that Christ died for all people and that his death is sufficient for the whole world. Reformed theologians who hold the classical view distinguish the sufficiency of his death for all from its efficacy for the elect, a distinction already found in [Peter Lombard](https://en.wikipedia.org/wiki/Peter_Lombard "Peter Lombard on Wikipedia") in the twelfth century.[^ndt-davie]
 - **How is it applied?** Churches differ on how the benefits of Christ's work come to individuals, whether by faith, the [sacraments](/systematic-theology/sacraments-and-ordinances/), or both. These questions belong to the article on [Salvation (Soteriology)](/systematic-theology/salvation-soteriology/).
-- **The role of the resurrection.** Most traditions stress that the death of Christ cannot be separated from his resurrection and ascension, and that the resurrection is God's vindication of the cross and the beginning of the new [creation](/systematic-theology/creation/). The Eastern tradition places special emphasis on it.
+- **The role of the resurrection.** Christian traditions connect the death of Christ closely with his resurrection. Catholic teaching, for example, holds the two together as one Paschal mystery: his death frees people from sin, and his resurrection opens the way to a new life.[^ccc] The Eastern tradition stresses the resurrection strongly and sees the cross in its light, without playing down the cross.[^ware-orthodox]
 
 ### Differences among traditions
 
 - **Catholic teaching** draws on the satisfaction tradition of Anselm and Aquinas, and on the language of sacrifice, in the Eucharist as the re-presentation of Christ's sacrifice. It does not require one theory.[^ccc]
 - **Eastern Orthodox teaching** emphasizes the [incarnation](/systematic-theology/incarnation/), the victory over death and the devil, and the healing and deification of humanity. Orthodox theologians have often been critical of the penal substitution model, though some Orthodox writers use the language of sacrifice and redemption.[^ware-orthodox][^louth-eo]
-- **Protestant churches** typically stress that Christ's death was a sacrifice and a substitute for sinners. Lutherans hold to a strong view of Christ as victor and as substitute, and Reformed theology gives particular weight to penal substitution. Other Protestant groups, including [Anabaptists](/denominations-and-traditions/anabaptist-traditions/) and some [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) and liberal writers, have stressed other models.
+- **Protestant churches** typically stress that Christ's death was a sacrifice and a substitute for sinners. Gustaf Aulén argued that Luther revived the theme of Christ as victor, though others dispute this reading. Reformed theology gives particular weight to penal substitution.[^beilby-atonement] Others have stressed other models. The theme of Christ as victor has been important in much [Anabaptist](/denominations-and-traditions/anabaptist-traditions/) thought.[^beilby-atonement]
 
 ### Disputed questions
 
-1. **Is one model primary?** Some theologians hold that one image is the center of the biblical witness, and others hold that no single model can be.
+1. **Is one model primary?** Some theologians hold that one image is the center of the biblical witness, and others hold that no single model can be.[^beilby-atonement]
 2. **God's wrath and justice.** How the New Testament language of wrath, propitiation, and justice should be understood is debated.
 3. **The violence of the cross.** Some contemporary theologians, including feminist and womanist writers, have asked whether theories of the atonement can encourage the acceptance of suffering or violence,[^mcgrath-christian-theology] and others have defended traditional models against this charge.
 4. **Is the death of Christ necessary?** Anselm argued that it was, and others, such as Aquinas, held that God could have saved in other ways, though the cross was fitting.[^odcc][^aquinas-summa]
@@ -87,7 +87,7 @@ Traditions disagree on several related questions.
 
 **The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.[^calvin-inst-wjk][^schaff-creeds3]
 
-**The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories, the recovery of Christus Victor by Aulén, and new emphases on the solidarity of Christ with the oppressed. Recent scholarship in biblical studies and [systematic theology](/systematic-theology/systematic-theology/) has emphasized the plurality of images.
+**The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories further, the recovery of Christus Victor by Aulén, and new emphases on the solidarity of Christ with the oppressed. Some recent scholars, such as Joel Green, have emphasized the plurality of images.[^beilby-atonement]
 
 ## Key Scripture References
 
@@ -120,6 +120,7 @@ Christians agree that the death of Christ, together with his resurrection, recon
 
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Beilby, James, and Paul R. Eddy, eds. *The Nature of the Atonement: Four Views*. Downers Grove, IL: IVP Academic, 2006.
 
 **History and traditions**
 
@@ -159,3 +160,4 @@ Christians agree that the death of Christ, together with his resurrection, recon
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.
 [^pelikan-ct1]: Pelikan, Jaroslav. *The Emergence of the Catholic Tradition (100-600)*. University of Chicago Press, 1971.
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
+[^beilby-atonement]: Beilby, James, and Paul R. Eddy, eds. *The Nature of the Atonement: Four Views*. Downers Grove, IL: IVP Academic, 2006.
