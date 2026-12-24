@@ -48,7 +48,7 @@ There are likenesses too, above all in the story of [the cross](/systematic-theo
 
 ### Who wrote it?
 
-The Gospel never names its author. It speaks of "the disciple whom Jesus loved," who leans beside Jesus at supper and stands at the cross, and chapter 21 presents him as the witness behind the book (John 13:23; 19:26; 21:20-24).
+The Gospel never names its author. It speaks of "the disciple whom Jesus loved," who leans beside Jesus at supper and stands at the cross, and chapter 21 names him as the one whose testimony the book rests on[^brown-nt] (John 13:23; 19:26; 21:20-24).
 
 **The tradition.** [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/), about 180, wrote that John, the disciple who leaned on the Lord's breast, published the Gospel while living at [Ephesus](https://en.wikipedia.org/wiki/Ephesus "Ephesus on Wikipedia").[^irenaeus-ah3-1] He had known [Polycarp](https://en.wikipedia.org/wiki/Polycarp "Polycarp on Wikipedia"), who was said to have known John.[^brown-nt] [The church](/systematic-theology/ecclesiology-doctrine-of-the-church/) accepted this view. The *Oxford Dictionary of the Christian Church* points out that there may have been another John, known as [John the Presbyter](https://en.wikipedia.org/wiki/John_the_Presbyter "John the Presbyter on Wikipedia") (elder), and that Polycarp may have been speaking of him.[^odcc] [Eusebius](/historical-figures-and-councils/eusebius-of-caesarea/), in the fourth century, already distinguished the two and reported two tombs of John at Ephesus.[^eusebius-ch3]
 
@@ -66,7 +66,7 @@ The story of the woman caught in adultery (7:53-8:11) is missing from the best G
 
 **Life now.** Eternal life begins already for those who believe (5:24), though John also speaks of a resurrection on the last day (6:39-40).[^odcc]
 
-**[The Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).** In his farewell Jesus promises another helper, the *Paraclete*, who will teach the disciples, remind them of his words, and bear witness to him (14:16-17, 26; 15:26). See [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
+**[The Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).** In his farewell Jesus promises another helper, the *Paraclete*, who will teach the disciples, remind them of his words, and bear witness to him[^brown-nt] (14:16-17, 26; 15:26). See [Pneumatology (Doctrine of the Holy Spirit)](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/).
 
 **Love.** Jesus gives a "new commandment," that his followers love one another as he has loved them (13:34). Brown observes that this love is for fellow believers and that John does not mention love for enemies, as Matthew does. Some readers find this narrow, but he adds that loving the people one must live with can be the hardest love of all.[^brown-nt]
 

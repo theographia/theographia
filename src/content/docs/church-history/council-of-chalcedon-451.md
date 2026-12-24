@@ -19,7 +19,7 @@ The council also deposed [Dioscorus](https://en.wikipedia.org/wiki/Pope_Dioscoru
 The path to the council ran through five dates:
 
 - 431: the [Council of Ephesus](/church-history/council-of-ephesus-431/) condemns the teaching associated with [Nestorius](/historical-figures-and-councils/nestorius/).
-- 433: Cyril and John of Antioch agree on the Formula of Union.
+- 433: Cyril and [John of Antioch](https://en.wikipedia.org/wiki/John_I_of_Antioch "John of Antioch on Wikipedia") agree on the Formula of Union.
 - 448: [Flavian](https://en.wikipedia.org/wiki/Flavian_of_Constantinople "Flavian on Wikipedia") condemns Eutyches at a local synod in Constantinople.
 - 449: a second council at Ephesus restores Eutyches and deposes Flavian.
 - 451: the Council of Chalcedon meets, deposes Dioscorus, and issues the Definition.
@@ -40,8 +40,8 @@ At the second session, the *Tome* of Leo was read, and the bishops acclaimed it,
 
 The Definition was agreed upon at the fifth session.[^schaff-hcc3-chalcedon] The Roman legates and the imperial officials objected to a first draft, and most of the bishops at first wanted to keep it. Under pressure from the emperor, a committee revised it.[^percival-councils] The text confirms the [creeds](/systematic-theology/creeds-of-the-early-church/) of Nicaea and Constantinople, the letters of Cyril, and the *Tome*,[^kelly-ecd] and it says that the council teaches:
 
-- One and the same Son, our Lord Jesus Christ, who is perfect in Godhead and perfect in manhood, truly God and truly man, with a rational soul and a body.
-- He is of one substance (*homoousios*) with the Father in his Godhead and of one substance with us in his manhood, like us in all things except [sin](/systematic-theology/sin/).
+- One and the same Son, our Lord Jesus Christ, who is perfect in Godhead and perfect in manhood, truly God and truly man, with a rational soul and a body.[^percival-councils]
+- He is of one substance (*homoousios*) with the Father in his Godhead and of one substance with us in his manhood, like us in all things except [sin](/systematic-theology/sin/).[^percival-councils]
 - He was begotten of the Father before the ages as to his Godhead, and in the last days, for us and for our [salvation](/systematic-theology/salvation-soteriology/), he was born of the Virgin Mary, the *Theotokos*, as to his manhood.[^percival-councils]
 - He is made known in two natures, in one common English rendering "without confusion, without change, without division, without separation." The difference of the natures is not removed by the union, and the proper characteristics of each are kept and come together in one person (*prosōpon*) and one subsistence (*hypostasis*).[^percival-councils][^chc2]
 

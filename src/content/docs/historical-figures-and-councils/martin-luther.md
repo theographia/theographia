@@ -30,7 +30,7 @@ He came to see "the righteousness of God" as the righteousness that God gives to
 
 ### The Ninety-Five Theses and the break with Rome
 
-In 1517 the Dominican preacher [Johann Tetzel](https://en.wikipedia.org/wiki/Johann_Tetzel "Johann Tetzel on Wikipedia") was selling a special indulgence in territories near [Wittenberg](https://en.wikipedia.org/wiki/Wittenberg "Wittenberg on Wikipedia"). The money was to help to pay for the rebuilding of St. Peter's in Rome and to meet the debts of Archbishop [Albrecht of Mainz](https://en.wikipedia.org/wiki/Albert_of_Brandenburg "Albrecht of Mainz on Wikipedia"). Luther, who thought that the sale led people to false confidence, wrote to Albrecht on 31 October 1517 and sent him a list of [ninety-five theses](https://en.wikipedia.org/wiki/Ninety-five_Theses "ninety-five theses on Wikipedia") for debate. Tradition holds that Luther posted them on the door of the castle church in Wittenberg, but historians are uncertain that this occurred as told. The first thesis takes its starting point from the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
+In 1517 the Dominican preacher [Johann Tetzel](https://en.wikipedia.org/wiki/Johann_Tetzel "Johann Tetzel on Wikipedia") was selling a special indulgence in territories near [Wittenberg](https://en.wikipedia.org/wiki/Wittenberg "Wittenberg on Wikipedia"). The money was to help to pay for the rebuilding of St. Peter's in Rome and to meet the debts of Archbishop [Albrecht of Mainz](https://en.wikipedia.org/wiki/Albert_of_Brandenburg "Albrecht of Mainz on Wikipedia").[^macculloch-reformation] Luther, who thought that the sale led people to false confidence, wrote to Albrecht on 31 October 1517 and sent him a list of [ninety-five theses](https://en.wikipedia.org/wiki/Ninety-five_Theses "ninety-five theses on Wikipedia") for debate. Tradition holds that Luther posted them on the door of the castle church in Wittenberg. The earliest clear statement of this comes from Melanchthon in 1546, after Luther's death. MacCulloch thinks it probably happened, though the exact day is uncertain.[^macculloch-history] The first thesis takes its starting point from the words of [Jesus](/historical-figures-and-councils/jesus-of-nazareth/):
 
 > From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”
 >
@@ -134,6 +134,7 @@ Historians and the churches agree that Luther's teaching on justification by fai
 
 - Cary, Phillip. *Luther: Gospel, Law, and Reformation*. Course guidebook. Chantilly, VA: The Teaching Company, 2004.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 
 **Confessions**
 
@@ -166,3 +167,4 @@ Historians and the churches agree that Luther's teaching on justification by fai
 [^jddj-pccu]: Lutheran World Federation and Catholic Church. [Joint Declaration on the Doctrine of Justification (1999), text at the Pontifical Council for Promoting Christian Unity](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html).
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
 [^lwf-lund-2016]: The Lutheran World Federation. [Joint Statement on the Joint Catholic-Lutheran Commemoration of the Reformation (Lund, 31 October 2016)](https://lutheranworld.org/resources/document-joint-statement-occasion-joint-catholic-lutheran-commemoration-reformation).
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.

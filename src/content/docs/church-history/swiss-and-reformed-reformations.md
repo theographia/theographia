@@ -22,7 +22,7 @@ Ulrich Zwingli (1484-1531) was a Swiss priest trained in humanist studies and in
 
 The reform in Zurich moved by public discussion and by decisions of the city council. In 1522 some of Zwingli's followers broke the Lenten fast in public, and he defended them from Scripture. In disputations held before the council in January and October 1523, Zwingli defended a series of points, and the council declared the Bible the only source of doctrine that it would accept. The council ordered the removal of images in 1524, and in 1525 the Mass was replaced by a simple service of communion, with the congregation sharing the bread and the cup. Zwingli held that Scripture is the standard for [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) and that what it does not support, such as images and the Mass, should not be required. His emphasis on the word, and on the removal of images became marks of the Reformed churches, while the council's leading role in reform was characteristic of Zurich and other cities.[^macculloch-reformation][^schaff-hcc8]
 
-Zwingli's teaching on the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/) set him against Luther. He held that Christ is present to the believer by [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and that the bread and wine are signs of his body and blood and an expression of the believer's faith, and he read the words "This is my body" as meaning "this signifies my body." One of his arguments came from the [Gospel of John](/biblical-studies/gospel-of-john/):
+Zwingli's teaching on the [Lord's Supper](/systematic-theology/sacraments-and-ordinances/) set him against Luther. He did not deny that Christ is present in the Supper, but he held that the presence is spiritual.[^ndt-davie] He saw the bread and wine as signs and the meal as a way for believers to declare their faith, and he thought that Luther took the words "This is my body" too literally. One of his arguments came from the [Gospel of John](/biblical-studies/gospel-of-john/):[^macculloch-reformation]
 
 > The Spirit gives life; the flesh profits nothing. The words I have spoken to you are spirit and they are life.
 >
@@ -53,8 +53,8 @@ The Reformed churches share with the [Lutherans](/denominations-and-traditions/l
   > For from Him and through Him and to Him are all things. To Him be the glory forever! Amen.
   >
   > Romans 11:36 (BSB)
-- **Scripture.** The Reformed hold that Scripture is the supreme authority, and that its meaning is made clear to the believer by the inward witness of the Holy Spirit. Reformed worship has tended to be limited to what is commanded by Scripture, which is why Zurich removed images from its churches and, for a time, banned music from its services.[^macculloch-reformation]
-- **Election.** Calvin taught that God has chosen those who are saved, before the foundation of the world, as an act of [grace](/systematic-theology/grace/), and not on the ground of anything foreseen in them. He saw this as a source of comfort and humility. He also taught that God passes over the others, a teaching that critics have found hard. His teaching, and Reformed teaching after him, is described and compared with other views in [Election and Predestination](/systematic-theology/election-and-predestination/).
+- **Scripture.** The Reformed hold that Scripture is the supreme authority, and that its meaning is made clear to the believer by the inward witness of the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Reformed worship has tended to be limited to what is commanded by Scripture, which is why Zurich removed images from its churches and, for a time, banned music from its services.[^macculloch-reformation]
+- **Election.** Calvin taught that God, as an act of [grace](/systematic-theology/grace/) and not because of anything foreseen in them, has chosen some for [salvation](/systematic-theology/salvation-soteriology/), and that he has destined others for condemnation. Bolsec and other critics said that this made God a tyrant.[^macculloch-reformation] For Calvin it was a doctrine of comfort and assurance.[^ndt-davie] His teaching, and Reformed teaching after him, is described and compared with other views in [Election and Predestination](/systematic-theology/election-and-predestination/).
 
   > For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,
   >
@@ -102,6 +102,7 @@ The Reformed churches share with the Lutherans the main Protestant convictions a
 **Reformed churches and theology**
 
 - Muller, Richard A. *Calvin and the Reformed Tradition: On the Work of Christ and the Order of Salvation*. Grand Rapids: Baker Academic, 2012.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
 **General histories of the Reformation**
 
@@ -129,3 +130,4 @@ The Reformed churches share with the Lutherans the main Protestant convictions a
 [^calvin-inst-wjk]: Calvin, John. *Institutes of the Christian Religion*. Louisville: Westminster John Knox Press, 2001.
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. Christian Classics Ethereal Library.
 [^books-culture-calvinism]: Books & Culture. [Calvinism and liberty](https://www.booksandculture.com/articles/2009/janfeb/17.28.html).
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.

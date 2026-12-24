@@ -94,7 +94,7 @@ His last words were reported as, "They may kill the body, but they cannot kill t
 ### Questions still debated
 
 1. **How far did he depend on Luther?** He claimed to be independent. Many historians find more influence than he admitted.
-2. **Was he only a memorialist?** Some read him as teaching a bare remembrance. Others point to his language about feeding on Christ by faith.
+2. **Was he only a memorialist?** Many have read him as teaching a memorial and no more, and the historian Brian Gerrish calls him a "symbolic memorialist."[^macculloch-reformation] Others note that he did not deny that Christ is present, but held that the presence is spiritual and received by faith.[^ndt-davie]
 3. **Can the gospel be advanced by force?** His death in battle has made him an example on both sides of that question.
 
 ## Related Articles
@@ -116,6 +116,8 @@ His last words were reported as, "They may kill the body, but they cannot kill t
 - Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 - Schaff, Philip. *History of the Christian Church*, vol. 7, "[The Marburg Conference Continued](https://ccel.org/ccel/schaff/hcc7.ii.vii.viii.html)." 1888. Christian Classics Ethereal Library.
 - Schaff, Philip. [*History of the Christian Church*, vol. 8: *The Swiss Reformation*](https://www.ccel.org/ccel/schaff/hcc8.html). 1893. Christian Classics Ethereal Library.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
 **Early texts and church documents**
 
@@ -148,3 +150,5 @@ His last words were reported as, "They may kill the body, but they cannot kill t
 [^schaff-hcc8-war2]: Schaff, Philip. *History of the Christian Church*, vol. 8, "[The Second War of Cappel](https://ccel.org/ccel/schaff/hcc8.iv.v.v.html)." 1893. Christian Classics Ethereal Library.
 [^schaff-hcc8-death]: Schaff, Philip. *History of the Christian Church*, vol. 8, "[The Death of Zwingli](https://ccel.org/ccel/schaff/hcc8.iv.v.vi.html)." 1893. Christian Classics Ethereal Library.
 [^schaff-hcc8-heathen]: Schaff, Philip. *History of the Christian Church*, vol. 8, "[Zwingli's Last Theological Labors](https://ccel.org/ccel/schaff/hcc8.iv.v.iv.html)." 1893. Christian Classics Ethereal Library.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.

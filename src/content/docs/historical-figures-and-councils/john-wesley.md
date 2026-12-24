@@ -6,7 +6,7 @@ id: "THG-0680"
 
 ## Quick Summary
 
-John Wesley (1703-1791) insisted to the end that he belonged to the [Church of England](/denominations-and-traditions/anglican-communion/), yet the movement he organized became a family of churches of its own. An Anglican priest who preached in fields and mining villages, he built a network of societies, classes, and travelling preachers that outgrew the Church of England. His teaching held together things his critics thought could not be held together — [salvation](/systematic-theology/salvation-soteriology/) by [faith alone](/systematic-theology/justification/) and a life of disciplined holiness, [grace](/systematic-theology/grace/) offered to every person and an urgent call to respond, assurance of forgiveness and a lifelong growth in love.[^collins-wesley][^cambridge-wesley]
+John Wesley (1703-1791) insisted to the end that he belonged to the [Church of England](/denominations-and-traditions/anglican-communion/), yet the movement he organized became a family of churches of its own. An Anglican priest who preached in fields and mining villages, he built a network of societies, classes, and travelling preachers that outgrew the [Church of England](https://en.wikipedia.org/wiki/Church_of_England "Church of England on Wikipedia"). His teaching held together things his critics thought could not be held together — [salvation](/systematic-theology/salvation-soteriology/) by [faith alone](/systematic-theology/justification/) and a life of disciplined holiness, [grace](/systematic-theology/grace/) offered to every person and an urgent call to respond, assurance of forgiveness and a lifelong growth in love.[^collins-wesley][^cambridge-wesley]
 
 ## Core Concepts
 
@@ -56,8 +56,8 @@ Wesley insisted that Methodists should attend their parish churches and receive 
 ### Disputed questions
 
 1. **Was Aldersgate a conversion?** Wesley had been a serious priest before 24 May 1738, and his own later comments complicate the traditional story.
-2. **Did he intend separation from the Church of England?** His words said no; his ordinations and organization made separation likely, and historians differ on how far he saw it.
-3. **What did he mean by Christian perfection?** His statements support both gradual growth and a decisive moment, and his heirs have divided over which to stress.
+2. **Did he intend separation from the Church of England?** His words said no, as in a pamphlet of 1758 against separation;[^macculloch-history] his ordinations and organization made separation likely, and historians differ on how far he saw it.
+3. **What did he mean by Christian perfection?** His statements support both gradual growth and a decisive moment, and his heirs have debated what the doctrine implies, for example whether it means freedom from sin.[^ndt-davie]
 4. **How far did Methodism change society?** Claims that it prepared Britain for industrial life, or averted revolution, are debated and hard to prove.
 5. **Was his government of the movement necessary discipline or authoritarian control?** The evidence supports elements of both judgments.
 
@@ -99,6 +99,8 @@ Historians and the churches agree that Wesley's preaching and organization creat
 
 - Maddox, Randy L., and Jason E. Vickers, eds. *The Cambridge Companion to John Wesley*. Cambridge: Cambridge University Press, 2010.
 - Stevens, Abel. *History of the Methodist Episcopal Church in the United States of America*, vol. 2. New York, 1864.
+- MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
 **Theology**
 
@@ -123,3 +125,5 @@ Historians and the churches agree that Wesley's preaching and organization creat
 [^wesley-hymns-1739]: Wesley, John, and Charles Wesley. [*Hymns and Sacred Poems*](https://quod.lib.umich.edu/e/ecco/K034809.000.0001.001). London, 1739.
 [^stevens-mec2]: Stevens, Abel. [*History of the Methodist Episcopal Church in the United States of America*](https://archive.org/details/methepisc02stev), vol. 2. New York, 1864.
 [^methodist-uk-slavery]: Methodist Church of Great Britain. [Wesley, Wilberforce and the battle against slavery](https://www.methodist.org.uk/for-churches/resources/articles/wesley-wilberforce-and-the-battle-against-slavery/).
+[^macculloch-history]: MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.

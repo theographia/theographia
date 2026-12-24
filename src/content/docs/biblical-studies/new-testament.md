@@ -53,7 +53,7 @@ Christian traditions hold that the books were written under the Spirit's inspira
 
 ### Major themes
 
-- **Jesus Christ.** The New Testament presents Jesus as the Messiah, the Son of God, and Lord, who died and rose again for the [salvation](/systematic-theology/salvation-soteriology/) of the world. Later doctrine of the [person of Christ](/systematic-theology/christology/) is built on this witness.
+- **Jesus Christ.** The New Testament presents Jesus as the Messiah, the Son of God, and Lord,[^brown-nt] who died and rose again for the [salvation](/systematic-theology/salvation-soteriology/) of the world. Later doctrine of the [person of Christ](/systematic-theology/christology/) is built on this witness.
 - **The kingdom of God.** The Gospels present the announcement of God's reign as central to Jesus's message.
 - **Salvation, [grace](/systematic-theology/grace/), and faith.** The letters, especially those of Paul, speak of salvation as God's gift and of the response of faith.
 - **The [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) and the church.** Acts and the letters describe the Spirit's work in the community of believers, and the nature of the church as the body of Christ.

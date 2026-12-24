@@ -44,7 +44,7 @@ His language resembles that of the [Gospel of John](/biblical-studies/gospel-of-
 
 ### Martyrdom and the imitation of Christ
 
-Ignatius understood his coming death as a share in Christ's passion and a way of becoming fully a disciple. He asks the Roman Christians not to intervene, and he uses striking images of his own body as grain that must be ground so that it may become pure bread. His language expresses intense desire for martyrdom, and he even says that he will provoke the beasts if they hold back (Romans 5). He presents this death as the completion of his discipleship. Readers may compare Jesus's saying that a grain of wheat must fall into the ground and die:
+Ignatius understood his coming death as a share in Christ's passion and a way of becoming fully a disciple. He asks the Roman Christians not to intervene, and he uses striking images of his own body as grain that must be ground so that it may become pure bread.[^anf1] His language expresses intense desire for martyrdom, and he even says that he will provoke the beasts if they hold back (Romans 5). He presents this death as the completion of his discipleship. Readers may compare Jesus's saying that a grain of wheat must fall into the ground and die:
 
 "Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit" (John 12:24, BSB). Ignatius expects to be thrown to wild beasts in Rome, and he writes that he is "the wheat of God, and let me be ground by the teeth of the wild beasts, that I may be found the pure bread of Christ" (Romans 4).[^anf1]
 

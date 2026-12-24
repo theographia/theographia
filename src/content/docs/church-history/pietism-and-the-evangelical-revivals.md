@@ -18,7 +18,7 @@ This article describes the German movement, the [Moravians](https://en.wikipedia
 
 The word "Pietist" began as a nickname.[^odcc] Pietists did not form one church, and they did not agree on everything. Most of them were Lutherans who stayed in their own churches. The theologians [Roger Olson](https://en.wikipedia.org/wiki/Roger_E._Olson "Roger Olson on Wikipedia") and Christian Collins Winn list ten marks of the movement. The first is that Pietists accepted orthodox Protestant doctrine. Others that stand out are these:[^olson-pietism]
 
-- **New birth.** A Christian is not only someone who has been baptized and accepts the right teaching. [God](/systematic-theology/doctrine-of-god/) must change a person from within. Pietists spoke of conversion and regeneration as something that can be known and felt.
+- **New birth.** A Christian is not only someone who has been baptized and accepts the right teaching. [God](/systematic-theology/doctrine-of-god/) must change a person from within.[^olson-pietism] Pietists spoke of conversion and regeneration as something that can be known and felt.
 - **Holy living.** Real faith shows itself in love of neighbor and in changed habits.
 - **Love of [the Bible](/systematic-theology/scripture-and-its-authority/).** Scripture is read for life with God, alone and in groups, and not only to prove doctrine.
 - **The priesthood of all believers.** Laypeople as well as clergy are to teach, encourage and pray for one another.
@@ -66,7 +66,7 @@ According to the historian [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/D
 
 In 1739 Wesley followed his friend [George Whitefield](/historical-figures-and-councils/george-whitefield/) in preaching in the open air. Large crowds came, many of them working people whom the parish system hardly reached. Wesley gathered his converts into societies, sent out traveling preachers, and gave them the hymns of his brother Charles, some nine thousand in all.[^macculloch-history] He later broke with the Moravians, but he had learned much from them.[^macculloch-history]
 
-The revival was not one body. Whitefield was a [Calvinist](/denominations-and-traditions/reformed-christianity/) who believed in [predestination](/systematic-theology/election-and-predestination/), and Wesley, who rejected it, held that grace is offered to all. Many other evangelical clergy never left their parishes.[^macculloch-history] After Wesley's death [Methodism](/denominations-and-traditions/wesleyan-and-methodist-traditions/) became a separate church, while an evangelical party remained in the Church of England.[^macculloch-history][^odcc]
+The revival was not one body. Whitefield was a [Calvinist](/denominations-and-traditions/reformed-christianity/) who believed in [predestination](/systematic-theology/election-and-predestination/), and Wesley, who rejected it, held that grace is offered to all. Many other evangelical clergy never left their parishes.[^macculloch-history] After Wesley's death [Methodism](/denominations-and-traditions/wesleyan-and-methodist-traditions/) became a separate church, while an evangelical party remained in the [Church of England](https://en.wikipedia.org/wiki/Church_of_England "Church of England on Wikipedia").[^macculloch-history][^odcc]
 
 ### The Great Awakening in America
 

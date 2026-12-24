@@ -38,7 +38,7 @@ He also explained what Christians believed. He compared Christian teachings with
 
 ### The Word in everyone
 
-Greek thinkers used the term *Logos*, "word" or "reason," for the power that orders the world. The [Gospel of John](/biblical-studies/gospel-of-john/) calls Christ the Word. Justin joined the two. Every person, he taught, has a share in the Word, like a seed. So whatever is true in [Plato](https://en.wikipedia.org/wiki/Plato "Plato on Wikipedia") or the [Stoics](https://en.wikipedia.org/wiki/Stoicism "Stoics on Wikipedia") comes from Christ:
+Greek thinkers used the term *Logos*, "word" or "reason," for the power that orders the world. The [Gospel of John](/biblical-studies/gospel-of-john/) calls Christ the Word. Justin joined the two. Every person, he taught, has a share in the Word, like a seed.[^justin-apology2] So whatever is true in [Plato](https://en.wikipedia.org/wiki/Plato "Plato on Wikipedia") or the [Stoics](https://en.wikipedia.org/wiki/Stoicism "Stoics on Wikipedia") comes from Christ:
 
 "Whatever things were rightly said among all men, are the property of us Christians."[^justin-apology2]
 
@@ -66,7 +66,7 @@ Of the food he says that it is not "common bread and common drink" but the flesh
 
 Justin was born at Flavia Neapolis, now [Nablus](https://en.wikipedia.org/wiki/Nablus "Nablus on Wikipedia"), near the site of ancient [Shechem](https://en.wikipedia.org/wiki/Shechem "Shechem on Wikipedia"). The region was [Samaria](https://en.wikipedia.org/wiki/Samaria "Samaria on Wikipedia"), but his family were pagans.[^odcc] He became a Christian about 130. He taught at Ephesus and then in Rome, where he opened a school. Tatian, who later made a harmony of the [four Gospels](/biblical-studies/the-four-gospels/), was one of his pupils.[^odcc]
 
-At that time being a Christian could be a crime in itself. Emperors did not usually hunt Christians down, but those who were accused and refused to sacrifice to the gods could be killed.
+At that time being a Christian could be a crime in itself. Emperors did not usually hunt Christians down, but those who were accused and refused to sacrifice to the gods could be killed.[^odcc]
 
 ### Mary and Eve
 
