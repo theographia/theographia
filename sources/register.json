@@ -9345,5 +9345,55 @@
 		"year": "2022",
 		"isbn": "9780830829187",
 		"note": "The catalog shortens the title and names the parent publisher; the title page has 1-2 Corinthians and IVP Academic. Trans. David R. Maxwell, ed. Joel C. Elowsky (Ancient Christian Texts). In Jonathan's Google Drive library; the translator's introduction read. Read 2026-12-24."
+	},
+	{
+		"id": "angell-dandelion-handbook",
+		"kind": "book",
+		"who": "Angell, Stephen W., and Pink Dandelion, eds.",
+		"title": "The Oxford Handbook of Quaker Studies",
+		"publisher": "Oxford University Press",
+		"year": "2013",
+		"isbn": "9780199608676",
+		"note": "PDF supplied by Jonathan. Chapters by Moore, Allen, Hamm, Spencer, Angell, Birkel, Johns, Cazden and Valentine read in part. Read 2026-12-24."
+	},
+	{
+		"id": "hamm-quakers-america",
+		"kind": "book",
+		"who": "Hamm, Thomas D.",
+		"title": "The Quakers in America",
+		"publisher": "Columbia University Press",
+		"year": "2003",
+		"isbn": "9780231123624",
+		"note": "PDF supplied by Jonathan. Chapters 2 to 5 read in part. Read 2026-12-24."
+	},
+	{
+		"id": "dandelion-vsi",
+		"kind": "book",
+		"who": "Dandelion, Pink",
+		"title": "The Quakers: A Very Short Introduction",
+		"publisher": "Oxford University Press",
+		"year": "2008",
+		"isbn": "9780199206797",
+		"note": "Epub supplied by Jonathan; read in part. Read 2026-12-24."
+	},
+	{
+		"id": "steere-quaker",
+		"kind": "book",
+		"who": "Steere, Douglas V., ed.",
+		"title": "Quaker Spirituality: Selected Writings",
+		"publisher": "Paulist Press",
+		"year": "1984",
+		"isbn": "9780809125104",
+		"note": "PDF supplied by Jonathan. Passage from Woolman's Journal read. Read 2026-12-24."
+	},
+	{
+		"id": "angell-dandelion-early",
+		"kind": "book",
+		"who": "Angell, Stephen W., and Pink Dandelion, eds.",
+		"title": "Early Quakers and Their Theological Thought: 1647-1723",
+		"publisher": "Cambridge University Press",
+		"year": "2015",
+		"isbn": "9781316355084",
+		"note": "PDF supplied by Jonathan. The number is that of the electronic edition, because the catalog misnames the publisher of the hardback read (9781107050525). Introduction and Gwyn's chapter on Fox and others read in part. Read 2026-12-24."
 	}
 ]
