@@ -20,7 +20,7 @@ Genesis introduces him as Abram, from [Ur of the Chaldeans](https://en.wikipedia
 >
 > Genesis 12:2-3 (BSB)
 
-He goes to [Canaan](https://en.wikipedia.org/wiki/Canaan "Canaan on Wikipedia") with his wife Sarai and his nephew [Lot](https://en.wikipedia.org/wiki/Lot_%28biblical_person%29 "Lot on Wikipedia"). The promise is soon in danger. There is a famine, and in [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") he passes off his wife as his sister. He and Lot part, and Abram later rescues him in a war among kings (Genesis 12-14).
+He goes to [Canaan](https://en.wikipedia.org/wiki/Canaan "Canaan on Wikipedia") with his wife Sarai and his nephew [Lot](https://en.wikipedia.org/wiki/Lot_%28biblical_person%29 "Lot on Wikipedia"). The promise is soon in danger. There is a famine, and in [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") he passes off his wife as his sister. He and Lot part, and Abram later rescues him in a war among kings (Genesis 12-14).[^longman-genesis]
 
 The last line of the promise has been read in two ways. Many Christians, following [Paul](/historical-figures-and-councils/paul-the-apostle/), take it to mean that all nations will receive a blessing through Abraham. The medieval Jewish commentator Rashi took it to mean that people will use his name when they bless one another. Other Jewish teachers came closer to the first reading.[^levenson-abraham]
 
@@ -32,15 +32,15 @@ God makes a covenant with Abram twice. In Genesis 15 God promises him descendant
 
 Sarah has no children. She gives Abraham her Egyptian slave [Hagar](https://en.wikipedia.org/wiki/Hagar "Hagar on Wikipedia"), who bears [Ishmael](https://en.wikipedia.org/wiki/Ishmael "Ishmael on Wikipedia"). Sarah treats her harshly, and Hagar runs away, but God meets her in the desert and speaks to her. When Sarah is about ninety, three visitors come to Abraham's tent and promise her a son. She laughs. The story is a theophany, an appearance of God, since one of the three speaks as the LORD. The child is named [Isaac](https://en.wikipedia.org/wiki/Isaac "Isaac on Wikipedia"), from the word for laughter (Genesis 16-21).
 
-Sarah then has Hagar and Ishmael sent away. Abraham is troubled, and God tells him that Ishmael too will become a nation. The covenant itself will pass through Isaac. God hears the boy crying in the desert and saves him and his mother.
+Sarah then has Hagar and Ishmael sent away. Abraham is troubled, and God tells him that Ishmael too will become a nation. The covenant itself will pass through Isaac.[^levenson-abraham] God hears the boy crying in the desert and saves him and his mother.
 
 ### The friend who argues
 
-Before God judges the city of [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah "Sodom on Wikipedia"), he tells Abraham. Abraham pleads for the city, and asks whether God would destroy the good along with the wicked. "Will not the Judge of all the earth do what is right?" (Genesis 18:25, BSB). God agrees to spare the city if only ten good people can be found there. Ten are not found. His plea is the first long intercession in [the Bible](/systematic-theology/scripture-and-its-authority/).
+Before God judges the city of [Sodom](https://en.wikipedia.org/wiki/Sodom_and_Gomorrah "Sodom on Wikipedia"), he tells Abraham. Abraham pleads for the city, and asks whether God would destroy the good along with the wicked. "Will not the Judge of all the earth do what is right?" (Genesis 18:25, BSB). God agrees to spare the city if only ten good people can be found there. Ten are not found. Longman compares him here with [Moses](/historical-figures-and-councils/moses/), [Samuel](https://en.wikipedia.org/wiki/Samuel "Samuel on Wikipedia"), and [Jeremiah](https://en.wikipedia.org/wiki/Jeremiah "Jeremiah on Wikipedia"), who also prayed on behalf of others.[^longman-genesis]
 
 ### The binding of Isaac
 
-The hardest story in his life is in Genesis 22. God tests Abraham by telling him to offer Isaac as a sacrifice. Abraham obeys without a word of protest. As he raises the knife, an angel stops him: "Do not lay a hand on the boy" (Genesis 22:12, BSB). He sees a ram caught in a bush and offers it instead. Jews call the story the *Akedah*, "the binding."
+The hardest story in his life is in Genesis 22. God tests Abraham by telling him to offer Isaac as a sacrifice. Abraham obeys without a word of protest. As he raises the knife, an angel stops him: "Do not lay a hand on the boy" (Genesis 22:12, BSB). He sees a ram caught in a bush and offers it instead. Jews call the story the *Akedah*, "the binding."[^levenson-abraham]
 
 Readers have long wrestled with it.
 
@@ -57,7 +57,7 @@ When Sarah dies, Abraham buys a cave at [Machpelah](https://en.wikipedia.org/wik
 
 ### Did Abraham live?
 
-Nothing outside the Bible from his own time mentions him.[^levenson-abraham]
+Nothing outside [the Bible](/systematic-theology/scripture-and-its-authority/) from his own time mentions him.[^levenson-abraham]
 
 - **Earlier confidence.** In the middle of the twentieth century many American scholars dated him to about 2000 to 1500 BC. They thought that names and customs in Genesis matched records from that age.[^levenson-abraham]
 - **Doubt.** In the 1970s [Thomas Thompson](https://en.wikipedia.org/wiki/Thomas_L._Thompson "Thomas Thompson on Wikipedia") and [John Van Seters](https://en.wikipedia.org/wiki/John_Van_Seters "John Van Seters on Wikipedia") argued that the parallels were weak and that such customs lasted for many centuries.[^longman-genesis][^levenson-abraham] Many scholars now think that the stories reached their present form long after the time that they describe. They do not think that the historical Abraham can be recovered.[^levenson-abraham]
@@ -67,13 +67,13 @@ Traditional Jews, Christians, and Muslims accept him as a real person on the aut
 
 ### Abraham in Judaism
 
-Later Jewish writers filled out the story, much of it in midrash, the retelling and explaining of Scripture. They made him the founder of monotheism. They told how the young Abraham worked out that there is only one God, smashed his father's idols, and faced death for his faith. None of this is in Genesis.[^levenson-abraham] The rabbis said that he kept the whole [Torah](/biblical-studies/pentateuch-torah/) before it was given to [Moses](/historical-figures-and-councils/moses/). To this day Jews pray to "the God of Abraham, the God of Isaac, and the God of Jacob," and people who convert to [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia") are called children of Abraham.[^levenson-abraham]
+Later Jewish writers filled out the story, much of it in midrash, the retelling and explaining of Scripture. They made him the founder of monotheism. They told how the young Abraham worked out that there is only one God, smashed his father's idols, and faced death for his faith. None of this is in Genesis.[^levenson-abraham] The rabbis said that he kept the whole [Torah](/biblical-studies/pentateuch-torah/) before it was given to Moses. To this day Jews pray to "the God of Abraham, the God of Isaac, and the God of Jacob," and people who convert to [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia") are called children of Abraham.[^levenson-abraham]
 
 ### Abraham in Christianity
 
 The [New Testament](/biblical-studies/new-testament/) opens by calling Jesus "the son of Abraham" (Matthew 1:1).
 
-Paul made Abraham central to his case that Gentiles could belong to God's people without circumcision. Abraham was counted righteous for his faith, Paul pointed out, before he was circumcised (Romans 4). All who trust in Christ are therefore his family:
+Paul made Abraham central to his case that Gentiles could belong to God's people without circumcision. Abraham was counted righteous for his faith, Paul pointed out, before he was circumcised (Romans 4).[^levenson-abraham] All who trust in Christ are therefore his family:
 
 > And if you belong to Christ, then you are Abraham’s seed and heirs according to the promise.
 >

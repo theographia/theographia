@@ -34,7 +34,7 @@ Greek-speaking Christians called Mary *Theotokos*, often translated "Mother of G
 
 ### Virgin birth and perpetual virginity
 
-Matthew and Luke both teach that Jesus was conceived without a human father. This is what Christians mean by the virgin birth, and it is a separate claim from the one that follows.
+Matthew and Luke both teach that Jesus was conceived without a human father.[^brown-nt] This is what Christians mean by the virgin birth, and it is a separate claim from the one that follows.
 
 Many Christians came to teach also that Mary remained a virgin all her life. The idea first appears in the *Protevangelium of James*, a second-century story that is not in the Bible.[^odcc][^bibleodyssey-mary] It names her parents as Joachim and Anna and makes Joseph an old man who already has sons.[^protevangelium-james] This would explain the "brothers" of Jesus in the [Gospels](/biblical-studies/the-four-gospels/) as Joseph's children from an earlier marriage. About 383 a writer named [Helvidius](https://en.wikipedia.org/wiki/Helvidius "Helvidius on Wikipedia") argued that the brothers and sisters were Mary's own later children, and [Jerome](/historical-figures-and-councils/jerome/) wrote a sharp reply.[^jerome-helvidius] From the fifth century on, the lifelong virginity of Mary was accepted by orthodox writers in [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia").[^odcc] [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/Diarmaid_MacCulloch "Diarmaid MacCulloch on Wikipedia") thinks that such explanations of the Gospel verses are strained.[^macculloch-history]
 
@@ -99,14 +99,14 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 
 ### What the churches teach
 
-- **Catholics** hold four dogmas about Mary: that she is Mother of God, that she was always a virgin, that she was conceived without original sin, and that she was assumed into heaven. They ask for her prayers.
-- **Eastern Orthodox** Christians honor her as Theotokos and ever-virgin, and ask for her prayers. They keep the Dormition and do not accept the Immaculate Conception.
+- **Catholics** hold four dogmas about Mary: that she is Mother of God, that she was always a virgin,[^lumen-gentium] that she was conceived without original sin,[^ineffabilis-deus] and that she was assumed into heaven.[^munificentissimus-deus] They ask for her prayers.
+- **Eastern Orthodox** Christians honor her as Theotokos and ever-virgin, and ask for her prayers. They keep the Dormition. Most reject the Immaculate Conception, though their church has made no formal ruling on it.[^ware-orthodox]
 - **Protestants** mostly affirm the virgin birth and honor her as an example of faith. They do not hold the later dogmas, and most do not pray to her. An evangelical dictionary accepts *Theotokos* as a defense of the incarnation, but calls the other Marian doctrines a classic example of the bad development of doctrine.[^ndt-davie]
 
 ### Questions still debated
 
-1. **Can history confirm the virgin birth?** Matthew and Luke tell different stories but agree on this point. Historians cannot test a miracle directly. Many Christians accept it on the authority of Scripture, and some scholars explain it as a way of expressing belief about who Jesus was.
-2. **Who were the brothers of Jesus?** They have been taken as Mary's younger children, as Joseph's children from an earlier marriage, or, as Jerome argued, as cousins.
+1. **Can history confirm the virgin birth?** Matthew and Luke tell different stories but agree on this point.[^brown-nt] Historians cannot test a miracle directly. Many Christians accept it on the authority of Scripture, and some scholars explain it as a way of expressing belief about who Jesus was.
+2. **Who were the brothers of Jesus?** They have been taken as Mary's younger children, as Joseph's children from an earlier marriage, or, as Jerome argued, as cousins.[^odcc]
 3. **How does doctrine grow?** Catholics see the later dogmas as the unfolding of what was already believed. Many Protestants see them as additions to Scripture. The dispute about Mary is therefore also a dispute about Scripture, tradition, and the authority of the church.
 
 ## Related Articles
@@ -132,6 +132,7 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 - McGuckin, John Anthony. *The Eastern Orthodox Church: A New History*. New Haven: Yale University Press, 2020.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Shoemaker, Stephen J. [Mary, the Mother of Jesus](https://www.bibleodyssey.org/articles/mary-the-mother-of-jesus/). Bible Odyssey, Society of Biblical Literature.
+- Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
 
 **Early texts and church documents**
 
@@ -169,3 +170,4 @@ Mary is honored in the [Qur'an](https://en.wikipedia.org/wiki/Quran "Qur'an on W
 [^rodwell-koran]: Rodwell, J. M., trans. [*The Koran*](https://www.gutenberg.org/cache/epub/3434/pg3434.txt). 1861. Project Gutenberg. Suras 4 and 19.
 [^bennett-quran]: Bennett, Matthew Aaron. *The Qur'an and the Christian*. Grand Rapids: Kregel Academic, 2022.
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Virgin."
+[^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.

@@ -43,9 +43,9 @@ In this he followed [Augustine](/historical-figures-and-councils/augustine-of-hi
 Anselm wanted a single argument that would need nothing outside itself.[^anselm-proslogium] On the usual reading it runs roughly like this.[^anselm-proslogium][^sep-anselm]
 
 1. We believe that God is something than which nothing greater can be thought.
-2. Even the fool of Psalm 14, who says that there is no God, understands these words. So such a being exists at least in his mind.
+2. Even the fool of Psalm 14, who says that there is no God, understands these words. So such a being exists at least in his mind.[^anselm-proslogium]
 3. But to exist in reality is greater than to exist in the mind alone.
-4. If this being existed only in the mind, we could think of something greater, namely the same being existing in reality. That is a contradiction.
+4. If this being existed only in the mind, we could think of something greater, namely the same being existing in reality. That is a contradiction.[^anselm-proslogium]
 5. So it exists both in the mind and in reality.
 
 In the next chapter he goes further. This being cannot even be thought not to exist.[^anselm-proslogium]
@@ -62,10 +62,10 @@ Critics of [Christianity](/church-history/history-of-christianity/), [Jews](http
 
 He first turned away from an old explanation, in which the devil had gained rights over sinners and God had to deal with him justly. Boso argues in the dialogue that the devil never had any such right, for he and the human race both belong to God.[^anselm-cur-deus-homo] Anselm's own reasoning has these steps.[^anselm-cur-deus-homo][^mcgrath-historical-theology]
 
-- To [sin](/systematic-theology/sin/) is to fail to give God what is owed to him, which is a will obedient to his. Sin takes away God's honor.
-- God cannot simply overlook this without leaving the world in disorder. There must be either punishment or *satisfaction*, a payment that makes good the wrong.
-- Human beings owe the payment but cannot make it, because everything they have is already owed to God. Only God is able to make it.
-- So the one who makes it must be both God and man. Christ, who had no sin and did not have to die, freely gave his life, and its worth outweighs all sins.
+- To [sin](/systematic-theology/sin/) is to fail to give God what is owed to him, which is a will obedient to his. Sin takes away God's honor.[^anselm-cur-deus-homo]
+- God cannot simply overlook this without leaving the world in disorder. There must be either punishment or *satisfaction*, a payment that makes good the wrong.[^anselm-cur-deus-homo]
+- Human beings owe the payment but cannot make it, because everything they have is already owed to God. Only God is able to make it.[^anselm-cur-deus-homo]
+- So the one who makes it must be both God and man. Christ, who had no sin and did not have to die, freely gave his life, and its worth outweighs all sins.[^anselm-cur-deus-homo]
 
 Where did Anselm find the idea of satisfaction? Some have pointed to Germanic law or to the feudal lord's concern for his honor. [Alister McGrath](https://en.wikipedia.org/wiki/Alister_McGrath "Alister McGrath on Wikipedia") reports that most scholars look to the church's practice of penance, in which a sinner performed some act to make amends.[^mcgrath-historical-theology] Williams warns against pressing the picture of a debt or of a lord's honor too far. Anselm's [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") verb for "owe" also means "ought," and to honor God, for him, is simply to will what God wills.[^williams-anselm-vsi]
 

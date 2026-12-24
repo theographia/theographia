@@ -24,7 +24,7 @@ Historians divide Christian history into periods, and the divisions are convenie
 - **The Reformation and early modern period** (sixteenth and seventeenth centuries): the [Protestant](/denominations-and-traditions/protestant-christianity/) and [Catholic](/denominations-and-traditions/catholic-church-catholicism/) reforms, the wars of religion, and early overseas missions.[^macculloch-history]
 - **The modern period** (eighteenth century to the present): the Enlightenment, revivals, the modern missionary movement, secularization in parts of the world (the decline of religion's role in public life), ecumenical efforts (efforts to bring divided churches closer together), and the growth of Christianity outside Europe and [North America](https://en.wikipedia.org/wiki/North_America "North America on Wikipedia").[^macculloch-history]
 
-Some historians prefer to avoid a single line of "progress" or "decline" and to write instead about many Christianities that developed in different places at the same time. That emphasis is useful for understanding the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), Ethiopian Christianity, and other communities that are often left out of accounts centered on [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") and [Western Europe](https://en.wikipedia.org/wiki/Western_Europe "Western Europe on Wikipedia").
+Some historians prefer to write about several Christianities that developed in different places at the same time. [Diarmaid MacCulloch](https://en.wikipedia.org/wiki/Diarmaid_MacCulloch "Diarmaid MacCulloch on Wikipedia"), for example, follows three separate strands, Eastern, Latin, and [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia"), after the early centuries.[^macculloch-history] That emphasis is useful for understanding the [Church of the East](/denominations-and-traditions/church-of-the-east-tradition/), Ethiopian Christianity, and other communities that are often left out of accounts centered on [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia") and [Western Europe](https://en.wikipedia.org/wiki/Western_Europe "Western Europe on Wikipedia").
 
 ### How the story is told
 
@@ -44,7 +44,7 @@ Several questions run through the whole history.
 
 ### Disputed questions
 
-1. **How should the Reformation be judged?** Protestant accounts often stress the recovery of the apostolic message, Catholic accounts stress the continuity of teaching and succession and the break in unity, and many historians now speak of several reformations, Catholic reform among them.
+1. **How should the Reformation be judged?** Protestant accounts often stress the recovery of the apostolic message, Catholic accounts stress the continuity of teaching and succession and the break in unity, and historians such as Diarmaid MacCulloch now write of many Reformations, some of them directed by the pope.[^macculloch-reformation]
 2. **When did the Eastern and Western churches separate?** The separation is often dated by a mutual excommunication in 1054, but it developed over a long period through disputes over papal authority, the wording of the creed, and other matters.[^macculloch-history]
 3. **How extensive was persecution in the early centuries?** Christians were sometimes persecuted by local action and at times by imperial order, and historians debate the extent and frequency of persecution.[^chc1]
 4. **Did Constantine's conversion help or harm the church?** Many Christians have seen his support as a gain for the church, while others, [Anabaptists](/denominations-and-traditions/anabaptist-traditions/) prominent among them, see the alliance of church and empire that followed as a decline. Historians also debate how to understand his own faith and motives.[^chc1][^macculloch-history]
@@ -64,7 +64,7 @@ The same book reports that the name "Christian" first arose in the Syrian city o
 >
 > Acts 11:26 (BSB)
 
-The apostle [Paul's letters](/biblical-studies/pauline-letters/), among the earliest Christian writings that survive, show congregations in cities of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") and the questions that faced them, including how gentiles were to be included alongside Jewish believers. The relationship between the early Christian movement and [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"), and the process by which the two came to be distinct religions, is a subject of continuing scholarly discussion.
+The apostle [Paul's letters](/biblical-studies/pauline-letters/), among the earliest Christian writings that survive,[^brown-nt] show congregations in cities of the eastern [Mediterranean](https://en.wikipedia.org/wiki/Mediterranean_Sea "Mediterranean on Wikipedia") and the questions that faced them, including how gentiles were to be included alongside Jewish believers. The relationship between the early Christian movement and [Judaism](https://en.wikipedia.org/wiki/Judaism "Judaism on Wikipedia"), and the process by which the two came to be distinct religions, is a subject of continuing scholarly discussion.[^chc1]
 
 **The second and third centuries.** Christian communities grew in the cities of the Roman Empire and beyond. Writers known as the apostolic fathers and apologists wrote to instruct churches and to answer objections. Teachers such as [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) argued against rival interpretations of the faith, and the churches developed shared statements of belief, forms of worship, and structures of leadership, in which bishops had a growing role. Christians were sometimes persecuted, in some regions and periods by local action and at times by imperial order. The extent and frequency of persecution are debated.[^chc1][^macculloch-history]
 
@@ -114,6 +114,8 @@ There is broad agreement on many of the main turning points of the story, from t
 - Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. Vol. 1 of *The Cambridge History of Christianity*. Cambridge: Cambridge University Press, 2006.
 - Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge: Cambridge University Press, 2007.
 - Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
+- MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490–1700*. London: Allen Lane, 2003.
+- Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 
 **Doctrine and creeds**
 
@@ -138,3 +140,5 @@ There is broad agreement on many of the main turning points of the story, from t
 [^chc1]: Mitchell, Margaret M., and Frances M. Young, eds. *Origins to Constantine*. The Cambridge History of Christianity, vol. 1. Cambridge University Press, 2006.
 [^chc2]: Casiday, Augustine, and Frederick W. Norris, eds. *Constantine to c. 600*. The Cambridge History of Christianity, vol. 2. Cambridge University Press, 2007.
 [^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.
+[^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490–1700*. London: Allen Lane, 2003.
+[^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.

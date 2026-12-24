@@ -10597,6 +10597,7 @@
  "Jonathan": {
   "title": "Jonathan (1 Samuel)",
   "priority": 1,
+  "before": "of his brothers $",
   "checked": "2026-12-23"
  },
  "Michal": {
