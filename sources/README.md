@@ -294,6 +294,14 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | rusch-trinitarian | Rusch, William G., ed. and trans. | *The Trinitarian Controversy* | Fortress Press | 1980 | 9780800614102 | In Jonathan's Calibre library; the introduction on Arius, Antioch and Nicaea read 2026-12-23. |
 | gallagher-seventy | Gallagher, Edmon L. | *The Translation of the Seventy: History, Reception, and Contemporary Use of the Septuagint* | Abilene Christian University Press | 2021 | 9781684261710 | In Jonathan's Calibre library; parts of the preface, chapters 1, 3, 4 and 10, and the epilogue read 2026-12-23. |
 | nets | Pietersma, Albert, and Benjamin G. Wright, eds. | *A New English Translation of the Septuagint* | Oxford University Press | 2007 | 9780195289756 | In Jonathan's Calibre library; part of the preface, 'To the Reader of NETS', read 2026-12-23. |
+| louth-eusebius | Eusebius of Caesarea | *The History of the Church from Christ to Constantine* | Penguin | 1989 | 9780140445350 | In Jonathan's Calibre library (epub). Andrew Louth's introduction read nearly in full. Read 2026-12-23. |
+| maier-eusebius | Eusebius of Caesarea | *Eusebius: The Church History* | Kregel Publications | 2012 | 9780825494888 | In Jonathan's Calibre library (epub). Paul L. Maier's commentary read in part. Read 2026-12-23. The file's own details give 2011; the year here follows the catalog record. |
+| provan-history | Provan, Iain; Long, V. Philips; Longman, Tremper, III | *A Biblical History of Israel* | Westminster John Knox Press | 2015 | 9780664239138 | In Jonathan's Calibre library (epub). Second edition. Chapter on the early monarchy and parts of chapter 3 read. Read 2026-12-23. |
+| long-samuel | Long, V. Philips | *1 and 2 Samuel: An Introduction and Commentary* | InterVarsity Press | 2020 | 9780830848096 | In Jonathan's Calibre library (epub). Comments on 1 Samuel 13:14 and 2 Samuel 7, 11, 16 and 21:19 read. Read 2026-12-23. |
+| baldwin-samuel | Baldwin, Joyce G. | *1 and 2 Samuel: An Introduction and Commentary* | IVP Academic | 2008 | 9780830842087 | In Jonathan's Calibre library (epub). Ebook of the 1988 commentary. Comment on 1 Samuel 15 read in part. Read 2026-12-23. First published 1988; reprinted in this format 2008. |
+| tsumura-2samuel | Tsumura, David Toshio | *The Second Book of Samuel* | Eerdmans | 2019 | 9780802870964 | In Jonathan's Calibre library (epub). Comment on 2 Samuel 7 read in part. Read 2026-12-23. |
+| carr-resilience | Carr, David M. | *Holy Resilience: The Bible's Traumatic Origins* | Yale University Press | 2014 | 9780300210248 | In Jonathan's Calibre library (epub). Chapter 1 read in part. Read 2026-12-23. |
+| alter-hebrew-bible | Alter, Robert | *The Hebrew Bible: A Translation with Commentary* | W. W. Norton & Company | 2018 | 9780393292497 | In Jonathan's Calibre library (epub). Introduction to Samuel and notes on 2 Samuel 11 and 21:19 read. The copyright page gives 2019. Read 2026-12-23. |
 
 ## Online texts and documents
 
@@ -940,3 +948,9 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | irenaeus-haer-3-11 | Irenaeus of Lyons | Against Heresies, book 3, chapter 11 (New Advent) | https://www.newadvent.org/fathers/0103311.htm | Read in part. Read 2026-12-23. |
 | irenaeus-haer-3-13 | Irenaeus of Lyons | Against Heresies, book 3, chapter 13 (New Advent) | https://www.newadvent.org/fathers/0103313.htm | Read in part. Read 2026-12-23. |
 | tertullian-marcion2 | Tertullian | Against Marcion, book 2 (New Advent) | https://www.newadvent.org/fathers/03122.htm | Read in part. Read 2026-12-23. |
+| eusebius-ch-1-1 | Eusebius of Caesarea | Church History, book 1, chapter 1 (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iii.vi.i.html | Read. Read 2026-12-23. |
+| eusebius-ch-3-25 | Eusebius of Caesarea | Church History, book 3, chapter 25 (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html | Read with its notes. Read 2026-12-23. |
+| eusebius-ch-8-2 | Eusebius of Caesarea | Church History, book 8, chapter 2, with notes (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iii.xiii.iii.html | Read, with the note on Gibbon. The page prints the word useful as usefull. Read 2026-12-23. |
+| eusebius-constantine-1-28 | Eusebius of Caesarea | Life of Constantine, book 1, chapter 28 (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iv.vi.i.xxviii.html | Read. Read 2026-12-23. |
+| eusebius-constantine-4-36 | Eusebius of Caesarea | Life of Constantine, book 4, chapter 36: letter of Constantine to Eusebius (Christian Classics Ethereal Library) | https://ccel.org/ccel/schaff/npnf201.iv.vi.iv.xxxvi.html | Read. Read 2026-12-23. |
+| quran-38 | The Quran | The Quran, sura 38, verses 21-26 (The Clear Quran, trans. Mustafa Khattab; Quran.com) | https://quran.com/38/21-26 | Read. Read 2026-12-23. |

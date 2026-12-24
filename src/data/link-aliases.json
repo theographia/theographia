@@ -523,7 +523,9 @@
    "divine-omniscience-and-foreknowledge",
    "biblical-studies-scope-and-methods",
    "dead-sea-scrolls",
-   "marcion-and-the-canon-controversy"
+   "marcion-and-the-canon-controversy",
+   "david",
+   "eusebius-of-caesarea"
   ]
  ],
  "Psalms": [
@@ -562,5 +564,16 @@
  "Marcion of Sinope": "/church-history/marcion-and-the-canon-controversy/",
  "Marcionism": "/church-history/marcion-and-the-canon-controversy/",
  "Marcionites": "/church-history/marcion-and-the-canon-controversy/",
- "Marcionite": "/church-history/marcion-and-the-canon-controversy/"
+ "Marcionite": "/church-history/marcion-and-the-canon-controversy/",
+ "Eusebius": [
+  "/historical-figures-and-councils/eusebius-of-caesarea/",
+  "\\s+of (?!Caesarea)"
+ ],
+ "Eusebius of Caesarea": "/historical-figures-and-councils/eusebius-of-caesarea/",
+ "King David": "/historical-figures-and-councils/david/",
+ "David": [
+  "/historical-figures-and-councils/david/",
+  "\\s+[A-Z]|\\s+(?:du|ben|bar|de|van|von)\\b",
+  "(?:[A-Z][a-z]+|[A-Z]\\.|[Cc]ity of|[Ss]tar of|Treasury of) $"
+ ]
 }

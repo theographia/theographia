@@ -8457,5 +8457,139 @@
 		"year": "2007",
 		"isbn": "9780195289756",
 		"note": "In Jonathan's Calibre library; part of the preface, 'To the Reader of NETS', read 2026-12-23."
+	},
+	{
+		"id": "eusebius-ch-1-1",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History, book 1, chapter 1 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iii.vi.i.html",
+		"expect": "the first to enter upon the subject",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-ch-3-25",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History, book 3, chapter 25 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iii.viii.xxv.html",
+		"expect": "The Divine Scriptures that are accepted",
+		"note": "Read with its notes. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-ch-8-2",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Church History, book 8, chapter 2, with notes (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iii.xiii.iii.html",
+		"expect": "first to ourselves and afterwards to posterity",
+		"note": "Read, with the note on Gibbon. The page prints the word useful as usefull. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-constantine-1-28",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Life of Constantine, book 1, chapter 28 (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iv.vi.i.xxviii.html",
+		"expect": "a cross of light in the heavens",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "eusebius-constantine-4-36",
+		"kind": "online",
+		"who": "Eusebius of Caesarea",
+		"title": "Life of Constantine, book 4, chapter 36: letter of Constantine to Eusebius (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf201.iv.vi.iv.xxxvi.html",
+		"expect": "fifty copies of the sacred Scriptures",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "quran-38",
+		"kind": "online",
+		"who": "The Quran",
+		"title": "The Quran, sura 38, verses 21-26 (The Clear Quran, trans. Mustafa Khattab; Quran.com)",
+		"url": "https://quran.com/38/21-26",
+		"expect": "David realized that We had tested him",
+		"note": "Read. Read 2026-12-23."
+	},
+	{
+		"id": "louth-eusebius",
+		"kind": "book",
+		"who": "Eusebius of Caesarea",
+		"title": "The History of the Church from Christ to Constantine",
+		"publisher": "Penguin",
+		"year": "1989",
+		"isbn": "9780140445350",
+		"note": "In Jonathan's Calibre library (epub). Andrew Louth's introduction read nearly in full. Read 2026-12-23."
+	},
+	{
+		"id": "maier-eusebius",
+		"kind": "book",
+		"who": "Eusebius of Caesarea",
+		"title": "Eusebius: The Church History",
+		"publisher": "Kregel Publications",
+		"year": "2012",
+		"isbn": "9780825494888",
+		"note": "In Jonathan's Calibre library (epub). Paul L. Maier's commentary read in part. Read 2026-12-23. The file's own details give 2011; the year here follows the catalog record."
+	},
+	{
+		"id": "provan-history",
+		"kind": "book",
+		"who": "Provan, Iain; Long, V. Philips; Longman, Tremper, III",
+		"title": "A Biblical History of Israel",
+		"publisher": "Westminster John Knox Press",
+		"year": "2015",
+		"isbn": "9780664239138",
+		"note": "In Jonathan's Calibre library (epub). Second edition. Chapter on the early monarchy and parts of chapter 3 read. Read 2026-12-23."
+	},
+	{
+		"id": "long-samuel",
+		"kind": "book",
+		"who": "Long, V. Philips",
+		"title": "1 and 2 Samuel: An Introduction and Commentary",
+		"publisher": "InterVarsity Press",
+		"year": "2020",
+		"isbn": "9780830848096",
+		"note": "In Jonathan's Calibre library (epub). Comments on 1 Samuel 13:14 and 2 Samuel 7, 11, 16 and 21:19 read. Read 2026-12-23."
+	},
+	{
+		"id": "baldwin-samuel",
+		"kind": "book",
+		"who": "Baldwin, Joyce G.",
+		"title": "1 and 2 Samuel: An Introduction and Commentary",
+		"publisher": "IVP Academic",
+		"year": "2008",
+		"isbn": "9780830842087",
+		"note": "In Jonathan's Calibre library (epub). Ebook of the 1988 commentary. Comment on 1 Samuel 15 read in part. Read 2026-12-23. First published 1988; reprinted in this format 2008."
+	},
+	{
+		"id": "tsumura-2samuel",
+		"kind": "book",
+		"who": "Tsumura, David Toshio",
+		"title": "The Second Book of Samuel",
+		"publisher": "Eerdmans",
+		"year": "2019",
+		"isbn": "9780802870964",
+		"note": "In Jonathan's Calibre library (epub). Comment on 2 Samuel 7 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "carr-resilience",
+		"kind": "book",
+		"who": "Carr, David M.",
+		"title": "Holy Resilience: The Bible's Traumatic Origins",
+		"publisher": "Yale University Press",
+		"year": "2014",
+		"isbn": "9780300210248",
+		"note": "In Jonathan's Calibre library (epub). Chapter 1 read in part. Read 2026-12-23."
+	},
+	{
+		"id": "alter-hebrew-bible",
+		"kind": "book",
+		"who": "Alter, Robert",
+		"title": "The Hebrew Bible: A Translation with Commentary",
+		"publisher": "W. W. Norton & Company",
+		"year": "2018",
+		"isbn": "9780393292497",
+		"note": "In Jonathan's Calibre library (epub). Introduction to Samuel and notes on 2 Samuel 11 and 21:19 read. The copyright page gives 2019. Read 2026-12-23."
 	}
 ]

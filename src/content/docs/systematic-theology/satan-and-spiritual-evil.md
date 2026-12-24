@@ -19,7 +19,7 @@ Four passages use *satan* of a heavenly being.[^ddd]
 - **Numbers 22.** The angel of the LORD blocks the road of the prophet [Balaam](https://en.wikipedia.org/wiki/Balaam "Balaam on Wikipedia") "as a satan," that is, as an opponent. Here the adversary is God's own servant.
 - **Job 1-2.** Among the "sons of God" who gather before the LORD is one called "the satan." He questions whether [Job](https://en.wikipedia.org/wiki/Book_of_Job "Job on Wikipedia") serves God for nothing, and he receives permission to test him.
 - **Zechariah 3.** The satan stands ready to accuse [Joshua the high priest](https://en.wikipedia.org/wiki/Joshua_the_High_Priest "Joshua the high priest on Wikipedia"), and the LORD rebukes him.
-- **1 Chronicles 21:1.** A satan moves King [David](https://en.wikipedia.org/wiki/David "David on Wikipedia") to count the people. The older account in 2 Samuel 24 says that the anger of the LORD moved him.
+- **1 Chronicles 21:1.** A satan moves King [David](/historical-figures-and-councils/david/) to count the people. The older account in 2 Samuel 24 says that the anger of the LORD moved him.
 
 In Job and [Zechariah](https://en.wikipedia.org/wiki/Book_of_Zechariah "Zechariah on Wikipedia") the Hebrew has the word "the" before *satan*. Hebrew does not put "the" before a personal name, so most scholars think that these passages describe a role, something like "the Accuser."[^ddd][^walton-demons] English Bibles usually print "Satan" all the same. The verse in [Chronicles](https://en.wikipedia.org/wiki/Books_of_Chronicles "Chronicles on Wikipedia") has no "the," and many take it as the first use of the name. Others doubt it.[^ddd]
 

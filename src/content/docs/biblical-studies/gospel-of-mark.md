@@ -96,7 +96,7 @@ In the two oldest great copies of the Bible, both from the fourth century, the b
 >
 > Mark 16:8 (BSB)
 
-Most later copies go on for twelve more verses, in which the risen Jesus appears and sends out his followers. [Eusebius](https://en.wikipedia.org/wiki/Eusebius "Eusebius on Wikipedia") and [Jerome](/historical-figures-and-councils/jerome/) knew that most of the Greek copies they had seen did not include them. The style is also unlike the rest of the book. Nearly all scholars therefore think that another writer added them at an early date.[^edwards-mark] A shorter ending is found in a few copies.
+Most later copies go on for twelve more verses, in which the risen Jesus appears and sends out his followers. [Eusebius](/historical-figures-and-councils/eusebius-of-caesarea/) and [Jerome](/historical-figures-and-councils/jerome/) knew that most of the Greek copies they had seen did not include them. The style is also unlike the rest of the book. Nearly all scholars therefore think that another writer added them at an early date.[^edwards-mark] A shorter ending is found in a few copies.
 
 Did Mark mean to stop at 16:8? Edwards reports that most recent interpreters think so, but he doubts it himself, and suggests that the original ending may have been lost.[^edwards-mark] Those who think the ending is deliberate say that it leaves readers to carry on the story themselves. The [Catholic Church](/denominations-and-traditions/catholic-church-catholicism/) receives the longer ending as Scripture whoever wrote it.[^cathen-mark] Many [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) and [Protestant](/denominations-and-traditions/protestant-christianity/) Christians do the same. Most modern Bibles print it with a note.
 

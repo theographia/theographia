@@ -9482,5 +9482,192 @@
 		"match": [
 			"Temple Scroll"
 		]
+	},
+	{
+		"term": "Pamphilus",
+		"definition": "A priest and scholar of Caesarea who kept the library of Origen, corrected copies of the Bible, and taught Eusebius. He was put to death as a martyr in 310.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Pamphilus"
+		]
+	},
+	{
+		"term": "Great Persecution",
+		"definition": "The last and widest Roman attack on the church, begun by the Emperor Diocletian in 303. Churches were torn down and Scriptures burned, and many Christians were jailed or killed.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Great Persecution"
+		]
+	},
+	{
+		"term": "Onomasticon",
+		"definition": "A list of names with notes. The best known in Christian history is the list of biblical places made by Eusebius.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Onomasticon"
+		]
+	},
+	{
+		"term": "Davidic covenant",
+		"definition": "God's promise to David, given through the prophet Nathan, that his family and his throne would last forever (2 Samuel 7).",
+		"article": "David",
+		"match": [
+			"Davidic covenant",
+			"Davidic Covenant"
+		]
+	},
+	{
+		"term": "House of David",
+		"definition": "The family of kings descended from David. The phrase appears in the Bible and, on the usual reading, on a stone of the ninth century BC found at Tel Dan.",
+		"article": "David",
+		"match": [
+			"house of David",
+			"House of David"
+		]
+	},
+	{
+		"term": "Bathsheba",
+		"definition": "The wife of Uriah, a soldier of King David. David slept with her and had her husband killed. She later became the mother of King Solomon.",
+		"article": "David",
+		"match": [
+			"Bathsheba"
+		]
+	},
+	{
+		"term": "Nathan",
+		"definition": "A prophet at David's court. He brought David the promise of a lasting royal line, and later accused him over Bathsheba and Uriah.",
+		"article": "David",
+		"match": [
+			"Nathan"
+		]
+	},
+	{
+		"term": "Goliath",
+		"definition": "The giant Philistine warrior whom the young David killed with a sling and a stone (1 Samuel 17).",
+		"article": "David",
+		"match": [
+			"Goliath"
+		]
+	},
+	{
+		"term": "Son of David",
+		"definition": "A title for the expected Messiah as heir of King David. The New Testament uses it for Jesus.",
+		"article": "David",
+		"match": [
+			"Son of David"
+		]
+	},
+	{
+		"term": "Ark of the covenant",
+		"definition": "The gold-covered chest that held the tablets of the law. For Israel it was the sign that God was present. David brought it to Jerusalem.",
+		"article": "David",
+		"match": [
+			"ark of the covenant",
+			"Ark of the Covenant"
+		]
+	},
+	{
+		"term": "Philistines",
+		"definition": "A people of the southern coast of Canaan who were often at war with Israel in the time of Saul and David.",
+		"article": "David",
+		"match": [
+			"Philistines",
+			"Philistine"
+		]
+	},
+	{
+		"term": "Tel Dan inscription",
+		"definition": "Pieces of a stone monument of the ninth century BC found in northern Israel. It is usually read as naming a king of the \"house of David.\"",
+		"article": "David",
+		"match": [
+			"Tel Dan"
+		]
+	},
+	{
+		"term": "Uriah the Hittite",
+		"definition": "A loyal soldier of King David and the husband of Bathsheba. David arranged for him to die in battle.",
+		"article": "David",
+		"match": [
+			"Uriah"
+		]
+	},
+	{
+		"term": "Absalom",
+		"definition": "A son of King David who killed his brother Amnon and later led a revolt against his father.",
+		"article": "David",
+		"match": [
+			"Absalom"
+		]
+	},
+	{
+		"term": "Saul (king)",
+		"definition": "The first king of Israel. He came to see David as a rival and hunted him. He died in battle against the Philistines.",
+		"article": "David",
+		"match": [
+			"King Saul"
+		]
+	},
+	{
+		"term": "Psalm heading",
+		"definition": "The short note at the start of many psalms. It may name a person, a tune, or an occasion.",
+		"article": "Book of Psalms",
+		"match": [
+			"most of these headings",
+			"psalm heading",
+			"psalm headings"
+		]
+	},
+	{
+		"term": "Jebusites",
+		"definition": "The people who held Jerusalem before David captured it.",
+		"article": "David",
+		"match": [
+			"Jebusites"
+		]
+	},
+	{
+		"term": "Royal apology",
+		"definition": "A kind of ancient writing that defends a king against charges, especially a king who gained the throne in a doubtful way.",
+		"article": "David",
+		"match": [
+			"royal defense",
+			"royal apology"
+		]
+	},
+	{
+		"term": "Canon tables",
+		"definition": "A system of numbered lists, made by Eusebius, that lets a reader find parallel passages in the four Gospels.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Gospel tables",
+			"canon tables",
+			"Canon Tables"
+		]
+	},
+	{
+		"term": "Disputed books",
+		"definition": "Books that some churches accepted as Scripture and others doubted. Eusebius put James, Jude, 2 Peter, and 2 and 3 John in this group.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Disputed, but known",
+			"disputed books",
+			"antilegomena"
+		]
+	},
+	{
+		"term": "Life of Constantine",
+		"definition": "A work by Eusebius in praise of the Emperor Constantine. It is the source of the story of the cross of light in the sky.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Life of Constantine"
+		]
+	},
+	{
+		"term": "Father of Church History",
+		"definition": "A title given to Eusebius of Caesarea, because no one before him had tried to write a full history of the church.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Father of Church History"
+		]
 	}
 ]

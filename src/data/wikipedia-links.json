@@ -2837,7 +2837,8 @@
   "checked": "2026-12-22",
   "by_article": {
    "septuagint-greek-old-testament": "Book of Jeremiah",
-   "dead-sea-scrolls": "Book of Jeremiah"
+   "dead-sea-scrolls": "Book of Jeremiah",
+   "david": ""
   }
  },
  "Jerome": {
@@ -4922,7 +4923,8 @@
   "before": "(?:the|of|by|to|and the) $",
   "checked": "2026-12-22",
   "by_article": {
-   "ignatius-of-antioch": ""
+   "ignatius-of-antioch": "",
+   "eusebius-of-caesarea": ""
   }
  },
  "Rome": {
@@ -7825,7 +7827,8 @@
    "global-christianity": "",
    "john-knox": "",
    "gospel-of-matthew": "",
-   "jerome": ""
+   "jerome": "",
+   "eusebius-of-caesarea": ""
   },
   "checked": "2026-12-23"
  },
@@ -10555,6 +10558,126 @@
  },
  "Thomas Williams": {
   "title": "Thomas Williams (philosopher)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Uriah": {
+  "title": "Uriah the Hittite",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Absalom": {
+  "title": "Absalom",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Adonijah": {
+  "title": "Adonijah",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Amnon": {
+  "title": "Amnon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tamar": {
+  "title": "Tamar (daughter of David)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jonathan": {
+  "title": "Jonathan (1 Samuel)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Michal": {
+  "title": "Michal",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jesse": {
+  "title": "Jesse (biblical figure)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Jebusites": {
+  "title": "Jebusites",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Philistines": {
+  "title": "Philistines",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Tel Dan": {
+  "title": "Dan (ancient city)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Eilat Mazar": {
+  "title": "Eilat Mazar",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Baruch Halpern": {
+  "title": "Baruch Halpern",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Iain Provan": {
+  "title": "Iain Provan",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "David Carr": {
+  "title": "David M. Carr",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Elhanan": {
+  "title": "Elhanan, son of Jaare-oregim",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Hegesippus": {
+  "title": "Hegesippus (chronicler)",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Melito of Sardis": {
+  "title": "Melito of Sardis",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Dionysius of Alexandria": {
+  "title": "Dionysius of Alexandria",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Edward Gibbon": {
+  "title": "Edward Gibbon",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Paul Maier": {
+  "title": "Paul L. Maier",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Shepherd of Hermas": {
+  "title": "The Shepherd of Hermas",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Letter of Barnabas": {
+  "title": "Epistle of Barnabas",
+  "priority": 1,
+  "checked": "2026-12-23"
+ },
+ "Acts of Paul": {
+  "title": "Acts of Paul",
   "priority": 1,
   "checked": "2026-12-23"
  }

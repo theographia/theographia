@@ -14,7 +14,7 @@ This article describes his life, his work on the Bible, his theology, and the lo
 
 ### Life
 
-**Alexandria.** Most of what is known about Origen comes from [Eusebius](https://en.wikipedia.org/wiki/Eusebius "Eusebius on Wikipedia"), a later bishop of Caesarea who admired him.[^macculloch-history] He was born into a Christian home, probably in Alexandria. His father, Leonides, was killed in the persecution of 202.[^odcc] Origen supported the family by teaching, and at seventeen or eighteen he was put in charge of instructing people who were preparing for [baptism](/systematic-theology/sacraments-and-ordinances/).[^ndt-davie][^eusebius-ch6] He lived in deliberate poverty, with little food or sleep.[^odcc]
+**Alexandria.** Most of what is known about Origen comes from [Eusebius](/historical-figures-and-councils/eusebius-of-caesarea/), a later bishop of Caesarea who admired him.[^macculloch-history] He was born into a Christian home, probably in Alexandria. His father, Leonides, was killed in the persecution of 202.[^odcc] Origen supported the family by teaching, and at seventeen or eighteen he was put in charge of instructing people who were preparing for [baptism](/systematic-theology/sacraments-and-ordinances/).[^ndt-davie][^eusebius-ch6] He lived in deliberate poverty, with little food or sleep.[^odcc]
 
 Eusebius also reports that Origen castrated himself, taking too literally the saying in Matthew 19:12 about those who make themselves eunuchs for the sake of the kingdom.[^eusebius-ch6]
 

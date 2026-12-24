@@ -46,7 +46,7 @@ Micah sums up what is asked in a verse that is often quoted:
 
 **Judgment and the day of the LORD.** The prophets warn that God will judge his people, through invasion, defeat, and exile. The phrase "the day of the LORD" refers to a decisive act of God, which Amos warns will be a day of darkness and not of light for those who expect it to bring them only good.
 
-**Hope, the remnant, and restoration.** The prophets also look beyond judgment. They speak of a remnant who will survive, of a return from exile, of a renewed city and land, of a coming ruler from the line of [David](https://en.wikipedia.org/wiki/David "David on Wikipedia"), and of a time of peace for the nations. Isaiah's vision of the nations coming to the mountain of the LORD includes the promise:
+**Hope, the remnant, and restoration.** The prophets also look beyond judgment. They speak of a remnant who will survive, of a return from exile, of a renewed city and land, of a coming ruler from the line of [David](/historical-figures-and-councils/david/), and of a time of peace for the nations. Isaiah's vision of the nations coming to the mountain of the LORD includes the promise:
 
 > Then He will judge between the nations and arbitrate for many peoples. They will beat their swords into plowshares and their spears into pruning hooks. Nation will no longer take up the sword against nation, nor train anymore for war.
 >
