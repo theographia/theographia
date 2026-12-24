@@ -32,7 +32,7 @@ A third text, Acts 3:21, speaks of "the restoration of all things." Several rest
 
 The word describes a family of ideas and not a single doctrine. Three questions help to distinguish the groups.
 
-- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of [baptism](/systematic-theology/sacraments-and-ordinances/), the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Some speak of a complete "apostasy" in which the true church disappeared, and others of a gradual corruption in which faithful believers remained.
+- **What was lost?** Some movements say that the church lost its correct teaching or practices, such as the form of [baptism](/systematic-theology/sacraments-and-ordinances/), the manner of worship, or the pattern of church government. Others say that it lost divine authority, prophets, or the gifts of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). Some speak of a complete "apostasy" in which the true church disappeared,[^talmage-great-apostasy] and others of a gradual corruption in which faithful believers remained.
 - **What is the standard?** Some groups hold that the standard is the New Testament, read as a pattern for the church. Others hold that the original church can be restored only by new [revelation](/systematic-theology/revelation/) and new authority.
 - **How is it restored?** Some seek to reform existing churches, some to unite divided churches in a common return to [Scripture](/systematic-theology/scripture-and-its-authority/), and some to establish a new church understood as the restored original.
 
@@ -55,7 +55,7 @@ The movement stressed several themes: the Bible as the sole authority, with the 
 
 The movement sought the unity of Christians, but it divided. In the later nineteenth and the twentieth century, disputes over missionary societies, over the use of instruments in worship, and over the interpretation of Scripture and the church's organization, together with the strains of the [Civil War](https://en.wikipedia.org/wiki/American_Civil_War "Civil War on Wikipedia") era, led to three streams that are usually named separately today:[^hughes-reviving][^olson-handbook]
 
-- the **Churches of Christ**, which are a cappella in worship and generally hold that practices should be supported by a command, an approved example, or a necessary inference from the New Testament;
+- the **Churches of Christ**, which are traditionally a cappella in worship and generally hold that practices should be supported by a command, an approved example, or a necessary inference from the New Testament;[^hughes-reviving]
 - the **Christian Churches and Churches of Christ**, which are independent congregations that use instruments and are more open to cooperation in missions;
 - the **Christian Church (Disciples of Christ)**, which held its first national convention in 1849, was restructured as a denomination in 1968, and has been active in the ecumenical movement (the effort to bring the churches closer together).[^olson-handbook]
 
