@@ -26,7 +26,7 @@ He had two sets of enemies. One was the [Melitians](https://en.wikipedia.org/wik
 
 Emperors sent him away or drove him out five times:[^anatolios-athanasius]
 
-1. **335-337, under [Constantine](https://en.wikipedia.org/wiki/Constantine_the_Great "Constantine on Wikipedia").** A council at Tyre heard charges of violence against him. One was that he had arranged the murder of a bishop named Arsenius, who had in fact been found alive. The council removed him from office, and Constantine exiled him to [Trier](https://en.wikipedia.org/wiki/Trier "Trier on Wikipedia") in [Gaul](https://en.wikipedia.org/wiki/Gaul "Gaul on Wikipedia").
+1. **335-337, under [Constantine](/church-history/constantine-and-the-constantinian-turn/).** A council at Tyre heard charges of violence against him. One was that he had arranged the murder of a bishop named Arsenius, who had in fact been found alive. The council removed him from office, and Constantine exiled him to [Trier](https://en.wikipedia.org/wiki/Trier "Trier on Wikipedia") in [Gaul](https://en.wikipedia.org/wiki/Gaul "Gaul on Wikipedia").
 2. **339-346, under [Constantius II](https://en.wikipedia.org/wiki/Constantius_II "Constantius II on Wikipedia").** A rival bishop was installed by force. Athanasius went to [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), where [Pope Julius](https://en.wikipedia.org/wiki/Pope_Julius_I "Pope Julius on Wikipedia") and a council supported him.
 3. **356-362, under Constantius II.** He hid among the monks of the desert and wrote more than half of his surviving works.
 4. **362-363, under the [Emperor Julian](https://en.wikipedia.org/wiki/Julian_%28emperor%29 "Emperor Julian on Wikipedia"),** who had given up [Christianity](/church-history/history-of-christianity/).

@@ -766,7 +766,7 @@
 	{
 		"term": "Nestorianism",
 		"definition": "A label for the view, attributed to Nestorius, that Christ is two persons. The Church of the East rejects the label and the Council of Ephesus (431) condemned Nestorius.",
-		"article": "Council of Ephesus (431)",
+		"article": "Nestorius",
 		"varies": true
 	},
 	{
@@ -797,7 +797,7 @@
 	{
 		"term": "Pelagianism",
 		"definition": "The teaching, attributed by Augustine to Pelagius, that people can choose the good without grace. The church condemned it. Scholars debate what Pelagius himself taught.",
-		"article": "Augustine of Hippo",
+		"article": "Pelagius",
 		"varies": true
 	},
 	{
@@ -3459,7 +3459,7 @@
 	{
 		"term": "Pelagius",
 		"definition": "A British teacher of the ascetic life, active in Rome (about AD 354-420 or later), whose teaching on human ability and grace was opposed by Augustine and condemned by the church.",
-		"article": "Augustine of Hippo",
+		"article": "Pelagius",
 		"match": [
 			"Pelagius"
 		]
@@ -5423,7 +5423,7 @@
 	{
 		"term": "Caelestius",
 		"definition": "A follower of Pelagius in the early fifth century whose teachings on original sin and infant baptism were condemned at Carthage in 411 and 418.",
-		"article": "Augustine of Hippo",
+		"article": "Pelagius",
 		"match": [
 			"Caelestius"
 		]
@@ -5431,7 +5431,7 @@
 	{
 		"term": "Julian of Eclanum",
 		"definition": "Italian bishop (c. 386-c. 455) and the most able defender of Pelagian teaching, who debated Augustine over grace, original sin and marriage.",
-		"article": "Augustine of Hippo",
+		"article": "Pelagius",
 		"match": [
 			"Julian of Eclanum"
 		]
@@ -9603,7 +9603,7 @@
 	},
 	{
 		"term": "Saul (king)",
-		"definition": "The first king of Israel. He came to see David as a rival and hunted him. He died in battle against the Philistines.",
+		"definition": "The first king of Israel. He came to see David as a rival and hunted him. He took his own life during a lost battle against the Philistines.",
 		"article": "David",
 		"match": [
 			"King Saul"
@@ -9670,6 +9670,224 @@
 		"article": "Eusebius of Caesarea",
 		"match": [
 			"Father of Church History"
+		]
+	},
+	{
+		"term": "Nestorius",
+		"definition": "Bishop of Constantinople from 428 to 431. He objected to calling Mary Theotokos and was deposed by the Council of Ephesus. Scholars dispute whether he held the error named after him.",
+		"article": "Nestorius",
+		"match": [
+			"Nestorius"
+		]
+	},
+	{
+		"term": "Christotokos",
+		"definition": "Greek for \"the one who gave birth to Christ.\" Nestorius preferred this title of Mary to Theotokos.",
+		"article": "Nestorius",
+		"match": [
+			"Christotokos"
+		]
+	},
+	{
+		"term": "Prosopon",
+		"definition": "A Greek word for a face, a role, or the outward form of a person. Nestorius used it to say how Christ is one.",
+		"article": "Nestorius",
+		"match": [
+			"prosopon"
+		]
+	},
+	{
+		"term": "Antiochene school",
+		"definition": "The tradition of Bible study and theology linked with Antioch. It stressed the plain sense of Scripture and the full humanity of Christ.",
+		"article": "Nestorius",
+		"match": [
+			"Antiochene school",
+			"Antiochenes",
+			"Antiochene"
+		]
+	},
+	{
+		"term": "Bazaar of Heracleides",
+		"definition": "The long defense that Nestorius wrote in exile. It survives only in Syriac and became known to scholars in the late nineteenth century.",
+		"article": "Nestorius",
+		"match": [
+			"Bazaar of Heracleides",
+			"Book of Heracleides"
+		]
+	},
+	{
+		"term": "Apollinaris",
+		"definition": "A fourth-century bishop of Laodicea who taught that in Christ the divine Word took the place of a human mind. The church rejected this view.",
+		"article": "Nestorius",
+		"match": [
+			"Apollinaris"
+		]
+	},
+	{
+		"term": "Demetrias",
+		"definition": "A young woman of a noble Roman family who chose a life of virginity. Pelagius wrote her a famous letter about 413.",
+		"article": "Pelagius",
+		"match": [
+			"Demetrias"
+		]
+	},
+	{
+		"term": "Second Council of Orange",
+		"definition": "A council held in southern Gaul in 529. It taught that even the first step of faith is a gift of grace, and it rejected the idea that God predestines anyone to evil.",
+		"article": "Pelagius",
+		"match": [
+			"Second Council of Orange"
+		]
+	},
+	{
+		"term": "Constantinian turn",
+		"definition": "The change by which Christianity went from a persecuted faith to a favored one in the Roman Empire. It began under Constantine and went on after him.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Constantinian turn"
+		]
+	},
+	{
+		"term": "Edict of Milan",
+		"definition": "The name given to the agreement of Constantine and Licinius in 313 to allow freedom of worship and return church property. The surviving text is a letter that Licinius sent to governors.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Edict of Milan"
+		]
+	},
+	{
+		"term": "Milvian Bridge",
+		"definition": "A bridge just north of Rome where Constantine defeated his rival Maxentius in October 312. He credited the victory to the Christian God.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Milvian Bridge"
+		]
+	},
+	{
+		"term": "Chi-rho",
+		"definition": "A sign made from the first two letters of \"Christ\" in Greek. Constantine used it as a badge for his army.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"chi-rho",
+			"Chi-Rho"
+		]
+	},
+	{
+		"term": "Donation of Constantine",
+		"definition": "A forged document of the eighth or ninth century. It claims that Constantine gave the pope rule over Rome and the West.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Donation of Constantine"
+		]
+	},
+	{
+		"term": "City of God",
+		"definition": "A long book by Augustine, written after the sack of Rome in 410. It tells history as the story of two cities, one ruled by love of God and one by love of self.",
+		"article": "Augustine of Hippo",
+		"match": [
+			"City of God"
+		]
+	},
+	{
+		"term": "Achish",
+		"definition": "The Philistine king of Gath with whom David took shelter when Saul was hunting him.",
+		"article": "David",
+		"match": [
+			"Achish"
+		]
+	},
+	{
+		"term": "Tetrarchy",
+		"definition": "The system set up by the Emperor Diocletian in 293, in which four men shared the rule of the Roman Empire.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Tetrarchy"
+		]
+	},
+	{
+		"term": "Imperial cult",
+		"definition": "The honors and sacrifices offered to Roman emperors as to gods. Early Christians refused to take part.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"cult of the emperor",
+			"imperial cult",
+			"emperor worship"
+		]
+	},
+	{
+		"term": "Novatians",
+		"definition": "Followers of Novatian of Rome, who broke with the wider church in the third century. They would not take back Christians who had denied their faith under persecution.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Novatians",
+			"Novatian"
+		]
+	},
+	{
+		"term": "Montanists",
+		"definition": "Followers of a movement that began in Asia Minor in the second century. They stressed new prophecy and strict living.",
+		"article": "Constantine and the Constantinian Turn",
+		"match": [
+			"Montanists",
+			"Montanist"
+		]
+	},
+	{
+		"term": "Marcionites",
+		"definition": "Followers of Marcion, a second-century teacher who rejected the Old Testament and its God.",
+		"article": "Marcion and the Canon Controversy",
+		"match": [
+			"Marcionites",
+			"Marcionite"
+		]
+	},
+	{
+		"term": "Synapheia",
+		"definition": "A Greek word for joining or conjunction. Nestorius used it for the way the divine and the human are linked in Christ.",
+		"article": "Nestorius",
+		"match": [
+			"synapheia"
+		]
+	},
+	{
+		"term": "Formula of Union",
+		"definition": "The agreement of 433 between Cyril of Alexandria and John of Antioch. It accepted the title Theotokos and spoke of a union of two natures in Christ.",
+		"article": "Nestorius",
+		"match": [
+			"Formula of Union",
+			"Formula of Reunion"
+		]
+	},
+	{
+		"term": "Gath",
+		"definition": "One of the five chief cities of the Philistines and the home of Goliath.",
+		"article": "David",
+		"match": [
+			"Gath"
+		]
+	},
+	{
+		"term": "Ledavid",
+		"definition": "A Hebrew phrase in the headings of many psalms. It is usually translated \"of David,\" but its exact sense is debated.",
+		"article": "David",
+		"match": [
+			"ledavid"
+		]
+	},
+	{
+		"term": "Preparation for the Gospel",
+		"definition": "A long work by Eusebius that explains why Christians prefer the Hebrew tradition to the Greek. It preserves many pieces of lost Greek writings.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Preparation for the Gospel"
+		]
+	},
+	{
+		"term": "The Martyrs of Palestine",
+		"definition": "An account by Eusebius of Christians who died in Palestine during the Great Persecution. He had seen part of it himself.",
+		"article": "Eusebius of Caesarea",
+		"match": [
+			"Martyrs of Palestine"
 		]
 	}
 ]
