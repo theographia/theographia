@@ -8875,5 +8875,14 @@
 		"url": "https://www.newadvent.org/fathers/130105.htm",
 		"expect": "unspoken",
 		"note": "Public-domain translation. Chapter 9 read 2026-12-23."
+	},
+	{
+		"id": "wesley-plain-account",
+		"kind": "online",
+		"who": "Wesley, John",
+		"title": "A Plain Account of Christian Perfection (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/wesley/perfection",
+		"expect": "Plain Account",
+		"note": "First published 1766. The passage on sin properly and improperly so called read 2026-12-23 through the Christian Open Library copy of CCEL."
 	}
 ]

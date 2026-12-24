@@ -115,7 +115,7 @@ All the major traditions confess that God sustains the world and guides it towar
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
-- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. See the entries "Theodicy," "Evil," "Impassibility of God and human suffering," "Process theology," and "Open theism/openness theology."
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 
 **Traditions and confessions**
@@ -157,5 +157,5 @@ All the major traditions confess that God sustains the world and guides it towar
 [^maxwell-lisbon]: Maxwell, Kenneth. ["Lisbon 1755: The First 'Modern' Disaster."](https://www.mod-langs.ox.ac.uk/files/windsor/5_maxwell.pdf) University of Oxford, Modern Languages.
 [^sep-divine-providence]: McCann, Hugh J., and Daniel M. Johnson. [Divine Providence](https://plato.stanford.edu/archives/win2022/entries/providence-divine/). *Stanford Encyclopedia of Philosophy*, Winter 2022 Edition.
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
-[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. See the entries "Theodicy," "Evil," "Impassibility of God and human suffering," "Process theology," and "Open theism/openness theology."
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 [^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.

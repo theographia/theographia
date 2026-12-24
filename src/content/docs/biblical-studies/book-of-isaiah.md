@@ -17,8 +17,8 @@ It is the first of the great prophetic books, with sixty-six chapters. It carrie
 Readers divide it in various ways. Most agree on the main joints.[^mcconville-isaiah]
 
 - **Chapters 1-12.** Warnings to Judah and Jerusalem, Isaiah's vision of God, the sign of Immanuel, and hopes for a just king. A song of thanks closes the section.
-- **Chapters 13-27.** Words about other nations, from [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") to [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia"). Chapters 24-27, which some call an early form of apocalyptic writing, look to the whole earth, and to a feast where [God](/systematic-theology/doctrine-of-god/) will "swallow up" death.
-- **Chapters 28-35.** A series of woes on those who trust in Egypt and not in God. The section ends with a desert in flower.
+- **Chapters 13-27.** Words about other nations, from [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") to [Tyre](https://en.wikipedia.org/wiki/Tyre,_Lebanon "Tyre on Wikipedia"). Chapters 24-27, which some call an early form of apocalyptic writing,[^hahn-isaiah] look to the whole earth, and to a feast where [God](/systematic-theology/doctrine-of-god/) will "swallow up" death.
+- **Chapters 28-35.** A series of woes on those who trust in [Egypt](https://en.wikipedia.org/wiki/Egypt "Egypt on Wikipedia") and not in God. The section ends with a desert in flower.
 - **Chapters 36-39.** Stories of King Hezekiah and the [Assyrian](https://en.wikipedia.org/wiki/Assyria "Assyrian on Wikipedia") attack in 701 BC, nearly the same as those in 2 Kings.[^odcc] The last chapter warns that Babylon will one day carry off everything.
 - **Chapters 40-55.** Comfort for exiles in Babylon. God is about to bring them home.
 - **Chapters 56-66.** Words for a community that is back in its land and is troubled and divided. The book closes with new heavens and a new earth.
@@ -35,7 +35,7 @@ Both halves of the book call him "the Holy One of Israel." The title comes about
 
 ### One God and no other
 
-Nowhere does the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) state monotheism more plainly. "I am the LORD, and there is no other; there is no God but Me" (Isaiah 45:5, BSB). The book makes fun of craftsmen who burn half a log to cook dinner and carve a god from the rest (Isaiah 44:9-20). It names [Cyrus](https://en.wikipedia.org/wiki/Cyrus_the_Great "Cyrus on Wikipedia"), a foreign king, as God's chosen tool, though he does not know God (Isaiah 45:1-7).
+Few parts of the [Old Testament](/biblical-studies/old-testament-hebrew-bible/) state monotheism so plainly.[^witherington-isaiah] "I am the LORD, and there is no other; there is no God but Me" (Isaiah 45:5, BSB). The book makes fun of craftsmen who burn half a log to cook dinner and carve a god from the rest (Isaiah 44:9-20). It names [Cyrus](https://en.wikipedia.org/wiki/Cyrus_the_Great "Cyrus on Wikipedia"), a foreign king, as God's chosen tool, though he does not know God (Isaiah 45:1-7).
 
 ### Judgment and comfort
 
@@ -91,7 +91,7 @@ For most of its history the book was taken to be the work of one prophet. Around
 - **The reasons for one author.** The book names no other prophet. The same titles and themes run through it. The New Testament quotes both halves as Isaiah's (John 12:38-41). And the book itself says that God, unlike the idols, tells the future in advance.[^oswalt-isaiah-2]
 - **A long growth.** Since the 1970s many scholars have moved away from the picture of three separate books. This approach grew partly out of redaction criticism. It holds that Isaiah's words were kept, added to, and arranged over centuries by people who wanted the whole to be read together.[^mcconville-isaiah][^oswalt-isaiah-2] [H. G. M. Williamson](https://en.wikipedia.org/wiki/Hugh_G._M._Williamson "H. G. M. Williamson on Wikipedia") describes some of the limits of the three-part division.[^bo-how-many-isaiahs]
 
-Most critical scholars, Jewish and Christian, hold some form of the last view. Many evangelical scholars, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Jewish ones, defend a single author.
+Most modern scholars hold that more than one author was at work.[^hahn-isaiah] Many evangelical scholars, and some [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and Jewish ones, defend a single author.
 
 ### The text
 

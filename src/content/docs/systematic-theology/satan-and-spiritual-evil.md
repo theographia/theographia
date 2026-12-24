@@ -27,7 +27,7 @@ In Job and [Zechariah](https://en.wikipedia.org/wiki/Book_of_Zechariah "Zecharia
 
 ### The serpent
 
-Genesis 3 tells how a serpent led the first woman and man to disobey God. [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") never calls it Satan. That link appears in later writings, and the New Testament makes it plain:
+Genesis 3 tells how a serpent led the first woman and man to disobey God. [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") never calls it Satan.[^heiser-demons][^walton-demons] That link appears in later writings. Most readers find it in the [Book of Revelation](/biblical-studies/book-of-revelation/), though John and Harvey Walton doubt that Revelation means the serpent of Genesis:
 
 > And the great dragon was hurled down — that ancient serpent called the devil and Satan, the deceiver of the whole world. He was hurled to the earth, and his angels with him.
 >
@@ -37,7 +37,7 @@ Most Christians have therefore read the serpent as Satan. Heiser argues that the
 
 ### Lucifer and the fall
 
-Many people know the story of Lucifer, the brightest of the angels, who rebelled out of pride and was thrown out of heaven with a third of the angels. No single passage of the Bible tells it. It was put together from several.
+Many people know the story of Lucifer, the brightest of the angels, who rebelled out of pride and was thrown out of heaven with a third of the angels. No single passage of the Bible tells it.[^heiser-demons] It was put together from several.
 
 - **[Isaiah](/biblical-studies/book-of-isaiah/) 14:12-15** mocks the king of Babylon as a "day star" who has fallen from heaven. The [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") translated the Hebrew word as *lucifer*, "light-bearer," a name for the [morning star](https://en.wikipedia.org/wiki/Venus "morning star on Wikipedia").[^wright-satan]
 - **Ezekiel 28:11-19** mourns the king of [Tyre](https://en.wikipedia.org/wiki/Tyre,_Lebanon "Tyre on Wikipedia") as one who was once perfect in [Eden](https://en.wikipedia.org/wiki/Garden_of_Eden "Eden on Wikipedia").

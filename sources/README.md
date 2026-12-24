@@ -984,3 +984,4 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | je-yezer | Jewish Encyclopedia | Yeẓer ha-Ra (The Jewish Encyclopedia, 1906) | https://www.jewishencyclopedia.com/articles/15083-yezer-ha-ra | Public-domain encyclopedia. Read 2026-12-23. |
 | je-haftarah | Jewish Encyclopedia | Haftarah (The Jewish Encyclopedia, 1906) | https://www.jewishencyclopedia.com/articles/7017-haftarah | Public-domain encyclopedia. Opening read 2026-12-23. |
 | augustine-trinity-5 | Augustine of Hippo | On the Trinity, Book V (New Advent) | https://www.newadvent.org/fathers/130105.htm | Public-domain translation. Chapter 9 read 2026-12-23. |
+| wesley-plain-account | Wesley, John | A Plain Account of Christian Perfection (Christian Classics Ethereal Library) | https://ccel.org/ccel/wesley/perfection | First published 1766. The passage on sin properly and improperly so called read 2026-12-23 through the Christian Open Library copy of CCEL. |
