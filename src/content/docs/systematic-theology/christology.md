@@ -64,7 +64,7 @@ In the first centuries, various proposals were judged to fail to hold together t
 
 ### The councils
 
-- **Nicaea (325)** responded to Arius by affirming that the Son is *homoousios* (of one substance) with the Father.
+- **Nicaea (325)** responded to Arius by affirming that the Son is *homoousios* (of one substance) with the Father.[^kelly-ecd]
 - **Constantinople (381)** reaffirmed Nicaea and rejected Apollinarianism.[^kelly-ecd]
 - **Ephesus (431)** affirmed that [Mary](/historical-figures-and-councils/mary-mother-of-jesus/) can be called *Theotokos*, "God-bearer," a title meant to affirm that the one born of her is truly God, and condemned the teaching attributed to Nestorius.[^kelly-ecd][^percival-councils]
 - **Chalcedon (451)** produced a definition that Christ is one person in two natures, divine and human, which are united without being mixed or changed and without being divided or separated. This definition is accepted by the Catholic, Eastern Orthodox, and most Protestant churches.[^kelly-ecd][^percival-councils]

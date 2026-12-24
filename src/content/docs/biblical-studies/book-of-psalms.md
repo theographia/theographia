@@ -66,7 +66,7 @@ Christians have often pointed to the words of [Jesus](/historical-figures-and-co
 
 ### How old are they?
 
-They were written over many centuries.[^alter-psalms] Some may go back to the first kings, about 1000 BC. [Psalm 137](https://en.wikipedia.org/wiki/Psalm_137 "Psalm 137 on Wikipedia") looks back on the exile in [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") in the sixth century BC, and others were written after the return.
+They were written over many centuries.[^alter-psalms] Some may go back to the first kings, about 1000 BC.[^provan-history] [Psalm 137](https://en.wikipedia.org/wiki/Psalm_137 "Psalm 137 on Wikipedia") looks back on the exile in [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") in the sixth century BC, and others were written after the return.
 
 The book grew from smaller collections. One of them once ended at Psalm 72: "Thus conclude the prayers of David son of Jesse" (Psalm 72:20, BSB). But more psalms with David's name come later. The whole was put together after the exile.[^longman-psalms] The [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/) include more than thirty copies of psalms. In some of them the order after Psalm 90 is different, and extra songs are mixed in. This suggests that the last part of the book was settled late.[^declaisse-psalms]
 
@@ -138,6 +138,7 @@ Whatever their view of the authors, scholars agree that the psalms come from man
 - Goldingay, John. *Psalms, Volume 1: Psalms 1-41*. Baker Commentary on the Old Testament Wisdom and Psalms. Grand Rapids: Baker Academic, 2006.
 - Longman, Tremper, III. *Psalms: An Introduction and Commentary*. Tyndale Old Testament Commentaries. Nottingham: Inter-Varsity Press, 2014.
 - deClaissé-Walford, Nancy, Rolf A. Jacobson, and Beth LaNeel Tanner. *The Book of Psalms*. New International Commentary on the Old Testament. Grand Rapids: Eerdmans, 2014.
+- Provan, Iain, V. Philips Long, and Tremper Longman III. *A Biblical History of Israel*. 2nd ed. Louisville: Westminster John Knox Press, 2015.
 
 **Texts and documents**
 
@@ -157,3 +158,4 @@ Whatever their view of the authors, scholars agree that the psalms come from man
 [^goldingay-psalms]: Goldingay, John. *Psalms, Volume 1: Psalms 1-41*. Baker Commentary on the Old Testament Wisdom and Psalms. Grand Rapids: Baker Academic, 2006.
 [^je-psalms]: Hirsch, Emil G. ["Psalms."](https://jewishencyclopedia.com/articles/12409-psalms) *The Jewish Encyclopedia*, 1906.
 [^benedict-rule]: Benedict of Nursia. [*The Holy Rule of St. Benedict*, chapter 18](https://www.ccel.org/ccel/benedict/rule.xx.html). Christian Classics Ethereal Library.
+[^provan-history]: Provan, Iain, V. Philips Long, and Tremper Longman III. *A Biblical History of Israel*. 2nd ed. Louisville: Westminster John Knox Press, 2015.

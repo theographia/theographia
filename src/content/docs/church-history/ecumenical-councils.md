@@ -73,9 +73,9 @@ Historians study the councils as events as well as statements of doctrine, and t
 
 **The age of the great councils.** After the conversion of Constantine, as described in the planned article on Constantine and the Constantinian Turn, the councils became an instrument of church and empire. The first four councils dealt with the doctrines of the Trinity and of Christ, and the later councils with the interpretation of those decisions and with images.
 
-**The division of [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia").** The growing distance between Greek East and Latin West, the question of the authority of the bishop of Rome, and the addition of the *Filioque* to the creed in the West led to the [Great Schism](https://en.wikipedia.org/wiki/The_Great_Schism_%281054%29 "Great Schism on Wikipedia"), with the mutual excommunications of 1054, which the planned article on The Great Schism of 1054 describes. After that time, the Eastern churches did not take part in the councils of the Latin West, apart from the attempts at reunion at [Lyon](https://en.wikipedia.org/wiki/Lyon "Lyon on Wikipedia") (1274) and Florence (1439).
+**The division of [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia") and [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia").** The growing distance between Greek East and Latin West, the question of the authority of the bishop of Rome, and the addition of the *Filioque* to the creed in the West led to the [Great Schism](https://en.wikipedia.org/wiki/The_Great_Schism_%281054%29 "Great Schism on Wikipedia"), with the mutual excommunications of 1054, which the planned article on The Great Schism of 1054 describes.[^ware-orthodox] After that time, the Eastern churches did not take part in the councils of the Latin West, apart from the attempts at reunion at [Lyon](https://en.wikipedia.org/wiki/Lyon "Lyon on Wikipedia") (1274) and Florence (1439).[^ware-orthodox]
 
-**The Reformation and after.** The Protestant Reformers called for a general council, and the Council of Trent was the Catholic response. The Orthodox churches have held no council that they call ecumenical since the eighth century, though they have held other significant councils. In 2016 a Holy and Great Council of the Orthodox Church met in [Crete](https://en.wikipedia.org/wiki/Crete "Crete on Wikipedia"), and some Orthodox churches did not take part. Catholic and Orthodox churches have also discussed whether the seven early councils can be a basis for reunion.
+**The Reformation and after.** The Protestant Reformers called for a general council, and the Council of Trent was the Catholic response. The Orthodox churches have held no council that they call ecumenical since the eighth century, though they have held other significant councils. In 2016 a Holy and Great Council of the Orthodox Church met in [Crete](https://en.wikipedia.org/wiki/Crete "Crete on Wikipedia"), and some Orthodox churches did not take part.[^denysenko-orthodox] Catholic and Orthodox churches have also discussed whether the seven early councils can be a basis for reunion.
 
 ## Key Scripture References
 
@@ -107,6 +107,7 @@ The churches agree that the early councils produced the statements of faith on w
 - Percival, Henry R., ed. *The Seven Ecumenical Councils of the Undivided Church*. [Christian Classics Ethereal Library](https://ccel.org/ccel/schaff/npnf214.vii.html).
 - Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html). A nineteenth-century work, useful for texts and not for current scholarship.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Denysenko, Nicholas. *Orthodox Christianity: The Basics*. London: Routledge, 2026.
 
 **History**
 
@@ -142,3 +143,4 @@ The churches agree that the early councils produced the statements of faith on w
 [^britannica-eutyches]: Encyclopaedia Britannica. "Eutyches." https://www.britannica.com/topic/Eutyches
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^orthodox-oriental-1990]: Orthodox-Oriental Orthodox Joint Commission. [Second Agreed Statement (1990)](https://www.ecupatria.org/documents/second-agreed-statement-1990/).
+[^denysenko-orthodox]: Denysenko, Nicholas. *Orthodox Christianity: The Basics*. London: Routledge, 2026.

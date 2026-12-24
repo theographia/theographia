@@ -45,7 +45,7 @@ In 313 Constantine met [Licinius](https://en.wikipedia.org/wiki/Licinius "Licini
 
 Constantine wanted one church as well as one empire. When Christians in North Africa split over how to treat clergy who had handed over [Scriptures](/systematic-theology/scripture-and-its-authority/), the stricter party, called the [Donatists](https://en.wikipedia.org/wiki/Donatism "Donatists on Wikipedia"), appealed to him. He sent the case to bishops, then heard it himself in 316, and each time the verdict went against them. He used force, it did not work, and in 321 he gave up.[^odcc]
 
-In 325 he called some 250 bishops to [Nicaea](/church-history/first-council-of-nicaea-325/) to deal with [Arius](/church-history/arian-controversy/). He let them lead the debate, but he had summoned them, and he sent into exile those who would not agree.[^chc1] Later he changed his mind. He called the exiles back, and he banished [Athanasius](/historical-figures-and-councils/athanasius-of-alexandria/) in 336.[^chc1] He also wrote against smaller Christian groups, among them the Novatians, the [Marcionites](/church-history/marcion-and-the-canon-controversy/) and the Montanists. He banned their meetings and took their buildings.[^chc1]
+In 325 he called some 250 bishops to [Nicaea](/church-history/first-council-of-nicaea-325/) to deal with [Arius](/church-history/arian-controversy/). He let them lead the debate, but he had summoned them, and he sent into exile those who would not agree.[^chc1] Later he changed his mind. He called the exiles back, and he banished [Athanasius](/historical-figures-and-councils/athanasius-of-alexandria/) late in 335.[^williams-arius][^chc1] He also wrote against smaller Christian groups, among them the Novatians, the [Marcionites](/church-history/marcion-and-the-canon-controversy/) and the Montanists. He banned their meetings and took their buildings.[^chc1]
 
 Cameron sees here a precedent of great weight. From now on Christian rulers would step into the church's disputes.[^chc1] See [First Council of Nicaea (325)](/church-history/first-council-of-nicaea-325/).
 
@@ -130,6 +130,7 @@ MacCulloch thinks that the long age of "Christendom" may now be ending.[^maccull
 - Sider, Ronald J. "The Anabaptist Perspective." In *Church, State and Public Justice: Five Views*, edited by P. C. Kemeny. Downers Grove, IL: IVP Academic, 2007.
 - Stevenson, J., ed. *A New Eusebius: Documents Illustrating the History of the Church to AD 337*. Revised by W. H. C. Frend. Grand Rapids: Baker Academic, 2012.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
+- Williams, Rowan. *Arius: Heresy and Tradition*. Rev. ed. Eerdmans, 2002.
 
 **Texts and documents**
 
@@ -158,3 +159,4 @@ MacCulloch thinks that the long age of "Christendom" may now be ending.[^maccull
 [^hart-atheist]: Hart, David Bentley. *Atheist Delusions: The Christian Revolution and Its Fashionable Enemies*. New Haven: Yale University Press, 2009.
 [^kemeny-church-state]: Sider, Ronald J. "The Anabaptist Perspective." In *Church, State and Public Justice: Five Views*, edited by P. C. Kemeny. Downers Grove, IL: IVP Academic, 2007.
 [^dignitatis-humanae]: Second Vatican Council. [Dignitatis Humanae (Declaration on Religious Freedom, 7 December 1965)](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html).
+[^williams-arius]: Williams, Rowan. *Arius: Heresy and Tradition*. Rev. ed. Eerdmans, 2002.

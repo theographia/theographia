@@ -6,7 +6,7 @@ id: "THG-0024"
 
 ## Quick Summary
 
-"What indeed has Athens to do with Jerusalem?" asked [Tertullian](/historical-figures-and-councils/tertullian/), a North African Christian writing around the year 200, who blamed the philosophers for the heresies of his day. Yet Christians went on to describe [God](/systematic-theology/doctrine-of-god/) with words taken from the philosophers' vocabulary, and Tertullian himself drew on the [Stoics](https://en.wikipedia.org/wiki/Stoicism "Stoics on Wikipedia"). Philosophical [theology](/systematic-theology/christian-theology/) is the use of philosophical tools, such as the analysis of ideas and the testing of arguments, to clarify and examine Christian teaching. It asks what a doctrine means, whether it hangs together, and what follows from it.
+"What indeed has Athens to do with Jerusalem?" asked [Tertullian](/historical-figures-and-councils/tertullian/), a North African Christian writing around the year 200, who blamed the philosophers for the heresies of his day.[^tertullian-prescription] Yet Christians went on to describe [God](/systematic-theology/doctrine-of-god/) with words taken from the philosophers' vocabulary, and Tertullian himself drew on the [Stoics](https://en.wikipedia.org/wiki/Stoicism "Stoics on Wikipedia"). Philosophical [theology](/systematic-theology/christian-theology/) is the use of philosophical tools, such as the analysis of ideas and the testing of arguments, to clarify and examine Christian teaching. It asks what a doctrine means, whether it hangs together, and what follows from it.
 
 Christians have never fully agreed about how far such work should go. Some see it as faith using the mind that God has given. Others fear that it exchanges the living God for an idea. This article describes what philosophical theology is, the main views of how philosophy and theology are related, some of the doctrines it has worked on, and the criticisms made of it. It builds on [Christian Theology](/systematic-theology/christian-theology/) and is closely related to [Faith and Reason](/apologetics-and-philosophy/faith-and-reason/) and [Natural Theology](/apologetics-and-philosophy/natural-theology/).
 
@@ -117,6 +117,7 @@ Most Christian traditions make some use of philosophy in explaining what they be
 - Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 - Vallicella, William F. [*Divine Simplicity*](https://plato.stanford.edu/archives/spr2026/entries/divine-simplicity/). Stanford Encyclopedia of Philosophy.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
 
 **Catholic and Orthodox works**
 
@@ -141,3 +142,4 @@ Most Christian traditions make some use of philosophy in explaining what they be
 [^schneider-orthodox-philosophy]: Schneider, Christoph, ed. *Theology and Philosophy in Eastern Orthodoxy: Essays on Orthodox Christianity and Contemporary Thought*. Eugene, OR: Pickwick, 2019, introduction.
 [^anselm-proslogium]: Anselm of Canterbury. [*Proslogium*](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp), trans. Sidney Norton Deane, chapter 1. Fordham Internet Medieval Sourcebook.
 [^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
+[^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.

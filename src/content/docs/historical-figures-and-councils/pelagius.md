@@ -63,8 +63,8 @@ The argument drove Augustine further. By the end he taught that God chose, befor
 | About 384–409 | Pelagius teaches in Rome.[^kelly-ecd] |
 | 411 | A council at Carthage condemns Caelestius.[^odcc] |
 | 415 | Pelagius is accused in Palestine and cleared by two meetings of bishops, at Jerusalem and at Diospolis (Lydda).[^odcc] |
-| 416 | Two African councils condemn Pelagius and Caelestius, and Pope Innocent I agrees.[^odcc] |
-| 417 | Innocent dies. The next pope, Zosimus, reopens the case.[^odcc] |
+| 416 | Two African councils condemn Pelagius and Caelestius and write to Pope Innocent I.[^odcc] |
+| 417 | Innocent takes the side of the Africans, and dies in the same year. The next pope, Zosimus, reopens the case.[^odcc] |
 | 418 | The Emperor Honorius bans the two men. A large council meets at Carthage. Zosimus condemns them as well.[^odcc] |
 | 431 | The Council of Ephesus deposes clergy who hold the views of Caelestius.[^ephesus-canons-newadvent] |
 | 529 | The Second Council of Orange rejects Pelagian and "Semi-Pelagian" views in Gaul.[^ndt-davie] |

@@ -4478,7 +4478,7 @@
 		"publisher": "The Teaching Company",
 		"year": "2004",
 		"isbn": "9781565859593",
-		"note": "Course guidebook (24 lecture outlines, timeline, glossary, biographical notes) for The Great Courses lecture series, read as the epub in Jonathan's Calibre library via Drive (id 1SvWG5Y-AXKnovqIApaZGwO0slsc7NkCO). Open Library lists this ISBN as 'Luther: Gospel, Law, and Reformation - Part 2 of 2 - Lecture Transcript and Course Guide Book', The Teaching Company, 2004-01-01. Lectures 1-4, 7-13, 15, 17-24, timeline and glossary read 2026-12-23. Its timeline gives the Peace of Westphalia as 1643; its Lecture 9 and standard history give 1648, and the article uses 1648."
+		"note": "Course guidebook (24 lecture outlines, timeline, glossary, biographical notes) for The Great Courses lecture series, read as the epub in Jonathan's Calibre library. Open Library lists this ISBN as 'Luther: Gospel, Law, and Reformation - Part 2 of 2 - Lecture Transcript and Course Guide Book', The Teaching Company, 2004-01-01. Lectures 1-4, 7-13, 15, 17-24, timeline and glossary read 2026-12-23. Its timeline gives the Peace of Westphalia as 1643; its Lecture 9 and standard history give 1648, and the article uses 1648."
 	},
 	{
 		"id": "bookofconcord-smalcald-first",
@@ -8769,5 +8769,73 @@
 		"year": "2016",
 		"isbn": "9781506406107",
 		"note": "In Jonathan's Calibre library (epub). The book says Fortress Press; the catalog gives the parent company. Passages on hopes for a messiah read. Read 2026-12-23."
+	},
+	{
+		"id": "kingsley-natural-theology",
+		"kind": "online",
+		"who": "Kingsley, Charles",
+		"title": "The Natural Theology of the Future (Sion College, 10 January 1871), in Scientific Essays and Lectures (Project Gutenberg)",
+		"url": "https://www.gutenberg.org/files/10427/10427-h/10427-h.htm",
+		"expect": "January 10th, 1871",
+		"note": "Date and passage read. Read 2026-12-23."
+	},
+	{
+		"id": "biologos-about",
+		"kind": "online",
+		"who": "BioLogos",
+		"title": "About BioLogos",
+		"url": "https://biologos.org/about-us",
+		"expect": "2009",
+		"note": "Read for the founding date. The site refuses scripts. Read 2026-12-23.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "umnews-gc2024",
+		"kind": "online",
+		"who": "UM News",
+		"title": "Historic assembly sets United Methodists on new path (15 May 2024)",
+		"url": "https://www.umnews.org/en/news/historic-assembly-sets-united-methodists-on-new-path",
+		"expect": "7,600",
+		"note": "Read. The site refuses scripts. Read 2026-12-23.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "umnews-1956",
+		"kind": "online",
+		"who": "Hahn, Heather",
+		"title": "Why the 1956 women-clergy vote matters (UM News, 4 May 2026)",
+		"url": "https://www.umnews.org/en/news/why-the-1956-women-clergy-vote-matters",
+		"expect": "1956",
+		"note": "Read. The site refuses scripts. Read 2026-12-23.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "mwc-assembly-news",
+		"kind": "online",
+		"who": "Mennonite World Conference",
+		"title": "Assembly News #1",
+		"url": "https://mwc-cmm.org/en/resources/assembly-news-1/",
+		"expect": "1925",
+		"note": "Read for the first gathering of 1925. The site refuses scripts. Read 2026-12-23.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "voss-ubs5",
+		"kind": "online",
+		"who": "Voss, Florian",
+		"title": "The Fifth Edition of the UBS Greek New Testament (The Bible Translator 65.2, 2014)",
+		"url": "https://translation.bible/wp-content/uploads/2024/07/voss-2014-the-fifth-edition-of-the-ubs-greek-new-testament.pdf",
+		"expect": "The Fifth Edition of",
+		"note": "PDF, read in part. Read 2026-12-23.",
+		"skipUrlCheck": true
+	},
+	{
+		"id": "wcc-history",
+		"kind": "online",
+		"who": "World Council of Churches",
+		"title": "History (World Council of Churches)",
+		"url": "https://www.oikoumene.org/about-the-wcc/history",
+		"expect": "1948",
+		"note": "Read. Read 2026-12-23."
 	}
 ]
