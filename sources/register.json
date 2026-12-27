@@ -3386,7 +3386,7 @@
 		"id": "rashi-isaiah-52",
 		"kind": "online",
 		"who": "Rashi and Ibn Ezra",
-		"title": "Commentaries on Isaiah 52:13",
+		"title": "Rashi (Judaica Press, trans. A. J. Rosenberg) and Ibn Ezra (trans. M. Friedlander, 1873) on Isaiah 52:13",
 		"url": "https://hebrewbible.app/en/texts/Isaiah.52.13",
 		"expect": "",
 		"note": "Rashi (trans. A. J. Rosenberg) and Ibn Ezra (trans. M. Friedlander, 1873), read through the Hebrew Bible connector 2026-12-22. Both take the servant as Israel or the righteous within it."
@@ -9631,5 +9631,32 @@
 		"year": "2013",
 		"isbn": "9780664239060",
 		"note": "In Jonathan's Calibre library; chapter 4 on the creeds read 2026-12-27."
+	},
+	{
+		"id": "ropes-james",
+		"kind": "online",
+		"who": "Ropes, James Hardy",
+		"title": "A Critical and Exegetical Commentary on the Epistle of St. James (1916)",
+		"url": "https://archive.org/details/criticalexegetic59rope",
+		"expect": "",
+		"note": "Public domain; section 4, The Western Church, read 2026-12-24 (OCR copy in the Christian Open Library)."
+	},
+	{
+		"id": "gedsh-yahbalaha",
+		"kind": "online",
+		"who": "Amar, Joseph P.",
+		"title": "Yahbalaha III (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Yahbalaha-III",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Entry read 2026-12-24."
+	},
+	{
+		"id": "gedsh-chaldean",
+		"kind": "online",
+		"who": "Brock, Sebastian P., and James F. Coakley",
+		"title": "Chaldean Catholic Church (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Chaldean-Catholic-Church",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Entry read 2026-12-27."
 	}
 ]
