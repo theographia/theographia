@@ -314,7 +314,7 @@
 	{
 		"term": "Apostles' Creed",
 		"definition": "A short statement of faith in three parts (Father, Son, Holy Spirit) used in baptism and worship, especially in the West. Its present form is later than the apostles, though it rests on early baptismal confessions.",
-		"article": "Creeds of the Early Church"
+		"article": "Apostles' Creed"
 	},
 	{
 		"term": "Apostolic succession",
@@ -9949,5 +9949,39 @@
 			"both kinds",
 			"Both kinds"
 		]
+	},
+	{
+		"term": "Catechumen",
+		"definition": "A person receiving instruction in the Christian faith in preparation for baptism.",
+		"article": "Apostles' Creed",
+		"match": [
+			"catechumens"
+		]
+	},
+	{
+		"term": "Old Roman Creed",
+		"definition": "The shorter Roman baptismal creed, attested in Greek in the fourth century, from which the Western Apostles' Creed developed.",
+		"article": "Apostles' Creed"
+	},
+	{
+		"term": "Communion of saints",
+		"definition": "The shared fellowship of Christians with one another and, in many traditions, with the departed saints; a clause of the Apostles' Creed.",
+		"article": "Apostles' Creed",
+		"varies": true
+	},
+	{
+		"term": "Descent into hell",
+		"definition": "The Apostles' Creed clause that Christ descended to the realm of the dead; traditions differ over its meaning, and some translations say 'descended to the dead'.",
+		"article": "Apostles' Creed",
+		"varies": true,
+		"match": [
+			"descended into hell",
+			"descended to the dead"
+		]
+	},
+	{
+		"term": "Hades",
+		"definition": "In Greek and New Testament usage, the realm of the dead, corresponding to Hebrew Sheol; distinguished from Gehenna, the place of final punishment.",
+		"article": "Apostles' Creed"
 	}
 ]
