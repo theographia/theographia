@@ -37,7 +37,7 @@
 		"publisher": "Continuum",
 		"year": "2001",
 		"isbn": "9780826452528",
-		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. The text read on 2026-12-22 is the 4th edition (A. & C. Black, 1968) in Jonathan's Calibre library, not the 2001 printing. The sections on Irenaeus (the Trinity, recapitulation) read 2026-12-23."
+		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. The text read on 2026-12-22 is the 4th edition (A. & C. Black, 1968) in Jonathan's Calibre library, not the 2001 printing. The sections on Irenaeus (the Trinity, recapitulation) read 2026-12-23. Chapters II, XV and XVII read 2026-12-27 in the 4th edition (1968) Calibre copy for Apostles' Creed (THG-0027)."
 	},
 	{
 		"id": "metzger-canon",
@@ -284,7 +284,7 @@
 		"title": "A Commentary on the Apostles' Creed (Nicene and Post-Nicene Fathers, 2nd series, vol. 3; Christian Classics Ethereal Library)",
 		"url": "https://ccel.org/ccel/schaff/npnf203.vi.html",
 		"expect": "Theodoret, Jerome, Gennadius",
-		"note": "Written about 400. Section 2 reports the tradition that the apostles each contributed to the creed; the report is the source of the legend, not evidence for it. The page check proves only that the volume page loads; the wording of section 2 was read through the Christian Open Library."
+		"note": "Written about 400. Section 2 reports the tradition that the apostles each contributed to the creed; the report is the source of the legend, not evidence for it. The page check proves only that the volume page loads; the wording of section 2 was read through the Christian Open Library. Sections 2, 3 and 18 and the Aquileia creed text read 2026-12-27 via New Advent (Fremantle translation, NPNF2 vol. 3)."
 	},
 	{
 		"id": "athanasius-incarnation",
@@ -3380,7 +3380,7 @@
 		"publisher": "IVP Academic",
 		"year": "2016",
 		"isbn": "9780830824557",
-		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. Entries on Augustine, Augustinianism, Mary, creeds and martyrdom read 2026-12-23. Entries on Karl Barth, Thomas Aquinas, Thomism, Irenaeus and the Barmen Declaration read 2026-12-23."
+		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. Entries on Augustine, Augustinianism, Mary, creeds and martyrdom read 2026-12-23. Entries on Karl Barth, Thomas Aquinas, Thomism, Irenaeus and the Barmen Declaration read 2026-12-23. Entries on creeds, descent into hell, catechisms and confessions of faith read 2026-12-27 for Apostles' Creed (THG-0027)."
 	},
 	{
 		"id": "rashi-isaiah-52",
@@ -4322,7 +4322,7 @@
 		"title": "The Creeds of Christendom, vol. 1: The History of Creeds (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/creeds1.html",
 		"expect": "Creeds of Christendom",
-		"note": "Public-domain nineteenth-century work. Lutheran Confessions (pp. 221-222: the nine symbols, Book of Concord first published 1580) and the Form of Concord (pp. 311-312) read 2026-12-23 via the Christian Open Library copy."
+		"note": "Public-domain nineteenth-century work. Lutheran Confessions (pp. 221-222: the nine symbols, Book of Concord first published 1580) and the Form of Concord (pp. 311-312) read 2026-12-23 via the Christian Open Library copy. Volume I chapter 2 section 7, The Apostles' Creed, read 2026-12-27 in Jonathan's Calibre reprint EPUB and checked against CCEL text."
 	},
 	{
 		"id": "luther-works-phila1",
@@ -4564,7 +4564,7 @@
 		"publisher": "Viking",
 		"year": "2010",
 		"isbn": "9780670021260",
-		"note": "US edition (Viking, 2010; the same work as A History of Christianity, Allen Lane, 2009), read as an epub in Jonathan's Calibre library; its copyright page gives the title Christianity: the first three thousand years. ISBN confirmed in Open Library by title, publisher and year. Passages read 2026-12-23: chapter 20 on Pietism, the Moravians, the Great Awakenings, Whitefield, Wesley and the Evangelical Revival."
+		"note": "US edition (Viking, 2010; the same work as A History of Christianity, Allen Lane, 2009), read as an epub in Jonathan's Calibre library; its copyright page gives the title Christianity: the first three thousand years. ISBN confirmed in Open Library by title, publisher and year. Passages read 2026-12-23: chapter 20 on Pietism, the Moravians, the Great Awakenings, Whitefield, Wesley and the Evangelical Revival. Chapter 4 section on canon, creed, ministry and catholicity read 2026-12-27; no direct Apostles' Creed treatment found, cite only for catholicity and creed-formation context."
 	},
 	{
 		"id": "dnb-knox",
@@ -9601,5 +9601,35 @@
 		"url": "https://www.rca.org/about/theology/creeds-and-confessions/the-belhar-confession/",
 		"expect": "formally adopted",
 		"note": "Official page of a church that holds the confession; read 2026-12-24 (drafting 1982, adoption 1986, themes of unity, reconciliation and justice)."
+	},
+	{
+		"id": "van-dixhoorn-creeds",
+		"kind": "book",
+		"who": "Van Dixhoorn, Chad, ed.",
+		"title": "Creeds, Confessions, and Catechisms: A Reader's Edition",
+		"publisher": "Crossway",
+		"year": "2022",
+		"isbn": "9781433579875",
+		"note": "In Jonathan's Calibre library (ePub ISBN 978-1-4335-8260-8); introduction and Apostles' Creed introduction and text read 2026-12-27."
+	},
+	{
+		"id": "mcgrath-apostles-creed",
+		"kind": "book",
+		"who": "McGrath, Alister E., with Dale and Sandy Larsen",
+		"title": "Apostles' Creed: 6 Studies for Individuals or Groups",
+		"publisher": "InterVarsity Press",
+		"year": "2016",
+		"isbn": "9780830862702",
+		"note": "Study guide adapted from I Believe: Exploring the Apostles' Creed (1991/1997), not a scholarly history. In Jonathan's Calibre library; read in full 2026-12-27. Do not cite for origins or dating."
+	},
+	{
+		"id": "mcgrath-faith-creeds",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "Faith and Creeds: A Guide for Study and Devotion",
+		"publisher": "Westminster John Knox Press",
+		"year": "2013",
+		"isbn": "9780664239060",
+		"note": "In Jonathan's Calibre library; chapter 4 on the creeds read 2026-12-27."
 	}
 ]

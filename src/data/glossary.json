@@ -314,7 +314,7 @@
 	{
 		"term": "Apostles' Creed",
 		"definition": "A short statement of faith in three parts (Father, Son, Holy Spirit) used in baptism and worship, especially in the West. Its present form is later than the apostles, though it rests on early baptismal confessions.",
-		"article": "Creeds of the Early Church"
+		"article": "Apostles' Creed"
 	},
 	{
 		"term": "Apostolic succession",
@@ -9949,5 +9949,16 @@
 			"both kinds",
 			"Both kinds"
 		]
+	},
+	{
+		"term": "Old Roman Creed",
+		"definition": "The shorter Roman baptismal creed, attested in Greek in the fourth century, from which the Western Apostles' Creed developed.",
+		"article": "Apostles' Creed"
+	},
+	{
+		"term": "Communion of saints",
+		"definition": "The shared fellowship of Christians with one another and, in many traditions, with the departed saints, and in some readings a sharing in holy things such as the sacraments; a clause of the Apostles' Creed.",
+		"article": "Apostles' Creed",
+		"varies": true
 	}
 ]
