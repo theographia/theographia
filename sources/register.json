@@ -9649,5 +9649,14 @@
 		"url": "https://gedsh.bethmardutho.org/Yahbalaha-III",
 		"expect": "Gorgias Encyclopedic Dictionary",
 		"note": "Entry read 2026-12-24."
+	},
+	{
+		"id": "gedsh-chaldean",
+		"kind": "online",
+		"who": "Brock, Sebastian P., and James F. Coakley",
+		"title": "Chaldean Catholic Church (Gorgias Encyclopedic Dictionary of the Syriac Heritage)",
+		"url": "https://gedsh.bethmardutho.org/Chaldean-Catholic-Church",
+		"expect": "Gorgias Encyclopedic Dictionary",
+		"note": "Entry read 2026-12-27."
 	}
 ]
