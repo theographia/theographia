@@ -111,7 +111,6 @@ Historians agree that the period brought the loss of Christianity's legal domina
 **General histories**
 
 - MacCulloch, Diarmaid. *A History of Christianity: The First Three Thousand Years*. London: Allen Lane, 2009.
-- Carey, William. [*An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens*](https://www.gutenberg.org/ebooks/11449). 1792. Project Gutenberg.
 - Catholic Encyclopedia. [*Pope Pius IX*](https://www.newadvent.org/cathen/12134b.htm).
 - Leo XIII. [*Rerum Novarum*](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html).
 - Dicastery for the Doctrine of the Faith. [*A Journey of Hope: Sixty Years of Nostra Aetate*](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20260916_nota-cammino-speranza_en.html).
@@ -119,6 +118,10 @@ Historians agree that the period brought the loss of Christianity's legal domina
 - Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+
+**Primary source**
+
+- Carey, William. [*An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens*](https://www.gutenberg.org/ebooks/11449). 1792. Project Gutenberg.
 
 **Church documents**
 

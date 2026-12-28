@@ -137,7 +137,7 @@ Almost all scholars agree that Paul wrote Galatians, that it answers a demand th
 - Bruce, F. F. *The Epistle to the Galatians: A Commentary on the Greek Text*. New International Greek Testament Commentary. Exeter: Paternoster; Grand Rapids: Eerdmans, 1982.
 - Dunn, James D. G. *The Theology of Paul's Letter to the Galatians*. Cambridge: Cambridge University Press, 1993.
 - Schreiner, Thomas R. *Galatians*. Zondervan Exegetical Commentary on the New Testament. Grand Rapids: Zondervan, 2010.
-- Lightfoot, J. B. [*Saint Paul's Epistle to the Galatians*](https://archive.org/details/cu31924075537088). London: Macmillan, 1890.
+- Lightfoot, J. B. [*Saint Paul's Epistle to the Galatians*](https://archive.org/details/cu31924075537088). London: Macmillan, 1890 (first published 1865).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Ancient readers**
@@ -160,4 +160,4 @@ Almost all scholars agree that Paul wrote Galatians, that it answers a demand th
 [^accs-galatians]: Edwards, Mark J., ed. *Galatians, Ephesians, Philippians*. Ancient Christian Commentary on Scripture: New Testament 8. Downers Grove, IL: InterVarsity Press, 1998. Section on Galatians 2:11-14.
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
-[^lightfoot-galatians]: Lightfoot, J. B. [*Saint Paul's Epistle to the Galatians*](https://archive.org/details/cu31924075537088). London: Macmillan, 1890.
+[^lightfoot-galatians]: Lightfoot, J. B. [*Saint Paul's Epistle to the Galatians*](https://archive.org/details/cu31924075537088). London: Macmillan, 1890 (first published 1865).
