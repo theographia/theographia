@@ -40,7 +40,7 @@ for (const t of sorted) {
 								<a class="theo-anchor" href={`#${t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`} aria-label={`Link to the glossary entry for ${t.term}`}>#</a>
 							</dt>
 							<dd>
-								{t.definition} {t.varies && <em class="theo-varies">Traditions differ.</em>}
+								{t.definition} {t.varies && !/differ|disagree|divided/i.test(t.definition) && <em class="theo-varies">Traditions differ.</em>}
 								{url && <> <a href={url}>Read: {t.article}</a></>}
 							</dd>
 						</>
