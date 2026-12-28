@@ -46,7 +46,7 @@ The choice matters. If miracles are violations of law, they can look like God br
 
 ### Hume's argument
 
-Hume's essay "Of Miracles," part of his *Enquiry Concerning Human Understanding* (1748), is the most discussed text on the subject.[^sep-miracles][^odcc] He did not claim to prove that miracles cannot happen. He argued about evidence. A wise person, he wrote, "proportions his belief to the evidence." The laws of nature rest on uniform experience, and the evidence for a miracle is only the word of witnesses. It follows that
+Hume's essay "Of Miracles," part of his *Enquiry Concerning Human Understanding* (1748), is a famous argument against believing reports of miracles.[^sep-miracles][^odcc] He did not claim to prove that miracles cannot happen. He argued about evidence. A wise person, he wrote, "proportions his belief to the evidence." The laws of nature rest on uniform experience, and the evidence for a miracle is only the word of witnesses. It follows that
 
 - no testimony is enough to establish a miracle unless its falsehood would be more miraculous than the event it reports, and
 - in fact no such testimony has ever existed. Witnesses have been too few or too little educated, people enjoy wonders, the reports come mostly from remote times and peoples, and the miracles claimed by rival religions cancel one another out.[^hume-enquiry]

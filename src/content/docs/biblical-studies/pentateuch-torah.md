@@ -148,6 +148,7 @@ Most critical scholars hold that the Pentateuch is a composite work that reached
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Meyers, Carol. [Moses and the Exodus](https://www.pbs.org/wgbh/nova/article/moses-exodus/). NOVA, PBS, 2008.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Thomas Aquinas. [*Summa Theologiae* I-II, question 99](https://www.newadvent.org/summa/2099.htm). New Advent.
 - Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm). Christian Classics Ethereal Library.
@@ -184,3 +185,5 @@ Most critical scholars hold that the Pentateuch is a composite work that reached
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Law."
 [^fretheim-pentateuch]: Fretheim, Terence E. *The Pentateuch*. Nashville: Abingdon Press, 1996.
 [^barton-muddiman-pentateuch]: Muddiman, John, and John Barton, eds. *The Pentateuch*. The Oxford Bible Commentary. Oxford: Oxford University Press, 2010.
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

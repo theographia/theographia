@@ -139,7 +139,7 @@ All the major traditions confess that Christ will return, that the dead will be 
 **Translation used**
 
 - *Berean Standard Bible* (BSB), public domain. [berean.bible](https://berean.bible/).
-- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - Catholic Church. Catechism of the Catholic Church.
 
 **Also cited in the notes**

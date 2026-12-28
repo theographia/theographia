@@ -140,7 +140,7 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 - McGuckin, John Anthony. *The Eastern Orthodox Church: A New History*. New Haven: Yale University Press, 2020.
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
-- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008. On structural sin in liberation theology and Catholic social teaching.
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
 
 **Eastern churches**
 
@@ -174,4 +174,4 @@ The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ a
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 [^mcguckin-eastern]: McGuckin, John Anthony. *The Eastern Orthodox Church: A New History*. New Haven: Yale University Press, 2020.
 [^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
-[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008. On structural sin in liberation theology and Catholic social teaching.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. Downers Grove, IL: IVP Academic, 2008.
