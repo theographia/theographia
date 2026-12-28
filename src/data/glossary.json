@@ -4312,7 +4312,7 @@
 	},
 	{
 		"term": "Ancestor veneration",
-		"definition": "Honouring deceased ancestors through rites, offerings or remembrance, practiced in many cultures. Christian churches have differed over which such practices are compatible with Christian faith, a question raised sharply in the Chinese rites controversy.",
+		"definition": "Honoring deceased ancestors through rites, offerings or remembrance, practiced in many cultures. Christian churches have differed over which such practices are compatible with Christian faith, a question raised sharply in the Chinese rites controversy.",
 		"article": "Global Christianity",
 		"varies": true,
 		"match": [
@@ -6129,7 +6129,8 @@
 			"Esther, Wisdom",
 			"named Wisdom",
 			"Wisdom of Jesus",
-			"Wisdom of Solomon"
+			"Wisdom of Solomon",
+			"between Wisdom"
 		]
 	},
 	{
@@ -7534,8 +7535,7 @@
 		],
 		"skip": [
 			"Temple University",
-			"the temple of the Spirit",
-			", the temple of the"
+			"the temple of the Spirit"
 		]
 	},
 	{
@@ -9867,7 +9867,7 @@
 	},
 	{
 		"term": "Prosopon",
-		"definition": "A Greek word for a face, a role, or the outward form of a person (prosōpon). Nestorius used it to say how Christ is one, and the Chalcedonian Definition says that the two natures of Christ come together in one prosopon.",
+		"definition": "A Greek word (prosōpon) for a face, a role, or the outward form of a person. Nestorius used it to say how Christ is one, and the Chalcedonian Definition says that the two natures of Christ come together in one prosopon.",
 		"article": "Nestorius",
 		"match": [
 			"prosopon",
