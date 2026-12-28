@@ -9658,5 +9658,32 @@
 		"url": "https://gedsh.bethmardutho.org/Chaldean-Catholic-Church",
 		"expect": "Gorgias Encyclopedic Dictionary",
 		"note": "Entry read 2026-12-27."
+	},
+	{
+		"id": "carey-enquiry",
+		"kind": "online",
+		"who": "Carey, William",
+		"title": "An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (1792; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/11449",
+		"expect": "Conversion",
+		"note": "Public domain. Title page dated 1792 and the introduction read 2026-12-27 in the Christian Open Library's copy of the Gutenberg text."
+	},
+	{
+		"id": "lightfoot-galatians",
+		"kind": "online",
+		"who": "Lightfoot, J. B.",
+		"title": "Saint Paul's Epistle to the Galatians (1890 printing)",
+		"url": "https://archive.org/details/cu31924075537088",
+		"expect": "",
+		"note": "Public domain; first published 1865. The Churches of Galatia, pp. 18-20, read 2026-12-27 (OCR copy in the Christian Open Library). Checked for the North Galatian view."
+	},
+	{
+		"id": "nazarene-manual",
+		"kind": "online",
+		"who": "Church of the Nazarene",
+		"title": "Manual 2023: History, Constitution, Government, Sacraments and Rituals",
+		"url": "https://manaz.org/mt-content/uploads/2024/08/2023-manual.pdf",
+		"expect": "",
+		"note": "PDF on a district site of the church. The historical statement and paragraph 501 on women in ministry read 2026-12-27. The same position is on nazarene.org/women-clergy."
 	}
 ]

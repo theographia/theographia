@@ -58,7 +58,7 @@ Protestants have venerated Tyndale as a martyr and, in Foxe's phrase as quoted b
 
 ### England before the break with Rome
 
-Tyndale was born into a country where vernacular Scripture was restricted. The Lollards, followers of [John Wyclif](https://en.wikipedia.org/wiki/John_Wycliffe "John Wyclif on Wikipedia"), had produced an English Bible in the late fourteenth century, but the [Wycliffite Bible](https://en.wikipedia.org/wiki/Wycliffe%27s_Bible "Wycliffite Bible on Wikipedia") survived in manuscript copies that followed the Latin closely and was associated with a condemned movement, and in the early fifteenth century the English authorities banned existing English versions and further unauthorized translation. Printing was brought to England in 1476, when [William Caxton](https://en.wikipedia.org/wiki/William_Caxton "William Caxton on Wikipedia") set up his press at Westminster, and made possible the distribution of books on a new scale; Christian humanists such as Erasmus called for Scripture in the original languages and in the vernacular, and Ellis quotes Erasmus's dissent from "those who are unwilling that the Sacred Scriptures, translated into the vulgar tongue, should be read by private individuals." Erasmus's Greek New Testament, first published in 1516, gave Tyndale his textual basis and expressed a vision of Scripture in ordinary hands that Tyndale shared.[^macculloch-reformation][^cathen-versions][^ellis-tyndale]
+Tyndale was born into a country where vernacular Scripture was restricted. The Lollards, followers of [John Wyclif](https://en.wikipedia.org/wiki/John_Wycliffe "John Wyclif on Wikipedia"), had produced an English Bible in the late fourteenth century, but the [Wycliffite Bible](https://en.wikipedia.org/wiki/Wycliffe%27s_Bible "Wycliffite Bible on Wikipedia") survived in manuscript copies that followed the Latin closely and was associated with a condemned movement, and in the early fifteenth century the English authorities banned existing English versions and further unauthorized translation. Printing was brought to England in 1476, when [William Caxton](https://en.wikipedia.org/wiki/William_Caxton "William Caxton on Wikipedia") set up his press at Westminster,[^odcc] and made possible the distribution of books on a new scale; Christian humanists such as Erasmus called for Scripture in the original languages and in the vernacular, and Ellis quotes Erasmus's dissent from "those who are unwilling that the Sacred Scriptures, translated into the vulgar tongue, should be read by private individuals." Erasmus's Greek New Testament, first published in 1516, gave Tyndale his textual basis and expressed a vision of Scripture in ordinary hands that Tyndale shared.[^macculloch-reformation][^cathen-versions][^ellis-tyndale]
 
 ### From Oxford to Germany
 
@@ -103,6 +103,7 @@ Historians and churches agree that Tyndale produced the first printed English Ne
 
 - Ellis, James J. [William Tyndale](https://www.gutenberg.org/ebooks/70856). New York: Thomas Whittaker, 1890. Project Gutenberg.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Translation used**
 
@@ -117,3 +118,5 @@ Historians and churches agree that Tyndale produced the first printed English Ne
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^parker-tyndale-answer]: Tyndale, William. [An Answer to Sir Thomas More's Dialogue (Parker Society edition, 1850; Internet Archive)](https://archive.org/details/answertosirthoma00tynduoft).
 [^cathen-versions]: [Versions of the Bible](https://www.newadvent.org/cathen/15367a.htm). *The Catholic Encyclopedia*.
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -171,7 +171,7 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 
 - Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 - Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).
-- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The wording of the Canons of Dort (III/IV, article 4) was checked against the Christian Open Library's copy of Schaff's text.
+- Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library.
 - The Methodist Church. [Assurance of God's love](https://www.methodist.org.uk/about/what-is-distinctive-about-methodism/assurance-of-gods-love/).
 
 [^lwf-jddj]: Lutheran World Federation. [Joint Declaration on the Doctrine of Justification (JDDJ)](https://lutheranworld.org/what-we-do/unity-church/joint-declaration-doctrine-justification-jddj).

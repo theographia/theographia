@@ -84,7 +84,7 @@ Another question is how far the Pentateuch is history in the modern sense. Jewis
 
 ### Text and translation
 
-The Pentateuch was the first part of the Hebrew Bible to be translated. It was translated into Greek in Alexandria, probably in the third century BC, in what became the beginning of the [Septuagint](/biblical-studies/septuagint-greek-old-testament/); the [Letter of Aristeas](https://en.wikipedia.org/wiki/Letter_of_Aristeas "Letter of Aristeas on Wikipedia") places the work under [Ptolemy II](https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus "Ptolemy II on Wikipedia") Philadelphus (285-246 BC).[^jewish-enc-septuagint] Fragments of the Pentateuch were found among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/), and the [Samaritan](https://en.wikipedia.org/wiki/Samaritans "Samaritan on Wikipedia") community has its own version of the Pentateuch, which differs from the Jewish text in some readings, among them a reading about Mount Gerizim in Deuteronomy 27:4, and in some cases agrees with the Septuagint against the Jewish text. It is of interest in the study of the history of the text.[^jewish-enc-samaritans] See [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/) and [Biblical Canon](/biblical-studies/biblical-canon/). In the Jewish canon the five books come first and have the highest standing among the Scriptures,[^jewish-enc-canon] and they also stand first in the Christian Old Testament.
+The Pentateuch was the first part of the Hebrew Bible to be translated. It was translated into Greek in Alexandria, probably in the third century BC, in what became the beginning of the [Septuagint](/biblical-studies/septuagint-greek-old-testament/); the [Letter of Aristeas](https://en.wikipedia.org/wiki/Letter_of_Aristeas "Letter of Aristeas on Wikipedia") places the work under [Ptolemy II](https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus "Ptolemy II on Wikipedia") Philadelphus (285-246 BC).[^jewish-enc-septuagint][^odcc] Fragments of the Pentateuch were found among the [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/), and the [Samaritan](https://en.wikipedia.org/wiki/Samaritans "Samaritan on Wikipedia") community has its own version of the Pentateuch, which differs from the Jewish text in some readings, among them a reading about Mount Gerizim in Deuteronomy 27:4, and in some cases agrees with the Septuagint against the Jewish text. It is of interest in the study of the history of the text.[^jewish-enc-samaritans] See [Textual Criticism of the Bible](/biblical-studies/textual-criticism-of-the-bible/) and [Biblical Canon](/biblical-studies/biblical-canon/). In the Jewish canon the five books come first and have the highest standing among the Scriptures,[^jewish-enc-canon] and they also stand first in the Christian Old Testament.
 
 ### Disputed questions
 
@@ -148,6 +148,7 @@ Most critical scholars hold that the Pentateuch is a composite work that reached
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Meyers, Carol. [Moses and the Exodus](https://www.pbs.org/wgbh/nova/article/moses-exodus/). NOVA, PBS, 2008.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
 - Thomas Aquinas. [*Summa Theologiae* I-II, question 99](https://www.newadvent.org/summa/2099.htm). New Advent.
 - Westminster Assembly. [*Westminster Confession of Faith*](https://www.ccel.org/creeds/westminster.htm). Christian Classics Ethereal Library.
@@ -184,3 +185,5 @@ Most critical scholars hold that the Pentateuch is a composite work that reached
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Law."
 [^fretheim-pentateuch]: Fretheim, Terence E. *The Pentateuch*. Nashville: Abingdon Press, 1996.
 [^barton-muddiman-pentateuch]: Muddiman, John, and John Barton, eds. *The Pentateuch*. The Oxford Bible Commentary. Oxford: Oxford University Press, 2010.
+
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

@@ -128,7 +128,7 @@ Historians agree that in this period Christianity became the common religion of 
 - Catholic Encyclopedia. [*Canon Law*](https://www.newadvent.org/cathen/09056a.htm).
 - Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
-- McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012. The discussion of Valerie Saiving.
+- McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490–1700*. London: Allen Lane, 2003.
 
 **The Eastern church and the councils**
@@ -154,5 +154,5 @@ Historians agree that in this period Christianity became the common religion of 
 [^cathen-canon-law]: Catholic Encyclopedia. [*Canon Law*](https://www.newadvent.org/cathen/09056a.htm).
 [^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
-[^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012. The discussion of Valerie Saiving.
+[^mcgrath-historical-theology]: McGrath, Alister E. *Historical Theology: An Introduction to the History of Christian Thought*. 2nd ed. Wiley-Blackwell, 2012.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490–1700*. London: Allen Lane, 2003.

@@ -66,7 +66,7 @@ Christians have often pointed to the words of [Jesus](/historical-figures-and-co
 
 ### How old are they?
 
-They were written over many centuries.[^alter-psalms] Some may go back to the first kings, about 1000 BC.[^provan-history] [Psalm 137](https://en.wikipedia.org/wiki/Psalm_137 "Psalm 137 on Wikipedia") looks back on the exile in [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") in the sixth century BC, and others were written after the return.
+They were written over many centuries.[^alter-psalms] A good number may be as old as Israel's first kings,[^odcc] who ruled from the later eleventh century BC.[^provan-history] [Psalm 137](https://en.wikipedia.org/wiki/Psalm_137 "Psalm 137 on Wikipedia") looks back on the exile in [Babylon](https://en.wikipedia.org/wiki/Babylon "Babylon on Wikipedia") in the sixth century BC, and others were written after the return.
 
 The book grew from smaller collections. One of them once ended at Psalm 72: "Thus conclude the prayers of David son of Jesse" (Psalm 72:20, BSB). But more psalms with David's name come later. The whole was put together after the exile.[^longman-psalms] The [Dead Sea Scrolls](/biblical-studies/dead-sea-scrolls/) include more than thirty copies of psalms. In some of them the order after Psalm 90 is different, and extra songs are mixed in. This suggests that the last part of the book was settled late.[^declaisse-psalms]
 
