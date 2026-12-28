@@ -128,7 +128,7 @@ Wesleyan and Methodist churches agree that God's grace is offered to all, that b
 
 **Also cited in the notes**
 
-- Church of the Nazarene. [*Manual 2023*](https://neinazarene.org/Portals/105/2023%20Manual.pdf). Kansas City: Nazarene Publishing House, 2023.
+- Church of the Nazarene. [*Manual 2023*](https://neinazarene.org/Portals/105/2023%20Manual.pdf). Nazarene Publishing House, 2023.
 - Stevens, Abel. [*History of the Methodist Episcopal Church in the United States of America*](https://archive.org/details/methepisc02stev), vol. 2. New York, 1864.
 - Methodist Church of Great Britain. [Wesley, Wilberforce and the battle against slavery](https://www.methodist.org.uk/for-churches/resources/articles/wesley-wilberforce-and-the-battle-against-slavery/).
 - EBSCO Research Starters. [Founding of the African Methodist Episcopal Church](https://www.ebsco.com/research-starters/history/founding-african-methodist-episcopal-church).
@@ -155,4 +155,4 @@ Wesleyan and Methodist churches agree that God's grace is offered to all, that b
 [^rns-umc-2025]: Shimron, Yonat. ["United Methodists Ratify Plan to Unify Denomination While Decentering US Church."](https://wordandway.org/2025/11/10/united-methodists-ratify-plan-to-unify-denomination-while-decentering-us-church/) Religion News Service, in *Word&Way*, 10 November 2025.
 [^gmc-2026]: Global Methodist Church. ["Global Methodist Church Concludes Historic 2026 General Conference in Johannesburg."](https://www.globalmethodist.org/global-methodist-church-concludes-historic-2026-general-conference-in-johannesburg) September 2026.
 
-[^nazarene-manual]: Church of the Nazarene. [*Manual 2023*](https://neinazarene.org/Portals/105/2023%20Manual.pdf). Kansas City: Nazarene Publishing House, 2023.
+[^nazarene-manual]: Church of the Nazarene. [*Manual 2023*](https://neinazarene.org/Portals/105/2023%20Manual.pdf). Nazarene Publishing House, 2023.
