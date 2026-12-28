@@ -128,7 +128,7 @@ The passages below are among those most often cited in the doctrine of salvation
 
 ## Where Things Stand
 
-The churches agree that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death, and that it will be completed in the resurrection and the renewal of creation. They disagree on how a person is put right with God, on the part that works play, on election, on whether the saved can fall away, and on the scope of salvation, though many ecumenical dialogues have found the teachings on justification closer than the historic polemics suggested. These questions matter because the relation of faith and works is a central point of division among the churches, and because on the final destiny of the lost and of those who have not heard the gospel no agreement exists among Christians.
+The churches agree that salvation is God's gift in Jesus Christ, that it frees human beings from sin and death, and that it will be completed in the resurrection and the renewal of creation. They disagree on how a person is put right with God, on the part that works play, on election, on whether the saved can fall away, and on the scope of salvation, though many ecumenical dialogues have found the teachings on justification closer than the historic polemics suggested. These questions matter because the relation of faith and works is a central point of division among the churches, and because the answers shape what Christians say about those who have not heard the gospel and about the final destiny of the lost.
 
 ## Related Articles
 

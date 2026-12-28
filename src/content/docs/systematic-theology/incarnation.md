@@ -107,7 +107,7 @@ The passages below are among those most often cited in the doctrine of the incar
 
 ## Where Things Stand
 
-The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Christian churches confess that the one person of Jesus Christ is truly God and truly human, and twentieth-century joint declarations have said that the disagreement with the Oriental Orthodox over Chalcedon was largely one of language. What remains disputed is how the divine and the human are related in Christ, what, if anything, the Son set aside in becoming human, and whether the incarnation was conditional on sin. The doctrine matters because it bears on how Christians understand who Jesus is, how human beings are redeemed, and what the incarnation says about the value of the human and the material.
+The Catholic, Eastern Orthodox, Oriental Orthodox, Protestant, and most other Christian churches confess that the one person of Jesus Christ is truly God and truly human, and modern dialogue between the Eastern and Oriental Orthodox has treated their disagreement over Chalcedon as largely one of language, though the churches differ on how far the question is settled. What remains disputed is how the divine and the human are related in Christ, what, if anything, the Son set aside in becoming human, and whether the incarnation was conditional on sin. The doctrine matters because it bears on how Christians understand who Jesus is, how human beings are redeemed, and what the incarnation says about the value of the human and the material.
 
 ## Related Articles
 

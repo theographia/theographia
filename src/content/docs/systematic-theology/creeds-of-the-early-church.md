@@ -102,7 +102,7 @@ The passages below are among those most often cited in discussions of the early 
 
 ## Where Things Stand
 
-Most churches, including many that do not use creeds in worship, agree that the early creeds summarize the faith received from the apostles, and most that use creeds confess the Nicene-Constantinopolitan Creed. They differ on the *Filioque*, on whether Chalcedon belongs among the authoritative statements, and on whether any creed should be a test of faith. The differences matter because a shared creed is a bond among churches, and the disputes over its wording are among the standing issues between them.
+The historic churches hold that the early creeds state the faith of the Bible, many churches that do not accept creeds as binding agree with much of what they say, and most churches that use creeds confess the Nicene-Constantinopolitan Creed. The churches differ on the *Filioque*, on whether Chalcedon belongs among the authoritative statements, and on whether any creed should be a test of faith. The differences matter because a shared creed is a bond among churches, and the disputes over its wording are among the standing issues between them.
 
 ## Related Articles
 

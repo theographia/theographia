@@ -84,7 +84,7 @@ In 1529 Luther and the Swiss reformer [Ulrich Zwingli](/historical-figures-and-c
 
 ## Where Things Stand
 
-Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), and historians agree that the movement began in 1517 as a dispute over indulgences and grew into a dispute over justification, the authority of Scripture, and the sacraments, and that princes and city councils shaped how the Lutheran churches were organized. They differ on whether it was a recovery of the gospel within the catholic tradition or a rebellion, and on details such as whether Luther posted the Theses on the church door. The question matters because the judgment on Luther's concerns has changed over time, as the 1999 Joint Declaration on justification shows.
+Lutherans, [Catholics](/denominations-and-traditions/catholic-church-catholicism/), and historians agree that the movement began in 1517 as a dispute over indulgences and grew into a dispute over justification, the authority of Scripture, and the sacraments, and that princes and city councils shaped how the Lutheran churches were organized. They have differed on whether it was a recovery of the gospel within the catholic tradition or, as Catholics in earlier centuries often held, a rebellion, and historians still question details such as whether Luther posted the Theses on the church door. The question matters because the judgment on Luther's concerns has changed over time, as the 1999 Joint Declaration on justification shows.
 
 ## Related Articles
 

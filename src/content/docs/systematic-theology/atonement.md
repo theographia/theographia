@@ -102,7 +102,7 @@ The passages below are among those most often cited in the doctrine of the atone
 
 ## Where Things Stand
 
-Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and there is no single official theory, shared by the churches, of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether the cross can be read as violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
+Christians agree that the death of Christ, together with his resurrection, reconciles human beings to God, and there is no single official theory, shared by the churches, of how. Whether the models are complementary or one is central, how to understand wrath and justice, whether some theories of the atonement encourage the acceptance of suffering or violence, and whether it was necessary remain disputed. The disagreement matters because each model says something different about God: his justice, his love, or his victory over death and evil.
 
 ## Related Articles
 

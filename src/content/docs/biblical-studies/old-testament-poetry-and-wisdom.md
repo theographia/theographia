@@ -128,7 +128,7 @@ The Old Testaments of Catholic and Orthodox churches also include the wisdom boo
 
 ## Where Things Stand
 
-Readers agree that these books are written largely in poetry built on paired lines, and that they speak of human experience before God in praise, grief, doubt, instruction, and love. They differ on how the books fit together, as with Ecclesiastes and Job, and on whether the Song of Songs is first about human love or about God and his people. The books matter because they show that grief and protest, as well as praise and trust, have a place in the faith of Israel.
+Readers agree that these books are written largely in poetry built on paired lines, and that they speak of human experience before God in praise, grief, doubt, instruction, and love. They differ on whether some of the books, such as Ecclesiastes, are the work of one author, and on whether the Song of Songs is first about human love or about God and his people. The books matter because they show that grief and protest, as well as praise and trust, have a place in the faith of Israel.
 
 ## Related Articles
 

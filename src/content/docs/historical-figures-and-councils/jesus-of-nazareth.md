@@ -113,7 +113,7 @@ The passages below are among those most often cited in accounts of Jesus.
 
 ## Where Things Stand
 
-Historians of many convictions agree that Jesus lived, was baptized by John, taught and healed, and was crucified under Pilate, and that his Jewish setting is essential for reading him. They remain divided over the reliability of the Gospels, over what Jesus said about himself, and over miracles and the resurrection, questions that depend partly on one's view of divine action. These questions matter because Christian faith rests on claims about him that historical method alone cannot settle.
+Historians of many convictions agree that Jesus lived, was baptized by John, taught and healed, and was crucified under Pilate, and that his Jewish setting is essential for reading him. They remain divided over the reliability of the Gospels, over what Jesus said about himself, and over miracles and the resurrection, where the answer depends partly on one's view of divine action. These questions matter because Christian faith rests on claims about him that historical method alone cannot settle.
 
 ## Related Articles
 

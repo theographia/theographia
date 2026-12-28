@@ -102,7 +102,7 @@ The passages below are among those most cited in discussions of natural theology
 
 ## Where Things Stand
 
-Christians agree that creation says something about its Creator, since the Bible says so, and the traditions treat natural theology as a real question and not an idle one. They differ on how much human reason can know of God, on whether the classical arguments are sound, and on whether sin leaves any place for such arguments in Christian theology. The disagreement matters because it governs how reason and revelation are related, and whether knowledge of God from creation can prepare a hearer for the gospel or only leaves people without excuse.
+Christians agree that creation says something about its Creator, since the Bible says so. They differ on how much human reason can know of God, on whether the classical arguments are sound, and on whether sin leaves any place for such arguments in Christian theology. The disagreement matters because it governs how reason and revelation are related, and whether knowledge of God from creation can prepare a hearer for the gospel or only leaves people without excuse.
 
 ## Related Articles
 

@@ -113,7 +113,7 @@ The passages below are among those most often cited in discussions of the canon.
 
 ## Where Things Stand
 
-Historians and the churches agree that the canon took shape gradually, that writings were used as Scripture before lists were drawn up, and that the Old Testament lists still differ among Jews, Catholics, Orthodox and Protestants. They disagree about what the process means: whether the church recognized books that already had divine authority, or whether its definition is needed to know the list with certainty. The question matters because the answer shapes how each tradition understands the authority of Scripture and of the church.
+Historians and the churches agree that the canon took shape gradually, that writings were used as Scripture before lists were drawn up, and that the Old Testament lists still differ among Jews, Catholics, Orthodox and Protestants. They disagree about what the process means: whether the church simply recognized books that already had divine authority, or whether, though their authority comes from God, the church's definition is needed to know the list with certainty. The question matters because the answer shapes how each tradition understands the authority of Scripture and of the church.
 
 ## Related Articles
 

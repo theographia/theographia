@@ -134,7 +134,7 @@ The churches have organized the biblical covenants in several ways.
 
 ## Where Things Stand
 
-Jews and Christians agree that the Bible tells of God binding himself to Noah, Abraham, Israel, and David, and that the prophets looked for a renewal of the covenant. They differ on how the covenants relate to one another, on whether the old covenant has been replaced, and on whether covenant is the central theme of the whole Bible. The questions matter because the answers shape how Christians understand their relation to the Jewish people and how the two parts of the Bible fit together.
+Jews and Christians agree that the Bible tells of God binding himself to Noah, Abraham, Israel, and David, and that the prophets looked for a renewal of the covenant. They differ on how the covenants relate to one another, on whether the old covenant has been replaced, and on whether covenant is the center of the Old Testament. The questions matter because the answers shape how Christians understand their relation to the Jewish people and how the two parts of the Bible fit together.
 
 ## Related Articles
 

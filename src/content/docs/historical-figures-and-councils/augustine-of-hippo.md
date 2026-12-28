@@ -132,7 +132,7 @@ The passages below are among those that were most important to Augustine's life 
 
 ## Where Things Stand
 
-Scholars agree that Augustine shaped Western teaching on God, sin, grace, and the church more than any other writer of his age, and that his own life, told in the *Confessions*, is the source of much of his thought. They differ over how Platonic he was, whether his doctrine of original sin faithfully develops Paul, how far he taught predestination to condemnation, and whether his acceptance of force against the Donatists followed from his principles or betrayed them. These questions matter because Catholics, Orthodox, Lutherans, Reformed, and Wesleyans each claim, correct, or set aside some part of him.
+Scholars agree that Augustine had an immense influence on Western teaching on God, sin, grace, and the church, and that much of his thought about the will, memory, and time arose from reflection on his own experience, told in the *Confessions*. They differ over how Platonic he was, whether his doctrine of original sin faithfully develops Paul, how far he taught predestination to condemnation, and whether his acceptance of force against the Donatists followed from his principles or betrayed them. These questions matter because Catholics, Orthodox, Lutherans, Reformed, and Wesleyans each claim, correct, or set aside some part of him.
 
 ## Related Articles
 

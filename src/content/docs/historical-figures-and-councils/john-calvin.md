@@ -116,7 +116,7 @@ The passages below are among those most cited in Calvin's teaching and in the Re
 
 ## Where Things Stand
 
-Historians agree that Calvin was a pastor, preacher, and commentator of great influence, and that Geneva's council kept control of its courts and government while he held no civil office until his death. They still differ over the date and nature of his conversion, the center of his theology, how far he was responsible for the Servetus case, and whether Geneva was a theocracy. The questions matter because Calvin is judged both as a teacher and as the author of the discipline of Geneva, and because the later movement called Calvinism should not simply be read back into him.
+Historians agree that Calvin was a pastor, preacher, and commentator of great influence, and that Geneva's council kept control of its courts and government while he never held civil office. They still differ over the date and nature of his conversion, the center of his theology, how far he was responsible for the Servetus case, and whether Geneva was a theocracy. The questions matter because Calvin is judged both as a teacher and as the author of the discipline of Geneva, and because modern historians warn against reading the later movement called Calvinism back into him.
 
 ## Related Articles
 

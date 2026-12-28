@@ -111,7 +111,7 @@ The passages below are among those most often cited in Christology.
 
 ## Where Things Stand
 
-Most Christians confess that Jesus Christ is one person who is truly God and truly human, as defined at Nicaea and Chalcedon. The Oriental Orthodox churches and the Church of the East express the faith differently, and scholars and churches still disagree on how early the doctrine took shape, on what Chalcedon means, and on whether the Son gave up or limited divine attributes. The question matters because the churches' dialogues turn on whether differences of wording hide one faith or two.
+Most Christians confess that Jesus Christ is one person who is truly God and truly human, as defined at Nicaea and Chalcedon. The Oriental Orthodox churches and the Church of the East express the faith differently, and scholars and churches still disagree on how early the doctrine took shape, on what Chalcedon means, and on whether the Son gave up or limited divine attributes. The question of Chalcedon matters because the churches' dialogues turn on how far the differences are of wording and how far of substance.
 
 ## Related Articles
 

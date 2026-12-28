@@ -139,7 +139,7 @@ Modern scholarship has also changed the picture. [E. P. Sanders](https://en.wiki
 
 ## Where Things Stand
 
-Scholars and the churches agree that the letters are real letters addressed to particular situations, that they are among the earliest Christian writings that survive, and that all thirteen are received as Scripture. They disagree about whether Paul wrote six of them, about how to read his teaching on the law, the Gentiles, and Israel, and about passages on the roles of women and men and on sexual conduct. The letters matter because the churches have taken from them much of their teaching about Christ, salvation, the church, and Christian life.
+Scholars and the churches agree that the undisputed letters were written to particular churches and people about real situations, that the earliest of them are among the earliest Christian writings that survive, and that the churches receive all thirteen as Scripture. They disagree about whether Paul wrote six of them, about how to read his teaching on the law, the Gentiles, and Israel, and about passages on the roles of women and men and on sexual conduct. The letters matter because the churches have taken from them much of their teaching about Christ, salvation, the church, and Christian life.
 
 ## Related Articles
 

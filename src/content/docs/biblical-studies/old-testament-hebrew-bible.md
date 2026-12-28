@@ -94,7 +94,7 @@ The passages below illustrate the divisions, themes, and use of the Old Testamen
 
 ## Where Things Stand
 
-Jews and Christians share the same writings, and both traditions agree that the collection grew over many centuries and speaks of creation, covenant, law, prophecy, judgment, and hope. They differ on how the collection is read, whether as the Tanakh complete in itself or as the first part of a Bible centered on Jesus Christ, and scholars disagree about dating, composition, and history. The differences matter because each name for the collection carries a reading of it, and a reader who knows this can follow each tradition's account on its own terms.
+Jews and Christians share the writings of the Hebrew Bible, and both traditions agree that the collection grew over many centuries and speaks of creation, covenant, law, prophecy, judgment, and hope. They differ on how the collection is read, whether as the Tanakh complete in itself or as the first part of a Bible centered on Jesus Christ, and scholars disagree about dating, composition, and history. The differences matter because the names for the collection can carry a reading of it, and a reader who knows this can follow each tradition's account on its own terms.
 
 ## Related Articles
 

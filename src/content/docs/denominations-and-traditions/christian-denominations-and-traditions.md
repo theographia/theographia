@@ -117,7 +117,7 @@ The passages below are among those most often cited in discussions of church uni
 
 ## Where Things Stand
 
-The families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ as fully God and fully human, on the authority of the Bible, and on baptism, though not all of them accept every council. They differ on authority, on the church and ministry, on the sacraments, and on how salvation is received, and they also differ on the very words used to describe one another. The differences matter because they are the reason for the divisions described below, and each family is best understood in its own terms.
+Most of the families agree on one God as Father, Son, and Holy Spirit, on Jesus Christ as fully God and fully human, on the authority of the Bible, and on the practice of baptism, though not all of them accept every council. They differ on authority, on the church and ministry, on the sacraments, and on how salvation is received, and they also differ on the very words used to describe one another. The differences matter because they are the reason for the divisions described above, and each family is best understood in its own terms.
 
 ## Related Articles
 

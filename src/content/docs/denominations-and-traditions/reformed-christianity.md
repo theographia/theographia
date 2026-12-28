@@ -93,7 +93,7 @@ The Reformed churches teach that Christ has appointed the offices in the church.
 
 ## Where Things Stand
 
-Reformed Christians agree on the sovereignty and glory of God, the authority of Scripture, the covenant, two sacraments, and the ordering of the church by elders. They differ on how the five points of Dort are to be stated, on whether Christ died for all or only for the elect, on the regulative principle of worship, and on the ordination of women. The matter is of weight because election and the covenant are the points on which Arminians, Lutherans, Baptists, and others differ most from them, and on which Reformed churches have most often divided among themselves.
+Reformed Christians agree on the sovereignty and glory of God, the authority of Scripture, the covenant, two sacraments, and the ordering of the church by elders. They differ on how the five points of Dort are to be stated, on whether Christ died for all or only for the elect, on the regulative principle of worship, and on the ordination of women. The matter is of weight because election and the covenant are central to Reformed teaching, and its teaching on election has been criticized by Catholic, Orthodox, Lutheran, and Arminian Christians from different positions.
 
 ## Related Articles
 
