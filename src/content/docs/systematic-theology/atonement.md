@@ -87,7 +87,7 @@ Traditions disagree on several related questions.
 
 **The Reformation and after.** The Reformers emphasized that the atonement is accomplished by Christ alone and received by faith, and Calvin and the later Reformed tradition developed penal substitution. Debates about limited atonement and other questions followed.[^calvin-inst-wjk][^schaff-creeds3]
 
-**The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories further, the recovery of Christus Victor by Aulén, and new emphases on the solidarity of Christ with the oppressed. Some recent scholars, such as Joel Green, have emphasized the plurality of images.[^beilby-atonement]
+**The modern period.** In the nineteenth and twentieth centuries, theologians developed moral-influence theories further, Aulén brought back the theme of Christus Victor, and others put new weight on the solidarity of Christ with the oppressed. Some recent scholars, such as Joel Green, have emphasized the plurality of images.[^beilby-atonement]
 
 ## Key Scripture References
 

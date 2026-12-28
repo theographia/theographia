@@ -27,7 +27,7 @@ In Job and [Zechariah](https://en.wikipedia.org/wiki/Book_of_Zechariah "Zecharia
 
 ### The serpent
 
-Genesis 3 tells how a serpent led the first woman and man to disobey God. [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") never calls it Satan.[^heiser-demons][^walton-demons] That link appears in later writings. Most readers find it in the [Book of Revelation](/biblical-studies/book-of-revelation/), though John and Harvey Walton doubt that Revelation means the serpent of Genesis:
+Genesis 3 tells how a serpent led the first woman and man to disobey God. [Genesis](https://en.wikipedia.org/wiki/Book_of_Genesis "Genesis on Wikipedia") never calls it Satan.[^heiser-demons][^walton-demons] That link appears in later writings. Most readers find it in the [Book of Revelation](/biblical-studies/book-of-revelation/), though John and Harvey Walton doubt that Revelation is identifying the serpent of Genesis as Satan:[^walton-demons]
 
 > And the great dragon was hurled down — that ancient serpent called the devil and Satan, the deceiver of the whole world. He was hurled to the earth, and his angels with him.
 >
@@ -44,7 +44,7 @@ Many people know the story of Lucifer, the brightest of the angels, who rebelled
 - **Luke 10:18.** Jesus says, "I saw Satan fall like lightning from heaven" (BSB).
 - **Revelation 12:4** speaks of a dragon whose tail sweeps away a third of the stars.
 
-Early in the third century [Tertullian](/historical-figures-and-councils/tertullian/) used both passages when he wrote about the devil.[^wright-satan] [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah's words as an account of Satan's fall, and thought that Ezekiel's described another angel, who had charge of Tyre.[^origen-principles-1b] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) and most later teachers agreed that Lucifer was Satan.[^ndt-davie] [Aquinas](/historical-figures-and-councils/thomas-aquinas/) taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
+Early in the third century [Tertullian](/historical-figures-and-councils/tertullian/) used both passages when he wrote about the devil.[^wright-satan] [Origen](/historical-figures-and-councils/origen-of-alexandria/) read Isaiah's words as an account of Satan's fall, and thought that Ezekiel's described another angel, who had charge of Tyre.[^origen-principles-1b] [Augustine](/historical-figures-and-councils/augustine-of-hippo/) also took Lucifer to be Satan,[^wright-satan] and many later teachers, including [Aquinas](/historical-figures-and-councils/thomas-aquinas/) and [Calvin](/historical-figures-and-councils/john-calvin/), held that the devil was an angel who fell.[^ndt-davie] Aquinas taught that the first [sin](/systematic-theology/sin/) of the devil was pride.[^aquinas-st1-63]
 
 Modern scholars agree that both prophets were speaking of human kings.[^heiser-demons] They disagree about what lies behind the words. Heiser and others think that [the prophets](/biblical-studies/old-testament-prophets/) compared the kings to an older story of a heavenly rebel, and that the passages can therefore shed light on Genesis 3.[^heiser-demons] Archie Wright and the Waltons allow that the prophets may borrow from old myths, but they think that the passages are about human kings and tell us nothing about Satan.[^wright-satan][^walton-demons] Heiser also denies that the Bible teaches a rebellion of a third of the angels before the [creation](/systematic-theology/creation/) of humankind. The one passage that comes close, Revelation 12, is about the birth of the Messiah.[^heiser-demons]
 
@@ -113,7 +113,7 @@ Fear of the devil had terrible results. [Witchcraft](https://en.wikipedia.org/wi
 ### What the churches teach
 
 - **Catholics** teach that Satan is a fallen angel whose choice cannot be undone, and whose power is "not infinite."[^ccc-fall]
-- **Orthodox** Christians teach that the devil is a fallen bodiless spirit, and that overcoming his temptations is the goal of the spiritual life.[^oca-devil]
+- **Orthodox** Christians teach that the devil is an angel who fell, a spirit without a body, and that the spiritual life aims at victory over his temptations.[^oca-devil]
 - **Evangelical and Pentecostal** Protestants generally hold that Satan is a real, personal being.
 - **Many mainline Protestants** take Satan as a symbol of evil that is larger than any one person.
 

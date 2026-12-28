@@ -79,7 +79,7 @@ Why some come to faith and others do not is one of the most discussed questions.
 The tradition has interpreted this and related texts in several ways.
 
 - **Augustinian and [Reformed](/denominations-and-traditions/reformed-christianity/) views.** God has from eternity chosen those who will be saved, unconditionally, and gives them faith and perseverance. [Calvin](/historical-figures-and-councils/john-calvin/) and the Reformed confessions teach this, and some Reformed theologians also speak of a decree of reprobation, while others stress that God's decree to pass over the non-elect differs from his decree to save. [Lutherans](/denominations-and-traditions/lutheran-christianity/) teach that God has elected believers in Christ but do not teach a decree of reprobation.[^calvin-inst-wjk]
-- **Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) views.** God's election is conditioned on his [foreknowledge](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/) of faith,[^allison-baker-dict] or is corporate, referring to the people in Christ, and salvation is offered to all, with grace enabling but not compelling a response.
+- **Arminian and [Wesleyan](/denominations-and-traditions/wesleyan-and-methodist-traditions/) views.** God's election is conditioned on his [foreknowledge](/apologetics-and-philosophy/divine-omniscience-and-foreknowledge/) of faith,[^allison-baker-dict] or is corporate, referring to the people in Christ,[^olson-arminian] and salvation is offered to all, with grace enabling but not compelling a response.
 - **Catholic teaching.** The church teaches that God predestines to glory but not to damnation, and that human freedom is real and not overridden, and it has allowed various explanations of how they are related.[^ccc]
 - **Eastern Orthodox teaching.** The Orthodox churches generally do not teach unconditional [predestination](/systematic-theology/election-and-predestination/) and speak instead of the cooperation of human freedom with grace.[^ware-orthodox] [John of Damascus](https://en.wikipedia.org/wiki/John_of_Damascus "John of Damascus on Wikipedia") taught that God foreknows what is in our power but does not determine it beforehand.[^damascene-orthodox-faith]
 
@@ -147,6 +147,7 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
+- Olson, Roger E. *Arminian Theology: Myths and Realities*. Downers Grove, IL: InterVarsity Press, 2006.
 - [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/), Article XII. Book of Concord online.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 
@@ -189,3 +190,4 @@ The churches agree that salvation is God's gift in Jesus Christ, that it frees h
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 [^bookofconcord-augsburg]: [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/), Article XII. Book of Concord online.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^olson-arminian]: Olson, Roger E. *Arminian Theology: Myths and Realities*. Downers Grove, IL: InterVarsity Press, 2006.

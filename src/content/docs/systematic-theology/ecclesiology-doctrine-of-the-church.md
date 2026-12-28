@@ -51,7 +51,7 @@ The New Testament mentions apostles, elders or presbyters, overseers or bishops,
 - **[Presbyterian](/denominations-and-traditions/reformed-christianity/).** Authority is held by elders in representative assemblies, as in the Reformed and Presbyterian churches.
 - **Congregational.** Authority rests in the local congregation, as in [Baptist](/denominations-and-traditions/baptist-traditions/) and many other free churches.
 
-Most Protestant churches also teach the priesthood of all believers, drawing on texts such as 1 Peter 2:9, which holds that all Christians have access to God and a share in the church's ministry.[^allison-baker-dict] They have generally not taken this to remove the need for ordained ministers, though they understand ordination differently from the Catholic and Orthodox churches.
+Most Protestant churches also teach the priesthood of all believers, the belief that all Christians have access to God and a share in the church's ministry, drawing on texts such as 1 Peter 2:9.[^allison-baker-dict] They have generally not taken this to remove the need for ordained ministers, though they understand ordination differently from the Catholic and Orthodox churches.
 
 ### Word, sacrament, and discipline
 

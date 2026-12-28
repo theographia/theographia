@@ -60,7 +60,7 @@ The question of whether salvation is by grace or by works is central to the [Pro
 
 ### Grace and the church
 
-Most traditions teach that grace is given through the life of the church, in the preaching of the word, in prayer, and in the sacraments. Catholic and Orthodox teaching holds that the sacraments confer grace, and the Catholic doctrine of the sacraments describes them as efficacious signs of grace.[^ccc] Protestant churches differ, with Lutherans and [Anglicans](/denominations-and-traditions/anglican-communion/) holding that the sacraments are means of grace, and some other Protestant groups holding that they are primarily signs and acts of obedience. The articles on the sacraments will describe these differences.
+Most traditions teach that grace is given through the life of the church, in the preaching of the word, in prayer, and in the sacraments. Catholic and Orthodox teaching holds that the sacraments confer grace,[^ccc][^ware-orthodox] and the Catholic doctrine of the sacraments describes them as efficacious signs of grace.[^ccc] Protestant churches differ, with Lutherans and [Anglicans](/denominations-and-traditions/anglican-communion/) holding that the sacraments are means of grace, and some other Protestant groups holding that they are primarily signs and acts of obedience. The articles on the sacraments will describe these differences.
 
 ### Disputed questions
 
