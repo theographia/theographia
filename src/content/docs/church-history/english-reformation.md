@@ -82,7 +82,7 @@ See [Scripture and Its Authority](/systematic-theology/scripture-and-its-authori
 
 ## Where Things Stand
 
-Historians agree that the English Reformation began with a question of authority, was carried out under royal direction, and was a long and uneven process, and that Elizabeth's settlement restored the break with Rome and gave England a Protestant church that kept its bishops. They disagree about how far the English people welcomed it, whether to speak of one Reformation or several, and what Anglicanism essentially is. The questions matter because the answers decide whether the Church of England is understood as a continuation of the medieval church or as a Protestant body.
+Historians agree that the English Reformation began with a question of authority, was carried out under royal direction, and was a long and uneven process, and that Elizabeth's settlement restored the break with Rome and gave England a Protestant church that kept its bishops. They disagree about how far the English people welcomed it, whether to speak of one Reformation or several, and what Anglicanism essentially is. The questions matter because the answers decide whether the stress falls on the Church of England's continuity with the medieval church or on its Protestant character.
 
 ## Related Articles
 

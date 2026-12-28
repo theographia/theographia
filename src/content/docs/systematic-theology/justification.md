@@ -94,7 +94,7 @@ The passages below are among those most often cited in the doctrine of justifica
 
 ## Where Things Stand
 
-All the main Christian traditions hold that justification is God's gift and not something that human beings earn, and the 1999 Joint Declaration states a Lutheran and Catholic consensus on its basic truths and says that the remaining differences in explaining it are no longer grounds for condemnation. What is still disputed is whether justification is a declaration or a making righteous, or both, what its ground is, and what place works have, and whether the new readings of Paul and the Joint Declaration, which some critics say leaves the differences unresolved, have settled the older disagreements. The question matters because these differences helped to divide the Western church at the Reformation, and the way each tradition answers it shapes how it speaks of grace, faith, and good works.
+All the main Christian traditions hold that justification is God's gift and not something that human beings earn, and the 1999 Joint Declaration states a Lutheran and Catholic consensus on the basic truths of the doctrine and says that the remaining differences in explaining it are no longer grounds for condemnation. What is still disputed is whether justification is a declaration or a making righteous, or both, what its ground is, and what place works have, and whether the new readings of Paul and the Joint Declaration, which some critics say leaves the differences unresolved, have settled the older disagreements. The question matters because these differences helped to divide the Western church at the Reformation, and the way each tradition answers it shapes how it speaks of grace, faith, and good works.
 
 ## Related Articles
 
