@@ -54,7 +54,7 @@ This view is often called memorialism, and it is common today, especially among 
 
 Some of Zwingli's own followers thought that he did not go far enough. They argued that if a sacrament is a pledge of faith, it should be given only to those who can believe.[^macculloch-history] Zwingli defended infant baptism chiefly by comparing it with circumcision, the sign of God's [covenant](/biblical-studies/covenant-in-the-bible/) with [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia").[^schaff-hcc8-anabaptists]
 
-In January 1525 the council ordered them to have their infants baptized or leave. They began instead to baptize one another.[^schaff-hcc8-anabaptists] The council then threatened them with death by drowning. [Felix Manz](https://en.wikipedia.org/wiki/Felix_Manz "Felix Manz on Wikipedia") was tied up and drowned in the river [Limmat](https://en.wikipedia.org/wiki/Limmat "Limmat on Wikipedia") on 5 January 1527, and six people in all were put to death in Zurich by 1532.[^schaff-hcc8-anabaptists] The council passed the sentences. Schaff says that it is not known whether Zwingli agreed to the death penalty, but that he did not openly oppose it. The Oxford dictionary says that he acquiesced.[^odcc] He told the [Strasbourg](https://en.wikipedia.org/wiki/Strasbourg "Strasbourg on Wikipedia") reformer [Wolfgang Capito](https://en.wikipedia.org/wiki/Wolfgang_Capito "Wolfgang Capito on Wikipedia") that the magistrates had condemned Manz reluctantly and from necessity.[^schaff-hcc8-anabaptists]
+In January 1525 the council ordered parents to have their infants baptized or leave. Four days later some of these radicals began to baptize one another.[^shelley-plain] The council then threatened them with death by drowning. [Felix Manz](https://en.wikipedia.org/wiki/Felix_Manz "Felix Manz on Wikipedia") was tied up and drowned in the river [Limmat](https://en.wikipedia.org/wiki/Limmat "Limmat on Wikipedia") on 5 January 1527, and six people in all, by Schaff's count, were put to death in Zurich by 1532.[^schaff-hcc8-anabaptists] The council passed the sentences. Schaff says that it is not known whether Zwingli agreed to the death penalty, but that he did not openly oppose it. The Oxford dictionary says that he acquiesced.[^odcc] He told the [Strasbourg](https://en.wikipedia.org/wiki/Strasbourg "Strasbourg on Wikipedia") reformer [Wolfgang Capito](https://en.wikipedia.org/wiki/Wolfgang_Capito "Wolfgang Capito on Wikipedia") that the magistrates had condemned Manz reluctantly and from necessity.[^schaff-hcc8-anabaptists]
 
 ## Historical Context
 
@@ -118,6 +118,7 @@ His last words were reported as, "They may kill the body, but they cannot kill t
 - Schaff, Philip. [*History of the Christian Church*, vol. 8: *The Swiss Reformation*](https://www.ccel.org/ccel/schaff/hcc8.html). 1893. Christian Classics Ethereal Library.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+- Shelley, Bruce L. *Church History in Plain Language*. Updated 3rd ed. Nashville: Thomas Nelson, 2008.
 
 **Early texts and church documents**
 
@@ -152,3 +153,4 @@ His last words were reported as, "They may kill the body, but they cannot kill t
 [^schaff-hcc8-heathen]: Schaff, Philip. *History of the Christian Church*, vol. 8, "[Zwingli's Last Theological Labors](https://ccel.org/ccel/schaff/hcc8.iv.v.iv.html)." 1893. Christian Classics Ethereal Library.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
+[^shelley-plain]: Shelley, Bruce L. *Church History in Plain Language*. Updated 3rd ed. Nashville: Thomas Nelson, 2008.

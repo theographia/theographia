@@ -46,7 +46,7 @@ The Bible presents Moses as the greatest of [the prophets](/biblical-studies/old
 
 ### Moses in Judaism
 
-Jews call him *Moshe Rabbenu*, "Moses our teacher."[^jewish-enc-moses] In rabbinic tradition he received at Sinai both the written Torah and the oral teaching that explains it.[^jewish-enc-oral-law] Of all the people in the Bible, he is the one about whom later Jewish legend had the most to tell.[^jewish-enc-moses] The story of the exodus is retold each year at Passover.
+Jews call him *Moshe Rabbenu*, "Moses our teacher," and a rabbinic story of his death calls him "the great teacher of Israel."[^jewish-enc-moses] In rabbinic tradition he received at Sinai both the written Torah and the oral teaching that explains it.[^jewish-enc-oral-law] Of all the people in the Bible, he is the one about whom later Jewish legend had the most to tell.[^jewish-enc-moses] The story of the exodus is retold each year at Passover.
 
 ### Moses in the New Testament
 

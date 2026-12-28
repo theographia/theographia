@@ -118,7 +118,7 @@ Some psalms ask God to strike down enemies. The end of Psalm 137, about the chil
 
 ### Widely agreed
 
-Most modern scholars hold that the psalms come from a variety of authors and from very different dates.[^odcc] It is also widely agreed that worship shaped the book, and few books of the Old Testament have been prayed so much.
+Few modern scholars think that one person wrote all the psalms; they are usually seen as the work of many poets over a long time.[^odcc] It is also widely agreed that worship shaped the book, and few books of the Old Testament have been prayed so much.
 
 ## Related Articles
 

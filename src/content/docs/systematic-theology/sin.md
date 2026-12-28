@@ -177,7 +177,7 @@ The major traditions agree that sin affects the whole human race, that it has da
 - My Jewish Learning. [The Birth of the Good Inclination](https://www.myjewishlearning.com/article/the-birth-of-the-good-inclination/).
 - Reconstructing Judaism. [Sin and Forgiveness](https://www.reconstructingjudaism.org/article/sin-and-forgiveness/).
 
-[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website. Cited here for paragraphs 402 to 405 (original sin, and sin and death), 1446 to 1449 (penance), 1735 (what lessens responsibility), 1853 to 1860 (kinds of sin), and 1869 (structures of sin).
+[^ccc]: Catholic Church. [*Catechism of the Catholic Church*](https://www.vatican.va/archive/ENG0015/_INDEX.HTM). Vatican website. Cited here for paragraphs 402 to 405 (original sin, and sin and death), 1446 to 1449 (penance), 1735 (what lessens responsibility), 1853 to 1860 (kinds of sin), 1866 (the capital sins), and 1869 (structures of sin).
 [^aquinas-summa]: Aquinas, Thomas. Summa Theologica (Christian Classics Ethereal Library).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. Penguin, 1993.
 [^louth-eo]: Louth, Andrew. *Introducing Eastern Orthodox Theology*. IVP Academic, 2013.

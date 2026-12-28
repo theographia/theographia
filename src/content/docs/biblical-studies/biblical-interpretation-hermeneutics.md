@@ -86,7 +86,7 @@ The letter to [Timothy](https://en.wikipedia.org/wiki/Saint_Timothy "Timothy on 
 2. **One meaning or many.** Some interpreters hold that a text has one determinate meaning, usually that of its human author. Others hold that texts can have a "fuller" sense, unknown to the human author but intended by God, within the context of the whole Bible.
 3. **The role of the reader.** The twentieth-century philosopher [Hans-Georg Gadamer](https://en.wikipedia.org/wiki/Hans-Georg_Gadamer "Hans-Georg Gadamer on Wikipedia") argued that every reader brings a horizon of understanding to the text, and [Paul Ricoeur](https://en.wikipedia.org/wiki/Paul_Ric%C5%93ur "Paul Ricoeur on Wikipedia") stressed that a text can carry more than one meaning.[^sep-hermeneutics] Some scholars infer that no reading is neutral. Others warn that this can leave a text with no meaning of its own.
 4. **Historical criticism and faith.** Some scholars hold that historical-critical study is a necessary and beneficial servant of interpretation in the church. Others say it has been taken as a replacement for reading the Bible as Scripture. Many hold that critical study and faithful reading can be combined.
-5. **Contextual readings.** Liberation, feminist, womanist, postcolonial, and other approaches argue that readers' social location affects interpretation and that the Bible should be read with attention to the poor and the marginalized.[^ndt-davie] Their critics ask how such readings are tested against the text. The debate continues and is not settled by this article.
+5. **Contextual readings.** Liberation, feminist, womanist, postcolonial, and other approaches argue that readers' social location affects interpretation and that the Bible should be read with attention to the poor and the marginalized.[^ndt-davie][^dyrness-gdt] Their critics ask how such readings are tested against the text. The debate continues and is not settled by this article.
 6. **Applying ancient texts.** Traditions differ about how commands given to [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") or to the early church apply to later believers, and about which instructions are bound to their time and which are lasting. The discussion of the law of [Moses](/historical-figures-and-councils/moses/), of the role of women in ministry, and of war and violence are well-known examples, and each has its own article.
 
 ## Historical Context
@@ -130,6 +130,7 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 
 **Interpretation and method**
 
+- Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.
 - Stanford Encyclopedia of Philosophy. [*Hermeneutics*](https://plato.stanford.edu/archIves/win2022/entries/hermeneutics/).
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
@@ -167,3 +168,4 @@ Traditions agree that interpretation needs attention to the words, the genre, an
 [^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 [^kelly-ecd]: Kelly, J. N. D. *Early Christian Doctrines*. London: Continuum, 2001.
+[^dyrness-gdt]: Dyrness, William A., and Veli-Matti Kärkkäinen, eds. *Global Dictionary of Theology*. IVP Academic, 2008.

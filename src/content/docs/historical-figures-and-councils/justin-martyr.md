@@ -116,7 +116,7 @@ Catholics, Orthodox, and Anglicans honor Justin as a saint. His feast is June 1 
 ### Questions still debated
 
 1. **Did philosophy change his faith?** Some have said that he dressed Greek ideas in Christian words. Gerald Bray points out that Justin first tried to convince his pagan readers of the truth of the Jewish Scriptures. He also says that Greek philosophy had pride of place in his defense of the faith.[^forrest-apologetics]
-2. **Who were his readers?** The *Apologies* are addressed to the emperor and to the Roman Senate. It is not known whether they ever arrived, and Christians may have been the real audience.[^odcc][^forrest-apologetics]
+2. **Who were his readers?** The *Apologies* are addressed to the emperor and to the Roman Senate. It is not known whether they ever arrived, or whether the people they were addressed to read them.[^forrest-apologetics]
 3. **How fair is he to Judaism?** Bray judges that his knowledge of it was not very deep, but that he took it more seriously than most Christians of his day did.[^forrest-apologetics]
 
 ## Related Articles
