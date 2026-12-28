@@ -117,7 +117,7 @@ The Catholic Church teaches that purification after death exists and leaves most
 - Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 - [Purgatory](https://www.newadvent.org/cathen/12575a.htm). *The Catholic Encyclopedia*, vol. 12 (1911).
 - Schaff, Philip, ed. *The Creeds of Christendom*, vol. 2. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds2.html).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Orthodox and Protestant confessions and writers**
 
@@ -169,4 +169,4 @@ The Catholic Church teaches that purification after death exists and leaves most
 [^tertullian-monogamy]: Tertullian. [*On Monogamy*](https://ccel.org/ccel/schaff/anf04.iii.html). Ante-Nicene Fathers, vol. 4. Christian Classics Ethereal Library.
 [^tertullian-corona]: Tertullian. [*The Chaplet (De Corona)*](https://ccel.org/ccel/schaff/anf03.iv.html). Ante-Nicene Fathers, vol. 3. Christian Classics Ethereal Library.
 [^cyprian-epistles]: Cyprian. [*Epistles*](https://ccel.org/ccel/schaff/anf05.iv.html). Ante-Nicene Fathers, vol. 5. Christian Classics Ethereal Library.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

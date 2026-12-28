@@ -154,7 +154,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009.
 - Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006.
-- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. See the entries "Theodicy," "Evil," "Impassibility of God and human suffering," "Process theology," and "Open theism/openness theology."
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - The Jewish Encyclopedia. ["Laws, Noachian."](https://www.jewishencyclopedia.com/articles/9679-laws-noachian) 1906.
 - Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 - Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
@@ -194,7 +194,7 @@ Jews and Christians agree that the Bible tells of God binding himself to Noah, A
 [^anf1]: Roberts, Alexander, and James Donaldson, eds. [Ante-Nicene Fathers, vol. 1](https://www.ccel.org/ccel/schaff/anf01.html). Christian Classics Ethereal Library.
 [^hahn-catholic-dict]: Hahn, Scott, ed. *Catholic Bible Dictionary*. New York: Doubleday, 2009. See the entry "Covenant."
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entries "Covenant" and "Treaty."
-[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016. See the entries "Theodicy," "Evil," "Impassibility of God and human suffering," "Process theology," and "Open theism/openness theology."
+[^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 [^je-noachian]: The Jewish Encyclopedia. ["Laws, Noachian."](https://www.jewishencyclopedia.com/articles/9679-laws-noachian) 1906.
 [^allison-baker-dict]: Allison, Gregg R. *The Baker Compact Dictionary of Theological Terms*. Grand Rapids: Baker Books, 2016.
 [^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.

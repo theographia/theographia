@@ -123,7 +123,7 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 - Fee, Gordon D., and Douglas Stuart. *How to Read the Bible for All Its Worth*. 4th ed. Grand Rapids: Zondervan, 2014.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Allison, Gregg R. *Historical Theology: An Introduction to Christian Doctrine*. Grand Rapids: Zondervan, 2011.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Systematic and historical context**
 
@@ -148,4 +148,4 @@ Scholars agree that the Bible's writers are many and that themes such as covenan
 [^bray-biblical-theology]: Bray, Gerald L. ["Biblical Theology and From Where It Came."](https://swbtsv7.s3.amazonaws.com/media/Theology_Journal/55.2/55.2_Bray.pdf) *Southwestern Journal of Theology* 55.2 (Spring 2013).
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. IVP Academic, 2016.
 [^allison-historical]: Allison, Gregg R. *Historical Theology: An Introduction to Christian Doctrine*. Grand Rapids: Zondervan, 2011.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

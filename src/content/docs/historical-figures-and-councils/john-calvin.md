@@ -135,7 +135,7 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 - Manetsch, Scott M. *Calvin's Company of Pastors: Pastoral Care and the Emerging Reformed Church, 1536-1609*. New York: Oxford University Press, 2013.
 - Muller, Richard A. *Calvin and the Reformed Tradition: On the Work of Christ and the Order of Salvation*. Grand Rapids: Baker Academic, 2012.
 - Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **The Reformed tradition and its setting**
 
@@ -169,4 +169,4 @@ Historians agree that Calvin was a pastor, preacher, and commentator of great in
 [^schaff-creeds]: Schaff, Philip. *The Creeds of Christendom*, vol. 1. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds1.html).
 [^schaff-creeds3]: Schaff, Philip. *The Creeds of Christendom*, vol. 3. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/creeds3.html).
 [^ware-orthodox]: Ware, Kallistos. *The Orthodox Church*. London: Penguin, 1993.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

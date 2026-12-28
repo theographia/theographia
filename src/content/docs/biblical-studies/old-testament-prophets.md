@@ -131,7 +131,7 @@ Jews and Christians agree that the prophets spoke in the name of the LORD to the
 - Hirsch, Emil G., J. Frederic McCurdy, and Joseph Jacobs. ["Prophets and Prophecy."](https://www.jewishencyclopedia.com/articles/12389-prophets-and-prophecy) *The Jewish Encyclopedia*. 1906.
 - Huffmon, Herbert B. ["What Was a Prophet?"](https://www.bibleodyssey.org/articles/what-was-a-prophet/) Bible Odyssey (Society of Biblical Literature).
 - Williamson, H. G. M. ["How Many Isaiahs Were There?"](https://www.bibleodyssey.org/articles/how-many-isaiahs-were-there/) Bible Odyssey (Society of Biblical Literature).
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Collins, John J. *Introduction to the Hebrew Bible: Prophecy*. 3rd ed. Minneapolis: Fortress Press, 2018.
 - Schaff, Philip. *History of the Christian Church*, vol. 8: *Modern Christianity. The Swiss Reformation*. 3rd ed., rev. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/hcc8.html). A public-domain history of 1893, used here for events and dates, not for current scholarly judgments.
 - Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965).
@@ -165,7 +165,7 @@ Jews and Christians agree that the prophets spoke in the name of the LORD to the
 [^sh-isaiah]: Jackson, Samuel Macauley, ed. ["Isaiah."](https://archive.org/details/00829574.6.emory.edu) *The New Schaff-Herzog Encyclopedia of Religious Knowledge*, vol. 6. 1910.
 [^hb-isaiah-52-13]: Rashi and Ibn Ezra on Isaiah 52:13. [Commentaries on Isaiah 52:13](https://hebrewbible.app/en/resources/commentary/Isaiah.52.13). Hebrew Bible app (Judaica Press translation of Rashi; Friedlander's 1873 translation of Ibn Ezra).
 [^mounce]: Mounce, William D., ed. *Mounce's Complete Expository Dictionary of Old and New Testament Words*. Grand Rapids: Zondervan, 2006. Entry "Prophet."
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 [^collins-hb-prophecy]: Collins, John J. *Introduction to the Hebrew Bible: Prophecy*. 3rd ed. Minneapolis: Fortress Press, 2018.
 [^schaff-hcc8]: Schaff, Philip. *History of the Christian Church*, vol. 8: *Modern Christianity. The Swiss Reformation*. 3rd ed., rev. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/hcc8.html). A public-domain history of 1893, used here for events and dates, not for current scholarly judgments.
 [^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (Dogmatic Constitution on Divine Revelation, 1965).

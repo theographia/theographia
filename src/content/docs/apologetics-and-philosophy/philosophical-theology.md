@@ -117,7 +117,7 @@ Most Christian traditions make some use of philosophy in explaining what they be
 - Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
 - Vallicella, William F. [*Divine Simplicity*](https://plato.stanford.edu/archives/spr2026/entries/divine-simplicity/). Stanford Encyclopedia of Philosophy.
 - Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
-- Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
+- Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapter 7. New Advent.
 - McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 - Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.
 
@@ -144,6 +144,6 @@ Most Christian traditions make some use of philosophy in explaining what they be
 [^schneider-orthodox-philosophy]: Schneider, Christoph, ed. *Theology and Philosophy in Eastern Orthodoxy: Essays on Orthodox Christianity and Contemporary Thought*. Eugene, OR: Pickwick, 2019, introduction.
 [^anselm-proslogium]: Anselm of Canterbury. [*Proslogium*](https://sourcebooks.fordham.edu/basis/anselm-proslogium.asp), trans. Sidney Norton Deane, chapter 1. Fordham Internet Medieval Sourcebook.
 [^sep-medieval-philosophy]: Stanford Encyclopedia of Philosophy. [*Medieval Philosophy*](https://plato.stanford.edu/archives/spr2023/entries/medieval-philosophy/).
-[^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapters 7, 13, 15, 19, 21, 31 and 32. New Advent.
+[^tertullian-prescription]: Tertullian. [*The Prescription Against Heretics*](https://www.newadvent.org/fathers/0311.htm), chapter 7. New Advent.
 [^mcgrath-ct]: McGrath, Alister E. *Christian Theology: An Introduction*. 6th ed. Chichester: Wiley.
 [^brown-nt]: Brown, Raymond E. *An Introduction to the New Testament*. New York: Doubleday, 1997.

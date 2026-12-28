@@ -137,7 +137,7 @@ Almost all scholars agree that Paul wrote Galatians, that it answers a demand th
 - Bruce, F. F. *The Epistle to the Galatians: A Commentary on the Greek Text*. New International Greek Testament Commentary. Exeter: Paternoster; Grand Rapids: Eerdmans, 1982.
 - Dunn, James D. G. *The Theology of Paul's Letter to the Galatians*. Cambridge: Cambridge University Press, 1993.
 - Schreiner, Thomas R. *Galatians*. Zondervan Exegetical Commentary on the New Testament. Grand Rapids: Zondervan, 2010.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 
 **Ancient readers**
 
@@ -157,4 +157,4 @@ Almost all scholars agree that Paul wrote Galatians, that it answers a demand th
 [^augustine-lying-ccel]: Augustine. *On Lying*, section 43. In *Nicene and Post-Nicene Fathers*, series 1, vol. 3, ed. Philip Schaff. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/npnf103.html).
 [^augustine-confessions-ccel]: Augustine. Letter 28 (to Jerome) and Letter 75 (Jerome's reply). In *Nicene and Post-Nicene Fathers*, series 1, vol. 1, ed. Philip Schaff. [Christian Classics Ethereal Library](https://www.ccel.org/ccel/schaff/npnf101.html).
 [^accs-galatians]: Edwards, Mark J., ed. *Galatians, Ephesians, Philippians*. Ancient Christian Commentary on Scripture: New Testament 8. Downers Grove, IL: InterVarsity Press, 1998. Section on Galatians 2:11-14.
-[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997. See the entries "Francis of Assisi," "Franciscan Order," "Canticle of the Sun," and "Little Flowers of St Francis."
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
