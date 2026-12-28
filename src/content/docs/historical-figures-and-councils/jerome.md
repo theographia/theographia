@@ -90,7 +90,7 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 
 - **Catholics** honor him as a saint and as one of the four great teachers, or doctors, of the Western church.[^odcc] In 1546 the Council of Trent declared the Vulgate to be the authentic Latin edition for public use.[^schaff-creeds2-trent] The Second Vatican Council quoted his saying that "ignorance of the Scriptures is ignorance of Christ."[^dei-verbum]
 - **Orthodox** Christians also count him as a saint. The Greek Old Testament, and not the Hebrew, remained the Bible of their worship.
-- **Protestants** have valued his return to the original languages and his short list of Old Testament books. The Augsburg Confession denied that monastic life is a state of perfection, and the Anglican Thirty-Nine Articles rejected the adoration of relics.[^schaff-creeds3][^articles-1801]
+- **Protestants** have valued his return to the original languages and his short list of Old Testament books. On two points close to Jerome's heart the churches of the Reformation differed from him: the Augsburg Confession denied that monastic life is a state of perfection, and the Anglican Thirty-Nine Articles rejected the adoration of relics.[^schaff-creeds3][^articles-1801]
 - **Scholars** praise his learning. The *Catholic Encyclopedia* placed him first among ancient interpreters of the Bible, and also said that his commentaries were hasty and uneven.[^cathen-jerome] Diarmaid MacCulloch calls him "brilliant but quarrelsome."[^macculloch-history]
 
 ### Questions still discussed
