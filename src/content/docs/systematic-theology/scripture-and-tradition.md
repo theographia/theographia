@@ -90,7 +90,7 @@ Catholic, Orthodox, and Protestant writers agree that the gospel was received fr
 - [Catholic Reformation and Council of Trent](/church-history/catholic-reformation-and-council-of-trent/)
 - [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
 - [Protestant Reformation](/church-history/protestant-reformation/)
-- Development of Doctrine
+- [Development of Doctrine](/systematic-theology/development-of-doctrine/)
 
 ## Selected Bibliography
 

@@ -9685,5 +9685,89 @@
 		"url": "https://manaz.org/mt-content/uploads/2024/08/2023-manual.pdf",
 		"expect": "",
 		"note": "PDF on a district site of the church. The historical statement and paragraph 501 on women in ministry read 2026-12-27. The same position is on nazarene.org/women-clergy."
+	},
+	{
+		"id": "mcgrath-nature",
+		"kind": "book",
+		"who": "McGrath, Alister E.",
+		"title": "The Nature of Christian Doctrine: Its Origins, Development, and Function",
+		"publisher": "Oxford University Press",
+		"year": "2024",
+		"isbn": "9780198901440",
+		"note": "In Jonathan's library (epub). Chapter 2 read in part 2026-12-27: the laboratory comparison, and why 'heretical' is a theological judgment."
+	},
+	{
+		"id": "pomazansky-odt",
+		"kind": "book",
+		"who": "Pomazansky, Michael",
+		"title": "Orthodox Dogmatic Theology: A Concise Exposition",
+		"publisher": "St. Herman of Alaska Brotherhood",
+		"year": "2005",
+		"isbn": "9780938635697",
+		"note": "3rd edition, 2005, by the copyright page of the copy read. The checker reports a year mismatch because Open Library lists only the 1997 printing under this ISBN. In Jonathan's library (epub). Appendix I on dogmatic development and the passage on the two Marian dogmas read 2026-12-27."
+	},
+	{
+		"id": "congar-tradition",
+		"kind": "book",
+		"who": "Congar, Yves",
+		"title": "The Meaning of Tradition",
+		"publisher": "Ignatius Press",
+		"year": "2004",
+		"isbn": "9781586170219",
+		"note": "In Jonathan's library (epub). Foreword and the passage following Blondel on tradition read in part 2026-12-27."
+	},
+	{
+		"id": "gregory-oration31",
+		"kind": "online",
+		"who": "Gregory of Nazianzus",
+		"title": "Oration 31 (Fifth Theological Oration), on the Holy Spirit (New Advent)",
+		"url": "https://www.newadvent.org/fathers/310231.htm",
+		"expect": "perfection is reached by additions",
+		"note": "Section 26 read 2026-12-27."
+	},
+	{
+		"id": "harnack-dogma1",
+		"kind": "online",
+		"who": "Harnack, Adolf",
+		"title": "History of Dogma, vol. 1 (1894; Internet Archive)",
+		"url": "https://archive.org/details/historydogma01harngoog",
+		"expect": "",
+		"note": "Public domain. The definition of dogma (p. 17) read 2026-12-27 in the Christian Open Library's copy."
+	},
+	{
+		"id": "orr-progress",
+		"kind": "online",
+		"who": "Orr, James",
+		"title": "The Progress of Dogma (1901; Internet Archive)",
+		"url": "https://archive.org/details/theprogressofdog00orrduoft",
+		"expect": "",
+		"note": "Public domain. Passage on the matching historical and logical order read 2026-12-27 in the Christian Open Library's copy."
+	},
+	{
+		"id": "bossuet-variations",
+		"kind": "online",
+		"who": "Bossuet, Jacques-Bénigne",
+		"title": "The History of the Variations of the Protestant Churches, vol. 1 (Sadlier 1845; Internet Archive)",
+		"url": "https://archive.org/details/historyofvariation01boss",
+		"expect": "",
+		"note": "Public domain. Preface read in part 2026-12-27 in the Christian Open Library's copy."
+	},
+	{
+		"id": "lamentabili",
+		"kind": "online",
+		"who": "Holy Office",
+		"title": "Lamentabili Sane (1907; Papal Encyclicals Online)",
+		"url": "https://www.papalencyclicals.net/pius10/p10lamen.htm",
+		"expect": "interpretations and evolutions of the Christian intelligence",
+		"note": "Condemned propositions 20 to 29 and 50 to 65 read 2026-12-27."
+	},
+	{
+		"id": "mysterium-ecclesiae",
+		"kind": "online",
+		"who": "Congregation for the Doctrine of the Faith",
+		"title": "Mysterium Ecclesiae (1973)",
+		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19730705_mysterium-ecclesiae_en.html",
+		"expect": "incompletely (but not falsely)",
+		"note": "Section 5, on the historical condition of dogmatic formulas, read 2026-12-27."
 	}
 ]
