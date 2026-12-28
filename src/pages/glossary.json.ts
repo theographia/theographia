@@ -13,7 +13,8 @@ export async function GET() {
 		.filter((t) => t.hover !== false)
 		.map((t) => ({
 			term: t.term,
-			def: t.definition + (t.varies ? ' Traditions differ.' : ''),
+			// The label is left out when the definition already says that views differ.
+			def: t.definition + (t.varies && !/differ|disagree|divided/i.test(t.definition) ? ' Traditions differ.' : ''),
 			anchor: t.term.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
 			article: t.article ?? null,
 			url: urlOf(t.article) ?? null,
