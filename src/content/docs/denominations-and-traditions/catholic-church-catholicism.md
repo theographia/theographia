@@ -107,7 +107,7 @@ The Eastern Catholic churches, which include the Maronite, [Melkite](https://en.
 
 ## Where Things Stand
 
-The Catholic Church teaches that there are seven sacraments, that the Eucharist is the center of worship, and that Christ gave Peter a special role that continues in the bishop of Rome. Other Christians differ most on the universal jurisdiction and infallibility of the pope and on the relation of tradition to Scripture, and Catholics themselves differ on the interpretation of the Second Vatican Council, on the liturgy, and on governance. The disputes matter because they mark the main points at which the Orthodox and Protestants stand apart from Rome, and the points that ecumenical dialogue takes up.
+The Catholic Church teaches that there are seven sacraments, that the Eucharist is the center of worship, and that Christ gave Peter a special role that continues in the bishop of Rome. Orthodox and Protestant Christians differ from it most on the universal jurisdiction and infallibility of the pope, and Protestants also on the relation of tradition to Scripture, and Catholics themselves differ on the interpretation of the Second Vatican Council, on the liturgy, and on governance. The disputes with other Christians matter because they mark the main points at which the Orthodox and Protestants stand apart from Rome, and the points that ecumenical dialogue takes up.
 
 ## Related Articles
 

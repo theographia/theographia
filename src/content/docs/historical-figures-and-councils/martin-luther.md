@@ -116,7 +116,7 @@ The passages below are among those most important to Luther's teaching.
 
 ## Where Things Stand
 
-Historians and the churches agree that Luther's teaching on justification by faith and his translation of the Bible began the Reformation, and that his writings against the Jews were a grave wrong that Lutheran churches such as the Evangelical Lutheran Church in America have repudiated. They still differ over when he reached his new understanding of justification, whether he posted the theses on the church door, whether the break with Rome could have been avoided, and what he means for the modern world. These questions matter because he is honored by Lutherans as a teacher, judged by Catholics and others on his teachings, and remembered by many for both his gifts and his harshness.
+Historians agree that Luther's protest against indulgences in 1517, joined to his teaching on justification by faith, became the start of the Reformation. Lutheran churches and historians now judge his writings against the Jews with great severity, and the Evangelical Lutheran Church in America rejected them in 1994. Historians still differ over when he reached his new understanding of justification, whether he posted the theses on the church door, whether the break with Rome could have been avoided, and what he means for the modern world. These questions matter because he is honored by Lutherans as a teacher, judged by Catholics and others on his teachings, and remembered by many for both his gifts and his harshness.
 
 ## Related Articles
 

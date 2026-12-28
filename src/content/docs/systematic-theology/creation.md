@@ -106,7 +106,7 @@ The passages below are among those most often cited in the doctrine of creation.
 
 ## Where Things Stand
 
-Christians agree that God is the creator, that creation is good, and that human beings, made in God's image, have a calling within it. They remain divided on how to read Genesis and how to relate it to the scientific consensus, and the question of human origins is still discussed in several traditions. Two practical questions follow from the doctrine. Christians have differed on how it applies to the environment, though many hold that human beings are called to care for creation as stewards, and traditions differ on the place of animals and the rest of creation in God's purposes and in the final renewal.
+Christians agree that God is the creator, that creation is good, and that human beings, made in God's image, have a calling within it. They remain divided on how to read Genesis and how to relate it to the scientific consensus, and the question of human origins is still discussed in several traditions. The doctrine matters because it underlies the Christian attitude toward the body, work, the sacraments, and care for the natural world, and because it is bound up with the hope that God will renew all things.
 
 ## Related Articles
 

@@ -85,7 +85,7 @@ The Reformed churches share with the [Lutherans](/denominations-and-traditions/l
 
 ## Where Things Stand
 
-The Reformed churches share with the Lutherans the main Protestant convictions about Scripture, justification by faith, and the priesthood of all believers, and they differ most clearly from them on how Christ is present in the Lord's Supper. Historians differ about how far Zwingli's reform owed to Luther, and the burning of Servetus at Geneva has been criticized from the sixteenth century onward. The differences matter because they explain why the two movements met at Marburg in 1529 and still remained apart.
+Reformed and Lutheran churches hold the main Protestant convictions in common, but they differ on how Christ is present in the Lord's Supper. Historians differ about how much Zwingli's reform owed to Luther. The dispute over the Supper matters because it explains why the two movements met at Marburg in 1529 and still remained apart.
 
 ## Related Articles
 

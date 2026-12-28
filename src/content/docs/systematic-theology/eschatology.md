@@ -103,7 +103,7 @@ The passages below are among those most often cited in the doctrine of the last 
 
 ## Where Things Stand
 
-All the major traditions confess that Christ will return, that the dead will be raised, that God will judge the world, and that he will make all things new, with the final hope being life with God in a renewed creation. They differ on the state of the dead before the resurrection, on the destiny of those who reject God, on the millennium and the rapture, and on how to read Daniel and Revelation. The difference matters less than the agreement at the center, and Christians have often held that they can disagree on these matters without dividing.
+All the major traditions confess that Christ will return, that the dead will be raised, that God will judge the world, and that he will make all things new, with the final hope being life with God. They differ on the state of the dead before the resurrection, on the destiny of those who reject God, on the millennium and the rapture, and on how to read Daniel and Revelation. The questions matter because they shape what Christians hope for and how they read prophecy. Christians have often held that they can disagree about the millennium without dividing, while the major churches have not accepted universal salvation as doctrine.
 
 ## Related Articles
 

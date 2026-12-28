@@ -100,7 +100,7 @@ The Pentecostal churches also divided over doctrine. Wesleyan-holiness Pentecost
 
 ## Where Things Stand
 
-Pentecostal and Charismatic Christians agree that the Holy Spirit gives power and gifts to the church today, and many hold the Trinity, the deity of Christ, and salvation by grace as other conservative evangelical Protestants do. Disputed are the nature and evidence of Spirit baptism, whether the gifts of the New Testament have continued, and, within the movements themselves, the Trinity, the place of women, and the prosperity gospel. The questions matter because they bear on how Christians understand the work of the Spirit in worship and in daily life, and on how churches that differ on them can relate to one another.
+Pentecostal and Charismatic Christians agree that the Holy Spirit gives power and gifts to the church today, and most Pentecostals hold the Trinity, the deity of Christ, and salvation by grace as conservative evangelical Protestants do. Disputed are the nature and evidence of Spirit baptism, whether the gifts of the New Testament have continued, and, within the movements themselves, the Trinity, the place of women, and the prosperity gospel. The questions matter because they bear on how Christians understand the work of the Spirit in worship and in daily life, and on how churches that differ on them can relate to one another.
 
 ## Related Articles
 

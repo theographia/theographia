@@ -84,7 +84,7 @@ They also feared that radical preaching could lead to revolt, a fear sharpened b
 
 ## Where Things Stand
 
-Historians agree that these movements wanted a more thorough reform than the main reformers and that they were opposed by Catholic and Protestant authorities alike, and the churches that took part in the persecution have since expressed regret. They disagree about whether "Radical Reformation" names a single thing, and about whether Anabaptism had one origin or several. The questions matter because for centuries the radicals were known mostly through their enemies, and the peaceful majority were judged by the deeds of a few.
+Historians agree that these movements wanted a more thorough reform than the main reformers and that they were opposed by Catholic and Protestant authorities alike, and several of the churches that took part in the persecution have since expressed regret. They disagree about whether "Radical Reformation" names a single thing, and about whether Anabaptism had one origin or several. The questions matter because for centuries the radicals were known mostly through their enemies, and the peaceful majority were judged by the deeds of a few.
 
 ## Related Articles
 

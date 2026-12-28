@@ -92,7 +92,7 @@ Historians continue to discuss what Nestorius taught. The condemnation was based
 
 ## Where Things Stand
 
-The churches that count Ephesus as ecumenical agree that Christ is one person and that Mary may be called *Theotokos* as a way of confessing who her son is. They still discuss what Nestorius himself taught, how far politics shaped the council, and whether the division with the Church of the East was necessary. The question matters because the 1994 declaration between the Catholic Church and the Assyrian Church of the East says that the divisions of the past were due in large part to misunderstandings, although the two churches have not yet reached full communion.[^vatican-christological-1994]
+The churches that count Ephesus as ecumenical agree that Christ is one person and that Mary may be called *Theotokos* as a way of confessing who her son is. They still discuss what Nestorius himself taught, how far politics shaped the council, and whether the division with the Church of the East was necessary. The question matters because it bears on relations today: in 1994 the Catholic Church and the Assyrian Church of the East declared that the divisions of the past were due in large part to misunderstandings.[^vatican-christological-1994]
 
 ## Related Articles
 

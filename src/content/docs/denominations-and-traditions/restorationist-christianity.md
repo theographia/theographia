@@ -132,7 +132,7 @@ The passages below are those most often cited by restorationist movements.
 
 ## Where Things Stand
 
-Restorationist movements agree in treating the first Christian generation as a norm and in distrusting human tradition, but they differ in what they think was lost, in what the standard is, and in how it is to be restored. They disagree with other traditions most sharply over a complete apostasy, and over whether the Latter-day Saints and Jehovah's Witnesses belong within the Christian family. The question matters because the same impulse that aimed at the unity of Christians has produced new divisions, and because other Christians and historians doubt that a single New Testament pattern exists to be restored.
+Restorationist movements agree in treating the first Christian generation as a norm and in distrusting human tradition, but they differ in what they think was lost, in what the standard is, and in how it is to be restored. The sharpest disagreements with other traditions are over the claim, made by some of these movements, that the church fell away completely, and over whether the Latter-day Saints and Jehovah's Witnesses belong within the Christian family. The question matters because the same impulse that aimed at the unity of Christians has produced new divisions, and because some historians doubt that a single New Testament pattern exists to be restored.
 
 ## Related Articles
 

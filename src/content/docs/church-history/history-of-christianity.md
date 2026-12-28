@@ -94,7 +94,7 @@ The passages below are among those often cited in accounts of the church's begin
 
 ## Where Things Stand
 
-There is broad agreement on many of the main turning points of the story, from the first Jewish followers of Jesus to the shift of Christianity's center toward Africa, Latin America, and Asia. They differ on how to interpret them: Catholic and Orthodox accounts stress continuity, Protestant accounts stress recovery, and academic historians, whatever their own beliefs, aim to argue from evidence that is open to all. The difference matters because the same event, such as the conversion of Constantine or the Reformation, can look very different depending on who tells it, and the article is meant to let each account be heard on its own terms.
+There is broad agreement on many of the main turning points of the story, from the first Jewish followers of Jesus to the shift of Christianity's center toward Africa, Latin America, and Asia. Churches and historians differ on how to interpret them: Catholic and Orthodox accounts stress continuity, Protestant accounts stress recovery, and academic historians, whatever their own beliefs, aim to argue from evidence that is open to all. The difference matters because the same event, such as the conversion of Constantine or the Reformation, can look very different depending on who tells it.
 
 ## Related Articles
 

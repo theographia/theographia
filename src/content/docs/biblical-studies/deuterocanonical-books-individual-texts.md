@@ -109,7 +109,7 @@ The books themselves are not quoted, because the Berean Standard Bible covers on
 
 ## Where Things Stand
 
-The books fall roughly into edifying stories, wisdom writings, additions to books of the Hebrew Bible, and histories of the Maccabean revolt, and scholars of every tradition read them as a source for the Judaism of the Second Temple period. Many scholars regard Tobit and Judith as edifying fiction, while 1 Maccabees is the main source for the history of the revolt. Catholic and Orthodox churches receive the books as Scripture, Protestant churches generally treat them as valuable for reading but not as Scripture, and the Orthodox lists vary, so the books matter both as a record of Jewish thought between the Old and New Testaments and as the ground of a continuing difference among the churches.
+Scholars of every tradition value these books as evidence for the Judaism of the Second Temple period. Many scholars regard Tobit and Judith as edifying fiction, while 1 Maccabees is the main source for the history of the revolt. Catholic and Orthodox churches receive the books as Scripture, Protestant churches generally treat them as valuable for reading but not as Scripture, and the Orthodox lists vary, so the books matter both as a record of Jewish thought between the Old and New Testaments and as the ground of a continuing difference among the churches.
 
 ## Related Articles
 

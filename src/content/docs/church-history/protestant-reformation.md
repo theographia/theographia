@@ -96,7 +96,7 @@ The passages below are among those most often cited in the Reformation controver
 
 ## Where Things Stand
 
-Historians and the churches agree on the main events, from the challenge of 1517 to the settlements that left Western Europe divided among Catholic, Lutheran, Reformed, and other churches. They differ on whether the late medieval church was in decline, on how far the Reformation was welcomed or imposed from above, and on the central question of how a sinner is put right with God, where recent dialogues have narrowed a difference that was once the main matter of controversy. The questions matter because the same events are told as the recovery of the gospel, as a break with the church, and as a tangle of religion and politics.
+Historians and the churches agree on the main events, from the challenge of 1517 to the settlements that left Western Europe divided among Catholic, Lutheran, Reformed, and other churches. They differ on whether the late medieval church was in decline, on how far the Reformation was welcomed or imposed from above, and on the central question of how a sinner is put right with God, the main matter of the controversy, which recent dialogues have taken up again. The questions matter because the same events are told as the recovery of the gospel, as a break with the church, and as a tangle of religion and politics.
 
 ## Related Articles
 

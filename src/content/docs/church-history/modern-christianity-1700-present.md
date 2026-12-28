@@ -94,7 +94,7 @@ The passages below are among those most often cited in the movements of the mode
 
 ## Where Things Stand
 
-Historians agree that the period brought the loss of Christianity's legal dominance in Europe, the growth of the faith across the world, and a lasting range of Christian answers to modern science, criticism, and politics. They disagree about the causes of secularization and about whether it is an inevitable result of modernity, and about how to judge the missionary movement's ties to colonial power. The questions matter because Christians still differ on how to relate their faith to modern thought and on whether and how far the churches should work together.
+Historians agree that the period brought the loss of much of Christianity's legal and cultural dominance in Europe, the growth of the faith across the world, and a lasting range of Christian answers to modern science, criticism, and politics. They disagree about the causes of secularization and about whether it is an inevitable result of modernity, and about how to judge the missionary movement's ties to colonial power. The questions matter because Christians still differ on how to relate their faith to modern thought and on whether and how far the churches should work together.
 
 ## Related Articles
 

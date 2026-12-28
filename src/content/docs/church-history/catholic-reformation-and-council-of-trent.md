@@ -77,7 +77,7 @@ The passages below are among those most often cited in the debates with which th
 
 ## Where Things Stand
 
-Catholics and Protestants agree that Trent shaped Catholic teaching and discipline until the Second Vatican Council, and that the reform of bishops, clergy, and orders was real, if uneven. They differ on whether the council clarified the faith or hardened a division, and on whether its decree on justification condemned what Protestants actually taught. The question matters because the name chosen for the movement, and the judgment on Trent that goes with it, still shapes how the Reformation divide is understood.
+Catholics and Protestants agree that Trent set the standard for Catholic teaching and shaped Catholic discipline and worship until the Second Vatican Council, and that the reform of bishops, clergy, and orders was real, if uneven. They differ on whether the council clarified the faith or hardened a division, and on whether its decree on justification condemned what Protestants actually taught. The question matters because the name chosen for the movement, and the judgment on Trent that goes with it, still shapes how the Reformation divide is understood.
 
 ## Related Articles
 

@@ -77,7 +77,7 @@ Under the Muslim caliphates, from the seventh century, the church lived as a pro
 
 ## Where Things Stand
 
-The Church of the East and the Catholic Church have stated that they confess the same faith in the incarnation of the Son of God, while expressing it in different words, and the church and many scholars hold that it should not be called Nestorian. What remains disputed is how far its doctrine is to be defined by Nestorius, how large its medieval communities were, and how the small communities of the Middle East can survive. The question matters because the church's name, its place among the churches, and its future as a people all depend on how its teaching about Christ is understood.
+The Church of the East and the Catholic Church have stated that they confess the same faith in the incarnation of the Son of God, while expressing it in different words, and the church and many scholars hold that it should not be called Nestorian. What remains disputed is how far its doctrine is to be defined by Nestorius, how large its medieval communities were, and how the small communities of the Middle East can survive. The question matters because the church's name and its place among the churches depend on how its teaching about Christ is understood, while its small communities in the Middle East face an uncertain future.
 
 ## Related Articles
 

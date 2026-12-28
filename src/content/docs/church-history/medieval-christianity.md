@@ -107,7 +107,7 @@ The passages below are among those most often cited in the history of medieval C
 
 ## Where Things Stand
 
-Historians agree that in this period Christianity became the common religion of Europe, that the churches of the East and West separated over a long process and not in a single day, and that the church was at once a source of learning, art, and hospitality and the agent of violence against Muslims, Jews, and those it called heretics. They disagree about whether the late medieval church was in decline or in a period of vigorous religious life, and many say both. The question matters because the answer shapes how the Reformation is understood, as a rescue from decay or as a break with a living tradition.
+Historians agree that in this period Christianity became the common religion of Europe, that the churches of the East and West separated over a long process and not in a single day, and that the church fostered learning and art and was also involved in violence against Muslims, Jews, and those it called heretics. They disagree about whether the late medieval church was in decline or in a period of vigorous religious life. The question matters because the answer shapes how the Reformation is understood, as a rescue from decay or as a break with a living tradition.
 
 ## Related Articles
 

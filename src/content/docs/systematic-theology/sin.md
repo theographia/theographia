@@ -6,7 +6,7 @@ id: "THG-0114"
 
 ## Quick Summary
 
-Christians agree that all human beings sin and that [God](/systematic-theology/doctrine-of-god/) forgives sin in Christ, but the churches differ on whether human beings inherit the guilt of Adam's sin or only its effects. The discussion has long turned on the last words of Romans 5:12, which the [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") that [Augustine](/historical-figures-and-councils/augustine-of-hippo/) read rendered in a way that he understood as saying that all sinned "in" [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia"), while the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") is now generally translated as "because all sinned" (Romans 5:12, BSB).[^kelly-ecd]
+Christians agree that sin affects the whole human race and that [God](/systematic-theology/doctrine-of-god/) forgives sin in Christ, but the churches differ on whether human beings inherit the guilt of Adam's sin or only its effects. The discussion has long turned on the last words of Romans 5:12, which the [Latin Bible](https://en.wikipedia.org/wiki/Vulgate "Latin Bible on Wikipedia") that [Augustine](/historical-figures-and-councils/augustine-of-hippo/) read rendered in a way that he understood as saying that all sinned "in" [Adam](https://en.wikipedia.org/wiki/Adam "Adam on Wikipedia"), while the [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") is now generally translated as "because all sinned" (Romans 5:12, BSB).[^kelly-ecd]
 
 In Christian teaching, sin is the failure of human beings to love and obey God as they should, and the disorder in themselves and in the world that results. Christians use the word for particular wrongful acts, for the underlying condition from which such acts arise, and, in some [New Testament](/biblical-studies/new-testament/) writings, for a power that holds human beings in bondage. Sin is understood first of all as a wrong done against God, and also as a wrong against other people and against oneself,[^hahn-catholic-dict][^ccc] and many Christians add that it is a wrong against [creation](/systematic-theology/creation/).
 
@@ -117,7 +117,7 @@ The passages below are among those most often cited in the doctrine of sin.
 
 ## Where Things Stand
 
-The major traditions agree that all human beings sin, that sin has damaged human life, and that forgiveness is given by God on account of Christ and not earned by the penitent. They disagree on how sin is passed on from Adam, on how far it damages the human will, on how to classify sins, and on whether sin can be overcome in this life. The questions matter because they shape how each tradition understands grace and freedom, repentance and confession, and the Christian life.
+The major traditions agree that sin affects the whole human race, that it has damaged human life, and that forgiveness is given by God on account of Christ and not earned by the penitent. They disagree on how sin is passed on from Adam, on how far it damages the human will, on how to classify sins, and on whether sin can be overcome in this life. The questions matter because they shape how each tradition understands grace and freedom, repentance and confession, and the Christian life.
 
 ## Related Articles
 

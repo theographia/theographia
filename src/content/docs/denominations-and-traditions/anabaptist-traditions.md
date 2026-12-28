@@ -97,7 +97,7 @@ The Amish and Hutterites have kept the separation from the world in a visible fo
 
 ## Where Things Stand
 
-Anabaptist churches agree on the call to follow Jesus in daily life, on the baptism of believers, and on a witness of nonviolence, and these convictions are what hold a varied family together. They differ among themselves on how far to separate from modern society, on the state, on the place of women in ministry, and on marriage and sexuality, and other Christians question whether their teaching on nonviolence and separation can be applied to a whole society. The matter is of weight because the Anabaptists have asked in turn whether churches joined to the state have been led away from the way of Jesus.
+Anabaptist churches agree on the call to follow Jesus in daily life, on the baptism of believers, and, for the most part, on a witness of nonviolence, and these convictions are what hold a varied family together. They differ among themselves on how far to separate from modern society, on the state, on the place of women in ministry, and on marriage and sexuality, and other Christians question whether their teaching on nonviolence and separation can be applied to a whole society. The matter is of weight because the Anabaptists have asked in turn whether churches joined to the state have been led away from the way of Jesus.
 
 ## Related Articles
 

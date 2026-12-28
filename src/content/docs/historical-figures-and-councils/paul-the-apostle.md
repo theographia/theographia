@@ -130,7 +130,7 @@ The passages below are among the most important for the life and thought of Paul
 
 ## Where Things Stand
 
-Scholars agree that Paul was a Jew who believed he was called to bring the gentiles to the God of Israel, that seven of the letters are his own, and that they are the earliest Christian writings that survive. They differ over whether his experience is best called a conversion or a call, what justification means, and what the letters on women and slavery show. These questions matter because the churches have read Paul in different ways, and each reading has shaped their teaching on salvation and on the place of Jews and gentiles.
+Scholars agree that Paul was a Jew who believed he was called to bring the gentiles to the God of Israel, that at least seven of the letters that bear his name are his own, and that these are the earliest Christian writings that survive. They differ over whether his experience is best called a conversion or a call, what justification means, and what his letters show about women and slavery. These questions matter because the churches have read Paul in different ways, and each reading has shaped their teaching on salvation and on the place of Jews and gentiles.
 
 ## Related Articles
 

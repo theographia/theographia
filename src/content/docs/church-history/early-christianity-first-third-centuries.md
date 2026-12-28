@@ -107,7 +107,7 @@ The passages below are among those most often cited in accounts of the early chu
 
 ## Where Things Stand
 
-Historians agree that Christianity began as a Jewish movement, welcomed non-Jews, and lived as a minority religion under real risk of hostility, and that by the end of the period the main outlines of its teaching, its offices, and its New Testament were in place. They disagree about how diverse the early church was, how quickly the office of bishop developed, and how widespread persecution was. The answers matter because they shape how the church's later teaching is understood to relate to its beginnings.
+Historians agree that Christianity began as a Jewish movement, welcomed non-Jews, and lived as a minority religion under real risk of hostility, and that by the end of the period the office of bishop was widespread and the main outlines of its New Testament were clear. They disagree about how diverse the early church was, how quickly the office of bishop developed, and how widespread persecution was. The answers matter because they shape how the church's later teaching is understood to relate to its beginnings.
 
 ## Related Articles
 

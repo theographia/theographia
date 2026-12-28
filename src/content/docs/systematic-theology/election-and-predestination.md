@@ -6,7 +6,7 @@ id: "THG-0132"
 
 ## Quick Summary
 
-Christians have found the doctrine of election both a comfort and a trouble: for many it assures them that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's work, and for others it raises the question whether [God](/systematic-theology/doctrine-of-god/) has chosen some and passed over others. All the major traditions hold that salvation begins with God and that no one is saved by his own merit, but they differ on the basis and scope of God's choice.
+Christians have found the doctrine of election both a comfort and a trouble: for many it assures them that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's work, and for others it raises the question whether [God](/systematic-theology/doctrine-of-god/) has chosen some and passed over others. All the major traditions hold that salvation begins with God and that no one is saved by merit apart from grace, but they differ on the basis and scope of God's choice.
 
 Election is the Christian teaching that God chooses people for himself and for his purposes. Predestination is the closely related teaching that God has determined beforehand the destiny of those whom he saves. [The Bible](/systematic-theology/scripture-and-its-authority/) speaks of the election of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), of the election of Christ, and of the election of believers in Christ, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has asked what these statements mean for the way in which individual persons come to salvation.
 
@@ -94,7 +94,7 @@ The passages below are among those most often cited in the doctrine of election.
 
 ## Where Things Stand
 
-The traditions agree that salvation begins with God, that no one is saved by his own merit, and that Scripture calls human beings to repent and believe, so that no one should presume or despair. They remain divided on whether God's choice rests on his will alone or on foreseen faith, on the scope of the atonement, on whether grace can be refused, and on whether the elect can lose their salvation. The division matters because the traditions that hold unconditional election find in it assurance that God will finish what he has begun, while the others see their view as protecting the justice and love of God and human responsibility.
+The traditions agree that salvation begins with God, that no one is saved by merit apart from grace, and that Scripture calls human beings to repent and believe, so that no one should presume or despair. They remain divided on whether God's choice rests on his will alone or on foreseen faith, on the scope of the atonement, on whether grace can be refused, and on whether true believers can fall away. The division matters because the traditions that hold unconditional election find in it assurance that God will finish what he has begun, while the others see their view as protecting the justice and love of God and human responsibility.
 
 ## Related Articles
 

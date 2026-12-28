@@ -115,7 +115,7 @@ The passages below are among those most often cited for the nature and purpose o
 
 ## Where Things Stand
 
-Christians agree that theology begins from God's self-disclosure, with the Bible as the primary witness, and that it serves worship, ethics, and daily life. They disagree on how Scripture, tradition, reason, and experience are weighed, on which councils and creeds bind, and on whose experience counts. The disagreements matter because they come before any single doctrine, and they account for much of the variety among the churches.
+Most Christian traditions hold that theology begins from God's self-disclosure, with the Bible as the primary witness, and that it serves worship, ethics, and daily life. They disagree on how Scripture, tradition, reason, and experience are weighed, on which councils and creeds bind, and on whose experience counts. The disagreements matter because they often come before any single doctrine, and they account for much of the variety among the churches.
 
 ## Related Articles
 
