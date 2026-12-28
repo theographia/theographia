@@ -26,7 +26,7 @@ The tone is mild. Melanchthon wanted peace, and he kept quiet about some of the 
 
 **The ministry and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/).** God gives the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) through the gospel and the [sacraments](/systematic-theology/sacraments-and-ordinances/) (article 5). The church is the congregation of saints "in which the Gospel is rightly taught and the Sacraments are rightly administered." For its unity, agreement on these two things is enough. Ceremonies do not have to be the same everywhere (article 7).[^bookofconcord-augsburg]
 
-**The sacraments.** Baptism is necessary, and children should be baptized (article 9). In the Lord's Supper the body and blood of Christ "are truly present" and are given to those who eat (article 10). Private confession is kept, though no one has to list every sin (article 11).[^bookofconcord-augsburg]
+**The sacraments.** Baptism is necessary, and children should be baptized (article 9). In the Lord's Supper the body and blood of Christ "are truly present" and are given to those who eat (article 10). Private absolution, the word of forgiveness spoken to one person, is kept, though no one has to list every sin in confession (article 11).[^bookofconcord-augsburg]
 
 **Life in the world.** Christians may hold office, serve as soldiers, own property, swear oaths and marry. They must obey their rulers, except when a ruler commands them to sin (article 16).[^bookofconcord-augsburg]
 
@@ -56,7 +56,7 @@ The Confession names the groups that it rejects. Most are ancient. Among the gro
 
 **Luther's part.** Luther could not come. As an outlaw he was not safe beyond Saxony, so he waited in the castle at [Coburg](https://en.wikipedia.org/wiki/Coburg "Coburg on Wikipedia"), nearly 150 miles away. Melanchthon sent him a draft in May. Luther was pleased with it. He knew of nothing to improve, he said, and he would not try, for he could not "step so softly and quietly" as Melanchthon. By July he was afraid that the men at Augsburg would concede too much, and he complained that the text did not speak of purgatory or of the pope.[^arand-lutheran-confessions]
 
-**The signers.** Seven princes signed, among them Elector John and [Philip of Hesse](https://en.wikipedia.org/wiki/Philip_I_of_Hesse "Philip of Hesse on Wikipedia"). So did two free cities, [Nuremberg](https://en.wikipedia.org/wiki/Nuremberg "Nuremberg on Wikipedia") and [Reutlingen](https://en.wikipedia.org/wiki/Reutlingen "Reutlingen on Wikipedia").[^schaff-hcc7-diet][^arand-lutheran-confessions] Four other cities leaned toward Zwingli and could not accept article 10. They had to hand in a confession of their own.[^schaff-hcc7-diet]
+**The signers.** Seven princes signed, among them Elector John and [Philip of Hesse](https://en.wikipedia.org/wiki/Philip_I_of_Hesse "Philip of Hesse on Wikipedia"). So did two free cities, [Nuremberg](https://en.wikipedia.org/wiki/Nuremberg "Nuremberg on Wikipedia") and [Reutlingen](https://en.wikipedia.org/wiki/Reutlingen "Reutlingen on Wikipedia").[^schaff-hcc7-diet] Four other cities leaned toward Zwingli and could not accept article 10. They had to hand in a confession of their own.[^schaff-hcc7-diet]
 
 **The reply.** Catholic theologians wrote an answer, the *Confutation*, which was read on 3 August.[^schaff-hcc7-negotiations] It approved some articles outright, such as those on God, Christ and baptism, and accepted others in part. It objected strongly to the articles on [justification](/systematic-theology/justification/), repentance and prayer to the saints, and to all seven on changed customs.[^arand-lutheran-confessions] Talks in August came close to agreement on doctrine and then broke down over church practice and authority. In September the emperor declared the Confession refuted.[^arand-lutheran-confessions] Melanchthon answered with a much longer book, the *Apology of the Augsburg Confession*, in 1531.[^arand-lutheran-confessions]
 
@@ -90,9 +90,9 @@ Article 16 cites the reply of Peter and the apostles, "We must obey God rather t
 
 ## Where Things Stand
 
-**Among Lutherans** the Confession is a shared standard. Most Lutheran churches accept the whole *Book of Concord*, with differing degrees of strictness.[^olson-handbook] Some name only the Augsburg Confession and Luther's Small Catechism.[^jddj-pccu]
+**Among Lutherans** the Confession is a shared standard. Most Lutheran churches accept the *Book of Concord*, with differing degrees of strictness.[^olson-handbook] Some name only the Augsburg Confession and Luther's Small Catechism.[^jddj-pccu]
 
-**With Catholics** there has been real movement. In 1980, its 450th year, a joint commission of Catholics and Lutherans issued a statement on it called *All Under One Christ*. In 1999 the Lutheran World Federation and the Catholic Church signed a declaration that they share "a consensus in basic truths" on justification, the subject of article 4. It says that some differences remain.[^jddj-pccu][^lwf-mennonite-dialogue] Not every Lutheran church belongs to the federation.
+**With Catholics** there has been real movement. In 1980, its 450th year, a joint commission of Catholics and Lutherans issued a statement on it called *All Under One Christ*. In 1999 the Lutheran World Federation and the Catholic Church signed a declaration that they share "a consensus in basic truths" on justification, the subject of article 4. It says that some differences remain.[^jddj-pccu][^lwf-mennonite-dialogue] Not every Lutheran church belongs to the federation; the Lutheran Church—Missouri Synod, for example, does not.[^odcc]
 
 **With Mennonites,** who see the Anabaptists as their forebears, the same anniversary in 1980 opened talks about a painful past. In 2010 the Lutheran World Federation asked them to forgive the persecution of the Anabaptists by Lutherans.[^lwf-mennonite-dialogue]
 
@@ -138,3 +138,5 @@ Article 16 cites the reply of Peter and the apostles, "We must obey God rather t
 [^olson-handbook]: Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 [^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 [^lwf-mennonite-dialogue]: Lutheran World Federation. [Lutheran-Mennonite dialogue](https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue).
+[^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
