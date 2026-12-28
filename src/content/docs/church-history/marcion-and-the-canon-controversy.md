@@ -36,7 +36,7 @@ Irenaeus says that Marcion took his ideas from a teacher in Rome named [Cerdo](h
 
 ### Marcion and the Jews
 
-Marcion refused to read the Old Testament as allegory, that is, as having a hidden second meaning. Other Christians found Christ everywhere in it. Marcion said that it meant what it said: its promises of a warrior king who would restore [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") had not been fulfilled, and they had nothing to do with Jesus.[^barton-marcion][^fredriksen-sin]
+Marcion would not treat the Old Testament as allegory, that is, as having a hidden second meaning. Other Christians found Christ everywhere in it. Marcion said that it meant what it said: its promises of a warrior king who would restore [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia") had not been fulfilled, and they had nothing to do with Jesus.[^barton-marcion][^fredriksen-sin]
 
 This made his position a strange one. [John Barton](https://en.wikipedia.org/wiki/John_Barton_%28theologian%29 "John Barton on Wikipedia") calls his theology strongly anti-Jewish, because he held that the God of the Jews was the very being from whom Christ sets people free.[^barton-marcion] Paula Fredriksen points out another side. Marcion agreed with Jews that their Scriptures belong to them and that their Messiah was still to come. His opponent [Justin](/historical-figures-and-councils/justin-martyr/), who kept the Old Testament for the church, did so by arguing that the Jews had never understood it.[^fredriksen-sin]
 

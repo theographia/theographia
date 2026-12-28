@@ -90,7 +90,7 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 
 - **Catholics** honor him as a saint and as one of the four great teachers, or doctors, of the Western church.[^odcc] In 1546 the Council of Trent declared the Vulgate to be the authentic Latin edition for public use.[^schaff-creeds2-trent] The Second Vatican Council quoted his saying that "ignorance of the Scriptures is ignorance of Christ."[^dei-verbum]
 - **Orthodox** Christians also count him as a saint. The Greek Old Testament, and not the Hebrew, remained the Bible of their worship.
-- **Protestants** have valued his return to the original languages and his short list of Old Testament books. The Reformers rejected his view that virginity is a higher state than marriage, and his defense of relics.
+- **Protestants** have valued his return to the original languages and his short list of Old Testament books. The Augsburg Confession denied that monastic life is a state of perfection, and the Anglican Thirty-Nine Articles rejected the adoration of relics.[^bookofconcord-augsburg][^articles-1801]
 - **Scholars** praise his learning. The *Catholic Encyclopedia* placed him first among ancient interpreters of the Bible, and also said that his commentaries were hasty and uneven.[^cathen-jerome] Diarmaid MacCulloch calls him "brilliant but quarrelsome."[^macculloch-history]
 
 ### Questions still discussed
@@ -115,10 +115,12 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 
 - Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
+- Episcopal Church. [The Thirty-Nine Articles](https://anglicansonline.org/basics/thirty-nine_articles.html). American text of 1801, with the English text of 1571 where it differs. Anglicans Online.
 - Fredriksen, Paula. *Augustine and the Jews: A Christian Defense of Jews and Judaism*. New Haven: Yale University Press, 2010.
 - Gallagher, Edmon L., and John D. Meade. *The Biblical Canon Lists from Early Christianity: Texts and Analysis*. Oxford: Oxford University Press, 2017.
 - MacCulloch, Diarmaid. *A History of Christianity*. London: Allen Lane, 2009.
 - Saltet, Louis. [St. Jerome](https://www.newadvent.org/cathen/08341a.htm). *The Catholic Encyclopedia*, vol. 8. New York: Robert Appleton, 1910. New Advent.
+- [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/). Book of Concord online.
 
 **Early texts and church documents**
 
@@ -161,3 +163,5 @@ Artists have shown Jerome in two ways, as a scholar in his study and as a ragged
 [^schaff-creeds2-trent]: Schaff, Philip, ed. [*The Creeds of Christendom*, vol. 2: Council of Trent, Fourth Session](https://www.ccel.org/ccel/schaff/creeds2.v.i.i.ii.html). Christian Classics Ethereal Library.
 [^dei-verbum]: Second Vatican Council. [*Dei Verbum*](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) (1965), section 25. Vatican website.
 [^brotzman-otc]: Brotzman, Ellis R., and Eric J. Tully. *Old Testament Textual Criticism: A Practical Introduction*. 2nd ed. Grand Rapids: Baker Academic, 2016.
+[^articles-1801]: Episcopal Church. [The Thirty-Nine Articles](https://anglicansonline.org/basics/thirty-nine_articles.html). American text of 1801, with the English text of 1571 where it differs. Anglicans Online.
+[^bookofconcord-augsburg]: [The Augsburg Confession](https://bookofconcord.org/augsburg-confession/). Book of Concord online.

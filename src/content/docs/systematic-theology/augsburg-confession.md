@@ -111,6 +111,7 @@ Article 16 cites the reply of Peter and the apostles, "We must obey God rather t
 **Studies and reference**
 
 - Arand, Charles P., Robert Kolb, and James A. Nestingen. *The Lutheran Confessions: History and Theology of the Book of Concord*. Minneapolis: Fortress Press, 2012.
+- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 - Schaff, Philip. *History of the Christian Church*, vol. 7. [Section 117, "The Diet of Augsburg"](https://www.ccel.org/ccel/schaff/hcc7.ii.ix.i.html). Christian Classics Ethereal Library.
@@ -139,4 +140,3 @@ Article 16 cites the reply of Peter and the apostles, "We must obey God rather t
 [^jddj-pccu]: Lutheran World Federation and the Catholic Church. [Joint Declaration on the Doctrine of Justification (1999)](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html). Text at the Pontifical Council for Promoting Christian Unity.
 [^lwf-mennonite-dialogue]: Lutheran World Federation. [Lutheran-Mennonite dialogue](https://lutheranworld.org/what-we-do/unity-church/lutheran-mennonite-dialogue).
 [^odcc]: Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
-- Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.

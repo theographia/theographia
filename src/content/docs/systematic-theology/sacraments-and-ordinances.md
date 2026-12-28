@@ -126,6 +126,7 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 
 **Systematic treatments**
 
+- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
 - Erickson, Millard J. *Christian Theology*. 3rd ed. Grand Rapids: Baker Academic, 2013.
 - Cross, F. L., and E. A. Livingstone, eds. *The Oxford Dictionary of the Christian Church*. 3rd ed. Oxford: Oxford University Press, 1997.
 - Burgess, Stanley M., and Eduard M. van der Maas, eds. *The New International Dictionary of Pentecostal and Charismatic Movements*. Rev. and expanded ed. Grand Rapids: Zondervan, 2002.
@@ -170,4 +171,3 @@ Most churches agree that Christ gave baptism and the Lord's Supper, that baptism
 [^articles-1801]: Episcopal Church. [The Thirty-Nine Articles](https://anglicansonline.org/basics/thirty-nine_articles.html). American text of 1801, with the English text of 1571 where it differs. Anglicans Online.
 [^olson-handbook]: Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 [^ndt-davie]: Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.
-- Davie, Martin, et al., eds. *New Dictionary of Theology: Historical and Systematic*. 2nd ed. Downers Grove, IL: IVP Academic, 2016.

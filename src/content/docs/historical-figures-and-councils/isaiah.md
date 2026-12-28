@@ -34,7 +34,7 @@ Isaiah cried out that he was a man of unclean lips. One of the seraphim touched 
 - **Trust in God and not in alliances.** He urged the kings of Judah to keep out of the wars of the great powers.[^odcc]
 - **God rules all nations.** Even mighty Assyria is only a stick in God's hand, and it will be judged in its turn (Isaiah 10:5-15). J. Blake Couey notes that this passage almost certainly goes back to Isaiah himself.[^bo-isaiah]
 - **Trust betrayed.** In a song, God is a farmer who does everything for his vineyard and gets only bad grapes. The vineyard is his own people (Isaiah 5:1-7).[^witherington-isaiah]
-- **A remnant.** Disaster will come, but some will be left. The people are called to repentance.[^odcc]
+- **A remnant.** Disaster will come, but some will be left.[^odcc] The people are called to repentance.[^hahn-isaiah]
 - **Hope.** Beyond judgment there is [salvation](/systematic-theology/salvation-soteriology/), for Zion (Jerusalem) and for the nations. The book looks for a just king from the family of [David](/historical-figures-and-councils/david/), and for a day when nations "will beat their swords into plowshares" (Isaiah 2:4, BSB).
 
 ### Ahaz and the sign of Immanuel

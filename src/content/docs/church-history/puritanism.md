@@ -119,7 +119,7 @@ Scholars give different dates for the end of Puritanism. Some choose 1662, when 
 ### Questions still debated
 
 1. **Is the word useful?** Some historians would drop it, because it was an insult with no fixed meaning. Most keep it with care.
-2. **Were they against pleasure?** They set Sunday apart for worship, without business or organized recreation.[^packer-quest] They disapproved of the stage, and Oliver Cromwell's government closed the theaters.[^macculloch-reformation] J. I. Packer, a defender, replies that they thought highly of marriage and did much to shape the Christian home in England.[^packer-quest]
+2. **Were they against pleasure?** They set Sunday apart for worship, without business or organized recreation.[^packer-quest] They disapproved of the stage, and the theaters were kept closed under Oliver Cromwell's government.[^macculloch-reformation] J. I. Packer, a defender, replies that they thought highly of marriage and did much to shape the Christian home in England.[^packer-quest]
 3. **What did they give to America?** Some trace ideas of consent, self-government, and national mission to them. MacCulloch argues that John Winthrop's words about "a city upon a hill" claimed no special destiny for the colony. Roger Williams, who fled Massachusetts to escape arrest, came to defend complete religious toleration in Rhode Island.[^macculloch-history]
 
 ## Related Articles

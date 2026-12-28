@@ -61,7 +61,7 @@ Nothing outside [the Bible](/systematic-theology/scripture-and-its-authority/) f
 
 - **Earlier confidence.** In the middle of the twentieth century many American scholars dated him to about 2000 to 1500 BC. They thought that names and customs in Genesis matched records from that age.[^levenson-abraham]
 - **Doubt.** In the 1970s [Thomas Thompson](https://en.wikipedia.org/wiki/Thomas_L._Thompson "Thomas Thompson on Wikipedia") and [John Van Seters](https://en.wikipedia.org/wiki/John_Van_Seters "John Van Seters on Wikipedia") argued that the parallels were weak and that such customs lasted for many centuries.[^longman-genesis][^levenson-abraham] Many scholars now think that the stories reached their present form long after the time that they describe. They do not think that the historical Abraham can be recovered.[^levenson-abraham]
-- **Defense.** Others hold that the stories of the patriarchs rest on real memories, kept for centuries in oral tradition. [Tremper Longman](https://en.wikipedia.org/wiki/Tremper_Longman "Tremper Longman on Wikipedia"), an evangelical scholar, places Abraham in the first centuries after 2000 BC, and adds that no exact date is possible.[^longman-genesis]
+- **Defense.** Others hold that the stories of the patriarchs preserve real memories from an early time.[^sarna-genesis] [Tremper Longman](https://en.wikipedia.org/wiki/Tremper_Longman "Tremper Longman on Wikipedia"), an evangelical scholar, places Abraham in the first centuries after 2000 BC, and adds that no exact date is possible.[^longman-genesis]
 
 Traditional Jews, Christians, and Muslims accept him as a real person on the authority of their Scriptures.
 
