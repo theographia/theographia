@@ -1,4 +1,39 @@
 {
+ "Yves Congar": {
+  "title": "Yves Congar",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
+ "Maurice Blondel": {
+  "title": "Maurice Blondel",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
+ "Vladimir Soloviev": {
+  "title": "Vladimir Solovyov (philosopher)",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
+ "Michael Pomazansky": {
+  "title": "Michael Pomazansky",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
+ "Jacques-Bénigne Bossuet": {
+  "title": "Jacques-Bénigne Bossuet",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
+ "Alfred Loisy": {
+  "title": "Alfred Loisy",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
+ "Peter Toon": {
+  "title": "Peter Toon",
+  "priority": 1,
+  "checked": "2026-12-27"
+ },
  "1 Corinthians": {
   "title": "First Epistle to the Corinthians",
   "priority": 1,
@@ -4936,6 +4971,7 @@
   "priority": 1,
   "checked": "2026-12-22",
   "by_article": {
+   "development-of-doctrine": "",
    "dead-sea-scrolls": "Ancient Rome"
   }
  },

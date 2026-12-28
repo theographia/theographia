@@ -1076,5 +1076,12 @@
 		"credit": "Metropolitan Museum of Art, Open Access",
 		"license": "CC0",
 		"source": "https://www.metmuseum.org/art/collection/search/468567"
+	},
+	"THG-0015": {
+		"file": "thg-0015.jpg",
+		"caption": "John Henry Newman, painted by John Everett Millais in 1881.",
+		"credit": "John Everett Millais",
+		"license": "Public domain",
+		"source": "https://commons.wikimedia.org/wiki/File:John_Henry_Newman_by_Sir_John_Everett_Millais,_1st_Bt.jpg"
 	}
 }
