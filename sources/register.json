@@ -9769,5 +9769,12 @@
 		"url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19730705_mysterium-ecclesiae_en.html",
 		"expect": "incompletely (but not falsely)",
 		"note": "Section 5, on the historical condition of dogmatic formulas, read 2026-12-27."
-	}
+	},
+{"id": "mcgrath-heresy", "kind": "book", "who": "McGrath, Alister E.", "title": "Heresy: A History of Defending the Truth", "publisher": "HarperOne", "year": "2009", "isbn": "9780060822149", "note": "In Jonathan's library (e-book, ©2009). Chapters 2, 4 and the parts of chapter 9 on Constantine, the Middle Ages and Protestantism read 2026-12-28."},
+{"id": "bauer-orthodoxy", "kind": "online", "who": "Bauer, Walter", "title": "Orthodoxy and Heresy in Earliest Christianity, ed. Robert A. Kraft and Gerhard Krodel (Philadelphia: Fortress, 1971; electronic edition, 1993)", "url": "https://ccat.sas.upenn.edu/rak/publics/new/BAUER00.htm", "expect": "Bauer", "note": "First published in German in 1934. The introduction and the appendix on the book's reception (Strecker, revised by Kraft) read 2026-12-28 in the copy in the project files."},
+{"id": "tertullian-prescription-anf3", "kind": "online", "who": "Tertullian", "title": "The Prescription Against Heretics, chapters 6, 7 and 36 (Ante-Nicene Fathers, vol. 3; Christian Classics Ethereal Library)", "url": "https://ccel.org/ccel/schaff/anf03/anf03.v.iii.vii.html", "expect": "Philosophy", "note": "Chapters 6, 7 and 36 read 2026-12-28."},
+{"id": "irenaeus-ah1-10-anf", "kind": "online", "who": "Irenaeus of Lyon", "title": "Against Heresies, book 1, chapter 10 (Ante-Nicene Fathers, vol. 1; Christian Classics Ethereal Library)", "url": "https://ccel.org/ccel/schaff/anf01/anf01.ix.ii.xi.html", "expect": "dispersed", "note": "Read 2026-12-28."},
+{"id": "aquinas-st22-11-ccel", "kind": "online", "who": "Aquinas, Thomas", "title": "Summa Theologiae II-II, question 11 (Christian Classics Ethereal Library)", "url": "https://ccel.org/ccel/aquinas/summa/summa.SS_Q11_A3.html", "expect": "heretics", "note": "Articles 1 to 3 read 2026-12-28."},
+{"id": "cic-751", "kind": "online", "who": "Catholic Church", "title": "Code of Canon Law, canons 747-755", "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html", "expect": "Heresy", "note": "Canon 751 read 2026-12-28."},
+{"id": "theodosian-16-1-2", "kind": "online", "who": "Theodosian Code", "title": "Theodosian Code 16.1.2 (Internet History Sourcebooks, Fordham University; from Henry Bettenson, Documents of the Christian Church)", "url": "https://sourcebooks.fordham.edu/source/theodcodeXVI.asp", "expect": "heretics", "note": "Read 2026-12-28."}
 ]

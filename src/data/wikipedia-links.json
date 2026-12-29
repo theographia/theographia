@@ -11010,5 +11010,31 @@
   "title": "Thomas Becket",
   "priority": 2,
   "checked": "2026-12-24"
+ },
+ "first letter of John": {
+  "title": "First Epistle of John",
+  "priority": 2,
+  "checked": "2026-12-28",
+  "planned": "First Letter of John"
+ },
+ "Helmut Koester": {
+  "title": "Helmut Koester",
+  "priority": 1,
+  "checked": "2026-12-28"
+ },
+ "Bampton Lectures": {
+  "title": "Bampton Lectures",
+  "priority": 1,
+  "checked": "2026-12-28"
+ },
+ "Robin Lane Fox": {
+  "title": "Robin Lane Fox",
+  "priority": 1,
+  "checked": "2026-12-28"
+ },
+ "Valentinians": {
+  "title": "Valentinianism",
+  "priority": 1,
+  "checked": "2026-12-28"
  }
 }

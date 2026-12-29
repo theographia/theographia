@@ -1083,5 +1083,12 @@
 		"credit": "John Everett Millais",
 		"license": "Public domain",
 		"source": "https://commons.wikimedia.org/wiki/File:John_Henry_Newman_by_Sir_John_Everett_Millais,_1st_Bt.jpg"
+	},
+	"THG-0016": {
+		"file": "thg-0016.jpg",
+		"caption": "The Tares, after John Everett Millais, 1864: an enemy sows weeds among wheat by night. The scene comes from a parable of Jesus (Matthew 13).",
+		"credit": "After John Everett Millais; The Metropolitan Museum of Art",
+		"license": "CC0",
+		"source": "https://www.metmuseum.org/art/collection/search/382268"
 	}
 }
