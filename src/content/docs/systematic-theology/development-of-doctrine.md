@@ -127,7 +127,7 @@ Catholic, Orthodox, and many Protestant theologians agree that the gospel was gi
 - [Biblical Interpretation (Hermeneutics)](/biblical-studies/biblical-interpretation-hermeneutics/)
 - [History of Christianity](/church-history/history-of-christianity/)
 - [Historical Theology](/systematic-theology/historical-theology/)
-- Orthodoxy and Heresy
+- [Orthodoxy and Heresy](/systematic-theology/orthodoxy-and-heresy/)
 - Creeds and Confessions
 
 ## Selected Bibliography
