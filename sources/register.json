@@ -9776,5 +9776,25 @@
 {"id": "irenaeus-ah1-10-anf", "kind": "online", "who": "Irenaeus of Lyon", "title": "Against Heresies, book 1, chapter 10 (Ante-Nicene Fathers, vol. 1; Christian Classics Ethereal Library)", "url": "https://ccel.org/ccel/schaff/anf01/anf01.ix.ii.xi.html", "expect": "dispersed", "note": "Read 2026-12-28."},
 {"id": "aquinas-st22-11-ccel", "kind": "online", "who": "Aquinas, Thomas", "title": "Summa Theologiae II-II, question 11 (Christian Classics Ethereal Library)", "url": "https://ccel.org/ccel/aquinas/summa/summa.SS_Q11_A3.html", "expect": "heretics", "note": "Articles 1 to 3 read 2026-12-28."},
 {"id": "cic-751", "kind": "online", "who": "Catholic Church", "title": "Code of Canon Law, canons 747-755", "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html", "expect": "Heresy", "note": "Canon 751 read 2026-12-28."},
-{"id": "theodosian-16-1-2", "kind": "online", "who": "Theodosian Code", "title": "Theodosian Code 16.1.2 (Internet History Sourcebooks, Fordham University; from Henry Bettenson, Documents of the Christian Church)", "url": "https://sourcebooks.fordham.edu/source/theodcodeXVI.asp", "expect": "heretics", "note": "Read 2026-12-28."}
+{"id": "theodosian-16-1-2", "kind": "online", "who": "Theodosian Code", "title": "Theodosian Code 16.1.2 (Internet History Sourcebooks, Fordham University; from Henry Bettenson, Documents of the Christian Church)", "url": "https://sourcebooks.fordham.edu/source/theodcodeXVI.asp", "expect": "heretics", "note": "Read 2026-12-28."},
+ {
+  "id": "clark-recovering",
+  "kind": "book",
+  "who": "Clark, R. Scott",
+  "title": "Recovering the Reformed Confession: Our Theology, Piety, and Practice",
+  "publisher": "P&R Publishing",
+  "year": "2008",
+  "isbn": "9781596381100",
+  "note": "In Jonathan's Drive library. Passages on subscription read 2026-12-28."
+ },
+ {
+  "id": "van-dixhoorn-reader",
+  "kind": "book",
+  "who": "Van Dixhoorn, Chad, ed.",
+  "title": "Creeds, Confessions, and Catechisms: A Reader's Edition",
+  "publisher": "Crossway",
+  "year": "2022",
+  "isbn": "9781433579875",
+  "note": "In Jonathan's Drive library. General introduction and the introductions to the confessions read 2026-12-28."
+ }
 ]
