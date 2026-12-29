@@ -105,7 +105,7 @@ Is the movement coming apart? Stanley finds that by 2000 evangelicals in the Chu
 - [Baptist Traditions](/denominations-and-traditions/baptist-traditions/)
 - [Global Christianity](/church-history/global-christianity/)
 - [Scripture and Its Authority](/systematic-theology/scripture-and-its-authority/)
-- Orthodoxy and Heresy
+- [Orthodoxy and Heresy](/systematic-theology/orthodoxy-and-heresy/)
 
 ## Selected Bibliography
 
