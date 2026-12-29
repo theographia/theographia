@@ -4424,12 +4424,6 @@
   "after": "(?:\\s+(?:and\\s+\\d?\\s?[A-Z]\\w+\\s+)?\\d)",
   "checked": "2026-12-22"
  },
- "Philip Melanchthon": {
-  "title": "Philipp Melanchthon",
-  "priority": 1,
-  "planned": "THG-0661",
-  "checked": "2026-12-22"
- },
  "Philip Neri": {
   "title": "Philip Neri",
   "priority": 1,
@@ -11035,6 +11029,12 @@
  "Valentinians": {
   "title": "Valentinianism",
   "priority": 1,
+  "checked": "2026-12-28"
+ },
+ "Westminster Confession of Faith": {
+  "title": "Westminster Confession of Faith",
+  "priority": 1,
+  "planned": "THG-0038",
   "checked": "2026-12-28"
  }
 }

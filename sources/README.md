@@ -339,6 +339,8 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | pomazansky-odt | Pomazansky, Michael | *Orthodox Dogmatic Theology: A Concise Exposition* | St. Herman of Alaska Brotherhood | 2005 | 9780938635697 | 3rd edition, 2005, by the copyright page of the copy read. The checker reports a year mismatch because Open Library lists only the 1997 printing under this ISBN. In Jonathan's library (epub). Appendix I on dogmatic development and the passage on the two Marian dogmas read 2026-12-27. |
 | congar-tradition | Congar, Yves | *The Meaning of Tradition* | Ignatius Press | 2004 | 9781586170219 | In Jonathan's library (epub). Foreword and the passage following Blondel on tradition read in part 2026-12-27. |
 | mcgrath-heresy | McGrath, Alister E. | *Heresy: A History of Defending the Truth* | HarperOne | 2009 | 9780060822149 | In Jonathan's library (e-book, ©2009). Chapters 2, 4 and the parts of chapter 9 on Constantine, the Middle Ages and Protestantism read 2026-12-28. |
+| clark-recovering | Clark, R. Scott | *Recovering the Reformed Confession: Our Theology, Piety, and Practice* | P&R Publishing | 2008 | 9781596381100 | In Jonathan's Drive library. Passages on subscription read 2026-12-28. |
+| van-dixhoorn-reader | Van Dixhoorn, Chad, ed. | *Creeds, Confessions, and Catechisms: A Reader's Edition* | Crossway | 2022 | 9781433579875 | In Jonathan's Drive library. General introduction and the introductions to the confessions read 2026-12-28. |
 
 ## Online texts and documents
 
