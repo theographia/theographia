@@ -111,8 +111,8 @@
  "Nicene Creed": "/systematic-theology/creeds-of-the-early-church/",
  "Apostles' Creed": "/systematic-theology/apostles-creed/",
  "Apostles’ Creed": "/systematic-theology/apostles-creed/",
- "Church Fathers": "/church-history/early-christianity-first-third-centuries/",
- "Fathers of the church": "/church-history/early-christianity-first-third-centuries/",
+ "Church Fathers": "/systematic-theology/the-church-fathers-and-patristic-theology/",
+ "Fathers of the church": "/systematic-theology/the-church-fathers-and-patristic-theology/",
  "Eucharist": "/systematic-theology/sacraments-and-ordinances/",
  "Lord's Supper": "/systematic-theology/sacraments-and-ordinances/",
  "Lord’s Supper": "/systematic-theology/sacraments-and-ordinances/",
@@ -384,13 +384,13 @@
  "Protestant Reformers": "/church-history/protestant-reformation/",
  "The Reformation": "/church-history/protestant-reformation/",
  "Fathers": [
-  "/church-history/early-christianity-first-third-centuries/",
+  "/systematic-theology/the-church-fathers-and-patristic-theology/",
   "\\s+(?:of the (?!church)|and Mothers)",
   "(?:Post-Nicene|Apostolic|Desert|Pilgrim|Cappadocian|Conscript)\\s+$"
  ],
- "Greek Fathers": "/church-history/early-christianity-first-third-centuries/",
- "Eastern Fathers": "/church-history/early-christianity-first-third-centuries/",
- "Latin Fathers": "/church-history/early-christianity-first-third-centuries/",
+ "Greek Fathers": "/systematic-theology/the-church-fathers-and-patristic-theology/",
+ "Eastern Fathers": "/systematic-theology/the-church-fathers-and-patristic-theology/",
+ "Latin Fathers": "/systematic-theology/the-church-fathers-and-patristic-theology/",
  "The Bible": [
   "/systematic-theology/scripture-and-its-authority/",
   "\\s+(?:Societ|Student|into|in (?:English|German|Latin|Slavonic))"

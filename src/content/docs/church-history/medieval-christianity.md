@@ -94,7 +94,7 @@ In Asia, the [Church of the East](/denominations-and-traditions/church-of-the-ea
 
 ## Historical Context
 
-The period has been told in different ways by different traditions. Catholic writers have stressed the unity of Christendom, the achievements of its theology and art, and the development of the papacy. Orthodox writers stress the continuity of the Eastern church with the councils and the Fathers, and regard the Western developments in papal authority and the *Filioque* as departures.[^ware-orthodox] Protestant writers have often seen a growing corruption that led to the Reformation, while many Protestant and secular historians now stress the vitality and variety of medieval religion. Historians study the period using sources such as monastic chronicles, church records, saints' lives, sermons, and art.
+The period has been told in different ways by different traditions. Catholic writers have stressed the unity of Christendom, the achievements of its theology and art, and the development of the papacy. Orthodox writers stress the continuity of the Eastern church with the councils and the [Fathers](/systematic-theology/the-church-fathers-and-patristic-theology/), and regard the Western developments in papal authority and the *Filioque* as departures.[^ware-orthodox] Protestant writers have often seen a growing corruption that led to the Reformation, while many Protestant and secular historians now stress the vitality and variety of medieval religion. Historians study the period using sources such as monastic chronicles, church records, saints' lives, sermons, and art.
 
 ## Key Scripture References
 
