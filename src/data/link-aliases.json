@@ -307,7 +307,8 @@
   null,
   [
    "nicene-creed-325",
-   "nicene-constantinopolitan-creed"
+   "nicene-constantinopolitan-creed",
+   "athanasian-creed"
   ]
  ],
  "Nicene": [
@@ -617,5 +618,6 @@
  "creed of 325": "/systematic-theology/nicene-creed-325/",
  "Nicene Creed of 325": "/systematic-theology/nicene-creed-325/",
  "Nicaea's creed": "/systematic-theology/nicene-creed-325/",
- "Niceno-Constantinopolitan Creed": "/systematic-theology/nicene-constantinopolitan-creed/"
+ "Niceno-Constantinopolitan Creed": "/systematic-theology/nicene-constantinopolitan-creed/",
+ "Quicunque vult": "/systematic-theology/athanasian-creed/"
 }

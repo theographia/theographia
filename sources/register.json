@@ -97,7 +97,7 @@
 		"publisher": "Penguin",
 		"year": "1993",
 		"isbn": "9780140146561",
-		"note": "Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). Copy in Jonathan's Calibre library; passages read 2026-12-22. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: pages on the Filioque and on the creed."
+		"note": "Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). Copy in Jonathan's Calibre library; passages read 2026-12-22. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: pages on the Filioque and on the creed. Also read 2026-12-29 for Athanasian Creed: page on the creeds."
 	},
 	{
 		"id": "louth-eo",
@@ -2505,7 +2505,8 @@
 		"who": "Church of England",
 		"title": "Articles of Religion",
 		"url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
-		"expect": "example of life and instruction of manners"
+		"expect": "example of life and instruction of manners",
+		"note": "Also read 2026-12-29 for Athanasian Creed: Article 8."
 	},
 	{
 		"id": "ucla-erasmus-novum",
@@ -3679,7 +3680,7 @@
 		"publisher": "1517 Media",
 		"year": "2012",
 		"isbn": "9781451410594",
-		"note": "The book says Fortress Press; the catalog lists its parent company for this e-book ISBN. The ISBN is the e-book's: the print ISBN is cataloged under an earlier working title. In Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "The book says Fortress Press; the catalog lists its parent company for this e-book ISBN. The ISBN is the e-book's: the print ISBN is cataloged under an earlier working title. In Jonathan's Calibre library; passages read 2026-12-22. Also read 2026-12-29 for Athanasian Creed: the section on the Athanasian Creed and its notes."
 	},
 	{
 		"id": "bookofconcord-online",
@@ -5837,7 +5838,7 @@
 		"title": "Liturgical Use of Creeds (The Catholic Encyclopedia, vol. 4)",
 		"url": "https://www.newadvent.org/cathen/04479a.htm",
 		"expect": "Liturgical Use of Creeds",
-		"note": "Public-domain encyclopedia of 1907-12. The paragraph on the Eastern churches read 2026-12-23. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: whole entry."
+		"note": "Public-domain encyclopedia of 1907-12. The paragraph on the Eastern churches read 2026-12-23. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: whole entry. Also read 2026-12-29 for Athanasian Creed: the divine office."
 	},
 	{
 		"id": "schaff-hcc5",
@@ -8356,7 +8357,7 @@
 		"publisher": "Latimer Trust",
 		"year": "2009",
 		"isbn": "9780946307845",
-		"note": "In Jonathan's Calibre library; the introduction (origin, revision, structure) and parts of the comments on Articles 6, 17, 19 and 29 read 2026-12-23. A conservative evangelical publisher."
+		"note": "In Jonathan's Calibre library; the introduction (origin, revision, structure) and parts of the comments on Articles 6, 17, 19 and 29 read 2026-12-23. A conservative evangelical publisher. Also read 2026-12-29 for Athanasian Creed: the comment on Article 8."
 	},
 	{
 		"id": "packer-quest",
@@ -9474,7 +9475,7 @@
 		"publisher": "Paternoster (Authentic Media)",
 		"year": "2000",
 		"isbn": "9781842270028",
-		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24."
+		"note": "Copy in Jonathan's Calibre library; passages read 2026-12-24. Also read 2026-12-29 for Athanasian Creed: entry Athanasian Creed."
 	},
 	{
 		"id": "cathen-chrysostom",
@@ -9610,7 +9611,7 @@
 		"publisher": "Crossway",
 		"year": "2022",
 		"isbn": "9781433579875",
-		"note": "In Jonathan's Calibre library (ePub ISBN 978-1-4335-8260-8); introduction and Apostles' Creed introduction and text read 2026-12-27."
+		"note": "In Jonathan's Calibre library (ePub ISBN 978-1-4335-8260-8); introduction and Apostles' Creed introduction and text read 2026-12-27. Also read 2026-12-29 for Athanasian Creed: Athanasian Creed introduction and text, Belgic Confession article 9."
 	},
 	{
 		"id": "mcgrath-apostles-creed",
@@ -9954,7 +9955,7 @@
 		"publisher": "Baker Academic",
 		"year": "2019",
 		"isbn": "9780801098161",
-		"note": "Copy in Jonathan's Calibre library (ebook, 2019). Read 2026-12-29: chapter 4 on 357 to 381 and the Nicene Creed, and the pages on Toledo and the Filioque in chapter 7."
+		"note": "Copy in Jonathan's Calibre library (ebook, 2019). Read 2026-12-29: chapter 4 on 357 to 381 and the Nicene Creed, and the pages on Toledo and the Filioque in chapter 7. Also read 2026-12-29 for Athanasian Creed: chapter on the Athanasian Creed."
 	},
 	{
 		"id": "letham-trinity",
@@ -9992,7 +9993,7 @@
 		"title": "Catechism of the Catholic Church, paragraphs 238 to 260 (Vatican website)",
 		"url": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
 		"expect": "is the first origin of the Spirit",
-		"note": "Paragraphs 243 to 248 read 2026-12-29."
+		"note": "Paragraphs 243 to 248 read 2026-12-29. Also read 2026-12-29 for Athanasian Creed: paragraph 266."
 	},
 	{
 		"id": "ccc-167",
@@ -10002,5 +10003,32 @@
 		"url": "https://www.vatican.va/archive/ENG0015/__PY.HTM",
 		"expect": "bishops assembled in council or more generally",
 		"note": "Paragraph 167 read 2026-12-29."
+	},
+	{
+		"id": "athanasian-creed-text",
+		"kind": "online",
+		"who": "Book of Concord",
+		"title": "The Athanasian Creed (English text; BookOfConcord.org)",
+		"url": "https://bookofconcord.org/ecumenical-creeds/athanasian-creed/",
+		"expect": "Neither confounding the Persons",
+		"note": "Read in full 2026-12-29. Older English translation."
+	},
+	{
+		"id": "schaff-creeds1-athanasian",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1, section 10: The Athanasian Creed (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/creeds1.iv.v.html",
+		"expect": "obscurity",
+		"note": "Read in full 2026-12-29. Public-domain nineteenth-century work; its dating is out of date, so it is used for the text, the clauses and Anglican history."
+	},
+	{
+		"id": "cathen-athanasian",
+		"kind": "online",
+		"who": "Sullivan, James",
+		"title": "The Athanasian Creed (The Catholic Encyclopedia, vol. 2)",
+		"url": "https://www.newadvent.org/cathen/02033b.htm",
+		"expect": "Gerard Voss",
+		"note": "Read in full 2026-12-29. Public-domain encyclopedia of 1907; its fourth-century dating is no longer followed."
 	}
 ]

@@ -17,7 +17,7 @@ The historian [Jaroslav Pelikan](https://en.wikipedia.org/wiki/Jaroslav_Pelikan 
 [Peter Toon](https://en.wikipedia.org/wiki/Peter_Toon "Peter Toon on Wikipedia"), writing in the *New Dictionary of Theology*, separates several uses of "development."[^ndt-davie]
 
 - **Within [the Bible](/systematic-theology/scripture-and-its-authority/).** Later books can say more than earlier ones. The hope of resurrection says more than the shadowy Sheol, the place of the dead, of older texts.
-- **From the Bible to the creeds.** The [Athanasian Creed](https://en.wikipedia.org/wiki/Athanasian_Creed "Athanasian Creed on Wikipedia") states the doctrine of the [Trinity](/systematic-theology/trinity/) in terms that the [New Testament](/biblical-studies/new-testament/) does not use.
+- **From the Bible to the creeds.** The [Athanasian Creed](/systematic-theology/athanasian-creed/) states the doctrine of the [Trinity](/systematic-theology/trinity/) in terms that the [New Testament](/biblical-studies/new-testament/) does not use.
 - **Within the church's own teaching.** [Luther](/historical-figures-and-councils/martin-luther/)'s doctrine of [justification](/systematic-theology/justification/) says something different from [Augustine](/historical-figures-and-councils/augustine-of-hippo/)'s, though both deal with the same question.
 
 In each case there is a difference to explain. It may lie in the words, the emphasis, or the purpose, and people disagree about how much more than that has changed.

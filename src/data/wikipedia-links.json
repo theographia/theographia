@@ -7573,7 +7573,9 @@
   "priority": 1,
   "by_article": {
    "arian-controversy": "Socrates of Constantinople",
-   "nicene-creed-325": "Socrates of Constantinople", "nicene-constantinopolitan-creed": "Socrates of Constantinople", "nestorius": "Socrates of Constantinople",
+   "nicene-creed-325": "Socrates of Constantinople",
+   "nicene-constantinopolitan-creed": "Socrates of Constantinople",
+   "nestorius": "Socrates of Constantinople",
    "cyril-of-alexandria": "Socrates of Constantinople"
   },
   "checked": "2026-12-23"
@@ -8256,7 +8258,7 @@
  "Prayer Book": {
   "title": "Book of Common Prayer",
   "priority": 1,
-  "checked": "2026-12-23"
+  "checked": "2026-12-29"
  },
  "African American": {
   "title": "African Americans",
@@ -11036,5 +11038,45 @@
   "priority": 1,
   "planned": "THG-0038",
   "checked": "2026-12-28"
+ },
+ "Gerhard Voss": {
+  "title": "Gerardus Vossius",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Caesarius of Arles": {
+  "title": "Caesarius of Arles",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Caesarius": {
+  "title": "Caesarius of Arles",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Lérins": {
+  "title": "Lérins Abbey",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Autun": {
+  "title": "Autun",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Edward Pusey": {
+  "title": "Edward Bouverie Pusey",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Horologion": {
+  "title": "Horologion",
+  "priority": 1,
+  "checked": "2026-12-29"
+ },
+ "Arles": {
+  "title": "Arles",
+  "priority": 1,
+  "checked": "2026-12-29"
  }
 }
