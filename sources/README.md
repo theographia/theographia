@@ -347,7 +347,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | letham-trinity | Letham, Robert | *The Holy Trinity: In Scripture, History, Theology, and Worship* | P & R Publishing | 2004 | 9780875520001 | Copy in Jonathan's Calibre library. Read 2026-12-29: the section on the council and creed of Constantinople, and the opening of the chapter on the Filioque. The copyright page of the copy read says 2004; Open Library has only a record dated January 14, 2005, so the year check fails for that reason. |
 | beeley-gregory | Beeley, Christopher A. | *Gregory of Nazianzus on the Trinity and the Knowledge of God: In Your Light We Shall See Light* | Oxford University Press | 2008 | 9780195313970 | Copy in Jonathan's Calibre library. Read 2026-12-29: chapter 1 on the council of 381. |
 | berkouwer-person | Berkouwer, G. C. | *The Person of Christ* | Eerdmans | 1954 | 9780802848161 | Read in part 2026-12-30, in the owner's library: the chapter asking whether Chalcedon was a terminal point. |
-| crisp-christology | Crisp, Oliver D.; Sanders, Fred, eds. | *Christology, Ancient and Modern: Explorations in Constructive Dogmatics* | Zondervan | 2013 | 9780310514961 | Read in part 2026-12-30, in the owner's library: Crisp's chapter, "Desiderata for Models of the Hypostatic Union". |
+| crisp-christology | Crisp, Oliver D.; Sanders, Fred, eds. | *Christology, Ancient and Modern: Explorations in Constructive Dogmatics* | Zondervan | 2013 | 9780310514978 | Read in part 2026-12-30, in the owner's library (the e-book, whose ISBN is given): Crisp's chapter, "Desiderata for Models of the Hypostatic Union". |
 
 ## Online texts and documents
 
