@@ -1111,5 +1111,12 @@
 		"credit": "Rembrandt van Rijn; Art Institute of Chicago",
 		"license": "CC0",
 		"source": "https://www.artic.edu/artworks/13096"
+	},
+	"THG-0028": {
+		"file": "thg-0028.jpg",
+		"caption": "The First Council of Nicaea in the Nuremberg Chronicle, 1493. The artist put a pope at the center, but the bishop of Rome did not attend.",
+		"credit": "Workshops of Michel Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
+		"license": "Public domain",
+		"source": "https://data.rijksmuseum.nl/200640717"
 	}
 }

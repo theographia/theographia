@@ -10,7 +10,7 @@ The [Apostles' Creed](/systematic-theology/apostles-creed/) was almost certainly
 
 A creed is a short, authorized statement of what Christians believe. The English word comes from the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") *credo*, "I believe." The early church used creeds when it baptized new believers, when it gathered for worship, when it taught the faith to newcomers, and when it had to say what it did and did not hold in the face of rival teachings. The [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") word for a creed, *symbolon*, was explained by the fourth-century writer [Rufinus](https://en.wikipedia.org/wiki/Tyrannius_Rufinus "Rufinus on Wikipedia") as meaning both a token by which believers recognize one another and a joint contribution.[^rufinus-creed]
 
-The creeds that matter most for the early church are the Apostles' Creed, the Creed of Nicaea (325), the Nicene-Constantinopolitan Creed (commonly called the Nicene Creed), and, in the [Latin West](https://en.wikipedia.org/wiki/Greek_East_and_Latin_West "Latin West on Wikipedia"), the [Athanasian Creed](https://en.wikipedia.org/wiki/Athanasian_Creed "Athanasian Creed on Wikipedia"). The Definition of [Chalcedon](/church-history/council-of-chalcedon-451/) (451) is a statement of faith of a different kind, but it is often counted with them. Most churches that use creeds confess the Nicene-Constantinopolitan Creed, though not always in the same words; the Apostles' Creed is used mainly in the West, and the Athanasian Creed in some Western churches, and some churches hold that creeds should not be used as tests of faith at all.
+The creeds that matter most for the early church are the Apostles' Creed, the [Creed of Nicaea](/systematic-theology/nicene-creed-325/) (325), the Nicene-Constantinopolitan Creed (commonly called the Nicene Creed), and, in the [Latin West](https://en.wikipedia.org/wiki/Greek_East_and_Latin_West "Latin West on Wikipedia"), the [Athanasian Creed](https://en.wikipedia.org/wiki/Athanasian_Creed "Athanasian Creed on Wikipedia"). The Definition of [Chalcedon](/church-history/council-of-chalcedon-451/) (451) is a statement of faith of a different kind, but it is often counted with them. Most churches that use creeds confess the Nicene-Constantinopolitan Creed, though not always in the same words; the Apostles' Creed is used mainly in the West, and the Athanasian Creed in some Western churches, and some churches hold that creeds should not be used as tests of faith at all.
 
 This article describes what the early creeds are, where they came from, how they developed, and how the churches use them. It builds on [Christian Theology](/systematic-theology/christian-theology/). The individual creeds will have their own articles.
 
@@ -108,11 +108,11 @@ The historic churches hold that the early creeds state the faith of the Bible, m
 
 - [Christian Theology](/systematic-theology/christian-theology/)
 - [Trinity](/systematic-theology/trinity/)
-- [Christology](/systematic-theology/christology/)
+- [Nicene Creed (325)](/systematic-theology/nicene-creed-325/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
 - Nicene-Constantinopolitan Creed
-- Apostles' Creed
+- [Apostles' Creed](/systematic-theology/apostles-creed/)
 
 ## Selected Bibliography
 

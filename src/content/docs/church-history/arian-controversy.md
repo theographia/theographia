@@ -109,7 +109,7 @@ The churches that confess the Trinity read Nicaea and Constantinople as stating 
 - [Trinity](/systematic-theology/trinity/)
 - [Christology](/systematic-theology/christology/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
-- [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
+- [Nicene Creed (325)](/systematic-theology/nicene-creed-325/)
 - [First Council of Nicaea (325)](/church-history/first-council-of-nicaea-325/)
 - First Council of Constantinople (381)
 

@@ -10,7 +10,7 @@ In the early summer of 325, some two hundred or more bishops gathered at a town 
 
 The First Council of Nicaea was the first council called to speak for the whole church, and it is counted as the first ecumenical council. The [Emperor Constantine](/church-history/constantine-and-the-constantinian-turn/) summoned it, mainly to settle a dispute over the teaching of [Arius](/church-history/arian-controversy/), a priest of [Alexandria](https://en.wikipedia.org/wiki/Alexandria "Alexandria on Wikipedia") who held that the Son of God had been made by the Father.[^odcc][^williams-arius] The council condemned that teaching. It issued a creed which says that the Son is *homoousios*, "of one substance," with the Father.[^nicaea-creed]
 
-This article describes the meeting, [the creed](/systematic-theology/creeds-of-the-early-church/), the other decisions, and what came after. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/). The wider dispute is the subject of the article on the [Arian Controversy](/church-history/arian-controversy/).
+This article describes the meeting, [the creed](/systematic-theology/nicene-creed-325/), the other decisions, and what came after. It builds on [Ecumenical Councils](/church-history/ecumenical-councils/). The wider dispute is the subject of the article on the [Arian Controversy](/church-history/arian-controversy/).
 
 ## Core Concepts
 
@@ -20,7 +20,7 @@ The town of Nicaea is now called [Iznik](https://en.wikipedia.org/wiki/%C4%B0zni
 
 No one knows exactly how many bishops came. [Eusebius of Caesarea](/historical-figures-and-councils/eusebius-of-caesarea/), who was present, wrote of more than 250.[^eusebius-constantine-3-9] Later tradition settled on 318, the number of Abraham's servants in Genesis 14:14. Modern estimates run from about 200 to 250, though MacCulloch thinks that 318 may not be far wrong.[^odcc][^williams-arius][^macculloch-history] Nearly all of them came from the Greek-speaking [East](https://en.wikipedia.org/wiki/Eastern_Christianity "East on Wikipedia"). The bishop of [Rome](https://en.wikipedia.org/wiki/Rome "Rome on Wikipedia"), [Sylvester](https://en.wikipedia.org/wiki/Pope_Sylvester_I "Sylvester on Wikipedia"), did not come, but he sent two priests.[^odcc] [Athanasius](/historical-figures-and-councils/athanasius-of-alexandria/), later the great defender of the council, was there as a deacon of the bishop of Alexandria.[^odcc]
 
-The minutes of the council, if any were kept, are lost. What survives is the creed, twenty canons (church rules), a letter to the church of Alexandria, and accounts by people who were there or who wrote later.[^odcc] It is not certain who presided. [Hosius](https://en.wikipedia.org/wiki/Hosius_of_Corduba "Hosius on Wikipedia") (or Ossius) of Cordoba, the emperor's adviser on church matters, is the likeliest choice.[^odcc]
+The minutes of the council, if any were kept, are lost. What survives is [the creed](/systematic-theology/creeds-of-the-early-church/), twenty canons (church rules), a letter to the church of Alexandria, and accounts by people who were there or who wrote later.[^odcc] It is not certain who presided. [Hosius](https://en.wikipedia.org/wiki/Hosius_of_Corduba "Hosius on Wikipedia") (or Ossius) of Cordoba, the emperor's adviser on church matters, is the likeliest choice.[^odcc]
 
 ### The question
 
@@ -72,7 +72,7 @@ The council also dealt gently with a split in Egypt led by a bishop named Meleti
 
 **The emperor's part.** Eusebius describes Constantine entering in purple and gold "like some heavenly messenger of God," and waiting for the bishops' signal before he sat down.[^eusebius-constantine-3-10] For men who had known prison under earlier emperors, this was a great change. Historians differ on how far he steered the result. MacCulloch notes that few bishops were likely to resist a proposal from the ruler of the world they knew. Williams shows that the word had already been debated before the council met.[^macculloch-history][^williams-arius]
 
-**The aftermath.** The creed did not end the argument. Williams dates the return of Arius from exile to 327, and that of Eusebius of Nicomedia and Theognis to 328; other scholars put the recall of Arius later. In 335 a council at Tyre deposed Athanasius. Arius died in 336.[^williams-arius][^odcc] For decades councils produced one new creed after another, several of them avoiding the word *homoousios*. Athanasius took up the creed of Nicaea as the test of right belief chiefly from the 350s on.[^anatolios-nicaea] With the help of the Cappadocian Fathers it won wide acceptance, and the Council of Constantinople confirmed it in 381.[^kelly-ecd]
+**The aftermath.** The creed did not end the argument. Williams dates the return of Arius from exile to 327, and that of Eusebius of Nicomedia and Theognis to 328; other scholars put the recall of Arius later. In 335 a council at Tyre deposed Athanasius. Arius died in 336.[^williams-arius][^odcc] For decades councils produced one new creed after another, several of them avoiding the word *homoousios*. Athanasius took up the [creed of Nicaea](/systematic-theology/nicene-creed-325/) as the test of right belief chiefly from the 350s on.[^anatolios-nicaea] With the help of the Cappadocian Fathers it won wide acceptance, and the Council of Constantinople confirmed it in 381.[^kelly-ecd]
 
 **Reception.** By the time of the [Council of Chalcedon](/church-history/council-of-chalcedon-451/) in 451, the faith of "the 318 Fathers" was the standard by which every other teaching was measured.[^percival-councils]
 
@@ -110,8 +110,8 @@ The council also dealt gently with a split in Egypt led by a bishop named Meleti
 - [Trinity](/systematic-theology/trinity/)
 - [Creeds of the Early Church](/systematic-theology/creeds-of-the-early-church/)
 - [Christology](/systematic-theology/christology/)
-- [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
-- Athanasius of Alexandria
+- [Nicene Creed (325)](/systematic-theology/nicene-creed-325/)
+- [Athanasius of Alexandria](/historical-figures-and-councils/athanasius-of-alexandria/)
 
 ## Selected Bibliography
 
