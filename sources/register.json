@@ -37,7 +37,7 @@
 		"publisher": "Continuum",
 		"year": "2001",
 		"isbn": "9780826452528",
-		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. The text read on 2026-12-22 is the 4th edition (A. & C. Black, 1968) in Jonathan's Calibre library, not the 2001 printing. The sections on Irenaeus (the Trinity, recapitulation) read 2026-12-23. Chapters II, XV and XVII read 2026-12-27 in the 4th edition (1968) Calibre copy for Apostles' Creed (THG-0027). Also read 2026-12-29 for Nicene Creed (325): chapter IX, sections 3 and 4."
+		"note": "This is a reprint of a work first published in 1958; confirm the edition from the title page before citing. The text read on 2026-12-22 is the 4th edition (A. & C. Black, 1968) in Jonathan's Calibre library, not the 2001 printing. The sections on Irenaeus (the Trinity, recapitulation) read 2026-12-23. Chapters II, XV and XVII read 2026-12-27 in the 4th edition (1968) Calibre copy for Apostles' Creed (THG-0027). Also read 2026-12-29 for Nicene Creed (325): chapter IX, sections 3 and 4. Also read 2026-12-30 for Chalcedonian Definition: the section on the Chalcedonian settlement."
 	},
 	{
 		"id": "metzger-canon",
@@ -97,7 +97,7 @@
 		"publisher": "Penguin",
 		"year": "1993",
 		"isbn": "9780140146561",
-		"note": "Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). Copy in Jonathan's Calibre library; passages read 2026-12-22. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: pages on the Filioque and on the creed. Also read 2026-12-29 for Athanasian Creed: page on the creeds."
+		"note": "Catalog lists the author as Kallistos, Bishop of Diokleia (earlier Timothy Ware). Copy in Jonathan's Calibre library; passages read 2026-12-22. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: pages on the Filioque and on the creed. Also read 2026-12-29 for Athanasian Creed: page on the creeds. Also read 2026-12-30 for Chalcedonian Definition: the councils and the talks with the Oriental Orthodox."
 	},
 	{
 		"id": "louth-eo",
@@ -311,7 +311,7 @@
 		"title": "The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, 2nd series, vol. 14; Christian Classics Ethereal Library)",
 		"url": "https://ccel.org/ccel/schaff/npnf214.vii.html",
 		"expect": "The Seven Ecumenical Councils",
-		"note": "Public-domain English translations of the council documents with nineteenth-century notes; use for what the councils said, not for current scholarship. Read 2026-12-23 via the Christian Open Library copy of CCEL: Ephesus (historical introduction, letter to Celestine, canon 7), Chalcedon (sessions 2 to 5, the Definition, canon 28) and canon 36 of the Council in Trullo. Full CCEL text searched 2026-12-23 for the points cited on Nicaea, both early Constantinople councils, Ephesus, Chalcedon and the third council of Constantinople."
+		"note": "Public-domain English translations of the council documents with nineteenth-century notes; use for what the councils said, not for current scholarship. Read 2026-12-23 via the Christian Open Library copy of CCEL: Ephesus (historical introduction, letter to Celestine, canon 7), Chalcedon (sessions 2 to 5, the Definition, canon 28) and canon 36 of the Council in Trullo. Full CCEL text searched 2026-12-23 for the points cited on Nicaea, both early Constantinople councils, Ephesus, Chalcedon and the third council of Constantinople. Also read 2026-12-30 for Chalcedonian Definition: Session V."
 	},
 	{
 		"id": "gonzalez-sc2",
@@ -1359,7 +1359,7 @@
 		"title": "Common Christological Declaration between the Catholic Church and the Assyrian Church of the East (1994)",
 		"url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html",
 		"expect": "Son of God",
-		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text. Also read 2026-12-30 for Chalcedonian Definition: reread."
 	},
 	{
 		"id": "pccu-chaldean-assyrian-2001",
@@ -1377,7 +1377,7 @@
 		"title": "Second Agreed Statement (1990)",
 		"url": "https://www.ecupatria.org/documents/second-agreed-statement-1990/",
 		"expect": "Christological",
-		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text. Also read 2026-12-30 for Chalcedonian Definition: reread."
 	},
 	{
 		"id": "paul-vi-shenouda-1973",
@@ -1386,7 +1386,7 @@
 		"title": "Common Declaration (1973)",
 		"url": "https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html",
 		"expect": "Shenouda",
-		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text."
+		"note": "Added to replace a 'source needed' flag; checked that the page loads and contains the expected text. Also read 2026-12-30 for Chalcedonian Definition: reread."
 	},
 	{
 		"id": "armenian-church-genocide",
@@ -2489,7 +2489,8 @@
 		"who": "Westminster Assembly",
 		"title": "Westminster Confession of Faith",
 		"url": "https://www.ccel.org/creeds/westminster.htm",
-		"expect": "Apocrypha"
+		"expect": "Apocrypha",
+		"note": "Also read 2026-12-30 for Chalcedonian Definition: chapter 8, section 2."
 	},
 	{
 		"id": "schaff-hcc7-luther-bible",
@@ -3381,7 +3382,7 @@
 		"publisher": "IVP Academic",
 		"year": "2016",
 		"isbn": "9780830824557",
-		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. Entries on Augustine, Augustinianism, Mary, creeds and martyrdom read 2026-12-23. Entries on Karl Barth, Thomas Aquinas, Thomism, Irenaeus and the Barmen Declaration read 2026-12-23. Entries on creeds, descent into hell, catechisms and confessions of faith read 2026-12-27 for Apostles' Creed (THG-0027). Also read 2026-12-29 for Nicene Creed (325): entries Arianism, Creeds and Hypostasis. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: entries Creeds and Holy Spirit."
+		"note": "2nd edition. In Jonathan's Calibre library; entries read 2026-12-22. An evangelical reference work. Entries on Augustine, Augustinianism, Mary, creeds and martyrdom read 2026-12-23. Entries on Karl Barth, Thomas Aquinas, Thomism, Irenaeus and the Barmen Declaration read 2026-12-23. Entries on creeds, descent into hell, catechisms and confessions of faith read 2026-12-27 for Apostles' Creed (THG-0027). Also read 2026-12-29 for Nicene Creed (325): entries Arianism, Creeds and Hypostasis. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: entries Creeds and Holy Spirit. Also read 2026-12-30 for Chalcedonian Definition: entries Chalcedon, Creeds and Incarnation."
 	},
 	{
 		"id": "rashi-isaiah-52",
@@ -5775,7 +5776,7 @@
 		"publisher": "Cambridge University Press",
 		"year": "2007",
 		"isbn": "9780521812443",
-		"note": "Volume 2 of The Cambridge History of Christianity. In Jonathan's Calibre library; passages read 2026-12-23: Norris on the Greek churches, 431 to the sixth century, Uthemann on Christology from Nestorius to Chalcedon, and the parts on the Western church, the Syriac and Armenian churches, and marriage. Also read 2026-12-29 for Nicene Creed (325): Norris on Nicaea and Constantinople, Lyman on heresiology, and the account of Chalcedon. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: pages on 381."
+		"note": "Volume 2 of The Cambridge History of Christianity. In Jonathan's Calibre library; passages read 2026-12-23: Norris on the Greek churches, 431 to the sixth century, Uthemann on Christology from Nestorius to Chalcedon, and the parts on the Western church, the Syriac and Armenian churches, and marriage. Also read 2026-12-29 for Nicene Creed (325): Norris on Nicaea and Constantinople, Lyman on heresiology, and the account of Chalcedon. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: pages on 381. Also read 2026-12-30 for Chalcedonian Definition: Uthemann on the Definition and its reception."
 	},
 	{
 		"id": "schaff-hcc3-nestorian",
@@ -9927,7 +9928,7 @@
 		"title": "The Definition of Faith (Percival translation; Christian Classics Ethereal Library)",
 		"url": "https://ccel.org/ccel/schaff/npnf214.xi.xiii.html",
 		"expect": "shall be pre-eminent",
-		"note": "Read 2026-12-29. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: reread."
+		"note": "Read 2026-12-29. Also read 2026-12-29 for Nicene-Constantinopolitan Creed: reread. Also read 2026-12-30 for Chalcedonian Definition: reread in full, with the notes."
 	},
 	{
 		"id": "cathen-nicene-creed",
@@ -9945,7 +9946,7 @@
 		"title": "Catechism of the Catholic Church, paragraphs 456 to 483 (Vatican website)",
 		"url": "https://www.vatican.va/archive/ENG0015/__P1J.HTM",
 		"expect": "begotten, not made, of the same substance",
-		"note": "Paragraph 465 read 2026-12-29."
+		"note": "Paragraph 465 read 2026-12-29. Also read 2026-12-30 for Chalcedonian Definition: paragraph 467."
 	},
 	{
 		"id": "fairbairn-creeds",
@@ -9955,7 +9956,7 @@
 		"publisher": "Baker Academic",
 		"year": "2019",
 		"isbn": "9780801098161",
-		"note": "Copy in Jonathan's Calibre library (ebook, 2019). Read 2026-12-29: chapter 4 on 357 to 381 and the Nicene Creed, and the pages on Toledo and the Filioque in chapter 7. Also read 2026-12-29 for Athanasian Creed: chapter on the Athanasian Creed."
+		"note": "Copy in Jonathan's Calibre library (ebook, 2019). Read 2026-12-29: chapter 4 on 357 to 381 and the Nicene Creed, and the pages on Toledo and the Filioque in chapter 7. Also read 2026-12-29 for Athanasian Creed: chapter on the Athanasian Creed. Also read 2026-12-30 for Chalcedonian Definition: the chapter on the Definition."
 	},
 	{
 		"id": "letham-trinity",
@@ -10030,5 +10031,52 @@
 		"url": "https://www.newadvent.org/cathen/02033b.htm",
 		"expect": "Gerard Voss",
 		"note": "Read in full 2026-12-29. Public-domain encyclopedia of 1907; its fourth-century dating is no longer followed."
+	},
+	{
+		"id": "cyril-john-antioch",
+		"kind": "online",
+		"who": "Cyril of Alexandria",
+		"title": "The Letter of Cyril to John of Antioch (Percival translation; Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.xi.v.html",
+		"expect": "Letter of Cyril to John of Antioch",
+		"note": "Read 2026-12-30 for Chalcedonian Definition: the agreement of 433 quoted in it."
+	},
+	{
+		"id": "leo-tome",
+		"kind": "online",
+		"who": "Leo I",
+		"title": "The Tome of St. Leo (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/npnf214.xi.vii.html",
+		"expect": "Tome of St. Leo",
+		"note": "Read in part 2026-12-30 for Chalcedonian Definition: the passages on the two natures and the two forms."
+	},
+	{
+		"id": "schaff-creeds1-chalcedon",
+		"kind": "online",
+		"who": "Schaff, Philip",
+		"title": "The Creeds of Christendom, vol. 1, section 9: The Creed of Chalcedon (Christian Classics Ethereal Library)",
+		"url": "https://ccel.org/ccel/schaff/creeds1.iv.iv.html",
+		"expect": "Creed of Chalcedon",
+		"note": "Read in full 2026-12-30. Public-domain nineteenth-century work."
+	},
+	{
+		"id": "berkouwer-person",
+		"kind": "book",
+		"who": "Berkouwer, G. C.",
+		"title": "The Person of Christ",
+		"publisher": "Eerdmans",
+		"year": 1954,
+		"isbn": "9780802848161",
+		"note": "Read in part 2026-12-30, in the owner's library: the chapter asking whether Chalcedon was a terminal point."
+	},
+	{
+		"id": "crisp-christology",
+		"kind": "book",
+		"who": "Crisp, Oliver D.; Sanders, Fred, eds.",
+		"title": "Christology, Ancient and Modern: Explorations in Constructive Dogmatics",
+		"publisher": "Zondervan",
+		"year": 2013,
+		"isbn": "9780310514961",
+		"note": "Read in part 2026-12-30, in the owner's library: Crisp's chapter, \"Desiderata for Models of the Hypostatic Union\"."
 	}
 ]
