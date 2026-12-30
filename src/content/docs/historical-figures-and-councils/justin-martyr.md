@@ -48,7 +48,7 @@ Christians still argue about this idea. Some have found in it a reason for respe
 
 ### Christ and the Father
 
-Justin says that the Word came forth from the Father before all [creation](/systematic-theology/creation/), as one fire is lit from another without making the first any smaller.[^justin-dialogue-5] This image later entered the [Nicene Creed](/systematic-theology/creeds-of-the-early-church/) as "Light from Light."[^macculloch-history] He also held that it was the Word, and not the Father, who appeared to Abraham and [Moses](/historical-figures-and-councils/moses/).[^justin-dialogue-5]
+Justin says that the Word came forth from the Father before all [creation](/systematic-theology/creation/), as one fire is lit from another without making the first any smaller.[^justin-dialogue-5] This image later entered the [Nicene Creed](/systematic-theology/nicene-constantinopolitan-creed/) as "Light from Light."[^macculloch-history] He also held that it was the Word, and not the Father, who appeared to Abraham and [Moses](/historical-figures-and-councils/moses/).[^justin-dialogue-5]
 
 He speaks of Christ as holding "the second place" after the Father.[^justin-apology1] Later [theology](/systematic-theology/christian-theology/) would call such language subordinationist. Kelly notes that Justin also calls the Word inseparable from the Father. He wrote two centuries before the councils settled the terms.[^kelly-ecd]
 

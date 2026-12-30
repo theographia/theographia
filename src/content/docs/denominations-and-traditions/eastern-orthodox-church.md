@@ -24,7 +24,7 @@ The Orthodox understand the unity of [the church](/systematic-theology/ecclesiol
 
 ### Holy Tradition and the councils
 
-The Orthodox churches hold that the life of the church in the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) is the source and setting of the Scriptures, the creeds, and the decisions of the councils. They accept the [Nicene-Constantinopolitan Creed](https://en.wikipedia.org/wiki/Nicene_Creed "Nicene-Constantinopolitan Creed on Wikipedia") without the *Filioque* clause ([Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") for "and the Son") that the [Western churches](https://en.wikipedia.org/wiki/Western_Christianity "Western churches on Wikipedia") added,[^ware-orthodox] and they confess that the Holy Spirit proceeds from the Father. The text most often cited for this is John 15:26:
+The Orthodox churches hold that the life of the church in the [Holy Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/) is the source and setting of the Scriptures, the creeds, and the decisions of the councils. They accept the [Nicene-Constantinopolitan Creed](/systematic-theology/nicene-constantinopolitan-creed/) without the *Filioque* clause ([Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") for "and the Son") that the [Western churches](https://en.wikipedia.org/wiki/Western_Christianity "Western churches on Wikipedia") added,[^ware-orthodox] and they confess that the Holy Spirit proceeds from the Father. The text most often cited for this is John 15:26:
 
 > When the Advocate comes, whom I will send to you from the Father — the Spirit of truth who proceeds from the Father — He will testify about Me.
 >

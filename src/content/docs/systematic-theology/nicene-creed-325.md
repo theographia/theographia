@@ -59,7 +59,7 @@ One item came to look awkward. The creed condemns those who say that the Son is 
 
 ### How it differs from the creed said today
 
-The creed that churches recite is linked with the [Council of Constantinople](https://en.wikipedia.org/wiki/First_Council_of_Constantinople "Council of Constantinople on Wikipedia") in 381, and is often called the [Nicene-Constantinopolitan Creed](https://en.wikipedia.org/wiki/Nicene_Creed "Nicene-Constantinopolitan Creed on Wikipedia"). It is first recorded as that council's creed in the acts of the [Council of Chalcedon](/church-history/council-of-chalcedon-451/) in 451.[^anatolios-nicaea] The main differences can be seen by setting the two texts side by side.[^nicaea-creed][^constantinople-creed-381][^cathen-nicene-creed]
+The creed that churches recite is linked with the [Council of Constantinople](https://en.wikipedia.org/wiki/First_Council_of_Constantinople "Council of Constantinople on Wikipedia") in 381, and is often called the [Nicene-Constantinopolitan Creed](/systematic-theology/nicene-constantinopolitan-creed/). It is first recorded as that council's creed in the acts of the [Council of Chalcedon](/church-history/council-of-chalcedon-451/) in 451.[^anatolios-nicaea] The main differences can be seen by setting the two texts side by side.[^nicaea-creed][^constantinople-creed-381][^cathen-nicene-creed]
 
 | | Creed of 325 | Creed linked with 381 |
 |---|---|---|
@@ -117,7 +117,7 @@ What the creed of 325 was meant to exclude is clear: the teaching that the Son w
 - [Trinity](/systematic-theology/trinity/)
 - [Athanasius of Alexandria](/historical-figures-and-councils/athanasius-of-alexandria/)
 - [Creeds and Confessions](/systematic-theology/creeds-and-confessions/)
-- Nicene-Constantinopolitan Creed
+- [Nicene-Constantinopolitan Creed](/systematic-theology/nicene-constantinopolitan-creed/)
 
 ## Selected Bibliography
 

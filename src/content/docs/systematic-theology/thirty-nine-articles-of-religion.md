@@ -14,7 +14,7 @@ This article describes how the Articles came to be written, what they say, and h
 
 ### What kind of text is this?
 
-A creed, such as the Nicene Creed, is a short confession of faith that a congregation can say together. The Articles are a different kind of text. They are statements for teachers and ministers, written to mark off the position of one national church. On some points they are sharp, and on others they leave room for more than one view. *The Oxford Dictionary of the Christian Church* judges that this breadth was probably intended.[^odcc]
+A creed, such as the [Nicene Creed](/systematic-theology/nicene-constantinopolitan-creed/), is a short confession of faith that a congregation can say together. The Articles are a different kind of text. They are statements for teachers and ministers, written to mark off the position of one national church. On some points they are sharp, and on others they leave room for more than one view. *The Oxford Dictionary of the Christian Church* judges that this breadth was probably intended.[^odcc]
 
 Archbishop [Thomas Cranmer](https://en.wikipedia.org/wiki/Thomas_Cranmer "Thomas Cranmer on Wikipedia"), who drafted the first version, wrote in [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia"). [Gerald Bray](https://en.wikipedia.org/wiki/Gerald_Bray "Gerald Bray on Wikipedia"), an evangelical Anglican theologian, warns readers not to find meanings in the English that the Latin does not allow. When Article 1 says that [God](/systematic-theology/doctrine-of-god/) is "without passions," for example, the Latin word is *impassibilis*, a technical term for a God who cannot be made to suffer.[^bray-faith]
 

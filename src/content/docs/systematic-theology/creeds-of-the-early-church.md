@@ -6,7 +6,7 @@ id: "THG-0026"
 
 ## Quick Summary
 
-The [Apostles' Creed](/systematic-theology/apostles-creed/) was almost certainly not written by the apostles, and the "Nicene Creed" recited in churches is not the text drafted at [Nicaea](/church-history/first-council-of-nicaea-325/) in 325. The creeds grew out of [baptism](/systematic-theology/sacraments-and-ordinances/), worship, and dispute, and most churches that use them still confess the [Nicene-Constantinopolitan Creed](https://en.wikipedia.org/wiki/Nicene_Creed "Nicene-Constantinopolitan Creed on Wikipedia"), though a single word added in the [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), *Filioque* ("and the Son"), still divides the [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) from the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and many [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
+The [Apostles' Creed](/systematic-theology/apostles-creed/) was almost certainly not written by the apostles, and the "Nicene Creed" recited in churches is not the text drafted at [Nicaea](/church-history/first-council-of-nicaea-325/) in 325. The creeds grew out of [baptism](/systematic-theology/sacraments-and-ordinances/), worship, and dispute, and most churches that use them still confess the [Nicene-Constantinopolitan Creed](/systematic-theology/nicene-constantinopolitan-creed/), though a single word added in the [West](https://en.wikipedia.org/wiki/Western_Christianity "West on Wikipedia"), *Filioque* ("and the Son"), still divides the [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) from the [Catholic](/denominations-and-traditions/catholic-church-catholicism/) and many [Protestant](/denominations-and-traditions/protestant-christianity/) churches.
 
 A creed is a short, authorized statement of what Christians believe. The English word comes from the [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") *credo*, "I believe." The early church used creeds when it baptized new believers, when it gathered for worship, when it taught the faith to newcomers, and when it had to say what it did and did not hold in the face of rival teachings. The [Greek](https://en.wikipedia.org/wiki/Greek_language "Greek on Wikipedia") word for a creed, *symbolon*, was explained by the fourth-century writer [Rufinus](https://en.wikipedia.org/wiki/Tyrannius_Rufinus "Rufinus on Wikipedia") as meaning both a token by which believers recognize one another and a joint contribution.[^rufinus-creed]
 
@@ -111,7 +111,7 @@ The historic churches hold that the early creeds state the faith of the Bible, m
 - [Nicene Creed (325)](/systematic-theology/nicene-creed-325/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Council of Chalcedon (451)](/church-history/council-of-chalcedon-451/)
-- Nicene-Constantinopolitan Creed
+- [Nicene-Constantinopolitan Creed](/systematic-theology/nicene-constantinopolitan-creed/)
 - [Apostles' Creed](/systematic-theology/apostles-creed/)
 
 ## Selected Bibliography
