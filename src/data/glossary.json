@@ -3720,12 +3720,23 @@
 		]
 	},
 	{
+		"term": "Theological interpretation",
+		"definition": "Reading the Bible as Scripture with the aim of knowing God, making use of historical and literary study without stopping there.",
+		"article": "Theological Interpretation of Scripture",
+		"varies": true,
+		"match": [
+			"theological interpretation",
+			"theological interpreters"
+		]
+	},
+	{
 		"term": "Canonical criticism",
 		"definition": "An approach that interprets a biblical book in its final form and in its place within the whole canon, asking what it means as part of Scripture rather than only what it meant at its earliest stage.",
 		"article": "Biblical Interpretation (Hermeneutics)",
 		"varies": true,
 		"match": [
-			"canonical criticism"
+			"canonical criticism",
+			"canonical approach"
 		]
 	},
 	{
