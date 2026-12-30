@@ -106,7 +106,7 @@ Christians differ on questions about the scope of salvation. The main traditions
 
 ## Historical Context
 
-**The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The New Testament offers many images for salvation. The early church taught that Christ saves by his [incarnation](/systematic-theology/incarnation/), death, and resurrection, and the Fathers, particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
+**The New Testament and the [early church](/church-history/early-christianity-first-third-centuries/).** The New Testament offers many images for salvation. The early church taught that Christ saves by his [incarnation](/systematic-theology/incarnation/), death, and resurrection, and the [Fathers](/systematic-theology/the-church-fathers-and-patristic-theology/), particularly in the East, spoke of the healing of human nature and of deification. In the West, Augustine's reflections on grace, sin, and predestination shaped later teaching.[^kelly-ecd]
 
 **The [Middle Ages](/church-history/medieval-christianity/).** Western theologians developed the doctrine of justification, merit, and the sacraments, and systematic accounts were given by [Anselm](/historical-figures-and-councils/anselm-of-canterbury/), [Thomas Aquinas](/historical-figures-and-councils/thomas-aquinas/), and others. In the East, the Orthodox tradition continued to speak of salvation in terms of the vision of God and participation in his energies.[^aquinas-summa][^odcc]
 

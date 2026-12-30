@@ -103,7 +103,7 @@ The work does not simply equate the city of God with the visible church or the e
 ### Disputed questions
 
 1. **How Neoplatonic was Augustine?** Scholars differ about how far his thought is shaped by the Platonic philosophy that he read in Milan.[^ndt-davie][^cathen-augustine-life]
-2. **Original sin.** Whether his teaching is a faithful development of Paul and the earlier Fathers or a new departure is debated. The Latin translation that he used, and changes in his own thinking over time, both come into the question.[^kelly-ecd][^ndt-davie]
+2. **Original sin.** Whether his teaching is a faithful development of Paul and the earlier [Fathers](/systematic-theology/the-church-fathers-and-patristic-theology/) or a new departure is debated. The Latin translation that he used, and changes in his own thinking over time, both come into the question.[^kelly-ecd][^ndt-davie]
 3. **Predestination.** How far he taught that God chooses some for damnation, and how far later Augustinians follow him, is debated.[^ndt-davie][^pelikan-ct1]
 4. **Coercion.** Whether his acceptance of force against the Donatists was a failure of his own principles or a consequence of them is discussed. At first he opposed it.[^odcc]
 5. **Sexuality.** His view of desire and marriage was criticized in his own day by Julian of Eclanum, and modern writers have criticized the link he drew between desire and sin. His account of the goods of marriage is still widely used.[^kelly-ecd][^ndt-davie]

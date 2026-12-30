@@ -6,7 +6,7 @@ id: "THG-0132"
 
 ## Quick Summary
 
-Christians have found the doctrine of election both a comfort and a trouble: for many it assures them that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's work, and for others it raises the question whether [God](/systematic-theology/doctrine-of-god/) has chosen some and passed over others. All the major traditions hold that salvation begins with God and that no one is saved by merit apart from grace, but they differ on the basis and scope of God's choice.
+Christians have found the doctrine of election both a comfort and a trouble: for many it assures them that [salvation](/systematic-theology/salvation-soteriology/) is wholly God's work, and for others it raises the question whether [God](/systematic-theology/doctrine-of-god/) has chosen some and passed over others. All the major traditions hold that salvation begins with God and that no one is saved by merit apart from [grace](/systematic-theology/grace/), but they differ on the basis and scope of God's choice.
 
 Election is the Christian teaching that God chooses people for himself and for his purposes. Predestination is the closely related teaching that God has determined beforehand the destiny of those whom he saves. [The Bible](/systematic-theology/scripture-and-its-authority/) speaks of the election of [Israel](https://en.wikipedia.org/wiki/Israelites "Israel on Wikipedia"), of the election of Christ, and of the election of believers in Christ, and [the church](/systematic-theology/ecclesiology-doctrine-of-the-church/) has asked what these statements mean for the way in which individual persons come to salvation.
 
@@ -69,7 +69,7 @@ The traditions that hold to unconditional election say that this teaching protec
 
 ## Historical Context
 
-**The [early church](/church-history/early-christianity-first-third-centuries/).** The Fathers before Augustine generally stressed human freedom and responsibility, against Gnostic teachers who said that people were saved or lost by nature, and they spoke of God's election in terms of his foreknowledge of faith. The Eastern Fathers continued in this line.[^kelly-ecd][^pelikan-ct1]
+**The [early church](/church-history/early-christianity-first-third-centuries/).** The [Fathers](/systematic-theology/the-church-fathers-and-patristic-theology/) before Augustine generally stressed human freedom and responsibility, against Gnostic teachers who said that people were saved or lost by nature, and they spoke of God's election in terms of his foreknowledge of faith. The Eastern Fathers continued in this line.[^kelly-ecd][^pelikan-ct1]
 
 **Augustine.** In the early fifth century, in his dispute with [Pelagius](/historical-figures-and-councils/pelagius/) and in his later works, Augustine taught that God, apart from any merit, chooses some out of the fallen race to be saved and gives them the gift of perseverance. His teaching shaped Western [theology](/systematic-theology/christian-theology/). The [Council of Orange](https://en.wikipedia.org/wiki/Council_of_Orange_%28529%29 "Council of Orange on Wikipedia") (529) affirmed that grace is needed from the beginning of faith and rejected the idea that anyone is predestined to evil, and it did not teach the double predestination that some later writers drew from Augustine.[^kelly-ecd][^odcc]
 

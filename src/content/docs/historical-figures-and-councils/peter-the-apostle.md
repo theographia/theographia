@@ -67,7 +67,7 @@ On *2 Peter* there is wide agreement among critical scholars that someone else w
 
 No words about Peter have been argued over more than Matthew 16:18. Brown lists the historical questions. The saying is missing from Mark. Its language has a strongly Semitic color, so Matthew probably took it from an older source. Many scholars think that it first belonged to another setting, perhaps an appearance of the risen Christ.[^brown-nt]
 
-The early [Fathers](/church-history/early-christianity-first-third-centuries/) did not read it in a single way.
+The early [Fathers](/systematic-theology/the-church-fathers-and-patristic-theology/) did not read it in a single way.
 
 - **[Cyprian](https://en.wikipedia.org/wiki/Cyprian "Cyprian on Wikipedia")**, in the third century, said that Christ began from one man to show that the church is one, though the other apostles had equal honor and authority. Another version of the passage, which may also be his, speaks of a primacy given to Peter.[^kelly-ecd]
 - **[Ambrose](https://en.wikipedia.org/wiki/Ambrose "Ambrose on Wikipedia")** could say that where Peter is, there is the church, but in his fuller discussion the rock is Peter's faith.[^kelly-ecd]

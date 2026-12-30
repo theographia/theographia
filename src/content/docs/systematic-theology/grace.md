@@ -71,7 +71,7 @@ Most traditions teach that grace is given through the life of the church, in the
 
 ## Historical Context
 
-**[The Bible](/systematic-theology/scripture-and-its-authority/) and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles (non-Jews). The Fathers wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
+**[The Bible](/systematic-theology/scripture-and-its-authority/) and the early church.** [Paul's letters](/biblical-studies/pauline-letters/) present grace as central to the gospel and as the basis for the inclusion of the gentiles (non-Jews). The [Fathers](/systematic-theology/the-church-fathers-and-patristic-theology/) wrote on grace in different ways, with the Greek Fathers stressing divine help and human freedom and [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") writers, especially Augustine, stressing the dependence of the will on grace.[^kelly-ecd]
 
 **The Pelagian controversy.** In the early fifth century, Augustine wrote against Pelagius and his followers, and the Councils of Carthage and Ephesus condemned them. The later Council of Orange (529) settled the matter for the West in a moderate form.[^kelly-ecd][^odcc]
 
