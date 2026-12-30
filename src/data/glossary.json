@@ -46,7 +46,7 @@
 	{
 		"term": "Chalcedonian Definition",
 		"definition": "The statement of the Council of Chalcedon (451) that Jesus Christ is one person, fully God and fully human, in two natures. The Catholic, Eastern Orthodox and Protestant churches accept it; the Oriental Orthodox churches did not accept the council.",
-		"article": "Council of Chalcedon (451)"
+		"article": "Chalcedonian Definition"
 	},
 	{
 		"term": "Christology",
@@ -459,7 +459,8 @@
 		"skip": [
 			"conversion of the bread",
 			"conversion of the Mongol",
-			"conversion of the Godhead"
+			"conversion of the Godhead",
+			"without conversion, composition"
 		]
 	},
 	{

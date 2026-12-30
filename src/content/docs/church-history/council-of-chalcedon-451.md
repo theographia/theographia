@@ -38,7 +38,7 @@ At the second session, the *Tome* of Leo was read, and the bishops acclaimed it,
 
 ### The Definition
 
-The Definition was agreed upon at the fifth session.[^schaff-hcc3-chalcedon] The Roman legates and the imperial officials objected to a first draft, and most of the bishops at first wanted to keep it. Under pressure from the emperor, a committee revised it.[^percival-councils] The text confirms the [creeds](/systematic-theology/creeds-of-the-early-church/) of Nicaea and Constantinople, the letters of Cyril, and the *Tome*,[^kelly-ecd] and it says that the council teaches:
+The wording is studied phrase by phrase in [Chalcedonian Definition](/systematic-theology/chalcedonian-definition/). The Definition was agreed upon at the fifth session.[^schaff-hcc3-chalcedon] The Roman legates and the imperial officials objected to a first draft, and most of the bishops at first wanted to keep it. Under pressure from the emperor, a committee revised it.[^percival-councils] The text confirms the [creeds](/systematic-theology/creeds-of-the-early-church/) of Nicaea and Constantinople, the letters of Cyril, and the *Tome*,[^kelly-ecd] and it says that the council teaches:
 
 - One and the same Son, our Lord Jesus Christ, who is perfect in Godhead and perfect in manhood, truly God and truly man, with a rational soul and a body.[^percival-councils]
 - He is of one substance (*homoousios*) with the Father in his Godhead and of one substance with us in his manhood, like us in all things except [sin](/systematic-theology/sin/).[^percival-councils]
@@ -102,11 +102,11 @@ The churches that accept the Definition agree on its core: Christ is one person,
 
 ## Related Articles
 
+- [Chalcedonian Definition](/systematic-theology/chalcedonian-definition/)
 - [Christology](/systematic-theology/christology/)
 - [Incarnation](/systematic-theology/incarnation/)
 - [Ecumenical Councils](/church-history/ecumenical-councils/)
 - [Oriental Orthodox Churches](/denominations-and-traditions/oriental-orthodox-churches/)
-- [Catholic Church (Catholicism)](/denominations-and-traditions/catholic-church-catholicism/)
 - [Eastern Orthodox Church](/denominations-and-traditions/eastern-orthodox-church/)
 - [Trinity](/systematic-theology/trinity/)
 
