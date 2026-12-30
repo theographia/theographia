@@ -458,7 +458,8 @@
 		],
 		"skip": [
 			"conversion of the bread",
-			"conversion of the Mongol"
+			"conversion of the Mongol",
+			"conversion of the Godhead"
 		]
 	},
 	{
@@ -6344,6 +6345,11 @@
 		"article": "Theological Anthropology",
 		"match": [
 			"flesh"
+		],
+		"skip": [
+			"Godhead into flesh",
+			"human flesh",
+			"changed into flesh"
 		]
 	},
 	{
