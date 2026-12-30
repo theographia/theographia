@@ -112,7 +112,7 @@ Reformed Christians, historians, and many critics agree that Knox was a powerful
 
 **Biography and scholarship**
 
-- Mackay, Aeneas James George. [Knox, John (1505-1572)](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Knox,_John_(1505-1572)). *Dictionary of National Biography*, vol. 31, 1892. Wikisource.
+- Mackay, Aeneas James George. [Knox, John (1505-1572)](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Knox,_John_%281505-1572%29). *Dictionary of National Biography*, vol. 31, 1892. Wikisource.
 - MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 - Lindsay, Thomas M. [A History of the Reformation, vol. 2](https://www.gutenberg.org/ebooks/40798), 1907. Project Gutenberg.
 - Hetherington, William Maxwell. [History of the Church of Scotland](https://archive.org/details/historyofchurcho00heth), 1844, appendix (Act of 1690). Internet Archive.
@@ -123,7 +123,7 @@ Reformed Christians, historians, and many critics agree that Knox was a powerful
 - [John Knox](https://www.newadvent.org/cathen/08680a.htm). *The Catholic Encyclopedia*.
 
 [^knox-history-ccel]: Knox, John. [History of the Reformation of Religion in Scotland](https://ccel.org/ccel/knox/history_reformation/history_reformation.i.html). Christian Classics Ethereal Library.
-[^dnb-knox]: Mackay, Aeneas James George. [Knox, John (1505-1572)](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Knox,_John_(1505-1572)). *Dictionary of National Biography*, vol. 31. Wikisource.
+[^dnb-knox]: Mackay, Aeneas James George. [Knox, John (1505-1572)](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Knox,_John_%281505-1572%29). *Dictionary of National Biography*, vol. 31. Wikisource.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.
 [^lindsay-reformation]: Lindsay, Thomas M. [A History of the Reformation, vol. 2](https://www.gutenberg.org/ebooks/40798). Project Gutenberg.
 [^knox-works-laing6]: Knox, John. [The Works of John Knox, vol. 6](https://archive.org/details/worksofjohnknox06knox), preface. Internet Archive.

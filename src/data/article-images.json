@@ -1118,5 +1118,12 @@
 		"credit": "Workshops of Michel Wolgemut and Wilhelm Pleydenwurff; Rijksmuseum",
 		"license": "Public domain",
 		"source": "https://data.rijksmuseum.nl/200640717"
+	},
+	"THG-0029": {
+		"file": "thg-0029.jpg",
+		"caption": "Gold coin of the emperor Theodosius I, who called the Council of Constantinople in 381. It was struck in that city between 383 and 388.",
+		"credit": "Cleveland Museum of Art, 1968.52",
+		"license": "CC0",
+		"source": "https://clevelandart.org/art/1968.52.a"
 	}
 }

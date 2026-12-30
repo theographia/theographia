@@ -108,7 +108,7 @@
   null
  ],
  "Catholics": "/denominations-and-traditions/catholic-church-catholicism/",
- "Nicene Creed": "/systematic-theology/creeds-of-the-early-church/",
+ "Nicene Creed": "/systematic-theology/nicene-constantinopolitan-creed/",
  "Apostles' Creed": "/systematic-theology/apostles-creed/",
  "Apostles’ Creed": "/systematic-theology/apostles-creed/",
  "Church Fathers": "/systematic-theology/the-church-fathers-and-patristic-theology/",
@@ -301,7 +301,15 @@
   "/systematic-theology/election-and-predestination/",
   "\\s*(?:or|ion)"
  ],
- "the creed": ["/systematic-theology/creeds-of-the-early-church/", null, null, ["nicene-creed-325"]],
+ "the creed": [
+  "/systematic-theology/creeds-of-the-early-church/",
+  null,
+  null,
+  [
+   "nicene-creed-325",
+   "nicene-constantinopolitan-creed"
+  ]
+ ],
  "Nicene": [
   "/systematic-theology/creeds-of-the-early-church/",
   "\\s+and Post"
@@ -608,5 +616,6 @@
  "Creed of 325": "/systematic-theology/nicene-creed-325/",
  "creed of 325": "/systematic-theology/nicene-creed-325/",
  "Nicene Creed of 325": "/systematic-theology/nicene-creed-325/",
- "Nicaea's creed": "/systematic-theology/nicene-creed-325/"
+ "Nicaea's creed": "/systematic-theology/nicene-creed-325/",
+ "Niceno-Constantinopolitan Creed": "/systematic-theology/nicene-constantinopolitan-creed/"
 }

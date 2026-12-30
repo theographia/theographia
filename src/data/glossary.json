@@ -852,7 +852,7 @@
 	{
 		"term": "Nicene Creed",
 		"definition": "The creed that takes its name from the Council of Nicaea (325); the longer form used in worship is linked with the Council of Constantinople (381). Catholic, Orthodox, Anglican, Lutheran, and Reformed churches use it in worship, and many others honor it. See Filioque.",
-		"article": "Creeds of the Early Church"
+		"article": "Nicene-Constantinopolitan Creed"
 	},
 	{
 		"term": "Original sin",
@@ -10152,5 +10152,16 @@
 		"definition": "The shared fellowship of Christians with one another and, in many traditions, with the departed saints, and in some readings a sharing in holy things such as the sacraments; a clause of the Apostles' Creed.",
 		"article": "Apostles' Creed",
 		"varies": true
+	},
+	{
+		"term": "Pneumatomachi",
+		"definition": "Greek for 'Spirit-fighters': fourth-century Christians, also called Macedonians, who accepted that the Son is fully God but denied it of the Holy Spirit. The Council of Constantinople condemned their teaching in 381.",
+		"article": "Nicene-Constantinopolitan Creed",
+		"match": [
+			"Pneumatomachi",
+			"Pneumatomachians",
+			"Pneumatomachian",
+			"Spirit-fighters"
+		]
 	}
 ]

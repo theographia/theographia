@@ -26,7 +26,7 @@ The first sentence of the Bible states the doctrine in brief:
 
 Other biblical writers speak of creation by God's word (Psalm 33:6) and as the work of the Son (Colossians 1:16-17).
 
-Christians therefore speak of creation as the work of the whole [Trinity](/systematic-theology/trinity/): the Father creates through the Son, in the power of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The doctrine is expressed in the opening of the Nicene-Constantinopolitan Creed (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
+Christians therefore speak of creation as the work of the whole [Trinity](/systematic-theology/trinity/): the Father creates through the Son, in the power of [the Spirit](/systematic-theology/pneumatology-doctrine-of-the-holy-spirit/). The doctrine is expressed in the opening of the [Nicene-Constantinopolitan Creed](/systematic-theology/nicene-constantinopolitan-creed/) (381), which confesses God as "maker of heaven and earth."[^kelly-ecd][^ccc]
 
 ### Creation from nothing
 
