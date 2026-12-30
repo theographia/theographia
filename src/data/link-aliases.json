@@ -301,7 +301,7 @@
   "/systematic-theology/election-and-predestination/",
   "\\s*(?:or|ion)"
  ],
- "the creed": "/systematic-theology/creeds-of-the-early-church/",
+ "the creed": ["/systematic-theology/creeds-of-the-early-church/", null, null, ["nicene-creed-325"]],
  "Nicene": [
   "/systematic-theology/creeds-of-the-early-church/",
   "\\s+and Post"
@@ -602,5 +602,11 @@
  "Quakerism": "/denominations-and-traditions/quakers-religious-society-of-friends/",
  "Religious Society of Friends": "/denominations-and-traditions/quakers-religious-society-of-friends/",
  "Society of Friends": "/denominations-and-traditions/quakers-religious-society-of-friends/",
- "Augustana": "/systematic-theology/augsburg-confession/"
+ "Augustana": "/systematic-theology/augsburg-confession/",
+ "Creed of Nicaea": "/systematic-theology/nicene-creed-325/",
+ "creed of Nicaea": "/systematic-theology/nicene-creed-325/",
+ "Creed of 325": "/systematic-theology/nicene-creed-325/",
+ "creed of 325": "/systematic-theology/nicene-creed-325/",
+ "Nicene Creed of 325": "/systematic-theology/nicene-creed-325/",
+ "Nicaea's creed": "/systematic-theology/nicene-creed-325/"
 }
