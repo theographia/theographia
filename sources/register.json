@@ -9964,7 +9964,7 @@
 		"publisher": "P & R Publishing",
 		"year": "2004",
 		"isbn": "9780875520001",
-		"note": "Copy in Jonathan's Calibre library. Read 2026-12-29: the section on the council and creed of Constantinople, and the opening of the chapter on the Filioque."
+		"note": "Copy in Jonathan's Calibre library. Read 2026-12-29: the section on the council and creed of Constantinople, and the opening of the chapter on the Filioque. The copyright page of the copy read says 2004; Open Library has only a record dated January 14, 2005, so the year check fails for that reason."
 	},
 	{
 		"id": "beeley-gregory",
@@ -9991,7 +9991,7 @@
 		"who": "Catholic Church",
 		"title": "Catechism of the Catholic Church, paragraphs 238 to 260 (Vatican website)",
 		"url": "https://www.vatican.va/archive/ENG0015/__P17.HTM",
-		"expect": "principle without principle",
+		"expect": "is the first origin of the Spirit",
 		"note": "Paragraphs 243 to 248 read 2026-12-29."
 	},
 	{
@@ -10000,7 +10000,7 @@
 		"who": "Catholic Church",
 		"title": "Catechism of the Catholic Church, paragraphs 166 to 167 (Vatican website)",
 		"url": "https://www.vatican.va/archive/ENG0015/__PY.HTM",
-		"expect": "confessed by the bishops assembled in council",
+		"expect": "bishops assembled in council or more generally",
 		"note": "Paragraph 167 read 2026-12-29."
 	}
 ]
