@@ -10163,5 +10163,15 @@
 			"Pneumatomachian",
 			"Spirit-fighters"
 		]
+	},
+	{
+		"term": "Damnatory clauses",
+		"definition": "The sentences in the Athanasian Creed that say no one can be saved without holding the catholic faith. Christians differ on how strictly to take them and on whether they belong in public worship.",
+		"article": "Athanasian Creed",
+		"varies": true,
+		"match": [
+			"damnatory clauses",
+			"damnatory clause"
+		]
 	}
 ]
