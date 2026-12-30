@@ -341,6 +341,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | mcgrath-heresy | McGrath, Alister E. | *Heresy: A History of Defending the Truth* | HarperOne | 2009 | 9780060822149 | In Jonathan's library (e-book, ©2009). Chapters 2, 4 and the parts of chapter 9 on Constantine, the Middle Ages and Protestantism read 2026-12-28. |
 | clark-recovering | Clark, R. Scott | *Recovering the Reformed Confession: Our Theology, Piety, and Practice* | P&R Publishing | 2008 | 9781596381100 | In Jonathan's Drive library. Passages on subscription read 2026-12-28. |
 | van-dixhoorn-reader | Van Dixhoorn, Chad, ed. | *Creeds, Confessions, and Catechisms: A Reader's Edition* | Crossway | 2022 | 9781433579875 | In Jonathan's Drive library. General introduction and the introductions to the confessions read 2026-12-28. |
+| radcliff-torrance | Radcliff, Jason Robert | *Thomas F. Torrance and the Church Fathers* | Wipf & Stock | 2014 | 9781625646033 | Pickwick Publications imprint. In Jonathan's Calibre library. Introduction and the sections on evangelical retrieval read 2026-12-29. |
 
 ## Online texts and documents
 
