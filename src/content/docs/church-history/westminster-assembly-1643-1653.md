@@ -78,7 +78,7 @@ After Cromwell's death the Congregational churches met at the [Savoy](https://en
 
 [Charles II](https://en.wikipedia.org/wiki/Charles_II_of_England "Charles II on Wikipedia") was restored in 1660, and in 1661 Scotland repealed its approval of the Catechisms.[^schaff-creeds] In 1662 a revised Prayer Book was imposed, and perhaps two to three thousand clergy (nearly three thousand in MacCulloch's estimate) left their posts because they would not accept it, which created "Dissent" outside the Church of England; MacCulloch adds that the restored church turned away from the Reformed theology that had dominated England until the 1610s.[^macculloch-reformation] In Scotland, Presbyterian government returned in 1690 and Parliament ratified the Confession.[^schaff-creeds]
 
-English Particular (Calvinistic) Baptists, who had issued a confession in 1644 and revised it in 1646, published the [Second London Confession](https://en.wikipedia.org/wiki/Confession_of_Faith_%281689%29 "Second London Confession on Wikipedia") in 1677 and a general meeting of more than a hundred congregations adopted it in 1689. It was based on the Westminster Confession and the Savoy Declaration but changed the teaching on baptism and church government.[^chute-baptist-story][^schaff-creeds]
+English Particular (Calvinistic) Baptists, who had issued a confession in 1644 and revised it in 1646, published the [Second London Confession](/systematic-theology/second-london-baptist-confession-1689/) in 1677 and a general meeting of more than a hundred congregations adopted it in 1689. It was based on the Westminster Confession and the Savoy Declaration but changed the teaching on baptism and church government.[^chute-baptist-story][^schaff-creeds]
 
 ### Lasting influence
 

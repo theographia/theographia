@@ -3671,7 +3671,7 @@
 		"publisher": "Abingdon Press",
 		"year": "2018",
 		"isbn": "9781501822513",
-		"note": "14th edition. In Jonathan's Calibre library; passages read 2026-12-22. Pages on the Heidelberg Catechism read 2026-12-30 for THG-0034. Pages on the Belgic Confession read 2026-12-30 for THG-0035. Pages on Dort read 2026-12-30 for THG-0036."
+		"note": "14th edition. In Jonathan's Calibre library; passages read 2026-12-22. Pages on the Heidelberg Catechism read 2026-12-30 for THG-0034. Pages on the Belgic Confession read 2026-12-30 for THG-0035. Pages on Dort read 2026-12-30 for THG-0036. Passages on the Second London Confession read 2026-12-30 for THG-0039."
 	},
 	{
 		"id": "arand-lutheran-confessions",
@@ -3728,7 +3728,7 @@
 		"publisher": "B&H Academic",
 		"year": "2015",
 		"isbn": "9781433673757",
-		"note": "Written by Southern Baptist historians. In Jonathan's Calibre library; passages read 2026-12-22."
+		"note": "Written by Southern Baptist historians. In Jonathan's Calibre library; passages read 2026-12-22. Passages on the Second London Confession read 2026-12-30 for THG-0039."
 	},
 	{
 		"id": "schaff-hcc7-speyer",
@@ -4324,7 +4324,7 @@
 		"title": "The Creeds of Christendom, vol. 1: The History of Creeds (Christian Classics Ethereal Library)",
 		"url": "https://www.ccel.org/ccel/schaff/creeds1.html",
 		"expect": "Creeds of Christendom",
-		"note": "Public-domain nineteenth-century work. Lutheran Confessions (pp. 221-222: the nine symbols, Book of Concord first published 1580) and the Form of Concord (pp. 311-312) read 2026-12-23 via the Christian Open Library copy. Volume I chapter 2 section 7, The Apostles' Creed, read 2026-12-27 in Jonathan's Calibre reprint EPUB and checked against CCEL text. Pages on the Heidelberg Catechism read 2026-12-30 for THG-0034. Pages on the Belgic Confession read 2026-12-30 for THG-0035. Pages on Dort read 2026-12-30 for THG-0036. Passages on the Westminster Confession read 2026-12-30 for THG-0038."
+		"note": "Public-domain nineteenth-century work. Lutheran Confessions (pp. 221-222: the nine symbols, Book of Concord first published 1580) and the Form of Concord (pp. 311-312) read 2026-12-23 via the Christian Open Library copy. Volume I chapter 2 section 7, The Apostles' Creed, read 2026-12-27 in Jonathan's Calibre reprint EPUB and checked against CCEL text. Pages on the Heidelberg Catechism read 2026-12-30 for THG-0034. Pages on the Belgic Confession read 2026-12-30 for THG-0035. Pages on Dort read 2026-12-30 for THG-0036. Passages on the Westminster Confession read 2026-12-30 for THG-0038. Passages on the Second London Confession read 2026-12-30 for THG-0039."
 	},
 	{
 		"id": "luther-works-phila1",
@@ -9612,7 +9612,7 @@
 		"publisher": "Crossway",
 		"year": "2022",
 		"isbn": "9781433579875",
-		"note": "In Jonathan's Calibre library (ePub ISBN 978-1-4335-8260-8); introduction and Apostles' Creed introduction and text read 2026-12-27. Also read 2026-12-29 for Athanasian Creed: Athanasian Creed introduction and text, Belgic Confession article 9. Pages on the Heidelberg Catechism read 2026-12-30 for THG-0034. Pages on the Belgic Confession read 2026-12-30 for THG-0035. Pages on Dort read 2026-12-30 for THG-0036. Passages on the Westminster Confession read 2026-12-30 for THG-0038."
+		"note": "In Jonathan's Calibre library (ePub ISBN 978-1-4335-8260-8); introduction and Apostles' Creed introduction and text read 2026-12-27. Also read 2026-12-29 for Athanasian Creed: Athanasian Creed introduction and text, Belgic Confession article 9. Pages on the Heidelberg Catechism read 2026-12-30 for THG-0034. Pages on the Belgic Confession read 2026-12-30 for THG-0035. Pages on Dort read 2026-12-30 for THG-0036. Passages on the Westminster Confession read 2026-12-30 for THG-0038. Passages on the Second London Confession read 2026-12-30 for THG-0039."
 	},
 	{
 		"id": "mcgrath-apostles-creed",
@@ -10315,5 +10315,43 @@
 		"year": "2022",
 		"isbn": "9780802873408",
 		"note": "In Jonathan's Calibre library. Pages on the Westminster Assembly, the Adopting Act of 1729, the 1903 revision and the Confession of 1967 read 2026-12-30 for THG-0038."
+	},
+	{
+		"id": "bingham-radicals",
+		"kind": "book",
+		"who": "Bingham, Matthew C.",
+		"title": "Orthodox Radicals: Baptist Identity in the English Revolution",
+		"publisher": "Oxford University Press",
+		"year": "2019",
+		"isbn": "9780190912369",
+		"note": "In Jonathan's Calibre library. Introduction, the part of chapter 1 on names, and its note 32 read 2026-12-30 for THG-0039."
+	},
+	{
+		"id": "denault-baptist",
+		"kind": "book",
+		"who": "Denault, Pascal",
+		"title": "The Distinctiveness of Baptist Covenant Theology",
+		"publisher": "Solid Ground Christian Books",
+		"year": "2013",
+		"isbn": "9781599253251",
+		"note": "In Jonathan's Calibre library; the copy read is the author's 2014 e-book. Passages on the 1689 Confession, the covenant of works and the covenant of grace read 2026-12-30 for THG-0039. The author is a Reformed Baptist pastor and argues for the Baptist view."
+	},
+	{
+		"id": "mcglothlin-confessions",
+		"kind": "online",
+		"who": "McGlothlin, W. J., ed.",
+		"title": "Baptist Confessions of Faith",
+		"url": "https://archive.org/details/baptistconfessio00mcgl",
+		"expect": "McGlothlin",
+		"note": "Public domain (American Baptist Publication Society, 1911). Second London Confession with its preface of 1677 and appendix, and the introductions to it and to the Philadelphia Confession, read in the Christian Open Library's text 2026-12-30 for THG-0039."
+	},
+	{
+		"id": "stevenson-spurgeon",
+		"kind": "online",
+		"who": "Stevenson, George J.",
+		"title": "Sketch of the Life and Ministry of the Rev. C. H. Spurgeon",
+		"url": "https://archive.org/details/sketchoflifemi00stev",
+		"expect": "Stevenson",
+		"note": "Public domain (Sheldon and Company, 1859). Pages 117-118, on the 1855 reprint of the Confession, read in the Christian Open Library's text 2026-12-30 for THG-0039."
 	}
 ]
