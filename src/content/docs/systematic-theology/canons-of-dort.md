@@ -34,7 +34,7 @@ Others are "passed by" in God's eternal decree. He leaves them in the sin that t
 
 The delegates differed most over this chapter.[^ndt-davie] It says that the death of Christ is "abundantly sufficient to expiate the sins of the whole world." The gospel must be preached without distinction to all to whom God sends it. If some do not believe, the fault is their own.[^schaff-creeds3] But God's purpose was that [the cross](/systematic-theology/atonement/) should effectively redeem "all those, and those only," who were chosen.[^schaff-creeds3]
 
-This teaching is often called "limited atonement." Kenneth Stewart, a historian, finds that most of the older Reformed writers he surveyed preferred "definite atonement" or "particular redemption." He notes that the Canons put no limit on the worth of Christ's death.[^stewart-ten-myths]
+This teaching is often called "limited atonement." Kenneth Stewart, a professor of theology, finds that most of the older Reformed writers he surveyed preferred "definite atonement" or "particular redemption." He notes that the Canons put no limit on the worth of Christ's death.[^stewart-ten-myths]
 
 ### Sin and new birth
 
@@ -115,7 +115,7 @@ On the text itself, recent studies stress how much the delegates differed and ho
 - Olson, Roger E., et al. *Handbook of Denominations in the United States*. 14th ed. Nashville: Abingdon Press, 2018.
 - Pinson, J. Matthew. *40 Questions About Arminianism*. Grand Rapids: Kregel Academic, 2022.
 - Schaff, Philip. [*The Creeds of Christendom*, vol. 1](https://www.ccel.org/ccel/schaff/creeds1.html). Christian Classics Ethereal Library.
-- Stewart, Kenneth J. *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition*. Downers Grove, IL: IVP Academic, 2011.
+- Stewart, Kenneth J. *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition*. Downers Grove, IL: InterVarsity Press, 2011.
 
 **Texts**
 
@@ -133,7 +133,7 @@ On the text itself, recent studies stress how much the delegates differed and ho
 [^schaff-creeds3]: Schaff, Philip. [*The Creeds of Christendom*, vol. 3](https://www.ccel.org/ccel/schaff/creeds3.html). Christian Classics Ethereal Library. The Five Arminian Articles and the Canons of the Synod of Dort, in the English translations printed there.
 [^pinson-arminianism]: Pinson, J. Matthew. *40 Questions About Arminianism*. Grand Rapids: Kregel Academic, 2022.
 [^olson-arminian]: Olson, Roger E. *Arminian Theology: Myths and Realities*. Downers Grove, IL: IVP Academic, 2006.
-[^stewart-ten-myths]: Stewart, Kenneth J. *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition*. Downers Grove, IL: IVP Academic, 2011.
+[^stewart-ten-myths]: Stewart, Kenneth J. *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition*. Downers Grove, IL: InterVarsity Press, 2011.
 [^collier-perseverance]: Collier, Jay T. *Debating Perseverance: The Augustinian Heritage in Post-Reformation England*. New York: Oxford University Press, 2018.
 [^van-dixhoorn-creeds]: Van Dixhoorn, Chad, ed. *Creeds, Confessions, and Catechisms: A Reader's Edition*. Wheaton, IL: Crossway, 2022.
 [^macculloch-reformation]: MacCulloch, Diarmaid. *Reformation: Europe's House Divided, 1490-1700*. London: Allen Lane, 2003.

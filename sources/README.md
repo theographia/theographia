@@ -357,7 +357,7 @@ McGrath, *Christian Theology: An Introduction*, 6th ed. (Wiley-Blackwell, 2016);
 | gatiss-dort | Gibson, David, and Jonathan Gibson, eds. | *From Heaven He Came and Sought Her: Definite Atonement in Historical, Biblical, Theological, and Pastoral Perspective* | Crossway | 2013 | 9781433512766 | In Jonathan's Calibre library; pages on the Synod and Canons of Dort read 2026-12-30 for THG-0036. Lee Gatiss's chapter "The Synod of Dort and Definite Atonement." Sympathetic to the synod. |
 | lynch-davenant | Lynch, Michael J. | *John Davenant's Hypothetical Universalism: A Defense of Catholic and Reformed Orthodoxy* | Oxford University Press | 2021 | 9780197555149 | In Jonathan's Calibre library; pages on the Synod and Canons of Dort read 2026-12-30 for THG-0036. |
 | pinson-arminianism | Pinson, J. Matthew | *40 Questions About Arminianism* | Kregel | 2022 | 9780825446856 | In Jonathan's Calibre library; pages on the Synod and Canons of Dort read 2026-12-30 for THG-0036. By an Arminian author. |
-| stewart-ten-myths | Stewart, Kenneth J. | *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition* | IVP | 2011 | 9780830838981 | In Jonathan's Calibre library; pages on the Synod and Canons of Dort read 2026-12-30 for THG-0036. Chapter 3, on TULIP. The title page reads IVP Academic. |
+| stewart-ten-myths | Stewart, Kenneth J. | *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition* | InterVarsity Press | 2011 | 9780830868469 | In Jonathan's Calibre library; pages on the Synod and Canons of Dort read 2026-12-30 for THG-0036. Chapter 3, on TULIP. E-book edition, the one read; the catalog record for the print ISBN (9780830838981) misprints the title as "of Calvinism". |
 
 ## Online texts and documents
 
