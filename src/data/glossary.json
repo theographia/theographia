@@ -2269,6 +2269,15 @@
 		]
 	},
 	{
+		"term": "Second London Baptist Confession",
+		"definition": "The statement of faith published by Calvinist Baptists in England in 1677 and approved by a national assembly in 1689. It adapts the Westminster Confession to Baptist views of baptism and the church.",
+		"article": "Second London Baptist Confession (1689)",
+		"match": [
+			"Second London Baptist Confession",
+			"Second London Confession"
+		]
+	},
+	{
 		"term": "Westminster Confession",
 		"definition": "The Reformed statement of faith drawn up by the Westminster Assembly in the 1640s, a standard for Presbyterian churches especially in Scotland and the English-speaking world.",
 		"article": "Westminster Confession of Faith",

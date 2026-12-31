@@ -6861,11 +6861,6 @@
   "priority": 1,
   "checked": "2026-12-23"
  },
- "Second London Confession": {
-  "title": "Confession of Faith (1689)",
-  "priority": 1,
-  "checked": "2026-12-23"
- },
  "Secundus of Ptolemais": {
   "title": "Secundus of Ptolemais",
   "priority": 1,
@@ -8928,7 +8923,8 @@
    "thirty-nine-articles-of-religion": "Parliament of England",
    "puritanism": "Parliament of England",
    "quakers-religious-society-of-friends": "Parliament of England",
-   "westminster-confession-of-faith": "Parliament of England"
+   "westminster-confession-of-faith": "Parliament of England",
+   "second-london-baptist-confession-1689": "Parliament of England"
   },
   "before": "(?:Acts? of|World\\'s) $",
   "checked": "2026-12-23"
@@ -11267,6 +11263,16 @@
  },
  "Cumberland Presbyterians": {
   "title": "Cumberland Presbyterian Church",
+  "priority": 1,
+  "checked": "2026-12-30"
+ },
+ "Benjamin Keach": {
+  "title": "Benjamin Keach",
+  "priority": 1,
+  "checked": "2026-12-30"
+ },
+ "Benjamin Franklin": {
+  "title": "Benjamin Franklin",
   "priority": 1,
   "checked": "2026-12-30"
  }
