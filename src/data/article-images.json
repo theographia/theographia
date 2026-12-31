@@ -1146,5 +1146,12 @@
 		"credit": "The Metropolitan Museum of Art, 23.135.3",
 		"license": "CC0",
 		"source": "https://www.metmuseum.org/art/collection/search/32848"
+	},
+	"THG-0034": {
+		"file": "thg-0034.jpg",
+		"caption": "View of Heidelberg, with its castle above the river, drawn by Jan Brueghel the Elder about 1588-89, a generation after the catechism was published there.",
+		"credit": "The Metropolitan Museum of Art, 1995.15",
+		"license": "CC0",
+		"source": "https://www.metmuseum.org/art/collection/search/337489"
 	}
 }
