@@ -1139,5 +1139,12 @@
 		"credit": "Cleveland Museum of Art, 1967.144",
 		"license": "CC0",
 		"source": "https://clevelandart.org/art/1967.144"
+	},
+	"THG-0032": {
+		"file": "thg-0032.jpg",
+		"caption": "Silver coin of Elector August of Saxony, dated 1580, the year the Book of Concord was published. August paid for much of the work.",
+		"credit": "The Metropolitan Museum of Art, 23.135.3",
+		"license": "CC0",
+		"source": "https://www.metmuseum.org/art/collection/search/32848"
 	}
 }

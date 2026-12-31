@@ -10180,5 +10180,49 @@
 			"damnatory clauses",
 			"damnatory clause"
 		]
+	},
+	{
+		"term": "Adiaphora",
+		"definition": "Greek for \"things indifferent\": customs and actions that God has neither commanded nor forbidden. Lutherans argued after 1548 over whether such customs could be taken back under political pressure.",
+		"article": "Book of Concord",
+		"match": [
+			"adiaphora",
+			"adiaphoron"
+		]
+	},
+	{
+		"term": "Corpus doctrinae",
+		"definition": "Latin for \"body of doctrine.\" In the sixteenth century, a collection of approved writings that set the standard for teaching in a Lutheran territory.",
+		"article": "Book of Concord",
+		"match": [
+			"corpus doctrinae",
+			"corpora doctrinae"
+		]
+	},
+	{
+		"term": "Philippists",
+		"definition": "Lutherans of the later sixteenth century who followed Philip Melanchthon. Their opponents accused them of moving away from Luther, especially on the Lord's Supper.",
+		"article": "Book of Concord",
+		"match": [
+			"Philippists",
+			"Philippist"
+		]
+	},
+	{
+		"term": "Gnesio-Lutherans",
+		"definition": "The modern name for the strict party among Lutherans after Luther's death, who claimed to defend his teaching against the followers of Melanchthon. \"Gnesio\" comes from a Greek word for genuine.",
+		"article": "Book of Concord",
+		"match": [
+			"Gnesio-Lutherans",
+			"Gnesio-Lutheran"
+		]
+	},
+	{
+		"term": "Solid Declaration",
+		"definition": "The longer of the two parts of the Formula of Concord of 1577. The shorter part, the Epitome, is a summary.",
+		"article": "Book of Concord",
+		"match": [
+			"Solid Declaration"
+		]
 	}
 ]
