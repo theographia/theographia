@@ -71,7 +71,7 @@ Reformed theologians, led by [Zacharias Ursinus](https://en.wikipedia.org/wiki/Z
 
 **Editions.** A [Latin](https://en.wikipedia.org/wiki/Latin "Latin on Wikipedia") version printed in 1580 was a private and faulty work. The authorized Latin text came out at Leipzig in 1584. The first complete English translation was published at New Market, [Virginia](https://en.wikipedia.org/wiki/Virginia "Virginia on Wikipedia"), in 1851.[^bente-introductions]
 
-**A later revival.** In the nineteenth century some Lutherans turned back to strict loyalty to the confessions. Critics such as [Friedrich Schleiermacher](/historical-figures-and-councils/friedrich-schleiermacher/) thought that this movement looked backward.[^klan-confessionalism]
+**A return to the confessions.** In the nineteenth century some Lutherans turned back to strict loyalty to the confessions. Critics such as [Friedrich Schleiermacher](/historical-figures-and-councils/friedrich-schleiermacher/) thought that this movement looked backward.[^klan-confessionalism]
 
 ## Key Scripture References
 
