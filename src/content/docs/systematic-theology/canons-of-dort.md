@@ -34,7 +34,7 @@ Others are "passed by" in God's eternal decree. He leaves them in the sin that t
 
 The delegates differed most over this chapter.[^ndt-davie] It says that the death of Christ is "abundantly sufficient to expiate the sins of the whole world." The gospel must be preached without distinction to all to whom God sends it. If some do not believe, the fault is their own.[^schaff-creeds3] But God's purpose was that [the cross](/systematic-theology/atonement/) should effectively redeem "all those, and those only," who were chosen.[^schaff-creeds3]
 
-This teaching is often called "limited atonement." Kenneth Stewart, a professor of theology, finds that most of the older Reformed writers he surveyed preferred "definite atonement" or "particular redemption." He notes that the Canons put no limit on the worth of Christ's death.[^stewart-ten-myths]
+This teaching is often called "limited atonement." Kenneth Stewart, a professor of [theology](/systematic-theology/christian-theology/), finds that most of the older Reformed writers he surveyed preferred "definite atonement" or "particular redemption." He notes that the Canons put no limit on the worth of Christ's death.[^stewart-ten-myths]
 
 ### Sin and new birth
 
