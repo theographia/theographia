@@ -10224,5 +10224,21 @@
 		"match": [
 			"Solid Declaration"
 		]
+	},
+	{
+		"term": "Belgic Confession",
+		"definition": "A Reformed statement of faith written in 1561, mainly by Guido de Brès, for persecuted Protestants in the Low Countries. It is a standard in Reformed churches with Dutch roots.",
+		"article": "Belgic Confession",
+		"match": [
+			"Belgic Confession"
+		]
+	},
+	{
+		"term": "Three Forms of Unity",
+		"definition": "The three doctrinal standards shared by Reformed churches with Dutch roots: the Belgic Confession, the Heidelberg Catechism and the Canons of Dort.",
+		"article": "Belgic Confession",
+		"match": [
+			"Three Forms of Unity"
+		]
 	}
 ]
