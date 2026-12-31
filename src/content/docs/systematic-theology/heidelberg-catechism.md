@@ -96,8 +96,8 @@ Scholars now broadly agree that a team made the catechism and that Ursinus led t
 - [Swiss and Reformed Reformations](/church-history/swiss-and-reformed-reformations/)
 - [Augsburg Confession](/systematic-theology/augsburg-confession/)
 - [Book of Concord](/systematic-theology/book-of-concord/)
-- Belgic Confession
-- Canons of Dort
+- [Belgic Confession](/systematic-theology/belgic-confession/)
+- [Canons of Dort](/systematic-theology/canons-of-dort/)
 
 ## Selected Bibliography
 
