@@ -63,7 +63,7 @@ In the [Gospel of Luke](/biblical-studies/gospel-of-luke/), the risen [Jesus](/h
 
 Different traditions have given rules of interpretation. A few appear in many of them.
 
-- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. The [Westminster Confession](/church-history/westminster-assembly-1643-1653/) states the principle: Scripture's sense is known by other places that speak more clearly.[^westminster-confession-ccel]
+- **Scripture interprets Scripture.** Clearer passages help to explain obscure ones. The [Westminster Confession](/systematic-theology/westminster-confession-of-faith/) states the principle: Scripture's sense is known by other places that speak more clearly.[^westminster-confession-ccel]
 - **The rule of faith.** Early Christian writers such as [Irenaeus](/historical-figures-and-councils/irenaeus-of-lyons/) appealed to the church's received teaching about God and Christ as a guide to reading Scripture as a whole.[^kelly-ecd] Catholic and [Orthodox](/denominations-and-traditions/eastern-orthodox-church/) traditions continue to emphasize the role of the church's tradition.
 - **Attention to the human author and original setting.** This is stressed by historical, grammatical, and literary study, and by many [Protestants](/denominations-and-traditions/protestant-christianity/).
 - **Humility and prayer.** Many traditions add that interpretation is a spiritual task for which the reader needs to be open to correction, and that it is done within a community.

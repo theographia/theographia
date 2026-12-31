@@ -8927,7 +8927,8 @@
    "john-knox": "Parliament of Scotland",
    "thirty-nine-articles-of-religion": "Parliament of England",
    "puritanism": "Parliament of England",
-   "quakers-religious-society-of-friends": "Parliament of England"
+   "quakers-religious-society-of-friends": "Parliament of England",
+   "westminster-confession-of-faith": "Parliament of England"
   },
   "before": "(?:Acts? of|World\\'s) $",
   "checked": "2026-12-23"
@@ -11261,6 +11262,11 @@
  },
  "The Hague": {
   "title": "The Hague",
+  "priority": 1,
+  "checked": "2026-12-30"
+ },
+ "Cumberland Presbyterians": {
+  "title": "Cumberland Presbyterian Church",
   "priority": 1,
   "checked": "2026-12-30"
  }
