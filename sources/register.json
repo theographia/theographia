@@ -10078,5 +10078,59 @@
 		"year": 2013,
 		"isbn": "9780310514978",
 		"note": "Read in part 2026-12-30, in the owner's library (the e-book, whose ISBN is given): Crisp's chapter, \"Desiderata for Models of the Hypostatic Union\"."
+	},
+	{
+		"id": "bente-introductions",
+		"kind": "online",
+		"who": "Bente, F.",
+		"title": "Historical Introductions to the Symbolical Books of the Evangelical Lutheran Church (Concordia Publishing House, 1921; Project Gutenberg)",
+		"url": "https://www.gutenberg.org/ebooks/26909",
+		"expect": "Historical Introductions to the Symbolical Books",
+		"note": "Public domain. Missouri Synod author, strongly partisan: use for events and dates, and name him for judgements. Sections 1 to 7, 80, 88, 130, 131 and 275 to 285 and parts of the Smalcald chapters read 2026-12-30."
+	},
+	{
+		"id": "klan-confessionalism",
+		"kind": "online",
+		"who": "Klän, Werner",
+		"title": "Lutheran Confessionalism (St Andrews Encyclopaedia of Theology, 2023)",
+		"url": "https://www.saet.ac.uk/Christianity/LutheranConfessionalism",
+		"expect": "Lutheran Confessionalism",
+		"note": "Confessional Lutheran scholar. Read 2026-12-30 through the web reader, with short exact extracts for the figures and dates."
+	},
+	{
+		"id": "elca-constitution",
+		"kind": "online",
+		"who": "Evangelical Lutheran Church in America",
+		"title": "Constitutions, Bylaws, and Continuing Resolutions",
+		"url": "https://resources.elca.org/wp-content/uploads/Constitutions_Bylaws_and_Continuing_Resolutions_of_the_ELCA.pdf",
+		"skipUrlCheck": true,
+		"note": "Official ELCA PDF; chapter 2, Confession of Faith (2.04 to 2.06), read 2026-12-30. The PDF text is compressed, so the checking script cannot look for a word on the page."
+	},
+	{
+		"id": "bookofconcord-preface",
+		"kind": "online",
+		"who": "Book of Concord (online)",
+		"title": "Preface to the Book of Concord (1580), BookOfConcord.org",
+		"url": "https://bookofconcord.org/preface/",
+		"expect": "finger",
+		"note": "Older English translation. Read 2026-12-30."
+	},
+	{
+		"id": "bookofconcord-epitome",
+		"kind": "online",
+		"who": "Book of Concord (online)",
+		"title": "Formula of Concord, Epitome, BookOfConcord.org",
+		"url": "https://bookofconcord.org/epitome/",
+		"expect": "only judge, rule, and standard",
+		"note": "Older English translation. Rule and Norm and articles I, IV, VII, VIII, X and XI read 2026-12-30."
+	},
+	{
+		"id": "bookofconcord-small-catechism",
+		"kind": "online",
+		"who": "Luther, Martin",
+		"title": "The Small Catechism, with Luther's preface, BookOfConcord.org",
+		"url": "https://bookofconcord.org/small-catechism/",
+		"expect": "Small Catechism",
+		"note": "Preface read 2026-12-30."
 	}
 ]
